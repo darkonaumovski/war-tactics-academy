@@ -367,6 +367,9 @@ describe("the marshals volume", () => {
       "the-batons-of-1804",
       "the-republics-generals",
       "under-his-eye",
+      "alone-at-auerstedt",
+      "zurich-and-genoa",
+      "spain-without-a-master",
       "the-autumn-of-1813",
       "the-hundred-days",
     ]);

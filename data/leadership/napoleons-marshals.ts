@@ -116,6 +116,28 @@ const s = {
     url: "https://encyclopediavirginia.org/entries/longstreet-james-1821-1904/",
     publisher: "Encyclopedia Virginia, Virginia Humanities",
   },
+  ebCharlesXIV: {
+    title:
+      "Robert Nisbet Bain, “Charles XIV.” (Encyclopædia Britannica, 11th edition, 1911)",
+    url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_XIV.",
+    publisher: "Wikisource",
+  },
+  ebWellington: eb(
+    "Wellington,_Arthur_Wellesley,_1st_Duke_of",
+    "Wellington, Arthur Wellesley, 1st Duke of",
+  ),
+  ndbKarl: {
+    title:
+      "Johann Christoph Allmayer-Beck, “Karl, Erzherzog von Österreich”, Neue Deutsche Biographie 11 (1977), in German",
+    url: "https://www.deutsche-biographie.de/pnd118723049.html",
+    publisher: "Deutsche Biographie",
+  },
+  deDreu: {
+    title:
+      "Carsten K. W. De Dreu and Laurie R. Weingart, “Task versus relationship conflict, team performance, and team member satisfaction: a meta-analysis”, Journal of Applied Psychology 88 (2003), abstract only",
+    url: "https://europepmc.org/article/MED/12940412",
+    publisher: "Europe PMC",
+  },
 } satisfies Record<string, Source>;
 
 export const marshalsVolume: LeadershipVolume = {
@@ -1061,6 +1083,611 @@ export const marshalsVolume: LeadershipVolume = {
           "Use Dunn-Pattison’s chapters on Soult, Murat, Lannes, Ney or Bessières up to 1807. Do not use what happened later except to check your second report afterwards.",
       },
       sources: [s.dp, s.keefe, s.pistonLongstreet],
+    },
+    {
+      slug: "alone-at-auerstedt",
+      title:
+        "Alone at Auerstedt: the marshal who won and the marshal who marched away",
+      part: "Under his eye",
+      themes: ["judgement", "communication"],
+      people: [
+        "louis-nicolas-davout",
+        "jean-baptiste-bernadotte",
+        "joachim-murat",
+        "emmanuel-de-grouchy",
+      ],
+      claim:
+        "When a subordinate is left alone against a stronger enemy because his chief has misread the situation, his own preparation and judgement decide the day, while a colleague who keeps to the letter of his orders may be blameless and still absent; and the chief’s account may then share out credit and blame to suit himself.",
+      inBrief: {
+        strength:
+          "Davout, isolated with one corps, reconnoitred his ground himself, held the main Prussian army and beat it.",
+        shadow:
+          "Napoleon played down Davout’s victory in his bulletins and blamed Bernadotte with an order that, Dunn-Pattison says, the despatches show he never sent.",
+      },
+      moment: {
+        text: "On 14 October 1806 Napoleon attacked at Jena what he believed was the whole Prussian army. It was not: the main Prussian force was at Auerstedt, and in its path stood Davout’s corps alone, ordered to push forward and get astride the enemy’s line of retreat. Davout had crossed the Saale at Kösen in the morning fog and seized the defile beyond; the night before, Dunn-Pattison writes, he had reconnoitred the line of advance himself and seen that the village of Hassenhausen was the key. Bernadotte, with his own corps, was within reach.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. IV, VIII" }, { source: 1 }],
+      },
+      episodes: [
+        {
+          title: "Hassenhausen",
+          text: "Blücher charged again and again with the Prussian cavalry; then the whole army came on against a corps half its size, caught deploying out of a defile. Dunn-Pattison credits the result to Davout himself: his reconnaissance, his eye for Hassenhausen, his crowning of the heights, his line massed against the cavalry and yet stretched to threaten the Prussian flanks, his last reserve thrown in, and his counter-attack the moment the Prussians wavered. Galloping from square to square, he told his men that Frederick had lied: it is the obstinate who win.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. VIII" }, { source: 2 }],
+          battleSlugs: ["jena-auerstedt"],
+        },
+        {
+          title: "The marshal who marched away",
+          text: "Dunn-Pattison says Napoleon, believing the Prussians cornered at Jena, ordered Bernadotte to leave Naumburg and get across their line of retreat; Bernadotte marched for Apolda, which he reached in the afternoon. Davout sent to ask his help, and Bernadotte, keeping to Napoleon’s definite orders, went on his way. In his chapter on Davout, the same book says Napoleon had summoned Bernadotte to his own aid. The 1911 Britannica records only that Napoleon severely reproached Bernadotte for taking no part in either battle, though he was close at hand.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. IV, VIII" }, { source: 1 }],
+          battleSlugs: ["jena-auerstedt"],
+        },
+        {
+          title: "The bulletin",
+          text: "Napoleon was pleased with the victory, Dunn-Pattison writes, and admired how his subordinate had copied his own methods; but it did not suit his policy that a subordinate should win the admiration of the army, so his bulletins glossed over Davout’s part. His private letters praised the marshal, and at Berlin he gave Davout’s corps the place of honour in the march past. Bernadotte was blamed: Napoleon asserted that he had ordered him to Davout’s aid, though Dunn-Pattison says the despatches show no such order and exonerate him.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. IV, VIII" }],
+          battleSlugs: ["jena-auerstedt"],
+        },
+        {
+          title: "Few of my colleagues pardon me",
+          text: "The victory brought Davout jealousy. Dunn-Pattison quotes him writing to his wife that he needed the Emperor’s goodwill more than ever, because few of his colleagues forgave him. He was made Duke of Auerstedt in 1808. The same book calls Bernadotte’s ill luck persistent: at Eylau the officers sent to call him to the field were captured, and again Napoleon let the blame stand.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. IV, VIII" }],
+          battleSlugs: ["eylau"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Napoleon’s bulletins, as Dunn-Pattison describes them",
+          stake:
+            "The Emperor’s public record of a victory he had not foreseen.",
+          says: "Davout’s part was minor; the day belonged to Jena and to Napoleon.",
+          refs: [{ source: 0, locator: "ch. VIII" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake:
+            "A British biographer who admires Davout and defends Bernadotte against Napoleon.",
+          says: "Auerstedt was won by Davout’s character; Bernadotte obeyed his orders, and the despatches exonerate him.",
+          refs: [{ source: 0, locator: "chs. IV, VIII" }],
+        },
+        {
+          who: "Robert Nisbet Bain, in the 1911 Britannica",
+          stake: "A historian of Sweden writing the life of its king.",
+          says: "Napoleon severely reproached Bernadotte for not joining either battle, though close at hand; Bain does not judge the reproach.",
+          refs: [{ source: 1 }],
+        },
+        {
+          who: "Davout, to his wife, as Dunn-Pattison quotes him",
+          stake: "The victor, writing privately.",
+          says: "He needed the Emperor’s goodwill more than ever, because few of his colleagues forgave him.",
+          refs: [{ source: 0, locator: "ch. VIII" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "The situation was made by Napoleon’s misreading of where the Prussian army was. What each marshal could know was local: Davout saw the enemy coming out of the fog at Hassenhausen; Bernadotte had orders that made sense only if Napoleon was right. Davout’s orders, to push forward and get astride the line of retreat, left him room to fight; Bernadotte’s, to march for Apolda, did not obviously allow him to turn aside. The difference between them was less in their orders than in what each did when the orders and the situation came apart.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. IV, VIII" }],
+        },
+        {
+          text: "Davout’s victory rested on work done before the fight: the reconnaissance he made himself the evening before, true, Dunn-Pattison says, to his habit of never leaving to another what he could do himself. The same book closes Davout’s chapter with Napoleon’s own account of his method: if he was always prepared, it was because he had thought long beforehand about what might happen. The same dilemma, orders against the sound of a battle, would face Grouchy in 1815, and Napoleon’s account at St Helena would blame him for it.",
+          evidence: "interpretation",
+          refs: [
+            { source: 0, locator: "ch. VIII" },
+            { source: 3, locator: "pp. 298–299" },
+          ],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on obedience to the letter of instructions, and on how people act when instructions and circumstances diverge, might bear on Bernadotte’s march, but none was read for this volume. The lesson rests on the historians’ accounts, which disagree about him.",
+          evidence: "interpretation",
+          refs: [],
+          limit:
+            "No mechanism is offered; what Bernadotte intended is not recorded in anything read.",
+        },
+      ],
+      shadow: {
+        text: "Auerstedt is the best case for the talent answer, and it can be pressed too far. Dunn-Pattison himself adds an exceptional run of good fortune to Davout’s gifts, and concedes that the French soldier, staff and morale of 1806 were superior to the Prussian. The losses of Davout’s corps were so heavy that it could not pursue. And the case against Bernadotte rests on Napoleon’s word, which Dunn-Pattison rejects and Bain neither confirms nor refutes.",
+        evidence: "interpretation",
+        refs: [{ source: 0, locator: "ch. VIII" }, { source: 1 }],
+      },
+      counterCase: {
+        text: "Blücher led the Prussian cavalry against Davout at Auerstedt, charging repeatedly without success, the 1911 Britannica says. Nine years later, after his army was beaten at Ligny, it marched to Wellington’s aid and, after a hard march, intervened with decisive effect at Waterloo. The Britannica adds that, given the complicated relations between the Prussian and British headquarters, it is uncertain whether the decision was Blücher’s own. An army that turned towards an ally’s battle, whoever decided it, did what Bernadotte did not do at Auerstedt.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }],
+        commanderSlug: "gebhard-leberecht-von-blucher",
+        battleSlugs: ["waterloo"],
+      },
+      cost: {
+        text: "Davout’s corps paid for its victory with losses so heavy, by Dunn-Pattison’s account, that it was in no condition to pursue. Napoleon later told the corps at Berlin that he regretted the men he had lost as if they were his own children. The Prussian soldiers caught in the defile and broken at Hassenhausen paid for their commanders’ hesitation.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "ch. VIII" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "A plan rests on an assumption about where the main problem is, and the assumption may be wrong.",
+          "Two people with separate instructions are close enough to help each other.",
+        ],
+        failsWhen: [
+          "Instructions say what to do if the assumption proves wrong.",
+          "The leader’s account of events is checked against the orders actually sent.",
+        ],
+        questions: [
+          "What would your people do if your reading of the situation proved wrong?",
+          "Do your instructions tell them when to set the instructions aside?",
+          "When credit is shared out after a success, who checks the account against the record?",
+        ],
+      },
+      bearsOn:
+        "Auerstedt answers the volume’s question from both sides. It shows a marshal winning alone, so the talent was there; and it shows how much the record depended on Napoleon, who played down a victory he had not planned and blamed a marshal with an order the despatches do not contain. How much of the answer Napoleon wrote himself begins here.",
+      questions: [
+        {
+          prompt:
+            "Why was Davout alone at Auerstedt, according to Dunn-Pattison?",
+          choices: [
+            "Napoleon believed the whole Prussian army was before him at Jena.",
+            "Davout disobeyed orders.",
+            "Bernadotte had been sent to Berlin.",
+          ],
+          answer: 0,
+          explanation:
+            "Napoleon’s misreading put the main Prussian army in Davout’s path.",
+        },
+        {
+          prompt:
+            "What does Dunn-Pattison say about Napoleon’s claim that he had ordered Bernadotte to help Davout?",
+          choices: [
+            "That it is confirmed by the despatches.",
+            "That no such document existed and the official despatches exonerate Bernadotte.",
+            "That Bernadotte admitted it.",
+          ],
+          answer: 1,
+          explanation:
+            "The 1911 Britannica records only the reproach; the two sources differ in judgement.",
+        },
+        {
+          prompt: "How did Napoleon treat Davout’s victory in public?",
+          choices: [
+            "He made it the centre of his bulletins.",
+            "His bulletins glossed over it, though his private letters praised Davout and his corps had the place of honour at Berlin.",
+            "He gave Davout command of the army.",
+          ],
+          answer: 1,
+          explanation:
+            "Dunn-Pattison says it did not suit Napoleon’s policy that a subordinate should win the army’s admiration.",
+        },
+      ],
+      sourceCheck: {
+        question: "Was Bernadotte to blame for staying away from Auerstedt?",
+        witnesses: [
+          {
+            label: "Napoleon, as Dunn-Pattison reports him",
+            claim: "He had ordered Bernadotte to go to Davout’s assistance.",
+          },
+          {
+            label: "Dunn-Pattison, 1909",
+            claim:
+              "No such order existed; Bernadotte followed Napoleon’s definite orders to march on Apolda.",
+          },
+          {
+            label: "Bain, 1911 Britannica",
+            claim:
+              "Napoleon severely reproached him for taking no part in either battle, though close at hand.",
+          },
+        ],
+        prompt: "What can a reader conclude?",
+        options: [
+          {
+            text: "Bernadotte disobeyed: Napoleon said he had ordered him to help.",
+            feedback:
+              "Napoleon had reasons to place the blame elsewhere, and Dunn-Pattison says the despatches contain no such order.",
+          },
+          {
+            text: "Bernadotte probably obeyed his orders; whether he should have turned towards the guns is a separate question the orders do not settle.",
+            feedback:
+              "This keeps apart what he was told, what he could hear and what he chose.",
+            best: true,
+          },
+          {
+            text: "Nothing: the sources disagree, so the question cannot be discussed.",
+            feedback: "Disagreement narrows the question; it does not end it.",
+          },
+        ],
+        battleSlug: "jena-auerstedt",
+      },
+      seminar: {
+        prompt:
+          "You are Bernadotte on the morning of 14 October 1806. A messenger from Davout asks for help; your orders send you to Apolda. Write what you do and why, using only what you could know.",
+        guidance:
+          "Then compare your choice with what Bernadotte did, and with Grouchy’s position in 1815 as Las Cases records Napoleon’s account of it.",
+      },
+      sources: [s.dp, s.ebCharlesXIV, s.ebBlucher, s.lasCases3],
+    },
+    {
+      slug: "zurich-and-genoa",
+      title: "Zurich and Genoa: Masséna on his own",
+      part: "Out of his sight",
+      themes: ["judgement", "adaptation"],
+      people: [
+        "andre-massena",
+        "jean-de-dieu-soult",
+        "edouard-mortier",
+        "nicolas-charles-oudinot",
+        "louis-gabriel-suchet",
+        "jean-baptiste-bernadotte",
+      ],
+      claim:
+        "When a commander is left alone with a problem he understands and the freedom to choose his moment, he can win without his chief; when the same commander is given a part in his chief’s plan without the means he was promised, his success is measured by how long he endures, and others pay for it.",
+      inBrief: {
+        strength:
+          "Masséna, alone in Switzerland while Bonaparte was in Egypt, chose his moment and broke the allied line at Zurich; at Genoa he held out longer than he was asked.",
+        shadow:
+          "At Genoa he held on by starving a city and ordering troops to fire on gatherings in its streets.",
+      },
+      moment: {
+        text: "In September 1799 the allied courts ordered the Archduke Charles to leave Switzerland for the Rhine, leaving Korsakov’s Russians before Zurich and Hotze’s Austrians on the Linth while Suvorov marched up from Italy. Masséna, with Bonaparte in Egypt and the Directory far away, saw that the gap would not last. He fixed his attack for 25 September, before Suvorov could arrive, crossed the Limmat at Dietikon behind a feint downstream, and left the Linth to Soult to manage as he judged best.",
+        evidence: "fact",
+        refs: [
+          { source: 0, locator: "ch. III" },
+          { source: 2, locator: "ch. VII" },
+        ],
+      },
+      episodes: [
+        {
+          title: "Zurich",
+          text: "The boats were brought secretly to the crossing; before dawn on the 25th the first landing parties crossed, the bridge was built within hours, and Oudinot, Masséna’s chief of staff, led the troops on the far bank. Korsakov took the crossing for a feint and sent his troops against Mortier before the city; by evening the Russians were shut in Zurich, and they broke out the next day with heavy losses. On the Linth Soult crossed and Hotze was killed at the start of the day. Suvorov forced the St Gotthard only to find the army he had come to join gone.",
+          evidence: "fact",
+          refs: [
+            { source: 2, locator: "ch. VII" },
+            { source: 3, locator: "§§ 72–73" },
+          ],
+          battleSlugs: ["zurich-1799"],
+          campaignSlugs: ["swiss-campaign-of-1799"],
+        },
+        {
+          title: "A plan of his own",
+          text: "Masséna had refused, Dunn-Pattison writes, to accept the Directors’ plan that his army form part of another commander’s, and Koch says the war minister, Bernadotte, intrigued against him in Paris. Clausewitz, reading the campaign from outside, finds no clear plan behind the battle and faults Masséna for what he did after it; he quotes Bonaparte’s remark that away from battle Masséna was the most confused man in the world. The victory was Masséna’s own; so, by Clausewitz’s account, was the lost chance to follow it up against Suvorov.",
+          evidence: "interpretation",
+          refs: [
+            { source: 0, locator: "ch. III" },
+            { source: 2, locator: "ch. VII" },
+            { source: 3, locator: "§ 84" },
+          ],
+          battleSlugs: ["zurich-1799"],
+        },
+        {
+          title: "Genoa: a part in another’s plan",
+          text: "In 1800 the First Consul sent Masséna to the Army of Italy with carte blanche and a promise that it would be his first care. At Genoa, Dunn-Pattison writes, Masséna found an army in rags, hospitals full and whole battalions trying to desert; Bonaparte’s promises were not kept. With Soult and Suchet he could not hold the Austrians in the field and was driven into the city, where for two months he held out against famine and assault, expecting every day to hear the First Consul’s guns behind the enemy. He capitulated on 4 June on favourable terms, having held the main Austrian force, Dunn-Pattison says, ten days longer than he had been asked.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. III" }],
+          battleSlugs: ["marengo"],
+          campaignSlugs: ["marengo-campaign"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Koch, editing Masséna’s papers (in French)",
+          stake: "The marshal’s own memorial, written to defend him.",
+          says: "Zurich was a model campaign, praised by Jomini; Masséna’s critics, Bernadotte among them, were wrong.",
+          refs: [{ source: 2, locator: "ch. VII" }],
+        },
+        {
+          who: "Clausewitz, in 1834 (in German)",
+          stake: "A Prussian critic writing from outside the French camp.",
+          says: "Masséna was a resolute divisional general but not a decisive strategist; there was no clear plan behind the battle.",
+          refs: [{ source: 3, locator: "§ 84" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake:
+            "A British biographer who admires Masséna’s generalship and condemns his greed.",
+          says: "Genoa was not suffered in vain: Masséna held the Austrians long enough for the First Consul’s plan.",
+          refs: [{ source: 0, locator: "ch. III" }],
+        },
+        {
+          who: "Lord Keith, as Dunn-Pattison quotes him",
+          stake: "The British admiral who blockaded Genoa.",
+          says: "The defence had been so heroic that the allies could refuse Masséna nothing.",
+          refs: [{ source: 0, locator: "ch. III" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "At Zurich Masséna’s problem was his own and he could see it whole: the archduke gone, Korsakov and Hotze apart, Suvorov days away. He had the freedom to choose the moment and the crossing, and he trusted Soult with the Linth. Judged by what he could know, the decision to strike before Suvorov arrived was the right one, and it was made far from any chief.",
+          evidence: "interpretation",
+          refs: [
+            { source: 2, locator: "ch. VII" },
+            { source: 0, locator: "ch. III" },
+          ],
+        },
+        {
+          text: "At Genoa the problem was Bonaparte’s. Masséna’s task was to hold the Austrians while the First Consul crossed the Alps behind them, and his success was the length of his endurance. He was not told when relief would come, and the means promised did not arrive; the decision to hold on, day after day, was his, and so was the price inside the walls.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "ch. III" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on autonomy and performance might bear on the contrast between Zurich and Genoa, but none was read for this volume. The lesson rests on the historians’ accounts.",
+          evidence: "interpretation",
+          refs: [],
+          limit: "No mechanism is offered.",
+        },
+      ],
+      shadow: {
+        text: "The freedom that made Zurich possible was partly an accident of the allies’ choices: Dunn-Pattison says the Aulic Council at Vienna saved France twice by moving its armies away. Clausewitz, writing as a critic, doubts that Masséna had a plan at all beyond the battle. And the same independence served Masséna’s greed: Dunn-Pattison records that in 1798 his own troops at Rome accused him of extortion and robbery wherever he had commanded, and he had to give up the command.",
+        evidence: "interpretation",
+        refs: [
+          { source: 0, locator: "ch. III" },
+          { source: 3, locator: "§ 84" },
+        ],
+      },
+      counterCase: {
+        text: "The Archduke Charles, who had beaten Masséna at the first battle of Zurich in June 1799, was the commander whose freedom was taken away. Dunn-Pattison writes that the court at Vienna ordered him out of Switzerland, and that his protests were met with an order to carry out its will without further objection. Allmayer-Beck’s German biography describes his long tension with the Vienna court, which sought to keep him from any political influence, and his resignation of command in March 1800 because of it. Masséna’s victory was made possible by the freedom his opponent lacked.",
+        evidence: "interpretation",
+        refs: [{ source: 0, locator: "ch. III" }, { source: 1 }],
+        commanderSlug: "archduke-charles",
+        battleSlugs: ["zurich-1799"],
+      },
+      cost: {
+        text: "Genoa paid for its defence. Dunn-Pattison writes that while the inhabitants starved, the soldiers lived on scraps of horse-flesh and a bread made of sawdust, starch and worse; when the people threatened to rise, Masséna ordered troops to fire on any gathering of more than five and placed guns to command the streets. His soldiers said he would make them eat his boots before he surrendered. In Switzerland, Dunn-Pattison writes, the Swiss peasantry rose against the French that summer, and the excesses of the French troops there owed much to Masséna’s callousness.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "ch. III" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "Someone far from you faces a problem they can see better than you can.",
+          "You ask someone to hold a position while you act elsewhere.",
+        ],
+        failsWhen: [
+          "The local commander cannot see the whole problem.",
+          "You give the means you promised and say when relief will come.",
+        ],
+        questions: [
+          "Which of your people are solving their own problem, and which are holding a position for your plan?",
+          "What did you promise the second kind, and have you delivered it?",
+          "Who pays while they hold on?",
+        ],
+      },
+      bearsOn:
+        "Masséna is the strongest evidence against the talent answer: alone, with his own problem, he won one of the great campaigns of the wars. Genoa adds the problem answer: given a part in Bonaparte’s plan without the means promised, he could only endure. The system that later failed the marshals was not yet in place in 1799.",
+      questions: [
+        {
+          prompt: "Why did Masséna attack at Zurich on 25 September 1799?",
+          choices: [
+            "Bonaparte ordered it from Egypt.",
+            "The archduke had left and Suvorov had not yet arrived, so the allies were apart.",
+            "He had been reinforced from the Rhine.",
+          ],
+          answer: 1,
+          explanation:
+            "He struck while the gap lasted, before the allied armies could unite.",
+        },
+        {
+          prompt:
+            "What did Dunn-Pattison say Masséna found when he reached Genoa in 1800?",
+          choices: [
+            "A well-supplied army as promised.",
+            "An army in rags, full hospitals and battalions trying to desert; Bonaparte’s promises unkept.",
+            "No army at all.",
+          ],
+          answer: 1,
+          explanation:
+            "He was given a part in another’s plan without the means he had been promised.",
+        },
+        {
+          prompt: "What does the counter-case of the Archduke Charles show?",
+          choices: [
+            "That the archduke never fought Masséna.",
+            "That his court ordered him out of Switzerland over his protests, and that this lack of freedom gave Masséna his chance.",
+            "That he won the second battle of Zurich.",
+          ],
+          answer: 1,
+          explanation:
+            "Freedom from the centre mattered on both sides of the same battle.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "You are Masséna in Genoa in May 1800. The city is starving and you have heard nothing of the First Consul’s army. Write the reasoning for holding on one more week, and the reasoning for asking terms.",
+        guidance:
+          "Use what Dunn-Pattison says of the city, the garrison and the promises made. Say who bears the cost of each choice.",
+      },
+      sources: [s.dp, s.ndbKarl, s.koch, s.clausewitz],
+    },
+    {
+      slug: "spain-without-a-master",
+      title: "Spain without a master: many marshals, no commander",
+      part: "Out of his sight",
+      themes: ["organisation", "communication"],
+      people: [
+        "jean-baptiste-jourdan",
+        "jean-baptiste-bessieres",
+        "andre-massena",
+        "louis-gabriel-suchet",
+        "jean-de-dieu-soult",
+        "auguste-de-marmont",
+        "claude-victor-perrin",
+        "louis-alexandre-berthier",
+      ],
+      claim:
+        "When several senior commanders share a theatre with no one on the spot whom all will obey, and their orders come from a distant chief, each tends to fight his own war; a commander with authority over all of them can do more with less.",
+      inBrief: {
+        strength:
+          "In Aragon Suchet, left to himself, restored an army’s discipline, held his province and won; Jourdan and Bessières diagnosed the failure in writing.",
+        shadow:
+          "Elsewhere the marshals in Spain would not obey the king, quarrelled with each other and left one another unsupported, while Napoleon directed from Paris.",
+      },
+      moment: {
+        text: "When Napoleon left Spain in 1809, Dunn-Pattison writes, he made Jourdan chief of staff to his brother, King Joseph. Jourdan had no executive authority: he could advise the king and pass on orders, but neither he nor Joseph could enforce them, because the corps commanders still reported to Berthier in Paris and took the Emperor’s orders through him. Napoleon made no secret of his contempt for Joseph’s generalship and left Jourdan’s name out of the published list of French marshals, so the other marshals paid little attention to either of them.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "ch. XIV" }],
+      },
+      episodes: [
+        {
+          title: "Talavera",
+          text: "At Talavera in 1809, Dunn-Pattison writes, Jourdan’s advice was utterly disregarded and his orders entirely neglected, yet he bore the blame and the whole of Napoleon’s anger. Broken in health, he asked to be relieved and went home.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XIV" }],
+          battleSlugs: ["talavera-1809"],
+        },
+        {
+          title: "Bessières’s letter",
+          text: "In 1811 Bessières, sent to Spain with the Young Guard, wrote to Berthier that everyone knew the vicious system of their operations: they were too scattered, held too much country, exhausted their resources and clung to dreams; they should concentrate and treat two-thirds of Spain as a battlefield that a single victory could win or lose. Dunn-Pattison adds that there was no commander-in-chief on the spot and no marshal whom all the others would obey. Then Bessières quarrelled with Masséna over supplies and failed to support him at Fuentes de Oñoro; in Wellington’s opinion, Dunn-Pattison says, that refusal alone lost the French the battle.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XVIII" }],
+          battleSlugs: ["bussaco-torres-vedras-1810"],
+          campaignSlugs: ["peninsular-war"],
+        },
+        {
+          title: "Aragon",
+          text: "Suchet took over the shaken army of Aragon after the siege of Saragossa with no magazines, pay months in arrears and orders to live off the province, and was told to listen to Madrid but obey Paris. Dunn-Pattison writes that he visited his troops in their quarters, restored their morale and discipline, and punished every outrage his soldiers committed with great severity. He won where others lost, and Napoleon later told O’Meara that two marshals like Suchet would have conquered Spain and kept it; Dunn-Pattison warns that Suchet was then the only bright spot in a failing war.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XI" }],
+          battleSlugs: [],
+        },
+        {
+          title: "Jourdan’s memoir and Vitoria",
+          text: "Sent back to Spain in 1812, Jourdan wrote a clear memoir for Joseph on what was wrong; Dunn-Pattison says no memoir could cure evils that came from Napoleon’s breach of the rule of unity of command. Three practically independent commanders refused the king’s authority and were too jealous to work together; their brief cooperation drove Wellington back to Portugal at the end of 1812. In 1813 Joseph fought at Vitoria, with Jourdan down with fever, and with subordinates who despised and disobeyed him in the presence of the enemy. Defeat became rout, and Jourdan lost his baton to a British regiment.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XIV" }],
+          battleSlugs: ["burgos-1812", "vitoria-1813"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Bessières, to Berthier in 1811, as Dunn-Pattison quotes him",
+          stake: "A marshal newly arrived, who would soon fail his colleague.",
+          says: "The French were too scattered and clung to dreams; they should concentrate and seek a decisive victory.",
+          refs: [{ source: 0, locator: "ch. XVIII" }],
+        },
+        {
+          who: "Jourdan’s memoir of 1812, as Dunn-Pattison describes it",
+          stake:
+            "The king’s chief of staff, without authority, explaining the failure.",
+          says: "The system in Spain was at fault, and he set out what was wrong.",
+          refs: [{ source: 0, locator: "ch. XIV" }],
+        },
+        {
+          who: "Napoleon, to O’Meara at St Helena, as Dunn-Pattison quotes him",
+          stake: "The Emperor explaining the loss of Spain.",
+          says: "With two marshals like Suchet he would have conquered Spain and kept it.",
+          refs: [{ source: 0, locator: "ch. XI" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake: "A British biographer sympathetic to Jourdan.",
+          says: "Napoleon himself was responsible for the Spanish disaster; Jourdan had done all that was possible.",
+          refs: [{ source: 0, locator: "ch. XIV" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "The structure produced the behaviour. Each marshal commanded an army with its own province to feed it, reported to Paris and owed the king only courtesy. Cooperation required each to give up resources to a colleague he envied, for a plan nobody on the spot could impose. Dunn-Pattison’s account of Soult in Portugal in 1809, intriguing for a crown of his own until Napoleon wrote that the marshal was working for himself and not for France, shows how far a marshal’s war could drift from the Emperor’s.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. V, XIV, XVIII" }],
+        },
+        {
+          text: "The marshals were also asked to do something new. Dunn-Pattison writes that in Spain the French met a nation, not a government, with guerrillas everywhere, and that making the war pay for itself destroyed the army’s discipline. Napoleon then withdrew his best troops for Russia in 1812 and again after it. A single commander would not have removed these problems, but nobody on the spot could set priorities among them.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "introduction; ch. XIV" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "Conflict in teams",
+          base: "meta-analysis",
+          text: "A meta-analysis found that conflict within teams, whether personal or about the task, was strongly associated with worse team performance and satisfaction, and more so in complex work such as decision making than in simple production. The marshals in Spain had both kinds, personal jealousy and disputes over supplies and plans, in about as complex a task as a theatre of war can be.",
+          evidence: "interpretation",
+          refs: [{ source: 1 }],
+          limit:
+            "The studies concern teams in organisations, read here only in abstract, and are correlational; the marshals were rival commanders, not a team, and the finding cannot show that their conflicts caused the defeats.",
+        },
+      ],
+      shadow: {
+        text: "Unity of command is not the whole explanation. Suchet succeeded inside the same divided system, so talent mattered; Spain was a war against a people and a British army, and Napoleon took away troops for Russia. Dunn-Pattison is sympathetic to Jourdan and hostile to Napoleon, and the memoir and the letter reach us through him. And Joseph was a single commander on paper, without the authority or, by Napoleon’s judgement, the ability to make it real.",
+        evidence: "interpretation",
+        refs: [{ source: 0, locator: "introduction; chs. XI, XIV" }],
+      },
+      counterCase: {
+        text: "Wellington held a single command. Before the campaign of 1813, the 1911 Britannica writes, he was invested with the supreme command of the Spanish armies, and in May 1813, against a weakened adversary, he took the field with greatly increased numbers and with confidence; the advance was irresistible and ended at Vitoria. The same entry adds that he never won the affection of his officers and men and inspired few disciples outside his staff: a single command was effective, but it formed no independent commanders of its own.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }],
+        commanderSlug: "arthur-wellesley",
+        battleSlugs: ["vitoria-1813"],
+      },
+      cost: {
+        text: "The Spanish people paid for armies that lived off their country. Dunn-Pattison writes that the scheme of making war support war subverted French discipline; Bessières, frightened, issued terrible decrees against the guerrillas; and Suchet’s severity towards his own soldiers’ outrages is recorded because it was rare. The French soldiers paid too, at Talavera, at Fuentes de Oñoro and in the rout at Vitoria.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. XI, XIV, XVIII" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "Several senior people share one problem, each with their own resources and reporting line.",
+          "The person with authority over all of them is far away.",
+        ],
+        failsWhen: [
+          "One person on the spot has the authority to set priorities and move resources.",
+          "Each part of the problem can be solved separately, as Suchet’s province largely could.",
+        ],
+        questions: [
+          "Who on the spot can tell your senior people to give up resources to one another?",
+          "Which report diagnosing the problem have you received and not acted on?",
+          "Where are you directing from too far away?",
+        ],
+      },
+      bearsOn:
+        "Spain is the plainest case for the system answer: Jourdan and Bessières saw the failure, wrote it down and could not change it, because nobody on the spot could command the marshals. Suchet shows that talent could still succeed in a separate province, and Dunn-Pattison places the blame on Napoleon himself, against Napoleon’s own explanation, which praised one marshal to excuse the rest.",
+      questions: [
+        {
+          prompt:
+            "Why could Jourdan not enforce orders as Joseph’s chief of staff, according to Dunn-Pattison?",
+          choices: [
+            "He was too ill.",
+            "He had no executive authority, and the corps commanders still reported to Berthier in Paris.",
+            "The king forbade it.",
+          ],
+          answer: 1,
+          explanation: "Dunn-Pattison calls the result a dual authority.",
+        },
+        {
+          prompt: "What did Bessières urge in his letter to Berthier in 1811?",
+          choices: [
+            "To spread the army more widely.",
+            "To concentrate, hold a few bases and treat most of Spain as one battlefield for a decisive victory.",
+            "To withdraw from Spain.",
+          ],
+          answer: 1,
+          explanation: "He then failed to support Masséna at Fuentes de Oñoro.",
+        },
+        {
+          prompt: "What does the meta-analysis read for this lesson suggest?",
+          choices: [
+            "That task conflict always helps teams.",
+            "That both personal and task conflict were associated with worse team performance, more so in complex work.",
+            "That conflict has no effect.",
+          ],
+          answer: 1,
+          explanation:
+            "It is correlational and concerns teams in organisations, not rival marshals.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "You are Jourdan in 1812, writing your memoir for King Joseph. In one page, say what is wrong in Spain and the one change you would ask Napoleon for.",
+        guidance:
+          "Use Dunn-Pattison’s account of the dual authority, Bessières’s letter and the withdrawals for Russia. Then say why Napoleon might refuse.",
+      },
+      sources: [s.dp, s.deDreu, s.ebWellington],
     },
     {
       slug: "the-autumn-of-1813",

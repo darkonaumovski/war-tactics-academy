@@ -2441,3 +2441,15 @@ Phase P, batch P1, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Seven new profiles (
 - **The catalog's own studies**, for engagement links only (listed in `docs/COMMANDER_SOURCES.md`).
 
 Disagreements between the two sources are given in the profiles, not settled: Moncey's and Jourdan's conduct in the Hundred Days, Brune's campaign in Holland, Bessières in independent command, and several dates (listed in `docs/COMMANDER_SOURCES.md`). No figures are used. The Fondation Napoléon's biographies, the profile source for most of the earlier marshals, were not read for this batch.
+
+## Commander profiles for the marshals volume, batch P2 (30 November 2026)
+
+Phase P, batch P2, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Four new profiles (146 → 150): Kellermann, Lefebvre, Pérignon and Sérurier, the honorary marshals of 1804. Sources, all read in this session:
+
+- **Dunn-Pattison, _Napoleon's Marshals_ (1909)**, chapters XXI (Kellermann), XXII (Lefebvre), XXIV (Pérignon) and XXV (Sérurier), in English, from the Project Gutenberg text in the Internet Archive item `napoleonsmarshal34400gut`, as for batch P1.
+- **The 1911 _Encyclopædia Britannica_ on Wikisource**, read in the browser: “Kellermann, François Christophe de” (vol. 15), “Lefebvre, Pierre François Joseph” (vol. 16) and “Serurier, Jeaume Mathieu Philibert, Comte” (vol. 24). Wikisource's search found no entry for Pérignon, under either spelling.
+- **Adolphe Robert and Gaston Cougny, _Dictionnaire des parlementaires français_ (Paris: Bourloton, 1889–1891)**, in French, public domain: the entry on Pérignon as reprinted in the Assemblée nationale's Sycomore database (fiche 13469, read in the browser; the database's search finds him only by part of the name), and the entry on Sérurier in vol. 5, read in the Internet Archive's OCR text of `bub_gb_j1AeOSH1P_QC`. Vol. 4, which holds Pérignon, was not found on the Internet Archive. The Senate's own site for senators of the First Empire was not found.
+- **The Fondation Napoléon** site was searched for a biography of Pérignon; it has none.
+- **The catalog's own studies**, for engagement links only.
+
+Disagreements between the sources are given in the profiles and listed in `docs/COMMANDER_SOURCES.md`. No figures are used: Dunn-Pattison's troop and loss figures for Valmy, the dictionary's vote counts and the differing counts of flags burned at the Invalides in 1814 are left out.

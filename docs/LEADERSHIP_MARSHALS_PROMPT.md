@@ -1,6 +1,6 @@
 # Leadership Lessons, Volume 11: Napoleon's Marshals
 
-**Status (30 November 2026):** chosen by the user as Volume 11, with the instruction to cover all twenty-six marshals. The plan below (readiness, the sources found, how "all of them" is covered, the phases, the question and a draft curriculum) was approved the same day. Phase P has begun: batch P1 adds profiles of Moncey, Jourdan, Augereau, Bernadotte, Brune, Mortier and Bessières, the rest of the 1804 active list (139 → 146), each from Dunn-Pattison and the 1911 _Britannica_, with their disagreements kept. Next: batch P2, the four honorary marshals.
+**Status (30 November 2026):** chosen by the user as Volume 11, with the instruction to cover all twenty-six marshals. The plan below (readiness, the sources found, how "all of them" is covered, the phases, the question and a draft curriculum) was approved the same day. Phase P has begun: batch P1 adds profiles of Moncey, Jourdan, Augereau, Bernadotte, Brune, Mortier and Bessières, the rest of the 1804 active list (139 → 146), each from Dunn-Pattison and the 1911 _Britannica_, with their disagreements kept (`1a513d1`). Batch P2 adds the four honorary marshals, Kellermann, Lefebvre, Pérignon and Sérurier (146 → 150); the 1911 _Britannica_ has no entry for Pérignon, whose second source is Robert and Cougny's _Dictionnaire des parlementaires français_. Next: batch P3, the six later creations.
 
 ## Why this volume
 
@@ -41,10 +41,10 @@ The marshals in the order of their creation (1804 active list, 1804 honorary lis
 | Ney               | 1804           | `michel-ney`                            | 14 linked; 15 name him                                                                          |
 | Davout            | 1804           | `louis-nicolas-davout`                  | 8 linked; 9 name him                                                                            |
 | Bessières         | 1804           | `jean-baptiste-bessieres` (P1)          | aspern-essling, borodino                                                                        |
-| Kellermann        | 1804, honorary | none                                    | none (the Kellermann at Marengo is his son)                                                     |
-| Lefebvre          | 1804, honorary | none                                    | eckmuhl (the Lefebvre at Acre is to check)                                                      |
-| Pérignon          | 1804, honorary | none                                    | none                                                                                            |
-| Sérurier          | 1804, honorary | none                                    | montenotte, lodi, castiglione                                                                   |
+| Kellermann        | 1804, honorary | `francois-christophe-kellermann` (P2)   | none (the Kellermann at Marengo is his son)                                                     |
+| Lefebvre          | 1804, honorary | `francois-joseph-lefebvre` (P2)         | eckmuhl (the Lefebvre at Acre is to check)                                                      |
+| Pérignon          | 1804, honorary | `dominique-catherine-de-perignon` (P2)  | none                                                                                            |
+| Sérurier          | 1804, honorary | `jean-mathieu-philibert-serurier` (P2)  | montenotte, lodi, castiglione                                                                   |
 | Victor            | 1808           | none                                    | marengo, friedland, talavera-1809, berezina, dresden, la-rothiere                               |
 | Macdonald         | 1809           | none                                    | wagram, lutzen-1813, dresden, leipzig, hanau, laon, arcis-sur-aube                              |
 | Oudinot           | 1809           | none                                    | friedland, eckmuhl, wagram, berezina, dresden, laon, arcis-sur-aube                             |

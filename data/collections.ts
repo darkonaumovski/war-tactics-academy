@@ -151,8 +151,17 @@ export const collections: Collection[] = [
         studies: ["smolensk-1812", "borodino", "maloyaroslavets", "berezina"],
       },
       {
-        text: "In 1813 Napoleon won at Lützen and Bautzen but lacked the cavalry to pursue. Austria joined the Allies, who agreed to avoid battle with Napoleon himself and attack his subordinates; their defeats undid his victory at Dresden. Leipzig ended French power east of the Rhine, and after breaking through at Hanau Napoleon had, for the second year running, lost an army.",
-        studies: ["lutzen-1813", "bautzen", "dresden", "leipzig", "hanau"],
+        text: "In 1813 Napoleon won at Lützen and Bautzen but lacked the cavalry to pursue. Austria joined the Allies, who agreed to avoid battle with Napoleon himself and attack his subordinates; the defeats of his marshals at Gross Beeren, on the Katzbach and at Dennewitz undid his victory at Dresden. Leipzig ended French power east of the Rhine, and after breaking through at Hanau Napoleon had, for the second year running, lost an army.",
+        studies: [
+          "lutzen-1813",
+          "bautzen",
+          "gross-beeren",
+          "katzbach",
+          "dresden",
+          "dennewitz",
+          "leipzig",
+          "hanau",
+        ],
       },
       {
         text: "In France in 1814 he defeated Blücher’s strung-out corps in the Six Days, but gained only time; after La Rothière, Laon and Arcis-sur-Aube Paris capitulated and he abdicated. Returning in 1815, he struck first in Belgium and beat the Prussians at Ligny, but they withdrew toward Wavre and reached Waterloo two days later. The Hundred Days ended with the Allied occupation of Paris and Napoleon’s final exile.",

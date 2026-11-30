@@ -2463,3 +2463,18 @@ Phase P, batch P3, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Six new profiles (15
 - **The catalog's own studies**, for engagement links only.
 
 Not yet read: the memoirs of Macdonald, Oudinot (by his widow), Suchet and Gouvion Saint-Cyr, which the volume's later phases will need. Disagreements between the sources are given in the profiles and listed in `docs/COMMANDER_SOURCES.md`. No figures are used.
+
+## Studies for the marshals volume, batch S1: Gross Beeren, the Katzbach and Dennewitz (30 November 2026)
+
+Phase S, batch S1, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`: the three defeats of Napoleon's marshals in independent command in the autumn of 1813, which the volume's question turns on (185 → 188 engagements). All three sit under the campaign "German campaign of 1813", whose narrative paragraph on Dresden and the defeats around it now names them. Sources, all read in this session:
+
+- **F. Loraine Petre, _Napoleon's Last Campaign in Germany, 1813_ (London: John Lane, 1912)**, chapters XV (the Katzbach and Gross Beeren, pp. 250–264) and XVI (Dennewitz, pp. 265–278), in English, from the Internet Archive's OCR text of `napoleonslastcam00petr`. Petre draws on Friederich and Grouard and on Napoleon's _Correspondance_; he blames the marshals and defends Bernadotte's timing at Dennewitz.
+- **Major John M. Keefe, _Failure in Independent Tactical Command: Napoleon's Marshals in 1813_ (SAMS monograph, 1994–95)**, the whole text (pp. 1–45), from `DTIC_ADA293453`; a US government work approved for public release. Its thesis, command and control rather than guidance or talent, is attributed in each study.
+- **_Recollections of Marshal Macdonald_, ed. Camille Rousset (1893)**, pp. 216–222, for the Katzbach, including the editor's footnote quoting Marbot.
+- **_Memoirs of Marshal Oudinot_, compiled by Gaston Stiegler from the souvenirs of the Duchesse de Reggio (1896)**, pp. 229–234, for Gross Beeren and Dennewitz; partisan, and its St Helena quotation is given only as the memoir's.
+- **The 1911 _Encyclopædia Britannica_ on Wikisource**: “Napoleonic Campaigns” (§§ 47–51), “Bülow, Friedrich Wilhelm”, “Blücher, Gebhard Leberecht von” and “Dennewitz”. Wikisource has no entries for Gross Beeren or the Katzbach.
+- **Dunn-Pattison, _Napoleon's Marshals_ (1909)**, chapters IV (Bernadotte) and IX (Macdonald), as read for Phase P.
+
+Not read: Napoleon's _Correspondance_ itself (Petre and Keefe quote it), Friederich, Grouard and any German or Swedish account. No study has fewer than six sources. Every troop, loss and gun figure in these sources is left out. Coordinates: none of these sources gives coordinates; the rows use the general area of Großbeeren, of the plateau between the Wütende Neisse and Jawor south-east of Legnica, and of Dennewitz near Jüterbog, from general knowledge.
+
+Profiles linked: Oudinot (Gross Beeren, Dennewitz), Macdonald (the Katzbach), Ney (Dennewitz), Bernadotte (Gross Beeren and Dennewitz, as commander of the Army of the North), Blücher and Gneisenau (the Katzbach, where Petre has Gneisenau reconnoitre the French advance). Bülow, Tauentzien, Reynier, Bertrand and Souham have no profiles.

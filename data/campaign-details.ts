@@ -2305,7 +2305,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
         title: "Dresden and the defeats around it",
         text: "Napoleon held the line of the Elbe and sent Oudinot against Berlin. He advanced on Blücher, who drew back, then hurried back when Schwarzenberg’s army came down on Dresden; the Britannica says his main body marched ninety miles in seventy-two hours. On 26–27 August he won his last great victory there, crushing the Austrian left in pouring rain. His lieutenants were beaten everywhere else. Bülow defeated Oudinot’s army at Grossbeeren on 23 August, Blücher routed Macdonald on the Katzbach on the 26th, Vandamme’s corps was destroyed at Kulm at the end of the month, and Ney was beaten at Dennewitz on 6 September. Rose counts five battles lost by the marshals in a fortnight.",
         evidence: "fact",
-        studies: ["dresden"],
+        studies: ["gross-beeren", "katzbach", "dresden", "dennewitz"],
         refs: [
           { source: 0, locator: "§§ 47–49" },
           { source: 1, locator: "ch. 35" },

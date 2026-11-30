@@ -3538,6 +3538,7 @@
       "berezina",
       "lutzen-1813",
       "bautzen",
+      "dennewitz",
       "leipzig",
       "la-rothiere",
       "six-days-campaign",
@@ -4513,7 +4514,15 @@
     "strength": "At Austerlitz, Dunn-Pattison says, he sent a division to support the centre without waiting for orders. As war minister in 1799 he raised and trained new troops. As crown prince, by Bain's account, he drew up the Allies' plan for the autumn of 1813 at Trachenberg, and his Army of the North defended Berlin against Oudinot and Ney.",
     "limitation": "On 14 October 1806 his corps fought at neither Jena nor Auerstedt; at Wagram his Saxons broke, and an order of the day praising them brought his removal. In 1813 Bain says he spared his Swedes unduly, and Dunn-Pattison that he kept to the rear at Gross Beeren and Dennewitz and held back at Leipzig.",
     "legacy": "Struck from the list of marshals as a Frenchman who turned his sword on France, he reigned in Sweden and Norway for a quarter of a century, and Bain credits his reign with peace and the material development of Sweden and Norway. Dunn-Pattison judges him an opportunist who hoped to succeed Napoleon on the throne of France.",
-    "battleSlugs": ["ulm", "austerlitz", "jena-auerstedt", "wagram", "leipzig"],
+    "battleSlugs": [
+      "ulm",
+      "austerlitz",
+      "jena-auerstedt",
+      "wagram",
+      "gross-beeren",
+      "dennewitz",
+      "leipzig"
+    ],
     "source": {
       "title": "Charles XIV. (Robert Nisbet Bain, Encyclopædia Britannica, 11th edition, 1911)",
       "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_XIV.",
@@ -5339,7 +5348,7 @@
     "strength": "The crossing of the Waal on the ice in 1794–1795, the defeat of the Neapolitans outside Rome in 1798, the Splügen in winter, and at Wagram the column that broke the Austrian centre. Both sources credit him, after Leipzig, with helping save what was left of the army.",
     "limitation": "He lost the Trebbia in 1799, though Dunn-Pattison blames a subordinate division, and at the Katzbach in August 1813 Blücher routed his army in torrential rain; at Leipzig he crossed the Elster when many of his men could not.",
     "legacy": "At Fontainebleau he carried Napoleon's offer of abdication to the Tsar and, both sources say, stayed faithful when others left; Napoleon then released him to serve the new regime. He kept his oath to Louis XVIII in 1815, disbanded the imperial army after Waterloo and, by Dunn-Pattison's account, warned the men on the proscription list to escape. His Recollections were published in 1892.",
-    "battleSlugs": ["wagram", "lutzen-1813", "leipzig", "hanau"],
+    "battleSlugs": ["wagram", "lutzen-1813", "katzbach", "leipzig", "hanau"],
     "source": {
       "title": "Macdonald, Jacques Étienne Joseph Alexandre (Encyclopædia Britannica, 11th edition, 1911)",
       "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Macdonald,_Jacques_%C3%89tienne_Joseph_Alexandre",
@@ -5440,7 +5449,14 @@
     "strength": "The grenadier division he trained, at the Vienna bridges, Austerlitz, Ostrolenka and Friedland; his work as Masséna's chief of staff, which Masséna praised; tact in Neuchâtel in 1806, by Dunn-Pattison's account; and the attack that opened the way across the Berezina.",
     "limitation": "At Wagram he attacked without orders, and Napoleon, Dunn-Pattison says, told him he deserved to be shot. Given independent commands, at Polotsk in 1812 and against Berlin in 1813, he lost: Gouvion Saint-Cyr retrieved Polotsk after he was wounded, and after Gross Beeren Napoleon replaced him with Ney.",
     "legacy": "In 1815 his troops at Metz would not march against Napoleon, and when Napoleon summoned him he refused to break his oath to the king (Dunn-Pattison). Under the Restoration he commanded a corps in Spain in 1823; under Louis-Philippe he became grand chancellor of the Legion of Honour and governor of the Invalides, where he died.",
-    "battleSlugs": ["friedland", "eckmuhl", "wagram", "berezina"],
+    "battleSlugs": [
+      "friedland",
+      "eckmuhl",
+      "wagram",
+      "berezina",
+      "gross-beeren",
+      "dennewitz"
+    ],
     "source": {
       "title": "Oudinot, Charles Nicolas (Encyclopædia Britannica, 11th edition, 1911)",
       "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Oudinot,_Charles_Nicolas",
@@ -6344,6 +6360,7 @@
       "jena-auerstedt",
       "lutzen-1813",
       "bautzen",
+      "katzbach",
       "leipzig",
       "la-rothiere",
       "six-days-campaign",
@@ -6461,7 +6478,14 @@
     "strength": "After Ligny, acting for the injured Blücher, he chose Wavre to the north as the rallying point, which let the Prussian army reach Waterloo on the 18th; that evening he led the pursuit himself.",
     "limitation": "In 1815 he was given no command of his own, only his old post beside Blücher, and his reforming views made the king and the court distrust him; he resigned in 1816.",
     "legacy": "With Scharnhorst and Boyen he gave universal military service its moral justification; his friend Clausewitz made his principle of the decisive battle central to On War. Teske calls him the real conqueror of Napoleon.",
-    "battleSlugs": ["bautzen", "leipzig", "laon", "ligny", "waterloo"],
+    "battleSlugs": [
+      "bautzen",
+      "katzbach",
+      "leipzig",
+      "laon",
+      "ligny",
+      "waterloo"
+    ],
     "source": {
       "title": "Gneisenau, August Wilhelm Anton Graf Neidhardt von (Hermann Teske, Neue Deutsche Biographie 6, in German)",
       "url": "https://www.deutsche-biographie.de/sfz69918.html",

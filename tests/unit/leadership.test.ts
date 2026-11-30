@@ -109,10 +109,13 @@ describe("leadership volumes", () => {
       "ulysses-s-grant",
       "william-slim",
       "yi-sun-sin",
+      "napoleons-marshals",
     ]);
     for (const x of leadershipVolumes) {
       leadershipVolumeSchema.parse(x);
-      expect(commanderSlugs.has(x.commanderSlug), x.commanderSlug).toBe(true);
+      // A shared volume about a group is addressed by the group, not a profile.
+      if (x.commanderSlug !== "napoleons-marshals")
+        expect(commanderSlugs.has(x.commanderSlug), x.commanderSlug).toBe(true);
       for (const s of x.alsoCommanderSlugs ?? [])
         expect(commanderSlugs.has(s), s).toBe(true);
     }
@@ -142,7 +145,12 @@ describe("leadership volumes", () => {
 
   it("name as people only other profiled commanders", () => {
     for (const v of leadershipVolumes) {
-      const own = new Set([v.commanderSlug, ...(v.alsoCommanderSlugs ?? [])]);
+      // In a volume about a group, `people` names the members a lesson is
+      // about; elsewhere it names only commanders outside the volume.
+      const group = !commanderSlugs.has(v.commanderSlug);
+      const own = new Set(
+        group ? [] : [v.commanderSlug, ...(v.alsoCommanderSlugs ?? [])],
+      );
       for (const l of v.lessons) {
         const people = l.people ?? [];
         expect(new Set(people).size, l.slug).toBe(people.length);
@@ -343,13 +351,26 @@ describe("the Hannibal and Scipio volume", () => {
 });
 
 describe("the marshals volume", () => {
-  it("is scaffolded but not listed until its pilot", () => {
-    leadershipVolumeSchema.parse(marshalsVolume);
+  it("is listed under the group, and every marshal's profile leads to it", () => {
     expect(marshalsVolume.commanderSlug).toBe("napoleons-marshals");
-    expect(marshalsVolume.lessons).toEqual([]);
+    expect(leadershipVolumes).toContain(marshalsVolume);
+    for (const s of marshalsVolume.alsoCommanderSlugs ?? [])
+      expect(volumeForCommander(s), s).toBe(marshalsVolume);
+    expect(volumeForCommander("napoleon-bonaparte")?.commanderSlug).toBe(
+      "napoleon-bonaparte",
+    );
+  });
+  it("lists its pilot lessons in curriculum order", () => {
     expect(marshalsVolume.inProgress).toBeDefined();
-    expect(leadershipVolumes).not.toContain(marshalsVolume);
-    expect(volumeForCommander("michel-ney")).toBeUndefined();
+    expect(marshalsVolume.lessons.map((l) => l.slug)).toEqual([
+      "how-to-read-the-marshals",
+      "the-autumn-of-1813",
+      "the-hundred-days",
+    ]);
+    const parts = marshalsVolume.lessons.map((l) =>
+      marshalsVolume.parts.indexOf(l.part),
+    );
+    expect(parts).toEqual([...parts].sort((a, b) => a - b));
   });
   it("names all twenty-six marshals, each with a profile", () => {
     const profiles = new Set(commanders.map((c) => c.slug));

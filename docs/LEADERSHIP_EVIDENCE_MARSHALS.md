@@ -105,4 +105,4 @@ Grades: **strong** means the lesson's main claims and its counter-evidence are i
 3. Thirteen lessons, with corrections 1–2.
 4. The rejected sayings: the knapsack without Dunn-Pattison or "saying"; "civil distinction" and "one of fourteen" without Dunn-Pattison; "the spoilt child of victory" as a St Helena verdict; "the bravest of the brave" without Dunn-Pattison; "aim at my heart"; "raguser"; "the Iron Marshal"; "the greatest marshal" without the Britannica.
 5. The counter-cases in correction 7.
-6. Pilot: lessons 0, 7 and 10, the record, the autumn of 1813 and the Hundred Days, which carry the volume's question and its second thread; the Hundred Days alone can name every marshal still alive in 1815.
+6. Pilot (written as batch M1): lessons 0, 7 and 10, the record, the autumn of 1813 and the Hundred Days, which carry the volume's question and its second thread; the Hundred Days alone can name every marshal still alive in 1815.

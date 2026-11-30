@@ -1060,6 +1060,10 @@ export const warDetails: Record<string, WarDetails> = {
       ["October 1795", "Royalist rising in Paris crushed (13 Vendémiaire)"],
       ["1796–1797", "Bonaparte's Italian campaign; Mantua surrenders"],
       ["1798–1799", "Expedition to Egypt and Syria"],
+      [
+        "September 1799",
+        "Masséna defeats Korsakov at Zurich; Suvorov retreats over the Alps",
+      ],
       ["November 1799", "Bonaparte seizes power in the coup of 18 Brumaire"],
       ["June 1800", "Battle of Marengo"],
       ["March 1802", "Peace of Amiens"],

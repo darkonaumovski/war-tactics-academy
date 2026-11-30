@@ -1766,6 +1766,79 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
   },
+  "swiss-campaign-of-1799": {
+    summary:
+      "Masséna’s defence of Switzerland against the Second Coalition in 1799: driven back from Zurich in June, he struck Korsakov and Hotze in September before Suvorov could join them, and Suvorov had to retreat over the Alps.",
+    sources: [
+      {
+        title:
+          "Mémoires de Masséna, by General J.-B. Koch, tome III (Paris, 1848), in French",
+        url: "https://archive.org/details/mmoiresdemassen04massgoog",
+        publisher: "Internet Archive",
+      },
+      {
+        title:
+          "Die Feldzüge von 1799 in Italien und der Schweiz, zweiter Theil (Carl von Clausewitz, 1834), in German",
+        url: "https://archive.org/details/11282084bsb",
+        publisher: "Internet Archive (Bayerische Staatsbibliothek copy)",
+      },
+      {
+        title:
+          "French Revolutionary Wars (Encyclopædia Britannica, 11th edition, 1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars",
+        publisher: "Wikisource",
+      },
+      {
+        title: "Napoleon’s Marshals (R. P. Dunn-Pattison, 1909)",
+        url: "https://archive.org/details/napoleonsmarshal34400gut",
+        publisher: "Internet Archive (Project Gutenberg text)",
+      },
+    ],
+    narrative: [
+      {
+        title: "Switzerland in the Second Coalition",
+        text: "In 1799 the Second Coalition attacked France on every front. Masséna commanded the Army of Helvetia in occupied Switzerland, and after Jourdan’s defeat at Stockach the Army of the Danube as well. As the Archduke Charles advanced and the Swiss peasants rose, he drew his scattered columns in on Zurich, and after the archduke’s attack in early June he gave up the city for the ridge of the Albis.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "ch. II–V" },
+          { source: 3, locator: "ch. III" },
+        ],
+      },
+      {
+        title: "A new allied plan",
+        text: "In late summer the allies changed their plan: the archduke went to the Rhine, leaving Korsakov’s Russians at Zurich and Hotze’s Austrians on the Linth, while Suvorov brought the Russian army from Italy over the St Gotthard. The 1911 Britannica calls the plan destitute of every merit but simplicity; Koch stresses the bad blood between Russian and Austrian officers.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "1799" },
+          { source: 0, locator: "ch. VII" },
+        ],
+      },
+      {
+        title: "Zurich and the Linth",
+        text: "Masséna struck while the gap lasted. At dawn on 25 September his troops crossed the Limmat at Dietikon behind a feint downstream; Korsakov mistook the crossing for a demonstration and by evening was shut in Zurich. The same morning Soult crossed the Linth and Hotze was killed. On the 26th Korsakov broke out toward Eglisau with heavy losses.",
+        evidence: "fact",
+        studies: ["zurich-1799"],
+        refs: [
+          { source: 0, locator: "ch. VII" },
+          { source: 1, locator: "§§ 72–73" },
+          { source: 2, locator: "1799" },
+        ],
+      },
+      {
+        title: "Suvorov in the Alps",
+        text: "Suvorov took the St Gotthard and the Devil’s Bridge only to find Korsakov gone, and retreated over the high passes to the Vorderrhein by 8 October. Clausewitz faults Masséna for letting him escape, finding no clear plan in the pursuit; Dunn-Pattison calls the campaign a masterpiece of defensive war. The archduke and Suvorov could not agree on another plan, and the campaign in Switzerland ended.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 2, locator: "1799" },
+          { source: 1, locator: "§ 84" },
+          { source: 3, locator: "ch. III" },
+        ],
+      },
+    ],
+  },
   "marengo-campaign": {
     summary:
       "The First Consul’s campaign of 1800: the Army of Reserve crossed the Great St Bernard into the Austrian rear in Italy, and Marengo, with Moreau’s victory at Hohenlinden, ended the War of the Second Coalition.",

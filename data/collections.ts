@@ -116,8 +116,8 @@ export const collections: Collection[] = [
         ],
       },
       {
-        text: "In Egypt the Battle of the Pyramids opened the road to Cairo, but Nelson destroyed the French fleet in Aboukir Bay and left the army cut off. The Syrian venture ended at Acre, with plague in the army. After defeating an Ottoman landing at Aboukir, Bonaparte left Egypt secretly and seized power in Paris; as First Consul he won at Marengo, which began the end of the Second Coalition.",
-        studies: ["pyramids", "acre", "aboukir-1799", "marengo"],
+        text: "In Egypt the Battle of the Pyramids opened the road to Cairo, but Nelson destroyed the French fleet in Aboukir Bay and left the army cut off. The Syrian venture ended at Acre, with plague in the army. After defeating an Ottoman landing at Aboukir, Bonaparte left Egypt secretly; meanwhile in Switzerland Masséna routed Korsakov’s Russians at Zurich before Suvorov could join them. Bonaparte seized power in Paris, and as First Consul he won at Marengo, which began the end of the Second Coalition.",
+        studies: ["pyramids", "acre", "aboukir-1799", "zurich-1799", "marengo"],
       },
       {
         text: "From 1805 to 1809 Napoleon defeated Austria, Prussia and Russia in turn. Mack’s army capitulated at Ulm and the allies were beaten at Austerlitz; Jena–Auerstedt began the conquest of Prussia, and after the butchery of Eylau, Friedland led to the Treaties of Tilsit. In 1809 Austria fought again: Napoleon recovered a dispersed position around Eckmühl and took Vienna, suffered a reverse at Aspern-Essling, and won at Wagram.",

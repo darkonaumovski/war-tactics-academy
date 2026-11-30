@@ -9,12 +9,12 @@ import {
 import { battles, wars, campaigns, eras } from "../../data/catalog";
 import { courses } from "../../data/learning";
 it("validates source-backed analyses and the commander corpus", () => {
-  expect(researchSchema.parse(research)).toHaveLength(188);
+  expect(researchSchema.parse(research)).toHaveLength(189);
   expect(commanderSchema.parse(commanders)).toHaveLength(156);
 });
-it("provides 188 unique engagement slugs and a connected hierarchy", () => {
-  expect(battles).toHaveLength(188);
-  expect(new Set(battles.map((b) => b.slug)).size).toBe(188);
+it("provides 189 unique engagement slugs and a connected hierarchy", () => {
+  expect(battles).toHaveLength(189);
+  expect(new Set(battles.map((b) => b.slug)).size).toBe(189);
   for (const b of battles) {
     expect(wars.some((w) => w.slug === b.warId)).toBe(true);
     expect(

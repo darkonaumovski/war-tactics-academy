@@ -133,6 +133,7 @@ describe("campaign narratives", () => {
       "south-pacific-operations-of-1942",
       "soviet-summer-offensive-of-1944",
       "swedish-intervention-in-germany",
+      "swiss-campaign-of-1799",
       "third-crusade",
       "third-macedonian-war",
       "varus-s-campaign-in-germania",

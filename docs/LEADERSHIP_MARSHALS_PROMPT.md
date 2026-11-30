@@ -1,6 +1,6 @@
 # Leadership Lessons, Volume 11: Napoleon's Marshals
 
-**Status (30 November 2026):** chosen by the user as Volume 11, with the instruction to cover all twenty-six marshals. The plan below (readiness, the sources found, how "all of them" is covered, the phases, the question and a draft curriculum) was approved the same day. Phase P has begun: batch P1 adds profiles of Moncey, Jourdan, Augereau, Bernadotte, Brune, Mortier and Bessières, the rest of the 1804 active list (139 → 146), each from Dunn-Pattison and the 1911 _Britannica_, with their disagreements kept (`1a513d1`). Batch P2 adds the four honorary marshals, Kellermann, Lefebvre, Pérignon and Sérurier (146 → 150); the 1911 _Britannica_ has no entry for Pérignon, whose second source is Robert and Cougny's _Dictionnaire des parlementaires français_. Next: batch P3, the six later creations.
+**Status (30 November 2026):** chosen by the user as Volume 11, with the instruction to cover all twenty-six marshals. The plan below (readiness, the sources found, how "all of them" is covered, the phases, the question and a draft curriculum) was approved the same day. Phase P has begun: batch P1 adds profiles of Moncey, Jourdan, Augereau, Bernadotte, Brune, Mortier and Bessières, the rest of the 1804 active list (139 → 146), each from Dunn-Pattison and the 1911 _Britannica_, with their disagreements kept (`1a513d1`). Batch P2 adds the four honorary marshals, Kellermann, Lefebvre, Pérignon and Sérurier (146 → 150); the 1911 _Britannica_ has no entry for Pérignon, whose second source is Robert and Cougny's _Dictionnaire des parlementaires français_. That batch is `7ca9339`. Batch P3 adds the six later creations, Victor, Macdonald, Oudinot, Suchet, Gouvion Saint-Cyr and Poniatowski (150 → 156), which completes Phase P: every one of the twenty-six marshals has a profile. Next: Phase S, the studies (Gross Beeren, the Katzbach, Dennewitz and Zurich recommended).
 
 ## Why this volume
 
@@ -45,13 +45,13 @@ The marshals in the order of their creation (1804 active list, 1804 honorary lis
 | Lefebvre          | 1804, honorary | `francois-joseph-lefebvre` (P2)         | eckmuhl (the Lefebvre at Acre is to check)                                                      |
 | Pérignon          | 1804, honorary | `dominique-catherine-de-perignon` (P2)  | none                                                                                            |
 | Sérurier          | 1804, honorary | `jean-mathieu-philibert-serurier` (P2)  | montenotte, lodi, castiglione                                                                   |
-| Victor            | 1808           | none                                    | marengo, friedland, talavera-1809, berezina, dresden, la-rothiere                               |
-| Macdonald         | 1809           | none                                    | wagram, lutzen-1813, dresden, leipzig, hanau, laon, arcis-sur-aube                              |
-| Oudinot           | 1809           | none                                    | friedland, eckmuhl, wagram, berezina, dresden, laon, arcis-sur-aube                             |
+| Victor            | 1808           | `claude-victor-perrin` (P3)             | marengo, friedland, talavera-1809, berezina, dresden, la-rothiere                               |
+| Macdonald         | 1809           | `jacques-etienne-macdonald` (P3)        | wagram, lutzen-1813, dresden, leipzig, hanau, laon, arcis-sur-aube                              |
+| Oudinot           | 1809           | `nicolas-charles-oudinot` (P3)          | friedland, eckmuhl, wagram, berezina, dresden, laon, arcis-sur-aube                             |
 | Marmont           | 1809           | `auguste-de-marmont`                    | 10 linked; 11 name him                                                                          |
-| Suchet            | 1811           | none                                    | vitoria-1813 (in passing)                                                                       |
-| Gouvion Saint-Cyr | 1812           | none                                    | castiglione, dresden, leipzig                                                                   |
-| Poniatowski       | 1813           | none                                    | borodino, leipzig                                                                               |
+| Suchet            | 1811           | `louis-gabriel-suchet` (P3)             | vitoria-1813 (in passing)                                                                       |
+| Gouvion Saint-Cyr | 1812           | `laurent-de-gouvion-saint-cyr` (P3)     | castiglione, dresden, leipzig                                                                   |
+| Poniatowski       | 1813           | `jozef-poniatowski` (P3)                | borodino, leipzig                                                                               |
 | Grouchy           | 1815           | `emmanuel-de-grouchy`                   | eylau, friedland, ligny (Waterloo names him)                                                    |
 
 Batons are dated from Dunn-Pattison's introduction (Victor "in 1808"; Macdonald, Oudinot and Marmont "after Wagram"); each profile checks its date against a second source.

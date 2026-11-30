@@ -2453,3 +2453,13 @@ Phase P, batch P2, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Four new profiles (1
 - **The catalog's own studies**, for engagement links only.
 
 Disagreements between the sources are given in the profiles and listed in `docs/COMMANDER_SOURCES.md`. No figures are used: Dunn-Pattison's troop and loss figures for Valmy, the dictionary's vote counts and the differing counts of flags burned at the Invalides in 1814 are left out.
+
+## Commander profiles for the marshals volume, batch P3 (30 November 2026)
+
+Phase P, batch P3, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Six new profiles (150 → 156): Victor, Macdonald, Oudinot, Suchet, Gouvion Saint-Cyr and Poniatowski, the marshals created after 1804. Every one of the twenty-six marshals now has a profile. Sources, all read in this session:
+
+- **Dunn-Pattison, _Napoleon's Marshals_ (1909)**, chapters IX (Macdonald), XI (Suchet), XII (Gouvion Saint-Cyr), XIX (Victor), XXIII (Oudinot) and XXVI (Poniatowski), in English, from the Project Gutenberg text in the Internet Archive item `napoleonsmarshal34400gut`.
+- **The 1911 _Encyclopædia Britannica_ on Wikisource**, read in the browser: “Victor-Perrin, Claude” (vol. 28), “Macdonald, Jacques Étienne Joseph Alexandre” (vol. 17), “Oudinot, Charles Nicolas” (vol. 20), “Suchet, Louis Gabriel” (vol. 26), “Gouvion Saint-Cyr, Laurent, Marquis de” (vol. 12) and “Poniatowski, Joseph Anthony” by Robert Nisbet Bain (vol. 22). Page titles were found with Wikisource's search.
+- **The catalog's own studies**, for engagement links only.
+
+Not yet read: the memoirs of Macdonald, Oudinot (by his widow), Suchet and Gouvion Saint-Cyr, which the volume's later phases will need. Disagreements between the sources are given in the profiles and listed in `docs/COMMANDER_SOURCES.md`. No figures are used.

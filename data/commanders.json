@@ -5220,6 +5220,580 @@
     }
   },
   {
+    "slug": "claude-victor-perrin",
+    "name": "Claude Victor-Perrin",
+    "years": "1764–1841",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Corps commander 1807–1814 (Friedland, Spain, the Berezina); marshal of the Empire from 1807; minister of war 1821–1823",
+    "summary": "A former artillery sergeant who rose with the volunteers, won his first promotion at Toulon, fought through Italy in 1796–1800, earned his baton commanding a corps at Friedland, served in Spain from Espinosa to Talavera and Barrosa, covered the crossing of the Berezina, and after Montereau in 1814 turned to the Bourbons.",
+    "approach": "Dunn-Pattison credits him with character more than talent: a disciplinarian trained in the old artillery, brave and resolute, but jealous of colleagues and anxious to act on his own. Napoleon, on his account, kept the former republican busy and, for some years, out of France.",
+    "strength": "Toulon, where he was wounded leading a column; the surrender of Provera's division outside Mantua in January 1797 (Dunn-Pattison); the stand with Lannes at Marengo; his corps at Friedland; and the rearguard on the east bank of the Berezina that both sources and the study credit with covering the crossing.",
+    "limitation": "At the Trebbia in 1799 Dunn-Pattison says he ignored Macdonald's orders in the retreat and abandoned his guns; at Talavera, by his and the study's account, he insisted on attacking against Jourdan's advice; at Barrosa he was beaten; and at Montereau in 1814 he failed to secure the bridge, or by the 1911 Britannica arrived too late.",
+    "legacy": "Removed from his corps after Montereau, he went with Louis XVIII to Ghent in 1815 and became a royalist. He presided over the commission that examined officers' conduct in the Hundred Days and dismissed Napoleon's supporters, which both sources record and Dunn-Pattison says earned him his old comrades' lasting hatred; he was minister of war during the French intervention in Spain in 1823.",
+    "battleSlugs": [
+      "marengo",
+      "friedland",
+      "talavera-1809",
+      "berezina",
+      "dresden",
+      "la-rothiere"
+    ],
+    "source": {
+      "title": "Victor-Perrin, Claude (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Victor-Perrin,_Claude",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Belluno (1808); marshal of the Empire (after Friedland, 1807; Dunn-Pattison's introduction says 1808); peer of France; minister of war (1821–1823)",
+      "principalCommands": [
+        "A battalion of the volunteers of the Drôme, 1792–1793",
+        "A brigade and then a division in Italy, 1796–1800",
+        "The army in Holland (the Batavian army), 1800–1804",
+        "Chief of staff of Lannes's corps, 1806",
+        "The First Corps at Friedland, 1807, and in Spain, 1808–1811",
+        "A corps on the lines of communication in Russia, 1812",
+        "A corps in Germany and France, 1813–1814"
+      ],
+      "timeline": [
+        {
+          "date": "1764",
+          "event": "Born at La Marche in the Vosges"
+        },
+        {
+          "date": "1781",
+          "event": "Enlists in the artillery as a private"
+        },
+        {
+          "date": "1791–1792",
+          "event": "Leaves as a sergeant, then commands a volunteer battalion"
+        },
+        {
+          "date": "1793",
+          "event": "Wounded at Toulon; general of brigade"
+        },
+        {
+          "date": "January 1797",
+          "event": "Takes the surrender of Provera's division outside Mantua"
+        },
+        {
+          "date": "June 1800",
+          "event": "Holds the front with Lannes at Marengo"
+        },
+        {
+          "date": "1802",
+          "event": "Named captain-general of Louisiana; the expedition never sails"
+        },
+        {
+          "date": "June 1807",
+          "event": "Commands the First Corps at Friedland; made marshal"
+        },
+        {
+          "date": "1808",
+          "event": "Duke of Belluno; wins at Espinosa"
+        },
+        {
+          "date": "July 1809",
+          "event": "Attacks at Talavera against Jourdan's advice"
+        },
+        {
+          "date": "1810–1812",
+          "event": "Besieges Cadiz under Soult; beaten at Barrosa"
+        },
+        {
+          "date": "November 1812",
+          "event": "Covers the crossing of the Berezina"
+        },
+        {
+          "date": "February 1814",
+          "event": "Removed from his corps after Montereau; given two divisions of the Guard"
+        },
+        {
+          "date": "1815",
+          "event": "Follows Louis XVIII to Ghent"
+        },
+        {
+          "date": "1821–1823",
+          "event": "Minister of war"
+        },
+        {
+          "date": "1 March 1841",
+          "event": "Dies in Paris"
+        }
+      ],
+      "notableDecision": "On 28 November 1812 his corps held off Wittgenstein on the east bank of the Berezina while the rest of the army crossed, as the study records; Dunn-Pattison says it cost him more than half his corps.",
+      "setback": "At Montereau in February 1814 he failed to hold the bridge over the Seine, or arrived too late, and Napoleon took away his corps. Dunn-Pattison has him refuse to leave the army and offer to serve with a musket in the Guard, and Napoleon relent with two divisions of the Guard."
+    }
+  },
+  {
+    "slug": "jacques-etienne-macdonald",
+    "name": "Jacques-Étienne Macdonald",
+    "years": "1765–1840",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of the Army of Naples in 1799 and the Army of the Grisons 1800–1801; corps commander and marshal of the Empire from 1809; beaten at the Katzbach in 1813",
+    "summary": "The son of a Jacobite exile, he rose in the wars of the Revolution, fought the Trebbia in 1799 and crossed the Splügen in winter in 1800, fell out of favour with Bonaparte for years, and was made marshal on the field of Wagram; beaten by Blücher at the Katzbach in 1813, he stayed loyal to Napoleon at the abdication and then to the king.",
+    "approach": "Dunn-Pattison sees a cautious reasoner who weighed both sides and spoke the truth to Napoleon and to Louis XVIII alike. The 1911 Britannica denies him the genius of Davout or Masséna, but ranks his capacity for independent command above that of a mere general of division and finds no stain of cruelty or faithlessness on him.",
+    "strength": "The crossing of the Waal on the ice in 1794–1795, the defeat of the Neapolitans outside Rome in 1798, the Splügen in winter, and at Wagram the column that broke the Austrian centre. Both sources credit him, after Leipzig, with helping save what was left of the army.",
+    "limitation": "He lost the Trebbia in 1799, though Dunn-Pattison blames a subordinate division, and at the Katzbach in August 1813 Blücher routed his army in torrential rain; at Leipzig he crossed the Elster when many of his men could not.",
+    "legacy": "At Fontainebleau he carried Napoleon's offer of abdication to the Tsar and, both sources say, stayed faithful when others left; Napoleon then released him to serve the new regime. He kept his oath to Louis XVIII in 1815, disbanded the imperial army after Waterloo and, by Dunn-Pattison's account, warned the men on the proscription list to escape. His Recollections were published in 1892.",
+    "battleSlugs": ["wagram", "lutzen-1813", "leipzig", "hanau"],
+    "source": {
+      "title": "Macdonald, Jacques Étienne Joseph Alexandre (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Macdonald,_Jacques_%C3%89tienne_Joseph_Alexandre",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Taranto (1809); marshal of the Empire (July 1809, on the field of Wagram); peer of France (1814); chancellor of the Legion of Honour (1815–1830/31)",
+      "principalCommands": [
+        "A brigade, then a division, in Pichegru's invasion of Holland, 1794–1795",
+        "Governor of Rome, then the Army of Naples, 1798–1799",
+        "The Army of the Grisons, 1800–1801",
+        "Adviser to Eugène and a corps of the Army of Italy, 1809",
+        "Catalonia, 1810–1811",
+        "The left wing of the Grande Armée in Russia, 1812",
+        "The army facing Blücher in Silesia, 1813"
+      ],
+      "timeline": [
+        {
+          "date": "1765",
+          "event": "Born at Sedan"
+        },
+        {
+          "date": "1784–1785",
+          "event": "Commissioned in a legion raised in Holland, then in Dillon's Irish regiment"
+        },
+        {
+          "date": "1792",
+          "event": "At Jemappes on Dumouriez's staff"
+        },
+        {
+          "date": "1793",
+          "event": "Refuses to follow Dumouriez over to the Austrians; general of brigade"
+        },
+        {
+          "date": "1794–1795",
+          "event": "Crosses the Waal on the ice in the invasion of Holland"
+        },
+        {
+          "date": "1798",
+          "event": "Defeats the Neapolitan army and retakes Rome"
+        },
+        {
+          "date": "June 1799",
+          "event": "Three days' battle on the Trebbia; retreats to Genoa"
+        },
+        {
+          "date": "1800–1801",
+          "event": "Leads the Army of the Grisons over the Splügen in winter"
+        },
+        {
+          "date": "1801–1809",
+          "event": "Out of favour: minister in Denmark, then without employment"
+        },
+        {
+          "date": "6 July 1809",
+          "event": "His column breaks the Austrian centre at Wagram; made marshal"
+        },
+        {
+          "date": "1812",
+          "event": "Commands the left wing in Russia; his Prussian corps goes over to the Russians"
+        },
+        {
+          "date": "26 August 1813",
+          "event": "Routed by Blücher at the Katzbach"
+        },
+        {
+          "date": "October 1813",
+          "event": "Swims the Elster after Leipzig; at Hanau in the retreat"
+        },
+        {
+          "date": "April 1814",
+          "event": "Carries the abdication offer to the Tsar; stays with Napoleon to the end"
+        },
+        {
+          "date": "1815",
+          "event": "Keeps faith with Louis XVIII; disbands the imperial army"
+        },
+        {
+          "date": "September 1840",
+          "event": "Dies at Courcelles-le-Roi (the 7th by the 1911 Britannica, the 25th by Dunn-Pattison)"
+        }
+      ],
+      "notableDecision": "At Fontainebleau in April 1814, when Marmont's corps had gone over and Talleyrand told him he was free of his obligations, he refused to leave Napoleon until the treaty was ratified (Dunn-Pattison); the 1911 Britannica records that Napoleon then directed him to adhere to the new regime.",
+      "setback": "On 26 August 1813, left to hold Blücher in Silesia, he tried to dislodge the Prussians from the heights in heavy rain; Dunn-Pattison says muskets would not fire and guns stuck in the mud, and only a hurried retreat saved the army."
+    }
+  },
+  {
+    "slug": "nicolas-charles-oudinot",
+    "name": "Nicolas-Charles Oudinot",
+    "years": "1767–1847",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of the grenadier division 1805–1807 and of the Second Corps 1809–1813; marshal of the Empire from 1809; beaten at Gross Beeren in 1813",
+    "summary": "A brewer's son from Bar-le-Duc who led a volunteer battalion in 1792, served as Masséna's chief of staff in 1799–1800, commanded the picked grenadier division from Austerlitz to Friedland and the Second Corps from Wagram to Russia, and lost the first march on Berlin at Gross Beeren in 1813; he kept his oath to the king in 1815.",
+    "approach": "Both sources describe an impetuous, very brave infantry leader, wounded many times, who was good at detail and could do staff work. Dunn-Pattison says that alone he was lost; the 1911 Britannica that he made no pretence of being a great commander but was a great general of division.",
+    "strength": "The grenadier division he trained, at the Vienna bridges, Austerlitz, Ostrolenka and Friedland; his work as Masséna's chief of staff, which Masséna praised; tact in Neuchâtel in 1806, by Dunn-Pattison's account; and the attack that opened the way across the Berezina.",
+    "limitation": "At Wagram he attacked without orders, and Napoleon, Dunn-Pattison says, told him he deserved to be shot. Given independent commands, at Polotsk in 1812 and against Berlin in 1813, he lost: Gouvion Saint-Cyr retrieved Polotsk after he was wounded, and after Gross Beeren Napoleon replaced him with Ney.",
+    "legacy": "In 1815 his troops at Metz would not march against Napoleon, and when Napoleon summoned him he refused to break his oath to the king (Dunn-Pattison). Under the Restoration he commanded a corps in Spain in 1823; under Louis-Philippe he became grand chancellor of the Legion of Honour and governor of the Invalides, where he died.",
+    "battleSlugs": ["friedland", "eckmuhl", "wagram", "berezina"],
+    "source": {
+      "title": "Oudinot, Charles Nicolas (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Oudinot,_Charles_Nicolas",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Reggio (1809 by Dunn-Pattison; the 1911 Britannica records it with a grant of April 1810); marshal of the Empire (1809); count of the Empire (1808); peer of France; grand chancellor of the Legion of Honour (1839); governor of the Invalides (1842)",
+      "principalCommands": [
+        "The 3rd battalion of the volunteers of the Meuse, 1792",
+        "Chief of staff to Masséna, 1799–1800",
+        "The grenadier division, 1805–1807",
+        "The Second Corps, 1809 and 1812",
+        "Governor of Holland, 1810–1812 (1911 Britannica)",
+        "The army sent against Berlin, 1813",
+        "A corps in Spain, 1823"
+      ],
+      "timeline": [
+        {
+          "date": "1767",
+          "event": "Born at Bar-le-Duc (23 April by Dunn-Pattison, 25 April by the 1911 Britannica)"
+        },
+        {
+          "date": "1784–1787",
+          "event": "Serves in the ranks of the Médoc regiment"
+        },
+        {
+          "date": "1792",
+          "event": "Lieutenant-colonel of a volunteer battalion; holds Bitche"
+        },
+        {
+          "date": "June 1794",
+          "event": "General of brigade"
+        },
+        {
+          "date": "1799",
+          "event": "General of division and Masséna's chief of staff; Zurich"
+        },
+        {
+          "date": "1800",
+          "event": "At the siege of Genoa; sword of honour for Monzambano"
+        },
+        {
+          "date": "December 1805",
+          "event": "His grenadiers fight at Austerlitz (under Duroc by Dunn-Pattison's account, Oudinot being wounded)"
+        },
+        {
+          "date": "June 1807",
+          "event": "Holds the Russians at Friedland with Lannes"
+        },
+        {
+          "date": "July 1809",
+          "event": "Commands the Second Corps at Wagram; made marshal"
+        },
+        {
+          "date": "1812",
+          "event": "Wounded at Polotsk; attacks to open the Berezina crossing and is wounded again"
+        },
+        {
+          "date": "23 August 1813",
+          "event": "Beaten at Gross Beeren; replaced by Ney"
+        },
+        {
+          "date": "1815",
+          "event": "Refuses to serve Napoleon in the Hundred Days"
+        },
+        {
+          "date": "1823",
+          "event": "Commands a corps in Spain"
+        },
+        {
+          "date": "13 September 1847",
+          "event": "Dies as governor of the Invalides"
+        }
+      ],
+      "notableDecision": "At Wagram, watching Davout turn the Austrian left, he sent his corps against the centre without waiting for orders. Dunn-Pattison has Napoleon reproach him the next day, and then give him his baton a week later.",
+      "setback": "In August 1813, given an independent army to take Berlin, he was beaten at Gross Beeren by the Army of the North; both sources record that Napoleon replaced him with Ney, under whom he served."
+    }
+  },
+  {
+    "slug": "louis-gabriel-suchet",
+    "name": "Louis-Gabriel Suchet",
+    "years": "1770–1826",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Chief of staff to Brune, Joubert and Masséna 1798–1800; commander of the Army of Aragon 1809–1814; marshal of the Empire from 1811",
+    "summary": "A Lyon silk manufacturer's son who held the Var against the Austrians in 1800, led a division from Austerlitz to Pultusk, and from 1809 commanded the Army of Aragon, which under him pacified Aragon and took the fortresses of Catalonia and Valencia; he won his baton in Spain.",
+    "approach": "Dunn-Pattison's Suchet is a born staff officer who became an independent commander: patient, self-controlled, attentive to detail, careful in choosing subordinates. He governed Aragon through its own notables, and both sources stress an administration that was, unlike most French generals' in Spain, disinterested and just.",
+    "strength": "Restoring a beaten army after Alcañiz in 1809 and beating Blake at María and Belchite; a methodical campaign of sieges, Lérida, Tortosa, Tarragona and Valencia among them, each made a base for the next; supplying his army from the province without the guerrilla war paralysing him; and, Dunn-Pattison says, punishing his own troops' outrages severely.",
+    "limitation": "His sphere was secondary and his army small, as Dunn-Pattison concedes; after Vitoria in 1813 he could only give up Valencia and Aragon step by step. His campaign of 1815 on the Alpine frontier ended with the news of Waterloo.",
+    "legacy": "Dunn-Pattison reports Napoleon at St Helena, as told to O'Meara, preferring him to all his generals and saying two marshals like him would have kept Spain; he cautions that Suchet alone had relieved the gloom of that war. He was remembered in Aragon as a just man. Having commanded for Napoleon in 1815, he lost his peerage, and he died near Marseille.",
+    "battleSlugs": [],
+    "source": {
+      "title": "Suchet, Louis Gabriel (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Suchet,_Louis_Gabriel",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Albufera (1812); marshal of the Empire (8 July 1811); count of the Empire (1808); peer of France (1814, removed 1815)",
+      "principalCommands": [
+        "Chief of staff to Brune in Switzerland and Italy, 1798",
+        "Chief of staff to Joubert, 1799",
+        "The left wing of the Army of Italy on the Var, 1800",
+        "A division of Lannes's corps, 1805–1807",
+        "The Army of Aragon (the Third Corps) and the government of Aragon, 1809–1814",
+        "The army of the Alps, 1815"
+      ],
+      "timeline": [
+        {
+          "date": "1770",
+          "event": "Born at Lyon"
+        },
+        {
+          "date": "1792",
+          "event": "Volunteer in the cavalry of the National Guard of Lyon"
+        },
+        {
+          "date": "1793",
+          "event": "Takes General O'Hara prisoner at Toulon"
+        },
+        {
+          "date": "1796",
+          "event": "Wounded in Bonaparte's Italian campaign"
+        },
+        {
+          "date": "1797–1798",
+          "event": "General of brigade; chief of staff to Brune"
+        },
+        {
+          "date": "1799",
+          "event": "General of division and chief of staff to Joubert, then Masséna"
+        },
+        {
+          "date": "1800",
+          "event": "Holds the Var while Masséna is shut in Genoa"
+        },
+        {
+          "date": "December 1805",
+          "event": "Commands a division at Austerlitz"
+        },
+        {
+          "date": "1809",
+          "event": "Given the Army of Aragon; beaten at Alcañiz, then wins at María and Belchite"
+        },
+        {
+          "date": "1810 onward",
+          "event": "Takes Lérida, Mequinenza, Tortosa and Tarragona in turn"
+        },
+        {
+          "date": "July 1811",
+          "event": "Marshal of the Empire"
+        },
+        {
+          "date": "1811–1812",
+          "event": "Takes Valencia (1811 by Dunn-Pattison, 1812 by the 1911 Britannica); Duke of Albufera"
+        },
+        {
+          "date": "1813–1814",
+          "event": "Evacuates Valencia and Aragon and falls back into France"
+        },
+        {
+          "date": "1815",
+          "event": "Commands on the Alpine frontier for Napoleon"
+        },
+        {
+          "date": "3 January 1826",
+          "event": "Dies near Marseille"
+        }
+      ],
+      "notableDecision": "In 1809, after his first attack on Blake at Alcañiz failed and a regiment fled from an imagined cavalry charge, he fell back to Saragossa and spent the following weeks drilling and reorganising instead of retreating further; when Blake advanced again, he beat him at María (Dunn-Pattison).",
+      "setback": "At Alcañiz in 1809, his first battle in independent command, Blake beat off his attack and his army's morale gave way, by Dunn-Pattison's account."
+    }
+  },
+  {
+    "slug": "laurent-de-gouvion-saint-cyr",
+    "name": "Laurent de Gouvion Saint-Cyr",
+    "years": "1764–1830",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Division and wing commander on the Rhine 1794–1800; commander in Catalonia 1808–1809; corps commander in 1812–1813 and marshal from 1812; minister of war 1815 and 1817–1819",
+    "summary": "A painter turned soldier who rose on the Rhine to general of division in 1794, won at Biberach in 1796 and 1800, commanded in Naples and in Catalonia, was kept out of the first creation of marshals, won his baton at Polotsk in 1812, held Dresden in 1813, and as minister of war after 1815 rebuilt the army and its general staff.",
+    "approach": "Both sources describe a cool, studious master of manoeuvre and mountain warfare. Dunn-Pattison adds that he left administration to others, would not cooperate with colleagues, and earned the name of a bad bedfellow; the 1911 Britannica doubts that his energy matched his skill.",
+    "strength": "Tactical skill that, Dunn-Pattison says, never lost him a battle: Biberach, a victory before Genoa in 1799, the relief of Barcelona in 1808, Polotsk after Oudinot was wounded, and the defence of Dresden in August 1813, where the study says his troops gave ground slowly until Napoleon arrived.",
+    "limitation": "At Gerona in 1809, quarrelling with Verdier, he let the siege drift into a blockade and left his command before Augereau arrived; Napoleon put him under arrest. In 1812, Dunn-Pattison says, his neglect of supply let his corps waste away, and he would not advise Oudinot.",
+    "legacy": "His memoirs, which both sources value highly, judge Napoleon and his methods sharply. Excluded from the marshals of 1804, by the 1911 Britannica's account because he would not sway his troops for the Empire, he was twice minister of war under the Restoration, organised the general staff and worked to make the army national rather than dynastic.",
+    "battleSlugs": ["dresden"],
+    "source": {
+      "title": "Gouvion Saint-Cyr, Laurent, Marquis de (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gouvion_Saint-Cyr,_Laurent,_Marquis_de",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Marquis (1817); count of the Empire (1808); marshal of the Empire (1812); colonel-general of the cuirassiers; peer of France; minister of war (1815, 1817–1819)",
+      "principalCommands": [
+        "A division of the Army of the Rhine, 1794–1797",
+        "The army in Rome, 1798",
+        "A wing of the Army of the Rhine under Moreau, 1800",
+        "The army of occupation in Naples, 1803–1806",
+        "The army in Catalonia, 1808–1809",
+        "The Sixth Corps in Russia, 1812",
+        "The passes before Dresden, then its garrison, 1813"
+      ],
+      "timeline": [
+        {
+          "date": "1764",
+          "event": "Born at Toul"
+        },
+        {
+          "date": "1782–1784",
+          "event": "Studies painting in Rome"
+        },
+        {
+          "date": "1792",
+          "event": "Captain of volunteers; topographical staff of the Army of the Rhine"
+        },
+        {
+          "date": "June 1794",
+          "event": "General of brigade, then of division"
+        },
+        {
+          "date": "1796",
+          "event": "Wins at Biberach and aids Moreau's retreat to the Rhine"
+        },
+        {
+          "date": "1798",
+          "event": "Commands in Rome; quells a mutiny of officers against Masséna"
+        },
+        {
+          "date": "1799",
+          "event": "Fights at Novi and holds the Apennines and Genoa"
+        },
+        {
+          "date": "May 1800",
+          "event": "Wins at Biberach again under Moreau"
+        },
+        {
+          "date": "1803–1806",
+          "event": "Commands the army of occupation in Naples"
+        },
+        {
+          "date": "1808–1809",
+          "event": "Takes Rosas, relieves Barcelona; the siege of Gerona; removed and disgraced"
+        },
+        {
+          "date": "August 1812",
+          "event": "Wins at Polotsk; marshal of the Empire"
+        },
+        {
+          "date": "August 1813",
+          "event": "Defends Dresden until Napoleon arrives"
+        },
+        {
+          "date": "November 1813",
+          "event": "Capitulates at Dresden; the Allies hold his garrison as prisoners"
+        },
+        {
+          "date": "1815–1819",
+          "event": "Minister of war (with an interval at the navy); founds the general staff"
+        },
+        {
+          "date": "17 March 1830",
+          "event": "Dies at Hyères"
+        }
+      ],
+      "notableDecision": "At Polotsk in August 1812, taking command when Oudinot was wounded, he turned a scattered force with its back to a river into an attack that drove the Russians back (Dunn-Pattison); Napoleon made him marshal for it.",
+      "setback": "At Gerona in 1809 the siege dragged on for months amid his quarrels with Verdier; Napoleon superseded him with Augereau, and when he left before Augereau arrived he was sent home under arrest and kept without employment until 1811."
+    }
+  },
+  {
+    "slug": "jozef-poniatowski",
+    "name": "Józef Poniatowski",
+    "years": "1763–1813",
+    "state": "Poland",
+    "eraId": "napoleonic",
+    "role": "Commander of the Polish army in 1792; war minister and commander of the army of the Duchy of Warsaw 1807–1813; marshal of France at Leipzig, where he drowned",
+    "summary": "A nephew of King Stanislaus Augustus who served the Austrians against the Turks, commanded the Polish army against Russia in 1792, fought under Kościuszko in 1794, built the army of the Duchy of Warsaw, defended it against Austria in 1809, led the Polish corps in Russia and was made marshal during the battle of Leipzig, dying in the Elster as he covered the retreat.",
+    "approach": "Both sources present a Polish patriot first: an organiser who built a national army as war minister, and a commander whom both call chivalrous and brave. Dunn-Pattison says he could manage the imperious Davout; Robert Nisbet Bain, in the 1911 Britannica, praises his conduct of the retreat in 1792.",
+    "strength": "The fighting retreat of 1792, by Bain's account, until the king's adherence to the Confederation of Targowica stopped it; the campaign of 1809, in which he gave up Warsaw but forced the Austrians out of the Duchy and took Cracow; and the Polish corps he raised and led in 1812 and rebuilt for 1813.",
+    "limitation": "His cause was Poland's, and Napoleon's use of it was limited: Dunn-Pattison notes that Tilsit made only a Grand Duchy. Dunn-Pattison has him tell a comrade at Leipzig that he would rather die a Polish general than a marshal of France.",
+    "legacy": "The only foreign marshal, called the Polish Bayard. Bain says his remains were taken to Cracow Cathedral and laid beside Kościuszko and Sobieski; Dunn-Pattison says he was first buried with full honours before the Allied sovereigns.",
+    "battleSlugs": ["borodino", "leipzig"],
+    "source": {
+      "title": "Poniatowski, Joseph Anthony (Robert Nisbet Bain, Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Poniatowski,_Joseph_Anthony",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Prince; commander-in-chief of the Polish army (1792); war minister of the Duchy of Warsaw (1807); marshal of France (October 1813)",
+      "principalCommands": [
+        "The Polish army against Russia, 1792",
+        "A command in the Kościuszko rising, 1794",
+        "The army of the Duchy of Warsaw, 1807–1813",
+        "The Fifth (Polish) Corps of the Grande Armée, 1812",
+        "The Polish corps in Germany, 1813"
+      ],
+      "timeline": [
+        {
+          "date": "1763",
+          "event": "Born at Warsaw (1762 by Dunn-Pattison)"
+        },
+        {
+          "date": "1788",
+          "event": "Wounded at Šabac serving the Austrians against the Turks"
+        },
+        {
+          "date": "1789",
+          "event": "Recalled by his uncle to help reorganise the Polish army"
+        },
+        {
+          "date": "1792",
+          "event": "Commands against Russia; resigns when the king joins the Confederation of Targowica"
+        },
+        {
+          "date": "1794",
+          "event": "Fights at Warsaw under Kościuszko"
+        },
+        {
+          "date": "1807",
+          "event": "War minister of the new Duchy of Warsaw"
+        },
+        {
+          "date": "1809",
+          "event": "Fights the Austrians at Radzyn; drives them from the Duchy and takes Cracow"
+        },
+        {
+          "date": "September 1812",
+          "event": "Commands the Polish corps at Borodino"
+        },
+        {
+          "date": "1813",
+          "event": "Rebuilds a Polish army and rejoins Napoleon"
+        },
+        {
+          "date": "16–19 October 1813",
+          "event": "Made marshal during the battle of Leipzig"
+        },
+        {
+          "date": "19 October 1813",
+          "event": "Drowns in the Elster covering the retreat"
+        }
+      ],
+      "notableDecision": "In 1792, when King Stanislaus adhered to the Confederation of Targowica and ordered the army to stop fighting, he resigned his commission and went into exile rather than serve under it (both sources).",
+      "setback": "On 19 October 1813, ordered to hold the southern suburbs of Leipzig with what remained of his corps, he was cut off when the bridge over the Elster was blown, and drowned trying to cross on horseback."
+    }
+  },
+  {
     "slug": "arthur-wellesley",
     "name": "Arthur Wellesley, Duke of Wellington",
     "years": "1769–1852",

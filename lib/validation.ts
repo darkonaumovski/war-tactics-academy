@@ -143,7 +143,6 @@ const excludedInLessons: [RegExp, string][] = [
   [/marches on its stomach/i, "untraced saying"],
   [/interrupt your enemy/i, "untraced saying"],
   [/lucky generals/i, "untraced saying"],
-  [/baton in his knapsack/i, "untraced saying"],
   [/lies agreed upon/i, "untraced saying"],
   [/impossible is not french/i, "untraced saying"],
   [/army of sheep|sheep led by a lion/i, "untraced saying"],
@@ -196,6 +195,28 @@ const excludedInLessons: [RegExp, string][] = [
     "turtle ship as the first ironclad without Britannica",
   ],
   [/t[oō]g[oō][^.]{0,160}\b(yi|nelson)\b/i, "untraced anecdote"],
+  [
+    /^(?![\s\S]*(dunn-pattison|saying))[\s\S]*baton in (his|their|every|each) knapsack/i,
+    "the knapsack saying without Dunn-Pattison",
+  ],
+  [
+    /^(?![\s\S]*dunn-pattison)[\s\S]*(merely a civil distinction|one of fourteen|fourteen of us)/i,
+    "unreferenced quotation without Dunn-Pattison",
+  ],
+  [
+    /^(?![\s\S]*dunn-pattison)[\s\S]*(\bney\b[^.]{0,80}bravest of the brave|bravest of the brave[^.]{0,80}\bney\b)/i,
+    "Ney's sobriquet without Dunn-Pattison",
+  ],
+  [
+    /spoil(t|ed) child of victory[^.]{0,200}st\.? helena|st\.? helena[^.]{0,200}spoil(t|ed) child of victory/i,
+    "the spoilt child of victory as a St Helena verdict",
+  ],
+  [/aim (at|for) my heart|straight at the heart/i, "untraced last words"],
+  [/\bragus(er|ade)\b|\biron marshal\b/i, "untraced nickname"],
+  [
+    /^(?![\s\S]*britannica)[\s\S]*the greatest (of (napoleon['’]s |the )?)?marshals?\b/i,
+    "a ranking of the marshals without the Britannica",
+  ],
   [
     /narcissis|psychopath|sociopath|megalomania|bipolar|alcoholi(c|sm)|paranoi(a|d)|dark triad/i,
     "psychiatric label",

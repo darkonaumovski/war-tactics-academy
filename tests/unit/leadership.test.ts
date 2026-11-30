@@ -12,6 +12,7 @@ import { hannibalScipioVolume } from "../../data/leadership/hannibal-barca";
 import { grantLeeVolume } from "../../data/leadership/ulysses-s-grant";
 import { slimVolume } from "../../data/leadership/william-slim";
 import { yiVolume } from "../../data/leadership/yi-sun-sin";
+import { marshalsVolume } from "../../data/leadership/napoleons-marshals";
 import { battles, campaigns } from "../../data/catalog";
 import commanders from "../../data/commanders.json";
 import {
@@ -338,6 +339,23 @@ describe("the Hannibal and Scipio volume", () => {
       "both-rejected",
       "the-ledger",
     ]);
+  });
+});
+
+describe("the marshals volume", () => {
+  it("is scaffolded but not listed until its pilot", () => {
+    leadershipVolumeSchema.parse(marshalsVolume);
+    expect(marshalsVolume.commanderSlug).toBe("napoleons-marshals");
+    expect(marshalsVolume.lessons).toEqual([]);
+    expect(marshalsVolume.inProgress).toBeDefined();
+    expect(leadershipVolumes).not.toContain(marshalsVolume);
+    expect(volumeForCommander("michel-ney")).toBeUndefined();
+  });
+  it("names all twenty-six marshals, each with a profile", () => {
+    const profiles = new Set(commanders.map((c) => c.slug));
+    expect(marshalsVolume.alsoCommanderSlugs).toHaveLength(26);
+    for (const s of marshalsVolume.alsoCommanderSlugs ?? [])
+      expect(profiles.has(s), s).toBe(true);
   });
 });
 
@@ -762,6 +780,29 @@ describe("the leadership lesson schema", () => {
       "Ballard wrote that Yi never knew defeat.",
       "Britannica says the turtle ship is thought to have been the first ironclad.",
       "Those who resolve to die live, Yi told his commanders, citing the military classics.",
+    ])
+      expect(accepts({ bearsOn: text }), text).toBe(true);
+  });
+
+  it("excludes the marshals volume's untraced and unattributed sayings", () => {
+    for (const text of [
+      "Every soldier carried a marshal's baton in his knapsack.",
+      "Masséna grunted that he was one of fourteen.",
+      "Ney, the bravest of the brave, rode in front.",
+      "At St Helena Napoleon called Masséna the spoilt child of victory.",
+      "Ney told the soldiers to aim at my heart.",
+      "To raguser became a word for treachery.",
+      "Davout, the Iron Marshal, held Hamburg.",
+      "Masséna was the greatest of Napoleon's marshals.",
+    ])
+      expect(accepts({ bearsOn: text }), text).toBe(false);
+    // The traced forms, with their sources, stay allowed.
+    for (const text of [
+      "Dunn-Pattison calls it a popular saying that every soldier carried a marshal's baton in his knapsack.",
+      "Dunn-Pattison has Masséna say he was one of fourteen.",
+      "Dunn-Pattison says Napoleon named Ney the bravest of the brave.",
+      "Dunn-Pattison says Bonaparte confirmed Masséna as the spoilt child of victory after Rivoli.",
+      "The 1911 Britannica calls Masséna the greatest of Napoleon's marshals.",
     ])
       expect(accepts({ bearsOn: text }), text).toBe(true);
   });

@@ -10,7 +10,7 @@ import { battles, wars, campaigns, eras } from "../../data/catalog";
 import { courses } from "../../data/learning";
 it("validates source-backed analyses and the commander corpus", () => {
   expect(researchSchema.parse(research)).toHaveLength(185);
-  expect(commanderSchema.parse(commanders)).toHaveLength(139);
+  expect(commanderSchema.parse(commanders)).toHaveLength(146);
 });
 it("provides 185 unique engagement slugs and a connected hierarchy", () => {
   expect(battles).toHaveLength(185);

@@ -2431,3 +2431,13 @@ Phase 4, step 3, of `docs/LEADERSHIP_YI_PROMPT.md`. Four new profiles (135 → 1
 - **Chen Lin**, from the _Ming shi_, vol. 247 (read in Phase S and again for this step): his career in Guangdong, his dismissals, his recall in 1597, his command of the fleet, Noryang and his first place in merit, the Bozhou and Guizhou campaigns and his death in office. The _Ming shi_ gives no dates of birth or death, so his years are given as "d. after 1606", after his last campaign. His conduct in Korea comes from Yi's diary, the _Record of Conduct_, the Annals, the encyclopedia's entry on Noryang and the _Seikan iryaku_, vol. 5.
 
 Konishi Yukinaga is not added: no source on his life was read. No figures are used.
+
+## Commander profiles for the marshals volume, batch P1 (30 November 2026)
+
+Phase P, batch P1, of `docs/LEADERSHIP_MARSHALS_PROMPT.md`. Seven new profiles (139 → 146): Moncey, Jourdan, Augereau, Bernadotte, Brune, Mortier and Bessières, the members of the 1804 creation who had none. Sources, all read in this session:
+
+- **R. P. Dunn-Pattison, _Napoleon's Marshals_ (London: Methuen, 1909)**, chapters IV (Bernadotte) and XIII–XVIII (Moncey, Jourdan, Augereau, Brune, Mortier, Bessières), in English, read as the Project Gutenberg text (no. 34400) in the Internet Archive item `napoleonsmarshal34400gut`. The University of Toronto scan (`napoleonsmarshal00dunnuoft`, read first) lacks pp. 250–251, the end of Moncey's chapter and the start of Jourdan's. Public domain. Partisan: hostile to Napoleon, and its quotations of Napoleon and the marshals carry no references; none is quoted in the profiles.
+- **The 1911 _Encyclopædia Britannica_ on Wikisource**, read in the browser: “Moncey, Bon Adrien Jeannot de” (vol. 18), “Jourdan, Jean Baptiste, Count” (vol. 15), “Augereau, Pierre François Charles” by John Holland Rose (vol. 2), “Charles XIV.” by Robert Nisbet Bain (vol. 5), “Brune, Guillaume Marie Anne” (vol. 4), “Mortier, Edouard Adolphe Casimir Joseph” (vol. 18) and “Bessières, Jean Baptiste” (vol. 3). Each profile links its entry. Page titles were found with Wikisource's search; its API refused a burst of title checks.
+- **The catalog's own studies**, for engagement links only (listed in `docs/COMMANDER_SOURCES.md`).
+
+Disagreements between the two sources are given in the profiles, not settled: Moncey's and Jourdan's conduct in the Hundred Days, Brune's campaign in Holland, Bessières in independent command, and several dates (listed in `docs/COMMANDER_SOURCES.md`). No figures are used. The Fondation Napoléon's biographies, the profile source for most of the earlier marshals, were not read for this batch.

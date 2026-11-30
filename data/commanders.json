@@ -4237,6 +4237,629 @@
     }
   },
   {
+    "slug": "bon-adrien-jeannot-de-moncey",
+    "name": "Bon-Adrien Jeannot de Moncey",
+    "years": "1754–1842",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of the Army of the Western Pyrenees 1794–1795; marshal of the Empire from 1804, inspector-general of the gendarmerie and a corps commander in Spain in 1808–1809",
+    "summary": "A soldier of the old royal army who led the Army of the Western Pyrenees into Spain in 1794–1795, was one of the first marshals in 1804, commanded a corps in Spain in 1808–1809 and defended Paris at the Clichy barrier in 1814; after Waterloo he refused to preside over the court martial of Ney.",
+    "approach": "He enlisted as a boy against his father's wishes, was commissioned only after years in the ranks, and then rose from captain to general of division in three years. Dunn-Pattison credits him with skill in mountain warfare, from the Pyrenean passes to the St Gotthard in 1800. He spent most of the Empire as inspector-general of the gendarmerie, not in the field.",
+    "strength": "Forcing the Pyrenean passes, Roncesvalles among them, in 1794, and an advance beyond the Ebro in 1795 that both sources say helped bring Spain to make peace; a retreat from Valencia in 1808 that Dunn-Pattison calls masterly; and fair dealing with Spaniards, for which the Junta of Oviedo thanked him.",
+    "limitation": "In 1808 he could not take Valencia, and Napoleon put him under the junior Lannes before Tudela, then replaced him by Lannes at Saragossa. Dunn-Pattison attributes the recall to his attempt to negotiate the city's surrender instead of pressing the siege, and to his open dislike of the war; the 1911 Britannica, by contrast, gives him a leading part in the second siege. He was not employed at the front again.",
+    "legacy": "Both sources remember him for refusing in 1815 to preside over the court martial of Ney, for which Louis XVIII took away his marshal's rank and imprisoned him. He was restored (in 1816 by the 1911 Britannica, in 1819 by Dunn-Pattison), commanded a corps of the royal army in Spain in 1823, and ended as governor of the Invalides, where Dunn-Pattison says he received Napoleon's remains on their return to France.",
+    "battleSlugs": [],
+    "source": {
+      "title": "Moncey, Bon Adrien Jeannot de (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Moncey,_Bon_Adrien_Jeannot_de",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Conegliano (1808); marshal of the Empire (1804); inspector-general of the gendarmerie (1801); peer of France; governor of the Invalides (1833)",
+      "principalCommands": [
+        "Army of the Western Pyrenees, 1794–1795",
+        "A corps crossing the St Gotthard in the Marengo campaign, 1800",
+        "The corps of the Army of Spain sent against Valencia, 1808",
+        "The Army of Reserve, 1812–1813 (Dunn-Pattison; the 1911 Britannica says he refused to serve in Russia)",
+        "The National Guard of Paris, 1814",
+        "A corps of the royal army in Spain, 1823"
+      ],
+      "timeline": [
+        {
+          "date": "1754",
+          "event": "Born at Besançon (near it, by Dunn-Pattison)"
+        },
+        {
+          "date": "1778–1779",
+          "event": "Commissioned in the dragoons after service in the ranks (the sources differ on the year)"
+        },
+        {
+          "date": "1794",
+          "event": "Commander-in-chief of the Army of the Western Pyrenees; forces the pass of Roncesvalles"
+        },
+        {
+          "date": "1795",
+          "event": "Drives the Spanish army across the Ebro before Spain makes peace"
+        },
+        {
+          "date": "1800",
+          "event": "Leads a corps over the St Gotthard into Italy"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire in the first creation"
+        },
+        {
+          "date": "1808",
+          "event": "Turned back before Valencia; placed under Lannes before Tudela"
+        },
+        {
+          "date": "1809",
+          "event": "Replaced by Lannes at the siege of Saragossa and recalled to France"
+        },
+        {
+          "date": "1814",
+          "event": "Commands the National Guard in the last fighting for Paris, at the Clichy barrier"
+        },
+        {
+          "date": "1815",
+          "event": "Refuses to preside over the court martial of Ney; loses his rank and is imprisoned at Ham"
+        },
+        {
+          "date": "1823",
+          "event": "Commands a corps of the royal army in Spain"
+        },
+        {
+          "date": "1842",
+          "event": "Dies as governor of the Invalides"
+        }
+      ],
+      "notableDecision": "In 1815 Louis XVIII named him to preside over the council of war that was to try Ney. He refused in a letter to the king, and both sources record the price: the loss of his marshal's rank and imprisonment, with his ducal title too in Dunn-Pattison's account.",
+      "setback": "Superseded twice by Lannes in Spain in 1808–1809 and recalled. The sources disagree on his conduct in the Hundred Days: Dunn-Pattison says he rallied to Napoleon and was made a peer, the 1911 Britannica that he stayed neutral, bound to Louis XVIII as a peer of France."
+    }
+  },
+  {
+    "slug": "jean-baptiste-jourdan",
+    "name": "Jean-Baptiste Jourdan",
+    "years": "1762–1833",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of the Army of the North in 1793 and of the Sambre-et-Meuse 1794–1796; marshal of the Empire; chief of staff to King Joseph in Spain 1808–1809 and 1812–1813",
+    "summary": "A veteran of the American war who won Wattignies in 1793 and Fleurus in 1794 for the Republic, framed the conscription law of 1798, and as chief of staff to Joseph Bonaparte in Spain lived through Talavera and Vitoria without the authority to make the other marshals obey.",
+    "approach": "Methodical and an organiser by Dunn-Pattison's account, he commanded in chief more often than any other general of the Republic and argued with his government over plans he thought unsound. A republican and a deputy as well as a soldier, he opposed Bonaparte's coup of Brumaire.",
+    "strength": "Wattignies in October 1793 and Fleurus in June 1794, which carried French influence to the Rhine; Dunn-Pattison credits Fleurus to his nerve in committing his last reserve. His advice to the Committee of Public Safety on brigading regular battalions with volunteers, and a clear memoir of 1812 on what was wrong in Spain, which Dunn-Pattison traces to the lack of a single command.",
+    "limitation": "Twice beaten by the Archduke Charles, in 1796 and at Stockach in 1799, he earned a nickname, the Anvil, for coming out of defeats with credit. In Spain he advised a king whom the marshals answering to Napoleon ignored: before Talavera his case for the defensive was overruled, and at Vitoria, ill with fever by Dunn-Pattison's account, he lost his baton in the rout.",
+    "legacy": "Napoleon distrusted him as a republican; Dunn-Pattison reports him admitting at St Helena that he had treated Jourdan badly. The sources disagree on 1815: the 1911 Britannica says he rejoined Napoleon in the Hundred Days and later refused to sit on the court that tried Ney, Dunn-Pattison that he kept his oath to the king. He died as governor of the Invalides.",
+    "battleSlugs": ["talavera-1809", "vitoria-1813"],
+    "source": {
+      "title": "Jourdan, Jean Baptiste, Count (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jourdan,_Jean_Baptiste,_Count",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Count; marshal of the Empire (1804); peer of France (1819 by the 1911 Britannica, 1817 by Dunn-Pattison); governor of the Invalides from 1830",
+      "principalCommands": [
+        "Army of the North, 1793",
+        "Army of the Sambre-et-Meuse, 1794–1796",
+        "The army on the Rhine, 1799",
+        "Chief of staff to Joseph Bonaparte in Naples, 1806–1808",
+        "Chief of staff (major-general) to King Joseph in Spain, 1808–1809 and 1812–1813"
+      ],
+      "timeline": [
+        {
+          "date": "1762",
+          "event": "Born at Limoges"
+        },
+        {
+          "date": "1776–1778",
+          "event": "Enlists for the American War of Independence (the sources differ on the year)"
+        },
+        {
+          "date": "1791",
+          "event": "Elected lieutenant-colonel of a volunteer battalion"
+        },
+        {
+          "date": "October 1793",
+          "event": "Wins at Wattignies as commander of the Army of the North"
+        },
+        {
+          "date": "June 1794",
+          "event": "Wins at Fleurus with the Army of the Sambre-et-Meuse"
+        },
+        {
+          "date": "1796",
+          "event": "Beaten by the Archduke Charles at Amberg and Würzburg and driven back over the Rhine"
+        },
+        {
+          "date": "1798",
+          "event": "Frames the conscription law in the Council of Five Hundred"
+        },
+        {
+          "date": "March 1799",
+          "event": "Beaten by the archduke at Stockach and hands over to Masséna"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire"
+        },
+        {
+          "date": "July 1809",
+          "event": "Advises King Joseph at Talavera"
+        },
+        {
+          "date": "June 1813",
+          "event": "Vitoria; loses his baton in the rout"
+        },
+        {
+          "date": "1833",
+          "event": "Dies at the Invalides"
+        }
+      ],
+      "notableDecision": "On the morning of 28 July 1809 at Talavera he argued for standing on the defensive until Soult's march on the allied rear forced the allies back; Victor insisted on attacking, and King Joseph let him (the Talavera study, from Oman).",
+      "setback": "In 1796 the government's plan sent him toward Ratisbon to join Moreau, who was advancing along the Danube. The Archduke Charles turned on him and beat him at Amberg and Würzburg, and both sources say he was made the scapegoat for a plan he had protested against."
+    }
+  },
+  {
+    "slug": "pierre-francois-charles-augereau",
+    "name": "Pierre-François-Charles Augereau",
+    "years": "1757–1816",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Division commander in Italy 1796–1797; marshal of the Empire, corps commander 1805–1807 and commander of the army of Lyon in 1814",
+    "summary": "A Paris mason's son who soldiered in several foreign armies before the Revolution, he was one of Bonaparte's division commanders in Italy, carried out the coup of Fructidor in 1797 and led a corps from 1805 until it was shattered at Eylau; at Lyon in 1814 he was slow, then turned against Napoleon.",
+    "approach": "A soldier of fortune and a duellist by both sources, he had served in the Russian, Prussian and Neapolitan armies before 1792. Dunn-Pattison describes a stern disciplinarian who saw to his soldiers' food and clothing and let them plunder: a leader by example more than a tactician or strategist.",
+    "strength": "Millesimo and Cosseria in 1796, and Castiglione, where the 1911 Britannica says he largely decided the critical days, though it calls Marbot's story of him steadying Bonaparte exaggerated; Arcole, where Dunn-Pattison has him on the bridge with a flag in his hand. His corps distinguished itself at Jena.",
+    "limitation": "After Eylau he never again held an important field command. In Catalonia, the 1911 Britannica says, he tarnished his name by cruelty, and both sources judge his conduct in 1812–1814 mediocre or worse; at Lyon in 1814 his slackness exposed him to the charge of an understanding with the Austrians.",
+    "legacy": "Both sources print his retort before Leipzig, when Napoleon told him he was no longer the Augereau of Castiglione: give him back the soldiers of Italy and he would show he was. In 1814 he declared for the Bourbons with a proclamation reviling Napoleon; in 1815 Napoleon refused his offer of service, and the restored king left him without employment. Dunn-Pattison sums him up as brave in body and weak in moral courage.",
+    "battleSlugs": [
+      "montenotte",
+      "castiglione",
+      "arcole",
+      "jena-auerstedt",
+      "eylau"
+    ],
+    "source": {
+      "title": "Augereau, Pierre François Charles (John Holland Rose, Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Augereau,_Pierre_Fran%C3%A7ois_Charles",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Castiglione (1808); marshal of the Empire (19 May 1804)",
+      "principalCommands": [
+        "A division of the Army of Italy, 1796–1797",
+        "The French forces in Germany, 1797–1798",
+        "A corps of the Grande Armée, 1805–1807",
+        "Catalonia, 1809",
+        "A corps in Germany, 1813",
+        "The army of Lyon, 1814"
+      ],
+      "timeline": [
+        {
+          "date": "1757",
+          "event": "Born in Paris"
+        },
+        {
+          "date": "1788–1791",
+          "event": "Serves in the Neapolitan army after years in the Russian and Prussian services"
+        },
+        {
+          "date": "December 1793",
+          "event": "General of division on the Spanish frontier"
+        },
+        {
+          "date": "April 1796",
+          "event": "Takes Millesimo; the castle of Cosseria surrenders"
+        },
+        {
+          "date": "August 1796",
+          "event": "Leads the frontal attack at Castiglione"
+        },
+        {
+          "date": "November 1796",
+          "event": "Attacks the bridge at Arcole"
+        },
+        {
+          "date": "4 September 1797",
+          "event": "Carries out the coup of 18 Fructidor in Paris"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire"
+        },
+        {
+          "date": "October 1806",
+          "event": "Attacks the Saxons at Jena"
+        },
+        {
+          "date": "February 1807",
+          "event": "His corps is shattered at Eylau and he is wounded"
+        },
+        {
+          "date": "1809",
+          "event": "Supersedes Gouvion Saint-Cyr at the siege of Gerona"
+        },
+        {
+          "date": "1814",
+          "event": "Commands at Lyon; declares for the Bourbons"
+        },
+        {
+          "date": "1815",
+          "event": "Refused by Napoleon in the Hundred Days"
+        },
+        {
+          "date": "June 1816",
+          "event": "Dies at La Houssaye (on the 11th by Dunn-Pattison, the 12th by the 1911 Britannica)"
+        }
+      ],
+      "notableDecision": "On 4 September 1797, sent to Paris by Bonaparte, he surrounded the councils with troops and arrested the deputies opposed to the Directory's majority. Both sources record the coup of Fructidor; Dunn-Pattison adds that he expected to become a Director and found he had cleared the ground for others.",
+      "setback": "At Eylau, ordered across the open plain in a snowstorm, his corps lost its direction and was cut down by Russian guns at close range; he was wounded, his corps was broken up and he was sent home. Dunn-Pattison holds that Napoleon blamed him to cover his own mistake."
+    }
+  },
+  {
+    "slug": "jean-baptiste-bernadotte",
+    "name": "Jean-Baptiste Bernadotte",
+    "years": "1763–1844",
+    "state": "France; Sweden",
+    "eraId": "napoleonic",
+    "role": "Marshal of the Empire and corps commander 1804–1809; crown prince of Sweden from 1810 and commander of the Allied Army of the North in 1813; king of Sweden and Norway as Charles XIV John 1818–1844",
+    "summary": "A sergeant of the royal army who became a general of the Republic, minister of war in 1799 and one of the first marshals, he led a corps from Ulm to Wagram, was elected crown prince of Sweden in 1810 and in 1813 commanded the Allied Army of the North against Napoleon's marshals; he reigned as Charles XIV John until 1844.",
+    "approach": "Both sources describe a commander who held soldiers by personal magnetism. Dunn-Pattison sees a brave leader on the battlefield who hesitated in the moves before battle and in politics; Robert Nisbet Bain, in the 1911 Britannica, sees an able war minister and a crown prince whose policy turned on winning Norway for Sweden.",
+    "strength": "At Austerlitz, Dunn-Pattison says, he sent a division to support the centre without waiting for orders. As war minister in 1799 he raised and trained new troops. As crown prince, by Bain's account, he drew up the Allies' plan for the autumn of 1813 at Trachenberg, and his Army of the North defended Berlin against Oudinot and Ney.",
+    "limitation": "On 14 October 1806 his corps fought at neither Jena nor Auerstedt; at Wagram his Saxons broke, and an order of the day praising them brought his removal. In 1813 Bain says he spared his Swedes unduly, and Dunn-Pattison that he kept to the rear at Gross Beeren and Dennewitz and held back at Leipzig.",
+    "legacy": "Struck from the list of marshals as a Frenchman who turned his sword on France, he reigned in Sweden and Norway for a quarter of a century, and Bain credits his reign with peace and the material development of Sweden and Norway. Dunn-Pattison judges him an opportunist who hoped to succeed Napoleon on the throne of France.",
+    "battleSlugs": ["ulm", "austerlitz", "jena-auerstedt", "wagram", "leipzig"],
+    "source": {
+      "title": "Charles XIV. (Robert Nisbet Bain, Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_XIV.",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Coalition and theater commander",
+      "titles": "Prince of Ponte Corvo (1806); marshal of the Empire (1804), later struck from the list; crown prince of Sweden as Charles John (1810); king of Sweden and Norway as Charles XIV John (1818)",
+      "principalCommands": [
+        "A division of the Army of the Sambre-et-Meuse, 1794–1796",
+        "Minister of war, July–September 1799",
+        "The army in La Vendée, 1800–1801",
+        "Governor of Hanover, 1804–1805",
+        "A corps of the Grande Armée, 1805–1807",
+        "The Saxon corps, 1809",
+        "The Allied Army of the North, 1813–1814"
+      ],
+      "timeline": [
+        {
+          "date": "1763",
+          "event": "Born at Pau"
+        },
+        {
+          "date": "1780",
+          "event": "Enlists in the royal army"
+        },
+        {
+          "date": "June 1794",
+          "event": "Promoted on the field at Fleurus (general of brigade by Dunn-Pattison, of division by the 1911 Britannica)"
+        },
+        {
+          "date": "1797",
+          "event": "Brings his division from the Rhine to Bonaparte's army in Italy"
+        },
+        {
+          "date": "1798",
+          "event": "Ambassador at Vienna; marries Désirée Clary"
+        },
+        {
+          "date": "July–September 1799",
+          "event": "Minister of war"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire; governor of Hanover"
+        },
+        {
+          "date": "December 1805",
+          "event": "Commands a corps at Austerlitz"
+        },
+        {
+          "date": "14 October 1806",
+          "event": "His corps, between the two fields, joins neither Jena nor Auerstedt"
+        },
+        {
+          "date": "July 1809",
+          "event": "His Saxons break at Wagram; removed from command"
+        },
+        {
+          "date": "August 1810",
+          "event": "Elected crown prince of Sweden"
+        },
+        {
+          "date": "1813",
+          "event": "Commands the Allied Army of the North; Gross Beeren, Dennewitz and Leipzig"
+        },
+        {
+          "date": "1818",
+          "event": "King of Sweden and Norway as Charles XIV John"
+        },
+        {
+          "date": "March 1844",
+          "event": "Dies at Stockholm"
+        }
+      ],
+      "notableDecision": "In 1810, offered the Swedish succession, he accepted, and, by Dunn-Pattison's account, refused Napoleon's demand that he promise never to bear arms against him. As crown prince he allied Sweden with Russia and Britain for the prize of Norway instead of the recovery of Pomerania.",
+      "setback": "At Jena–Auerstedt his corps marched between the two battles while Davout fought the main Prussian army alone. Napoleon reproached him; Dunn-Pattison holds that the dispatches show he was obeying his orders, and the Jena–Auerstedt study leaves his conduct disputed."
+    }
+  },
+  {
+    "slug": "guillaume-marie-anne-brune",
+    "name": "Guillaume Brune",
+    "years": "1763–1815",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of the French forces in Switzerland in 1798, in Holland in 1799 and in Italy 1800–1801; marshal of the Empire; murdered at Avignon in 1815",
+    "summary": "A law student, writer and printer of the Revolution, friend of Danton and Desmoulins, who rose from the volunteers to command the French in Switzerland in 1798 and against the Anglo-Russian landing in Holland in 1799; made a marshal in 1804 but barely employed, he was murdered by royalists at Avignon in 1815.",
+    "approach": "Dunn-Pattison credits him with a talent for administration and the direction of small columns, not for handling large armies. The 1911 Britannica's short entry is more favourable, calling his defence of Holland completely successful.",
+    "strength": "The quick campaign in Switzerland in 1798; the defence of Holland in 1799, which ended with the Convention of Alkmaar and the Anglo-Russian withdrawal and was celebrated in France as the victory of Bergen; and the capture of Stralsund and Rügen from the Swedes in 1807.",
+    "limitation": "Dunn-Pattison judges him slow and hesitant at the Mincio in 1800 and twice too ready to sign armistices, in Holland and at Treviso, that let a beaten enemy go. He was officially responsible for the spoliation of Switzerland in 1798, which gave him a reputation for plunder that the 1911 Britannica calls unproven.",
+    "legacy": "Napoleon removed him in 1807 and left him without employment until 1815, when he commanded in the south. After Waterloo a royalist mob killed him at Avignon, roused, Dunn-Pattison says, by the false story that he had carried the head of the Princesse de Lamballe in 1792; the government called it suicide until his widow obtained an inquiry.",
+    "battleSlugs": [],
+    "source": {
+      "title": "Brune, Guillaume Marie Anne (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brune,_Guillaume_Marie_Anne",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Marshal of the Empire (1804); ambassador at Constantinople under the Consulate",
+      "principalCommands": [
+        "Commandant of Paris, 1794–1795 (Dunn-Pattison)",
+        "The French forces in Switzerland, 1798",
+        "Army of Italy, 1798 and 1800–1801",
+        "The French forces in Holland, 1799",
+        "La Vendée, 1800",
+        "The reserve corps of the Grande Armée and the operations against Stralsund, 1807",
+        "The army of the Var in the south of France, 1815"
+      ],
+      "timeline": [
+        {
+          "date": "1763",
+          "event": "Born at Brive-la-Gaillarde (13 March by the 1911 Britannica, 13 May by Dunn-Pattison)"
+        },
+        {
+          "date": "1789",
+          "event": "Starts a newspaper in Paris"
+        },
+        {
+          "date": "1791",
+          "event": "Enlists in the volunteers of Seine-et-Oise"
+        },
+        {
+          "date": "October 1795",
+          "event": "Fights against the royalist rising of 13 Vendémiaire"
+        },
+        {
+          "date": "1797",
+          "event": "Serves at Rivoli under Masséna; general of division"
+        },
+        {
+          "date": "1798",
+          "event": "Commands the occupation of Switzerland, then the Army of Italy"
+        },
+        {
+          "date": "October 1799",
+          "event": "Convention of Alkmaar; the Anglo-Russian army re-embarks"
+        },
+        {
+          "date": "1800",
+          "event": "Commands the Army of Italy; armistice of Treviso"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire"
+        },
+        {
+          "date": "1807",
+          "event": "Takes Stralsund and Rügen; removed from command"
+        },
+        {
+          "date": "1815",
+          "event": "Commands in the south during the Hundred Days"
+        },
+        {
+          "date": "2 August 1815",
+          "event": "Murdered by royalists at Avignon"
+        }
+      ],
+      "notableDecision": "In October 1799, with the Anglo-Russian army short of food behind the Zype, he agreed to the Convention of Alkmaar, which let it re-embark. Dunn-Pattison argues he failed to see how hard pressed the enemy was; the 1911 Britannica says the invaders were simply beaten.",
+      "setback": "In 1807 a garbled report of his interview with King Gustavus IV of Sweden reached Napoleon. Brune refused to explain himself, lost his command and was not employed again under the Empire (Dunn-Pattison; the 1911 Britannica mentions a charge of venality and calls it unproven)."
+    }
+  },
+  {
+    "slug": "edouard-mortier",
+    "name": "Édouard Mortier",
+    "years": "1768–1835",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander in Hanover in 1803; marshal of the Empire, corps commander 1805–1811 and commander of the Young Guard 1812–1814; head of the French government 1834–1835",
+    "summary": "A farmer's son who entered the volunteer cavalry in 1791, served under Masséna at Zurich, occupied Hanover in 1803 and was one of the first marshals; he fought at Dürrenstein, Friedland and Ocaña, commanded the Young Guard from 1812 to 1814, and was killed beside Louis-Philippe by Fieschi's bomb in 1835.",
+    "approach": "Dunn-Pattison's Mortier is dogged, brave and kindly, slow of speech, a soldier who carried out orders without questioning them and worked with other marshals without jealousy, which was rare among them. He also records a reputation for rapacity as governor of Hanover and Hamburg.",
+    "strength": "Fighting his way out after being cut off at Dürrenstein in 1805; the victory of Ocaña in 1809, where Dunn-Pattison has him leading the reserve division through the wavering first line; rearguards and covering detachments in 1814, which the 1911 Britannica calls brilliant; and serving under the junior Marmont before Paris in 1814 without dispute.",
+    "limitation": "At Dürrenstein he had pushed ahead against Napoleon's warnings, by Dunn-Pattison's account, though Dunn-Pattison also blames the plan that divided the army by the Danube. In Spain he judges him halting and timid in manoeuvre, slower than Lannes at Saragossa. With Marmont he was beaten at La Fère-Champenoise in March 1814.",
+    "legacy": "He rejoined Napoleon in 1815 but fell ill before Waterloo; after the second restoration he lost his honours for a time and, Dunn-Pattison says, would not buy them back by sitting in judgement on Ney. Under Louis-Philippe he was ambassador at St Petersburg, minister of war and head of the government, a post Dunn-Pattison says did not suit him.",
+    "battleSlugs": ["friedland", "six-days-campaign", "laon", "arcis-sur-aube"],
+    "source": {
+      "title": "Mortier, Edouard Adolphe Casimir Joseph (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mortier,_Edouard_Adolphe_Casimir_Joseph",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Treviso (1808); marshal of the Empire (1804); grand chancellor of the Legion of Honour (1831); minister of war and president of the council of ministers (1834–1835)",
+      "principalCommands": [
+        "The army that occupied Hanover, 1803",
+        "A commandant of the Consular Guard",
+        "A corps on the north bank of the Danube, 1805",
+        "The forces in north-western Germany, 1806–1807",
+        "A corps in Spain, 1808–1811",
+        "The Young Guard, 1812–1814"
+      ],
+      "timeline": [
+        {
+          "date": "1768",
+          "event": "Born at Le Cateau-Cambrésis"
+        },
+        {
+          "date": "1791",
+          "event": "Commissioned in the volunteer cavalry of the north"
+        },
+        {
+          "date": "1799",
+          "event": "Serves under Masséna at Zurich; general of division"
+        },
+        {
+          "date": "1803",
+          "event": "Occupies Hanover"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire in the first creation"
+        },
+        {
+          "date": "1805",
+          "event": "Cut off at Dürrenstein; fights his way back to Dupont's division"
+        },
+        {
+          "date": "June 1807",
+          "event": "Fights at Friedland"
+        },
+        {
+          "date": "November 1809",
+          "event": "Wins at Ocaña"
+        },
+        {
+          "date": "October 1812",
+          "event": "Mines the Kremlin as the army leaves Moscow"
+        },
+        {
+          "date": "February 1814",
+          "event": "Fights in the Six Days campaign"
+        },
+        {
+          "date": "March 1814",
+          "event": "Beaten with Marmont at La Fère-Champenoise; the two marshals surrender Paris"
+        },
+        {
+          "date": "1815",
+          "event": "Commands the Young Guard; falls ill before Waterloo"
+        },
+        {
+          "date": "1834–1835",
+          "event": "Minister of war and head of the government"
+        },
+        {
+          "date": "July 1835",
+          "event": "Killed by Fieschi's bomb beside Louis-Philippe"
+        }
+      ],
+      "notableDecision": "In 1805, sent along the north bank of the Danube with only a flotilla in support, he pressed after the retreating Russians and was cut off at Dürrenstein. In Dunn-Pattison's account he refused to escape by boat and leave his men, and fought his way back until Dupont's division reached him.",
+      "setback": "In March 1814, left with Marmont to cover Paris, he was beaten at La Fère-Champenoise, and after the fighting before the city the two marshals surrendered it."
+    }
+  },
+  {
+    "slug": "jean-baptiste-bessieres",
+    "name": "Jean-Baptiste Bessières",
+    "years": "1768–1813",
+    "state": "France",
+    "eraId": "napoleonic",
+    "role": "Commander of Bonaparte's Guides and of the Guard cavalry 1796–1813; marshal of the Empire; commander in northern Spain in 1808 and 1811",
+    "summary": "A surgeon's son from near Cahors who commanded Bonaparte's Guides in Italy and the cavalry of the Consular and Imperial Guard from 1800, held independent commands in northern Spain, where he won Medina de Rioseco in 1808, and was killed by a musket ball as the campaign of 1813 opened.",
+    "approach": "Napoleon's confidant from Italy onward. Dunn-Pattison values his fidelity, attention to detail and administration, which built the regiments that became the Young Guard, above his genius; the 1911 Britannica ranks him among the best of the marshals as a commander of cavalry.",
+    "strength": "The charges of the Guard cavalry at Aspern-Essling and the cover they gave the retreat to Lobau; Medina de Rioseco, where he beat Blake's and Cuesta's armies one after the other; the discipline of the Guard; and, by Dunn-Pattison's account, the screen that hid the French corps on the Vistula in 1807.",
+    "limitation": "Dunn-Pattison calls him a failure in independent command, unable to stake everything at Medina de Rioseco, Burgos and Fuentes de Oñoro; the 1911 Britannica calls him a safe leader in independent command. Dunn-Pattison also records his harsh reprisals against the guerrillas' families and villages in 1811.",
+    "legacy": "Loved by his soldiers and, the 1911 Britannica says, unusually by his opponents: masses were said for him in Spain. At Borodino he was among those who advised Napoleon not to commit the Guard, a choice argued over ever since.",
+    "battleSlugs": ["aspern-essling", "borodino"],
+    "source": {
+      "title": "Bessières, Jean Baptiste (Encyclopædia Britannica, 11th edition, 1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bessi%C3%A8res,_Jean_Baptiste",
+      "publisher": "Wikisource"
+    },
+    "editorialStatus": "concise-profile",
+    "details": {
+      "category": "Field commander",
+      "titles": "Duke of Istria (1809); marshal of the Empire (1804); colonel-general of the Guard cavalry",
+      "principalCommands": [
+        "Bonaparte's Guides, 1796–1799",
+        "The cavalry of the Consular, then Imperial Guard, 1800–1813",
+        "The French forces in northern Spain, 1808",
+        "The forces opposing the Walcheren expedition, 1809",
+        "Northern Spain, 1811",
+        "The whole cavalry of the army, 1813 (1911 Britannica)"
+      ],
+      "timeline": [
+        {
+          "date": "1768",
+          "event": "Born at Prayssac, near Cahors"
+        },
+        {
+          "date": "1792",
+          "event": "Serves in Louis XVI's Constitutional Guard"
+        },
+        {
+          "date": "1796",
+          "event": "Noticed by Bonaparte at Roveredo; commands the Guides"
+        },
+        {
+          "date": "1798–1799",
+          "event": "Serves in Egypt and Syria, at Acre and Aboukir"
+        },
+        {
+          "date": "June 1800",
+          "event": "Leads the Guard cavalry at Marengo"
+        },
+        {
+          "date": "1804",
+          "event": "Marshal of the Empire"
+        },
+        {
+          "date": "14 July 1808",
+          "event": "Wins at Medina de Rioseco"
+        },
+        {
+          "date": "May 1809",
+          "event": "The Guard cavalry charges at Aspern-Essling"
+        },
+        {
+          "date": "July 1809",
+          "event": "Struck down at Wagram (wounded by Dunn-Pattison, his horse killed by the 1911 Britannica)"
+        },
+        {
+          "date": "1809",
+          "event": "Commands against the British landing at Walcheren"
+        },
+        {
+          "date": "May 1811",
+          "event": "At Fuentes de Oñoro with Masséna"
+        },
+        {
+          "date": "September 1812",
+          "event": "Advises against committing the Guard at Borodino"
+        },
+        {
+          "date": "1813",
+          "event": "Killed by a musket ball near Lützen as the campaign opens"
+        }
+      ],
+      "notableDecision": "At Medina de Rioseco on 14 July 1808, facing two Spanish armies that grew stronger every day, he attacked at once and beat Blake's, then Cuesta's. In Dunn-Pattison's view he then failed to exploit the victory.",
+      "setback": "At Fuentes de Oñoro in May 1811 he would not give Masséna the support he asked for; Dunn-Pattison reports Wellington's opinion that this cost the French the battle. Masséna was recalled, and Bessières was not blamed."
+    }
+  },
+  {
     "slug": "arthur-wellesley",
     "name": "Arthur Wellesley, Duke of Wellington",
     "years": "1769–1852",

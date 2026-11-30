@@ -173,7 +173,8 @@ All releases are deployed to the live site.
 
 | Commit    | Change                                                                                                                                                                                                                                                                                   |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `f7fb9f6` | Profiles of Won Gyun, Gwon Yul, Ryu Seong-ryong and Chen Lin from the Yi Sun-sin volume bring the catalog to 139 commander profiles, and seven Yi lessons name them as people; this completes the volume's proposals (Phase 4).                                                          |
+| `8bc3c64` | The catalog counts in the roadmap and architecture notes are brought up to date: 139 commander profiles and forty-eight decision exercises.                                                                                                                                              |
+| `f7fb9f6` | Profiles of Won Gyun, Gwon Yul, Ryu Seong-ryong and Chen Lin from the Yi Sun-sin volume bring the catalog to 146 commander profiles, and seven Yi lessons name them as people; this completes the volume's proposals (Phase 4).                                                          |
 | `9ba6b34` | Three decision exercises from the Yi Sun-sin volume, Yi and Won Gyun's appeal in 1592, Yi and the enemy agent's report in 1597 and Won Gyun ordered to sail, bring the Decision Room to forty-eight (Phase 4).                                                                           |
 | `d8b5c26` | Yi Sun-sin's commander profile is revised from the Leadership Lessons and now links Lee Jang-hee's entry in the Encyclopedia of Korean Culture (Phase 4).                                                                                                                                |
 | `814d7cc` | The comparison page adds Leadership Lessons from Yi Sun-sin as a tenth column, with seventeen entries in eleven problems, and a new problem, the government at home, drawn from seven volumes; on wide screens the tenth column spans its row (batch T9).                                |
@@ -409,7 +410,7 @@ All releases are deployed to the live site.
 ## Known limitations
 
 - The ten learning paths are introductory editorial courses (one question per lesson), not reviewed university curricula.
-- The 185 battle analyses and 139 commander profiles need deeper scholarly review, fuller biographies and sentence-level citations before being treated as an academic reference work. Study sections are still brief.
+- The 185 battle analyses and 146 commander profiles need deeper scholarly review, fuller biographies and sentence-level citations before being treated as an academic reference work. Study sections are still brief.
 - War pages give orientation, not comprehensive operational histories; only the Alexander, Roman, French Revolutionary, Napoleonic and world war pages have a dedicated bibliography. The thirty-one one-engagement campaigns outside the collections have only a short context.
 - Replay diagrams explain abstract relationships; they do not simulate combat or reconstruct exact formations. Atlas locations and Natural Earth coastlines are approximate modern context.
 - The media library is a small starting collection (nine records); the two videos cover only D-Day. Embeds and archive images depend on third-party availability.

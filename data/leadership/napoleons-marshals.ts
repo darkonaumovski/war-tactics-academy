@@ -94,6 +94,28 @@ const s = {
     url: "https://encyclopediavirginia.org/entries/lee-robert-e-1807-1870/",
     publisher: "Encyclopedia Virginia, Virginia Humanities",
   },
+  cerasoli: {
+    title:
+      "Christopher P. Cerasoli, Jessica M. Nicklin and Michael T. Ford, “Intrinsic motivation and extrinsic incentives jointly predict performance: a 40-year meta-analysis”, Psychological Bulletin 140 (2014), abstract only",
+    url: "https://europepmc.org/article/MED/24491020",
+    publisher: "Europe PMC",
+  },
+  arrian326: {
+    title: "Arrian, Anabasis of Alexander 3.26 (trans. E. J. Chinnock, 1884)",
+    url: "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_III/Chapter_XXVI",
+    publisher: "Wikisource",
+  },
+  kunisch: {
+    title:
+      "Johannes Kunisch, “Scharnhorst, Gerhard Johann David von”, Neue Deutsche Biographie 22 (2005), in German",
+    url: "https://www.deutsche-biographie.de/sfz22607.html",
+    publisher: "Deutsche Biographie",
+  },
+  pistonLongstreet: {
+    title: "William Garrett Piston, “James Longstreet (1821–1904)”",
+    url: "https://encyclopediavirginia.org/entries/longstreet-james-1821-1904/",
+    publisher: "Encyclopedia Virginia, Virginia Humanities",
+  },
 } satisfies Record<string, Source>;
 
 export const marshalsVolume: LeadershipVolume = {
@@ -410,6 +432,635 @@ export const marshalsVolume: LeadershipVolume = {
         s.mezulis,
         s.grant,
       ],
+    },
+    {
+      slug: "the-batons-of-1804",
+      title: "The batons of 1804: a rank shared by many",
+      part: "Making a marshal",
+      themes: ["motivation", "organisation"],
+      people: [
+        "louis-alexandre-berthier",
+        "joachim-murat",
+        "bon-adrien-jeannot-de-moncey",
+        "andre-massena",
+        "pierre-francois-charles-augereau",
+        "jean-baptiste-bernadotte",
+        "jean-de-dieu-soult",
+        "guillaume-marie-anne-brune",
+        "jean-lannes",
+        "michel-ney",
+        "jean-baptiste-bessieres",
+        "francois-christophe-kellermann",
+        "francois-joseph-lefebvre",
+        "dominique-catherine-de-perignon",
+        "jean-mathieu-philibert-serurier",
+        "jacques-etienne-macdonald",
+      ],
+      claim:
+        "When a leader rewards his senior subordinates with a rank that many share and that carries no authority of its own, he can bind them to his fortune and keep any one of them from rivalling him, but the rank then measures their standing with him rather than their fitness to command, and they compete for his notice.",
+      inBrief: {
+        strength:
+          "The batons rewarded twenty years of victories, tied the Republic’s generals to the new Empire and kept any one of them from standing above the rest.",
+        shadow:
+          "A rank without authority taught the marshals to compete for one man’s favour, and gave none of them a right to command another.",
+      },
+      moment: {
+        text: "On 19 May 1804, Dunn-Pattison writes, the official gazette named the first marshals of the Empire: fourteen on the active list and four old generals placed in the Senate as honorary marshals, with two batons held back as a reward for future service. He says Napoleon told Roederer that he gave his lieutenants lofty titles so that they could not object to his own, and told the marshals that their rank was merely a civil distinction at his court, carrying no authority: on the battlefield they were generals. Dunn-Pattison gives no source for either remark. The list, he says, caused surprise and dissatisfaction: Masséna received the congratulations with a grunt, one of fourteen, while Macdonald, Marmont, Victor and others thought they should have been on it.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "introduction, pp. ix–xi" }],
+      },
+      episodes: [
+        {
+          title: "How the list was made",
+          text: "Dunn-Pattison explains the choice name by name. Republicans who could not forget their principles were left out, except Jourdan, too great a soldier to pass over. Masséna was there as the greatest soldier of France; Berthier, Murat and Lannes for talent and devotion; Soult, Ney, Davout and Mortier as the coming men of the camps on the Channel; Bessières for a devotion that made him priceless as a subordinate. Augereau and Bernadotte received batons to keep them quiet. Moncey, Brune, Kellermann, Pérignon and Sérurier, whom he calls fortunate mediocrities, stood for the Republic’s victories, and Lefebvre for its extreme wing. Macdonald, Victor, Gouvion Saint-Cyr and Suchet, all able, were in disgrace.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "introduction, pp. x–xi" }],
+          battleSlugs: [],
+        },
+        {
+          title: "Glory he would not share",
+          text: "The titles that followed named marshals after their victories: Ney after Elchingen, Davout after Auerstedt, Lannes after Montebello, Masséna after Rivoli, Kellermann after Valmy. Soult wanted to be Duke of Austerlitz, Dunn-Pattison writes, and was refused: the Emperor would not share the glory of that day. After Jena the bulletin left out almost all that Lannes’s corps had done, and Dunn-Pattison thinks Lannes would have given up his command had peace followed. When he called Murat a mountebank, Napoleon answered that it was he alone who gave them both their glory and their success.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. V, VI" }],
+          battleSlugs: ["austerlitz", "jena-auerstedt"],
+        },
+        {
+          title: "Rivals",
+          text: "The rank made the marshals equals, and equals competed. Dunn-Pattison records Ney’s jealousy around Ulm, and at Jena an attack launched before the other corps were in position that Lannes and Soult had to rescue. Lannes, by his account, never overcame his jealousy of his fellow marshals: when Napoleon placed Bessières under him at Aspern-Essling, Lannes sent a junior aide to tell him to charge home, an insult before the army. Lannes himself, the same book says, refused due praise to his fellow generals after Pultusk, and Murat stooped to anything to injure his rivals Lannes and Prince Eugène.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. II, VI, VII" }],
+          battleSlugs: ["jena-auerstedt", "aspern-essling"],
+        },
+        {
+          title: "Batons earned later",
+          text: "Eight more batons followed, and Dunn-Pattison reads them as rewards for service. Victor was restored to favour; after Wagram Macdonald, Oudinot and Marmont received theirs, Suchet for Spain, Gouvion Saint-Cyr for Russia; Poniatowski was sent his on the field of Leipzig, and Grouchy received the last in 1815, to fill a vacancy left by marshals who would not abandon the king. Macdonald had been out of favour since 1800, Dunn-Pattison says, because Bonaparte counted him among Moreau’s friends; it took a war to bring him back.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "introduction, pp. xi–xii; ch. IX" }],
+          battleSlugs: ["wagram", "leipzig"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Napoleon, as Dunn-Pattison reports him",
+          stake:
+            "A new emperor building a court out of the Republic’s generals; the words reach us without a source.",
+          says: "The rank was a civil distinction that gave the marshals honour at court but no authority; in the field they were his generals.",
+          refs: [{ source: 0, locator: "introduction, p. x" }],
+        },
+        {
+          who: "Masséna, as Dunn-Pattison reports him",
+          stake:
+            "The most successful of the new marshals, who thought himself a peer of Bonaparte, in an unreferenced anecdote.",
+          says: "The honour was diluted: he was one of fourteen.",
+          refs: [{ source: 0, locator: "introduction, p. xi" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake: "A British biographer hostile to Napoleon.",
+          says: "Napoleon’s aim was to bind his lieutenants’ honours to his own fortune and to keep any servant from growing great enough to threaten him.",
+          refs: [{ source: 0, locator: "introduction, pp. ix–x" }],
+        },
+        {
+          who: "Lannes, as Dunn-Pattison reports him",
+          stake:
+            "A marshal and old friend, quarrelling with the Emperor over credit for a victory.",
+          says: "He was being denied his due share in the honours of the day.",
+          refs: [{ source: 0, locator: "ch. VI" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "As a design, the batons did several things at once. A shared rank gave each man honour without making any one of them a rival; titles named after battles Napoleon had planned tied each reputation to his; the bulletins that told France who had done what were issued in his name. Dunn-Pattison sees this as calculation, and the evidence he gives fits it, though his strongest quotations are unreferenced.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "introduction; chs. V, VI" }],
+        },
+        {
+          text: "The design had a price in command. A marshal outranked every general but no other marshal, so when one had to serve under another the rank gave no rule for it, and rivalry filled the gap: Lannes and Bessières at Aspern-Essling, and in 1813 Oudinot serving under Ney at Dennewitz, after Ney had replaced him, as the autumn of 1813 shows.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. VI, XXIII" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "Incentives and intrinsic motivation",
+          base: "meta-analysis",
+          text: "Dunn-Pattison quotes Napoleon’s view that ambition is the chief motive force of humanity and that a man puts forth his best powers in proportion to his hopes of advancement. A meta-analysis of forty years of studies found that incentives and intrinsic motivation both predict performance and are not necessarily opposed: incentives better predicted how much people did, intrinsic motivation how well they did it, and intrinsic motivation mattered less when the incentive was tied directly to performance. Read against the batons, it suggests that rewards could buy effort without supplying the judgement that an independent command would need.",
+          evidence: "interpretation",
+          refs: [{ source: 1 }],
+          limit:
+            "The studies come from school, work and sport, read here only in abstract; none concerns honours in war, and they cannot say what moved any marshal.",
+        },
+      ],
+      shadow: {
+        text: "Dunn-Pattison is a hostile witness, and the Roederer conversation and the speech on the civil distinction come only from him. The batons also rewarded real achievement: Masséna, Davout and Lannes had earned theirs, and the later batons went to men who had proved themselves in the field, Macdonald among them despite Napoleon’s suspicion. And the design did not stop the marshals acting together when it mattered to them: in 1814 they told him to abdicate.",
+        evidence: "interpretation",
+        refs: [{ source: 0, locator: "introduction; chs. III, VIII, IX" }],
+      },
+      counterCase: {
+        text: "Alexander had no batons. Arrian, following Ptolemy, says Parmenion was held in very great respect by the king and by all the army, Macedonians and Greek allies alike, whom he often commanded at Alexander’s order. When his son Philotas was convicted of keeping silent about a plot, Alexander sent letters to the generals under Parmenion in Media, and they killed him: perhaps, Arrian says, because Alexander could not believe the father had no part in it, or because Parmenion would be dangerous if he survived his son’s execution. A single great subordinate with a standing of his own in the army was a danger his king removed by killing him; Napoleon’s shared rank kept any marshal from such standing, and none was killed for it.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }],
+        commanderSlug: "parmenion",
+        battleSlugs: ["gaugamela"],
+      },
+      cost: {
+        text: "The rivalries the rank sharpened were paid for in the field. At Jena, by Dunn-Pattison’s account, Ney’s jealousy of his fellow marshals sent his corps forward before the others were in place, and his isolated attack was beaten back until Lannes and Soult came up. The men of his leading battalions paid for a competition that was meant to make the marshals loyal.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "ch. VII" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "A leader honours a group of senior people at once with the same title.",
+          "Credit for shared success is announced by the leader alone.",
+        ],
+        failsWhen: [
+          "The title carries authority and clear responsibilities of its own.",
+          "Someone other than the leader records who did what.",
+        ],
+        questions: [
+          "What do the titles in your organisation reward: past results, loyalty or the ability to do the next job?",
+          "Who decides how credit for a shared success is divided, and do the people who share it trust that?",
+          "When two of your senior people of equal rank must work together, which of them decides?",
+        ],
+      },
+      bearsOn:
+        "This lesson gives the system answer its first ground. The batons bound the marshals to Napoleon and made them rivals for his notice; the rank gave honour but no authority over one another, and the record of credit was written at his headquarters. Men chosen and rewarded this way were made to serve him, not to command each other, which is what 1813 would demand.",
+      questions: [
+        {
+          prompt:
+            "According to Dunn-Pattison, how many marshals were named on 19 May 1804, and how?",
+          choices: [
+            "Twenty-six, all on the active list.",
+            "Fourteen on the active list and four honorary marshals in the Senate, with two batons held back.",
+            "Eighteen generals of the Army of Italy.",
+          ],
+          answer: 1,
+          explanation:
+            "The later eight batons brought the total to twenty-six by 1815.",
+        },
+        {
+          prompt:
+            "Why, by Dunn-Pattison’s account, was Soult disappointed in his title?",
+          choices: [
+            "He wanted to be Duke of Austerlitz, and the Emperor would not share the glory of that day.",
+            "He was given no title.",
+            "He wanted to be a king.",
+          ],
+          answer: 0,
+          explanation:
+            "Titles named after victories tied a marshal’s fame to battles Napoleon had planned; Austerlitz he kept for himself.",
+        },
+        {
+          prompt:
+            "What does the meta-analysis read for this lesson suggest about rewards?",
+          choices: [
+            "Rewards always destroy motivation.",
+            "Incentives and intrinsic motivation both predict performance; incentives better predict how much is done, intrinsic motivation how well.",
+            "Only rewards matter.",
+          ],
+          answer: 1,
+          explanation:
+            "The finding is general and comes from school, work and sport; the lesson uses it only as a suggestion.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "You are Napoleon in May 1804, with eighteen batons to give. Draw up your list and say what each choice is meant to achieve: reward, reassurance, or the next war.",
+        guidance:
+          "Use Dunn-Pattison’s account of the choices and the profiles of the marshals. Then compare your list with his, and say which of his reasons you can check and which rest on his word alone.",
+      },
+      sources: [s.dp, s.cerasoli, s.arrian326],
+    },
+    {
+      slug: "the-republics-generals",
+      title: "The Republic’s generals: where the marshals were made",
+      part: "Making a marshal",
+      themes: ["organisation", "succession"],
+      people: [
+        "francois-christophe-kellermann",
+        "jean-baptiste-jourdan",
+        "jean-mathieu-philibert-serurier",
+        "pierre-francois-charles-augereau",
+        "andre-massena",
+        "francois-joseph-lefebvre",
+        "dominique-catherine-de-perignon",
+        "bon-adrien-jeannot-de-moncey",
+        "guillaume-marie-anne-brune",
+        "jacques-etienne-macdonald",
+        "louis-alexandre-berthier",
+      ],
+      claim:
+        "When an army’s leaders are formed by long service in subordinate places and then by years of continuous war, it can produce many able executors quickly, but unless someone deliberately teaches the next level of command, few of them will be ready to command alone.",
+      inBrief: {
+        strength:
+          "The Republic’s wars gave France a generation of commanders who had learned their trade in the ranks and in the field, and who obeyed and fought superbly.",
+        shadow:
+          "Most had learned to obey, and nobody taught them to command armies; the habit that made them good subordinates kept many of them from becoming more.",
+      },
+      moment: {
+        text: "Dunn-Pattison counts the origins of the twenty-six. Nine had held commissions in the royal army, from lieutenant-general down to lieutenant; one was a Polish prince who had been an Austrian officer; one had passed the artillery school and refused a commission; eleven had begun as private soldiers in the old army, and nine of those had become sergeants; four had no military training at all. The old army’s sergeants, he argues, had run their companies while their officers stayed away, and it was this class that saved France when the officers emigrated. Then came more than twenty years of almost continuous war, which he calls the finest school the world had seen for an apprenticeship in arms.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "introduction, pp. xii–xvii" }],
+      },
+      episodes: [
+        {
+          title: "Italy, 1796: the older generals",
+          text: "When Bonaparte took command of the Army of Italy in 1796, his divisional generals were older soldiers of the Republic. Dunn-Pattison says he judged Sérurier, a stern disciplinarian of the old royal army, at once: years of subordination had entered the old soldier’s soul, so that he would obey orders exactly but could never be trusted with an independent command. That was what Bonaparte most needed: Sérurier won Mondovi, by Bonaparte’s own report to the Directory, and held the siege of Mantua. Augereau, a former sergeant, protested wildly against raising the siege before Castiglione; Bonaparte ignored his advice but left the first attack to him, and he did it well.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. XV, XXV" }],
+          battleSlugs: ["montenotte", "castiglione"],
+        },
+        {
+          title: "The honorary four",
+          text: "Of the Republic’s older generals, four were made honorary marshals in the Senate. Kellermann had held the line at Valmy in 1792, though Dunn-Pattison blames him for massing his infantry behind his guns and says that neither he nor Dumouriez at first understood what they had done; he became Duke of Valmy. Sérurier was made governor of the Invalides and, apart from a short time in command of the National Guard of Paris, never employed in the field. The past was honoured; the commands went to others.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "introduction, p. x; chs. XXI, XXV" }],
+          battleSlugs: [],
+        },
+        {
+          title: "Talent left out",
+          text: "In 1804, Dunn-Pattison writes, the Republic’s great generals were dead, exiled, branded traitors or out of favour: Moreau a traitor, Hoche, Kléber and Desaix dead, Carnot in voluntary exile, and Macdonald, Victor, Gouvion Saint-Cyr, Suchet and Lecourbe in more or less disgrace. Macdonald had crossed the Splügen in winter with the Army of the Grisons, but Bonaparte counted him among Moreau’s friends. It was 1809 before he received a command and, after Wagram, his baton.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "introduction, p. xi; ch. IX" }],
+          battleSlugs: ["wagram"],
+        },
+        {
+          title: "Did Napoleon train them?",
+          text: "Keefe sets out the disagreement. Napoleon himself thought his marshals failed alone because they had lost their self-confidence; Chandler, the most popular view, says Napoleon failed to train his subordinates in the art of war; Dodge blames their lack of genius; Marbot, Napoleon’s choice of marshals and his lack of support. Keefe answers that the letters Napoleon sent his marshals were detailed instruction, and that he did try to train them. What none of the sources read describes is a school for the command of armies.",
+          evidence: "interpretation",
+          refs: [{ source: 1, locator: "introduction; conclusion" }],
+          battleSlugs: [],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Dunn-Pattison, 1909",
+          stake:
+            "A British officer-historian who believed in professional training, writing a century later.",
+          says: "Born soldiers are scarce; except for one in a million, the art of war is learned only by years of patient work in a subordinate position.",
+          refs: [{ source: 0, locator: "introduction, p. xii" }],
+        },
+        {
+          who: "Bonaparte, in his report on Mondovi, as Dunn-Pattison gives it",
+          stake:
+            "A young commander crediting a subordinate he did not trust alone.",
+          says: "The victory was due entirely to Sérurier.",
+          refs: [{ source: 0, locator: "ch. XXV" }],
+        },
+        {
+          who: "Augereau in 1814, as Dunn-Pattison reports him",
+          stake:
+            "A marshal who had just abandoned the Emperor, claiming the credit for his early victory.",
+          says: "Only his firmness had made Bonaparte fight at Castiglione instead of retreating; Dunn-Pattison says this is untrue.",
+          refs: [{ source: 0, locator: "ch. XV" }],
+        },
+        {
+          who: "Keefe, 1994–95",
+          stake:
+            "A US Army officer reviewing the explanations of the marshals’ failures.",
+          says: "Napoleon did try to train his subordinates through his guidance; the explanations that blame his training or their genius are incomplete.",
+          refs: [{ source: 1, locator: "introduction; conclusion" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "The school of the Republic was selective in a particular way. It promoted men who could hold a position, lead a charge, keep a division together and obey quickly; Bonaparte’s method of war needed exactly that. Sérurier’s case shows that Bonaparte saw the limit and used it: he gave the obedient general the tasks that needed obedience. The danger came later, when the same men, or men formed in the same way, were given armies.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. XV, XXV" }],
+        },
+        {
+          text: "The other path was to form commanders on purpose. On the other side Prussia, beaten in 1806, did that under Scharnhorst, as the counter-case shows. In France the selection of 1804 left several of the ablest independent commanders of the Republic out of favour for years; they came back when the wars demanded them, and Macdonald, Suchet and Gouvion Saint-Cyr would command alone with mixed results.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "introduction, p. xi" }, { source: 2 }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on how skill is acquired through long practice and on how habits formed in one role carry into another might bear on Dunn-Pattison’s argument, but none was read for this volume. The lesson rests on the historians’ accounts.",
+          evidence: "interpretation",
+          refs: [],
+          limit:
+            "No mechanism is offered; Dunn-Pattison’s view that the art of war is learned slowly in subordinate places is his judgement, not a finding.",
+        },
+      ],
+      shadow: {
+        text: "Dunn-Pattison’s phrase for five of the honorary and older marshals, fortunate mediocrities, is a ranking that the sources read do not test, and his own chapters credit Sérurier at Mondovi and Kellermann at Valmy. The same school also formed Masséna, Davout and Suchet, who commanded alone with success. And a school is no guarantee: Scharnhorst served in the Prussian army that was broken in 1806.",
+        evidence: "interpretation",
+        refs: [
+          { source: 0, locator: "introduction, p. xi; chs. XXI, XXV" },
+          { source: 2 },
+        ],
+        battleSlugs: ["jena-auerstedt"],
+      },
+      counterCase: {
+        text: "Gerhard von Scharnhorst, a farmer’s son from Hanover, spent his early career teaching in military schools and writing a handbook for officers. In Prussian service from 1801, Kunisch writes in German, he founded a military society with younger officers that became the seed of the war academy of 1810, and directed a school for young officers whose pupils included Clausewitz. After the defeat of 1806 he led the commission that reformed the army, questioned the nobility’s hold on the officer corps and, in 1813, served as Blücher’s chief of staff until he was mortally wounded at Grossgörschen. He set out to form the next generation of commanders on purpose.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }],
+        commanderSlug: "gerhard-von-scharnhorst",
+        battleSlugs: ["lutzen-1813"],
+      },
+      cost: {
+        text: "The Republic’s school was paid for in lives, generals’ among them. Dunn-Pattison writes that in its first years the incompetent and the unfortunate were weeded out by the guillotine, and that Berthier himself was dismissed as a suspect for the whole of 1793. The soldiers who learned their trade in twenty years of war paid more.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "introduction, p. xiv; ch. I" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "Senior people have been promoted for doing the job below well.",
+          "Nobody in the organisation is charged with preparing people for the next level.",
+        ],
+        failsWhen: [
+          "The organisation deliberately teaches the next level of responsibility.",
+          "The work at the next level is much like the work below it.",
+        ],
+        questions: [
+          "Who in your organisation learned to lead by obeying well, and has anyone taught them to decide alone?",
+          "Whom are you leaving out because of whose friends they are?",
+          "What would a school for your next generation of leaders teach?",
+        ],
+      },
+      bearsOn:
+        "This lesson weighs the talent answer against the system answer. The marshals had talent, formed in the ranks and in the field; the Republic’s war and Bonaparte’s method rewarded obedience and quick execution, and nobody taught the command of armies. Keefe disputes that Napoleon failed to train them; the sources read agree only that the training was his letters, not a school.",
+      questions: [
+        {
+          prompt:
+            "What did Bonaparte conclude about Sérurier in 1796, according to Dunn-Pattison?",
+          choices: [
+            "That he should command the army.",
+            "That he would obey orders exactly but could never be trusted with an independent command.",
+            "That he was too old to serve.",
+          ],
+          answer: 1,
+          explanation:
+            "Bonaparte used him for what he could do, and credited him with Mondovi.",
+        },
+        {
+          prompt:
+            "What did Scharnhorst do that the lesson sets against the French case?",
+          choices: [
+            "He founded a society and a school for officers that led to the Prussian war academy, and reformed the army after 1806.",
+            "He won Valmy.",
+            "He refused to serve under Blücher.",
+          ],
+          answer: 0,
+          explanation:
+            "Kunisch describes him as a new type of professional officer who formed others on purpose.",
+        },
+        {
+          prompt:
+            "Which explanation of the marshals’ failures does Keefe attribute to Chandler?",
+          choices: [
+            "That they lacked genius.",
+            "That Napoleon failed to train his subordinates in the art of war.",
+            "That they were badly supplied.",
+          ],
+          answer: 1,
+          explanation:
+            "Keefe disputes it: Napoleon’s letters were detailed instruction.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "Design a course for Napoleon’s divisional generals in 1805 that would prepare them to command an army of several corps alone. What would it teach, and who would teach it?",
+        guidance:
+          "Use what the sources say about how the marshals learned, and what Scharnhorst did in Prussia. Say what Napoleon’s way of war would have lost if his generals had been taught to think for themselves.",
+      },
+      sources: [s.dp, s.keefe, s.kunisch],
+    },
+    {
+      slug: "under-his-eye",
+      title: "Under his eye: corps, cavalry and Guard",
+      part: "Under his eye",
+      themes: ["organisation", "judgement"],
+      people: [
+        "jean-de-dieu-soult",
+        "joachim-murat",
+        "jean-lannes",
+        "michel-ney",
+        "jean-baptiste-bessieres",
+        "pierre-francois-charles-augereau",
+        "louis-nicolas-davout",
+        "edouard-mortier",
+      ],
+      claim:
+        "When a chief plans the battle himself and gives each subordinate one part of it under his eye, the subordinates can excel at that part, but their record shows little of how they would decide alone, because the hardest judgements were his.",
+      inBrief: {
+        strength:
+          "From Austerlitz to Friedland the marshals fought their corps, their cavalry and the Guard as well as any subordinates in Europe.",
+        shadow:
+          "The plan, the timing and the reserve were Napoleon’s; the marshals’ fame grew in battles whose hardest decisions they did not have to make.",
+      },
+      moment: {
+        text: "At Austerlitz on 2 December 1805 Napoleon drew back his right under Davout and invited the allies to attack it. Soult, commanding the centre, waited: Dunn-Pattison writes that despite the entreaties of his subordinates and even the Emperor’s commands, he would not open his attack until he saw that the Russian left was hopelessly committed. Then he struck. In the same book, Murat’s cavalry gave a decisive stroke that day, as it did at Jena and Eylau. Soult asked afterwards to be Duke of Austerlitz, and was refused.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. II, V" }],
+      },
+      episodes: [
+        {
+          title: "Austerlitz: judgement under the eye",
+          text: "Soult’s delay is the rare case in Dunn-Pattison of a marshal judging the moment himself while the Emperor watched, and being right. The design was Napoleon’s: the right drawn back under Davout, the centre held for the stroke. Within it, Soult read the signs of the fight and chose when to strike, the same quality, Dunn-Pattison says, that had first brought him forward at Fleurus.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. V, VI" }],
+          battleSlugs: ["austerlitz"],
+        },
+        {
+          title: "Jena: one corps too early",
+          text: "At Jena in 1806 Ney advanced, Dunn-Pattison writes, out of rashness and jealousy of his fellow marshals, before the other corps had taken up their positions. His isolated attack was beaten back by the Prussians, and Lannes and Soult together had to rally his battalions before the battle was won. The same campaign brought Ney a new sobriquet from Napoleon, which Dunn-Pattison gives as the Bravest of the Brave.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. VII" }],
+          battleSlugs: ["jena-auerstedt"],
+        },
+        {
+          title: "Eylau and Friedland",
+          text: "At Eylau Murat’s great cavalry charge saved Augereau’s shattered corps; Ney arrived only at nightfall and, Dunn-Pattison writes, looked at the field and called it a massacre without result. At Friedland Lannes, arriving first, saw the Russians across the Alle with the river at their backs and chose to hold them, through the night and the next morning, until the main army arrived; then Ney’s corps, ordered against the enemy’s left, drove them back into the town and the river. Both days rested on a marshal holding or striking at the moment Napoleon chose.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. II, VI, VII" }],
+          battleSlugs: ["eylau", "friedland"],
+        },
+        {
+          title: "The Guard held back",
+          text: "Bessières commanded the cavalry of the Guard and did his greatest work, Dunn-Pattison says, in an office in Paris, organising and disciplining it. At Borodino, the army believed, it was his appeal, that the Emperor was seven hundred leagues from Paris, that kept Napoleon from sending in the Guard, and so let the Russians escape destruction. The first volume’s lesson on the last reserve reads the same decision from Napoleon’s side.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XVIII" }],
+          battleSlugs: ["borodino"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Napoleon at St Helena, as Dunn-Pattison quotes him",
+          stake:
+            "The commander judging the men who served him, after his fall.",
+          says: "Murat was a paladin in the field and devoted to him, but without him he was nothing: left to himself, a man without judgement.",
+          refs: [{ source: 0, locator: "ch. II" }],
+        },
+        {
+          who: "Jomini, Ney’s former chief of staff, as Dunn-Pattison quotes him",
+          stake:
+            "A staff officer and military theorist who had served under Ney.",
+          says: "Ney’s best qualities diminished in proportion as the extent of his command increased his responsibility; admirable on the battlefield, he was less sure of himself away from the enemy.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+        {
+          who: "Dunn-Pattison on Bessières",
+          stake:
+            "A British biographer, more sympathetic to Bessières than to most.",
+          says: "As a subordinate he was sound; as an independent commander he failed, and his reputation suffered whenever his chief was not close at hand to stiffen him.",
+          refs: [{ source: 0, locator: "ch. XVIII" }],
+        },
+        {
+          who: "Napoleon, as Keefe reports him",
+          stake: "The commander explaining why his lieutenants failed alone.",
+          says: "They had lost their self-confidence.",
+          refs: [{ source: 1, locator: "introduction" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "In the battles from 1805 to 1807 Napoleon chose the ground, the moment and the use of the reserve; the corps commanders fought their corps within his design, and his aides watched them for him. Judged by what each marshal had to decide, the work was hard but bounded: hold until he comes, strike when he says, pursue. Keefe’s conclusion about 1813 is the other side of this: the later war needed men who could detach themselves from lower-level command, and none of the marshals had been prepared for it.",
+          evidence: "interpretation",
+          refs: [
+            { source: 1, locator: "conclusion" },
+            { source: 0, locator: "chs. II, V, VI, VII" },
+          ],
+        },
+        {
+          text: "What the marshals did when left alone is the better evidence of their judgement. Dunn-Pattison records Murat failing to find the enemy before Ulm and making no headway against the Russians beyond the Vistula; Bessières unable in Spain to commit his whole force; but Lannes winning his first independent fight at Montebello in 1800 against a larger force. The record under the eye did not predict these results in either direction.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. II, VI, XVIII" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on how close direction by a leader affects subordinates’ initiative and confidence might bear on Napoleon’s own explanation, that his lieutenants lost their self-confidence, but none was read for this volume. The lesson rests on the historians’ accounts.",
+          evidence: "interpretation",
+          refs: [],
+          limit:
+            "No mechanism is offered; ‘lost self-confidence’ is Napoleon’s explanation as Keefe reports it, not a finding.",
+        },
+      ],
+      shadow: {
+        text: "The claim can become Napoleon’s own excuse: ‘without me he was nothing’ is a verdict of St Helena, by a man explaining his fall. Under his eye the marshals did make judgements, as Soult did at Austerlitz and Lannes at Friedland, and some were strong alone: Lannes at Montebello, and Davout at Auerstedt, the next lesson. And these portraits come from one British biographer quoting Napoleon and Jomini, both with their own reasons.",
+        evidence: "interpretation",
+        refs: [
+          { source: 0, locator: "chs. II, V, VI" },
+          { source: 1, locator: "introduction" },
+        ],
+        battleSlugs: ["jena-auerstedt"],
+      },
+      counterCase: {
+        text: "James Longstreet served under a chief who heard argument. Piston writes that he was Lee’s second-in-command and intimate confidant, with few peers and no superiors as a corps commander; at Gettysburg he urged Lee to disengage after the first day, and on 3 July Lee countermanded his efforts to manoeuvre round the Union left and ordered the assault on the centre. Sent west in 1863, he drove half the Union army from the field at Chickamauga, then quarrelled with Bragg and, as an independent commander, failed to take Knoxville. A chief who allowed open dissent still produced a corps commander who did not succeed alone, so the pattern is not only Napoleon’s system.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }],
+        commanderSlug: "james-longstreet",
+        battleSlugs: ["gettysburg"],
+      },
+      cost: {
+        text: "The battles fought this way were costly as well as brilliant. Ney’s exclamation over the field of Eylau, a massacre without result, is Dunn-Pattison’s; Augereau’s corps was shattered there before Murat’s charge; at Friedland the Russians were driven into the river with the town at their backs. The corps that held and struck on Napoleon’s timing paid for each stroke.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. II, VI, VII" }],
+      },
+      transfer: {
+        holdsWhen: [
+          "Your senior people have succeeded mostly on work you planned and timed.",
+          "You are about to give one of them a whole operation of their own.",
+        ],
+        failsWhen: [
+          "They have already run something alone, where nobody was watching.",
+          "The new task is the same in kind as the part they ran before.",
+        ],
+        questions: [
+          "Which of your best people have only succeeded on your plans?",
+          "When did each last make a hard decision you did not see first?",
+          "How could you test their judgement before the stakes are high?",
+        ],
+      },
+      bearsOn:
+        "This lesson sharpens the volume’s question. Under Napoleon’s eye the marshals won, but the hardest judgements were his, so their success there is weak evidence of talent for independent command; Napoleon’s own explanation, lost self-confidence, places the fault in them. Longstreet’s case suggests that the step from a part to the whole was hard under any chief, which points to the problem, not only the system.",
+      questions: [
+        {
+          prompt:
+            "What did Soult do at Austerlitz, according to Dunn-Pattison?",
+          choices: [
+            "He attacked at dawn as ordered.",
+            "He refused to open his attack, despite entreaties and even the Emperor’s commands, until he saw the Russian left committed.",
+            "He retreated.",
+          ],
+          answer: 1,
+          explanation:
+            "A judgement made under the eye, within Napoleon’s design, and right.",
+        },
+        {
+          prompt: "What does Jomini say of Ney, as Dunn-Pattison quotes him?",
+          choices: [
+            "That his best qualities diminished as the extent of his command increased his responsibility.",
+            "That he was a great strategist.",
+            "That he should never have been a marshal.",
+          ],
+          answer: 0,
+          explanation:
+            "Jomini had been Ney’s chief of staff; his view anticipates Dennewitz.",
+        },
+        {
+          prompt: "Why does the lesson use Longstreet as a counter-case?",
+          choices: [
+            "Because he never served under Lee.",
+            "Because under a chief who heard argument he was an excellent corps commander but failed alone at Knoxville, so the pattern is not only Napoleon’s.",
+            "Because he won every independent command.",
+          ],
+          answer: 1,
+          explanation:
+            "Piston’s account shows the same gap between corps and independent command in another army.",
+        },
+      ],
+      sourceCheck: {
+        question: "Why did the marshals who shone under Napoleon fail alone?",
+        witnesses: [
+          {
+            label: "Napoleon, as Keefe reports him",
+            claim: "They had lost their self-confidence.",
+          },
+          {
+            label: "Chandler, as Keefe reports him",
+            claim: "Napoleon failed to train his subordinates.",
+          },
+          {
+            label: "Jomini on Ney, as Dunn-Pattison quotes him",
+            claim: "His best qualities diminished as his responsibility grew.",
+          },
+        ],
+        prompt:
+          "What can the record under his eye tell you about this question?",
+        options: [
+          {
+            text: "That they were good commanders, so the failures must be bad luck.",
+            feedback:
+              "Their success under his eye was real, but it was success at a part of the battle he had designed.",
+          },
+          {
+            text: "Little on its own: it shows them executing his designs well, so their independent commands are the evidence that decides between the explanations.",
+            feedback:
+              "The record under the eye cannot distinguish lost confidence, missing training and limited talent; the independent commands can.",
+            best: true,
+          },
+          {
+            text: "That Napoleon was right: they had lost their confidence.",
+            feedback:
+              "That is Napoleon’s explanation of his own lieutenants, and he had reasons to prefer it.",
+          },
+        ],
+        battleSlug: "austerlitz",
+      },
+      seminar: {
+        prompt:
+          "Choose one marshal and write two short reports on him for Napoleon in 1807: one on his conduct in battle, one on whether he should be given an independent command. Say what evidence you would need for the second that you do not have.",
+        guidance:
+          "Use Dunn-Pattison’s chapters on Soult, Murat, Lannes, Ney or Bessières up to 1807. Do not use what happened later except to check your second report afterwards.",
+      },
+      sources: [s.dp, s.keefe, s.pistonLongstreet],
     },
     {
       slug: "the-autumn-of-1813",

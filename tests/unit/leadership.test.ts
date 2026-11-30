@@ -360,10 +360,13 @@ describe("the marshals volume", () => {
       "napoleon-bonaparte",
     );
   });
-  it("lists its pilot lessons in curriculum order", () => {
+  it("lists its lessons so far in curriculum order", () => {
     expect(marshalsVolume.inProgress).toBeDefined();
     expect(marshalsVolume.lessons.map((l) => l.slug)).toEqual([
       "how-to-read-the-marshals",
+      "the-batons-of-1804",
+      "the-republics-generals",
+      "under-his-eye",
       "the-autumn-of-1813",
       "the-hundred-days",
     ]);

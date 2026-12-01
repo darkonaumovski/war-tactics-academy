@@ -134,6 +134,27 @@ export function CommanderCard({ commander }: { commander: CommanderListing }) {
     </Link>
   );
 }
+// Links from a page to the advanced Academy lessons that use it.
+export function AcademyLinks({
+  label,
+  links,
+}: {
+  label: string;
+  links: { href: string; title: string; course: string }[];
+}) {
+  if (!links.length) return null;
+  return (
+    <p className="academy-links">
+      <span>{label}</span>
+      {links.map((l) => (
+        <Link key={l.href} href={l.href}>
+          {l.title}
+          <small>{l.course}</small>
+        </Link>
+      ))}
+    </p>
+  );
+}
 export function Sources({ sources }: { sources: Source[] }) {
   return (
     <section className="sources" id="sources">

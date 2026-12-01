@@ -2422,6 +2422,25 @@ progress::-moz-progress-bar {
   gap: 6px;
   align-items: center;
 }
+.academy-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  margin: 18px 0;
+  font: 14px var(--font-sans);
+}
+.academy-links span {
+  color: var(--muted);
+}
+.academy-links a {
+  color: var(--gold);
+}
+.academy-links small {
+  margin-left: 6px;
+  font-size: 11px;
+  color: var(--muted);
+}
 .advanced-studies {
   margin-top: 55px;
 }

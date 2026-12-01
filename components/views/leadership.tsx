@@ -22,7 +22,8 @@ import {
   leadershipProblems,
   problemsForLesson,
 } from "../../data/leadership/problems";
-import { Heading, Breadcrumbs, Sources } from "../ui";
+import { AcademyLinks, Heading, Breadcrumbs, Sources } from "../ui";
+import { academyLessonsUsing } from "../../lib/academy-links";
 import { CourseProgress, LessonStatus } from "../persistence-ui";
 import { Quiz, SourceCheck } from "../learning";
 const progressKey = (v: LeadershipVolume) => `leadership/${v.commanderSlug}`;
@@ -381,6 +382,10 @@ export function LeadershipComparePage() {
             </div>
             <p>{p.note}</p>
           </div>
+          <AcademyLinks
+            label="Discuss this problem in the Academy:"
+            links={academyLessonsUsing(`/leadership/compare#${p.slug}`)}
+          />
         </section>
       ))}
     </div>
@@ -551,6 +556,12 @@ export function LeadershipLessonPage({
         <p className="leadership-question">{v.question}</p>
         <p>{l.bearsOn}</p>
         <CompareLinks volume={v.commanderSlug} lesson={l.slug} />
+        <AcademyLinks
+          label="Studied in the Academy:"
+          links={academyLessonsUsing(
+            `/leadership/${v.commanderSlug}/${l.slug}`,
+          )}
+        />
       </div>
       <Quiz lesson={l} courseSlug={progressKey(v)} />
       {l.sourceCheck && <SourceCheck check={l.sourceCheck} />}

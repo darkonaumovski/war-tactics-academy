@@ -127,3 +127,40 @@ describe("advanced studies", () => {
     ).toThrow();
   });
 });
+
+describe("links back to the advanced studies", () => {
+  it("reach every advanced lesson from at least one other page", async () => {
+    const { academyLessonsUsing, academyLessonsForScenario } =
+      await import("../../lib/academy-links");
+    const reached = new Set<string>();
+    for (const v of leadershipVolumes)
+      for (const l of v.lessons)
+        academyLessonsUsing(`/leadership/${v.commanderSlug}/${l.slug}`).forEach(
+          (x) => reached.add(x.href),
+        );
+    for (const p of leadershipProblems)
+      academyLessonsUsing(`/leadership/compare#${p.slug}`).forEach((x) =>
+        reached.add(x.href),
+      );
+    for (const s of scenarios)
+      academyLessonsForScenario(s.slug).forEach((x) => reached.add(x.href));
+    for (const c of campaigns)
+      academyLessonsUsing(`/campaigns/${c.slug}`).forEach((x) =>
+        reached.add(x.href),
+      );
+    const all = advancedCourses.flatMap((c) =>
+      c.lessons.map((l) => `/academy/${c.slug}/${l.slug}`),
+    );
+    expect(all.filter((h) => !reached.has(h))).toEqual([]);
+  });
+  it("send each comparison problem to its seminar", async () => {
+    const { academyLessonsUsing } = await import("../../lib/academy-links");
+    for (const p of leadershipProblems)
+      expect(
+        academyLessonsUsing(`/leadership/compare#${p.slug}`).map(
+          (x) => x.course,
+        ),
+        p.slug,
+      ).toEqual(["Reading Across the Volumes"]);
+  });
+});

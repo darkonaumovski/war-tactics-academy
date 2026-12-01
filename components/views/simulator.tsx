@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, Info } from "lucide-react";
 import type { Catalog, Scenario } from "../../lib/types";
-import { Heading, Breadcrumbs, Sources } from "../ui";
+import { academyLessonsForScenario } from "../../lib/academy-links";
+import { AcademyLinks, Heading, Breadcrumbs, Sources } from "../ui";
 import { BattleMap } from "../battle-map";
 import { ScenarioStatus } from "../persistence-ui";
 import { DecisionExercise } from "../learning";
@@ -65,6 +66,10 @@ export function ScenarioPage({
         title={s.title}
       />
       <DecisionExercise scenario={s} />
+      <AcademyLinks
+        label="Taken in sequence in the Academy:"
+        links={academyLessonsForScenario(s.slug)}
+      />
       <h2>Examine the historical setting</h2>
       <p className="muted">
         This replay describes the known sequence. If you want to reason from the

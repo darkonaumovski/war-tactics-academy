@@ -12,7 +12,15 @@ import { eras } from "../../data/catalog";
 import { collections } from "../../data/collections";
 import { battleListing } from "../../lib/projections";
 import { RouteMap } from "../route-map";
-import { Heading, SectionTitle, BattleCard, Breadcrumbs, Sources } from "../ui";
+import {
+  AcademyLinks,
+  Heading,
+  SectionTitle,
+  BattleCard,
+  Breadcrumbs,
+  Sources,
+} from "../ui";
+import { academyLessonsUsing } from "../../lib/academy-links";
 export function WarsPage({ c }: { c: Catalog }) {
   return (
     <div className="page-container">
@@ -226,6 +234,10 @@ export function CampaignPage({
         </section>
       </div>
       {x.details && <CampaignNarrative details={x.details} battles={battles} />}
+      <AcademyLinks
+        label="Its sources are weighed in the Academy:"
+        links={academyLessonsUsing(`/campaigns/${x.slug}`)}
+      />
       <SectionTitle
         number="↳"
         title="Engagements"

@@ -49,28 +49,33 @@ export function AboutPage() {
           explain trade-offs. The alternatives are counterfactual; we do not
           claim to calculate what would have happened. Lesson completion
           measures participation and stores your best quiz score, not mastery
-          certification.
+          certification. Advanced lessons ask for a short written judgement
+          instead of a quiz; their model answers are drawn only from pages on
+          this site, and a strong answer can differ from them. Nothing in them
+          is scored.
         </p>
         <h2>Leadership lessons</h2>
         <p>
           Each leadership lesson tests one conditional claim against a single
-          career, or a single shared command, and says when it fails. A historian, a strategist and a
-          psychologist read the same events separately; the psychological
-          readings are always labelled as interpretation, state how far the
-          research behind them reaches, and never diagnose anyone. Every lesson
-          keeps the human cost in view. Sayings that cannot be traced to a named
-          origin are left out, and one record cannot prove a rule. Where
-          command was shared, each lesson asks who actually decided. Where the
-          record was written centuries after the events, each lesson names the
-          witnesses it depends on, and speeches composed by ancient historians
-          are treated as their authors’ work, not as the speakers’ words.
+          career, or a single shared command, and says when it fails. A
+          historian, a strategist and a psychologist read the same events
+          separately; the psychological readings are always labelled as
+          interpretation, state how far the research behind them reaches, and
+          never diagnose anyone. Every lesson keeps the human cost in view.
+          Sayings that cannot be traced to a named origin are left out, and one
+          record cannot prove a rule. Where command was shared, each lesson asks
+          who actually decided. Where the record was written centuries after the
+          events, each lesson names the witnesses it depends on, and speeches
+          composed by ancient historians are treated as their authors’ work, not
+          as the speakers’ words.
         </p>
         <h2>Your reading belongs to you</h2>
         <p>
-          Bookmarks, recently explored records and learning progress are saved
-          in this browser. No account is required, and no analytics are
-          installed. Clearing browser storage removes your progress. External
-          source links open publisher websites with their own policies.
+          Bookmarks, recently explored records, learning progress and written
+          answers are saved in this browser. No account is required, and no
+          analytics are installed. Clearing browser storage removes your
+          progress, unless you have downloaded a copy from My collection.
+          External source links open publisher websites with their own policies.
         </p>
         <h2>Sources and correction</h2>
         <p>

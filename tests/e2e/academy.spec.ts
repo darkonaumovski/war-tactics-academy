@@ -1036,6 +1036,34 @@ test("a seminar lesson links its model answer to the comparison notes", async ({
   await expect(page).toHaveURL(/\/leadership\/compare\/?#government-at-home$/);
   await expect(page.locator("#government-at-home")).toBeInViewport();
 });
+test("related pages link to the advanced studies that use them", async ({
+  page,
+}) => {
+  await page.goto("/leadership/julius-caesar/how-to-read-caesar");
+  await expect(
+    page
+      .locator(".academy-links")
+      .getByRole("link", { name: /The commander’s own account/ }),
+  ).toBeVisible();
+  await page.goto("/leadership/compare");
+  await expect(
+    page
+      .locator("#dissent .academy-links")
+      .getByRole("link", { name: /Who can say no/ }),
+  ).toBeVisible();
+  await page.goto("/campaigns/battle-of-britain");
+  await expect(
+    page.locator(".academy-links").getByRole("link", { name: /Numbers/ }),
+  ).toBeVisible();
+  await page.goto("/simulator/grouchy-on-18-june");
+  await page
+    .locator(".academy-links")
+    .getByRole("link", { name: /From the Katzbach to Waterloo/ })
+    .click();
+  await expect(page).toHaveURL(
+    /fourteen-decisions\/from-the-katzbach-to-waterloo\/?$/,
+  );
+});
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {

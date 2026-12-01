@@ -1,5 +1,13 @@
 # Verification record
 
+## Advanced studies in the Academy (1 December 2026)
+
+The advanced learning levels planned in `docs/ACADEMY_ADVANCED_LEVELS_PROMPT.md` were built in five phases (A1 to A5, commits `638aeae`, `8d6842b`, `c8785da`, `b5ab6e1` and this one): an Advanced studies section in the Academy with three courses and eighteen lessons. Weighing the Witnesses has six lessons of source criticism; Fourteen Decisions, 1796–1815, embeds the Napoleon collection’s fourteen decision exercises in five lessons; Reading Across the Volumes sets the comparison page’s fourteen problems as seven seminars. Each lesson asks for a written answer, saved in the browser and in the progress file, and then shows a model answer and three to five criteria; nothing is scored.
+
+How the content was checked. Before each batch, the passages it would draw on were read and listed in the plan (the "Passages" tables). Every model answer, bridge and debrief was then compared sentence by sentence with those passages, and sentences that went beyond them were rewritten: among others, Lloyd George’s verdict on Haig, the date of Haig’s “one continuous battle” despatch, the motives given for Murray’s and Cao Cao’s figures, Macdonald’s command in 1813, and two comparisons of Slim, Haig and Grant. The “look for” notes on study pages in Fourteen Decisions were checked against the study texts, and three that the studies did not support were rewritten.
+
+How the structure is tested. The course schema allows the advanced format only for courses marked Advanced and requires their readings, written task and three to five criteria. Unit tests check that every linked page exists, that model answers draw only on the lesson’s own readings and embedded exercises, that Fourteen Decisions uses each of the Napoleon collection’s exercises once in date order, that Reading Across the Volumes pairs all fourteen problems, that comparison-page anchors name real problems, and that every advanced lesson is linked from at least one other page. End-to-end tests write, save, compare, reload and download an answer, decide two embedded exercises independently on one page, follow a model answer to its comparison note, and follow the links back from a Leadership lesson, the comparison page, a campaign page and a decision exercise; one lesson of each path is in the accessibility checks.
+
 ## Phone performance on the live site, and catalog and atlas hydration (1 December 2026)
 
 ### Live measurement

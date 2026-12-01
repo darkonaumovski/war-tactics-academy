@@ -777,7 +777,10 @@ test("extended learning paths are listed and their lessons persist progress", as
       exact: true,
     }),
   ).toBeVisible();
-  await expect(page.getByText("0 of 6 lessons completed")).toBeVisible();
+  // Industrial and World Wars is the six-lesson course among the ten paths.
+  await expect(
+    page.locator(".course-grid").first().getByText("0 of 6 lessons completed"),
+  ).toBeVisible();
   await page.goto("/academy/classical-warfare");
   await page.getByRole("link", { name: /Historical siege warfare/ }).click();
   await expect(page).toHaveTitle(/Historical siege warfare/);
@@ -944,7 +947,7 @@ test("an advanced lesson saves a written answer and compares it with a model", a
   await expect(
     advanced.getByRole("heading", { name: "Weighing the Witnesses" }),
   ).toBeVisible();
-  await expect(advanced.getByText("0 of 2 lessons completed")).toBeVisible();
+  await expect(advanced.getByText("0 of 6 lessons completed")).toBeVisible();
   await page.goto("/academy/weighing-the-witnesses/the-late-witness");
   await expect(page.locator(".lesson-readings li")).toHaveCount(4);
   await expect(
@@ -977,7 +980,7 @@ test("an advanced lesson saves a written answer and compares it with a model", a
     page.getByRole("button", { name: "Save changes" }),
   ).toBeDisabled();
   await page.getByRole("link", { name: "Back to course" }).click();
-  await expect(page.getByText("1 of 2 lessons completed")).toBeVisible();
+  await expect(page.getByText("1 of 6 lessons completed")).toBeVisible();
   await page.goto("/saved");
   await expect(page.getByTestId("progress-summary")).toContainText(
     "1 written answer",

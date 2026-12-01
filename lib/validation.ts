@@ -415,7 +415,9 @@ export const leadershipProblemSchema = z
 // A path on this site (without the base path), as advanced lessons link to it.
 const sitePath = z
   .string()
-  .regex(/^\/(battles|campaigns|wars|commanders|leadership)\/[a-z0-9/-]+$/);
+  .regex(
+    /^\/(battles|campaigns|wars|commanders|leadership|simulator)\/[a-z0-9/-]+$/,
+  );
 export const courseSchema = z.array(
   z
     .object({
@@ -451,6 +453,20 @@ export const courseSchema = z.array(
               )
               .min(2)
               .optional(),
+            decisions: z
+              .array(
+                z.object({
+                  slug: z.string().min(1),
+                  before: z.string().min(1),
+                  after: z.string().min(1),
+                  lesson: z.object({
+                    href: sitePath,
+                    title: z.string().min(1),
+                  }),
+                }),
+              )
+              .min(1)
+              .optional(),
             response: z
               .object({
                 prompt: z.string().min(1),
@@ -476,7 +492,10 @@ export const courseSchema = z.array(
             code: "custom",
             message: `${course.slug}/${l.slug}: an advanced lesson needs readings and a response, and no quiz`,
           });
-        if (!advanced && (l.response || l.readings || !l.questions.length))
+        if (
+          !advanced &&
+          (l.response || l.readings || l.decisions || !l.questions.length)
+        )
           ctx.addIssue({
             code: "custom",
             message: `${course.slug}/${l.slug}: only advanced lessons replace the quiz`,

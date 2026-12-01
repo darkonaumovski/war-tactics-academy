@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
-import { courses } from "../../data/learning";
+import { courses, scenarios } from "../../data/learning";
+import { collections, collectionBattles } from "../../data/collections";
 import { advancedCourses } from "../../data/advanced-courses";
 import { battles, campaigns, wars } from "../../data/catalog";
 import { leadershipVolumes } from "../../data/leadership";
@@ -13,6 +14,7 @@ function exists(href: string): boolean {
   if (kind === "battles") return !b && battles.some((x) => x.slug === a);
   if (kind === "campaigns") return !b && campaigns.some((x) => x.slug === a);
   if (kind === "wars") return !b && wars.some((x) => x.slug === a);
+  if (kind === "simulator") return !b && scenarios.some((x) => x.slug === a);
   if (kind === "commanders") return !b && commanders.some((x) => x.slug === a);
   if (kind === "leadership") {
     const volume = leadershipVolumes.find((v) => v.commanderSlug === a);
@@ -36,15 +38,20 @@ describe("advanced studies", () => {
         const hrefs = [
           ...(l.readings ?? []).map((r) => r.href),
           ...(l.response?.modelFrom ?? []).map((m) => m.href),
+          ...(l.decisions ?? []).map((d) => d.lesson.href),
+          ...(l.decisions ?? []).map((d) => `/simulator/${d.slug}`),
         ];
         for (const href of hrefs)
           expect(exists(href), `${l.slug}: ${href}`).toBe(true);
       }
   });
-  it("draw each model answer from pages the lesson asks the reader to read", () => {
+  it("draw each model answer from pages the lesson asks the reader to use", () => {
     for (const course of advancedCourses)
       for (const l of course.lessons) {
-        const read = new Set((l.readings ?? []).map((r) => r.href));
+        const read = new Set([
+          ...(l.readings ?? []).map((r) => r.href),
+          ...(l.decisions ?? []).map((d) => `/simulator/${d.slug}`),
+        ]);
         for (const page of l.response!.modelFrom)
           expect(read.has(page.href), `${l.slug}: ${page.href}`).toBe(true);
       }
@@ -59,6 +66,30 @@ describe("advanced studies", () => {
         expect(l.response!.criteria.length, l.slug).toBeLessThanOrEqual(5);
         expect(l.battleSlugs.length, l.slug).toBeGreaterThan(0);
       }
+  });
+  it("take the Napoleon collection’s fourteen exercises in date order, once each", () => {
+    const path = advancedCourses.find((c) => c.slug === "fourteen-decisions")!;
+    const used = path.lessons.flatMap((l) =>
+      (l.decisions ?? []).map((d) => d.slug),
+    );
+    const napoleon = collections.find((c) => c.slug === "napoleon")!;
+    const inCollection = new Set(
+      collectionBattles(napoleon, battles).map((b) => b.slug),
+    );
+    const expected = scenarios
+      .filter((s) => inCollection.has(s.battleSlug))
+      .map((s) => s.slug);
+    expect([...used].sort()).toEqual([...expected].sort());
+    expect(new Set(used).size).toBe(used.length);
+    // Each lesson’s battles, in catalog order, follow its exercises’ order.
+    const order = (slug: string) =>
+      battles.findIndex(
+        (b) => b.slug === scenarios.find((s) => s.slug === slug)!.battleSlug,
+      );
+    for (const l of path.lessons) {
+      const positions = (l.decisions ?? []).map((d) => order(d.slug));
+      expect(positions, l.slug).toEqual([...positions].sort((a, b) => a - b));
+    }
   });
   it("reject an advanced lesson with a quiz, and a quiz-free ordinary lesson", () => {
     const [course] = advancedCourses;

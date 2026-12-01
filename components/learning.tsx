@@ -378,7 +378,7 @@ export function DecisionExercise({ scenario }: { scenario: Scenario }) {
             >
               <input
                 type="radio"
-                name="decision"
+                name={`decision-${scenario.slug}`}
                 checked={selected === i}
                 onChange={() => setSelected(i)}
               />

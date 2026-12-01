@@ -994,6 +994,30 @@ test("an advanced lesson saves a written answer and compares it with a model", a
     saved.progress.responses["weighing-the-witnesses/the-late-witness"],
   ).toMatch(/Aristobulus/);
 });
+test("decisions embedded in an advanced lesson work independently", async ({
+  page,
+}) => {
+  await page.goto("/academy/fourteen-decisions/italy-and-switzerland");
+  const decisions = page.locator(".lesson-decision");
+  await expect(decisions).toHaveCount(2);
+  const first = decisions.nth(0);
+  const second = decisions.nth(1);
+  const lift = first.getByRole("radio", { name: /Lift the siege at once/ });
+  await lift.check();
+  await second
+    .getByRole("radio", { name: /Strike Korsakov and Hotze now/ })
+    .check();
+  // Each exercise has its own group of options.
+  await expect(lift).toBeChecked();
+  await first.getByRole("button", { name: "Examine this decision" }).click();
+  await expect(first.getByText("What actually happened")).toBeVisible();
+  await expect(second.getByText("What actually happened")).toHaveCount(0);
+  await first.getByText("Debrief: read after you decide").click();
+  await expect(
+    first.getByRole("link", { name: /Speed, and what it is spent on/ }),
+  ).toBeVisible();
+  await expect(page.getByLabel("Your answer")).toBeVisible();
+});
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {
@@ -1310,6 +1334,7 @@ for (const route of [
   "/library",
   "/saved",
   "/academy/weighing-the-witnesses/the-commanders-own-account",
+  "/academy/fourteen-decisions/italy-and-switzerland",
   "/commanders/ulysses-s-grant",
   "/commanders/yi-sun-sin",
   "/battles/austerlitz",

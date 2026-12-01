@@ -161,6 +161,15 @@ export type WrittenResponse = {
   modelFrom: { href: string; title: string }[];
   criteria: string[];
 };
+// A Decision Room exercise embedded in an advanced lesson, with a bridge read
+// before it and a debrief read after it, linking the Leadership lesson that
+// treats the episode.
+export type LessonDecision = {
+  slug: string;
+  before: string;
+  after: string;
+  lesson: { href: string; title: string };
+};
 export type Lesson = {
   slug: string;
   title: string;
@@ -174,6 +183,7 @@ export type Lesson = {
   seminar?: { prompt: string; guidance: string };
   sourceCheck?: SourceCheck;
   readings?: LessonReading[];
+  decisions?: LessonDecision[];
   response?: WrittenResponse;
 };
 export type Course = {

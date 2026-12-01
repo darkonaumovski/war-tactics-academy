@@ -9,7 +9,12 @@ import {
 import type { Catalog, Course, Lesson } from "../../lib/types";
 import { Heading, Breadcrumbs, Sources } from "../ui";
 import { CourseProgress, LessonStatus } from "../persistence-ui";
-import { Quiz, SourceCheck, WrittenResponse } from "../learning";
+import {
+  DecisionExercise,
+  Quiz,
+  SourceCheck,
+  WrittenResponse,
+} from "../learning";
 const isAdvanced = (course: Course) => course.level === "Advanced";
 function CourseCard({ course, index }: { course: Course; index: number }) {
   return (
@@ -222,6 +227,42 @@ export function LessonPage({
           </Link>
         ))}
       </div>
+      {l.decisions && (
+        <section className="lesson-decisions">
+          {l.decisions.map((d, i, all) => {
+            const scenario = c.scenarios.find((s) => s.slug === d.slug);
+            if (!scenario) return null;
+            return (
+              <article className="lesson-decision" key={d.slug}>
+                <span className="eyebrow">
+                  DECISION {i + 1} OF {all.length} / {scenario.commander}
+                </span>
+                <h2>{scenario.title}</h2>
+                <p className="lesson-decision-before">
+                  <strong>Before you decide.</strong> {d.before}
+                </p>
+                <DecisionExercise scenario={scenario} />
+                <details className="lesson-decision-debrief">
+                  <summary>Debrief: read after you decide</summary>
+                  <p>{d.after}</p>
+                  <p className="small">
+                    <Link className="text-link" href={d.lesson.href}>
+                      {d.lesson.title} <ArrowUpRight size={14} />
+                    </Link>{" "}
+                    ·{" "}
+                    <Link
+                      className="text-link"
+                      href={`/battles/${scenario.battleSlug}`}
+                    >
+                      Read the study <ArrowUpRight size={14} />
+                    </Link>
+                  </p>
+                </details>
+              </article>
+            );
+          })}
+        </section>
+      )}
       {l.response && (
         <WrittenResponse
           id={`${course.slug}/${l.slug}`}

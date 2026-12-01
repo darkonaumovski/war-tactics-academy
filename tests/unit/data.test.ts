@@ -126,6 +126,8 @@ it("validates the ten learning paths and the advanced studies in order", () => {
     "serbian-front",
     "weighing-the-witnesses",
     "fourteen-decisions",
+    "rome-in-ten-decisions",
+    "first-world-war-in-ten-decisions",
     "reading-across-the-volumes",
   ]);
   // "Advanced" names only the advanced format, whose courses come last.
@@ -134,6 +136,8 @@ it("validates the ten learning paths and the advanced studies in order", () => {
   ).toEqual([
     "weighing-the-witnesses",
     "fourteen-decisions",
+    "rome-in-ten-decisions",
+    "first-world-war-in-ten-decisions",
     "reading-across-the-volumes",
   ]);
   for (const course of parsed) {

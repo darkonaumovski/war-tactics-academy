@@ -75,30 +75,37 @@ describe("advanced studies", () => {
         expect(l.battleSlugs.length, l.slug).toBeGreaterThan(0);
       }
   });
-  it("take the Napoleon collection’s fourteen exercises in date order, once each", () => {
-    const path = advancedCourses.find((c) => c.slug === "fourteen-decisions")!;
-    const used = path.lessons.flatMap((l) =>
-      (l.decisions ?? []).map((d) => d.slug),
-    );
-    const napoleon = collections.find((c) => c.slug === "napoleon")!;
-    const inCollection = new Set(
-      collectionBattles(napoleon, battles).map((b) => b.slug),
-    );
-    const expected = scenarios
-      .filter((s) => inCollection.has(s.battleSlug))
-      .map((s) => s.slug);
-    expect([...used].sort()).toEqual([...expected].sort());
-    expect(new Set(used).size).toBe(used.length);
-    // Each lesson’s battles, in catalog order, follow its exercises’ order.
-    const order = (slug: string) =>
-      battles.findIndex(
-        (b) => b.slug === scenarios.find((s) => s.slug === slug)!.battleSlug,
+  it.each([
+    ["fourteen-decisions", "napoleon"],
+    ["rome-in-ten-decisions", "rome"],
+    ["first-world-war-in-ten-decisions", "ww1"],
+  ])(
+    "%s takes the %s collection’s exercises in date order, once each",
+    (slug, collection) => {
+      const path = advancedCourses.find((c) => c.slug === slug)!;
+      const used = path.lessons.flatMap((l) =>
+        (l.decisions ?? []).map((d) => d.slug),
       );
-    for (const l of path.lessons) {
-      const positions = (l.decisions ?? []).map((d) => order(d.slug));
-      expect(positions, l.slug).toEqual([...positions].sort((a, b) => a - b));
-    }
-  });
+      const col = collections.find((c) => c.slug === collection)!;
+      const inCollection = new Set(
+        collectionBattles(col, battles).map((b) => b.slug),
+      );
+      const expected = scenarios
+        .filter((s) => inCollection.has(s.battleSlug))
+        .map((s) => s.slug);
+      expect([...used].sort()).toEqual([...expected].sort());
+      expect(new Set(used).size).toBe(used.length);
+      // Each lesson’s battles, in catalog order, follow its exercises’ order.
+      const order = (s: string) =>
+        battles.findIndex(
+          (b) => b.slug === scenarios.find((x) => x.slug === s)!.battleSlug,
+        );
+      for (const l of path.lessons) {
+        const positions = (l.decisions ?? []).map((d) => order(d.slug));
+        expect(positions, l.slug).toEqual([...positions].sort((a, b) => a - b));
+      }
+    },
+  );
   it("pair the comparison page’s fourteen problems, two to a lesson", () => {
     const path = advancedCourses.find(
       (c) => c.slug === "reading-across-the-volumes",
@@ -161,6 +168,6 @@ describe("links back to the advanced studies", () => {
           (x) => x.course,
         ),
         p.slug,
-      ).toEqual(["Reading Across the Volumes"]);
+      ).toContain("Reading Across the Volumes");
   });
 });

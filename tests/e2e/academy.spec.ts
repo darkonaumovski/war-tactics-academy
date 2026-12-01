@@ -1018,6 +1018,25 @@ test("decisions embedded in an advanced lesson work independently", async ({
   ).toBeVisible();
   await expect(page.getByLabel("Your answer")).toBeVisible();
 });
+test("the Rome and First World War sequences embed their exercises", async ({
+  page,
+}) => {
+  await page.goto("/academy/rome-in-ten-decisions");
+  await expect(page.locator(".lesson-list > a")).toHaveCount(5);
+  await page.goto("/academy/rome-in-ten-decisions/civil-war");
+  await expect(page.locator(".lesson-decision")).toHaveCount(3);
+  await page.goto("/academy/first-world-war-in-ten-decisions/serbia-1915");
+  await expect(page.locator(".lesson-decision")).toHaveCount(2);
+  await expect(
+    page.getByRole("heading", { name: "November 1915", exact: true }),
+  ).toBeVisible();
+  await page.goto("/simulator/believe-the-report");
+  await expect(
+    page
+      .locator(".academy-links")
+      .getByRole("link", { name: /Teutoburg Forest/ }),
+  ).toBeVisible();
+});
 test("a seminar lesson links its model answer to the comparison notes", async ({
   page,
 }) => {

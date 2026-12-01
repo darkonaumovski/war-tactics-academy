@@ -1077,6 +1077,1100 @@ export const advancedCourses: Course[] = [
     ],
   },
   {
+    slug: "rome-in-ten-decisions",
+    title: "Ten Decisions: Rome, 217 BCE – 9 CE",
+    level: "Advanced",
+    description:
+      "The ten decision exercises of the Rome collection in date order, from Hannibal after Trasimene to Varus in the Teutoburg Forest, taken by Romans and by their enemies. Each lesson asks what its decisions have in common, judged by what the commanders knew at the time.",
+    lessons: [
+      {
+        slug: "hannibal-in-italy",
+        title: "Hannibal in Italy, 217–216 BCE",
+        objectives: [
+          "Decide as Hannibal after Trasimene and as Rome’s leaders after Cannae.",
+          "Ask what each side counted on that the other could not see.",
+          "Separate the decision from the war’s later outcome.",
+        ],
+        paragraphs: [
+          "This path takes the ten decision exercises of the Rome collection in date order, in the format of Fourteen Decisions: each exercise between a bridge and a debrief, and a written question at the end of each lesson. The decisions are taken by Romans and by their enemies.",
+          "The first two come from the first years of Hannibal’s invasion of Italy. In 217 BCE, days after destroying a consul’s army at Lake Trasimene, Hannibal had to decide whether to march on Rome. A year later, after Cannae, it was Rome that had to decide whether to go on with a war against an army that kept beating it.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["lake-trasimene", "cannae"],
+        diagram: [
+          "What he knew",
+          "What he counted on",
+          "What he could not know",
+          "Known later",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/lake-trasimene",
+            title: "Lake Trasimene",
+            lookFor:
+              "How Flaminius’s army was caught on the march beside the lake.",
+          },
+          {
+            href: "/battles/cannae",
+            title: "Cannae",
+            lookFor: "How the Roman army was enveloped, and who commanded it.",
+          },
+          {
+            href: "/leadership/hannibal-barca/the-allies-who-stayed",
+            title: "The allies who stayed: breaking a confederacy",
+            lookFor:
+              "The claim that a strategy aimed at an enemy’s allies works only if they see more to gain than to fear.",
+          },
+          {
+            href: "/leadership/hannibal-barca/the-delayer",
+            title: "The Delayer: refusing battle against a better general",
+            lookFor:
+              "The claim that refusing battle works only while the state can bear the cost of delay.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "after-trasimene",
+            before:
+              "Hannibal has destroyed Flaminius’s army at Lake Trasimene, and no Roman field army stands between him and the city. But he has no siege engines and Rome is walled, his men and horses are worn out and many are sick, not one Italian city has come over to him, and he has not been able to send word to Carthage since he crossed the Alps.",
+            after:
+              "Polybius says Hannibal put aside, for the present, the idea of approaching Rome. He marched to the Adriatic, rested and rearmed his army in rich country, sent the news to Carthage by sea for the first time, and moved south into Apulia; Rome appointed Fabius dictator, who shadowed him without giving battle. The 1911 Britannica judges that without siege engines he could not hope to take the capital and chose instead to rouse the south; no Italian city went over to him until after Cannae. The lesson on Rome’s allies tests the claim that a strategy aimed at an enemy’s allies works only if they see more to gain from changing sides than to fear from the power they leave.",
+            lesson: {
+              href: "/leadership/hannibal-barca/the-allies-who-stayed",
+              title: "The allies who stayed: breaking a confederacy",
+            },
+          },
+          {
+            slug: "after-cannae",
+            before:
+              "A year later the reports from Cannae reach Rome: catastrophic losses, against an army that has beaten Rome again and again. Rome still has its institutions, its allied communities and resources beyond the defeated army, but Hannibal’s victory puts grave pressure on the alliance, and no one can know which allies will stay.",
+            after:
+              "Rome continued the war, raised further forces and fought on in several theatres. The exercise warns that the later victory was not inevitable after Cannae. The lesson on the Delayer tests the claim that refusing battle against a stronger field commander can win a war, but only while the state can bear the cost of delay and the commander can bear the contempt of his own side.",
+            lesson: {
+              href: "/leadership/hannibal-barca/the-delayer",
+              title: "The Delayer: refusing battle against a better general",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "After Trasimene Hannibal did not march on Rome; after Cannae Rome did not seek terms. What did each side count on that the other could not see?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Give each decision’s reasons from what was known at the time. Say what each side was counting on, and whether the other side could know it. Use the war’s outcome only to show what the choices cost.",
+          model: [
+            "Hannibal’s reasons are in what he lacked: siege engines, a rested army, a single Italian city on his side, and any word from Carthage. He turned to the Adriatic, rested and rearmed, reached Carthage by sea and moved south, counting on Rome’s allies to change sides once they saw that Rome could not defend their land; that was what he could not know, and no Italian city went over to him until after Cannae.",
+            "Rome after Cannae counted on what it still had: its institutions, its allied communities and resources beyond the army it had lost. It went on, raised new forces and fought in several theatres, and Fabius had already shown, after Trasimene, how to shadow Hannibal without giving battle. What Rome could not know was which allies would stay.",
+            "Both decisions turned on the same thing, the loyalty of Rome’s allies, seen from opposite sides. Hannibal’s strategy needed them to see more to gain than to fear; Rome’s needed the state to bear the cost of delay. The outcome does not show that either side was bound to be right: the exercise itself warns that the later victory was not inevitable after Cannae.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/after-trasimene",
+              title: "March on Rome, or turn away?",
+            },
+            {
+              href: "/simulator/after-cannae",
+              title: "After the encirclement",
+            },
+            {
+              href: "/leadership/hannibal-barca/the-allies-who-stayed",
+              title: "The allies who stayed",
+            },
+            {
+              href: "/leadership/hannibal-barca/the-delayer",
+              title: "The Delayer",
+            },
+          ],
+          criteria: [
+            "You gave each side’s reasons from what was known at the time.",
+            "You named what each side was counting on.",
+            "You said what each side could not know about the other.",
+            "You connected both decisions to the loyalty of Rome’s allies.",
+            "You did not treat Rome’s later victory as proof that its choice was bound to succeed.",
+          ],
+        },
+      },
+      {
+        slug: "turning-the-war",
+        title: "Turning the war, 207–205 BCE",
+        objectives: [
+          "Decide as Nero before the Metaurus and as Scipio in 205.",
+          "Compare how each handled the authority he served.",
+          "Ask how Rome judged each, and on what.",
+        ],
+        paragraphs: [
+          "The next two decisions come from the years in which the war turned. In 207 BCE Hasdrubal crossed the Alps with a second Carthaginian army to join his brother, and the consul Gaius Claudius Nero, facing Hannibal in the south, intercepted his despatches. In 205 Scipio, elected consul after driving Carthage out of Spain, wanted to carry the war to Africa against the leaders of the senate.",
+          "Each was a Roman commander deciding how far to go beyond what his government had given him: Nero beyond his province, Scipio beyond what the senate would grant. Each was judged by results.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["metaurus", "zama"],
+        diagram: [
+          "What his orders allowed",
+          "What he risked",
+          "How he handled Rome",
+          "How Rome judged him",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/metaurus",
+            title: "The Metaurus",
+            lookFor: "How Nero’s march joined Livius against Hasdrubal.",
+          },
+          {
+            href: "/battles/zama",
+            title: "Zama",
+            lookFor:
+              "How the elephants were met, and the part the cavalry played.",
+          },
+          {
+            href: "/leadership/hannibal-barca/taking-the-war-to-africa",
+            title: "Taking the war to Africa: persuading the state",
+            lookFor:
+              "The claim that a commander can win the argument with his government by results only if he stays within the authority it gives him.",
+          },
+          {
+            href: "/leadership/hannibal-barca/the-ledger",
+            title: "The ledger: why did the better tactician lose?",
+            lookFor:
+              "The claim that the winner of the great battles can lose to a system, a rival and a record at once.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "nero-before-the-metaurus",
+            before:
+              "Nero’s foragers have caught Hasdrubal’s messengers, and the despatches say the brothers are to meet in Umbria; Hannibal has not received them. The rule that each consul keeps to the province, army and enemy the senate gave him would leave Nero watching Hannibal while his colleague Livius faces Hasdrubal alone.",
+            after:
+              "Livy says Nero sent the despatches to the senate with advice, had food and carts made ready on his route, gave out that he was marching on a town in Lucania, and took a picked force north by night, leaving his camp in place; he joined Livius in secret. Rome, Livy says, could not decide whether to praise or condemn him and waited for the result. Hasdrubal’s army was destroyed on the Metaurus, and Hannibal withdrew into Bruttium. The ledger of the Hannibal and Scipio volume tests the claim that the winner of the great battles can prove to have lost to a system, a rival and a record at once.",
+            lesson: {
+              href: "/leadership/hannibal-barca/the-ledger",
+              title: "The ledger: why did the better tactician lose?",
+            },
+          },
+          {
+            slug: "africa-in-205",
+            before:
+              "Two years later Scipio, consul after his victories in Spain, wants Africa as his province while Hannibal is still in Bruttium. Fabius has challenged him in the senate to say whether he will abide by its decision, and the tribunes have ruled that if he submits the question to the senate its decision will bind him.",
+            after:
+              "Livy says Scipio asked for a day to consult his colleague and then submitted to the senate, which gave him Sicily with leave to cross to Africa if he thought it in the state’s interest. Refused a levy, he enlisted volunteers and accepted supplies from the towns of Etruria and other allies. He landed in 204, burned the Carthaginian and Numidian camps in 203, and Carthage recalled Hannibal, whom he beat at Zama in 202. The lesson on taking the war to Africa tests the claim that a commander can win the argument with his government by results, but only if he stays within the authority it gives him and answers for what his subordinates do under it.",
+            lesson: {
+              href: "/leadership/hannibal-barca/taking-the-war-to-africa",
+              title: "Taking the war to Africa: persuading the state",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "Nero went beyond his province without leave; Scipio stayed within the terms the senate set. How did each handle the authority he served, and on what did Rome judge him?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say what each commander’s authority allowed, what he did beyond or within it, and how he kept the government informed or on his side. Then say what Rome judged him by.",
+          model: [
+            "Nero’s authority was his province: the rule that each consul keeps to the province, army and enemy the senate gave him. He went beyond it, but not blindly. He sent the captured despatches to the senate with advice, prepared his route, deceived Hannibal with a false march into Lucania, and joined Livius in secret, leaving his camp in place. Rome, by Livy’s account, could not decide whether to praise or condemn him and waited for the result.",
+            "Scipio’s authority was the senate’s decision. Challenged by Fabius and bound by the tribunes’ ruling, he asked for a day, submitted, and accepted Sicily with leave to cross, rather than take the question to the people; refused a levy, he raised volunteers and supplies from the allies. He stayed within what he was given and won the argument by results, which is what the lesson on taking the war to Africa says such a commander can do.",
+            "Both were judged by results: Nero openly, since Rome waited for the outcome before deciding what he deserved, and Scipio in the end, when the landing in Africa brought Hannibal home to be beaten. The difference is that Nero acted first and was judged afterwards, while Scipio was judged before he acted and accepted the judgement.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/nero-before-the-metaurus",
+              title: "Hold your front, or march to your colleague?",
+            },
+            {
+              href: "/simulator/africa-in-205",
+              title: "Carry the war to Africa, or finish Hannibal in Italy?",
+            },
+            {
+              href: "/leadership/hannibal-barca/taking-the-war-to-africa",
+              title: "Taking the war to Africa",
+            },
+          ],
+          criteria: [
+            "You said what each commander’s authority allowed.",
+            "You said what each did beyond or within it, and how he kept the government informed or on side.",
+            "You named what Rome judged each by.",
+            "You noticed whether each was judged before or after he acted.",
+            "You did not treat the success of either as proof that the risk was small.",
+          ],
+        },
+      },
+      {
+        slug: "gaul-52-bce",
+        title: "Gaul, 52 BCE",
+        objectives: [
+          "Decide twice as Caesar in the great revolt of 52 BCE.",
+          "Compare a limited stroke that slipped out of control with a decision to stay and fortify.",
+          "Ask how much of what we know comes from Caesar alone.",
+        ],
+        paragraphs: [
+          "In 52 BCE much of Gaul rose against Caesar under Vercingetorix. The next two decisions come from that year: before Gergovia, the hill town of the Arverni, with his Aeduan allies rising behind him, and at Alesia, with Vercingetorix shut in the town and a relief army gathering across Gaul.",
+          "Both decisions are known mainly from Caesar’s own Commentaries, written for readers in Rome who would judge him. That is part of the exercise: what he reports he decided, and why, comes from the man who decided it.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["gergovia", "alesia"],
+        diagram: [
+          "What he feared",
+          "What he chose",
+          "What slipped from control",
+          "Whose account",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/gergovia",
+            title: "Gergovia",
+            lookFor:
+              "How the recall was missed below the town wall, and the Aeduan revolt behind Caesar.",
+          },
+          {
+            href: "/battles/alesia",
+            title: "Alesia",
+            lookFor:
+              "How Caesar’s lines faced both the town and the relief army.",
+          },
+          {
+            href: "/leadership/julius-caesar/the-reverse-explained",
+            title: "Defeat in his own words",
+            lookFor:
+              "The claim that a leader’s explanation of a defeat teaches less if it places the fault everywhere except his own plan.",
+          },
+          {
+            href: "/leadership/julius-caesar/two-fronts",
+            title: "Two fronts: engineering under pressure",
+            lookFor:
+              "The claim that fortifying against two enemies works only if the work can be finished in time and held everywhere.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "leave-gergovia",
+            before:
+              "Caesar has despaired of taking Gergovia by storm. His Aeduan allies are rising behind him, and he fears being surrounded by all the states of Gaul; he has begun to plan a withdrawal that will not look like flight. Deserters and scouts report that a hill the Gauls had crowded is now empty, because Vercingetorix has called every man to fortify a ridge on the far side of the town.",
+            after:
+              "Caesar tried a limited surprise. A legion hidden in the woods and muleteers riding like cavalry drew the Gauls to the far ridge, and he told his legates that it was a question of surprise, not of battle. The legions took three Gallic camps; he sounded the recall and halted the Tenth, but the legions beyond a valley did not hear it, pressed on to the town wall and were driven down with heavy loss. The next day he reprimanded the army, offered battle twice on level ground, and marched away. The lesson on defeat in his own words tests the claim that an explanation that restores an army’s confidence teaches less if it places the fault everywhere except in the leader’s own plan.",
+            lesson: {
+              href: "/leadership/julius-caesar/the-reverse-explained",
+              title: "Defeat in his own words",
+            },
+          },
+          {
+            slug: "two-fronts-at-alesia",
+            before:
+              "Later that year Vercingetorix’s army is shut in Alesia, but his cavalry has escaped to raise a relief army across Gaul. The defenders’ food is limited; the relief army’s strength and timing are uncertain, and Caesar’s own figures for it are not reliable.",
+            after:
+              "Caesar built an inner line facing Alesia and an outer line facing the relief army, gathered supplies, and used reserves and cavalry to defeat the final combined assaults; Vercingetorix surrendered. The exercise adds that the account is Caesar’s own. The lesson on two fronts tests the claim that a besieger can hold such a position only if the work can be finished faster than the enemy can gather, and the lines can be held everywhere at once.",
+            lesson: {
+              href: "/leadership/julius-caesar/two-fronts",
+              title: "Two fronts: engineering under pressure",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "At Gergovia Caesar tried a limited stroke and lost control of it; at Alesia he stayed and fortified. What did each decision depend on, and how much of what we know comes from Caesar alone?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say what Caesar feared and what each decision depended on. Say what slipped out of his control at Gergovia, and what had to hold at Alesia. End with what the record is, and what that means for the lessons drawn from it.",
+          model: [
+            "Before Gergovia Caesar feared the revolt behind him more than the town in front, and wanted to leave without seeming to flee. The limited surprise depended on keeping the legions in hand once they were among the enemy’s camps, which he could not know he could do; the Tenth halted at the recall, but the legions beyond a valley did not hear it, and the stroke became the assault he had meant to avoid. The next day he reprimanded the army for not halting, offered battle and marched away.",
+            "At Alesia the decision to stay depended on finishing two lines, one against the town and one against the relief army, before the relief came, and on holding both everywhere at once with reserves and cavalry. Both depended on things Caesar could not see: whether his men would obey the recall, when the relief army would come and how strong it was, for which his own figures are not reliable.",
+            "Both decisions come to us mainly from Caesar. His account of Gergovia explains the defeat as his soldiers’ failure to halt, which the lesson on defeat in his own words treats as an explanation that restores confidence but places the fault outside his plan; and the exercise on Alesia states plainly that the account is Caesar’s own. A lesson drawn from either is only as sound as the reader’s ability to separate what he reports from what he argues.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/leave-gergovia",
+              title: "Leave Gergovia now, or strike first?",
+            },
+            {
+              href: "/simulator/two-fronts-at-alesia",
+              title: "Besieger and besieged",
+            },
+            {
+              href: "/leadership/julius-caesar/the-reverse-explained",
+              title: "Defeat in his own words",
+            },
+          ],
+          criteria: [
+            "You said what Caesar feared, and what each decision depended on.",
+            "You named what slipped out of his control at Gergovia.",
+            "You named what had to hold at Alesia, and what he could not see in advance.",
+            "You said where the record of both decisions comes from.",
+            "You separated what Caesar reports from what he argues about the defeat.",
+          ],
+        },
+      },
+      {
+        slug: "civil-war",
+        title: "Civil war, 49–48 BCE",
+        objectives: [
+          "Decide three times as Caesar against Pompey’s armies.",
+          "Ask what Caesar knew of his enemy each time, and what his own soldiers expected of him.",
+          "Compare Caesar’s account of Pharsalus with another.",
+        ],
+        paragraphs: [
+          "In January 49 BCE Caesar crossed the Rubicon, and the war that followed was fought against Romans. The next three decisions come from its first two years: at Ilerda in Spain, against Pompey’s legates; after the defeat at Dyrrhachium on the Adriatic; and at Pharsalus in Thessaly, against Pompey himself.",
+          "Twice Caesar refused the battle his own army wanted, and once he fought. In each case he had to read an enemy who knew him, and soldiers whose loyalty was to him rather than to the state.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["ilerda", "dyrrhachium", "pharsalus"],
+        diagram: [
+          "What the enemy needed",
+          "What his soldiers wanted",
+          "What he chose",
+          "Whose account",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/ilerda",
+            title: "Ilerda",
+            lookFor:
+              "How Afranius’s army was cut off from water on the road to the Ebro.",
+          },
+          {
+            href: "/battles/dyrrhachium",
+            title: "Dyrrhachium",
+            lookFor: "How Pompey broke out through Caesar’s lines.",
+          },
+          {
+            href: "/battles/pharsalus",
+            title: "Pharsalus",
+            lookFor:
+              "Caesar’s fourth line against the cavalry, and how Dio tells the battle.",
+          },
+          {
+            href: "/leadership/julius-caesar/clemency",
+            title: "Clemency: mercy as policy",
+            lookFor:
+              "The claim that mercy wins only when the enemy believes it will be honoured.",
+          },
+          {
+            href: "/leadership/julius-caesar/a-rival-who-knew-him",
+            title: "A rival who knew him: Pompey",
+            lookFor:
+              "The claim that the advantage goes to the leader who can act on knowledge of his rival and change his own habits.",
+          },
+          {
+            href: "/leadership/julius-caesar/how-to-read-caesar",
+            title: "A commander who wrote his own war: how to read Caesar",
+            lookFor:
+              "Why Caesar’s own account must be read as a report and an argument at once.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "starve-them-out-at-ilerda",
+            before:
+              "A few months after the Rubicon, Caesar’s army stands across the road of the Pompeian army of Spain, which is halted on a hill without water, its ranks in disorder. His legates, centurions and tribunes beg him to attack while the enemy is shaken. The men on the other side are Roman citizens.",
+            after:
+              "Caesar refused battle. He had hoped, he writes, to finish without bloodshed by cutting the enemy off from food: why lose men even in a successful battle, and why kill fellow citizens? His soldiers said openly that if this chance was let slip they would not fight when he wished it. He closed every route to the Ebro and entrenched beside the enemy camp; the armies fraternised until Petreius had the Caesarians he could catch killed, but the Pompeians, cut off from water, asked for terms within days, and Caesar disbanded their army without forcing any man to swear allegiance to him. The lesson on clemency tests the claim that mercy to defeated enemies wins only when it is credible and the enemy believes it will be honoured.",
+            lesson: {
+              href: "/leadership/julius-caesar/clemency",
+              title: "Clemency: mercy as policy",
+            },
+          },
+          {
+            slug: "after-dyrrhachium",
+            before:
+              "A year later, on the Adriatic, Pompey has broken out through an unfinished stretch of Caesar’s siege lines, and Caesar’s counter-attack has ended in panic. The army is ashamed and eager to repair the disgrace, and some officers want to stake everything on a battle; but Caesar does not trust troops who have just panicked, Pompey holds the sea, and Caesar’s men have lived for months on barley, meat and bread made from roots.",
+            after:
+              "Caesar abandoned the siege, told the army to set one reverse against many victories, disgraced some standard-bearers, and marched before dawn, outpacing Pompey’s pursuit. He marched inland to join Domitius, reasoning that if Pompey followed he would be drawn from the sea and made to fight on equal terms. Plutarch says Caesar spent the night after the defeat convinced he had shown bad generalship by posting himself by a sea his enemies controlled. The lesson on Pompey tests the claim that when two leaders know each other’s habits, the advantage goes to the one who can act on that knowledge and change his own, but only if his followers let him.",
+            lesson: {
+              href: "/leadership/julius-caesar/a-rival-who-knew-him",
+              title: "A rival who knew him: Pompey",
+            },
+          },
+          {
+            slug: "pompeys-cavalry",
+            before:
+              "Weeks later, near Pharsalus, Pompey has at last offered battle. He has massed his cavalry, archers and slingers on his left under Labienus, opposite Caesar’s right, and his cavalry is stronger than Caesar’s. Caesar’s veteran legions stand in three lines.",
+            after:
+              "In Caesar’s account he took one cohort from each legion of his third line and formed a fourth line behind his right; when Pompey’s cavalry drove back his horse, the fourth line routed it and wheeled onto the Pompeian left from behind. Dio describes a long, even fight without a reserve. The lesson on how to read Caesar tests the claim that a lesson drawn from a commander’s own account is only as sound as the reader’s ability to separate what he reports from what he argues.",
+            lesson: {
+              href: "/leadership/julius-caesar/how-to-read-caesar",
+              title: "A commander who wrote his own war: how to read Caesar",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "Twice Caesar refused the battle his army wanted, and once he fought. What did he know of his enemy each time, what did his soldiers expect of him, and how far can we check his account?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. For each decision, say what Caesar knew the enemy needed or intended, and what his own soldiers wanted. Then say where the record comes from, and whether another account survives to set beside it.",
+          model: [
+            "At Ilerda Caesar knew the enemy needed water and could not hold its hill for long, and that the men opposite were Roman citizens; his officers and soldiers wanted the battle, and his soldiers said openly that they would not fight when he wished if he let the chance slip. He refused, closed the routes, and the Pompeians asked for terms within days; he let their army go without forcing an oath, the kind of mercy that, by the claim of the lesson on clemency, works only when the enemy believes it.",
+            "After Dyrrhachium he knew that Pompey held the sea and drew supplies from it, and he judged his own men, who had just panicked, unfit to fight; his officers wanted a battle at once. He refused again and marched inland, reasoning that Pompey, if he followed, would be drawn from the sea. Plutarch says he spent the night after the defeat convinced he had shown bad generalship by posting himself by a sea his enemies controlled. At Pharsalus he knew Pompey’s plan from his dispositions, the cavalry massed on his left, and answered it with a fourth line.",
+            "Each time the decision rested on reading what the enemy needed or meant to do, and twice it meant disappointing his own soldiers. Most of what we know comes from Caesar’s own account, which gives his reasons for refusing battle at Ilerda in his own words. At Pharsalus a second account survives, and it differs: Dio describes a long, even fight without a reserve. A reader can say that Caesar’s account credits the fourth line, and that another tradition does not.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/starve-them-out-at-ilerda",
+              title: "Attack the Pompeians, or starve them out?",
+            },
+            {
+              href: "/simulator/after-dyrrhachium",
+              title: "Fight again, or leave the coast?",
+            },
+            {
+              href: "/simulator/pompeys-cavalry",
+              title: "Against the massed cavalry",
+            },
+            {
+              href: "/leadership/julius-caesar/clemency",
+              title: "Clemency: mercy as policy",
+            },
+          ],
+          criteria: [
+            "For each decision you said what Caesar knew the enemy needed or intended.",
+            "You named what his own soldiers or officers wanted.",
+            "You said what refusing battle cost him with his own army.",
+            "You said where the record comes from, and whether another account survives.",
+            "You kept Caesar’s own reasons for his decisions separate from what other sources say.",
+          ],
+        },
+      },
+      {
+        slug: "the-teutoburg-forest",
+        title: "The Teutoburg Forest, 9 CE, and the ten decisions",
+        objectives: [
+          "Decide as Varus, given a report and a warning that contradict each other.",
+          "Compare how the commanders in this path tested what they were told.",
+          "Name what a commander can do with a report he cannot verify.",
+        ],
+        paragraphs: [
+          "The last decision of the path is Varus’s in 9 CE. Governing Germania between the Rhine and the Elbe for Augustus, he was told by Arminius, a Cheruscan noble with Roman equestrian rank and one of his trusted companions, of a rising among distant peoples; Segestes warned him that Arminius was plotting against him.",
+          "Varus is the only commander in this path who had to choose between two reports from men he knew, and the only one destroyed by the choice. The written question looks back over all ten decisions: how did the commanders test what they were told?",
+          "Decide the exercise before reading its debrief.",
+        ],
+        battleSlugs: ["teutoburg"],
+        diagram: [
+          "The report",
+          "The warning",
+          "How it was tested",
+          "What the choice cost",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/teutoburg",
+            title: "Teutoburg",
+            lookFor:
+              "How Arminius’s ambush caught the column and its baggage at Kalkriese.",
+          },
+          {
+            href: "/leadership/julius-caesar/gaul-divided",
+            title: "Gaul divided: using an enemy’s divisions",
+            lookFor:
+              "The claim that playing an enemy’s factions against each other works until the enemy unites, and only while the allies made believe they gain more from the conqueror than from their own kin.",
+          },
+          {
+            href: "/simulator/nero-before-the-metaurus",
+            title: "Hold your front, or march to your colleague?",
+            lookFor:
+              "What Nero learned from the captured despatches, and how he could know it was true.",
+          },
+          {
+            href: "/simulator/leave-gergovia",
+            title: "Leave Gergovia now, or strike first?",
+            lookFor:
+              "What the deserters and scouts reported, and how Caesar could check it.",
+          },
+          {
+            href: "/simulator/after-trasimene",
+            title: "March on Rome, or turn away?",
+            lookFor: "What Hannibal knew for certain about his own army.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "believe-the-report",
+            before:
+              "Varus’s troops have been dispersed among the communities, his army marches with a heavy train of wagons, animals and families, and his demands for tribute have been resented. Arminius reports a rising among distant peoples; Segestes warns that Arminius is plotting against him. He cannot know which is true, or what the country on the way to the reported rising holds.",
+            after:
+              "Varus refused to believe the warning and marched the army, with its baggage, towards the reported rising. The conspirators killed the Roman detachments in their communities and attacked the column on the march; at Kalkriese, between hill and bog, it could not form ranks and was cut in two. In Dio’s account, on the fourth day Varus killed himself, and the three legions were destroyed. The Caesar volume’s lesson on Gaul divided tests the claim that playing an enemy’s factions against each other works only so long as the allies a conqueror makes believe they gain more from him than from their own kin.",
+            lesson: {
+              href: "/leadership/julius-caesar/gaul-divided",
+              title: "Gaul divided: using an enemy’s divisions",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "Varus had a report and a warning that contradicted each other. Looking back over the ten decisions in this path, how did the commanders test what they were told, and what could Varus have done with a report he could not verify?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Choose two or three earlier decisions in which a commander acted on reports, despatches or scouts, and say how far he could check them. Then say what Varus’s options were, using the exercise’s own choices, without assuming he should have known the outcome.",
+          model: [
+            "Nero acted on the enemy’s own despatches, captured on their way to Hannibal: a document, not a report, and one Hannibal had not seen. Caesar before Gergovia acted on deserters and his own scouts, who reported that a hill was empty, and the report could be checked by looking. Hannibal after Trasimene knew his own weaknesses for certain, and decided on them rather than on what Rome might do. In each case the commander had something he could verify, or chose so that he did not depend on what he could not.",
+            "Varus had neither. He had two reports from men he knew: a rising announced by Arminius, a trusted companion with Roman rank, and a warning from Segestes that Arminius was plotting. His army was dispersed and burdened with baggage, and his tribute had been resented, which gave the warning some weight. He believed the report and marched with the whole column, and the column was destroyed at Kalkriese.",
+            "The exercise itself offers the alternatives a commander has with a report he cannot verify: hold the man who made it while it is tested and keep the army near its bases, or send a light force to look while the army returns to the Rhine. Both treat the report as something to test rather than to believe or reject. The outcome shows what believing cost; it does not show that Varus should have known which man was lying.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/believe-the-report",
+              title: "Believe the report?",
+            },
+            {
+              href: "/simulator/nero-before-the-metaurus",
+              title: "Hold your front, or march to your colleague?",
+            },
+            {
+              href: "/simulator/leave-gergovia",
+              title: "Leave Gergovia now, or strike first?",
+            },
+            {
+              href: "/simulator/after-trasimene",
+              title: "March on Rome, or turn away?",
+            },
+          ],
+          criteria: [
+            "You chose earlier decisions and said what each commander could verify.",
+            "You said what Varus had to go on, and what gave the warning weight.",
+            "You named what Varus could have done with a report he could not verify.",
+            "You treated the report as something to test, not only to believe or reject.",
+            "You did not assume Varus should have known the outcome.",
+          ],
+        },
+      },
+    ],
+  },
+  {
+    slug: "first-world-war-in-ten-decisions",
+    title: "Ten Decisions: the First World War, 1914–1918",
+    level: "Advanced",
+    description:
+      "The ten decision exercises of the First World War collection in date order, from Cer and the Marne to the armistice terms, six of them on the Serbian Front. Each lesson asks what its decisions have in common, judged by what the commanders knew at the time.",
+    lessons: [
+      {
+        slug: "summer-1914",
+        title: "Where the blow falls: Cer and the Marne, 1914",
+        objectives: [
+          "Decide as Putnik in August 1914 and as Joffre in September.",
+          "Ask what told each commander where the enemy’s main effort really was.",
+          "Compare how each used forces placed for another plan.",
+        ],
+        paragraphs: [
+          "This path takes the ten decision exercises of the First World War collection in date order, in the format of Fourteen Decisions: each exercise between a bridge and a debrief, and a written question at the end of each lesson. Six of the ten come from the Serbian Front.",
+          "The first two come from the opening weeks of the war, on two fronts a thousand miles apart. In August 1914 the Serbian command, concentrated for an invasion from the north, found the Austro-Hungarian attack coming from the west across the Drina. In September Joffre, whose armies had fallen back for weeks, was told that the German right wing had turned its flank across the face of Paris.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["cer", "marne-1914"],
+        diagram: [
+          "The plan before the war",
+          "Where the blow fell",
+          "Who saw it",
+          "What he moved",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/cer",
+            title: "Battle of Cer",
+            lookFor:
+              "How Stepanović’s Second Army met the invaders in the Jadar valley and on Cer.",
+          },
+          {
+            href: "/battles/marne-1914",
+            title: "First Battle of the Marne",
+            lookFor:
+              "How Kluck’s wheel opened a gap, and Maunoury’s attack from Paris.",
+          },
+          {
+            href: "/leadership/radomir-putnik/where-will-the-blow-fall",
+            title: "Where will the blow fall? Cer, 1914",
+            lookFor:
+              "The claim that keeping forces back until the threat shows itself pays only if you see it in time and can move faster.",
+          },
+          {
+            href: "/leadership/douglas-haig/the-doctrine-before-the-war",
+            title: "The will to conquer: doctrine before the war",
+            lookFor:
+              "The claim that a pre-war doctrine’s worth depends on how quickly its holders notice where it is wrong.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "where-the-blow-falls",
+            before:
+              "Mid-August 1914. Austria-Hungary has declared war and shelled Belgrade, and the Serbian armies were concentrated for an invasion expected from the north, across the Sava and the Danube. Instead Austro-Hungarian corps have crossed the Drina from Bosnia and are pressing the Third Army in the Jadar valley, and Šabac has been taken. No one can yet say whether this is the main attack.",
+            after:
+              "The Supreme Command sent Stepanović’s Second Army west to support the Third. It met the invaders on the Cer ridge on 15–16 August, and by 20 August the Austro-Hungarian Fifth Army was back across the Drina. The lesson on Cer tests the claim that keeping forces back until the main threat shows itself can pay, but only if you will see it in time and can move faster than it develops.",
+            lesson: {
+              href: "/leadership/radomir-putnik/where-will-the-blow-fall",
+              title: "Where will the blow fall? Cer, 1914",
+            },
+          },
+          {
+            slug: "turn-and-attack",
+            before:
+              "Three weeks later, in France. The French armies and the British have fallen back for weeks toward the Marne, Plan XVII has failed, and the government has left Paris. Gallieni, the capital’s military governor, reports that Kluck’s First Army has wheeled inward east of Paris, carrying its flank across the face of the Paris defences, and proposes to strike it with the new Sixth Army. The British are partners Joffre can persuade but not command.",
+            after:
+              "Joffre approved Gallieni’s proposal and ordered the whole left wing to turn and attack on 6 September, telling units that could not advance to hold their ground; on the 5th he persuaded Sir John French to take part. Kluck drew his army west against Maunoury, opening a gap between the German First and Second Armies, and on 9 September the German right wing began to retreat. The Western Front volume’s lesson on doctrine tests the claim that a doctrine formed in peacetime is worth less for being right than for how quickly its holders notice where it is wrong.",
+            lesson: {
+              href: "/leadership/douglas-haig/the-doctrine-before-the-war",
+              title: "The will to conquer: doctrine before the war",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "Putnik and Joffre each met the enemy’s main effort somewhere their plans had not placed it. What told each of them where the blow really was, and what did he do with forces placed for another plan?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say what each plan expected, what evidence showed where the enemy actually was, and who reported it. Then say what each commander moved, and what he risked if he had read it wrongly.",
+          model: [
+            "The Serbian armies were concentrated for an invasion from the north. The evidence that the blow had come from the west was on the ground: corps across the Drina, the Third Army pressed in the Jadar valley, Šabac taken. What the command could not know was whether more troops would cross the Sava behind it. It sent the Second Army west anyway, met the invaders on Cer and drove them back across the Drina within a week, which is the case the lesson on Cer uses for the claim that waiting until the threat shows itself pays only if it is seen in time.",
+            "Joffre’s pre-war plan had failed, but he had already moved troops by rail to his left. The evidence came from a subordinate: Gallieni reported that Kluck’s army had wheeled inward across the face of Paris, exposing its flank, and proposed the attack. Joffre ordered the whole left wing to turn, and had to persuade the British, whom he could not command. What he could not know was whether armies that had retreated for weeks could turn and fight.",
+            "In both cases the enemy’s main effort was shown by what it did, not by the pre-war plan, and in both the commander moved forces placed for another purpose: the Serbian Second Army west, the French reserves to the left. The risk was the same in both, that the blow he had seen was not the main one.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/where-the-blow-falls",
+              title: "Where will the blow fall?",
+            },
+            { href: "/simulator/turn-and-attack", title: "Turn and attack?" },
+            {
+              href: "/leadership/radomir-putnik/where-will-the-blow-fall",
+              title: "Where will the blow fall? Cer, 1914",
+            },
+          ],
+          criteria: [
+            "You said what each plan expected before the war.",
+            "You named the evidence that showed where the enemy really was, and who reported it.",
+            "You said what each commander moved, and from what purpose.",
+            "You named what he could not know when he moved.",
+            "You did not treat the victory as proof that the reading could not have been wrong.",
+          ],
+        },
+      },
+      {
+        slug: "serbia-1914",
+        title: "Serbia’s autumn: Syrmia and the Kolubara, 1914",
+        objectives: [
+          "Decide twice as the Serbian Supreme Command in the autumn of 1914.",
+          "Weigh an offensive made at an ally’s request against a retreat made to keep the army.",
+          "Ask who decided, in a command that was shared.",
+        ],
+        paragraphs: [
+          "After Cer the Serbian army had won the first Allied victory of the war, at a cost it could not replace. The next two decisions come from the autumn that followed: in September, whether to attack across the Sava because the allies insisted; in November, after weeks of fighting, whether to give up Belgrade.",
+          "Both are taken in the exercises by the Serbian Supreme Command rather than by one man. The Serbian volume asks, in its lesson on a shared command, who actually decided, and finds that the record often cannot say.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["syrmia-1914", "kolubara"],
+        diagram: [
+          "What the allies asked",
+          "What the army lacked",
+          "What was given up",
+          "Who decided",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/syrmia-1914",
+            title: "Serbian offensive into Syrmia",
+            lookFor: "The crossings of the Sava, and what happened at Šašinci.",
+          },
+          {
+            href: "/battles/kolubara",
+            title: "Battle of the Kolubara",
+            lookFor:
+              "Why Belgrade was given up, and the counter-attack from Suvobor.",
+          },
+          {
+            href: "/leadership/radomir-putnik/when-allies-ask-you-to-attack",
+            title:
+              "When allies ask you to attack: Syrmia, 1914, and Bulgaria, 1915",
+            lookFor:
+              "The claim that the weaker partner pays first unless its limits are stated and heard.",
+          },
+          {
+            href: "/leadership/radomir-putnik/the-capital-or-the-army",
+            title: "The capital or the army: Kolubara, 1914",
+            lookFor:
+              "The claim that giving up the capital can be the condition of keeping the war.",
+          },
+          {
+            href: "/leadership/radomir-putnik/who-decided",
+            title: "Who decided? A shared command",
+            lookFor:
+              "The claim that shared authority holds while its members agree, but makes responsibility hard to locate.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "cross-into-syrmia",
+            before:
+              "Early September 1914. After Cer, the allies, above all Russia, fighting in Galicia, firmly insist that Serbia attack across its own borders. The army is still waiting for the promised rifles, artillery ammunition, horses, tents and pontoons; its losses at Cer cannot be replaced; and its own war plan was to stand on the defensive while drawing Austro-Hungarian forces away from Russia.",
+            after:
+              "Reluctantly, Serbia agreed. On the night of 5 to 6 September the First Army and part of the Second began crossing the Sava into Syrmia, and the Užice Army crossed the upper Drina with the Montenegrins towards Sarajevo. At Šašinci the poorly prepared crossing of the Timok Division ended with the bridge collapsing and the men cut off on the far bank surrendering. The offensive was broken off when Austria-Hungary attacked again across the Drina. The lesson on allies tests the claim that when a stronger ally presses a weaker one to attack, agreeing may keep the alliance, but the weaker partner pays first unless its limits are stated and heard.",
+            lesson: {
+              href: "/leadership/radomir-putnik/when-allies-ask-you-to-attack",
+              title: "When allies ask you to attack",
+            },
+          },
+          {
+            slug: "give-up-the-capital",
+            before:
+              "Late November 1914. After weeks of fighting the army is short of artillery ammunition. The Austro-Hungarian Sixth Army has pushed the First Army back to Mount Suvobor, the front is over-extended, and the enemy is attacking along the whole line. Belgrade is held by troops that could strengthen the front elsewhere.",
+            after:
+              "The Supreme Command shortened the front and abandoned Belgrade. The Austro-Hungarian armies regrouped, and on 3 December all three Serbian armies counter-attacked; Belgrade was retaken on 15 December. The lesson on the capital or the army tests the claim that when the army is the one thing that cannot be replaced, giving up the capital can be the condition of keeping the war.",
+            lesson: {
+              href: "/leadership/radomir-putnik/the-capital-or-the-army",
+              title: "The capital or the army: Kolubara, 1914",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "In September the Serbian command attacked because its allies insisted; in November it gave up its capital to keep its army. What did each decision cost, who paid, and who decided?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Give each decision’s reasons from what was known at the time. Name what each cost and who bore it. Then say what can be said about who decided, in a command the exercises present as collective.",
+          model: [
+            "The offensive into Syrmia was made against the command’s own plan and with an army still short of rifles, ammunition and bridging, because Russia insisted. Its cost fell first on the Serbian army: at Šašinci the poorly prepared crossing of the Timok Division ended with the bridge collapsing and the men cut off on the far bank surrendering, and the offensive was broken off when Austria-Hungary attacked again across the Drina. That is the case the lesson on allies uses for the claim that the weaker partner pays first unless its limits are stated and heard.",
+            "Giving up Belgrade cost the capital, and what losing it would do to morale and to the allies could not be known. It was made to shorten an over-extended front with an army short of ammunition, and it bought the time to counter-attack: on 3 December all three armies struck, and Belgrade was retaken on 15 December.",
+            "Both decisions are presented as the Supreme Command’s, not one man’s. The Serbian volume’s lesson on a shared command claims that such an arrangement holds while its members agree on the aim, but that responsibility becomes hard to locate, and that ambiguity can later be used against any of them. An answer about who decided has to say so, rather than give the credit or the blame to Putnik alone.",
+          ],
+          modelFrom: [
+            { href: "/simulator/cross-into-syrmia", title: "Cross the Sava?" },
+            {
+              href: "/simulator/give-up-the-capital",
+              title: "Give up the capital?",
+            },
+            {
+              href: "/leadership/radomir-putnik/when-allies-ask-you-to-attack",
+              title: "When allies ask you to attack",
+            },
+            {
+              href: "/leadership/radomir-putnik/who-decided",
+              title: "Who decided? A shared command",
+            },
+          ],
+          criteria: [
+            "You gave each decision’s reasons from what was known at the time.",
+            "You named what each decision cost, and who bore it.",
+            "You noted what the army lacked when its allies asked it to attack.",
+            "You said what can and cannot be said about who decided.",
+            "You did not give the credit or the blame to one person without evidence.",
+          ],
+        },
+      },
+      {
+        slug: "serbia-1915",
+        title: "Serbia, 1915: waiting for help",
+        objectives: [
+          "Decide twice as the Serbian Supreme Command in the autumn of 1915.",
+          "Ask when waiting for an ally’s help should stop, and who decides.",
+          "Name who paid for the retreat, and who had no say in it.",
+        ],
+        paragraphs: [
+          "In 1915 Bulgaria joined the Central Powers, and Serbia faced invasion from the north and the east at once. The next two decisions come from that autumn: in September, whether to strike Bulgaria before its army was ready, against the allies’ wishes; in November, with the road to the allies cut, what to save.",
+          "Both are decisions about waiting for help that had been promised. The Serbian volume’s lesson on November 1915 claims that waiting for help has to stop at a point decided in advance.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["invasion-of-serbia-1915"],
+        diagram: [
+          "What was promised",
+          "What arrived",
+          "When waiting stopped",
+          "Who paid",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/invasion-of-serbia-1915",
+            title: "Central Powers’ invasion of Serbia",
+            lookFor:
+              "How Bulgaria’s attack cut the army off from Salonika, and the retreat that followed.",
+          },
+          {
+            href: "/leadership/radomir-putnik/when-allies-ask-you-to-attack",
+            title:
+              "When allies ask you to attack: Syrmia, 1914, and Bulgaria, 1915",
+            lookFor: "Why the strike at Bulgaria was not made.",
+          },
+          {
+            href: "/leadership/radomir-putnik/november-1915",
+            title: "November 1915: when every option loses",
+            lookFor:
+              "The claim that when no option can save the position, leading becomes the choice of what to preserve.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "strike-bulgaria-first",
+            before:
+              "September 1915. Bulgaria has joined the Central Powers and is mobilising on Serbia’s eastern border; it wanted Macedonia, which Serbia would not concede. The army is short of ammunition, and cholera and typhus have ravaged soldiers and civilians alike. British and French help has been promised, and the only way it can come is through Salonika and up the Vardar.",
+            after:
+              "Serbia proposed the strike, and the western allies strongly opposed it; it was not made. Austro-Hungarian and German armies crossed the Danube on 6 October, and two Bulgarian armies attacked from the east a week later. British and French troops had begun landing at Salonika on 5 October, too slowly to help. The lesson on allies tests the claim that the weaker partner pays first unless its limits are stated and heard.",
+            lesson: {
+              href: "/leadership/radomir-putnik/when-allies-ask-you-to-attack",
+              title: "When allies ask you to attack",
+            },
+          },
+          {
+            slug: "november-1915",
+            before:
+              "November 1915. German and Austro-Hungarian armies advance from the north; Bulgarian armies have taken Skopje and cut the road to the allies at Salonika. The army has withdrawn into Kosovo, followed by refugees. It is not fit for a counter-offensive, and the allied force at Salonika is small and far away.",
+            after:
+              "On 25 November the Supreme Command ordered a retreat through Montenegro and Albania. Thousands died on the way, but allied ships carried the survivors to Corfu, and the rebuilt army returned to fight in 1916. The lesson on November 1915 tests the claim that when no available option can save the position, leading becomes the choice of what to preserve, and waiting for help has to stop at a point decided in advance.",
+            lesson: {
+              href: "/leadership/radomir-putnik/november-1915",
+              title: "November 1915: when every option loses",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "In September the Serbian command held back at its allies’ insistence; in November it chose what to save. When should waiting for help have stopped, and who paid for the wait and the retreat?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say what help was promised, how it could arrive, and when it did. Argue for a point at which waiting should have stopped, using only what was known then. Then name who paid, including those with no say in the decision.",
+          model: [
+            "In September the help promised was British and French, and it could come only through Salonika and up the Vardar. The command proposed to strike Bulgaria before its mobilisation was complete; the western allies strongly opposed it, and it was not made. The help began landing at Salonika on 5 October, the day before the Austro-Hungarian and German armies crossed the Danube, and too slowly to matter once two Bulgarian armies attacked from the east a week later.",
+            "By November the road to Salonika had been cut at Skopje, the army was unfit for a counter-offensive, and the allied force was small and far away. The command chose what to preserve, the army itself, and ordered the retreat through Montenegro and Albania. The lesson on November 1915 claims that waiting has to stop at a point decided in advance; a case can be made that the point was the Bulgarian entry into the war, when the only road for help ran past the new enemy, though the command could not know then how slowly the help would come.",
+            "The retreat’s cost fell on those who made it: thousands died on the way, and the army was followed into Kosovo by refugees who had no part in the decision. The survivors were carried to Corfu by allied ships and the rebuilt army fought again in 1916, which is what the retreat preserved.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/strike-bulgaria-first",
+              title: "Strike Bulgaria first?",
+            },
+            { href: "/simulator/november-1915", title: "November 1915" },
+            {
+              href: "/leadership/radomir-putnik/november-1915",
+              title: "November 1915: when every option loses",
+            },
+          ],
+          criteria: [
+            "You said what help was promised, by what route, and when it came.",
+            "You argued for a point at which waiting should have stopped, using only what was known then.",
+            "You said what the retreat preserved, and what it gave up.",
+            "You named who paid, including those with no say in the decision.",
+            "You noted what the command could not know about the allies’ help.",
+          ],
+        },
+      },
+      {
+        slug: "jutland-and-amiens",
+        title: "Jutland and Amiens, 1916–1918",
+        objectives: [
+          "Decide as Jellicoe at Jutland and as Haig after Amiens.",
+          "Separate what each commander saw for himself from what he had to take on report.",
+          "Ask what each decision left undone, and how it was judged.",
+        ],
+        paragraphs: [
+          "The next two decisions come from the British side, at sea in 1916 and on land in 1918. At Jutland Jellicoe, commanding the Grand Fleet, had to deploy it in seconds on the strength of late and incomplete reports. After the victory at Amiens in August 1918, Haig was ordered by Foch to renew an attack he had seen for himself was failing.",
+          "One decision was made almost blind, the other on what the commander had seen with his own eyes. Each left something undone: the German fleet escaped, and an attack ordered by the Allied commander-in-chief was set aside.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["jutland", "amiens-1918"],
+        diagram: [
+          "What he saw",
+          "What he was told",
+          "What he chose",
+          "What was left undone",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/jutland",
+            title: "Battle of Jutland",
+            lookFor:
+              "How Jellicoe deployed, and how Scheer’s fleet reached Horns Reef.",
+          },
+          {
+            href: "/battles/amiens-1918",
+            title: "Battle of Amiens",
+            lookFor:
+              "How the attack lost its surprise after the first days, and the Canadians’ part.",
+          },
+          {
+            href: "/leadership/douglas-haig/knowing-when-to-switch",
+            title: "Knowing when to switch: Amiens, August 1918",
+            lookFor:
+              "The claim that breaking off and striking elsewhere works only if the commander sees the change himself and a superior can be persuaded.",
+          },
+          {
+            href: "/leadership/yi-sun-sin/what-a-fleet-cannot-do",
+            title: "What a fleet cannot do: the limits of victory at sea",
+            lookFor:
+              "The claim that a commander who holds back from a beaten enemy may be right and still be recorded as having failed.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "deploy-the-grand-fleet",
+            before:
+              "Evening, 31 May 1916, in the North Sea. Contrary to the report Jellicoe received, the German High Seas Fleet is at sea, and Beatty’s battlecruisers, after losing two ships, are drawing it north towards him. The Grand Fleet is considerably larger, but visibility is worsening in mist and smoke, and he does not know exactly where the German battle line is or on what course.",
+            after:
+              "Seconds after he learned where the German fleet was, Jellicoe deployed his fleet across its line of advance at about 6.15 p.m. Scheer turned away twice; at the second turn Jellicoe turned away from a massed torpedo attack, and in the night the German fleet slipped past to Horns Reef. The Yi volume’s lesson on the limits of victory at sea, which sets Jellicoe beside Yi, tests the claim that a commander who holds back from driving a beaten enemy to desperation may be right and still be recorded as having failed.",
+            lesson: {
+              href: "/leadership/yi-sun-sin/what-a-fleet-cannot-do",
+              title: "What a fleet cannot do: the limits of victory at sea",
+            },
+          },
+          {
+            slug: "press-on-at-roye",
+            before:
+              "Night of 14 August 1918. Since 8 August the Fourth Army, with the Canadian and Australian Corps and the French First Army, has advanced about twelve miles east of Amiens, and Foch has ordered a renewed attack on the Chaulnes–Roye line for the 16th. The advance has reached old defences ideal for machine guns, German artillery fire has increased, the enemy has been reinforced, and on 10 August Haig saw the resistance stiffen for himself. Currie, commanding the Canadians, urges consolidating the gains.",
+            after:
+              "Haig postponed the attack of the 16th and argued for an attack by the Third Army north of the Ancre, to turn the old Somme defences from the north. On 15 August Foch came round to his view, on condition that the drive south of the Somme be resumed. The Third Army attacked on 21 August, the first of the British attacks that continued to the armistice. The lesson on knowing when to switch tests the claim that breaking off an attack that has lost its surprise and striking elsewhere can achieve more, but only if the commander sees the change for himself and a superior can be persuaded.",
+            lesson: {
+              href: "/leadership/douglas-haig/knowing-when-to-switch",
+              title: "Knowing when to switch: Amiens, August 1918",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "Jellicoe deployed in seconds on late reports; Haig set aside an order on what he had seen himself. What did each see, what did he have to take on report, and what did his decision leave undone?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Separate what each commander saw from what he was told, and say how good each kind of information was. Then say what each decision left undone, and how that can be judged without hindsight.",
+          model: [
+            "Jellicoe saw almost nothing. The report he had received said the German fleet was not at sea, and it was wrong; he learned where the enemy was only seconds before he had to deploy, in worsening visibility, without knowing its course or whether torpedo boats and submarines lay in wait. He deployed across the enemy’s line of advance. Scheer turned away twice, Jellicoe turned away from a massed torpedo attack, and the German fleet slipped home in the night: the decision put the Grand Fleet across the enemy’s path, and the enemy still got home.",
+            "Haig decided on what he had seen. On 10 August he had visited a division at the front and watched the resistance stiffen; the reports confirmed it, with old defences ideal for machine guns, more German artillery and reinforcements, and Currie urged consolidating the gains. He postponed the attack Foch had ordered and argued for a blow elsewhere, north of the Ancre. What it left undone, the drive south of the Somme, Foch made a condition of agreeing.",
+            "The contrast is the one the lesson on knowing when to switch draws: a commander who has seen the change for himself can argue a superior round. Jellicoe had no such sight, and his decision is judged by what it did not achieve; the Yi volume’s lesson on the limits of victory at sea warns that holding back from a beaten enemy may be right and still be recorded as failure. Neither judgement can be settled by the outcome alone.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/deploy-the-grand-fleet",
+              title: "Which way to deploy?",
+            },
+            {
+              href: "/simulator/press-on-at-roye",
+              title: "Press on at Roye, or switch?",
+            },
+            {
+              href: "/leadership/douglas-haig/knowing-when-to-switch",
+              title: "Knowing when to switch",
+            },
+            {
+              href: "/leadership/yi-sun-sin/what-a-fleet-cannot-do",
+              title: "What a fleet cannot do",
+            },
+          ],
+          criteria: [
+            "You separated what each commander saw for himself from what he was told.",
+            "You said how good each kind of information was at the time.",
+            "You named what each decision left undone.",
+            "You said how each decision can be judged without knowing the outcome.",
+            "You noted whom Haig had to persuade, and on what condition.",
+          ],
+        },
+      },
+      {
+        slug: "ending-it-1918",
+        title: "Ending it: Dobro Pole and the armistice, 1918",
+        objectives: [
+          "Decide as Franchet d’Espèrey before Dobro Pole and as Foch at Senlis.",
+          "Ask whose judgement of the enemy shaped the end of the war, and on what it rested.",
+          "Separate the end of the fighting from the settlement of the war.",
+        ],
+        paragraphs: [
+          "The last two decisions come from the autumn of 1918. In Macedonia, after two years of an almost static front, Franchet d’Espèrey had to choose where to attack, and Serbian staff officers had long argued for a narrow mountain sector at Dobro Pole. In France, with Germany asking for an armistice, Foch had to draft its military terms after hearing three commanders-in-chief who disagreed.",
+          "Both are decisions about how beaten the enemy was. One rested on a plan the junior partner had urged for two years; the other on rival judgements of whether the German army could fight on.",
+          "Decide each exercise before reading its debrief.",
+        ],
+        battleSlugs: ["dobro-pole", "meuse-argonne"],
+        diagram: [
+          "How beaten was the enemy",
+          "Whose judgement",
+          "What was decided",
+          "What it settled",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/battles/dobro-pole",
+            title: "Breakthrough at Dobro Pole",
+            lookFor:
+              "The attack at Dobro Pole and Doiran, and the Bulgarian armistice.",
+          },
+          {
+            href: "/battles/meuse-argonne",
+            title: "Meuse-Argonne offensive",
+            lookFor:
+              "The American offensive still being fought while the armistice terms were drawn up.",
+          },
+          {
+            href: "/leadership/radomir-putnik/where-to-break-the-front",
+            title: "Where to break the front: Dobro Pole, 1918",
+            lookFor:
+              "The claim that the junior partner’s plan may wait until the senior partner’s circumstances make it attractive.",
+          },
+          {
+            href: "/leadership/douglas-haig/how-to-end-it",
+            title:
+              "How to end it: the armistice terms, October and November 1918",
+            lookFor:
+              "The claim that both moderation and severity carry risks the victor cannot fully see.",
+          },
+          {
+            href: "/leadership/compare#settlement",
+            title: "The volumes compared: Victory and settlement",
+            lookFor: "What the armistice ended, and what it did not.",
+          },
+        ],
+        decisions: [
+          {
+            slug: "where-to-break-the-front",
+            before:
+              "Summer 1918, in Macedonia. The front has stood almost still for nearly two years, from the Albanian coast to the Aegean. Bulgarian morale is falling, as the attack on Skra di Legen in June showed, and Serbian staff officers have long argued for an attack at Dobro Pole, where flatter ground lies behind the ridge. No one knows whether a breach in the mountains can be widened before reserves arrive.",
+            after:
+              "Franchet d’Espèrey attacked at Dobro Pole on 15 September with six Serbian and two French divisions, supported by an attack at Doiran. The front collapsed, and Bulgaria signed an armistice on 29 September. The lesson on Dobro Pole tests the claim that when the junior partner in a coalition knows the ground best, its plan may have to wait until the senior partner’s circumstances make it attractive, and the junior partner must be ready to carry it out when they do.",
+            lesson: {
+              href: "/leadership/radomir-putnik/where-to-break-the-front",
+              title: "Where to break the front: Dobro Pole, 1918",
+            },
+          },
+          {
+            slug: "terms-for-an-armistice",
+            before:
+              "25 October 1918, at Senlis. Germany has asked for an armistice, and the Allied governments have asked Foch to draft its military conditions. Haig says the German army is not so broken that it cannot retire to its frontier and defend it, and asks for moderate terms; Pétain wants the left bank of the Rhine occupied, with bridgeheads; Pershing wants severe terms. No one knows whether Germany will accept harsh terms or fight on into 1919.",
+            after:
+              "Foch judged Haig’s reasons not well founded and drafted conditions that included the evacuation of the left bank of the Rhine and Allied bridgeheads across it. On 1 November the governments accepted his argument for the Rhine; he warned them against naval clauses heavy enough to make Germany refuse, but was told to include them. Germany accepted everything, and hostilities ended at 11 a.m. on 11 November. The lesson on the armistice terms tests the claim that a commander’s judgement of how beaten the enemy is shapes the peace as much as the battles did, and that both moderation and severity carry risks the victor cannot fully see.",
+            lesson: {
+              href: "/leadership/douglas-haig/how-to-end-it",
+              title:
+                "How to end it: the armistice terms, October and November 1918",
+            },
+          },
+        ],
+        response: {
+          prompt:
+            "At Dobro Pole and at Senlis the question was how beaten the enemy was. Whose judgement shaped each decision, what did it rest on, and what did each decision end or fail to settle?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say who judged the enemy’s state in each case and on what evidence. Say who decided. Then separate what each decision ended from what it left unsettled, using the comparison page’s note on settlement.",
+          model: [
+            "At Dobro Pole the judgement was partly evidence and partly a long-held plan: Bulgarian morale was falling, as the attack on Skra di Legen had shown, and Serbian staff officers had argued for two years that a narrow mountain sector with flatter ground behind it was the place to break through. Franchet d’Espèrey made the decision and used the plan, attacking with six Serbian and two French divisions. The front collapsed and Bulgaria signed an armistice within a fortnight; the junior partner’s plan had waited, as the lesson on Dobro Pole puts it, until the senior partner’s circumstances made it attractive.",
+            "At Senlis the commanders-in-chief disagreed about the same enemy. Haig judged that the German army could still retire to its frontier and defend it, and that the Allied armies were themselves under strength or exhausted, and asked for moderate terms; Pétain and Pershing wanted harsher ones. Foch judged Haig’s reasons not well founded and drafted terms that took the left bank of the Rhine, and the governments decided, adding naval clauses he had warned against. Germany accepted everything.",
+            "Both decisions ended the fighting quickly. The comparison page’s note on settlement adds what the armistice did not settle: it ended the fighting without ending the claim that the German army had not been beaten, and the commanders who win the battles do not always decide the settlement. Both moderation and severity carried risks that, as the lesson on the armistice terms says, the victor could not fully see.",
+          ],
+          modelFrom: [
+            {
+              href: "/simulator/where-to-break-the-front",
+              title: "Where to break the front?",
+            },
+            {
+              href: "/simulator/terms-for-an-armistice",
+              title: "Terms for an armistice",
+            },
+            {
+              href: "/leadership/radomir-putnik/where-to-break-the-front",
+              title: "Where to break the front: Dobro Pole, 1918",
+            },
+            {
+              href: "/leadership/compare#settlement",
+              title: "Victory and settlement",
+            },
+          ],
+          criteria: [
+            "You said who judged the enemy’s state in each case, and on what evidence.",
+            "You named who decided, and whose plan or argument was adopted.",
+            "You separated what each decision ended from what it left unsettled.",
+            "You noted where the commanders disagreed, and what each feared.",
+            "You did not judge the terms only by Germany’s acceptance of them.",
+          ],
+        },
+      },
+    ],
+  },
+  {
     slug: "reading-across-the-volumes",
     title: "Reading Across the Volumes",
     level: "Advanced",

@@ -3410,11 +3410,11 @@
     "state": "France",
     "eraId": "napoleonic",
     "role": "Marshal of the Empire; commander of the Third Corps 1805–1809 and the First Corps 1812",
-    "summary": "Commanded the Third Corps from the camp of Bruges through Austerlitz, his victory at Auerstedt, Eylau, Eckmühl and Wagram, then the First Corps in Russia and the defence of Hamburg in 1813–1814; he was Napoleon's minister of war in the Hundred Days.",
-    "approach": "Demanding training, discipline and administration: he worked long days, reconnoitred carefully, marched his corps hard and used terrain and flexible formations of squares and echelons. He read military theory and spoke German.",
-    "strength": "At Auerstedt on 14 October 1806 his single corps defeated the main Prussian army, more than twice its size, while Napoleon fought a smaller force at Jena. At Wagram his corps on the right wing took the plateau of Neusiedl.",
-    "limitation": "Harsh and quarrelsome: in Russia he fell out with Berthier, Murat and Ney, and Napoleon held him responsible for many of the retreat's problems. At Hamburg he seized the bank, demolished houses, drove part of the population out to Altona and fired on troops approaching under white flags, measures criticised afterwards.",
-    "legacy": "After Waterloo he led the army behind the Loire and testified for Ney at his trial. Exiled to Louviers, he was restored to his baton in 1819 and sat in the Chamber of Peers with the liberals until his death in 1823.",
+    "summary": "A noble cavalry officer turned Republican, he commanded the Third Corps from the camp of Bruges through Austerlitz, his victory at Auerstedt, Eylau, Eckmühl and Wagram, advised the government of the Duchy of Warsaw, led the First Corps in Russia and held Hamburg to the end in 1813–1814. Louis XVIII refused his oath, and in 1815 he was Napoleon's minister of war.",
+    "approach": "Demanding training, discipline and administration: Dunn-Pattison calls him the prince of martinets, who checked marauding as no other marshal could and never left to another what he could do himself. The night before Auerstedt he reconnoitred the line of advance in person. He read military theory and spoke German.",
+    "strength": "At Auerstedt on 14 October 1806 his single corps, caught deploying from a defile, beat the main Prussian army, about twice its size, while Napoleon fought a smaller force at Jena; Dunn-Pattison credits his reconnaissance, his eye for Hassenhausen and his counter-attack the moment the Prussians wavered. He held the Austrians alone for two days at Eckmühl, and at Wagram his corps took the plateau of Neusiedl.",
+    "limitation": "Harsh, and isolated among his colleagues: after Auerstedt, he wrote, few of them forgave his success, and Napoleon's bulletins played it down. A misunderstanding with Berthier left Murat more weight with Napoleon in Russia, where Napoleon rejected his plan to turn the Russian left at Borodino. At Hamburg he seized the bank's funds and drove the poor out of the city, measures he defended as the emperor's orders and the needs of the siege.",
+    "legacy": "In 1815, Dunn-Pattison writes, he alone of the marshals could join Napoleon without breaking an oath to the king. As minister of war he rebuilt the army; after Waterloo he held off the Prussians before Paris while Napoleon escaped, led the army behind the Loire and testified for Ney. Linden has him restored to his baton in 1819 and sitting with the liberals among the peers; Dunn-Pattison says he never returned to public life. He died in Paris on 1 June 1823.",
     "battleSlugs": [
       "austerlitz",
       "jena-auerstedt",
@@ -3444,11 +3444,11 @@
       "timeline": [
         {
           "date": "1770",
-          "event": "Born at Annoux, Burgundy"
+          "event": "Born at Annoux, Burgundy (at Auxerre, by Dunn-Pattison)"
         },
         {
           "date": "1790",
-          "event": "Sides with the mutinous Royal-Champagne cavalry; arrested and released"
+          "event": "Sides with the mutinous Royal-Champagne cavalry and leaves the regiment"
         },
         {
           "date": "1791",
@@ -3472,7 +3472,7 @@
         },
         {
           "date": "2 December 1805",
-          "event": "Holds the right flank at Austerlitz"
+          "event": "Holds the drawn-back right flank at Austerlitz"
         },
         {
           "date": "14 October 1806",
@@ -3480,38 +3480,46 @@
         },
         {
           "date": "February 1807",
-          "event": "Eylau"
+          "event": "Eylau, where he holds the right and keeps his ground at night"
+        },
+        {
+          "date": "1807–1808",
+          "event": "Commands the army in the Duchy of Warsaw and advises its government"
         },
         {
           "date": "April 1809",
-          "event": "Eckmühl"
+          "event": "Left isolated at Regensburg; holds the Austrians at Eckmühl"
         },
         {
           "date": "July 1809",
           "event": "Takes the Neusiedl plateau at Wagram"
         },
         {
+          "date": "1811–1812",
+          "event": "Commands in northern Germany from Hamburg"
+        },
+        {
           "date": "7 September 1812",
-          "event": "Wounded at Borodino"
+          "event": "Wounded at Borodino, after his plan to turn the Russian left is refused"
         },
         {
           "date": "1813–1814",
-          "event": "Holds Hamburg until May 1814"
+          "event": "Holds Hamburg until official news of the abdication, and gives up the command in May 1814"
         },
         {
           "date": "March–July 1815",
-          "event": "Minister of war"
+          "event": "Minister of war; after Waterloo commands the army before Paris and behind the Loire"
         },
         {
           "date": "1819",
           "event": "Restored to his rank; becomes a peer of France"
         },
         {
-          "date": "1823",
+          "date": "1 June 1823",
           "event": "Dies in Paris"
         }
       ],
-      "notableDecision": "Meeting the main Prussian army with his single corps at Auerstedt in 1806, he fought it with squares and artillery until it broke.",
+      "notableDecision": "Meeting the main Prussian army with his single corps at Auerstedt in 1806, he seized the village of Hassenhausen, which he had picked out the evening before, fought the Prussians with squares and artillery, and counter-attacked the moment they wavered.",
       "setback": "In the retreat from Moscow his corps lost much of its artillery at Krasnoi, and Napoleon rebuked him for leaving Ney's rearguard behind."
     }
   },
@@ -3522,11 +3530,11 @@
     "state": "France",
     "eraId": "napoleonic",
     "role": "Marshal of the Empire; corps commander 1805–1813; commander of the left wing in 1815",
-    "summary": "A hussar who rose through the Revolutionary armies, he led his corps at Elchingen, Jena, Eylau and Friedland, the rearguard in the retreat from Moscow, and the left wing at Quatre-Bras and Waterloo; the restored Bourbons tried him for rejoining Napoleon and had him shot.",
-    "approach": "A man of battles rather than a strategist, he led from the front, throwing himself into the fighting at critical moments to inspire his troops by his example.",
-    "strength": "Exceptional courage and leadership in combat: in the retreat of 1812 his rearguard fought off Russian attacks, crossed the Dnieper on melting ice and rejoined the army, and Napoleon called him the bravest of the brave.",
-    "limitation": "Proud and touchy, he quarrelled with other marshals and reinterpreted orders: he abandoned the Elchingen bridge before retaking it, attacked too early at Jena, let Lestocq's Prussians pass before Eylau, and was dismissed by Masséna in Portugal in 1811. In 1815 he failed to exploit Quatre-Bras, and at Waterloo he launched cavalry charges on the plateau without first spiking the British guns.",
-    "legacy": "In March 1815 he promised Louis XVIII to bring Napoleon back in an iron cage, then went over to him. Condemned by the Chamber of Peers, he was shot in Paris on 7 December 1815; his biographer in the Dictionnaire Napoléon calls the execution an act of Restoration revenge.",
+    "summary": "A cooper's son from Sarrelouis who enlisted as a hussar, he led his corps at Elchingen, Jena, Eylau and Friedland, the rearguard in the retreat from Moscow, and the left wing at Quatre-Bras and Waterloo. In March 1815 he went over to Napoleon at Lons-le-Saunier, and the restored Bourbons had him tried by the Chamber of Peers and shot.",
+    "approach": "A man of battles rather than a strategist. Jomini, his chief of staff, wrote, as Dunn-Pattison quotes him, that Ney's best qualities shrank as the extent of his command increased his responsibility: admirable on the battlefield, he was less sure of himself away from the enemy.",
+    "strength": "Courage and the conduct of a rearguard: in the retreat from Portugal in 1811 and again in Russia in 1812, where, cut off at Krasnoi, he fought his way through and crossed the Dnieper on the ice; Dunn-Pattison says he was the last man across the Niemen. Dunn-Pattison gives Napoleon's sobriquet for him after Jena as the Bravest of the Brave.",
+    "limitation": "Proud and jealous, he could not wait for orders with the enemy in sight. At Jena he attacked before the other corps were in place, and Lannes and Soult had to rescue his battalions; in Portugal Masséna removed him for disobedience in 1811; given an army in 1813, he marched without a screen and was beaten at Dennewitz. In 1815 he made no reconnaissance at Quatre-Bras, and at Waterloo launched the cavalry on the plateau, Napoleon said, an hour too early.",
+    "legacy": "In March 1815 he promised Louis XVIII to bring Napoleon back in an iron cage, then went over as his troops deserted; Dunn-Pattison, reading the trial evidence, concludes that he set out meaning to stay loyal and that his moral courage failed. Condemned by the Chamber of Peers, Marmont among the judges, he was shot in Paris on 7 December 1815. Wellington refused to plead for him; Hourtoulle, in the Dictionnaire Napoléon, calls the execution an act of Restoration revenge.",
     "battleSlugs": [
       "ulm",
       "jena-auerstedt",
@@ -3562,15 +3570,19 @@
       "timeline": [
         {
           "date": "1769",
-          "event": "Born at Sarrelouis"
+          "event": "Born at Sarrelouis, a cooper's son"
         },
         {
           "date": "1788",
-          "event": "Enlists in a hussar regiment"
+          "event": "Enlists in a hussar regiment at Metz"
         },
         {
           "date": "1796",
           "event": "Promoted general"
+        },
+        {
+          "date": "1799",
+          "event": "Takes Mannheim by surprise with a small detachment"
         },
         {
           "date": "1800",
@@ -3585,12 +3597,16 @@
           "event": "Storms Elchingen in the Ulm campaign"
         },
         {
-          "date": "1806–1807",
-          "event": "Jena, Eylau and Friedland"
+          "date": "14 October 1806",
+          "event": "Attacks too early at Jena and is rescued by Lannes and Soult"
         },
         {
-          "date": "22 March 1811",
-          "event": "Dismissed by Masséna in Portugal"
+          "date": "1807",
+          "event": "Eylau, where he arrives at nightfall, and Friedland"
+        },
+        {
+          "date": "March 1811",
+          "event": "Commands the rearguard in the retreat from Portugal; removed by Masséna on the 22nd"
         },
         {
           "date": "7 September 1812",
@@ -3602,15 +3618,15 @@
         },
         {
           "date": "1813",
-          "event": "Commands at Lützen and Bautzen; defeated at Dennewitz; wounded at Leipzig"
+          "event": "Commands at Lützen and Bautzen; defeated at Dennewitz on 6 September; at Leipzig"
         },
         {
           "date": "April 1814",
-          "event": "Tells Napoleon the army will not march"
+          "event": "Tells Napoleon the army will obey its commanders; adheres to the provisional government"
         },
         {
-          "date": "March 1815",
-          "event": "Rejoins Napoleon"
+          "date": "14 March 1815",
+          "event": "Goes over to Napoleon at Lons-le-Saunier"
         },
         {
           "date": "16 June 1815",
@@ -3625,8 +3641,8 @@
           "event": "Shot in Paris after his trial by the Chamber of Peers"
         }
       ],
-      "notableDecision": "Cut off at Krasnoi in November 1812, he fought through the Russian blockade and crossed the Dnieper on melting ice to rejoin the army.",
-      "setback": "In 1813 he was defeated at Dennewitz by the crown prince of Sweden, Bernadotte."
+      "notableDecision": "Cut off at Krasnoi in November 1812, he refused to surrender, fought through the Russians and crossed the Dnieper on melting ice to rejoin the army.",
+      "setback": "Sent in 1813 to replace Oudinot against Berlin, he marched without a screen and was beaten at Dennewitz by the army of the crown prince of Sweden, Bernadotte."
     }
   },
   {
@@ -3881,12 +3897,13 @@
     "state": "France",
     "eraId": "napoleonic",
     "role": "Marshal of the Empire; commander of advance guards and corps 1800–1809",
-    "summary": "A dyer's apprentice who volunteered in 1792, he rose under Bonaparte in Italy, Egypt and Syria, won at Montebello before Marengo, led corps at Austerlitz, Jena and Friedland and the siege of Saragossa, and was mortally wounded at Aspern-Essling in 1809.",
-    "approach": "A tough, impetuous fighter who led advance guards and assaults from the front; Napoleon said that his courage at first outran his judgment, which grew with experience.",
-    "strength": "Bravery and composure under fire: at Montebello in June 1800 he defeated the Austrians five days before Marengo, where he held off the Austrian attack for hours, and he won at Pultusk in 1806 and at Tudela in 1808.",
-    "limitation": "Wounded at Acre, Aboukir and Pultusk, he gave up commands through ill health in 1807 and after a fall from his horse in 1808. His familiarity with the First Consul, whom he went on addressing as “tu”, led to his virtual exile as envoy to Portugal; in Italy in 1796 he set fire to the village of Binasco.",
-    "legacy": "Created Duke of Montebello in 1808, he directed the bloody siege of Saragossa, which capitulated in February 1809. Struck in the legs by a cannonball at Aspern-Essling, he died after an amputation on 31 May 1809 and was buried in the Panthéon; Napoleon said that he had found him a pygmy and lost him a giant.",
+    "summary": "A peasant's son apprenticed to a dyer, he volunteered in 1792, rose under Bonaparte in Italy, Egypt and Syria, won his first independent battle at Montebello before Marengo, led the advance guard and his corps from Ulm to Friedland, restored the siege of Saragossa, and was mortally wounded at Aspern-Essling in 1809.",
+    "approach": "A commander of advance guards, in Dunn-Pattison's account: tireless, the first to head a charge and to rally the shaken, and studying at night to make up for his schooling. At Friedland, arriving first, he chose to hold the Russians with the river at their backs, through the night and the next morning, until the main army came up.",
+    "strength": "Judgement as well as courage under fire: at Montebello in June 1800, with a much smaller force, he attacked rather than wait and held the Austrians until Victor arrived; at Marengo he fell back in order under fire; at Saragossa in 1809 he restored the besiegers' spirit within days. At St Helena, Dunn-Pattison writes, Napoleon called him calm under fire, with a sure and penetrating eye.",
+    "limitation": "His temper and his jealousy. Dunn-Pattison writes that he learned to master his rages after hearing Napoleon say they would keep him from being a great commander, but never his jealousy: he resigned after Austerlitz, nearly did again when the bulletin of Jena left out his corps, refused due praise to his colleagues after Pultusk, and at Aspern-Essling insulted Bessières, placed under him, before the army. As Davout pointed out, he never had the chance to plan a whole campaign. His familiarity with the First Consul, and an overdrawn account for the Guard, cost him its command and sent him as envoy to Portugal.",
+    "legacy": "Created Duke of Montebello in 1808, he directed the siege of Saragossa, which capitulated in February 1809. Struck by a cannonball while holding off the Austrians at Essling, he died after an amputation at the end of May 1809 and was buried in the Panthéon; Napoleon said that he had found him a pygmy and lost him a giant. Dunn-Pattison thinks him lucky in the time of his death, spared Russia, Leipzig and 1814.",
     "battleSlugs": [
+      "lodi",
       "acre",
       "aboukir-1799",
       "marengo",
@@ -3929,8 +3946,12 @@
           "event": "Serves against Spain in the Army of the Eastern Pyrenees"
         },
         {
+          "date": "10 May 1796",
+          "event": "Among the first at the bridge of Lodi, in Bonaparte's account"
+        },
+        {
           "date": "1796",
-          "event": "Fights in Italy; made general by Bonaparte"
+          "event": "Fights through the Italian campaign; made general by Bonaparte"
         },
         {
           "date": "May 1799",
@@ -3954,7 +3975,7 @@
         },
         {
           "date": "1802–1803",
-          "event": "Minister plenipotentiary in Portugal"
+          "event": "Minister plenipotentiary in Portugal, after losing command of the Consular Guard"
         },
         {
           "date": "May 1804",
@@ -3963,6 +3984,10 @@
         {
           "date": "2 December 1805",
           "event": "Commands the left wing at Austerlitz"
+        },
+        {
+          "date": "10 October 1806",
+          "event": "Beats a Prussian force at Saalfeld"
         },
         {
           "date": "14 October 1806",
@@ -3974,15 +3999,15 @@
         },
         {
           "date": "14 June 1807",
-          "event": "Friedland"
+          "event": "Holds the Russians at Friedland until the main army arrives"
         },
         {
           "date": "23 November 1808",
           "event": "Defeats Castaños at Tudela"
         },
         {
-          "date": "February 1809",
-          "event": "Saragossa capitulates"
+          "date": "January–February 1809",
+          "event": "Takes command before Saragossa, which capitulates in February"
         },
         {
           "date": "April 1809",
@@ -3990,11 +4015,11 @@
         },
         {
           "date": "May 1809",
-          "event": "Mortally wounded at Aspern-Essling; dies on 31 May"
+          "event": "Mortally wounded at Aspern-Essling; dies at the end of the month"
         }
       ],
-      "notableDecision": "Leading the advance guard of the Army of the Reserve, he engaged and defeated the Austrians at Montebello on 9 June 1800, five days before Marengo.",
-      "setback": "At Aspern-Essling in May 1809 a cannonball shattered his legs, and he died nine days later after an amputation."
+      "notableDecision": "At Friedland on 13–14 June 1807, arriving first and seeing the Russians across the Alle with the river at their backs, he chose to hold them through the night and the morning until Napoleon brought up the army.",
+      "setback": "At Aspern-Essling in May 1809, holding off the Austrians after the bridge broke, he was struck by a cannonball; his leg was amputated and he died at the end of the month."
     }
   },
   {
@@ -4222,11 +4247,11 @@
     "state": "France",
     "eraId": "napoleonic",
     "role": "Cavalry commander; the only marshal Napoleon named in the Hundred Days, commanding the right wing after Ligny",
-    "summary": "A cavalry general of the Revolutionary and Napoleonic wars, made marshal in the Hundred Days, whose pursuit of the Prussians after Ligny kept a third of Napoleon's army away from Waterloo.",
-    "approach": "An aristocrat who embraced the Revolution, he spent almost his whole career with the cavalry, commanding a cavalry corps in 1812 and the army's reserve cavalry in 1815.",
-    "strength": "A brave and capable cavalry leader: fourteen wounds covering the retreat at Novi in 1799, the charge with Murat at Eylau, the cavalry of the left wing at Friedland; after Waterloo he brought his wing back to Paris unbroken.",
-    "limitation": "Napoleon would not give him an army corps in 1813, and given an independent wing in 1815 he could not close with the Prussians on the 17th and, on the 18th, was held by a Prussian rearguard while the rest of their army marched to Waterloo.",
-    "legacy": "Blamed for Waterloo in the French legend, fixed by a line of Victor Hugo, he spent the rest of his life defending his conduct. The Fondation Napoléon presents him above all as a brilliant cavalry general reduced to his role in 1815.",
+    "summary": "An aristocrat who embraced the Revolution, he was second in command of the expedition to Ireland in 1796, a cavalry general from Hohenlinden to Borodino, and the last marshal Napoleon made, in April 1815. Given the right wing after Ligny, he followed the Prussians to Wavre while most of their army marched to Waterloo, and spent the rest of his life defending what he did on 18 June.",
+    "approach": "A cavalryman by instinct and a clear adviser who, Dunn-Pattison writes, lacked self-confidence and dreaded responsibility: he refused the command of the Army of the West in 1795, failed to make the admiral land his troops at Bantry Bay in 1796, and did his best cavalry work under a superior's orders, Lannes's at Friedland and Davout's at Wagram.",
+    "strength": "A brave and capable cavalry leader: many wounds covering the retreat at Novi in 1799, the charge with Murat at Eylau, the cavalry of the left wing at Friedland, charges that helped break the Austrian left at Wagram and the great redoubt at Borodino; after Waterloo he brought his wing back to Paris unbroken.",
+    "limitation": "Given a mixed command for the first time in 1815, he lacked the authority to command Vandamme and Gérard, who resented him. His orders on the 17th came late and sent him to Gembloux; on the 18th, hearing the guns of Waterloo, he refused Gérard's plea to march to them and kept on to Wavre, as his orders seemed to require. Napoleon's account at St Helena blamed his lost hours; Dunn-Pattison lays the disaster on the emperor's vague orders, and says Grouchy kept too much to their letter.",
+    "legacy": "Blamed for Waterloo in the French legend, fixed by a line of Victor Hugo, he defended his conduct in writing for the rest of his life. The sources disagree on his rank after 1815: the Britannica and the Fondation Napoléon have him restored as marshal under Louis-Philippe, while Dunn-Pattison says he never regained his baton. The Fondation presents him above all as a brilliant cavalry general reduced to his role in 1815.",
     "battleSlugs": ["eylau", "friedland", "ligny"],
     "source": {
       "title": "Grouchy, Emmanuel, Marquis de (Encyclopædia Britannica, 11th edition, 1911)",
@@ -4255,15 +4280,19 @@
         },
         {
           "date": "1793",
-          "event": "Distinguished in the Vendée; general of division"
+          "event": "Distinguished in the Vendée"
         },
         {
-          "date": "1796–1797",
-          "event": "On the staff of the expedition to Ireland"
+          "date": "December 1796",
+          "event": "Second in command of the expedition to Ireland; fails to land at Bantry Bay without Hoche"
         },
         {
           "date": "1799",
-          "event": "Wounded fourteen times covering the retreat at Novi and taken prisoner"
+          "event": "Wounded many times covering the retreat at Novi and taken prisoner"
+        },
+        {
+          "date": "1800",
+          "event": "Commands a division at Hohenlinden"
         },
         {
           "date": "February 1807",
@@ -4271,11 +4300,19 @@
         },
         {
           "date": "14 June 1807",
-          "event": "Commands the cavalry of the left wing at Friedland"
+          "event": "Commands the cavalry under Lannes at Friedland"
+        },
+        {
+          "date": "1809",
+          "event": "Commands the cavalry of the Army of Italy at Raab and at Wagram"
         },
         {
           "date": "1812",
-          "event": "Commands a cavalry corps in Russia, then the squadron of officers escorting Napoleon in the retreat"
+          "event": "Commands a cavalry corps in Russia; wounded at Borodino; then guards Napoleon in the retreat"
+        },
+        {
+          "date": "March 1814",
+          "event": "Badly wounded at Craonne"
         },
         {
           "date": "April 1815",
@@ -4287,15 +4324,15 @@
         },
         {
           "date": "17–19 June 1815",
-          "event": "Pursues the Prussians with the right wing; beats their rearguard at Wavre after Waterloo is lost"
+          "event": "Pursues the Prussians with the right wing; beats their rearguard at Wavre after Waterloo is lost, and brings his wing back to Paris"
         },
         {
           "date": "1847",
           "event": "Dies at Saint-Étienne"
         }
       ],
-      "notableDecision": "On 18 June 1815, urged to march toward the sound of the guns at Waterloo, he kept to his pursuit of the Prussians and was held up by their rearguard at Wavre; the controversy over that choice began at once and continues in nearly every work on the campaign.",
-      "setback": "Exiled after the Second Restoration, he lived in the United States and was restored as marshal only under Louis-Philippe, the only marshal reinstated so late."
+      "notableDecision": "On 18 June 1815, hearing the cannonade at Waterloo, he refused Gérard's plea to march to the sound of the guns and kept to his pursuit of the Prussians, which his orders seemed to require, and was held up by their rearguard at Wavre; the controversy over that choice began at once.",
+      "setback": "At Wavre on 18 June 1815 a Prussian rearguard held him while the rest of the Prussian army marched to Waterloo; Napoleon's order to turn west reached him, Dunn-Pattison writes, only at five in the afternoon, too late."
     }
   },
   {
@@ -6321,12 +6358,14 @@
     "state": "France",
     "eraId": "napoleonic",
     "role": "Commander of the Army of Portugal 1811–1812 and of corps under Napoleon; marshal of France from 1809",
-    "summary": "An artillery officer who met Bonaparte at Toulon and became his aide-de-camp, he fought in Italy and Egypt, distinguished himself at Marengo, governed Dalmatia and the Illyrian provinces, and was made marshal after Znaim in 1809. He replaced Masséna at the head of the Army of Portugal in 1811, was beaten and wounded by Wellington at Salamanca in 1812, commanded a corps in Germany and France in 1813–1814, and in April 1814 took his corps over to the Allies.",
-    "approach": "An able artillerist and administrator, at his best in organisation and in commands of his own far from Napoleon. At Salamanca he manoeuvred to turn Wellington's flank and threaten his road to Portugal, convinced, as he wrote to Berthier, that Wellington would retire the moment his flank was threatened.",
-    "strength": "Technical skill with artillery, ability as an administrator in Dalmatia and the Illyrian provinces, and success in operations of his own, at Göspich and Znaim in 1809 and, with Ney, against Olsufiev's isolated corps at Champaubert in 1814.",
-    "limitation": "At Salamanca he extended his left much too far, in Jourdan's judgement, and was attacked while his army was strung out; at Laon in March 1814 his corps was surprised at night near Athies and broken up. His surrender of his corps to the Allies in April 1814, which Napoleon on Saint Helena called the act of a traitor, made him the bête noire of Napoleonic historiography.",
-    "legacy": "Made a peer by Louis XVIII, he failed to hold Paris for Charles X in July 1830 and went into exile, dying in Venice in 1852. His memoirs, published after his death in nine volumes and called vengeful by the Fondation Napoléon, are a source for his campaigns to be read against his interest in explaining Salamanca.",
+    "summary": "An artillery officer whom Bonaparte noticed at Toulon and made his aide-de-camp, he fought in Italy and Egypt, massed the guns at Marengo, governed Dalmatia and the Illyrian provinces, and was made marshal after Znaim in 1809. He replaced Masséna at the head of the Army of Portugal in 1811, was beaten and wounded by Wellington at Salamanca in 1812, fought through 1813–1814, and in April 1814 took his corps over to the Allies.",
+    "approach": "An artillerist and organiser, at his best far from Napoleon: after Marengo he reduced the types of guns and carriages in the artillery, and he held Dalmatia by building roads. Dunn-Pattison gives him the gifts of a great quartermaster-general rather than a commander-in-chief. At Salamanca he manoeuvred to turn Wellington's flank, convinced, as he wrote to Berthier, that Wellington would retire the moment his flank was threatened.",
+    "strength": "Technical skill with artillery, ability as an administrator in Dalmatia and the Illyrian provinces, and success in operations of his own, at Göspich and Znaim in 1809 and in the campaign of 1814, where, Dunn-Pattison writes, his fighting record stands high, among them the defeat, with Ney, of Olsufiev's isolated corps at Champaubert.",
+    "limitation": "He could not seize an enemy's mistake: at El Bodón in 1811, Dunn-Pattison writes, he had Wellington at his mercy and hesitated. At Salamanca he let his left extend much too far and was attacked while strung out; at Laon in March 1814 his corps was surprised at night near Athies. In April 1814, commanding the outposts, he negotiated with the Allies without telling Napoleon, cutting the ground, Dunn-Pattison writes, from under the commissioners trying to save the throne for Napoleon's son. Napoleon called it the act of a traitor, and told Las Cases that vanity had been his ruin.",
+    "legacy": "He went to Ghent with Louis XVIII in 1815, sat among the peers who condemned Ney, failed to hold Paris for Charles X in July 1830 and died in exile in 1852, at Venice by the Fondation Napoléon, at Vienna by Dunn-Pattison. He defended 1814 as patriotism, quoting Napoleon's own words of 1813 that a man who left him to save France would be a good Frenchman but not a man of honour. His memoirs, published after his death and called vengeful by the Fondation, are to be read against his interest.",
     "battleSlugs": [
+      "castiglione",
+      "pyramids",
       "marengo",
       "salamanca-1812",
       "lutzen-1813",
@@ -6360,12 +6399,28 @@
           "event": "Born at Châtillon-sur-Seine"
         },
         {
+          "date": "1793",
+          "event": "Commands guns at the siege of Toulon, where Bonaparte notices him"
+        },
+        {
           "date": "1796",
-          "event": "Becomes one of Bonaparte's aides-de-camp"
+          "event": "Becomes one of Bonaparte's aides-de-camp; his guns support Augereau at Castiglione"
+        },
+        {
+          "date": "November 1796",
+          "event": "Helps pull Bonaparte from the ditch at Arcole"
+        },
+        {
+          "date": "July 1798",
+          "event": "Supports the storming of the camp at Embabeh at the Pyramids"
         },
         {
           "date": "1800",
-          "event": "Distinguishes himself at Marengo"
+          "event": "Masses the guns at Marengo; general of division"
+        },
+        {
+          "date": "1806–1811",
+          "event": "Commands in Dalmatia, then the Illyrian provinces"
         },
         {
           "date": "1808",
@@ -6388,6 +6443,10 @@
           "event": "Fights at Lützen, Bautzen, Dresden, Leipzig and Hanau"
         },
         {
+          "date": "February 1814",
+          "event": "With Ney, defeats Olsufiev at Champaubert"
+        },
+        {
           "date": "March 1814",
           "event": "His corps is surprised near Athies at Laon"
         },
@@ -6397,7 +6456,11 @@
         },
         {
           "date": "5 April 1814",
-          "event": "Takes his corps over to the Allies"
+          "event": "Takes his corps over to the Allies, after negotiating without telling Napoleon"
+        },
+        {
+          "date": "1815",
+          "event": "Goes to Ghent with Louis XVIII; sits among Ney's judges"
         },
         {
           "date": "1830",
@@ -6405,7 +6468,7 @@
         },
         {
           "date": "1852",
-          "event": "Dies in Venice"
+          "event": "Dies in exile"
         }
       ],
       "notableDecision": "At Salamanca on 22 July 1812, believing that Wellington would retire when his flank was threatened, he extended his left along the plateau to cut the road to Portugal; Wellington attacked the stretched line that afternoon.",

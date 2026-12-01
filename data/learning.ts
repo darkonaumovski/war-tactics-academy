@@ -1919,4 +1919,106 @@ export const scenarios: Scenario[] = [
       },
     ],
   },
+  {
+    slug: "massena-before-zurich",
+    title: "Strike now, or wait for the allies to show their hand?",
+    battleSlug: "zurich-1799",
+    commander: "André Masséna",
+    situation:
+      "Mid-September 1799, on the ridge of the Albis west of Zurich. You command the French army in Switzerland. Since June, when the Archduke Charles drove you out of Zurich, the two armies have faced each other across the Limmat and the lake, and the Directory, far away, has just confirmed you in command.",
+    known:
+      "The allied courts have ordered the archduke to the Rhine. Korsakov’s Russians now hold Zurich and the Limmat, and Hotze’s Austrians the Linth above the lake. Suvorov is preparing to bring the Russian army from Italy over the St Gotthard, where Lecourbe’s division holds the passes. For the moment you have more troops than the allies in front of you. Boats can be gathered from the lakes of Zug and Neuchâtel, and at Dietikon the Limmat bends so that batteries on your bank can sweep the far shore. In Paris the war minister, Bernadotte, has worked against you and accused you of irresolution.",
+    unknown:
+      "Whether the archduke’s march north is real, or a feint to draw you down into the plain of Winterthur; exactly when Suvorov will come over the passes; that the allies themselves mean to attack you on the 26th; and whether Korsakov will see a crossing for what it is.",
+    historical:
+      "Koch, editing Masséna’s papers, says he meant to beat Korsakov and Hotze before Suvorov’s arrival restored the balance, but held back a few days for fear that the archduke’s march was a feint; when a letter from Suchet told him that Suvorov had left for Switzerland, he fixed the attack for 25 September. At dawn the French crossed the Limmat at Dietikon behind a feint downstream, while Soult crossed the Linth and Hotze was killed; by evening Korsakov, who took the crossing for a feint, was shut in Zurich, and on the 26th he broke out towards Eglisau with heavy losses. Suvorov forced the St Gotthard only to find the army he had come to join gone, and withdrew over the high passes. Koch adds that the allies’ own plan to attack on the 26th was proved after the battle. Clausewitz, writing as a critic, found no clear plan for what came after, and faulted Masséna for leaving a large corps to watch the beaten Korsakov while Suvorov got away.",
+    options: [
+      {
+        text: "Wait on the Albis until the allies show their hand: the archduke’s march may be a feint to draw you into the plain.",
+        feedback:
+          "Masséna himself waited a few days for this reason, and the doubt was real. But each day brought Suvorov nearer, and the allies meant to attack on the 26th; waiting longer would have met them on their timing, with Suvorov coming in on your right. A counterfactual.",
+        historical: false,
+      },
+      {
+        text: "Reinforce Lecourbe and turn first on Suvorov in the mountains, leaving Korsakov and Hotze for later.",
+        feedback:
+          "Suvorov’s army was the larger prize, and Koch notes how much the passes, the want of food and Lecourbe’s veterans were against it. But going into the mountains would have left Korsakov and Hotze undefeated before Zurich and on your flank, and given up the moment when you outnumbered them. A counterfactual.",
+        historical: false,
+      },
+      {
+        text: "Strike Korsakov and Hotze now, crossing the Limmat and the Linth on the same day before Suvorov can arrive, and leave the Linth to Soult to manage as he judges best.",
+        feedback:
+          "This matches the historical decision. It used the gap while it lasted, and the bridge at Dietikon put a French division on Korsakov’s flank before he understood it. The cost fell on the soldiers in the crossing and the breakout, and on Zurich; and Clausewitz’s criticism stands, that the victory was not followed by a plan to deal with Suvorov, who escaped over the passes.",
+        historical: true,
+      },
+    ],
+  },
+  {
+    slug: "macdonald-on-the-katzbach",
+    title: "Advance on Blücher, or take post on the Bober?",
+    battleSlug: "katzbach",
+    commander: "Jacques-Étienne Macdonald",
+    situation:
+      "25 August 1813, near Goldberg in Silesia. Two days ago Napoleon left for Dresden and gave you the Army of the Bober: your own corps, Lauriston’s, Ney’s corps under Souham, and Sebastiani’s cavalry. Facing you is Blücher’s Army of Silesia, which fell back on Jauer after the fighting at Goldberg on the 22nd.",
+    known:
+      "The emperor’s instructions are to hold the Army of Silesia in check, keep it from moving on Zittau or on Berlin, push it beyond Jauer and then take post on the Bober. They leave you latitude in detail, but prescribe a defensive role until the enemy attacks; then you are to unite your troops on one point and strike. In your own recollection he also spoke of the need for a diversion towards Breslau. Souham’s corps, through some misunderstanding, marched west and is behind. A Russian force under St Priest has appeared on your right. It has been raining, and the Katzbach and the Neisse, small streams in dry weather, are liable to sudden floods.",
+    unknown:
+      "Whether Blücher is standing on the defensive at Jauer or about to attack; that he has in fact decided to attack the same day, believing you to be standing at Goldberg and Liegnitz; that the rain will keep the infantry on both sides from firing and turn the streams behind you into torrents; and when Souham will come up.",
+    historical:
+      "Macdonald decided to advance on Jauer on the 26th and attack Blücher on the 27th if he stood. He sent his corps forward on widely separated routes and detached Puthod’s and Ledru’s divisions far to his right against St Priest. Blücher, also advancing, met him in the rain. The French climbed to the plateau beyond the Neisse a battalion at a time, cavalry tangled with infantry and guns sank in the mud; Souham came up too late, and Yorck and Sacken drove the French down into the flooded river. The army fell back across the Katzbach and the Bober in disorder, and Puthod’s division, cut off by the floods, surrendered at Plagwitz on the 29th. Macdonald’s Recollections blame subordinates who did not carry out his orders. Petre, finding Napoleon’s instructions clear, puts the blame on Macdonald, who should first have taken post on the Bober and waited for definite news of Blücher’s offensive; Keefe calls the detachment of Puthod a faulty commitment.",
+    options: [
+      {
+        text: "Advance at once on Jauer across the Katzbach and the Neisse in several columns, and detach divisions to guard your right against St Priest.",
+        feedback:
+          "This matches the historical decision. It met an enemy who was attacking too, in rain that silenced the muskets and flooded the streams behind you, with the army spread out and two divisions far away. It ended in the defeat on the Katzbach and the loss of Puthod’s division; Petre judges the detachments a serious blunder against a largely imaginary danger.",
+        historical: true,
+      },
+      {
+        text: "Take post on the Bober as the instructions say, keep the corps together, and wait for definite news of Blücher’s offensive before striking him with your whole force.",
+        feedback:
+          "This is Petre’s alternative. It would have given ground and left the moment to Blücher, but it would have fought him within reach of your own fortified line, with the army united, rather than across flooding rivers. Whether he would have attacked into it cannot be known. A counterfactual.",
+        historical: false,
+      },
+      {
+        text: "Hold where you stand behind the Katzbach, with all corps within reach of each other, and send cavalry forward to find Blücher before you move.",
+        feedback:
+          "Blücher was about to attack an army he believed was standing behind the river, so holding it would have met him on ground you chose. But the line was long, Souham was still behind, and the instructions asked you neither to stay there nor to wait. A counterfactual.",
+        historical: false,
+      },
+    ],
+  },
+  {
+    slug: "grouchy-on-18-june",
+    title: "March to the guns, or keep to your orders?",
+    battleSlug: "waterloo",
+    commander: "Emmanuel de Grouchy",
+    situation:
+      "The late morning of 18 June 1815, on the road from Gembloux towards Wavre. Two days ago Napoleon beat the Prussians at Ligny and gave you the right wing, two infantry corps and a corps of cavalry, to pursue them. This is your first command of a large force of all arms, and you were made marshal only in April.",
+    known:
+      "Your written orders, given only at half past eleven on the 17th, sent you to Gembloux to find out whether Blücher meant to join Wellington. That evening you learned that part of the Prussians had fallen back on Wavre, and reported it. Your columns are now nearing Wavre, in touch with Prussians, on soaked roads in country cut by streams. About eleven o’clock you hear a cannonade to the west: the emperor has engaged Wellington. Gérard, commanding one of your corps, urges you to march to the sound of the guns. Your corps commanders resent you; Vandamme wanted your baton.",
+    unknown:
+      "Whether the Prussians in front of you are a rearguard or their whole army; that most of their army is already marching west to join Wellington; and that at one o’clock the emperor will write ordering you west against them, an order that will reach you only at five.",
+    historical:
+      "By Dunn-Pattison’s account, Grouchy refused Gérard’s plea: he had what he took for distinct orders to pursue the Prussians, he was in touch with them, and he dared not march across the front of what he was coming to believe was their whole army. He pressed on to Wavre, where his main force became heavily engaged; Napoleon’s order of one o’clock reached him at five, too late. He drove Thielmann’s corps from Wavre that evening, learned of the defeat the next morning and brought his wing back to Paris unbroken. At St Helena Napoleon dictated that Grouchy had lost sight of Blücher for a day and should have been before Wavre at six in the morning. Dunn-Pattison lays the disaster on the emperor’s vague orders, and says that Grouchy kept too much to their letter and too little to their spirit.",
+    options: [
+      {
+        text: "March west at once with the whole wing towards the cannon, leaving cavalry to watch the Prussians at Wavre.",
+        feedback:
+          "This is what Gérard urged, and the precedent was Desaix at Marengo. It meant a flank march across the front of what might be the whole Prussian army, through waterlogged country cut by streams, against what seemed your definite orders. Whether it would have reached the field in time, or been caught on the march, cannot be known. A counterfactual.",
+        historical: false,
+      },
+      {
+        text: "Keep to your orders: press on to Wavre, engage the Prussians in front of you, and report to the emperor.",
+        feedback:
+          "This matches the historical decision. It kept faith with the orders as written and kept the wing together, and it brought the wing home after the defeat. But it held only a rearguard while the rest of the Prussian army marched to Waterloo, and it left Grouchy to carry the blame, first in Napoleon’s account at St Helena and then in the French legend.",
+        historical: true,
+      },
+      {
+        text: "Divide the wing: send one corps towards the guns and press on to Wavre with the rest.",
+        feedback:
+          "A detachment would have answered both the orders and the guns, but neither part might have been strong enough for its task: one corps alone on the flank march, the rest against an enemy of unknown size at Wavre. A counterfactual.",
+        historical: false,
+      },
+    ],
+  },
 ];

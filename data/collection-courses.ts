@@ -728,7 +728,7 @@ export const collectionCourses: Course[] = [
   {
     slug: "napoleons-campaigns",
     title: "Napoleon's Campaigns, 1796–1815",
-    level: "Advanced",
+    level: "Intermediate",
     description:
       "Follow Napoleon's campaigns from Italy to Waterloo through the source-backed studies: interior lines, the corps system, war on a growing scale and the coalitions that finally learned to beat him.",
     lessons: [
@@ -925,7 +925,7 @@ export const collectionCourses: Course[] = [
   {
     slug: "first-world-war",
     title: "The First World War, 1914–1918",
-    level: "Advanced",
+    level: "Intermediate",
     description:
       "Follow the war from the failed plans of 1914 through the deadlock of the trenches, the other fronts and the North Sea to the new methods of 1918, using the source-backed studies.",
     lessons: [
@@ -1096,7 +1096,7 @@ export const collectionCourses: Course[] = [
   {
     slug: "second-world-war",
     title: "The Second World War, 1939–1945",
-    level: "Advanced",
+    level: "Intermediate",
     description:
       "Follow the war from the German campaigns of 1939–1940 through the Eastern Front, Asia and the Pacific, the sea lanes and the western Allies' campaigns of 1944, with the war against civilians kept in view.",
     lessons: [

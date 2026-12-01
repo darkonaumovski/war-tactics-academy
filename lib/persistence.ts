@@ -5,14 +5,19 @@ export type Progress = {
   recent: Reading[];
   lessons: Record<string, number>;
   scenarios: Record<string, number>;
+  // Written answers to advanced lessons, by "course/lesson".
+  responses: Record<string, string>;
   theme: "dark" | "light";
 };
+/** The longest written answer kept; the answer box stops at the same length. */
+export const maxResponseLength = 3000;
 export const emptyProgress = (): Progress => ({
   version: 1,
   bookmarks: [],
   recent: [],
   lessons: {},
   scenarios: {},
+  responses: {},
   theme: "dark",
 });
 const key = "wta-progress-v1";
@@ -42,6 +47,20 @@ const isReading = (x: unknown): x is Reading => {
 };
 const isRecord = (v: unknown): v is Record<string, unknown> =>
   !!v && typeof v === "object" && !Array.isArray(v);
+// Records saved before written answers existed have no responses: that is an
+// empty set, not a malformed record.
+const texts = (v: unknown): Record<string, string> =>
+  isRecord(v)
+    ? Object.fromEntries(
+        Object.entries(v).filter(
+          (entry): entry is [string, string] =>
+            /^[a-z0-9-]+\/[a-z0-9-]+$/.test(entry[0]) &&
+            typeof entry[1] === "string" &&
+            entry[1].trim().length > 0 &&
+            entry[1].length <= maxResponseLength,
+        ),
+      )
+    : {};
 const numbers = (v: Record<string, unknown>): Record<string, number> =>
   Object.fromEntries(
     Object.entries(v).filter(
@@ -53,7 +72,8 @@ const numbers = (v: Record<string, unknown>): Record<string, number> =>
   );
 /**
  * Keeps only the parts of an untrusted value that a Progress record may hold:
- * local reading destinations, whole non-negative scores and a known theme.
+ * local reading destinations, whole non-negative scores, written answers of
+ * bounded length and a known theme.
  * Returns null when the value is not a version-1 progress record at all.
  * Used for browser storage and for imported progress files alike.
  */
@@ -74,6 +94,7 @@ export function sanitizeProgress(value: unknown): Progress | null {
     recent: p.recent.filter(isReading).slice(0, 6),
     lessons: numbers(p.lessons),
     scenarios: numbers(p.scenarios),
+    responses: texts(p.responses),
     theme: p.theme === "light" ? "light" : "dark",
   };
 }

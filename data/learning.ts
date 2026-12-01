@@ -1,5 +1,6 @@
 import type { Course, Lesson, Scenario } from "../lib/types";
 import { additionalCourses } from "./additional-courses";
+import { advancedCourses } from "./advanced-courses";
 import { collectionCourses } from "./collection-courses";
 import { lessonExercises } from "./lesson-exercises";
 const lesson = (
@@ -285,7 +286,11 @@ const withExercises = (course: Course): Course => ({
       : lesson;
   }),
 });
-export const courses: Course[] = orderedCourses.map(withExercises);
+// The advanced studies follow the ten paths; their lessons have no quizzes.
+export const courses: Course[] = [
+  ...orderedCourses.map(withExercises),
+  ...advancedCourses,
+];
 export const scenarios: Scenario[] = [
   {
     slug: "hold-the-ridge",

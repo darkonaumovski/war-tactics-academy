@@ -936,6 +936,61 @@ test("progress can be downloaded and restored in an empty browser", async ({
     page.getByRole("button", { name: "Add to this browser's progress" }),
   ).toHaveCount(0);
 });
+test("an advanced lesson saves a written answer and compares it with a model", async ({
+  page,
+}) => {
+  await page.goto("/academy");
+  const advanced = page.locator(".advanced-studies");
+  await expect(
+    advanced.getByRole("heading", { name: "Weighing the Witnesses" }),
+  ).toBeVisible();
+  await expect(advanced.getByText("0 of 2 lessons completed")).toBeVisible();
+  await page.goto("/academy/weighing-the-witnesses/the-late-witness");
+  await expect(page.locator(".lesson-readings li")).toHaveCount(4);
+  await expect(
+    page.getByRole("button", { name: "Check my understanding" }),
+  ).toHaveCount(0);
+  const compare = page.getByRole("button", {
+    name: "Compare with a model answer",
+  });
+  await expect(compare).toBeDisabled();
+  const answer = page.getByLabel("Your answer");
+  await expect(answer).toBeEnabled();
+  await answer.fill(
+    "The cut knot has no named witness; Aristobulus, who was there, has the pin.",
+  );
+  await page.getByRole("button", { name: "Save my answer" }).click();
+  await expect(page.locator(".written-response [role=status]")).toContainText(
+    "Answer saved",
+  );
+  await compare.click();
+  await expect(
+    page.getByRole("heading", { name: "A model answer" }),
+  ).toBeVisible();
+  const criteria = page.locator(".written-response-criterion input");
+  await expect(criteria).toHaveCount(5);
+  await criteria.first().check();
+  await expect(criteria.first()).toBeChecked();
+  await page.reload();
+  await expect(answer).toHaveValue(/Aristobulus, who was there/);
+  await expect(
+    page.getByRole("button", { name: "Save changes" }),
+  ).toBeDisabled();
+  await page.getByRole("link", { name: "Back to course" }).click();
+  await expect(page.getByText("1 of 2 lessons completed")).toBeVisible();
+  await page.goto("/saved");
+  await expect(page.getByTestId("progress-summary")).toContainText(
+    "1 written answer",
+  );
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "Download my progress" }).click(),
+  ]);
+  const saved = JSON.parse(await readFile(await download.path(), "utf8"));
+  expect(
+    saved.progress.responses["weighing-the-witnesses/the-late-witness"],
+  ).toMatch(/Aristobulus/);
+});
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {
@@ -1251,6 +1306,7 @@ for (const route of [
   "/atlas",
   "/library",
   "/saved",
+  "/academy/weighing-the-witnesses/the-commanders-own-account",
   "/commanders/ulysses-s-grant",
   "/commanders/yi-sun-sin",
   "/battles/austerlitz",
@@ -1365,6 +1421,7 @@ test("light theme maintains accessible contrast", async ({ page }) => {
     "/commanders/yi-sun-sin",
     "/collections/serbian-front",
     "/saved",
+    "/academy/weighing-the-witnesses/the-commanders-own-account",
     "/leadership/napoleon-bonaparte/how-to-read-napoleon",
   ]) {
     await page.goto(route);

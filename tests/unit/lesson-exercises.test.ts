@@ -3,9 +3,12 @@ import { lessonExercises } from "../../data/lesson-exercises";
 import { courses } from "../../data/learning";
 import { battles, campaigns } from "../../data/catalog";
 
-const lessons = courses.flatMap((c) =>
-  c.lessons.map((l) => ({ key: `${c.slug}/${l.slug}`, lesson: l })),
-);
+// Advanced lessons have a written response instead of a quiz.
+const lessons = courses
+  .filter((c) => c.level !== "Advanced")
+  .flatMap((c) =>
+    c.lessons.map((l) => ({ key: `${c.slug}/${l.slug}`, lesson: l })),
+  );
 
 describe("lesson exercises", () => {
   it("belong to existing lessons, which carry them", () => {

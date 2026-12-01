@@ -7,9 +7,11 @@ import type {
   Lesson,
   Scenario,
   SourceCheck as SourceCheckData,
+  WrittenResponse as WrittenResponseData,
 } from "../lib/types";
 import { quizScore, decisionTransition } from "../lib/logic";
-import { writeProgress } from "../lib/persistence";
+import { maxResponseLength, writeProgress } from "../lib/persistence";
+import { useHydrated } from "../lib/use-hydrated";
 import { useProgress } from "./persistence-ui";
 export function Quiz({
   lesson,
@@ -184,6 +186,148 @@ export function SourceCheck({ check }: { check: SourceCheckData }) {
                 See this disagreement and its sources
               </Link>
             )}
+          </FadeIn>
+        </div>
+      )}
+    </section>
+  );
+}
+/**
+ * The written task of an advanced lesson. The reader writes and saves an
+ * answer, then compares it with a model answer and ticks the criteria it met.
+ * The answer is kept in this browser; the ticks are not saved, and nothing is
+ * scored.
+ */
+export function WrittenResponse({
+  id,
+  response,
+}: {
+  id: string;
+  response: WrittenResponseData;
+}) {
+  const progress = useProgress();
+  const ready = useHydrated();
+  const saved = progress.responses[id] ?? "";
+  // Until the reader types, the box shows the answer saved earlier.
+  const [draft, setDraft] = useState<string | null>(null);
+  const text = draft ?? saved;
+  const [status, setStatus] = useState<"idle" | "saved" | "failed">("idle");
+  const [revealed, setRevealed] = useState(false);
+  const [met, setMet] = useState<boolean[]>([]);
+  const canCompare = saved.length > 0 || status === "failed";
+  const save = () => {
+    const value = text.trim();
+    if (!value) return;
+    const ok = writeProgress((p) => ({
+      ...p,
+      responses: { ...p.responses, [id]: value },
+      // Completion only: an advanced lesson has no score.
+      lessons: { ...p.lessons, [id]: p.lessons[id] ?? 0 },
+    }));
+    setStatus(ok ? "saved" : "failed");
+    if (ok) setDraft(null);
+  };
+  return (
+    <section className="quiz written-response">
+      <span className="eyebrow">YOUR JUDGEMENT</span>
+      <h2>{response.prompt}</h2>
+      <p className="written-response-guidance">{response.guidance}</p>
+      <label className="written-response-label" htmlFor={`response-${id}`}>
+        Your answer
+      </label>
+      <textarea
+        id={`response-${id}`}
+        rows={9}
+        maxLength={maxResponseLength}
+        disabled={!ready}
+        value={text}
+        onChange={(e) => {
+          setDraft(e.target.value);
+          setStatus("idle");
+        }}
+      />
+      <p className="written-response-meta small">
+        <span>
+          {text.length.toLocaleString("en-GB")} of{" "}
+          {maxResponseLength.toLocaleString("en-GB")} characters
+        </span>
+        <span>
+          Saved only in this browser, and included if you download your progress
+          from My collection.
+        </span>
+      </p>
+      <div className="written-response-actions">
+        <button
+          type="button"
+          className="button"
+          disabled={!ready || !text.trim() || text.trim() === saved}
+          onClick={save}
+        >
+          {saved ? "Save changes" : "Save my answer"}
+        </button>
+        {!revealed && (
+          <button
+            type="button"
+            className="button secondary"
+            disabled={!canCompare}
+            onClick={() => setRevealed(true)}
+          >
+            Compare with a model answer
+          </button>
+        )}
+      </div>
+      <p className="small muted written-response-status" role="status">
+        {status === "saved"
+          ? "Answer saved. Lesson marked as completed."
+          : status === "failed"
+            ? "Browser storage is unavailable, so your answer could not be saved. You can still compare it with the model answer."
+            : !canCompare
+              ? "Save an answer first: the comparison is more useful once you have committed to a view."
+              : ""}
+      </p>
+      {revealed && (
+        <div className="quiz-feedback written-response-model">
+          <FadeIn>
+            <h3>A model answer</h3>
+            {response.model.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <p className="small">
+              Drawn from{" "}
+              {response.modelFrom.map((page, i) => (
+                <span key={page.href}>
+                  {i > 0 &&
+                    (i === response.modelFrom.length - 1 ? " and " : ", ")}
+                  <Link className="text-link" href={page.href}>
+                    {page.title}
+                  </Link>
+                </span>
+              ))}
+              , which give the sources.
+            </p>
+            <fieldset>
+              <legend>Check your own answer</legend>
+              {response.criteria.map((criterion, i) => (
+                <label className="written-response-criterion" key={criterion}>
+                  <input
+                    type="checkbox"
+                    checked={!!met[i]}
+                    onChange={(e) =>
+                      setMet((m) => {
+                        const next = [...m];
+                        next[i] = e.target.checked;
+                        return next;
+                      })
+                    }
+                  />
+                  <span>{criterion}</span>
+                </label>
+              ))}
+            </fieldset>
+            <p className="small">
+              These checks are for you. They are not saved or scored, and a
+              strong answer can differ from the model.
+            </p>
           </FadeIn>
         </div>
       )}

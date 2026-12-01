@@ -412,29 +412,75 @@ export const leadershipProblemSchema = z
           message: `${problem.slug} lists a ${volume} lesson twice`,
         });
   });
+// A path on this site (without the base path), as advanced lessons link to it.
+const sitePath = z
+  .string()
+  .regex(/^\/(battles|campaigns|wars|commanders|leadership)\/[a-z0-9/-]+$/);
 export const courseSchema = z.array(
-  z.object({
-    slug: z.string(),
-    title: z.string().min(1),
-    level: z.string(),
-    description: z.string().min(1),
-    lessons: z
-      .array(
-        z.object({
-          slug: z.string(),
-          title: z.string().min(1),
-          objectives: z.array(z.string()).min(1),
-          paragraphs: z.array(z.string()).min(3),
-          battleSlugs: z.array(z.string()),
-          questions: z.array(questionSchema).min(1),
-          sources: z.array(sourceSchema).optional(),
-          diagram: z.array(z.string().min(1)).min(2).optional(),
-          seminar: z
-            .object({ prompt: z.string().min(1), guidance: z.string().min(1) })
-            .optional(),
-          sourceCheck: sourceCheckSchema.optional(),
-        }),
-      )
-      .min(1),
-  }),
+  z
+    .object({
+      slug: z.string(),
+      title: z.string().min(1),
+      level: z.string(),
+      description: z.string().min(1),
+      lessons: z
+        .array(
+          z.object({
+            slug: z.string(),
+            title: z.string().min(1),
+            objectives: z.array(z.string()).min(1),
+            paragraphs: z.array(z.string()).min(3),
+            battleSlugs: z.array(z.string()),
+            questions: z.array(questionSchema),
+            sources: z.array(sourceSchema).optional(),
+            diagram: z.array(z.string().min(1)).min(2).optional(),
+            seminar: z
+              .object({
+                prompt: z.string().min(1),
+                guidance: z.string().min(1),
+              })
+              .optional(),
+            sourceCheck: sourceCheckSchema.optional(),
+            readings: z
+              .array(
+                z.object({
+                  href: sitePath,
+                  title: z.string().min(1),
+                  lookFor: z.string().min(1),
+                }),
+              )
+              .min(2)
+              .optional(),
+            response: z
+              .object({
+                prompt: z.string().min(1),
+                guidance: z.string().min(1),
+                model: z.array(z.string().min(1)).min(1),
+                modelFrom: z
+                  .array(z.object({ href: sitePath, title: z.string().min(1) }))
+                  .min(1),
+                criteria: z.array(z.string().min(1)).min(3).max(5),
+              })
+              .optional(),
+          }),
+        )
+        .min(1),
+    })
+    .superRefine((course, ctx) => {
+      const advanced = course.level === "Advanced";
+      for (const l of course.lessons) {
+        // Advanced lessons replace the quiz with readings and a written answer;
+        // the other courses keep their quizzes and have neither.
+        if (advanced && (!l.response || !l.readings || l.questions.length))
+          ctx.addIssue({
+            code: "custom",
+            message: `${course.slug}/${l.slug}: an advanced lesson needs readings and a response, and no quiz`,
+          });
+        if (!advanced && (l.response || l.readings || !l.questions.length))
+          ctx.addIssue({
+            code: "custom",
+            message: `${course.slug}/${l.slug}: only advanced lessons replace the quiz`,
+          });
+      }
+    }),
 );

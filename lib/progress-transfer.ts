@@ -8,8 +8,11 @@ import { sanitizeProgress, type Progress, type Reading } from "./persistence";
  */
 export const progressFormat = "war-tactics-academy-progress";
 export const progressFileVersion = 1;
-/** Real progress files are a few kilobytes; anything far larger is not one. */
-export const maxProgressFileBytes = 512 * 1024;
+/**
+ * Progress files are a few kilobytes, or a few hundred with many written
+ * answers (at most 3,000 characters each); anything far larger is not one.
+ */
+export const maxProgressFileBytes = 2 * 1024 * 1024;
 
 export type ProgressFile = {
   format: typeof progressFormat;
@@ -23,6 +26,7 @@ export type ProgressSummary = {
   recent: number;
   lessons: number;
   scenarios: number;
+  responses: number;
 };
 
 export type ParsedProgressFile =
@@ -49,6 +53,7 @@ export function summarizeProgress(p: Progress): ProgressSummary {
     recent: p.recent.length,
     lessons: Object.keys(p.lessons).length,
     scenarios: Object.keys(p.scenarios).length,
+    responses: Object.keys(p.responses).length,
   };
 }
 
@@ -109,7 +114,8 @@ const uniqueByHref = (records: Reading[]): Reading[] => {
  * Adds an imported record to the current one without losing anything this
  * browser already holds: bookmarks and recent reading are combined (current
  * first), a lesson keeps its better score, an exercise keeps the choice made
- * here, and the theme stays as it is.
+ * here, a written answer made here is kept over the file’s, and the theme
+ * stays as it is.
  */
 export function mergeProgress(current: Progress, imported: Progress): Progress {
   const lessons = { ...imported.lessons };
@@ -121,6 +127,7 @@ export function mergeProgress(current: Progress, imported: Progress): Progress {
     recent: uniqueByHref([...current.recent, ...imported.recent]).slice(0, 6),
     lessons,
     scenarios: { ...imported.scenarios, ...current.scenarios },
+    responses: { ...imported.responses, ...current.responses },
     theme: current.theme,
   };
 }

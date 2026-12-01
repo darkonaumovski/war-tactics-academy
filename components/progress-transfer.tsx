@@ -22,6 +22,9 @@ function describe(p: Progress): string {
     plural(s.bookmarks, "saved record", "saved records"),
     plural(s.lessons, "completed lesson", "completed lessons"),
     plural(s.scenarios, "explored exercise", "explored exercises"),
+    ...(s.responses
+      ? [plural(s.responses, "written answer", "written answers")]
+      : []),
     plural(s.recent, "recent reading", "recent readings"),
   ].join(", ");
 }

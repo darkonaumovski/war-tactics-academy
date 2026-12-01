@@ -9,7 +9,7 @@ Vitest runs ten test files with 79 cases.
 - **Collections:** the six planned collections, references to existing wars, campaigns and courses, membership in date order, and arc paragraphs that name only member studies (all of them, in a finished collection).
 - **Data integrity:** source schemas, 189 unique engagement slugs in a connected hierarchy, same-year ordering by date, commander assignments that point at real engagements, all ten learning paths in curriculum order with valid answers, and a diagram, seminar and traceable sources for every extended-path lesson.
 - **Content depth:** a validated command record and chronology for every commander, details for every war, section references that point at existing sources, every perspective field for each battle with perspectives, the distinction between battles, sieges, operations and campaigns, and thirty exercises that each have one historical choice, a linked study and varied answer positions.
-- **Media and persistence:** every media record with attribution and licence, video-only privacy-enhanced embeds, portrait hosts in the image configuration, links to existing battles and commanders; persistence round trips, corrupt or unsupported storage, unsafe destinations and storage denial; progress files (round trip, wrong format or version, oversized files, unsafe content, merge and replace rules); page metadata and base-path handling.
+- **Media and persistence:** every media record with attribution and licence, video-only privacy-enhanced embeds, portrait hosts in the image configuration, links to existing battles and commanders; persistence round trips, corrupt or unsupported storage, unsafe destinations and storage denial; progress files (round trip, wrong format or version, oversized files, unsafe content, merge and replace rules, written answers and files made before them); advanced studies (only Advanced courses replace the quiz, every reading and model-answer page exists and is among the lesson's readings); page metadata and base-path handling.
 - **Components:** React Testing Library exercises the quiz (empty submission, explanation, retry) and the media library (filters, empty-state recovery, the video tab, on-request embeds and the portrait error fallback) through visible controls.
 
 ## Browser tests
@@ -28,6 +28,7 @@ Playwright defines Chromium, Firefox and WebKit projects. Unless `PLAYWRIGHT_BAS
 - War pages with participants, chronology and key commanders; the war, campaign and engagement hierarchy.
 - Study section references linking to the cited source, and every perspective field on a battle with perspectives.
 - Page metadata (title, description, canonical URL, Open Graph type) and the sitemap.
+- An advanced lesson: write and save an answer, reveal the model answer, tick criteria, find the answer after a reload, the course progress and the progress download.
 - Bookmark save/reload/remove; downloading progress and restoring it into an empty browser, refusing a file that is not a progress file, and offering add or replace when progress already exists; global search across content families, including campaigns, lessons and collections, and engagements found by war, campaign and commander.
 - Theme persistence and the keyboard skip link.
 - Fifteen representative pages at 375, 768 and 1440 pixels with no document-level horizontal overflow.

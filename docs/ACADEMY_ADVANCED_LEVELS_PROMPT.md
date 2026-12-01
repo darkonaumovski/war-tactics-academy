@@ -1,6 +1,6 @@
 # Academy: advanced learning levels
 
-**Status (1 December 2026):** approved, not begun. The user chose advanced learning levels (roadmap Priority 2.2) after progress export and the phone-performance work, and approved this plan (what "advanced" means here, the material it reuses, the lesson format, the data changes, the paths and the phases) with the recommended answer to each open question: the four courses now labelled Advanced become Intermediate, Path 1 comes first, and answer boxes for the existing seminar prompts wait for A5. Phase A0 is complete; A1 is next. Nothing else below has been built.
+**Status (1 December 2026):** approved, not begun. The user chose advanced learning levels (roadmap Priority 2.2) after progress export and the phone-performance work, and approved this plan (what "advanced" means here, the material it reuses, the lesson format, the data changes, the paths and the phases) with the recommended answer to each open question: the four courses now labelled Advanced become Intermediate, Path 1 comes first, and answer boxes for the existing seminar prompts wait for A5. Phase A0 is complete. Phase A1 is built: the `readings` and `response` blocks, saved answers in progress and its file, the Advanced studies section, the relabelled courses and the pilot lessons of Path 1 (`data/advanced-courses.ts`). The `decisions` block is left for A3, the first phase that uses it. A2 is next.
 
 ## What is missing
 

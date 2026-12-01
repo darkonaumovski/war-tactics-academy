@@ -111,7 +111,7 @@ it("has source-backed examples and valid answers in every lesson", () => {
       }
     }
 });
-it("validates all ten learning paths in curriculum order", () => {
+it("validates the ten learning paths and the advanced studies in order", () => {
   const parsed = courseSchema.parse(courses);
   expect(parsed.map((c) => c.slug)).toEqual([
     "foundations",
@@ -124,11 +124,17 @@ it("validates all ten learning paths in curriculum order", () => {
     "first-world-war",
     "second-world-war",
     "serbian-front",
+    "weighing-the-witnesses",
   ]);
+  // "Advanced" names only the advanced format, whose courses come last.
+  expect(
+    parsed.filter((c) => c.level === "Advanced").map((c) => c.slug),
+  ).toEqual(["weighing-the-witnesses"]);
   for (const course of parsed) {
     const slugs = course.lessons.map((l) => l.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
-    expect(course.lessons.length).toBeGreaterThanOrEqual(5);
+    if (course.level !== "Advanced")
+      expect(course.lessons.length).toBeGreaterThanOrEqual(5);
   }
 });
 it("gives every extended-path lesson a diagram, seminar and traceable sources", () => {

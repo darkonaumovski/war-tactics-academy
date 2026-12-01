@@ -282,7 +282,7 @@ export const additionalCourses: Course[] = [
   {
     slug: "industrial-world-wars",
     title: "Industrial and World Wars",
-    level: "Advanced",
+    level: "Intermediate",
     description:
       "Examine technology, coalition command and industrial resources through evidence-based comparisons of the world wars.",
     lessons: [

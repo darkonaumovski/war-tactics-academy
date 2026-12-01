@@ -9,8 +9,35 @@ import {
 import type { Catalog, Course, Lesson } from "../../lib/types";
 import { Heading, Breadcrumbs, Sources } from "../ui";
 import { CourseProgress, LessonStatus } from "../persistence-ui";
-import { Quiz, SourceCheck } from "../learning";
+import { Quiz, SourceCheck, WrittenResponse } from "../learning";
+const isAdvanced = (course: Course) => course.level === "Advanced";
+function CourseCard({ course, index }: { course: Course; index: number }) {
+  return (
+    <article className="course-card">
+      <div className="course-emblem">
+        <GraduationCap size={55} strokeWidth={1} />
+        <span>PATH {String(index + 1).padStart(2, "0")}</span>
+      </div>
+      <div>
+        <span className="eyebrow">
+          {course.level} · {course.lessons.length} LESSONS
+        </span>
+        <h2>{course.title}</h2>
+        <p>{course.description}</p>
+        <CourseProgress
+          courseSlug={course.slug}
+          lessonCount={course.lessons.length}
+        />
+        <Link className="text-link" href={`/academy/${course.slug}`}>
+          Explore this learning path <ArrowRight size={16} />
+        </Link>
+      </div>
+    </article>
+  );
+}
 export function AcademyPage({ c }: { c: Catalog }) {
+  const paths = c.courses.filter((course) => !isAdvanced(course));
+  const advanced = c.courses.filter(isAdvanced);
   return (
     <div className="page-container">
       <Heading
@@ -19,29 +46,32 @@ export function AcademyPage({ c }: { c: Catalog }) {
         description="Build understanding, one question at a time. Read the evidence, test your reasoning and connect lessons to real historical cases."
       />
       <div className="course-grid">
-        {c.courses.map((course, i) => (
-          <article className="course-card" key={course.slug}>
-            <div className="course-emblem">
-              <GraduationCap size={55} strokeWidth={1} />
-              <span>PATH {String(i + 1).padStart(2, "0")}</span>
-            </div>
-            <div>
-              <span className="eyebrow">
-                {course.level} · {course.lessons.length} LESSONS
-              </span>
-              <h2>{course.title}</h2>
-              <p>{course.description}</p>
-              <CourseProgress
-                courseSlug={course.slug}
-                lessonCount={course.lessons.length}
-              />
-              <Link className="text-link" href={`/academy/${course.slug}`}>
-                Explore this learning path <ArrowRight size={16} />
-              </Link>
-            </div>
-          </article>
+        {paths.map((course, i) => (
+          <CourseCard key={course.slug} course={course} index={i} />
         ))}
       </div>
+      {advanced.length > 0 && (
+        <section className="advanced-studies">
+          <span className="eyebrow">ADVANCED STUDIES</span>
+          <h2>Do the historian’s work</h2>
+          <p>
+            Advanced paths ask for a short written judgement instead of a quiz.
+            Each lesson sends you to pages elsewhere on the site with something
+            to look for; when you have written and saved your answer, you can
+            compare it with a model answer and check it against a few criteria.
+            Nothing is scored, and your answers stay in this browser.
+          </p>
+          <div className="course-grid">
+            {advanced.map((course, i) => (
+              <CourseCard
+                key={course.slug}
+                course={course}
+                index={paths.length + i}
+              />
+            ))}
+          </div>
+        </section>
+      )}
       <div className="catalog-notice">
         <BookOpen />
         <div>
@@ -51,7 +81,8 @@ export function AcademyPage({ c }: { c: Catalog }) {
             Classical Warfare, Alexander and Rome; Napoleonic warfare and
             Napoleon’s campaigns; the industrial age, the two world wars and the
             Serbian Front. Seminar prompts invite deeper analysis; quizzes and
-            completion are saved in this browser.
+            completion are saved in this browser. The advanced studies below
+            them assume you have met the periods they draw on.
           </p>
         </div>
       </div>
@@ -133,6 +164,21 @@ export function LessonPage({
           <p key={p}>{p}</p>
         ))}
       </article>
+      {l.readings && (
+        <section className="lesson-readings">
+          <h2>Read the evidence</h2>
+          <ol>
+            {l.readings.map((r) => (
+              <li key={r.href}>
+                <Link className="text-link" href={r.href}>
+                  {r.title} <ArrowUpRight size={15} />
+                </Link>
+                <p>{r.lookFor}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
       <div
         className="concept-diagram"
         role="img"
@@ -176,7 +222,13 @@ export function LessonPage({
           </Link>
         ))}
       </div>
-      <Quiz lesson={l} courseSlug={course.slug} />
+      {l.response && (
+        <WrittenResponse
+          id={`${course.slug}/${l.slug}`}
+          response={l.response}
+        />
+      )}
+      {l.questions.length > 0 && <Quiz lesson={l} courseSlug={course.slug} />}
       {l.sourceCheck && <SourceCheck check={l.sourceCheck} />}
       <div className="lesson-navigation">
         <Link className="text-link" href={`/academy/${course.slug}`}>

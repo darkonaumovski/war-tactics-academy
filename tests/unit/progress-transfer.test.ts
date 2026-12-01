@@ -30,6 +30,7 @@ const sample: Progress = {
   recent: [cannae],
   lessons: { "foundations/terrain": 3, "leadership/x": 2 },
   scenarios: { "hold-the-ridge": 1 },
+  responses: { "weighing-the-witnesses/the-late-witness": "From the file." },
   theme: "light",
 };
 const fileWith = (fields: Record<string, unknown>) =>
@@ -121,6 +122,7 @@ describe("progress files", () => {
       recent: 1,
       lessons: 2,
       scenarios: 1,
+      responses: 1,
     });
     expect(isEmptyProgress(emptyProgress())).toBe(true);
     expect(isEmptyProgress(sample)).toBe(false);
@@ -134,6 +136,7 @@ describe("restoring progress", () => {
     recent: [waterloo, slim],
     lessons: { "foundations/terrain": 1, "classical/cannae": 3 },
     scenarios: { "hold-the-ridge": 0 },
+    responses: {},
     theme: "dark",
   };
 
@@ -148,8 +151,27 @@ describe("restoring progress", () => {
         "leadership/x": 2,
       },
       scenarios: { "hold-the-ridge": 0 },
+      responses: {
+        "weighing-the-witnesses/the-late-witness": "From the file.",
+      },
       theme: "dark",
     });
+  });
+
+  it("keeps a written answer made here over the file’s", () => {
+    const key = "weighing-the-witnesses/the-late-witness";
+    const merged = mergeProgress(
+      { ...current, responses: { [key]: "Written here." } },
+      sample,
+    );
+    expect(merged.responses).toEqual({ [key]: "Written here." });
+  });
+
+  it("restores files made before written answers existed", () => {
+    const old: Partial<Progress> = { ...sample };
+    delete old.responses;
+    const parsed = parseProgressFile(fileWith({ progress: old }));
+    expect(parsed.ok && parsed.progress.responses).toEqual({});
   });
 
   it("keeps the better lesson score whichever side holds it", () => {

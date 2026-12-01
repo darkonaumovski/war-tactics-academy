@@ -148,21 +148,39 @@ export type SourceCheck = {
   campaignSlug?: string;
   battleSlug?: string;
 };
+// A page elsewhere on the site that an advanced lesson sends the reader to,
+// with what to look for there. `href` is a site path without the base path.
+export type LessonReading = { href: string; title: string; lookFor: string };
+// The written task of an advanced lesson. The model answer and criteria are
+// shown after the reader has written; neither is a score. `modelFrom` names the
+// pages the model answer is drawn from, which carry its sources.
+export type WrittenResponse = {
+  prompt: string;
+  guidance: string;
+  model: string[];
+  modelFrom: { href: string; title: string }[];
+  criteria: string[];
+};
 export type Lesson = {
   slug: string;
   title: string;
   objectives: string[];
   paragraphs: string[];
   battleSlugs: string[];
+  // Empty only in an advanced lesson, which has a written response instead.
   questions: Question[];
   sources?: Source[];
   diagram?: string[];
   seminar?: { prompt: string; guidance: string };
   sourceCheck?: SourceCheck;
+  readings?: LessonReading[];
+  response?: WrittenResponse;
 };
 export type Course = {
   slug: string;
   title: string;
+  // "Beginner" or "Intermediate"; "Advanced" marks the advanced format, whose
+  // lessons are built on readings and a written response.
   level: string;
   description: string;
   lessons: Lesson[];

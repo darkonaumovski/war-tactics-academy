@@ -4,6 +4,7 @@ import {
   writeProgress,
   emptyProgress,
   toggleBookmark,
+  type Progress,
 } from "../../lib/persistence";
 const record = { href: "/battles/waterloo", title: "Waterloo", kind: "Battle" };
 describe("local persistence", () => {
@@ -40,6 +41,36 @@ describe("local persistence", () => {
     const p = readProgress(localStorage);
     expect(p.bookmarks).toEqual([record]);
     expect(p.lessons).toEqual({ a: 2 });
+  });
+  it("keeps written answers within bounds and drops the rest", () => {
+    localStorage.setItem(
+      "wta-progress-v1",
+      JSON.stringify({
+        ...emptyProgress(),
+        responses: {
+          "weighing-the-witnesses/the-late-witness": "A judgement.",
+          "weighing-the-witnesses/too-long": "x".repeat(3001),
+          "weighing-the-witnesses/blank": "   ",
+          "not a lesson key": "text",
+          "weighing-the-witnesses/a-number": 4,
+        },
+      }),
+    );
+    expect(readProgress(localStorage).responses).toEqual({
+      "weighing-the-witnesses/the-late-witness": "A judgement.",
+    });
+  });
+  it("reads records saved before written answers existed", () => {
+    const old: Partial<Progress> = emptyProgress();
+    delete old.responses;
+    localStorage.setItem(
+      "wta-progress-v1",
+      JSON.stringify({ ...old, bookmarks: [record] }),
+    );
+    expect(readProgress(localStorage)).toEqual({
+      ...emptyProgress(),
+      bookmarks: [record],
+    });
   });
   it("gracefully reports storage denial", () => {
     const denied = {

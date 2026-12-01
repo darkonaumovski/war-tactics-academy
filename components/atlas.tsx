@@ -39,8 +39,11 @@ type Land = Topology<{ land: GeometryCollection }>;
 const landPath = (projection: GeoProjection, land: Land) =>
   geoPath(projection)(feature(land, land.objects.land)) ?? "";
 // The full atlas reads ?battle= so engagement pages can link to a located
-// marker. The page is prerendered, so the world view is the build-time
-// fallback and the focused view applies once the page hydrates.
+// marker. The page is prerendered, so the world view is the build-time HTML
+// and the focused view applies once the page hydrates. Reading the URL makes
+// everything up to the nearest Suspense boundary render in the browser, so
+// only a tiny reader sits in that boundary and the prerendered map is
+// hydrated rather than rebuilt.
 export function Atlas({
   battles,
   preview = false,
@@ -48,17 +51,22 @@ export function Atlas({
   battles: AtlasBattle[];
   preview?: boolean;
 }) {
+  const [slug, setSlug] = useState("");
   if (preview) return <AtlasView battles={battles} preview />;
+  const focus = battles.some((b) => b.slug === slug) ? slug : undefined;
   return (
-    <Suspense fallback={<AtlasView battles={battles} />}>
-      <AtlasFromUrl battles={battles} />
-    </Suspense>
+    <>
+      <Suspense fallback={null}>
+        <FocusReader onChange={setSlug} />
+      </Suspense>
+      <AtlasView key={focus} battles={battles} initialFocus={focus} />
+    </>
   );
 }
-function AtlasFromUrl({ battles }: { battles: AtlasBattle[] }) {
+function FocusReader({ onChange }: { onChange: (slug: string) => void }) {
   const slug = useSearchParams().get("battle") ?? "";
-  const focus = battles.some((b) => b.slug === slug) ? slug : undefined;
-  return <AtlasView key={focus} battles={battles} initialFocus={focus} />;
+  useEffect(() => onChange(slug), [slug, onChange]);
+  return null;
 }
 function AtlasView({
   battles,

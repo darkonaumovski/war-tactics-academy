@@ -1,5 +1,55 @@
 # Verification record
 
+## Phone performance on the live site, and catalog and atlas hydration (1 December 2026)
+
+### Live measurement
+
+Lighthouse 13.5.0 ran against the deployed site (commit `ec451d2`) with Playwright's Chromium: three runs per page in its mobile mode (a mid-range phone on simulated slow 4G), of which the table gives the median, and one in its desktop mode. Lighthouse's CPU benchmark stayed between about 1,870 and 2,200. The earlier figures are the 2 November repeat after the prefetch fixes (commit `4da3776`), which were single runs.
+
+| Page                | Mobile performance | Largest paint, mobile (s) | Total blocking time, mobile (ms) | Page weight, mobile (KB) | Desktop performance |
+| ------------------- | -----------------: | ------------------------: | -------------------------------: | -----------------------: | ------------------: |
+| Home                |            52 → 78 |                       3.4 |                              500 |                844 → 483 |             97 → 72 |
+| Battle catalog      |            39 → 70 |                       3.5 |                              796 |              1,041 → 513 |             88 → 94 |
+| Waterloo study      |            87 → 91 |                       2.9 |                              211 |                458 → 412 |            99 → 100 |
+| Atlas               |            56 → 81 |                       3.8 |                              280 |                913 → 560 |            98 → 100 |
+| Napoleon profile    |            91 → 94 |                       2.8 |                              111 |                412 → 383 |           100 → 100 |
+| Napoleon collection |            93 → 93 |                       3.0 |                              145 |                475 → 452 |           100 → 100 |
+| Academy             |            93 → 96 |                       2.7 |                              113 |                343 → 346 |           100 → 100 |
+
+Accessibility, best practices and SEO were 100 on every page. The payload work of November (see the sections below) is now visible on the live site: the battle catalog, the atlas and the home page gained 25–31 points on phones and lost 40–50% of their weight.
+
+The home page's desktop score is the exception. Three desktop runs gave 71, 72 and 73, with about 770 ms of blocking time in one task. A trace shows the page's main thread waiting during that task while the GPU process ran a single job of about 770 ms at the first paint; Lighthouse's headless Chrome draws with a software GPU. Locally the same audit is bimodal, with blocking time of either about 50–150 ms or about 450–650 ms in five runs, and removing the two inline map noise filters, the noise layer of the cards' shared map background, or both, did not change that (medians 78, 79, 79 and 79). The 97 of 2 November was most likely a run in the fast mode; the maps were not changed.
+
+### What limits the largest paint
+
+In every trace the largest element is painted at the first paint: the page's heading or summary paragraph, or the first engagement card on the catalog. The simulated largest paint comes about 1.5 s after the simulated first paint because Lighthouse's phone simulation counts every request made before that paint: the two preloaded fonts (85 KB), the fonts the stylesheet then asks for (50–170 KB, depending on the characters on the page) and about 230 KB of JavaScript, all requested in parallel with the 16 KB stylesheet, the only render-blocking file.
+
+Three changes were tried against local builds served with gzip, three runs per page alternating between builds:
+
+- **No font preloads.** Worse on every page: the first paint came later (Waterloo 1.7 → 2.1 s, home 1.8 → 2.3 s) and the late font swap shifted layout (Waterloo's layout shift 0 → 0.12, home's mobile score 85 → 65). The font setup in `app/fonts.ts` is kept as it is.
+- **Motion's animation features loaded on demand.** Turbopack kept Motion's core in the initial chunks and only split it differently; initial JavaScript on the Waterloo study rose from 229 to 234 KB gzipped. Not kept.
+- **Inlined CSS** (`experimental.inlineCss`) was not tried: the Next.js documentation recommends it for small atomic stylesheets, it is experimental, and it writes the stylesheet twice into every page (as a `<style>` tag and in the page data), here about 70 KB raw each time.
+
+### Catalog and atlas hydration
+
+The battle catalog and the atlas read their URL parameters (`?war=`, `?battle=` and the rest) with `useSearchParams` inside a Suspense boundary whose fallback was the whole prerendered view. In a prerendered route that hook makes everything up to the nearest Suspense boundary render in the browser, so React discarded the prerendered cards and map and built them again even when the address had no parameters: on the catalog, 408 KB of HTML sat inside that boundary, and on the atlas 113 KB. On a simulated phone the rebuild was two long tasks of 200–400 ms on the catalog.
+
+Each view now receives its parameters from a small reader component, the only thing inside the boundary (43 characters of HTML), so the prerendered view is hydrated instead of rebuilt; a filtered or focused address still applies once the page has hydrated, as before. The prerendered HTML of both pages is unchanged in content and size.
+
+| Local build, mobile median | Performance | Total blocking time (ms) |
+| -------------------------- | ----------: | -----------------------: |
+| Battle catalog             |     75 → 77 |                410 → 329 |
+| Atlas                      |     80 → 81 |                208 → 145 |
+| Home (unchanged)           |     87 → 83 |                155 → 217 |
+| Waterloo study (unchanged) |     86 → 87 |                214 → 165 |
+| Academy (unchanged)        |     90 → 91 |                139 → 111 |
+
+The unchanged pages show the variation between runs. Splitting the catalog's cards into Suspense groups of 24, so that React could hydrate them in separate tasks, was tried and dropped: the static prerender wrote each group as a deferred segment moved into place by an inline script, which would leave the grid empty without JavaScript.
+
+All 176 unit tests, lint and type checks passed, and the Playwright suite passed in Chromium (98 of 98), including the tests for filters in the address, shared list links, links from war and commander pages to the filtered catalog, and engagement pages locating their atlas marker. In the browser, `/battles/?war=napoleonic&view=list` listed the 34 Napoleonic engagements and `/atlas/?battle=myeongnyang` opened on Myeongnyang, with no console errors.
+
+Still open: the catalog still hydrates all 189 cards at once (two tasks of about 230 ms on a simulated phone); the 16 KB stylesheet could be split by route, for which Lighthouse estimates 150–300 ms on the catalog and the atlas; and field data (Core Web Vitals from real readers) would show whether the simulated largest paint matches what readers see.
+
 ## Battle-card maps (13 November 2026)
 
 Every battle card drew the same decorative map inline, a gradient, a grid, twenty-four contours, ninety trees, rivers, a marker, a compass and a noise filter, differing only in its place labels. Each copy was about 7 KB and was written twice, in the HTML and in the page data. The shared artwork is now one background in the stylesheet (`.card-map`, built from the same layers as `components/cartography.tsx`), downloaded once and cached across pages; each card writes only its labels, in a small SVG laid over it, so the era tints and tilts still apply to the whole map. The stylesheet grew by about 5 KB.

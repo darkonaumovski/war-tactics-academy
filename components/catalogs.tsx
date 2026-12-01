@@ -1,5 +1,5 @@
 "use client";
-import { Suspense, useState, type ReactNode } from "react";
+import { Suspense, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { LayoutGrid, List, Search, SlidersHorizontal, X } from "lucide-react";
@@ -22,16 +22,25 @@ import type {
 import { BattleCard, CommanderCard, Empty } from "./ui";
 import { useHydrated } from "../lib/use-hydrated";
 // Pages are prerendered for static hosting, so the unfiltered catalog is the
-// build-time fallback and URL filters apply once the page hydrates.
+// build-time HTML and URL filters apply once the page hydrates. Reading the URL
+// makes everything up to the nearest Suspense boundary render in the browser,
+// so only a tiny reader sits in that boundary: the prerendered cards are then
+// hydrated, not thrown away and rebuilt, which on a phone took two long tasks.
 export function BattleCatalog({ c }: { c: BattleCatalogData }) {
+  const [urlQuery, setUrlQuery] = useState("");
   return (
-    <Suspense fallback={<BattleCatalogView c={c} urlQuery="" />}>
-      <BattleCatalogFromUrl c={c} />
-    </Suspense>
+    <>
+      <Suspense fallback={null}>
+        <UrlQueryReader onChange={setUrlQuery} />
+      </Suspense>
+      <BattleCatalogView c={c} urlQuery={urlQuery} />
+    </>
   );
 }
-function BattleCatalogFromUrl({ c }: { c: BattleCatalogData }) {
-  return <BattleCatalogView c={c} urlQuery={useSearchParams().toString()} />;
+function UrlQueryReader({ onChange }: { onChange: (query: string) => void }) {
+  const query = useSearchParams().toString();
+  useEffect(() => onChange(query), [query, onChange]);
+  return null;
 }
 function BattleCatalogView({
   c,

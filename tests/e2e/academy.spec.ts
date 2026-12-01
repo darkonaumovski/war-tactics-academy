@@ -1018,6 +1018,24 @@ test("decisions embedded in an advanced lesson work independently", async ({
   ).toBeVisible();
   await expect(page.getByLabel("Your answer")).toBeVisible();
 });
+test("a seminar lesson links its model answer to the comparison notes", async ({
+  page,
+}) => {
+  await page.goto("/academy/reading-across-the-volumes/who-can-say-no");
+  await page
+    .getByLabel("Your answer")
+    .fill("Yi refused; the court condemned him.");
+  await page.getByRole("button", { name: "Save my answer" }).click();
+  await page
+    .getByRole("button", { name: "Compare with a model answer" })
+    .click();
+  await page
+    .locator(".written-response-model")
+    .getByRole("link", { name: "The government at home" })
+    .click();
+  await expect(page).toHaveURL(/\/leadership\/compare\/?#government-at-home$/);
+  await expect(page.locator("#government-at-home")).toBeInViewport();
+});
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {
@@ -1335,6 +1353,7 @@ for (const route of [
   "/saved",
   "/academy/weighing-the-witnesses/the-commanders-own-account",
   "/academy/fourteen-decisions/italy-and-switzerland",
+  "/academy/reading-across-the-volumes/reading-the-record-and-the-enemy",
   "/commanders/ulysses-s-grant",
   "/commanders/yi-sun-sin",
   "/battles/austerlitz",

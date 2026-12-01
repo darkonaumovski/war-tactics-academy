@@ -416,7 +416,7 @@ export const leadershipProblemSchema = z
 const sitePath = z
   .string()
   .regex(
-    /^\/(battles|campaigns|wars|commanders|leadership|simulator)\/[a-z0-9/-]+$/,
+    /^\/(battles|campaigns|wars|commanders|leadership|simulator)\/[a-z0-9/-]+(#[a-z0-9-]+)?$/,
   );
 export const courseSchema = z.array(
   z

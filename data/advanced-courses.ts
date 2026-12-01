@@ -1076,4 +1076,605 @@ export const advancedCourses: Course[] = [
       },
     ],
   },
+  {
+    slug: "reading-across-the-volumes",
+    title: "Reading Across the Volumes",
+    level: "Advanced",
+    description:
+      "Seven seminars on the fourteen problems of the Leadership comparison page, two to a lesson. In each you answer a problem’s question for two or three volumes, then set your answer beside the comparison page’s reading across all eleven.",
+    lessons: [
+      {
+        slug: "reading-the-record-and-the-enemy",
+        title: "Reading the record, reading the enemy",
+        objectives: [
+          "Answer two of the comparison page’s questions for Hannibal and for Slim.",
+          "See how a commander’s reading of his enemy reaches us through a record with its own makers.",
+          "Name the blind spot in a way of reading the enemy.",
+        ],
+        paragraphs: [
+          "The Leadership volumes end on a page that sets fourteen problems beside the lessons that test them, with a note on each that reads across all eleven volumes. This path turns those problems into seminars. Each lesson pairs two problems that belong together, focuses on two or three volumes that treat both, and asks for your answer before you read the note.",
+          "The first pair is about reading. One problem asks who made the record you are learning from and what can be set against it; the other asks how a commander reads an opponent he cannot fully see, and keeps reading after his method has worked. They meet because a commander’s reading of his enemy reaches us only through the record, and the record has makers of its own.",
+          "Hannibal and Slim are good cases for both. Hannibal’s war was written by his enemies’ friends; Slim’s is told above all by his own memoir, with a record from the other side to set against it.",
+        ],
+        battleSlugs: ["lake-trasimene", "imphal-kohima", "admin-box"],
+        diagram: [
+          "How he read the enemy",
+          "Who recorded it",
+          "What can be set against it",
+          "The blind spot",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#reading-the-record",
+            title: "The volumes compared: Reading the record",
+            lookFor:
+              "Who made the record in the Hannibal and Scipio volume and in the Slim volume, and where the outside evidence lies.",
+          },
+          {
+            href: "/leadership/compare#adapting",
+            title: "The volumes compared: Reading the enemy",
+            lookFor:
+              "How Hannibal read the Roman consuls and how Slim read Mutaguchi, and the list of blind spots at the end of the note.",
+          },
+          {
+            href: "/leadership/hannibal-barca/reading-the-consul",
+            title: "Reading the consul: knowing the enemy commander",
+            lookFor:
+              "Sempronius, Flaminius and Fabius, and where the portraits of the rash consuls come from.",
+          },
+          {
+            href: "/leadership/william-slim/the-enemys-gamble",
+            title: "The enemy’s gamble: Mutaguchi and the Fifteenth Army",
+            lookFor:
+              "The shape of Mutaguchi’s gamble, and the Japanese officers who saw the danger.",
+          },
+          {
+            href: "/leadership/william-slim/how-to-read-slim",
+            title: "A victory told by its general: how to read Slim",
+            lookFor:
+              "Slim’s memoir, the official histories and the Japanese record of the same battles.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose Hannibal or Slim. How did he read his enemy, and what does our knowledge of that reading depend on?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say how the commander read his opponent and where the reading failed or held. Then name who made the record of it, their stake, and whether the enemy’s own record survives to check it. Write your answer before reading the two notes.",
+          model: [
+            "Hannibal read the Roman consuls: Sempronius, eager to fight before his colleague recovered, and Flaminius, provoked by his burning fields. He won while Rome kept sending commanders under pressure to fight; Fabius gave him nothing to read. But the war reaches us through the winners’ friends. Polybius wrote among Romans as the friend of Scipio’s adoptive grandson; Livy wrote two centuries later; and Hannibal’s own historians survive only where his enemies chose to quote them. The comparison page adds the decisive detail: the portraits of the rash consuls come from their political enemies. Hannibal’s reading of his opponents is known to us partly through portraits drawn by his opponents’ rivals, and nothing Carthaginian survives to check it.",
+            "Slim read the shape of Mutaguchi’s gamble at Imphal, an army crossing mountains with three weeks’ food that must win quickly or starve, and fought where its supply would fail first, though he misjudged the force sent against Kohima. His war is told above all by his own memoir, written a decade later; but beside it stand official histories whose authors had full access to the records, and a record compiled by former officers of the defeated Japanese army. From that side the reading can be checked: the air division, the army staff and a divisional commander saw the danger and were overruled, and Arakawa writes that Mutaguchi took no interest in the change in his enemy.",
+            "The two cases differ less in the commanders’ skill than in what survives. The comparison page’s remedy is evidence from outside the record’s makers, and its warning is that each way of reading has a blind spot: Hannibal’s method worked only while Rome kept sending the same kind of commander, and in December 1944 Slim met an enemy declining the battle his plan was built for, and scrapped the plan within days.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#reading-the-record",
+              title: "Reading the record",
+            },
+            {
+              href: "/leadership/compare#adapting",
+              title: "Reading the enemy",
+            },
+          ],
+          criteria: [
+            "You said how the commander read his opponent, and where the reading held or failed.",
+            "You named who made the record of that reading, and their stake.",
+            "You asked whether the enemy’s own record survives to check it.",
+            "You kept the commander’s reading of the enemy separate from the record’s portrait of the enemy.",
+            "You named a blind spot in that way of reading the enemy.",
+          ],
+        },
+      },
+      {
+        slug: "taking-over-and-rebuilding",
+        title: "Taking over and rebuilding",
+        objectives: [
+          "Say what Slim, Scipio or Yi inherited, and what the inheritance cost.",
+          "Separate what rebuilt a beaten force from what held it together for one battle.",
+          "Weigh the leader’s share of a recovery against the record’s.",
+        ],
+        paragraphs: [
+          "Two problems on the comparison page belong together. One asks what a leader inherited and what taking it over cost those who built it; the other asks what turns a beaten organisation into one that expects to succeed, and how much of the change is its leader’s.",
+          "Three commanders appear under both. Slim took over a beaten army in Arakan and then a new one; Scipio was given a beaten army in Spain by an assembly when no one else would stand; Yi was restored to command a fleet that his successor had lost. In each case the record tends to give the recovery to the commander, and the comparison page asks how much of it was his.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["admin-box", "new-carthage", "myeongnyang"],
+        diagram: [
+          "What he inherited",
+          "What it lacked",
+          "Who supplied it",
+          "The leader’s share",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#taking-over",
+            title: "The volumes compared: Taking over an organisation",
+            lookFor:
+              "What Slim, Scipio and Yi each took over, and what the taking over cost.",
+          },
+          {
+            href: "/leadership/compare#rebuilding",
+            title: "The volumes compared: Rebuilding after defeat",
+            lookFor:
+              "What made each beaten force fight again, and the conclusions at the end of the note.",
+          },
+          {
+            href: "/leadership/william-slim/the-army-that-expected-to-lose",
+            title: "The army that expected to lose: rebuilding morale",
+            lookFor:
+              "What Slim did himself, and what was ordered from India in the same months.",
+          },
+          {
+            href: "/leadership/hannibal-barca/the-young-commander",
+            title: "The young commander: a command given by an assembly",
+            lookFor:
+              "How Scipio came to command, and what he spent his freedom on.",
+          },
+          {
+            href: "/leadership/yi-sun-sin/the-remnant",
+            title: "The remnant: Myeongnyang",
+            lookFor:
+              "What Yi took over in 1597, and how his captains were brought into the fight.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose two of Slim, Scipio and Yi. What did each inherit, what turned the beaten force into one that would fight, and how much of the change was the leader’s?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Name what each inherited and what it lacked. Say who supplied what it lacked. Separate what rebuilt the force from what held it together for one battle, and say how the record shares out the credit.",
+          model: [
+            "Slim was given command in Arakan in April 1943 only when the offensive had failed, over units whose morale had been lowered by repeated failure. In the same months that he took command of the new Fourteenth Army, Auchinleck ordered from India the training, intelligence, health and malaria measures that the official history credits with restoring the army. Slim’s own part was presence among the soldiers and the enforcement of health, and the first success the army could believe in, at the Admin Box, came from an order to stand fast prepared months in advance and kept by transport aircraft he did not command.",
+            "Scipio, elected by an assembly to a beaten army in Spain when no one else would stand, had no method of his own to defend. He studied why his father and uncle had been destroyed and what the enemy did by habit, spent his freedom on preparation, and gave the army a success at New Carthage; the doubts about his youth stayed quiet only while he kept winning. Yi, restored two weeks after his successor’s fleet was destroyed, took over the few ships that had escaped, towns whose officials had fled and granaries burned by his own side. Before Myeongnyang he told his captains that those who resolve to die live; in the strait they held back until he called them in under threat of military law, and the court called the result a small victory.",
+            "Set side by side, the cases suggest what the comparison page concludes: a beaten force recovers when someone supplies what it lacks, when the lessons of defeat change its training and not only its speeches, and when its first test is one it can win; the leader’s share is usually smaller than the record gives it. Yi’s case is the reminder that a force can be held together for one battle by example and by fear before anything has been rebuilt.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#taking-over",
+              title: "Taking over an organisation",
+            },
+            {
+              href: "/leadership/compare#rebuilding",
+              title: "Rebuilding after defeat",
+            },
+          ],
+          criteria: [
+            "You named what each commander inherited and what it lacked.",
+            "You said who supplied what the force lacked, including people other than the commander.",
+            "You separated what rebuilt the force from what held it together for one battle.",
+            "You compared the record’s credit with the account of who did what.",
+            "Your conclusion says how large the leader’s share was, case by case.",
+          ],
+        },
+      },
+      {
+        slug: "presence-and-delegation",
+        title: "Presence and commanding through others",
+        objectives: [
+          "Say what Caesar’s or Napoleon’s presence gained, and what it staked.",
+          "Say what his way of directing subordinates left them able to do without him.",
+          "Connect the two: what a leader who is always present teaches those who wait for him.",
+        ],
+        paragraphs: [
+          "One problem asks what a leader gains by sharing the risks of those he leads, and what is staked on it; another asks what a leader’s way of directing subordinates leaves them able to do without him. They are often answered by the same person, because a leader who is present everywhere is also a leader whose subordinates may learn to wait for him.",
+          "Caesar and Napoleon appear under both. Caesar took a soldier’s shield in the front line at the Sabis and worked through lieutenants across Gaul; Napoleon built authority by being seen where it was hardest and commanded through corps that could fight alone. Wellington, who kept the generals he did not trust on a short leash, is the contrast.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["sabis", "jena-auerstedt", "friedland"],
+        diagram: [
+          "Where he was present",
+          "What it gained",
+          "What he delegated",
+          "What they could do alone",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#presence",
+            title: "The volumes compared: Presence and shared risk",
+            lookFor:
+              "Caesar at the Sabis and Napoleon at Lodi, Arcole and Jaffa, and the conditions at the end of the note.",
+          },
+          {
+            href: "/leadership/compare#commanding-through-others",
+            title: "The volumes compared: Commanding through others",
+            lookFor:
+              "Napoleon’s orders to Davout, Caesar’s lieutenants in 54, and Wellington’s short leash.",
+          },
+          {
+            href: "/leadership/julius-caesar/the-sabis",
+            title: "Surprise, and the front rank",
+            lookFor:
+              "What Caesar did in the front line, and what his own account says the army had already done.",
+          },
+          {
+            href: "/leadership/julius-caesar/lieutenants",
+            title: "Lieutenants: delegation and its failures",
+            lookFor:
+              "Quintus Cicero and Labienus in 54, the two legates who could not command each other, and Labienus in 49.",
+          },
+          {
+            href: "/leadership/napoleon-bonaparte/delegate-the-fight",
+            title: "The corps and its commanders",
+            lookFor:
+              "What the orders of October 1806 told Davout, and what a marshal trained to execute had not been trained to do.",
+          },
+          {
+            href: "/leadership/arthur-wellesley/a-short-leash",
+            title: "A short leash: subordinates he did not trust",
+            lookFor:
+              "Orders without reasons, and what happened when Wellington was not there to decide.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose Caesar or Napoleon. What did his presence gain and stake, and what did his way of directing subordinates leave them able to do without him?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Give one occasion of presence and say what it gained and what it risked. Give one occasion of delegation and say what the subordinate could and could not do alone. Then say how the two habits bear on each other, using Wellington as a contrast if it helps.",
+          model: [
+            "At the Sabis Caesar took a soldier’s shield and went into the front line of a wing that had lost its centurions, but by his own account the army had already formed itself and its legates had acted without orders: his presence came on top of a training and a discretion already in place. His lieutenants extended his reach in 54. Quintus Cicero held his camp, and Labienus used the discretion Caesar’s order gave him to stay where he was; two legates who could not command each other marched their men to destruction; and Labienus, the most capable of them, went over to Pompey in 49.",
+            "Napoleon’s presence at Lodi, Arcole and Jaffa built authority because his soldiers read the risk as theirs, which is also why it was worth staging. His orders to Davout in October 1806 told him what the Emperor meant to do and left him the choice of road, and a corps able to fight for a day alone won at Auerstedt. But he delegated the fight and seldom the thinking: a marshal trained to execute inside another man’s plan had not been trained to make one, and in 1813 three marshals given armies without staffs lost within a fortnight.",
+            "The comparison page sets the conditions. Presence binds followers when the risk is of the same kind as theirs, but someone must be able to take over if the leader falls, and presence is no substitute for training already done. Subordinates act well alone when they know the intent, have the means and the staff, and have done it before; close control, as with Wellington, prevents their mistakes only while the leader is present and teaches them to wait; and discretion written into an order, as with Labienus in 54, lets a subordinate refuse it rightly.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#presence",
+              title: "Presence and shared risk",
+            },
+            {
+              href: "/leadership/compare#commanding-through-others",
+              title: "Commanding through others",
+            },
+          ],
+          criteria: [
+            "You gave an occasion of presence and said what it gained and what it risked.",
+            "You gave an occasion of delegation and said what the subordinate could and could not do alone.",
+            "You said what had been prepared before the leader arrived, rather than crediting his presence with it.",
+            "You connected the two habits: what a leader who is always present teaches those who wait for him.",
+            "You used the comparison page’s conditions to judge your case, not only to describe it.",
+          ],
+        },
+      },
+      {
+        slug: "who-can-say-no",
+        title: "Who can say no, and who can recall you",
+        objectives: [
+          "Say who could refuse Yi, Scipio or Wellington, and whom they could refuse.",
+          "Weigh what a refusal cost, and who kept the record of it.",
+          "Explain why obedience alone rarely kept a commander his command.",
+        ],
+        paragraphs: [
+          "One problem asks who could tell the leader no, and what it cost them; another asks what keeps a commander his command when his own government can recall, replace or punish him. Together they describe a chain of refusals running both ways: subordinates and advisers refusing the commander, and the commander refusing, or being refused by, those above him.",
+          "Yi, Scipio and Wellington appear under both. Yi refused an order and was imprisoned for it; Scipio was refused by the senate and later refused to account for himself; Wellington managed a government that could recall him and wanted no other reports than his own.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["chilcheollyang", "zama", "bussaco-torres-vedras-1810"],
+        diagram: [
+          "Who could refuse",
+          "Through what route",
+          "What it cost",
+          "Who kept the record",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#dissent",
+            title: "The volumes compared: Who can tell you no",
+            lookFor:
+              "Yi in 1597, Fabius and Scipio in 205, Wellington and the Portuguese regency, and the conditions at the end of the note.",
+          },
+          {
+            href: "/leadership/compare#government-at-home",
+            title: "The volumes compared: The government at home",
+            lookFor:
+              "What kept Wellington, Scipio and Yi their commands, and for how long.",
+          },
+          {
+            href: "/leadership/yi-sun-sin/the-agents-story",
+            title: "The agent’s story: refusing an order the enemy wrote",
+            lookFor:
+              "Why Yi would not sail in 1597, and what the king and court did.",
+          },
+          {
+            href: "/leadership/hannibal-barca/taking-the-war-to-africa",
+            title: "Taking the war to Africa: persuading the state",
+            lookFor:
+              "Fabius’s opposition in the senate, the tribunes’ ruling, and how Scipio won the argument.",
+          },
+          {
+            href: "/leadership/arthur-wellesley/the-government-at-home",
+            title: "The government at home: managing those who can recall you",
+            lookFor:
+              "How Wellington controlled what was reported, and when that control became a demand.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose two of Yi, Scipio and Wellington. Who could tell the commander no, whom could he refuse, and what did each refusal cost?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. For each commander, name who refused whom and by what route: a council, a court, a senate, a report. Say what the refusal cost and who paid. End with what kept, or failed to keep, the commander his command, and who kept the record of the quarrel.",
+          model: [
+            "In 1597 Yi would not take his fleet to intercept a crossing an enemy agent had announced. At court his patron half defended him, the king called his crimes deserving of death, and he was imprisoned and sent to serve without rank, while the fleet went to the rival who had accused him of not attacking. He was restored only after that rival had lost the fleet, and the same court praised him in 1598 and ranked him first in merit after his death. His refusal was proved right only by the disaster of the man who obeyed the order.",
+            "In 205 Fabius told Scipio no in the senate, and the tribunes ruled that the senate’s decision on Africa would bind. Scipio stepped back from appealing to the people, accepted less than he asked and won the argument by results. Late in life, called to account and prosecuted by two tribunes, he would not plead, tore up the account he was asked to render and withdrew to Liternum; Livy reports both the charge that Rome was ungrateful and the answer that no citizen should be above the law. Wellington kept a government that could recall him behind a strategy it half doubted by controlling what was reported and how; he wanted his senior officers’ doubts kept to themselves and his own reports to be the only ones the Portuguese government published. The control held while his reports stayed accurate, and the regency’s resistance was a no he could not silence.",
+            "The comparison page draws the conditions. Dissent lasts where it has a route that does not depend on the leader’s choice; obedience alone rarely kept a commander his command, while reports, results, the government’s need of him and a political leader’s support each bought time and each could fail; a government’s judgement moves with events, so that the same court can condemn and restore; and the record of these quarrels is usually kept by the commander’s side.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#dissent",
+              title: "Who can tell you no",
+            },
+            {
+              href: "/leadership/compare#government-at-home",
+              title: "The government at home",
+            },
+          ],
+          criteria: [
+            "You named who refused whom, and by what route.",
+            "You said what each refusal cost, and who paid.",
+            "You said what kept, or failed to keep, the commander his command.",
+            "You noticed when a refusal was proved right only by events that came later.",
+            "You asked whose side kept the record of the quarrel.",
+          ],
+        },
+      },
+      {
+        slug: "when-to-stop-and-who-pays",
+        title: "When to stop, and who pays",
+        objectives: [
+          "Say when Haig or Grant went on and when he stopped, and what decided it.",
+          "Name who paid for each choice, including those with no say in it.",
+          "Use the comparison page’s conditions to judge a decision to go on.",
+        ],
+        paragraphs: [
+          "One problem asks what decides between going on and stopping when both cost something; another asks who is counted in the cost when a leader is measured. Every Leadership volume ends with a ledger, and every ledger finds that effective is not the same as good. The two problems meet in the decision to go on, because the people who pay for it are rarely the people who decide it.",
+          "Haig and Grant are the hardest cases, because each went on at a price and each also stopped. Haig kept the Somme going into November 1916 and broke off at Amiens within days in 1918; Grant marched south after the Wilderness, and at Cold Harbor ordered the attacks stopped.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["somme", "amiens-1918", "wilderness", "petersburg"],
+        diagram: [
+          "Go on or stop",
+          "What decided it",
+          "Who paid",
+          "Who had no say",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#stopping",
+            title: "The volumes compared: When to stop, when to persist",
+            lookFor:
+              "Haig on the Somme, at Passchendaele and at Amiens; Grant after the Wilderness and at Cold Harbor; and the conditions at the end of the note.",
+          },
+          {
+            href: "/leadership/compare#who-pays",
+            title: "The volumes compared: Who pays",
+            lookFor:
+              "What the Western Front and the Grant and Lee ledgers set beside the victory, and the last sentence of the note.",
+          },
+          {
+            href: "/leadership/douglas-haig/why-the-somme-went-on",
+            title: "Why the Somme went on, July to November 1916",
+            lookFor:
+              "Why the battle went on after its first reason was met, and the measure Haig admitted was an estimate.",
+          },
+          {
+            href: "/leadership/douglas-haig/knowing-when-to-switch",
+            title: "Knowing when to switch: Amiens, August 1918",
+            lookFor:
+              "How Haig came to break off at Amiens, and whom he had to persuade.",
+          },
+          {
+            href: "/leadership/ulysses-s-grant/fight-it-out-on-this-line",
+            title: "Fight it out on this line: persistence and its price",
+            lookFor:
+              "The march south after the Wilderness, Cold Harbor, and what Grant wrote about it twenty years later.",
+          },
+          {
+            href: "/leadership/ulysses-s-grant/the-ledger",
+            title: "The ledger: why Grant won, and who paid",
+            lookFor:
+              "Who the ledger counts in the cost of the war, and for whom it gives no totals.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose Haig or Grant. When did he go on, when did he stop, what decided each, and who paid for each choice?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Give one decision to go on and one to stop. Say what decided each: whether the original reason still held, whether he had seen the change himself or been told of it, whether a new attempt still served a plan. Then name who paid, and who among them had no say.",
+          model: [
+            "Haig shows both answers in one career. The Somme went on into November after its first reason was met, on a measure he admitted was an estimate, and Passchendaele went on as the weather broke. At Amiens in 1918 he broke off within days, having seen the resistance for himself, and persuaded Foch to agree. The difference, on the comparison page’s conditions, lies in whether the original reason still held and whether the leader had seen the change rather than been told of it. The Western Front ledger sets an army transformed and a war ended beside a price paid by soldiers of many nations, part of it, the lesson argues, for lessons an ally already knew; soldiers executed for disciplinary offences were pardoned in 2006 with their convictions left standing.",
+            "Grant marched south after the Wilderness instead of back, purposed to fight it out on that line, and kept Lee’s army fighting until it could be besieged. At Cold Harbor he attacked works that could not be carried, ordered offensive action stopped after his corps commanders judged further attacks hopeless, and wrote twenty years later that he had always regretted the last assault. His ledger sets a war won by the side that could replace its men, under a commander who kept pressing, beside the people the Confederacy fought to keep enslaved, few of whose words reached the commanders’ record, the soldiers of both armies, for whom it gives no totals, and the people of Vicksburg in their caves and of Petersburg under shellfire.",
+            "Both commanders stopped once those on the spot judged that going on could not succeed. The comparison page’s conditions fit both careers: whether the original reason still holds, whether the leader has seen the change rather than been told of it, and whether each new attempt still serves a plan or only answers what the last one cost. The comparison page ends its ledger with the point that matters for both: in all eleven volumes, many of those who paid had no say in the choice.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#stopping",
+              title: "When to stop, when to persist",
+            },
+            { href: "/leadership/compare#who-pays", title: "Who pays" },
+          ],
+          criteria: [
+            "You gave one decision to go on and one to stop, with what was known at the time.",
+            "You said what decided each, using conditions such as whether the original reason still held.",
+            "You said whether the commander had seen the change himself or been told of it.",
+            "You named who paid for each choice, including those not counted in totals.",
+            "You noted who had no say in the choice.",
+          ],
+        },
+      },
+      {
+        slug: "what-cannot-be-replaced",
+        title: "What cannot be replaced, and what comes after",
+        objectives: [
+          "Say what the Serbian command or Yi’s fleet could not replace, and what was given up to keep it.",
+          "Say what happened to the command when the person at its centre was gone.",
+          "Judge what was built to outlast the leader.",
+        ],
+        paragraphs: [
+          "One problem asks what it is right to give up to keep the one thing that cannot be replaced; another asks what happens to an organisation when the person at its centre is gone. They meet because the thing that could not be replaced was sometimes the commander himself.",
+          "The Serbian command and Yi’s fleet treat both. The Serbian army gave up its capital to keep itself in being, and its command was shared from the start; Yi kept the only fleet in the south in being by refusing to risk it, was removed for it, and saw his successor lose it.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["kolubara", "chilcheollyang", "noryang"],
+        diagram: [
+          "What could not be replaced",
+          "What was given up",
+          "Who took over",
+          "What outlasted him",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#irreplaceable",
+            title: "The volumes compared: What cannot be replaced",
+            lookFor:
+              "What the Serbian command and Yi gave up to keep their army and fleet, and who paid.",
+          },
+          {
+            href: "/leadership/compare#succession",
+            title: "The volumes compared: Succession",
+            lookFor:
+              "What happened when Putnik was relieved, and the two ways succession failed in Yi’s fleet.",
+          },
+          {
+            href: "/leadership/radomir-putnik/the-capital-or-the-army",
+            title: "The capital or the army: Kolubara, 1914",
+            lookFor:
+              "Why Belgrade was given up, and what the army did afterwards.",
+          },
+          {
+            href: "/leadership/radomir-putnik/who-decided",
+            title: "Who decided? A shared command",
+            lookFor:
+              "How command was shared among Putnik and his army commanders, and what the record cannot say.",
+          },
+          {
+            href: "/leadership/yi-sun-sin/the-successor",
+            title: "The successor: ordered to attack",
+            lookFor:
+              "Why Won Gyun was appointed, why he could not refuse the order to attack, and Chilcheollyang.",
+          },
+          {
+            href: "/leadership/yi-sun-sin/noryang",
+            title: "Noryang: the last battle",
+            lookFor:
+              "Yi’s death at Noryang, why it was hidden, and who the accounts say hid it.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose the Serbian command or Yi’s fleet. What could not be replaced, what was given up to keep it, and what happened to the command when the person at its centre was gone?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Name what could not be replaced and what was given up for it, and who paid for that. Then say how command passed, or failed to pass, when the leader was removed or killed, and what had been built that did not depend on him.",
+          model: [
+            "The Serbian command gave up Belgrade in 1914 to keep the army and struck once the enemy had overreached; in 1915 it took the army out through the mountains rather than surrender it, and the army survived as an army because Allied ships and Corfu supplied what presence could not. Its command had been shared from the start: when Putnik was relieved, for reasons no source read gives, command passed to Bojović and later to Mišić, men who had led armies since 1914, and the army fought on, though the record often cannot say who decided.",
+            "Yi kept the only fleet in the south in being by refusing to risk it on an enemy agent’s story, and was removed for it. His successor, Won Gyun, appointed because he had criticised Yi for not attacking, could not refuse the order to attack, and lost the fleet at Chilcheollyang, anchored in a narrow place and surprised by night; the court that had pressed him had to restore the man it had condemned. At Noryang Yi’s own death was hidden so that the flagship’s signals would go on, and four accounts name different people as having hidden it.",
+            "The comparison page reads the two together: what outlasts a leader is what was built not to need him, and a shared command trades a single point of failure for responsibility that is hard to locate, as the Serbian record shows; a successor chosen for a promise inherits the promise, and a fleet directed from one ship may hide its commander’s death rather than pass on the command. And what could not be replaced may be proved so only when it is lost.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#irreplaceable",
+              title: "What cannot be replaced",
+            },
+            { href: "/leadership/compare#succession", title: "Succession" },
+          ],
+          criteria: [
+            "You named what could not be replaced and what was given up to keep it.",
+            "You said who paid for what was given up.",
+            "You said how command passed, or failed to pass, when the leader was gone.",
+            "You named what had been built that did not depend on the leader.",
+            "You noticed what the record cannot say, such as who decided.",
+          ],
+        },
+      },
+      {
+        slug: "allies-and-the-end-of-a-war",
+        title: "Allies and the end of a war",
+        objectives: [
+          "Say what Haig or Slim could ask of the coalition he served, and what it could take from him.",
+          "Say who decided what his victory meant.",
+          "Judge how far the commanders who win the battles decide the settlement.",
+        ],
+        paragraphs: [
+          "One problem asks what a partner owes an alliance and what it can refuse; another asks what turns victory into an end the defeated will accept. They meet at the end of a coalition war, when the commanders who won the battles find that others decide what the victory means.",
+          "Haig and Slim appear under both. Haig served in a coalition that learned to unite in 1918 and then argued over the armistice; Slim fought at the end of a coalition’s priorities and won a victory whose meaning in Burma was not his army’s to decide.",
+          "Write your answer before reading the two notes.",
+        ],
+        battleSlugs: ["amiens-1918", "meiktila-mandalay", "rangoon-1945"],
+        diagram: [
+          "What he could ask",
+          "What was taken",
+          "Who decided the end",
+          "What the defeated accepted",
+        ],
+        questions: [],
+        readings: [
+          {
+            href: "/leadership/compare#allies",
+            title: "The volumes compared: Allies and coalitions",
+            lookFor:
+              "How the Western Front coalition learned to unite, and what happened to Slim’s means in December 1944.",
+          },
+          {
+            href: "/leadership/compare#settlement",
+            title: "The volumes compared: Victory and settlement",
+            lookFor:
+              "The armistice terms of 1918 and the decisions after Rangoon, and the conclusions at the end of the note.",
+          },
+          {
+            href: "/leadership/douglas-haig/the-day-the-front-broke",
+            title: "The day the front broke: Doullens, 26 March 1918",
+            lookFor:
+              "Why Haig asked for a single direction, and what it became at Beauvais.",
+          },
+          {
+            href: "/leadership/douglas-haig/how-to-end-it",
+            title:
+              "How to end it: the armistice terms, October and November 1918",
+            lookFor: "What Haig and Foch each argued for, and who decided.",
+          },
+          {
+            href: "/leadership/william-slim/last-in-line",
+            title: "Last in line: allies, masters and means decided elsewhere",
+            lookFor:
+              "The transport aircraft taken to China, Stilwell’s positions, and how the army improvised.",
+          },
+          {
+            href: "/leadership/william-slim/after-rangoon",
+            title: "After Rangoon: victory, and a superior who wanted him gone",
+            lookFor:
+              "The War Cabinet’s decision on the Burma National Army, what Slim told Aung San, and the attempt to replace him.",
+          },
+        ],
+        response: {
+          prompt:
+            "Choose Haig or Slim. What could he ask of the coalition he served, what could it take from him, and who decided what his victory would mean?",
+          guidance:
+            "Write a paragraph or two, about 150 to 300 words. Say what the commander asked of his allies and what they gave or took. Then say who decided the terms or the meaning of the victory, and how far the defeated accepted it.",
+          model: [
+            "On the Western Front the coalition learned to unite. Foch coordinated by argument at Ypres in 1914, and Haig wrote in 1916 that goodwill had proved as effective as unity of command; in March 1918, with the British and French armies about to separate, he asked for a single direction. At Beauvais it became a mandate that gave Foch strategic direction and left each partner its tactics and a right of appeal, and the general battle of the Hundred Days followed. At the end the commanders argued over the terms, Haig for moderation, judging the German army not yet broken, and Foch for the Rhine, so that Germany could not resume the war; the governments decided. The armistice ended the fighting without ending the claim that the German army had not been beaten.",
+            "Slim fought at the end of a coalition’s priorities. In December 1944 transport aircraft were taken from his army to China by a decision made for another theatre, Stilwell was at once chief of staff to Chiang Kai-shek, commander of an American theatre and, in his own words, serving under Slim, and the landing craft went to Europe; the army improvised river craft and airfields, and its plan outran its means and succeeded because others found them in time. After Rangoon the victory’s meaning in Burma was not the army’s to decide: the War Cabinet would not have the Burma National Army’s leaders treated as liberators, Slim told Aung San that he and his army had no legal status, and within two years an agreement provided for Burma’s independence. In the week Rangoon fell, Slim was nearly replaced by his superior.",
+            "The comparison page draws the lesson for both: a coalition works when each partner’s limits are stated and heard, and a partner last in line can have its means taken away by a decision made for another front; the commanders who win the battles do not always decide the settlement, which depends on what the defeated can accept and what they can later tell themselves; and a victory won for an empire may be settled, within a few years, by the people it was fought over.",
+          ],
+          modelFrom: [
+            {
+              href: "/leadership/compare#allies",
+              title: "Allies and coalitions",
+            },
+            {
+              href: "/leadership/compare#settlement",
+              title: "Victory and settlement",
+            },
+          ],
+          criteria: [
+            "You said what the commander asked of his allies, and what they gave or took away.",
+            "You named who decided the terms or the meaning of the victory.",
+            "You asked what the defeated could accept, and what they could later tell themselves.",
+            "You separated the commander’s part in the victory from his part in the settlement.",
+            "Your conclusion says how far the commander decided the end of his own war.",
+          ],
+        },
+      },
+    ],
+  },
 ];

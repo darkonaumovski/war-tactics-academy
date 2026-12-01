@@ -126,11 +126,16 @@ it("validates the ten learning paths and the advanced studies in order", () => {
     "serbian-front",
     "weighing-the-witnesses",
     "fourteen-decisions",
+    "reading-across-the-volumes",
   ]);
   // "Advanced" names only the advanced format, whose courses come last.
   expect(
     parsed.filter((c) => c.level === "Advanced").map((c) => c.slug),
-  ).toEqual(["weighing-the-witnesses", "fourteen-decisions"]);
+  ).toEqual([
+    "weighing-the-witnesses",
+    "fourteen-decisions",
+    "reading-across-the-volumes",
+  ]);
   for (const course of parsed) {
     const slugs = course.lessons.map((l) => l.slug);
     expect(new Set(slugs).size).toBe(slugs.length);

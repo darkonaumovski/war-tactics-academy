@@ -4,12 +4,20 @@ import { collections, collectionBattles } from "../../data/collections";
 import { advancedCourses } from "../../data/advanced-courses";
 import { battles, campaigns, wars } from "../../data/catalog";
 import { leadershipVolumes } from "../../data/leadership";
+import { leadershipProblems } from "../../data/leadership/problems";
 import commanders from "../../data/commanders.json" with { type: "json" };
 import { courseSchema } from "../../lib/validation";
 
 // Every site path an advanced lesson links to must be a page that exists.
 function exists(href: string): boolean {
-  const [, kind, a, b, ...rest] = href.split("/");
+  const [path, hash] = href.split("#");
+  // Anchors are allowed only on the comparison page, one per problem.
+  if (hash !== undefined)
+    return (
+      path === "/leadership/compare" &&
+      leadershipProblems.some((p) => p.slug === hash)
+    );
+  const [, kind, a, b, ...rest] = path.split("/");
   if (rest.length) return false;
   if (kind === "battles") return !b && battles.some((x) => x.slug === a);
   if (kind === "campaigns") return !b && campaigns.some((x) => x.slug === a);
@@ -90,6 +98,18 @@ describe("advanced studies", () => {
       const positions = (l.decisions ?? []).map((d) => order(d.slug));
       expect(positions, l.slug).toEqual([...positions].sort((a, b) => a - b));
     }
+  });
+  it("pair the comparison page’s fourteen problems, two to a lesson", () => {
+    const path = advancedCourses.find(
+      (c) => c.slug === "reading-across-the-volumes",
+    )!;
+    const anchors = path.lessons.map((l) =>
+      l.response!.modelFrom.map((m) => m.href.split("#")[1]),
+    );
+    for (const pair of anchors) expect(pair).toHaveLength(2);
+    expect(anchors.flat().sort()).toEqual(
+      leadershipProblems.map((p) => p.slug).sort(),
+    );
   });
   it("reject an advanced lesson with a quiz, and a quiz-free ordinary lesson", () => {
     const [course] = advancedCourses;

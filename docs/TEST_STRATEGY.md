@@ -9,7 +9,7 @@ Vitest runs ten test files with 79 cases.
 - **Collections:** the six planned collections, references to existing wars, campaigns and courses, membership in date order, and arc paragraphs that name only member studies (all of them, in a finished collection).
 - **Data integrity:** source schemas, 189 unique engagement slugs in a connected hierarchy, same-year ordering by date, commander assignments that point at real engagements, all ten learning paths in curriculum order with valid answers, and a diagram, seminar and traceable sources for every extended-path lesson.
 - **Content depth:** a validated command record and chronology for every commander, details for every war, section references that point at existing sources, every perspective field for each battle with perspectives, the distinction between battles, sieges, operations and campaigns, and thirty exercises that each have one historical choice, a linked study and varied answer positions.
-- **Media and persistence:** every media record with attribution and licence, video-only privacy-enhanced embeds, portrait hosts in the image configuration, links to existing battles and commanders; persistence round trips, corrupt or unsupported storage, unsafe destinations and storage denial; page metadata and base-path handling.
+- **Media and persistence:** every media record with attribution and licence, video-only privacy-enhanced embeds, portrait hosts in the image configuration, links to existing battles and commanders; persistence round trips, corrupt or unsupported storage, unsafe destinations and storage denial; progress files (round trip, wrong format or version, oversized files, unsafe content, merge and replace rules); page metadata and base-path handling.
 - **Components:** React Testing Library exercises the quiz (empty submission, explanation, retry) and the media library (filters, empty-state recovery, the video tab, on-request embeds and the portrait error fallback) through visible controls.
 
 ## Browser tests
@@ -23,12 +23,12 @@ Playwright defines Chromium, Firefox and WebKit projects. Unless `PLAYWRIGHT_BAS
 - Collection pages with ordered timelines, schematic route maps on campaign and collection pages, and commander career strips in date order.
 - Commander search, role filtering, profile associations, the command record and chronology, portrait attribution and its fallback, and the qualitative comparison with principal commands and notable decisions.
 - Lesson answers across several questions, explanatory results and completion after reload, in both the Foundations path and an extended path, including seminar guidance and lesson page titles.
-- Every decision exercise (45), history/counterfactual separation and persistence.
+- Every decision exercise (51), history/counterfactual separation and persistence.
 - Media library filtering, empty-state recovery, the video tab, on-request official embeds (with YouTube blocked) and links to related studies.
 - War pages with participants, chronology and key commanders; the war, campaign and engagement hierarchy.
 - Study section references linking to the cited source, and every perspective field on a battle with perspectives.
 - Page metadata (title, description, canonical URL, Open Graph type) and the sitemap.
-- Bookmark save/reload/remove; global search across content families, including campaigns, lessons and collections, and engagements found by war, campaign and commander.
+- Bookmark save/reload/remove; downloading progress and restoring it into an empty browser, refusing a file that is not a progress file, and offering add or replace when progress already exists; global search across content families, including campaigns, lessons and collections, and engagements found by war, campaign and commander.
 - Theme persistence and the keyboard skip link.
 - Fifteen representative pages at 375, 768 and 1440 pixels with no document-level horizontal overflow.
 - Nineteen principal screens in the dark theme, including the library, collections, the list view, a campaign route map, Napoleon's career and the Austerlitz study, with axe-core serious/critical violations asserted absent; six light-theme screens with the same threshold. On the home page, the audit first scrolls through so that scroll-revealed sections are visible (axe skips transparent text).

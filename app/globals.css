@@ -1085,6 +1085,59 @@ footer > div {
 .saved-records svg:last-child {
   margin-left: auto;
 }
+.progress-transfer {
+  max-width: 820px;
+  padding: 25px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.progress-transfer > p {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+.progress-transfer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+.progress-transfer .button {
+  gap: 10px;
+}
+.progress-transfer .button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.progress-transfer-confirm {
+  margin-top: 22px;
+  padding: 20px;
+  border-left: 2px solid var(--gold);
+  background: var(--panel2);
+}
+.progress-transfer-confirm p {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+.progress-transfer-message p,
+p.progress-transfer-message {
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+.progress-transfer-message.done p {
+  color: var(--green);
+}
+.progress-transfer-message.error {
+  color: var(--red);
+}
+@media (max-width: 600px) {
+  .progress-transfer {
+    padding: 18px;
+  }
+  .progress-transfer-actions .button {
+    width: 100%;
+    white-space: normal;
+  }
+}
 .page-container {
   padding: 34px 46px 65px;
   max-width: 1600px;

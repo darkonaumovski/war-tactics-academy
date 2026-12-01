@@ -1,5 +1,6 @@
 import { Heading, SectionTitle } from "../ui";
 import { SavedCollection } from "../persistence-ui";
+import { ProgressTransfer } from "../progress-transfer";
 export function SavedPage() {
   return (
     <div className="page-container">
@@ -12,6 +13,8 @@ export function SavedPage() {
       <SavedCollection />
       <SectionTitle number="↺" title="Recently explored" />
       <SavedCollection recent />
+      <SectionTitle number="⇅" title="Keep or move your progress" />
+      <ProgressTransfer />
     </div>
   );
 }

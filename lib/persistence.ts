@@ -24,41 +24,58 @@ export function readProgress(storage?: Pick<Storage, "getItem">): Progress {
       (typeof window !== "undefined" ? window.localStorage : undefined);
     const raw = s?.getItem(key);
     if (!raw) return emptyProgress();
-    const p = JSON.parse(raw);
-    const isReading = (x: Reading) =>
-      x &&
-      typeof x.href === "string" &&
-      /^\/(battles|commanders)\/[a-z0-9-]+$/.test(x.href) &&
-      typeof x.title === "string" &&
-      typeof x.kind === "string";
-    if (
-      p.version !== 1 ||
-      !Array.isArray(p.bookmarks) ||
-      !Array.isArray(p.recent) ||
-      !p.lessons ||
-      !p.scenarios
-    )
-      return emptyProgress();
-    const numbers = (v: Record<string, unknown>): Record<string, number> =>
-      Object.fromEntries(
-        Object.entries(v).filter(
-          (entry): entry is [string, number] =>
-            typeof entry[1] === "number" &&
-            Number.isInteger(entry[1]) &&
-            entry[1] >= 0,
-        ),
-      );
-    return {
-      version: 1,
-      bookmarks: p.bookmarks.filter(isReading),
-      recent: p.recent.filter(isReading).slice(0, 6),
-      lessons: numbers(p.lessons),
-      scenarios: numbers(p.scenarios),
-      theme: p.theme === "light" ? "light" : "dark",
-    };
+    return sanitizeProgress(JSON.parse(raw)) ?? emptyProgress();
   } catch {
     return emptyProgress();
   }
+}
+const isReading = (x: unknown): x is Reading => {
+  const r = x as Reading | null;
+  return (
+    !!r &&
+    typeof r === "object" &&
+    typeof r.href === "string" &&
+    /^\/(battles|commanders)\/[a-z0-9-]+$/.test(r.href) &&
+    typeof r.title === "string" &&
+    typeof r.kind === "string"
+  );
+};
+const isRecord = (v: unknown): v is Record<string, unknown> =>
+  !!v && typeof v === "object" && !Array.isArray(v);
+const numbers = (v: Record<string, unknown>): Record<string, number> =>
+  Object.fromEntries(
+    Object.entries(v).filter(
+      (entry): entry is [string, number] =>
+        typeof entry[1] === "number" &&
+        Number.isInteger(entry[1]) &&
+        entry[1] >= 0,
+    ),
+  );
+/**
+ * Keeps only the parts of an untrusted value that a Progress record may hold:
+ * local reading destinations, whole non-negative scores and a known theme.
+ * Returns null when the value is not a version-1 progress record at all.
+ * Used for browser storage and for imported progress files alike.
+ */
+export function sanitizeProgress(value: unknown): Progress | null {
+  if (!isRecord(value)) return null;
+  const p = value;
+  if (
+    p.version !== 1 ||
+    !Array.isArray(p.bookmarks) ||
+    !Array.isArray(p.recent) ||
+    !isRecord(p.lessons) ||
+    !isRecord(p.scenarios)
+  )
+    return null;
+  return {
+    version: 1,
+    bookmarks: p.bookmarks.filter(isReading),
+    recent: p.recent.filter(isReading).slice(0, 6),
+    lessons: numbers(p.lessons),
+    scenarios: numbers(p.scenarios),
+    theme: p.theme === "light" ? "light" : "dark",
+  };
 }
 export function writeProgress(
   update: (p: Progress) => Progress,

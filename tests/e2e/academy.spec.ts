@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises";
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
@@ -865,6 +866,76 @@ test("bookmarks survive reload and can be removed", async ({ page }) => {
     page.getByRole("button", { name: "Save to collection", exact: true }),
   ).toHaveAttribute("aria-pressed", "false");
 });
+test("progress can be downloaded and restored in an empty browser", async ({
+  page,
+}) => {
+  await page.goto("/battles/waterloo");
+  await page
+    .getByRole("button", { name: "Save to collection", exact: true })
+    .click();
+  await page.goto("/saved");
+  const summary = page.getByTestId("progress-summary");
+  await expect(summary).toContainText("1 saved record");
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "Download my progress" }).click(),
+  ]);
+  expect(download.suggestedFilename()).toMatch(
+    /^war-tactics-academy-progress-\d{4}-\d{2}-\d{2}\.json$/,
+  );
+  const file = await download.path();
+  const saved = JSON.parse(await readFile(file, "utf8"));
+  expect(saved.format).toBe("war-tactics-academy-progress");
+  expect(saved.progress.bookmarks[0].href).toBe("/battles/waterloo");
+  await expect(page.locator(".progress-transfer [role=status]")).toContainText(
+    "Downloaded",
+  );
+
+  // An empty browser: nothing to download, but the file restores everything.
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await expect(summary).toHaveText("This browser holds no progress yet.");
+  await expect(
+    page.getByRole("button", { name: "Download my progress" }),
+  ).toBeDisabled();
+  const chooser = page.getByLabel("Progress file to restore");
+  await chooser.setInputFiles({
+    name: "notes.json",
+    mimeType: "application/json",
+    buffer: Buffer.from('{"hello":"world"}'),
+  });
+  await expect(page.locator(".progress-transfer [role=alert]")).toContainText(
+    "not a War Tactics Academy progress file",
+  );
+  await chooser.setInputFiles(file);
+  await expect(page.getByText(/holds 1 saved record/).last()).toBeVisible();
+  await page.getByRole("button", { name: "Restore this progress" }).click();
+  await expect(page.locator(".progress-transfer [role=alert]")).toHaveCount(0);
+  await expect(page.locator(".progress-transfer [role=status]")).toContainText(
+    "Progress restored",
+  );
+  await expect(
+    page
+      .locator(".saved-records")
+      .first()
+      .getByRole("link", { name: /Waterloo/ }),
+  ).toBeVisible();
+  await page.reload();
+  await expect(summary).toContainText("1 saved record");
+
+  // With progress already here, the reader chooses to add or replace.
+  await chooser.setInputFiles(file);
+  await expect(
+    page.getByRole("button", { name: "Add to this browser's progress" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Replace this browser's progress" }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Cancel" }).click();
+  await expect(
+    page.getByRole("button", { name: "Add to this browser's progress" }),
+  ).toHaveCount(0);
+});
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {
@@ -1179,6 +1250,7 @@ for (const route of [
   "/simulator/hold-the-ridge",
   "/atlas",
   "/library",
+  "/saved",
   "/commanders/ulysses-s-grant",
   "/commanders/yi-sun-sin",
   "/battles/austerlitz",
@@ -1292,6 +1364,7 @@ test("light theme maintains accessible contrast", async ({ page }) => {
     "/battles/austerlitz",
     "/commanders/yi-sun-sin",
     "/collections/serbian-front",
+    "/saved",
     "/leadership/napoleon-bonaparte/how-to-read-napoleon",
   ]) {
     await page.goto(route);

@@ -44,6 +44,8 @@ Latitude and longitude belong to the engagement's approximate geographic context
 
 The versioned `wta-progress-v1` localStorage value contains bookmarks, at most six recent records, best lesson scores, selected scenario choices and theme. Reading destinations are constrained to local battle/commander paths. Corrupt or incompatible records reset safely. This abstraction can later be implemented against authenticated account storage.
 
+A downloaded progress file is JSON of the form `{ format: "war-tactics-academy-progress", version: 1, exportedAt, progress }`, where `progress` is the stored record above. Files of another format or version, or larger than 512 KB, are refused; the record inside is sanitized exactly as stored progress is. Restoring either replaces the record (keeping the current theme) or merges it: bookmarks and recent records are combined with the current ones first and duplicates removed (recent still capped at six), each lesson keeps the higher score, each exercise keeps the choice already made in this browser, and the theme is unchanged.
+
 ## Expansion
 
 Section references are stored in the editorial projection rather than as relational rows. Add sentence-level citations, source editions and page locators before expanding detailed analysis. Add explicit perspective/claim tables when editorial tooling requires querying them individually. Richer chronological dates need calendar and uncertainty fields. Future account tables must remain separate from the historical content graph.

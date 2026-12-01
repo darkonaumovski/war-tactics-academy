@@ -2536,3 +2536,20 @@ Read for this batch:
 - The Zurich lesson also draws on Koch (in French) and Clausewitz (in German) as read for batch S2.
 
 Checked before listing: the draft said the main Prussian force was "a few miles north" of Jena (not in anything read), that Masséna's plunder cost him a command "in Italy" (it was at Rome, where his own troops accused him), that both armies lived off Switzerland (rewritten to what Dunn-Pattison says), that Napoleon "struck" Jourdan from the list of marshals (he left him out of the published list), and that Wellington's supreme command came "after Salamanca" (the Britannica says before the campaign of 1813). All were corrected. No casualty or army figures appear.
+
+## Leadership Lessons, Napoleon's marshals, batch M4 (1 December 2026)
+
+Batch M4 adds lessons 8 (`a-marshal-of-another-cause`), 9 (`fontainebleau`), 11 (`the-trial-of-marshal-ney`) and 12 (`the-ledger`), completing the volume with thirteen lessons; its `inProgress` note is removed. A unit test now checks that every one of the twenty-six marshals is named in at least one lesson's `people`, and an end-to-end test checks the finished volume.
+
+Read for this batch:
+
+- **Dunn-Pattison (1909)**: Bernadotte (ch. IV: Wagram and the memorandum on glory, the Swedish election, the refusal to promise never to fight France, Gothenburg, the treaty of Åbo, Trachenberg and Napoleon's St Helena verdict, Gross Beeren, Dennewitz, Leipzig); Poniatowski (ch. XXVI, in full); Murat in 1814 (ch. II); the abdication in Ney's, Macdonald's, Marmont's, Berthier's, Augereau's, Davout's and Sérurier's chapters (chs. I, VII, VIII, IX, X, XV, XXV); Ney's arrest, trial and execution (ch. VII); Mortier's refusal to sit as Ney's judge (ch. XVII); Masséna named a judge (ch. III); Victor's commission (ch. XIX); Bessières's death at Lützen (ch. XVIII). Moncey's refusal is not in the OCR text read of his chapter, so lesson 11 takes it from the 1911 _Britannica_.
+- **Macdonald's _Recollections_**, pp. 286–287 (the officers at Fontainebleau, Beurnonville's letter, Marmont commanding the outposts) and pp. 325–326 (Talleyrand's request for adhesion and Macdonald's refusal), filling the gap the evidence pass named.
+- **Petre (1912)**, chs. XV–XVI, on Bernadotte: he spared his Swedes at Gross Beeren, and, following Friederich, was not to blame for delay at Dennewitz.
+- **Bain, "Charles XIV.", 1911 _Britannica_**, on the reasons for the Swedish election; **the 1911 _Britannica_ on Moncey** (Clichy; the refusal and its punishment).
+- **Livy, Book 28, chs. 16 and 35 (trans. Roberts)**, on Wikisource, for Masinissa (lesson 8's counter-case).
+- **Anna von der Goltz, "Hindenburg, Paul von", 1914-1918-online (2015)**, for lesson 9's counter-case.
+- **Britannica, "Black Hand" and "Dragutin Dimitrijević"**, for lesson 11's counter-case; the two articles differ on how many were condemned and executed, and the lesson gives no number. A first attempt used a guessed Britannica address for "Black Hand", which returned "page not found"; the address used is the one the Serbian volume records.
+- The ledger reuses sources read for earlier batches (Las Cases, Keefe, Petre, Mezulis and others' meta-analysis).
+
+Checked before listing: the draft said Moncey's National Guard "died" at the gates of Paris (the sources say it fought there), that Masséna was "suspected" for the Hundred Days (Dunn-Pattison says he was named a judge to punish him for helping the Emperor), that Napoleon "outlived most" of the marshals (he did not), and that Dunn-Pattison thought Napoleon's praise of Suchet "excused the rest" (he says it was coloured by Suchet's being the one success in Spain). All were corrected. Dunn-Pattison's own chapters differ on who went to the Tsar in April 1814 (Ney's chapter names Caulaincourt, Macdonald and Ney; Macdonald's adds Marmont). No casualty or army figures appear; the peers' vote on Ney is given as Dunn-Pattison gives it.

@@ -494,7 +494,7 @@ test("leadership lessons are linked from the hub, profiles, studies and search",
     page.getByRole("heading", { name: /Leadership lessons/ }),
   ).toBeVisible();
   await expect(
-    page.getByRole("link", { name: /Leadership Lessons from Napoleon/ }),
+    page.getByRole("link", { name: /^19 Leadership Lessons from Napoleon/ }),
   ).toBeVisible();
   await page.goto("/battles/borodino");
   await page.getByRole("link", { name: /The last reserve/ }).click();
@@ -1342,6 +1342,36 @@ test("the Yi volume lists all its lessons", async ({ page }) => {
   await page.goto("/battles/chancellorsville");
   await page.getByRole("link", { name: /Noryang: the last battle/ }).click();
   await expect(page).toHaveURL(/\/leadership\/yi-sun-sin\/noryang\/$/);
+});
+
+test("the marshals volume lists all its lessons", async ({ page }) => {
+  await page.goto("/leadership/napoleons-marshals");
+  await expect(
+    page.getByText(
+      "Why did men who won under Napoleon’s eye so often fail out of it: their talent, his system, or the problems he handed them, and how much of the answer was written by Napoleon himself?",
+      { exact: true },
+    ),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "A volume in progress" }),
+  ).toHaveCount(0);
+  await expect(page.getByRole("table").getByRole("row")).toHaveCount(14);
+  await page.goto("/commanders/dominique-catherine-de-perignon");
+  await expect(
+    page.getByRole("link", {
+      name: /^13 Leadership Lessons from Napoleon’s Marshals/,
+    }),
+  ).toBeVisible();
+  await page.goto("/battles/katzbach");
+  await page.getByRole("link", { name: /The autumn of 1813/ }).click();
+  await expect(page).toHaveURL(
+    /\/leadership\/napoleons-marshals\/the-autumn-of-1813\/$/,
+  );
+  await page.goto("/battles/zama");
+  await page.getByRole("link", { name: /A marshal of another cause/ }).click();
+  await expect(page).toHaveURL(
+    /\/leadership\/napoleons-marshals\/a-marshal-of-another-cause\/$/,
+  );
 });
 
 test("the Slim volume lists all its lessons", async ({ page }) => {

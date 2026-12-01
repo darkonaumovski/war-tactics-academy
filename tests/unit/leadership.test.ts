@@ -360,8 +360,8 @@ describe("the marshals volume", () => {
       "napoleon-bonaparte",
     );
   });
-  it("lists its lessons so far in curriculum order", () => {
-    expect(marshalsVolume.inProgress).toBeDefined();
+  it("lists all its lessons in curriculum order", () => {
+    expect(marshalsVolume.inProgress).toBeUndefined();
     expect(marshalsVolume.lessons.map((l) => l.slug)).toEqual([
       "how-to-read-the-marshals",
       "the-batons-of-1804",
@@ -371,12 +371,23 @@ describe("the marshals volume", () => {
       "zurich-and-genoa",
       "spain-without-a-master",
       "the-autumn-of-1813",
+      "a-marshal-of-another-cause",
+      "fontainebleau",
       "the-hundred-days",
+      "the-trial-of-marshal-ney",
+      "the-ledger",
     ]);
     const parts = marshalsVolume.lessons.map((l) =>
       marshalsVolume.parts.indexOf(l.part),
     );
     expect(parts).toEqual([...parts].sort((a, b) => a - b));
+  });
+  it("names every one of the twenty-six marshals in at least one lesson", () => {
+    const named = new Set(
+      marshalsVolume.lessons.flatMap((l) => l.people ?? []),
+    );
+    for (const s of marshalsVolume.alsoCommanderSlugs ?? [])
+      expect(named.has(s), s).toBe(true);
   });
   it("names all twenty-six marshals, each with a profile", () => {
     const profiles = new Set(commanders.map((c) => c.slug));
@@ -595,7 +606,7 @@ describe("links from the rest of the site", () => {
     ).toEqual(["when-the-leader-leaves", "the-successor"]);
     expect(
       counterCaseLessons("paul-von-hindenburg").map((x) => x.lesson.slug),
-    ).toEqual(["who-decided", "how-to-end-it"]);
+    ).toEqual(["who-decided", "how-to-end-it", "fontainebleau"]);
     expect(
       counterCaseLessons("erich-von-falkenhayn").map((x) => x.lesson.slug),
     ).toEqual(["after-the-chief", "why-the-somme-went-on"]);

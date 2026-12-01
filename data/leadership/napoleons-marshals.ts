@@ -138,6 +138,27 @@ const s = {
     url: "https://europepmc.org/article/MED/12940412",
     publisher: "Europe PMC",
   },
+  livy28: {
+    title: "Livy, History of Rome, Book 28, trans. Canon Roberts (1905)",
+    url: "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_28",
+    publisher: "Wikisource",
+  },
+  vonDerGoltz: {
+    title:
+      "Anna von der Goltz, “Hindenburg, Paul von”, 1914-1918-online. International Encyclopedia of the First World War (2015)",
+    url: "https://encyclopedia.1914-1918-online.net/article/hindenburg-paul-von/",
+    publisher: "Freie Universität Berlin",
+  },
+  blackHand: {
+    title: "Black Hand (Britannica Editors)",
+    url: "https://www.britannica.com/topic/Black-Hand-secret-Serbian-society",
+    publisher: "Encyclopaedia Britannica",
+  },
+  dimitrijevic: {
+    title: "Dragutin Dimitrijević (Britannica Editors)",
+    url: "https://www.britannica.com/biography/Dragutin-Dimitrijevic",
+    publisher: "Encyclopaedia Britannica",
+  },
 } satisfies Record<string, Source>;
 
 export const marshalsVolume: LeadershipVolume = {
@@ -1948,6 +1969,440 @@ export const marshalsVolume: LeadershipVolume = {
       ],
     },
     {
+      slug: "a-marshal-of-another-cause",
+      title: "A marshal of another cause: Bernadotte and Poniatowski",
+      part: "Out of his sight",
+      themes: ["ethics", "judgement"],
+      people: [
+        "jean-baptiste-bernadotte",
+        "jozef-poniatowski",
+        "joachim-murat",
+        "louis-nicolas-davout",
+        "michel-ney",
+        "nicolas-charles-oudinot",
+      ],
+      claim:
+        "When a subordinate’s first loyalty is to another country or cause, he may serve his chief faithfully while their aims coincide and turn against him, or die for him, as they diverge, so his conduct is explained by that cause more than by gratitude or betrayal.",
+      inBrief: {
+        strength:
+          "Poniatowski served Napoleon to the end because Napoleon was Poland’s best hope; Bernadotte served Sweden’s interest with a clear head.",
+        shadow:
+          "Bernadotte fought his old comrades while sparing his own troops, and hoped for Napoleon’s throne; Poniatowski died for a chief who had given Poland only a duchy.",
+      },
+      moment: {
+        text: "At Leipzig in October 1813 two marshals of Napoleon stood on opposite sides. On the first morning, Dunn-Pattison writes, Napoleon sent Poniatowski his baton to fire the Poles; the prince told a comrade that he was proud to lead the Poles and would rather die as a Polish general than as a marshal of France. Across the field Bernadotte, a marshal of 1804 and now Crown Prince of Sweden, commanded the allied Army of the North, and held it back so long, the same book says, that the French army very nearly escaped. On the last day Poniatowski, wounded, rode into the Elster and drowned.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. IV, XXVI" }],
+      },
+      episodes: [
+        {
+          title: "The Crown Prince of Sweden",
+          text: "In 1810 the Swedes, wanting a soldier as heir to a childless king, offered the succession to Bernadotte. Dunn-Pattison writes that Napoleon tried to make him promise never to bear arms against France, and that Bernadotte refused. Landing at Gothenburg, he said he would be neither Napoleon’s prefect nor his customs officer; in 1812 he made a treaty with the Tsar by which Russia would help Sweden take Norway in return for help against France. Bain, in the 1911 Britannica, says the Swedes chose him partly because the army wanted a soldier and partly for the kindness he had shown Swedish prisoners.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. IV" }, { source: 1 }],
+          battleSlugs: [],
+        },
+        {
+          title: "Against his old comrades",
+          text: "At Gross Beeren and Dennewitz, Dunn-Pattison writes, Bernadotte’s divisional commanders fought and won while he kept to the rear. Petre is more precise. At Gross Beeren Bernadotte refused to support Bülow because, Petre says, his great object was not to engage his Swedes; at Dennewitz, following the German historian Friederich, Petre clears him of the charge of delay, since until mid-morning he could not know whether Ney was marching on Berlin. At St Helena, as Dunn-Pattison quotes him, Napoleon said Bernadotte had shown the allies how to win, by avoiding the Emperor and beating his marshals one by one.",
+          evidence: "fact",
+          refs: [
+            { source: 0, locator: "ch. IV" },
+            { source: 2, locator: "chs. XV–XVI" },
+          ],
+          battleSlugs: ["gross-beeren", "dennewitz"],
+        },
+        {
+          title: "Poniatowski",
+          text: "Poniatowski had organised Poland’s army in 1789, fought the partitioning powers, served under Kościuszko and withdrawn when Poland was divided. When the French reached the Vistula in 1806 he came back; Tilsit gave the Poles only a Grand Duchy of Warsaw, and he organised its army beside Davout. In 1809 he held off the Austrians and distrusted the Russians who were supposed to be his allies; in 1812 he led his Poles into Russia. Dunn-Pattison writes that he admired the French and was grateful, but was at heart a Pole.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. XXVI" }],
+          battleSlugs: ["borodino", "leipzig"],
+        },
+        {
+          title: "A king of Naples",
+          text: "Murat, Napoleon’s brother-in-law and King of Naples, also had another cause by 1813: his throne. Dunn-Pattison writes that he signed a treaty with the allies against his will, at once began negotiating with Prince Eugène, used every device to avoid a clash between French and Neapolitan troops, and made sure not to reach the front until news of Napoleon’s abdication arrived. He alienated everyone, and in 1815 lost the throne he had dealt to keep.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. II" }],
+          battleSlugs: [],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Napoleon at St Helena, as Dunn-Pattison quotes him",
+          stake: "The Emperor explaining his defeat by a former marshal.",
+          says: "Bernadotte gave the enemy the key to French policy and tactics and showed them the way to France.",
+          refs: [{ source: 0, locator: "ch. IV" }],
+        },
+        {
+          who: "Poniatowski at Leipzig, as Dunn-Pattison quotes him",
+          stake: "A prince who expected to die, speaking to a comrade.",
+          says: "He would rather die as a Polish general than as a marshal of France.",
+          refs: [{ source: 0, locator: "ch. XXVI" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake:
+            "A British biographer who admires Poniatowski and distrusts Bernadotte.",
+          says: "Bernadotte’s aim was the crown of France; he could not let French soldiers be beaten by troops he commanded.",
+          refs: [{ source: 0, locator: "ch. IV" }],
+        },
+        {
+          who: "Petre, 1912",
+          stake: "A campaign historian working from German studies.",
+          says: "Bernadotte spared his Swedes at Gross Beeren but was not to blame for delay at Dennewitz.",
+          refs: [{ source: 2, locator: "chs. XV–XVI" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "Napoleon’s empire relied on allies and foreign princes whose loyalty rested on their own aims: Poland’s restoration, Sweden’s safety and Norway, a throne in Naples. Each could be counted on only while Napoleon served that aim. Poland’s was served least and Poniatowski stayed longest; Bernadotte’s Sweden gained most by changing sides and he changed first. Judged by what each could know, their choices followed their causes more closely than their past with Napoleon.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. II, IV, XXVI" }, { source: 1 }],
+        },
+        {
+          text: "For Napoleon the danger was not only the loss of a corps. A former marshal on the other side knew his methods. Whether or not Bernadotte inspired the allies’ plan of avoiding the Emperor and beating his lieutenants, as Napoleon claimed, the plan was the one the autumn of 1813 lesson describes, and it turned the marshals’ independent commands into the allies’ targets.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "ch. IV" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on divided loyalties and group identity might bear on the choices in this lesson, but none was read for this volume. The lesson rests on the historians’ accounts, which disagree about Bernadotte.",
+          evidence: "interpretation",
+          refs: [],
+          limit: "No mechanism is offered.",
+        },
+      ],
+      shadow: {
+        text: "Explaining loyalty by a cause can flatter. Dunn-Pattison sees ambition behind Bernadotte’s statesmanship, a hope that the Tsar had kindled of ruling France; Bain records the reasons the Swedes chose him without that judgement. Poniatowski’s death fits a legend of the Polish Bayard, which is Dunn-Pattison’s phrase. And Murat’s cause was his own throne as much as Naples.",
+        evidence: "interpretation",
+        refs: [{ source: 0, locator: "chs. II, IV, XXVI" }, { source: 1 }],
+      },
+      counterCase: {
+        text: "Masinissa, the Numidian prince who led Carthage’s cavalry in Spain, changed sides. After Ilipa, Livy writes, he came to a secret understanding with Scipio’s lieutenant, and later met Scipio himself, having persuaded the Carthaginian commander that his horses needed to graze on the mainland. He told Scipio that he could serve Rome best in Africa, where he expected to inherit his father’s throne. Livy adds that his motives were not evident at the time, but that his loyalty to Rome for the rest of a long life showed they had been carefully weighed. At Zama his cavalry helped decide the battle. A change of side for one’s own cause could be lasting, and need not be called betrayal by the side that gained.",
+        evidence: "interpretation",
+        refs: [{ source: 3, locator: "28.16, 28.35" }],
+        commanderSlug: "masinissa",
+        battleSlugs: ["zama"],
+      },
+      cost: {
+        text: "Others paid for these causes. At Gross Beeren, by Petre’s account, the Prussians fought while Bernadotte kept his Swedes out of the battle. At Leipzig, Dunn-Pattison writes, Poniatowski’s corps was worn down in three days, and when the bridge over the Elster was blown, the Poles left on the far side fought to the last.",
+        evidence: "fact",
+        refs: [
+          { source: 2, locator: "ch. XV" },
+          { source: 0, locator: "ch. XXVI" },
+        ],
+      },
+      transfer: {
+        holdsWhen: [
+          "A senior colleague answers to another organisation, country or interest as well as to you.",
+          "Your aims and that interest have begun to diverge.",
+        ],
+        failsWhen: [
+          "Their interest and yours are the same for the foreseeable future.",
+          "Their first loyalty is to you personally, and nothing competes with it.",
+        ],
+        questions: [
+          "Whose cause does each of your key allies serve first?",
+          "What would make that cause and yours diverge?",
+          "How would you judge someone who left you to serve their first loyalty?",
+        ],
+      },
+      bearsOn:
+        "This lesson adds a fourth answer to the volume’s question, beside talent, system and problem: cause. Bernadotte and Poniatowski were both able, and the system treated them like other marshals; what decided their conduct in 1813 was what they served first. Napoleon’s account at St Helena calls one a traitor; Dunn-Pattison makes the other a hero; both verdicts judge loyalty to a person, not to a cause.",
+      questions: [
+        {
+          prompt:
+            "What did Poniatowski say on receiving his baton at Leipzig, according to Dunn-Pattison?",
+          choices: [
+            "That he had always wanted to be a marshal of France.",
+            "That he would rather die as a Polish general than as a marshal of France.",
+            "That he would lead the Guard.",
+          ],
+          answer: 1,
+          explanation: "He was grateful to the French but at heart a Pole.",
+        },
+        {
+          prompt:
+            "How does Petre judge Bernadotte at Gross Beeren and Dennewitz?",
+          choices: [
+            "Guilty of delay at both.",
+            "He spared his Swedes at Gross Beeren, but at Dennewitz was not to blame for delay.",
+            "He won both battles himself.",
+          ],
+          answer: 1,
+          explanation:
+            "Petre follows the German historian Friederich on Dennewitz.",
+        },
+        {
+          prompt: "Why does the lesson use Masinissa as a counter-case?",
+          choices: [
+            "Because he never changed sides.",
+            "Because he changed sides for his own cause and stayed loyal to Rome for the rest of his life, so a change of side could be lasting.",
+            "Because he fought at Leipzig.",
+          ],
+          answer: 1,
+          explanation:
+            "Livy says his motives were carefully weighed, as his later loyalty showed.",
+        },
+      ],
+      sourceCheck: {
+        question: "Did Bernadotte betray his old comrades in 1813?",
+        witnesses: [
+          {
+            label: "Napoleon, as Dunn-Pattison quotes him",
+            claim:
+              "He gave the enemy the key to French policy and showed them the way to France.",
+          },
+          {
+            label: "Dunn-Pattison, 1909",
+            claim:
+              "He kept to the rear and held back at Leipzig because he hoped to become King of France.",
+          },
+          {
+            label: "Petre, 1912",
+            claim:
+              "He spared his Swedes at Gross Beeren, but was not to blame for delay at Dennewitz.",
+          },
+        ],
+        prompt: "What does the evidence support?",
+        options: [
+          {
+            text: "Yes: a marshal of France fought France.",
+            feedback:
+              "By 1813 he was Crown Prince of Sweden by Swedish election, and had refused Napoleon’s demand that he promise never to fight France.",
+          },
+          {
+            text: "He served Sweden and his own hopes, which the sources read differently; ‘betrayal’ judges him by a loyalty he had openly refused to promise.",
+            feedback:
+              "This keeps the facts the sources agree on apart from the motives they dispute.",
+            best: true,
+          },
+          {
+            text: "No: he did everything he could for the allies.",
+            feedback:
+              "Petre says he deliberately spared his Swedes at Gross Beeren.",
+          },
+        ],
+        battleSlug: "gross-beeren",
+      },
+      seminar: {
+        prompt:
+          "Write two short obituaries, one of Bernadotte and one of Poniatowski, as a French newspaper of 1814 would have written them, and then as a Swedish and a Polish newspaper would.",
+        guidance:
+          "Use only what the sources say each man did. Say which words in each obituary are judgements of loyalty, and loyalty to what.",
+      },
+      sources: [s.dp, s.ebCharlesXIV, s.petre, s.livy28],
+    },
+    {
+      slug: "fontainebleau",
+      title: "Fontainebleau: telling him to stop",
+      part: "The reckoning",
+      themes: ["ethics", "communication"],
+      people: [
+        "michel-ney",
+        "jacques-etienne-macdonald",
+        "auguste-de-marmont",
+        "nicolas-charles-oudinot",
+        "louis-alexandre-berthier",
+        "pierre-francois-charles-augereau",
+        "jean-mathieu-philibert-serurier",
+        "bon-adrien-jeannot-de-moncey",
+        "louis-nicolas-davout",
+        "edouard-mortier",
+      ],
+      claim:
+        "When a leader’s continuing will ruin the people he leads, his most senior subordinates may be the only ones able to tell him to stop, and whether they do it together and openly or alone and in secret decides how the act is judged afterwards.",
+      inBrief: {
+        strength:
+          "In April 1814 the marshals told Napoleon to his face that the army would not march on Paris, and Macdonald kept faith with him until the abdication treaty was ratified.",
+        shadow:
+          "Marmont negotiated with the enemy behind Napoleon’s back, Ney went over to the new government at once, and Augereau insulted his fallen master in a proclamation.",
+      },
+      moment: {
+        text: "In April 1814, with Paris taken, Napoleon at Fontainebleau wanted to march on the capital. Dunn-Pattison writes that the marshals protested; when the Emperor said the army would obey him, Ney answered that it would obey its commanders, and Macdonald added that they had had enough of war without starting a civil war. Macdonald’s own Recollections tell how his officers crowded into his quarters begging him to tell the Emperor in the army’s name that it must end, and how he went to the castle with Oudinot and other generals, followed by their staffs in case of a trap.",
+        evidence: "fact",
+        refs: [
+          { source: 0, locator: "chs. VII, IX" },
+          { source: 1, locator: "pp. 286–287" },
+        ],
+      },
+      episodes: [
+        {
+          title: "The council",
+          text: "Napoleon, Dunn-Pattison writes, found that his council no longer feared him. Hoping to save the throne for his son, he signed an offer to abdicate and sent Caulaincourt with Ney, Macdonald and Marmont to the Tsar. The best terms they could get were that his son would not succeed, but that he would keep his title and rule Elba. When they returned he told them that they wanted rest, and that they did not know how many disappointments awaited them in their beds of down.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. VII, IX" }],
+          battleSlugs: ["six-days-campaign"],
+          campaignSlugs: ["campaign-in-france-1814"],
+        },
+        {
+          title: "Marmont",
+          text: "Marmont, who commanded the outposts, as Macdonald notes, negotiated with the enemy without telling Napoleon. Dunn-Pattison writes that this showed the Tsar the army would no longer fight for Napoleon and cut the ground from under the commissioners trying to save the throne for his son. Marmont said patriotism moved him, and quoted Napoleon’s own words of 1813: that a man who left him to save France when the enemy held Montmartre would be a good Frenchman, a brave and conscientious man, but not a man of honour. Napoleon called him an ungrateful villain.",
+          evidence: "fact",
+          refs: [
+            { source: 0, locator: "ch. X" },
+            { source: 1, locator: "p. 287" },
+          ],
+          battleSlugs: [],
+        },
+        {
+          title: "Talleyrand’s question",
+          text: "When the commissioners handed in the act of abdication, Macdonald writes, Talleyrand asked for their adhesion to the new order. Ney said he had already given his. Macdonald refused: as long as the treaty was not ratified, he said, it might be annulled, and when it was, he would know what to do. Dunn-Pattison adds Napoleon’s words to him afterwards, that others he had loaded with favours had deserted him, while Macdonald, who owed him nothing, had stayed faithful. Berthier stayed at Fontainebleau until the day before Napoleon left for Elba.",
+          evidence: "fact",
+          refs: [
+            { source: 1, locator: "pp. 325–326" },
+            { source: 0, locator: "chs. I, IX" },
+          ],
+          battleSlugs: [],
+        },
+        {
+          title: "Elsewhere",
+          text: "The marshals far from Fontainebleau chose in their own ways. Augereau, Dunn-Pattison writes, hoisted the white cockade and told his soldiers they were absolved from their oaths by the abdication of a man who had not known how to die as a soldier. Sérurier, governor of the Invalides, would not let the trophies of Napoleon’s victories fall into the enemy’s hands. Moncey had fought the last battle for Paris at the barrier of Clichy, the 1911 Britannica says. Davout held Hamburg until official news of the abdication reached him.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. VIII, XV, XXV" }, { source: 2 }],
+          battleSlugs: [],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Ney, as Dunn-Pattison reports him",
+          stake: "The marshal who spoke first and then went over first.",
+          says: "The army would obey its commanders, not the Emperor.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+        {
+          who: "Macdonald, in his Recollections",
+          stake: "The marshal who stayed loyal, writing his own account.",
+          says: "The army had had enough; he would give no adhesion until the treaty was ratified.",
+          refs: [{ source: 1, locator: "pp. 286–287, 325–326" }],
+        },
+        {
+          who: "Marmont, as Dunn-Pattison gives his defence",
+          stake:
+            "The marshal whose name became a byword for desertion, defending himself.",
+          says: "Patriotism moved him, and Napoleon had himself said a man might leave him to save France.",
+          refs: [{ source: 0, locator: "ch. X" }],
+        },
+        {
+          who: "Napoleon at St Helena, as Las Cases records him",
+          stake: "The abdicated Emperor explaining his fall.",
+          says: "Vanity was the ruin of Marmont; Augereau acted from want of information; Macdonald was faithful.",
+          refs: [{ source: 3, locator: "vols. I–II, pp. 177, 384–385" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "By April the decision had been made by events: Paris had fallen, the allies would no longer treat with Napoleon, and the army was exhausted. Dunn-Pattison records a general officer crying out, when ordered to charge, that they should have peace. What remained for the marshals was the manner of ending it. Telling him together, to his face, in council, was the open way; Marmont’s separate negotiation and Ney’s quick adhesion were the others. The first saved what could be saved for Napoleon; the others undercut it.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "chs. VII, IX, X" }],
+        },
+        {
+          text: "Macdonald’s conduct shows that refusing a leader’s order and keeping faith with him were compatible. He would not lead the army to Paris, but he would not abandon Napoleon before the treaty that protected him was ratified. The distinction is between the decision, which the marshals made together, and the loyalty owed while it was carried out.",
+          evidence: "interpretation",
+          refs: [{ source: 1, locator: "pp. 325–326" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on how groups find the courage to oppose a leader together might bear on the council at Fontainebleau, but none was read for this volume. The lesson rests on the accounts of Macdonald and Dunn-Pattison.",
+          evidence: "interpretation",
+          refs: [],
+          limit: "No mechanism is offered.",
+        },
+      ],
+      shadow: {
+        text: "The marshals were not only saving France. They were tired and rich, and Napoleon’s jibe about their beds of down hit home; Dunn-Pattison’s Ney was easily won over by Talleyrand. Macdonald is the hero of his own account. And Marmont’s defence is not empty: Napoleon had himself allowed that a man might leave him for France, while denying that it could be honourable.",
+        evidence: "interpretation",
+        refs: [
+          { source: 0, locator: "chs. VII, X" },
+          { source: 1, locator: "pp. 325–326" },
+        ],
+      },
+      counterCase: {
+        text: "In November 1918 Paul von Hindenburg, chief of the General Staff, advised the Kaiser to go into exile, von der Goltz writes. He succeeded him as commander-in-chief, while the blame for Germany’s military collapse fell on Ludendorff, and the new government kept Hindenburg for fear of public outrage. A year later his testimony to a parliamentary inquiry popularised the legend that the army had been stabbed in the back. The senior soldier who told his sovereign to go kept his own place and helped write the record that blamed others; the marshals who told Napoleon to stop were later called traitors by Napoleon’s own account.",
+        evidence: "interpretation",
+        refs: [{ source: 4 }],
+        commanderSlug: "paul-von-hindenburg",
+        battleSlugs: [],
+      },
+      cost: {
+        text: "The campaign of 1814 was fought on French soil, and the soldiers who fought it had, by Macdonald’s account, had enough. Moncey’s National Guard fought at the gates of Paris. A march on the capital, which the marshals refused, would have added a civil war.",
+        evidence: "fact",
+        refs: [
+          { source: 1, locator: "pp. 286–287" },
+          { source: 2 },
+          { source: 0, locator: "ch. VII" },
+        ],
+      },
+      transfer: {
+        holdsWhen: [
+          "A leader is set on a course that will ruin the people he leads.",
+          "Only his most senior subordinates are able to tell him so.",
+        ],
+        failsWhen: [
+          "There is a recognised body with the power to stop him.",
+          "The subordinates have their own reasons to want him gone and hide them.",
+        ],
+        questions: [
+          "If you had to tell your leader to stop, would you do it together and to their face, or alone?",
+          "What would you still owe them after you had refused?",
+          "Who in your organisation could tell you to stop?",
+        ],
+      },
+      bearsOn:
+        "Fontainebleau carries the volume’s second thread: what the marshals owed Napoleon. They owed him the truth, and most told it together; some owed him more and gave it, some less. It also bears on the record: Napoleon’s account calls the act betrayal and names the traitors, while Macdonald’s own Recollections show the army’s exhaustion that made it necessary.",
+      questions: [
+        {
+          prompt:
+            "What did Ney answer when Napoleon said the army would obey him, according to Dunn-Pattison?",
+          choices: [
+            "That it would follow him to Paris.",
+            "That it would obey its commanders.",
+            "That it would obey the Tsar.",
+          ],
+          answer: 1,
+          explanation:
+            "Macdonald added that they had had enough of war without starting a civil war.",
+        },
+        {
+          prompt:
+            "Why did Macdonald refuse Talleyrand’s request for his adhesion?",
+          choices: [
+            "Because he wanted a reward.",
+            "Because the abdication treaty was not yet ratified and might still be annulled.",
+            "Because he had already adhered.",
+          ],
+          answer: 1,
+          explanation:
+            "His own Recollections give the exchange; Ney had already adhered.",
+        },
+        {
+          prompt: "What did Marmont quote in his defence?",
+          choices: [
+            "An order from Berthier.",
+            "Napoleon’s own words of 1813, that a man who left him to save France would be a good Frenchman but not a man of honour.",
+            "A letter from the Tsar.",
+          ],
+          answer: 1,
+          explanation:
+            "Dunn-Pattison gives the defence and Napoleon’s curse side by side.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "You are one of the marshals at Fontainebleau in April 1814. Write what you will say to Napoleon, and what you will do if he insists on marching on Paris.",
+        guidance:
+          "Use what Macdonald’s Recollections say of the army’s mood and what Dunn-Pattison says of each marshal’s choice. Say what you still owe him after you refuse.",
+      },
+      sources: [s.dp, s.macdonald, s.ebMoncey, s.lasCases12, s.vonDerGoltz],
+    },
+    {
       slug: "the-hundred-days",
       title: "The Hundred Days: twenty-six answers",
       part: "The reckoning",
@@ -2169,7 +2624,412 @@ export const marshalsVolume: LeadershipVolume = {
         s.lee,
       ],
     },
+    {
+      slug: "the-trial-of-marshal-ney",
+      title: "The trial of Marshal Ney: who would judge him",
+      part: "The reckoning",
+      themes: ["ethics", "judgement"],
+      people: [
+        "michel-ney",
+        "bon-adrien-jeannot-de-moncey",
+        "edouard-mortier",
+        "andre-massena",
+        "auguste-de-marmont",
+        "claude-victor-perrin",
+        "guillaume-marie-anne-brune",
+      ],
+      claim:
+        "When a new regime tries a commander for following his old chief, the soldiers asked to judge him are judging their own past choices, and whether they sit, refuse or condemn shows more about what the regime needs than about the justice of the case.",
+      inBrief: {
+        strength:
+          "Moncey and Mortier refused to sit in judgement on their comrade and paid for it; Ney refused a legal escape that would have denied his country.",
+        shadow:
+          "The marshals’ court declared itself incompetent and passed the case to the peers, among whom sat Marmont; Ney was shot as an example.",
+      },
+      moment: {
+        text: "After Waterloo Ney hid in the country, believing himself safe under the capitulation of Paris, until, Dunn-Pattison writes, a police official recognised the Egyptian sabre Napoleon had given him. He was arrested and brought to Paris. The military court appointed to try him declared itself unable to try a peer of France, and the Chamber of Peers tried and condemned him by a large majority. His lawyers argued that he was no longer a Frenchman, since his birthplace had been taken from France; Ney would not have it. He was shot on 7 December 1815, giving the order to fire himself.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "ch. VII" }],
+      },
+      episodes: [
+        {
+          title: "Who would sit",
+          text: "The restored monarchy asked Ney’s old comrades to judge him. Moncey, the 1911 Britannica says, refused to take part in the court martial, and was punished with imprisonment and the loss of his marshalate. Mortier, Dunn-Pattison writes, would not buy back his lost honours at the price of sitting as Ney’s judge. Masséna was named one of the judges, Dunn-Pattison says, to punish him for the help he had given the Emperor. The court of soldiers then found a way not to judge at all, by declaring that it could not try a peer.",
+          evidence: "fact",
+          refs: [{ source: 1 }, { source: 0, locator: "chs. III, VII, XVII" }],
+          battleSlugs: [],
+        },
+        {
+          title: "The peers",
+          text: "The Chamber of Peers found Ney guilty. Dunn-Pattison gives the vote as one hundred and sixty-nine to nineteen, and writes that Marmont sat among the judges who condemned him. Ney’s answer to the plea that he was no longer French was that he was a Frenchman and would die one; at the place of execution he declared that he had never betrayed his country.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. VII, X" }],
+          battleSlugs: [],
+        },
+        {
+          title: "Victor’s commission",
+          text: "The regime’s reckoning went beyond Ney. Victor, who had gone to Ghent with the king, was charged with examining the conduct of officers of every rank who had served Napoleon in the Hundred Days, and, Dunn-Pattison writes, earned the undying hatred of many old comrades by his severity. In the south, Brune had already been murdered by a royalist mob.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "chs. XVI, XIX" }],
+          battleSlugs: [],
+        },
+        {
+          title: "Other verdicts",
+          text: "Wellington refused to plead for Ney, Dunn-Pattison writes, saying an example was absolutely necessary. Napoleon, hearing of the execution, said Ney had got his deserts: no one should break his word. At St Helena he also said he ought not to have made Ney a marshal, though in Russia he had said he would have given all the money in his coffers to save him. Ney had fought at Waterloo for the cause for which he was shot.",
+          evidence: "fact",
+          refs: [{ source: 0, locator: "ch. VII" }],
+          battleSlugs: ["waterloo"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Ney at his trial, as Dunn-Pattison reports him",
+          stake: "A marshal facing death, refusing a legal escape.",
+          says: "He was a Frenchman and would die one, and had never betrayed his country.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+        {
+          who: "Wellington, as Dunn-Pattison reports him",
+          stake: "The allied commander whose word might have saved Ney.",
+          says: "An example was absolutely necessary.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+        {
+          who: "Napoleon, as Dunn-Pattison reports him",
+          stake: "The man Ney had gone over to, judging him from exile.",
+          says: "Ney had got his deserts; no one should break his word.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake: "A British biographer who judges the penalty just.",
+          says: "Ney meant to stay loyal, and his moral courage failed; from that day he was never himself again.",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "The regime needed an example, as Wellington said, and it needed soldiers to supply it. The marshals asked to judge were men who had made the same choice as Ney, or the opposite one, a few months before; to sit was to condemn one’s own past or to prove one’s present loyalty. Moncey and Mortier refused and paid; Masséna was made to sit as a punishment; the court as a body avoided the choice by sending the case elsewhere; Marmont, who had left Napoleon in 1814, sat among the peers.",
+          evidence: "interpretation",
+          refs: [
+            { source: 0, locator: "chs. III, VII, X, XVII" },
+            { source: 1 },
+          ],
+        },
+        {
+          text: "Ney’s own position, judged by what he knew, was not hopeless: he believed the capitulation of Paris protected him. The trial turned that belief into a mistake, and his death into a lesson for the army about the cost of changing sides.",
+          evidence: "interpretation",
+          refs: [{ source: 0, locator: "ch. VII" }],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "None offered",
+          base: "none",
+          text: "Research on how people judge others for choices they once faced themselves might bear on the marshals asked to try Ney, but none was read for this volume. The lesson rests on Dunn-Pattison and the 1911 Britannica.",
+          evidence: "interpretation",
+          refs: [],
+          limit:
+            "No mechanism is offered; the trial record itself was not read.",
+        },
+      ],
+      shadow: {
+        text: "Ney did break his promise to the king, and Dunn-Pattison, who read the trial evidence, thinks the penalty just. The court’s refusal to try him can be read as self-protection rather than loyalty. The trial record was not read for this volume, and how the other marshals among the peers voted is not established here.",
+        evidence: "uncertainty",
+        refs: [{ source: 0, locator: "ch. VII" }],
+      },
+      counterCase: {
+        text: "In 1917 Prince Alexander of Serbia, commander-in-chief of the army in exile, brought the leaders of the Black Hand, the officers’ society led by Colonel Dragutin Dimitrijević, to trial at Salonika on what Britannica calls dubious charges, in order to eliminate a rival to the government’s authority. Dimitrijević was executed with others. Britannica’s biography of him says the society had been marked for elimination by the premier, Pašić, and that he was cleared at a staged retrial in Belgrade in 1953; the two articles differ on how many were condemned. Another military trial served the needs of the moment and was reversed when those needs changed.",
+        evidence: "interpretation",
+        refs: [{ source: 2 }, { source: 3 }],
+        commanderSlug: "crown-prince-alexander",
+        battleSlugs: [],
+      },
+      cost: {
+        text: "Ney paid with his life, and Dunn-Pattison writes that he had stayed in France to clear his name for his children’s sake. Masséna, named a judge as punishment, died in 1817, the same book says, weighed down by the horror of Ney’s death and of Brune’s murder. Moncey lost his liberty and his rank for refusing. The officers examined by Victor’s commission paid with their careers.",
+        evidence: "fact",
+        refs: [{ source: 0, locator: "chs. III, VII, XIX" }, { source: 1 }],
+      },
+      transfer: {
+        holdsWhen: [
+          "A new leadership asks people to judge a colleague for a choice they also faced.",
+          "The leadership needs an example more than a verdict.",
+        ],
+        failsWhen: [
+          "The judges have no stake in the choice being judged.",
+          "The rules for judging were set before the choice was made.",
+        ],
+        questions: [
+          "Have you been asked to judge someone for a choice you might have made yourself?",
+          "What would refusing cost you?",
+          "Is the verdict you are asked for about justice or about an example?",
+        ],
+      },
+      bearsOn:
+        "The trial closes the volume’s second thread. What the marshals owed Napoleon was tested again after Waterloo, by a regime that asked them to condemn one of their own for having paid that debt. It also bears on the record: Napoleon, who had welcomed Ney back in March, said in exile that he got his deserts.",
+      questions: [
+        {
+          prompt: "What did the military court appointed to try Ney decide?",
+          choices: [
+            "To acquit him.",
+            "That it could not try a peer of France, so the Chamber of Peers tried him.",
+            "To sentence him to exile.",
+          ],
+          answer: 1,
+          explanation:
+            "The soldiers’ court avoided the verdict; the peers gave it.",
+        },
+        {
+          prompt: "What happened to Moncey, according to the 1911 Britannica?",
+          choices: [
+            "He presided over the court.",
+            "He was imprisoned and lost his marshalate for refusing to take part in the court martial.",
+            "He fled to Belgium.",
+          ],
+          answer: 1,
+          explanation: "He was reinstated in 1816.",
+        },
+        {
+          prompt:
+            "Why does the lesson set the Salonika trial of 1917 beside Ney’s?",
+          choices: [
+            "Because both were trials for cowardice.",
+            "Because both served the needs of the government of the moment, and the Salonika verdict was reversed decades later.",
+            "Because Ney was tried at Salonika.",
+          ],
+          answer: 1,
+          explanation:
+            "Britannica calls the charges at Salonika dubious and records the staged retrial of 1953.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "You are a marshal of France in November 1815, ordered to sit on the court martial of Michel Ney. Write your answer to the minister of war.",
+        guidance:
+          "Use what Moncey, Mortier, Masséna and Marmont did. Say what you owe Ney, what you owe the king, and what you owe yourself.",
+      },
+      sources: [s.dp, s.ebMoncey, s.blackHand, s.dimitrijevic],
+    },
+    {
+      slug: "the-ledger",
+      title: "The ledger: talent, system, problem or the pen",
+      part: "What remains",
+      themes: ["judgement", "ethics"],
+      people: [
+        "andre-massena",
+        "louis-nicolas-davout",
+        "louis-gabriel-suchet",
+        "jean-lannes",
+        "michel-ney",
+        "joachim-murat",
+        "jean-baptiste-bessieres",
+        "nicolas-charles-oudinot",
+        "jacques-etienne-macdonald",
+        "jean-baptiste-jourdan",
+        "emmanuel-de-grouchy",
+        "jean-baptiste-bernadotte",
+        "louis-alexandre-berthier",
+        "laurent-de-gouvion-saint-cyr",
+        "jozef-poniatowski",
+        "guillaume-marie-anne-brune",
+      ],
+      claim:
+        "When subordinates who succeeded under their chief fail without him, the failure usually has several causes at once, their talent, his system and the problem he set them, and the chief’s own account deserves the least trust, because he wrote it to explain himself.",
+      inBrief: {
+        strength:
+          "The volume can answer its question: some marshals had the talent to win alone, Napoleon’s system did not prepare most of them to, and the problems of 1813 and Spain were harder than any he set himself.",
+        shadow:
+          "Napoleon wrote much of the record that blames them, and the costs of all three causes fell on soldiers and civilians whose accounts are missing from this volume.",
+      },
+      moment: {
+        text: "Of the twenty-six marshals, Lannes died after Aspern-Essling in 1809, Bessières was killed as the battle opened at Lützen in 1813, and Poniatowski drowned in the Elster at Leipzig. In 1815 Berthier fell to his death at Bamberg, Brune was murdered at Avignon, and Murat and Ney were shot. Masséna died in 1817. At St Helena Napoleon told Las Cases who had betrayed him and who had failed, and dictated an account of Waterloo that placed the defeat with Grouchy.",
+        evidence: "fact",
+        refs: [
+          { source: 0, locator: "chs. I–III, VI, VII, XVI, XVIII, XXVI" },
+          { source: 1, locator: "vols. I–II, pp. 384–385" },
+          { source: 2, locator: "pp. 298–299" },
+        ],
+      },
+      episodes: [
+        {
+          title: "Talent",
+          text: "The talent was there in some. Masséna at Zurich, Davout at Auerstedt, Suchet in Aragon and Lannes at Montebello won alone. In others it was the talent of a subordinate: Jomini, as Dunn-Pattison quotes him, says Ney’s qualities shrank as his responsibility grew; Napoleon said Murat without him was nothing; Bessières, by Dunn-Pattison’s account, failed whenever his chief was not near. Sérurier, Bonaparte judged in 1796, would obey but could never be trusted alone.",
+          evidence: "fact",
+          refs: [
+            { source: 0, locator: "chs. II, III, VI–VIII, XI, XVIII, XXV" },
+          ],
+          battleSlugs: ["zurich-1799", "jena-auerstedt"],
+        },
+        {
+          title: "System",
+          text: "The system made executors. The batons gave rank without authority over one another; the bulletins and the record of credit were Napoleon’s; the marshals sent out to command armies in 1813 had no staffs to match, Keefe finds, while Berthier stayed with Napoleon; in Spain no one on the spot could command them. Keefe also finds Napoleon’s written guidance adequate, so the system failed in structure rather than in instruction.",
+          evidence: "interpretation",
+          refs: [
+            { source: 3, locator: "pp. 41–45; conclusion" },
+            { source: 0, locator: "introduction; ch. XIV" },
+          ],
+          battleSlugs: ["katzbach", "dennewitz"],
+        },
+        {
+          title: "Problem",
+          text: "The problems were harder than those Napoleon solved himself. In 1813 the allies chose to avoid him and fight his lieutenants; Spain was a war against a nation; the armies were spread across a continent. Keefe concludes that the war of 1813 required men who could detach themselves from lower-level command, a kind of warfare none of the marshals was prepared to fight, and, he adds, one Napoleon was not prepared to fight either.",
+          evidence: "interpretation",
+          refs: [{ source: 3, locator: "conclusion" }],
+          battleSlugs: ["gross-beeren", "leipzig"],
+        },
+        {
+          title: "The pen",
+          text: "Much of the case against the marshals is Napoleon’s. His bulletins played down Davout’s victory and blamed Bernadotte with an order that, Dunn-Pattison says, the despatches show he never sent; he blamed Jourdan for Talavera, where Jourdan’s advice had been ignored; at St Helena he called Marmont vain and Berthier a goose, praised Suchet, in words Dunn-Pattison thinks were coloured by Suchet’s being the one bright spot in Spain, and placed Waterloo on Grouchy’s lost hours. The marshals wrote their own defences, and Petre, Keefe and Clausewitz judge them from outside.",
+          evidence: "fact",
+          refs: [
+            { source: 0, locator: "chs. IV, VIII, XI, XIV" },
+            { source: 1, locator: "vols. I–II, pp. 177, 384–385" },
+            { source: 2, locator: "pp. 298–299" },
+          ],
+          battleSlugs: ["talavera-1809", "waterloo"],
+        },
+      ],
+      witnesses: [
+        {
+          who: "Napoleon at St Helena, as Las Cases records him",
+          stake: "The Emperor explaining his fall.",
+          says: "He was betrayed by men he had made; his marshals failed through character, and Grouchy lost Waterloo.",
+          refs: [{ source: 1 }, { source: 2 }],
+        },
+        {
+          who: "Keefe, 1994–95",
+          stake: "A US Army officer studying command and control.",
+          says: "The guidance was adequate; the marshals failed to control forces they had no staffs to control, in a kind of war no one was ready for.",
+          refs: [{ source: 3, locator: "conclusion" }],
+        },
+        {
+          who: "Petre, 1912",
+          stake: "A British campaign historian.",
+          says: "The marshals of 1813 were at most fit for corps command, and Napoleon’s fault was in choosing them.",
+          refs: [{ source: 4, locator: "chs. XV–XVI" }],
+        },
+        {
+          who: "Dunn-Pattison, 1909",
+          stake: "A British biographer hostile to Napoleon.",
+          says: "The art of war is learned slowly in subordinate places, and Napoleon himself was responsible for the disaster in Spain.",
+          refs: [{ source: 0, locator: "introduction; ch. XIV" }],
+        },
+      ],
+      strategist: [
+        {
+          text: "Weighed lesson by lesson, the three answers do not compete. Talent explains why Masséna, Davout and Suchet won alone and why Ney and Murat did not. The system explains why so few were ready: men chosen and rewarded for executing his designs, given no staffs and no authority over one another, under a record he controlled. The problem explains why even the able struggled in 1813 and Spain. The question was not which, but how much of each, and the answer differs from marshal to marshal.",
+          evidence: "interpretation",
+          refs: [
+            { source: 0, locator: "introduction" },
+            { source: 3, locator: "conclusion" },
+            { source: 4, locator: "chs. XV–XVI" },
+          ],
+        },
+        {
+          text: "How much of the answer did Napoleon write? Enough that a reader must discount his verdicts before using them. His explanations, lost self-confidence, vanity, stupidity, betrayal, place the cause in the men; the record made at the time, his own orders, the despatches and the other side’s accounts, places much of it in the system he built and the problems he set.",
+          evidence: "interpretation",
+          refs: [
+            { source: 1, locator: "vols. I–II, pp. 177, 384–385" },
+            { source: 3, locator: "introduction" },
+          ],
+        },
+      ],
+      psychologist: [
+        {
+          mechanism: "Self-serving attribution",
+          base: "meta-analysis",
+          text: "The meta-analysis read for the first lesson found a large and nearly universal tendency to explain one’s successes by one’s own qualities and one’s failures by other causes. It would predict Napoleon’s verdicts: the victories his, the defeats his marshals’. It would equally predict the marshals’ memoirs, which blame their subordinates and his plans. The volume has tried to read both against the record made at the time.",
+          evidence: "interpretation",
+          refs: [{ source: 5 }],
+          limit:
+            "The studies concern ordinary people explaining events in their own lives, read here only in abstract; they suggest what to discount, not what any man thought.",
+        },
+      ],
+      shadow: {
+        text: "Saying that every cause mattered can become a way of not answering. The volume’s sources are mostly French memoirs, Napoleon’s conversations, a British biographer of 1909, a British campaign historian, a German critic and one American monograph; no Russian, Austrian, Polish or Swedish source was read, and the St Helena verdicts were read in Las Cases alone. The answer here is the answer those witnesses allow.",
+        evidence: "uncertainty",
+        refs: [
+          { source: 0, locator: "introduction" },
+          { source: 1 },
+          { source: 3 },
+        ],
+      },
+      counterCase: {
+        text: "Napoleon himself is the counter-case. Keefe concludes that the war of 1813, with armies spread across a theatre and separate campaigns fought at once, was one Napoleon was not prepared to fight either; Dunn-Pattison writes that in 1814 he showed an almost superhuman ability and was still overwhelmed. The master who blamed his lieutenants for failing alone also failed when the problem outgrew one man’s reach, as the first volume’s ledger shows from his side.",
+        evidence: "interpretation",
+        refs: [
+          { source: 3, locator: "conclusion" },
+          { source: 0, locator: "introduction, p. xvii" },
+        ],
+        commanderSlug: "napoleon-bonaparte",
+        battleSlugs: ["leipzig"],
+      },
+      cost: {
+        text: "The other column of the ledger is longer. The volume has recorded the people who paid for the marshals’ victories and failures: the starving city of Genoa, the soldiers drowned in the Neisse after the Katzbach, the Poles at the Elster, Eylau’s massacre without result, the Spanish towns that fed the armies, and the prisoners and civilians of every campaign. Most of them left no account, and none was read for this volume.",
+        evidence: "fact",
+        refs: [
+          { source: 0, locator: "chs. III, VII, XIV, XXVI" },
+          { source: 4, locator: "ch. XV" },
+        ],
+      },
+      transfer: {
+        holdsWhen: [
+          "People who did well under you have failed on their own.",
+          "You are the one writing the account of why.",
+        ],
+        failsWhen: [
+          "Someone else, with no stake, writes the account.",
+          "The failure has a single, obvious cause that the record shows.",
+        ],
+        questions: [
+          "When your people fail without you, how much is their talent, your system and the problem you gave them?",
+          "Which of those does your own account of the failure leave out?",
+          "Who pays for the answer you prefer?",
+        ],
+      },
+      bearsOn:
+        "The ledger answers the volume’s question. Men who won under Napoleon’s eye often failed out of it for all three reasons at once: some lacked the talent to command alone, his system chose and formed them to execute, not to decide, and the problems of 1813 and Spain were harder than any he had set them or solved himself. Much of the answer was written by Napoleon, and it is the part that deserves the least trust.",
+      questions: [
+        {
+          prompt: "What does Keefe conclude about the war of 1813?",
+          choices: [
+            "That the marshals had poor guidance.",
+            "That it required men who could detach themselves from lower-level command, which none of the marshals, nor Napoleon, was prepared for.",
+            "That the French lacked troops.",
+          ],
+          answer: 1,
+          explanation: "Keefe finds the guidance adequate and the problem new.",
+        },
+        {
+          prompt: "Which marshals does the lesson cite as winning alone?",
+          choices: [
+            "Ney, Murat and Bessières.",
+            "Masséna at Zurich, Davout at Auerstedt, Suchet in Aragon and Lannes at Montebello.",
+            "Oudinot, Macdonald and Grouchy.",
+          ],
+          answer: 1,
+          explanation:
+            "Talent for independent command existed, but not in all.",
+        },
+        {
+          prompt: "Why does the lesson trust Napoleon’s own account least?",
+          choices: [
+            "Because he was not present.",
+            "Because he wrote it to explain his own fall, and it places the causes in the men rather than in his system or the problems he set.",
+            "Because it is lost.",
+          ],
+          answer: 1,
+          explanation:
+            "The record made at the time often contradicts it, as at Auerstedt and Talavera.",
+        },
+      ],
+      seminar: {
+        prompt:
+          "Choose one marshal and write his entry in the ledger: what talent, the system and the problem each contributed to his successes and failures, and what Napoleon’s account of him leaves out.",
+        guidance:
+          "Use at least three lessons of this volume and the record made at the time where the lessons give it. Name the witness for each judgement.",
+      },
+      sources: [s.dp, s.lasCases12, s.lasCases3, s.keefe, s.petre, s.mezulis],
+    },
   ],
-  inProgress:
-    "This volume is being written. Its first lessons are published; the rest are added in reviewed batches.",
 };

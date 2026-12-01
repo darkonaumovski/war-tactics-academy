@@ -717,17 +717,20 @@ test("the volumes are compared problem by problem", async ({ page }) => {
   await page.getByRole("link", { name: /Compare the volumes/ }).click();
   await expect(page).toHaveURL(/\/leadership\/compare\/$/);
   await expect(
-    page.getByRole("heading", { name: "The same problem, ten records" }),
+    page.getByRole("heading", { name: "The same problem, eleven records" }),
   ).toBeVisible();
-  await expect(page.locator(".compare-problem")).toHaveCount(13);
-  await expect(page.locator(".compare-note")).toHaveCount(13);
+  await expect(page.locator(".compare-problem")).toHaveCount(14);
+  await expect(page.locator(".compare-note")).toHaveCount(14);
   const stopping = page.locator("#stopping");
-  await expect(stopping.locator(".compare-card")).toHaveCount(19);
+  await expect(stopping.locator(".compare-card")).toHaveCount(21);
   const government = page.locator("#government-at-home");
-  await expect(government.locator(".compare-card")).toHaveCount(9);
+  await expect(government.locator(".compare-card")).toHaveCount(11);
   await expect(government.getByText("No lesson in this volume")).toHaveCount(3);
-  // On wide screens the tenth column spans the last row of three.
-  await page.setViewportSize({ width: 1440, height: 900 });
+  const through = page.locator("#commanding-through-others");
+  await expect(through.locator(".compare-card")).toHaveCount(8);
+  await expect(through.getByText("No lesson in this volume")).toHaveCount(5);
+  // At medium widths the eleventh column spans the last row of two.
+  await page.setViewportSize({ width: 1000, height: 900 });
   const widths = await stopping.evaluate((section) => {
     const grid = section.querySelector(".compare-grid")!;
     const last = grid.lastElementChild!;
@@ -739,7 +742,7 @@ test("the volumes are compared problem by problem", async ({ page }) => {
   expect(widths[1]).toBeCloseTo(widths[0], 0);
   await expect(
     page.locator("#rebuilding").getByText("No lesson in this volume"),
-  ).toHaveCount(4);
+  ).toHaveCount(5);
   await expect(stopping.getByText("Interpretation")).toBeVisible();
   await expect(
     page.locator("#taking-over").getByText("No lesson in this volume"),

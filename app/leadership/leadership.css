@@ -219,18 +219,19 @@
 .compare-column {
   min-width: 0;
 }
-/* With ten volumes the tenth column would sit alone on a last row of three.
-   There it spans the row, and its own cards are laid out three across. */
-@media (min-width: 1201px) {
-  .compare-column:last-child:nth-child(3n + 1) {
+/* With eleven volumes, the eleventh column would sit alone on a last row of
+   two at medium widths. There it spans the row, and its own cards are laid out
+   two across. Above 1200 pixels the last row holds two columns of three. */
+@media (min-width: 761px) and (max-width: 1200px) {
+  .compare-column:last-child:nth-child(2n + 1) {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 16px;
     align-items: start;
   }
-  .compare-column:last-child:nth-child(3n + 1) > h3,
-  .compare-column:last-child:nth-child(3n + 1) > .compare-empty {
+  .compare-column:last-child:nth-child(2n + 1) > h3,
+  .compare-column:last-child:nth-child(2n + 1) > .compare-empty {
     grid-column: 1 / -1;
   }
 }

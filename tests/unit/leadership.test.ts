@@ -563,6 +563,25 @@ describe("problems compared across volumes", () => {
       ),
     ).toEqual(["dissent", "government-at-home"]);
     expect(problemsForLesson("yi-sun-sin", "the-ledger")).toHaveLength(2);
+    expect(leadershipProblems).toHaveLength(14);
+    expect(
+      problemsForLesson("napoleons-marshals", "fontainebleau").map(
+        (p) => p.slug,
+      ),
+    ).toEqual(["dissent", "stopping", "succession"]);
+    expect(
+      problemsForLesson("napoleons-marshals", "under-his-eye").map(
+        (p) => p.slug,
+      ),
+    ).toEqual(["commanding-through-others"]);
+    expect(
+      problemsForLesson("napoleon-bonaparte", "delegate-the-fight").map(
+        (p) => p.slug,
+      ),
+    ).toEqual(["commanding-through-others"]);
+    expect(
+      problemsForLesson("napoleons-marshals", "the-trial-of-marshal-ney"),
+    ).toEqual([]);
   });
 });
 

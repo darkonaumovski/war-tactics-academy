@@ -53,11 +53,16 @@ describe("local persistence", () => {
           "weighing-the-witnesses/blank": "   ",
           "not a lesson key": "text",
           "weighing-the-witnesses/a-number": 4,
+          "leadership/napoleon-bonaparte/knowing-when-to-stop":
+            "A seminar answer.",
+          "leadership/napoleon-bonaparte/knowing-when-to-stop/extra":
+            "Too deep.",
         },
       }),
     );
     expect(readProgress(localStorage).responses).toEqual({
       "weighing-the-witnesses/the-late-witness": "A judgement.",
+      "leadership/napoleon-bonaparte/knowing-when-to-stop": "A seminar answer.",
     });
   });
   it("reads records saved before written answers existed", () => {

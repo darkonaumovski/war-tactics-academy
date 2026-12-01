@@ -12,6 +12,7 @@ import { CourseProgress, LessonStatus } from "../persistence-ui";
 import {
   DecisionExercise,
   Quiz,
+  SeminarAnswer,
   SourceCheck,
   WrittenResponse,
 } from "../learning";
@@ -213,6 +214,7 @@ export function LessonPage({
               <summary>Approach to the evidence</summary>
               <p>{l.seminar.guidance}</p>
             </details>
+            <SeminarAnswer id={`${course.slug}/${l.slug}`} />
           </div>
         </section>
       )}

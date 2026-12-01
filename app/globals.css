@@ -2325,7 +2325,8 @@ progress::-moz-progress-bar {
   text-transform: uppercase;
   color: var(--gold);
 }
-.written-response textarea {
+.written-response textarea,
+.seminar-answer textarea {
   display: block;
   width: 100%;
   min-height: 200px;
@@ -2337,7 +2338,8 @@ progress::-moz-progress-bar {
   font: 15px/1.7 var(--font-serif);
   resize: vertical;
 }
-.written-response textarea:focus-visible {
+.written-response textarea:focus-visible,
+.seminar-answer textarea:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
@@ -2382,6 +2384,12 @@ progress::-moz-progress-bar {
   margin-top: 2px;
   flex: none;
   accent-color: var(--gold);
+}
+.seminar-answer {
+  margin-top: 22px;
+}
+.seminar-answer textarea {
+  min-height: 150px;
 }
 .lesson-decision {
   margin: 45px 0;

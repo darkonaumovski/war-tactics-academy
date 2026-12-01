@@ -5,7 +5,9 @@ export type Progress = {
   recent: Reading[];
   lessons: Record<string, number>;
   scenarios: Record<string, number>;
-  // Written answers to advanced lessons, by "course/lesson".
+  // Written answers, by lesson progress key: "course/lesson" for advanced
+  // lessons and course seminars, "leadership/volume/lesson" for Leadership
+  // seminars.
   responses: Record<string, string>;
   theme: "dark" | "light";
 };
@@ -54,7 +56,7 @@ const texts = (v: unknown): Record<string, string> =>
     ? Object.fromEntries(
         Object.entries(v).filter(
           (entry): entry is [string, string] =>
-            /^[a-z0-9-]+\/[a-z0-9-]+$/.test(entry[0]) &&
+            /^[a-z0-9-]+(\/[a-z0-9-]+){1,2}$/.test(entry[0]) &&
             typeof entry[1] === "string" &&
             entry[1].trim().length > 0 &&
             entry[1].length <= maxResponseLength,

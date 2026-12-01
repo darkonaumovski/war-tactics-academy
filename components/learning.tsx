@@ -334,6 +334,87 @@ export function WrittenResponse({
     </section>
   );
 }
+/**
+ * An answer box under a seminar prompt. The answer is kept in this browser
+ * with the reader’s other progress; saving it does not complete the lesson,
+ * and there is no model answer to compare it with.
+ */
+export function SeminarAnswer({ id }: { id: string }) {
+  const progress = useProgress();
+  const ready = useHydrated();
+  const saved = progress.responses[id] ?? "";
+  const [draft, setDraft] = useState<string | null>(null);
+  const text = draft ?? saved;
+  const [status, setStatus] = useState<"idle" | "saved" | "deleted" | "failed">(
+    "idle",
+  );
+  const write = (value: string | null) => {
+    const ok = writeProgress((p) => {
+      const responses = { ...p.responses };
+      if (value === null) delete responses[id];
+      else responses[id] = value;
+      return { ...p, responses };
+    });
+    setStatus(ok ? (value === null ? "deleted" : "saved") : "failed");
+    if (ok) setDraft(null);
+  };
+  return (
+    <div className="seminar-answer">
+      <label className="written-response-label" htmlFor={`seminar-${id}`}>
+        Your answer
+      </label>
+      <textarea
+        id={`seminar-${id}`}
+        rows={6}
+        maxLength={maxResponseLength}
+        disabled={!ready}
+        value={text}
+        onChange={(e) => {
+          setDraft(e.target.value);
+          setStatus("idle");
+        }}
+      />
+      <p className="written-response-meta small">
+        <span>
+          {text.length.toLocaleString("en-GB")} of{" "}
+          {maxResponseLength.toLocaleString("en-GB")} characters
+        </span>
+        <span>
+          Saved only in this browser, and included if you download your progress
+          from My collection.
+        </span>
+      </p>
+      <div className="written-response-actions">
+        <button
+          type="button"
+          className="button secondary"
+          disabled={!ready || !text.trim() || text.trim() === saved}
+          onClick={() => write(text.trim())}
+        >
+          {saved ? "Save changes" : "Save my answer"}
+        </button>
+        {saved && (
+          <button
+            type="button"
+            className="text-button"
+            onClick={() => write(null)}
+          >
+            Delete my answer
+          </button>
+        )}
+      </div>
+      <p className="small muted written-response-status" role="status">
+        {status === "saved"
+          ? "Answer saved in this browser."
+          : status === "deleted"
+            ? "Answer deleted."
+            : status === "failed"
+              ? "Browser storage is unavailable, so your answer could not be saved."
+              : ""}
+      </p>
+    </div>
+  );
+}
 export function DecisionExercise({ scenario }: { scenario: Scenario }) {
   const progress = useProgress();
   const [selected, setSelected] = useState<number | null>(null);

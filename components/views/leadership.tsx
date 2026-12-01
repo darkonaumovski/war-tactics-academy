@@ -25,7 +25,7 @@ import {
 import { AcademyLinks, Heading, Breadcrumbs, Sources } from "../ui";
 import { academyLessonsUsing } from "../../lib/academy-links";
 import { CourseProgress, LessonStatus } from "../persistence-ui";
-import { Quiz, SourceCheck } from "../learning";
+import { Quiz, SeminarAnswer, SourceCheck } from "../learning";
 const progressKey = (v: LeadershipVolume) => `leadership/${v.commanderSlug}`;
 const evidenceLabels: Record<Evidence, string> = {
   fact: "Historical account",
@@ -573,6 +573,7 @@ export function LeadershipLessonPage({
             <summary>Approach to the evidence</summary>
             <p>{l.seminar.guidance}</p>
           </details>
+          <SeminarAnswer id={`${progressKey(v)}/${l.slug}`} />
         </div>
       </section>
       <div className="lesson-navigation">

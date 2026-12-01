@@ -31,6 +31,7 @@ Playwright defines Chromium, Firefox and WebKit projects. Unless `PLAYWRIGHT_BAS
 - Leadership lessons, the comparison page, campaign pages and decision exercises link back to the advanced lessons that use them; every advanced lesson is reached from at least one such page.
 - A seminar lesson's model answer links to the comparison note it draws on, which opens at its section.
 - Embedded decisions: two exercises on one lesson page keep separate choices, one reveals its outcome without the other, and the debrief links the Leadership lesson.
+- A seminar answer on a Leadership lesson saves, survives a reload, leaves the lesson uncompleted and can be deleted; one on a course lesson is counted in My collection.
 - An advanced lesson: write and save an answer, reveal the model answer, tick criteria, find the answer after a reload, the course progress and the progress download.
 - Bookmark save/reload/remove; downloading progress and restoring it into an empty browser, refusing a file that is not a progress file, and offering add or replace when progress already exists; global search across content families, including campaigns, lessons and collections, and engagements found by war, campaign and commander.
 - Theme persistence and the keyboard skip link.

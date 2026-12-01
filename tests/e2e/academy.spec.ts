@@ -426,7 +426,7 @@ test("lesson quiz accepts an answer, explains it and persists progress", async (
     })
     .check();
   await page.getByRole("button", { name: "Check my understanding" }).click();
-  await expect(page.getByRole("status")).toContainText("3/3");
+  await expect(page.locator(".quiz").getByRole("status")).toContainText("3/3");
   await page.reload();
   await expect(page.getByText("Previously completed")).toBeVisible();
   await page.getByRole("link", { name: "Back to course" }).click();
@@ -471,7 +471,7 @@ test("a leadership lesson shows its three readings and saves progress", async ({
     })
     .check();
   await page.getByRole("button", { name: "Check my understanding" }).click();
-  await expect(page.getByRole("status")).toContainText("3/3");
+  await expect(page.locator(".quiz").getByRole("status")).toContainText("3/3");
   await page.getByRole("link", { name: "Back to volume" }).click();
   await expect(page.getByText("1 of 19 lessons completed")).toBeVisible();
   await page.setViewportSize({ width: 375, height: 800 });
@@ -1036,6 +1036,41 @@ test("the Rome and First World War sequences embed their exercises", async ({
       .locator(".academy-links")
       .getByRole("link", { name: /Teutoburg Forest/ }),
   ).toBeVisible();
+});
+test("seminar prompts take a saved answer without completing the lesson", async ({
+  page,
+}) => {
+  await page.goto("/leadership/napoleon-bonaparte/knowing-when-to-stop");
+  const answer = page.locator(".seminar-answer textarea");
+  await expect(answer).toBeEnabled();
+  await answer.fill("Acre was given up; Moscow was not. The stake differed.");
+  await page
+    .locator(".seminar-answer")
+    .getByRole("button", { name: "Save my answer" })
+    .click();
+  await expect(page.locator(".seminar-answer [role=status]")).toContainText(
+    "Answer saved",
+  );
+  await page.reload();
+  await expect(answer).toHaveValue(/The stake differed/);
+  await page.goto("/leadership/napoleon-bonaparte");
+  await expect(page.getByText("0 of 19 lessons completed")).toBeVisible();
+  await page.goto("/leadership/napoleon-bonaparte/knowing-when-to-stop");
+  await page
+    .locator(".seminar-answer")
+    .getByRole("button", { name: "Delete my answer" })
+    .click();
+  await expect(answer).toHaveValue("");
+  await page.goto("/academy/classical-warfare/siege-warfare");
+  await page.locator(".seminar-answer textarea").fill("A first answer.");
+  await page
+    .locator(".seminar-answer")
+    .getByRole("button", { name: "Save my answer" })
+    .click();
+  await page.goto("/saved");
+  await expect(page.getByTestId("progress-summary")).toContainText(
+    "1 written answer",
+  );
 });
 test("a seminar lesson links its model answer to the comparison notes", async ({
   page,

@@ -2321,6 +2321,11 @@
         "title": "Remembering World War I: 1915",
         "url": "https://www.britannica.com/topic/Remembering-World-War-I-1954306/1915",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "Österreich-Ungarns letzter Krieg 1914–1918, vol. 4: Das Kriegsjahr 1916, part 1, ed. Edmund Glaise-Horstenau for the Austrian Bundesministerium für Landesverteidigung and the Kriegsarchiv (Vienna: Verlag der Militärwissenschaftlichen Mitteilungen, 1930), in German",
+        "url": "https://archive.org/details/sterreichungar04austuoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
@@ -2336,17 +2341,20 @@
       },
       {
         "title": "Political and strategic context",
-        "text": "By late 1915 King Nicholas's government was exploring a separate peace with Austria-Hungary, while the Montenegrin army covered the Serbian withdrawal. Raspopović describes it as the Serbian army's strategic protector during the retreat.",
+        "text": "By late 1915 King Nicholas's government was exploring a separate peace with Austria-Hungary, while the Montenegrin army covered the Serbian withdrawal. Raspopović describes it as the Serbian army's strategic protector during the retreat. The Austro-Hungarian official history shows the decision on the other side. Conrad's plan of late November 1915 to seize Mount Lovćen by surprise grew within weeks into a decision to overrun Montenegro and northern Albania; on 20 December, against the wishes of the German high command, he took General Kövess's Third Army out of Mackensen's army group for the purpose. Shortly before the battle, after bitter Montenegrin complaints about requisitioning and plundering by Serbian troops, the Serbian government agreed on 4 January to King Nicholas's request to withdraw its remaining combat units from Montenegro, so that the Austro-Hungarians met almost only Montenegrins.",
         "evidence": "fact",
         "refs": [
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The task was to prevent Austro-Hungarian troops from cutting off the Serbian retreat to the Adriatic.",
+        "text": "The task was to prevent Austro-Hungarian troops from cutting off the Serbian retreat to the Adriatic. The Austro-Hungarian plan was an encircling attack: the main blow from the Bay of Kotor over Lovćen toward Podgorica under General Sarkotić, while in the north-east the VIII Corps was to take Berane with at least three brigades and the 62nd Infantry Division was to support it with a strong left wing from Mojkovac. The force at Mojkovac was to tie down as many Montenegrin troops as possible.",
         "evidence": "fact",
         "refs": [
           {
@@ -2354,22 +2362,28 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought in Montenegro on the line of the Serbian retreat; the sources read here do not describe the ground at Mojkovac.",
+        "text": "The battle was fought in Montenegro on the line of the Serbian retreat, on the heights around Mojkovac above the Tara river. The Austro-Hungarian official history describes snowstorms on the heights, roads turned to mud, and supply carried by wagon for up to 200 kilometres over icy tracks; many of the attacking Landsturm troops still lacked winter clothing.",
         "evidence": "uncertainty",
         "refs": [
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "General Janko Vukotić, chief of the Montenegrin Supreme Command headquarters, commanded the Montenegrin troops. The Austro-Hungarian commanders and the strengths of both sides are not given in the sources read here.",
+        "text": "General Janko Vukotić, chief of the Montenegrin Supreme Command headquarters, commanded the Montenegrin troops. The Austro-Hungarian official history gives the Montenegrin Mojkovac group as 6,500 rifles and 25 guns, and the neighbouring Vasojević group, facing the VIII Corps toward Berane, as 4,600 rifles and 14 guns. The attack on Mojkovac was made by a group under Major General Wilhelm von Reinöhl of the 62nd Infantry Division: three battalions of the 205th Landsturm Infantry Brigade and three of the Hungarian Landsturm Infantry Regiment 6, part of General Kövess's Third Army.",
         "evidence": "fact",
         "refs": [
           {
@@ -2377,6 +2391,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2392,7 +2409,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "On 6 and 7 January 1916 Vukotić's troops dealt the Austro-Hungarians a heavy blow at Mojkovac. Meanwhile Austro-Hungarian forces from the Bay of Kotor attacked Mount Lovćen; Montenegro lost its positions there on 8 and 9 January, and Cetinje was taken after Lovćen fell on 11 January.",
+        "text": "On 6 and 7 January 1916 Vukotić's troops dealt the Austro-Hungarians a heavy blow at Mojkovac. Meanwhile Austro-Hungarian forces from the Bay of Kotor attacked Mount Lovćen; Montenegro lost its positions there on 8 and 9 January, and Cetinje was taken after Lovćen fell on 11 January. The Austro-Hungarian account of the fighting: on 6 January the Hungarian Landsturm took a saddle north-east of Mojkovac and held it against Montenegrin counter-attacks only with all its reserves. On 7 January its renewed attack on the heights south-east of the town stalled, and at midday the Montenegrins attacked on a broad front, their main thrust going north from Mojkovac and breaking into the Austrian positions in places; in snow and fog Reinöhl led his last reserves in the counter-attack, and the Montenegrins broke off at nightfall. A renewed attack on 8 January failed to take Mojkovac or the heights. Meanwhile the VIII Corps took Berane on 10 January.",
         "evidence": "fact",
         "refs": [
           {
@@ -2400,6 +2417,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2428,7 +2448,7 @@
       },
       {
         "title": "Outcome",
-        "text": "The Serbian retreat was not cut off. Montenegro itself was overrun.",
+        "text": "The Serbian retreat was not cut off. Montenegro itself was overrun. The Austro-Hungarian history records that Reinöhl's Landsturm lost over 700 men, 224 of them killed, and was close to exhaustion; 205 Montenegrin dead were found in the ground the Montenegrins gave up. Reinöhl decided not to attack again without thorough artillery preparation, and the official history judges that he had fulfilled his task of tying down Montenegrin forces; a decisive success there had not been expected. Around 13 January, when Cetinje had already fallen, the Montenegrins still held the Tara and the heights south of Mojkovac.",
         "evidence": "fact",
         "refs": [
           {
@@ -2436,12 +2456,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "King Nicholas left the country and made a separate peace, going into exile in Italy. On 18 January Vukotić ordered the last forces to Scutari, leaving each soldier free to go home; on 21 January the government decided to dismiss the army, and the terms of surrender of arms were signed on 25 January. Tasić dates the surrender to 16 January. Thousands of Montenegrin soldiers and civilians were interned in Austria-Hungary. Raspopović argues that the failure to withdraw the army with the Serbs sealed the Montenegrin state's fate.",
+        "text": "King Nicholas left the country and made a separate peace, going into exile in Italy. On 18 January Vukotić ordered the last forces to Scutari, leaving each soldier free to go home; on 21 January the government decided to dismiss the army, and the terms of surrender of arms were signed on 25 January. Tasić dates the surrender to 16 January. Thousands of Montenegrin soldiers and civilians were interned in Austria-Hungary. Raspopović argues that the failure to withdraw the army with the Serbs sealed the Montenegrin state's fate. The Austro-Hungarian history explains the dates of the surrender: a Montenegrin note of 16 January accepted the army's submission as the condition for peace talks; the negotiators left on the 17th, Vienna threatened to resume hostilities, an agreement was reached on 23 January and signed on 25 January, although the army had in fact been laying down its arms for days. It attributes the delays to King Nicholas's wavering.",
         "evidence": "fact",
         "refs": [
           {
@@ -2452,6 +2475,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2470,7 +2496,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources read here give only the outline of the battle: not the course of the fighting, the Austro-Hungarian commanders or the strengths. Whether the surrender was a capitulation is disputed, since those who signed lacked authority, and Montenegrin and Serbian accounts differ over the advice a Serbian delegate gave King Nicholas on 1 January.",
+        "text": "The Austro-Hungarian official history, published by the Austrian Kriegsarchiv in 1930, now supplies the course of the fighting, the commanders and the strengths, from the attacker's side. It presents Mojkovac as a holding attack that did its job of tying down Montenegrin forces, while Tasić and Raspopović describe a heavy blow dealt to the Austro-Hungarians; the two are compatible in that the Montenegrins kept Mojkovac and the attack stopped. Its dating of the note of 16 January and the signature of 25 January explains why the sources give different dates for the surrender. Whether the surrender was a capitulation is disputed, since those who signed lacked authority, and Montenegrin and Serbian accounts differ over the advice a Serbian delegate gave King Nicholas on 1 January.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -2478,12 +2504,15 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dmitar Tasić's and Radoslav Raspopović's 1914-1918-online articles give the battle and its political setting; Britannica's biography of Nicholas I and its 1916 chronology give the outcome.",
+        "text": "Dmitar Tasić's and Radoslav Raspopović's 1914-1918-online articles give the battle and its political setting; Britannica's biography of Nicholas I and its 1916 chronology give the outcome. The Austro-Hungarian official history (in German) gives the plan, the forces on both sides, the fighting at Mojkovac from 6 to 8 January, the losses and the surrender negotiations.",
         "evidence": "fact",
         "refs": [
           {
@@ -2497,6 +2526,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -2510,7 +2542,7 @@
       {
         "title": "Mojkovac",
         "time": "6–7 January 1916",
-        "description": "Vukotić's troops stop the Austro-Hungarian advance on the line of the retreat."
+        "description": "Vukotić's troops hold Mojkovac against Reinöhl's Landsturm in snow and fog; the Austro-Hungarians take Berane to the east."
       },
       {
         "title": "Lovćen",
@@ -2539,13 +2571,13 @@
       {
         "name": "Austro-Hungarian command",
         "objective": "Cut off the Serbian retreat and conquer Montenegro.",
-        "known": "Serbian columns were crossing Montenegro and Albania.",
+        "known": "Serbian columns were crossing Montenegro and Albania, and the Serbian units with the Montenegrin army had been withdrawn; the Mojkovac group was put at 6,500 rifles and 25 guns.",
         "uncertainty": "How hard the Montenegrin army would resist.",
-        "constraints": "Mountain roads in winter.",
+        "constraints": "Mountain roads in winter, supply carried by wagon for up to 200 kilometres, and Landsturm troops without winter clothing.",
         "forces": "Troops in northern Montenegro and forces at the Bay of Kotor supported by warships.",
         "terrain": "Northern Montenegro and Mount Lovćen above Kotor.",
         "logistics": "Naval support at the Bay of Kotor.",
-        "decision": "It attacked in the north and broke through at Lovćen with heavy artillery.",
+        "decision": "It made its main attack from the Bay of Kotor over Lovćen, with the VIII Corps against Berane and Reinöhl's Landsturm group attacking at Mojkovac to tie down Montenegrin forces.",
         "outcome": "Montenegro was overrun, though the Serbian army escaped."
       }
     ]

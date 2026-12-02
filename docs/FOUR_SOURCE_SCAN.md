@@ -114,7 +114,7 @@ Weakest first within each period, four or five studies a batch, as in the P roun
 | X1    | Second World War, Pacific      | Midway, Okinawa, Leyte Gulf, Pearl Harbor (done)                       |
 | X2    | Second World War, Europe       | Normandy, Barbarossa, Moscow (done)                                    |
 | X3    | First World War, West          | Jutland, Passchendaele, Amiens, the Somme, First Ypres (done)          |
-| X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli                         |
+| X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli (done)                  |
 | X5    | Napoleon, 1793–1812            | Toulon, Arcole, Ulm, Smolensk                                          |
 | X6    | Napoleon, 1809–1815            | Eckmühl, the Six Days, Waterloo                                        |
 | X7    | Peninsular War                 | Bailén, Corunna, Talavera, Bussaco–Torres Vedras, Salamanca            |

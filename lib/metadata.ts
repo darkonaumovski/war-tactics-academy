@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImagePath } from "./og-specs";
 
 export const siteName = "War Tactics Academy";
 export const siteDescription =
@@ -16,11 +17,30 @@ export function pageMetadata(
   path: string,
   type: "website" | "article" = "website",
 ): Metadata {
+  // Each detail page has its own preview image; other pages share the site’s.
+  const image = {
+    url: ogImagePath(path),
+    width: 1200,
+    height: 630,
+    alt: `${title}: War Tactics Academy`,
+  };
   return {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, type, siteName },
-    twitter: { card: "summary", title, description },
+    openGraph: {
+      title,
+      description,
+      url: path,
+      type,
+      siteName,
+      images: [image],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image.url],
+    },
   };
 }

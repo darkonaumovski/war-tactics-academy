@@ -27,7 +27,7 @@ Playwright defines Chromium, Firefox and WebKit projects. Unless `PLAYWRIGHT_BAS
 - Media library filtering, empty-state recovery, the video tab, on-request official embeds (with YouTube blocked) and links to related studies.
 - War pages with participants, chronology and key commanders; the war, campaign and engagement hierarchy.
 - Study section references linking to the cited source, and every perspective field on a battle with perspectives.
-- Page metadata (title, description, canonical URL, Open Graph type) and the sitemap.
+- Page metadata (title, description, canonical URL, Open Graph type, preview image and large Twitter card), the preview image served as `image/png`, and the sitemap.
 - Leadership lessons, the comparison page, campaign pages and decision exercises link back to the advanced lessons that use them; every advanced lesson is reached from at least one such page.
 - A seminar lesson's model answer links to the comparison note it draws on, which opens at its section.
 - Embedded decisions: two exercises on one lesson page keep separate choices, one reveals its outcome without the other, and the debrief links the Leadership lesson.

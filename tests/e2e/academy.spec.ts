@@ -1272,6 +1272,18 @@ test("pages publish descriptive metadata and a sitemap", async ({ page }) => {
     "content",
     "article",
   );
+  const image = await page
+    .locator('meta[property="og:image"]')
+    .getAttribute("content");
+  expect(image).toMatch(/\/og\/battles\/waterloo\.png$/);
+  await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+    "content",
+    "summary_large_image",
+  );
+  const png = await page.request.get("/og/battles/waterloo.png");
+  expect(png.ok()).toBe(true);
+  expect(png.headers()["content-type"]).toBe("image/png");
+  expect((await png.body()).subarray(1, 4).toString()).toBe("PNG");
   const sitemap = await page.request.get("/sitemap.xml");
   expect(sitemap.ok()).toBe(true);
   const xml = await sitemap.text();

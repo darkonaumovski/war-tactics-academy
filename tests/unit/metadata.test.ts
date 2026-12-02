@@ -13,7 +13,15 @@ it("builds titled, described and canonical page metadata", () => {
   expect(m.openGraph).toMatchObject({
     url: "/battles/waterloo/",
     type: "article",
+    images: [{ url: "/og/battles/waterloo.png", width: 1200, height: 630 }],
   });
+  expect(m.twitter).toMatchObject({
+    card: "summary_large_image",
+    images: ["/og/battles/waterloo.png"],
+  });
+  expect(
+    pageMetadata("About", "About the site.", "/about/").openGraph,
+  ).toMatchObject({ images: [{ url: "/og/site.png" }] });
 });
 it("keeps a trailing slash on the site URL so base paths are preserved", () => {
   expect(siteUrl.href.endsWith("/")).toBe(true);

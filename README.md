@@ -51,7 +51,7 @@ The guiding principle is to explain what commanders knew, what they decided and 
 - Editorial dark interface with an optional light theme, a desktop sidebar and mobile navigation.
 - Self-hosted typography: Cormorant Garamond for headings, Source Serif 4 for reading text, Inter for the interface and IBM Plex Mono for labels and coordinates.
 - Subtle motion: home-page sections fade up as they scroll into view, and new timeline phases and quiz or decision feedback ease in. Nothing is hidden or moved for readers who prefer reduced motion, and content is visible without JavaScript.
-- Every page has its own title, description, canonical URL and link-preview (Open Graph and Twitter) metadata, and a [sitemap](https://darkonaumovski.github.io/war-tactics-academy/sitemap.xml) lists all content pages.
+- Every page has its own title, description, canonical URL and link-preview (Open Graph and Twitter) metadata, with a preview image: each battle, commander, war, campaign, collection, decision exercise, Leadership volume and lesson, and Academy course and lesson has its own (800 in all, generated at build time), and other pages share the site's, and a [sitemap](https://darkonaumovski.github.io/war-tactics-academy/sitemap.xml) lists all content pages.
 - Keyboard navigation, a skip link, semantic landmarks and automated accessibility checks on 45 pages in the dark theme and 9 in the light theme.
 
 ## Technology
@@ -175,6 +175,7 @@ All releases are deployed to the live site.
 
 | Commit    | Change                                                                                                                                                                                                                                                                                   |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ac8635c` | Every seminar prompt, in 41 course lessons and all 145 Leadership lessons, takes a saved answer that does not complete the lesson and can be deleted.                                                                                                                                    |
 | `923de81` | Ten Decisions courses for Rome (217 BCE – 9 CE) and the First World War (1914–1918), each taking its collection's ten exercises in five lessons in the Fourteen Decisions format.                                                                                                        |
 | `78753bd` | Leadership lessons, comparison problems, campaign pages and decision exercises link back to the advanced lessons that use them; verification record and proposals for what follows (phase A5).                                                                                           |
 | `b5ab6e1` | Reading Across the Volumes: seven seminars pairing the comparison page's fourteen problems, with model answers linked to the notes they draw on (phase A4).                                                                                                                              |

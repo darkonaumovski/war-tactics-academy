@@ -1,5 +1,13 @@
 # Verification record
 
+## Link-preview images (2 December 2026)
+
+Shared links had titles and descriptions but no image. Every detail page now has its own 1200×630 preview image, and every other page shares a site image: 800 PNG files in all, generated at build time from the catalog, commander, learning and Leadership data, in the site’s colours with the page’s kind, title and one line of detail.
+
+Two problems were found on the way. The `opengraph-image` file convention, tried first, exports images as files named `opengraph-image` with no extension, which GitHub Pages would serve as generic downloads; the images are therefore produced by one static route handler at `/og/<page path>.png`, and the page metadata points to them. And `next/og` accepts only TTF, OTF or WOFF fonts, while the site’s own fonts are WOFF2; the images use the Geist font bundled with `next/og` instead, after a check of its character map found every character of all 930 titles covered, so the build downloads nothing.
+
+The build takes about 75 seconds with the images, and they add 44 MB to the export. The longest title, the Marshals volume’s 102 characters, was checked in the rendered image and wraps to three lines. Unit tests check that every detail page maps to its own image and every other page to the site image, that no path repeats and that titles and details stay within 110 characters; the end-to-end metadata test checks the `og:image` and large Twitter card tags on a battle page and that its image is served as `image/png`.
+
 ## Advanced studies in the Academy (1 December 2026)
 
 The advanced learning levels planned in `docs/ACADEMY_ADVANCED_LEVELS_PROMPT.md` were built in five phases (A1 to A5, commits `638aeae`, `8d6842b`, `c8785da`, `b5ab6e1` and this one): an Advanced studies section in the Academy with three courses and eighteen lessons. Weighing the Witnesses has six lessons of source criticism; Fourteen Decisions, 1796–1815, embeds the Napoleon collection’s fourteen decision exercises in five lessons; Reading Across the Volumes sets the comparison page’s fourteen problems as seven seminars. Each lesson asks for a written answer, saved in the browser and in the progress file, and then shows a model answer and three to five criteria; nothing is scored.

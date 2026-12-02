@@ -1,5 +1,19 @@
 # Verification record
 
+## Zoom and reflow (2 December 2026)
+
+WCAG 2.1 asks that content can be used at 320 CSS pixels wide, the width of a 1280-pixel window at 400% zoom, without scrolling in two directions (1.4.10 Reflow), except for parts such as data tables and maps that need two dimensions, and that text can be enlarged to 200% (1.4.4), here checked as page zoom at 640 pixels. The existing checks covered a phone width of 375 pixels on a few pages.
+
+An audit of one page of every kind (thirty-two, including the advanced lessons, the comparison pages, the search and My collection) found two failures at 320 pixels and none at 640. A sweep of all 813 pages in the sitemap then found thirteen more. Three causes, each fixed at the source:
+
+| Where                                                           | Cause                                                                                                                    | Fix                                               |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------- |
+| All eleven Leadership volume pages (+302 px)                    | The strengths-and-shadows table stacks its rows below 760 px, but kept the site-wide 600 px minimum width for tables     | The minimum width is removed where the rows stack |
+| The atlas (+7 px)                                               | The place list stays in two columns below 760 px, and at 320 px a long name such as Halicarnassus is wider than a column | One column below 480 px                           |
+| Eleven battle studies and two decision exercises (+2 to +57 px) | The replay’s five or six phase tabs share one row, and a tab cannot shrink below its longest word                        | Below 480 px the tabs wrap, three to a row        |
+
+After the fixes, all 813 pages show no sideways scrolling at 320 or at 640 pixels. Tables elsewhere already scroll inside their own box. A new end-to-end test loads one page of every kind, with Dyrrhachium for six replay phases, at both widths and fails on any sideways scrolling; run against the earlier build it reported the atlas and the Marshals volume, as it should. Screen-reader testing remains to be done by a person.
+
 ## Search index as a separate file (2 December 2026)
 
 The search page carried its whole index inside the page: with no query it showed only a prompt, but the records were still serialised into the HTML and the page data, 449 KB of HTML (127 KB gzipped) and a 417 KB payload for client-side navigation. The records are now built by `lib/search-records.ts` and published at build time as `/search-index.json`, which the search component fetches once per visit when a search starts, or as soon as the search box is focused, and keeps for later searches.

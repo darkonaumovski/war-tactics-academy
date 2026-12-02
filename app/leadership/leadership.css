@@ -295,6 +295,11 @@
   .compare-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+  /* The rows stack below, so the site-wide minimum table width would only
+     push the page sideways. */
+  .leadership-ledger table {
+    min-width: 0;
+  }
   .leadership-ledger thead {
     display: none;
   }

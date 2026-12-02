@@ -1118,6 +1118,55 @@ test("related pages link to the advanced studies that use them", async ({
     /fourteen-decisions\/from-the-katzbach-to-waterloo\/?$/,
   );
 });
+// WCAG 1.4.10 Reflow: at 320 CSS px (400% zoom) pages must not scroll
+// sideways; tables and maps may scroll inside their own box. 640 px stands
+// for 200% zoom (1.4.4 Resize text).
+for (const width of [320, 640])
+  test(`every kind of page reflows at ${width} px without sideways scrolling`, async ({
+    page,
+  }) => {
+    test.setTimeout(120_000);
+    await page.setViewportSize({ width, height: 800 });
+    const overflowing: string[] = [];
+    for (const route of [
+      "/",
+      "/battles/",
+      "/battles/?view=list",
+      "/battles/waterloo/",
+      // Six replay phases, the most any study has.
+      "/battles/dyrrhachium/",
+      "/atlas/",
+      "/commanders/",
+      "/commanders/napoleon-bonaparte/",
+      "/commanders/compare/",
+      "/wars/first-world-war/",
+      "/campaigns/waterloo-campaign/",
+      "/collections/serbian-front/",
+      "/academy/",
+      "/academy/classical-warfare/siege-warfare/",
+      "/academy/weighing-the-witnesses/the-late-witness/",
+      "/academy/fourteen-decisions/russia/",
+      "/leadership/",
+      "/leadership/napoleons-marshals/",
+      "/leadership/napoleons-marshals/the-batons-of-1804/",
+      "/leadership/compare/",
+      "/simulator/grouchy-on-18-june/",
+      "/library/",
+      "/search/?q=waterloo",
+      "/saved/",
+      "/about/",
+    ]) {
+      await page.goto(route);
+      await expect(page.getByRole("main")).toBeVisible();
+      const over = await page.evaluate(
+        () =>
+          document.documentElement.scrollWidth -
+          document.documentElement.clientWidth,
+      );
+      if (over > 0) overflowing.push(`${route} (+${over}px)`);
+    }
+    expect(overflowing).toEqual([]);
+  });
 test("media library filters records and loads official embeds on request", async ({
   page,
 }) => {

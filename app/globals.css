@@ -4229,6 +4229,20 @@ progress::-moz-progress-bar {
   .battle-grid {
     grid-template-columns: 1fr;
   }
+  /* Two columns of place names no longer fit at 320 px (400% zoom). */
+  .atlas-list > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Five or six replay phases no longer fit in one row: wrap them, three
+     to a row. */
+  .phase-tabs {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+  .phase-tabs button {
+    flex: 1 1 28%;
+    min-width: 0;
+  }
   .battle-visual {
     height: 180px;
   }

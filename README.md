@@ -52,7 +52,7 @@ The guiding principle is to explain what commanders knew, what they decided and 
 - Self-hosted typography: Cormorant Garamond for headings, Source Serif 4 for reading text, Inter for the interface and IBM Plex Mono for labels and coordinates.
 - Subtle motion: home-page sections fade up as they scroll into view, and new timeline phases and quiz or decision feedback ease in. Nothing is hidden or moved for readers who prefer reduced motion, and content is visible without JavaScript.
 - Every page has its own title, description, canonical URL and link-preview (Open Graph and Twitter) metadata, with a preview image: each battle, commander, war, campaign, collection, decision exercise, Leadership volume and lesson, and Academy course and lesson has its own (800 in all, generated at build time), and other pages share the site's, and a [sitemap](https://darkonaumovski.github.io/war-tactics-academy/sitemap.xml) lists all content pages.
-- Keyboard navigation, a skip link, semantic landmarks and automated accessibility checks on 45 pages in the dark theme and 9 in the light theme.
+- Keyboard navigation, a skip link, semantic landmarks and automated accessibility checks on 45 pages in the dark theme and 9 in the light theme. Every page reflows without sideways scrolling at 320 CSS pixels (400% zoom, WCAG 1.4.10) and at 640 (200% zoom); tables and maps that need two dimensions scroll inside their own box.
 
 ## Technology
 
@@ -175,6 +175,7 @@ All releases are deployed to the live site.
 
 | Commit    | Change                                                                                                                                                                                                                                                                                   |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `1b0f2d8` | The search index moved to a separate file loaded on the first search: the search page fell from 449 KB to 21 KB (127 to 4.9 KB gzipped).                                                                                                                                                 |
 | `e0fb529` | A split of the stylesheet by component, tried and not kept: no visual change, but a later first paint on most pages; the measurements are in the verification record.                                                                                                                    |
 | `a68f37b` | Link-preview images: 800 PNGs generated at build time, one for every detail page and a site image for the rest, at /og/<page path>.png, with large Twitter cards.                                                                                                                        |
 | `ac8635c` | Every seminar prompt, in 41 course lessons and all 145 Leadership lessons, takes a saved answer that does not complete the lesson and can be deleted.                                                                                                                                    |

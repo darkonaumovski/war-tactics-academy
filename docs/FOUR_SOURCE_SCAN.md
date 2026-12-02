@@ -111,7 +111,7 @@ Weakest first within each period, four or five studies a batch, as in the P roun
 
 | Batch | Period                         | Studies                                                                |
 | ----- | ------------------------------ | ---------------------------------------------------------------------- |
-| X1    | Second World War, Pacific      | Midway, Okinawa, Leyte Gulf, Pearl Harbor                              |
+| X1    | Second World War, Pacific      | Midway, Okinawa, Leyte Gulf, Pearl Harbor (done)                       |
 | X2    | Second World War, Europe       | Normandy, Barbarossa, Moscow                                           |
 | X3    | First World War, West          | Jutland, Passchendaele, Amiens, the Somme, First Ypres                 |
 | X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli                         |

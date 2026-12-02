@@ -21,6 +21,11 @@
         "title": "Battle of Midway 75th Anniversary",
         "url": "https://www.history.navy.mil/about-us/leadership/director/BOM-75th-Speech.html",
         "publisher": "Naval History and Heritage Command"
+      },
+      {
+        "title": "“The Japanese Story of the Battle of Midway”: CinC First Air Fleet (Vice Admiral Nagumo Chūichi), Detailed Battle Report No. 6, 15 June 1942, trans. Fred Woodrough Jr., ONI Review 2:5 (May 1947)",
+        "url": "https://www.ibiblio.org/hyperwar/Japan/IJN/rep/Midway/Nagumo/index.html",
+        "publisher": "Office of Naval Intelligence (HyperWar, ibiblio)"
       }
     ],
     "sections": [
@@ -46,11 +51,14 @@
       },
       {
         "title": "Campaign objectives",
-        "text": "Japan sought a favorable fleet battle; Nimitz sought to protect Midway while exploiting advance warning.",
+        "text": "Japan sought a favorable fleet battle; Nimitz sought to protect Midway while exploiting advance warning. Nagumo's battle report sets out his estimate before the battle: the enemy was unaware of the plan, no American force built around carriers was believed to be near, and after destroying Midway's air strength he expected still to be able to destroy any task force that came out to fight.",
         "evidence": "interpretation",
         "refs": [
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -66,7 +74,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Nagumo led four Japanese fleet carriers. Fletcher and Spruance commanded three American carriers under Nimitz's operational direction.",
+        "text": "Nagumo led four Japanese fleet carriers. Fletcher and Spruance commanded three American carriers under Nimitz's operational direction. His report also records that turnover had left most new aircrew barely able to land on a carrier by day, and that no joint training had been possible before the operation.",
         "evidence": "fact",
         "refs": [
           {
@@ -74,12 +82,15 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "American carrier groups waited northeast of Midway; the Japanese carrier force approached to support the island attack.",
+        "text": "American carrier groups waited northeast of Midway; the Japanese carrier force approached to support the island attack. Fog on the approach forced Nagumo to break radio silence to change course on 3 June (Tokyo date); his report presumes that this gave the enemy a chance to detect him.",
         "evidence": "fact",
         "refs": [
           {
@@ -87,6 +98,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -108,17 +122,20 @@
       },
       {
         "title": "Important command decisions",
-        "text": "Fletcher authorized Spruance's early strike while retaining aircraft pending better information. Nagumo faced conflicting demands to rearm aircraft and recover the island strike.",
+        "text": "Fletcher authorized Spruance's early strike while retaining aircraft pending better information. Nagumo faced conflicting demands to rearm aircraft and recover the island strike. Nagumo's report gives the sequence from his side, in Tokyo time and dates, a day ahead of American reckoning. He had held torpedo planes ready against ships, but when the leader of the Midway strike signalled that a second attack was needed he ordered them rearmed with land bombs. His search plane's report of enemy ships, filed at 0428, reached him at about 0500 without the ship types, and a carrier was first mentioned at 0520. With the planes being rearmed, he decided to recover the returning strike and then attack in strength; the enemy struck while the carriers were still preparing.",
         "evidence": "fact",
         "refs": [
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "American dive bombers disabled three Japanese carriers in the morning; Hiryu was mortally damaged later that day.",
+        "text": "American dive bombers disabled three Japanese carriers in the morning; Hiryu was mortally damaged later that day. His report blames the search as much as anything: the cruiser Tone's plane on the line that found the Americans took off twenty to thirty minutes late, and the plane on the next line, which should have seen them, did not, perhaps because of cloud.",
         "evidence": "fact",
         "refs": [
           {
@@ -129,12 +146,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Japan abandoned the invasion. Four Japanese carriers and the American Yorktown were lost.",
+        "text": "Japan abandoned the invasion. Four Japanese carriers and the American Yorktown were lost. Nagumo's report claims two carriers of the Enterprise class sunk by Hiryu's aircraft; Yorktown was the only American carrier lost, and the American translators note that a later Japanese sighting of four carriers counted the same ships twice.",
         "evidence": "fact",
         "refs": [
           {
@@ -142,6 +162,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -157,27 +180,33 @@
       },
       {
         "title": "Historical lessons",
-        "text": "Intelligence created opportunity without removing uncertainty. Scouting, carrier deck operations, navigation and command decisions shaped whether it could be exploited.",
+        "text": "Intelligence created opportunity without removing uncertainty. Scouting, carrier deck operations, navigation and command decisions shaped whether it could be exploited. Nagumo drew his own lessons: stronger searches, flexibility in concentrating and dispersing the carriers, and speedy launches once the enemy is sighted. He also concluded that bombing could not put airfields like those on Midway out of action.",
         "evidence": "interpretation",
         "refs": [
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "A simple luck-versus-genius explanation obscures interacting causes. The schematic illustrates sequence, not verified ship tracks.",
+        "text": "A simple luck-versus-genius explanation obscures interacting causes. The schematic illustrates sequence, not verified ship tracks. Nagumo's own report, dated 15 June 1942 and written for the highest levels of the Japanese navy, attributes the defeat chiefly to the late and incomplete contact report, the failed search and the clouds, rather than to his rearming order. It is the defeated commander's account, written after the war diaries and charts of many of the ships had been lost, though the American editors who published it in 1947 found nothing to suggest it was not frank.",
         "evidence": "uncertainty",
         "refs": [
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "NHHC provides chronology and intelligence context; the Naval War College study supports analysis of command decisions and incomplete information.",
+        "text": "NHHC provides chronology and intelligence context; the Naval War College study supports analysis of command decisions and incomplete information. Nagumo's detailed battle report, translated by the Office of Naval Intelligence in 1947, gives the Japanese estimate, the approach, the search, the rearming and the commander's lessons.",
         "evidence": "fact",
         "refs": [
           {
@@ -191,6 +220,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -233,10 +265,10 @@
       {
         "name": "Chūichi Nagumo",
         "objective": "Support the Midway operation while retaining capacity to strike enemy ships.",
-        "known": "The first attack reported a need for another island strike; later scouting identified American ships.",
+        "known": "He believed the enemy unaware of the plan and without carriers nearby. The first attack reported a need for another island strike; his search plane reported ships at about 0500 (Tokyo time) and a carrier only at 0520.",
         "uncertainty": "The enemy's carrier strength and immediate intentions.",
         "constraints": "Rearming, landing returning aircraft and defending the carriers competed for time.",
-        "decision": "He ordered preparations for another island strike before new contact information changed the situation. Reasons are reconstructed from operational records rather than private thoughts.",
+        "decision": "He ordered his reserve torpedo planes rearmed with land bombs for another island strike, then, once a carrier was reported, chose to recover the returning strike before attacking in strength. His battle report, dated 15 June 1942, gives his reasoning as the defeated commander saw it.",
         "forces": "Four fleet carriers, Akagi, Kaga, Sōryū and Hiryū, with the main battleship force far to the rear.",
         "terrain": "Operating within range of Midway's aircraft exposed his carriers to repeated attacks from the island as well as the American carriers.",
         "logistics": "Flight decks could not at once recover the island strike, rearm aircraft and launch against ships; each choice took time.",
@@ -3050,6 +3082,11 @@
         "title": "December 1, 1941: The 8th Imperial Conference (The US-Japan War Talks as seen in official documents)",
         "url": "https://www.jacar.go.jp/english/nichibei/popup/pop_27.html",
         "publisher": "Japan Center for Asian Historical Records (JACAR)"
+      },
+      {
+        "title": "Japanese Navy Ministry, “Reply to a Questionnaire Concerning the Pearl Harbor Attack” (22 October 1945), in Pearl Harbor Attack: Hearings before the Joint Committee on the Investigation of the Pearl Harbor Attack, part 13 (Washington, 1946), pp. 415 ff.",
+        "url": "https://archive.org/details/pearlharborattac13unit",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
@@ -3087,7 +3124,7 @@
       },
       {
         "title": "Campaign objectives",
-        "text": "Admiral Yamamoto Isoroku, commander of the Combined Fleet, planned a surprise attack to immobilise the US Pacific Fleet at Pearl Harbor at the outset of the war, so that the Japanese conquest of Southeast Asia and the East Indies could proceed unhindered. Its key elements were meticulous preparation, surprise, and carriers and naval aviation used on an unprecedented scale.",
+        "text": "Admiral Yamamoto Isoroku, commander of the Combined Fleet, planned a surprise attack to immobilise the US Pacific Fleet at Pearl Harbor at the outset of the war, so that the Japanese conquest of Southeast Asia and the East Indies could proceed unhindered. Its key elements were meticulous preparation, surprise, and carriers and naval aviation used on an unprecedented scale. The orders as reconstructed for the congressional investigation give the aim in Yamamoto's order of 22 November: to attack the main strength of the United States Fleet in Hawaiian waters at the opening of hostilities and inflict crippling damage on it, with the first attack at dawn, and then to withdraw at once to Japan.",
         "evidence": "fact",
         "refs": [
           {
@@ -3095,6 +3132,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3126,7 +3166,7 @@
       },
       {
         "title": "Initial deployment",
-        "text": "Kimmel and Short had been warned of the possibility of war, with a war warning on 27 November. Short ordered an alert against sabotage and parked his aircraft close together; Kimmel did not extend reconnaissance to the north-west and kept most of the fleet in harbour. Neither expected the base itself to be attacked. Nagumo's fleet left the Kurile Islands in secrecy on 26 November, five days before the Imperial Conference formally decided on war.",
+        "text": "Kimmel and Short had been warned of the possibility of war, with a war warning on 27 November. Short ordered an alert against sabotage and parked his aircraft close together; Kimmel did not extend reconnaissance to the north-west and kept most of the fleet in harbour. Neither expected the base itself to be attacked. Nagumo's fleet left the Kurile Islands in secrecy on 26 November, five days before the Imperial Conference formally decided on war. The force was to turn back if the negotiations with the United States reached an agreement; on 2 December a dispatch order set the day of attack as 8 December, Japanese date.",
         "evidence": "fact",
         "refs": [
           {
@@ -3137,6 +3177,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3155,7 +3198,7 @@
       },
       {
         "title": "Important command decisions",
-        "text": "Yamamoto's plan staked everything on surprise and carrier aviation. Kimmel's decision to send carriers to Wake and Midway saved them; Short's anti-sabotage precautions left aircraft packed together and easy to destroy. The Japanese left the shore facilities of the naval base and the oil storage undamaged; the Naval History and Heritage Command notes that the shore facilities played an important role in the Allied victory.",
+        "text": "Yamamoto's plan staked everything on surprise and carrier aviation. Kimmel's decision to send carriers to Wake and Midway saved them; Short's anti-sabotage precautions left aircraft packed together and easy to destroy. The Japanese left the shore facilities of the naval base and the oil storage undamaged; the Naval History and Heritage Command notes that the shore facilities played an important role in the Allied victory. Nagumo's air plan, as reconstructed, gave the first wave not more than four battleships and four carriers as targets, battleships first, with hangars and grounded aircraft on the airfields; the second wave was to seek four or five carriers, then cruisers and battleships. Shore installations and fuel storage were not among the listed targets. Repeated attacks were to follow if the land-based air power had been completely knocked out, but any powerful enemy force approaching was to be attacked instead, and the carriers were to withdraw northward once the second wave had taken off.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -3163,6 +3206,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3220,7 +3266,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica records a wide divergence of opinion on responsibility: the Roberts Commission blamed Kimmel and Short, the army and navy boards blamed the War and Navy Departments, and the 1946 congressional majority stressed the lack of preparation in Hawaii. It reports that the “back door to war” theory, that Roosevelt invited the attack, found little support among mainstream historians and was further undermined by declassified code-breaking documents, and that there is substantial evidence that he sought to postpone a clash. The Japanese conference records published by JACAR show the decision for war taking shape over three months, with a deadline set in September and the final decision taken after the Hull Note. The brief's question of a third strike is not discussed in the sources read; the Naval History and Heritage Command notes only that the shore facilities were not attacked.",
+        "text": "Britannica records a wide divergence of opinion on responsibility: the Roberts Commission blamed Kimmel and Short, the army and navy boards blamed the War and Navy Departments, and the 1946 congressional majority stressed the lack of preparation in Hawaii. It reports that the “back door to war” theory, that Roosevelt invited the attack, found little support among mainstream historians and was further undermined by declassified code-breaking documents, and that there is substantial evidence that he sought to postpone a clash. The Japanese conference records published by JACAR show the decision for war taking shape over three months, with a deadline set in September and the final decision taken after the Hull Note. The question of a third strike can be set against the plan: the reconstructed orders named ships and airfields, not shore facilities or oil, as targets, allowed repeated attacks only once land-based air power was destroyed, and called for prompt withdrawal; the sources read do not record why no further attack was made. Those orders were burned at the surrender, and the Navy Ministry's reply of October 1945 gives their essentials from the recollections of Rear Admirals Tomioka Sadatoshi and Kuroshima Kameto and Captain Fuchida Mitsuo, then commander of Akagi's air unit; they should be read as recollection, not as the documents themselves.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -3234,12 +3280,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Naval History and Heritage Command's overview gives the background, the plan, the approach, the attack, the losses and the salvage. Britannica gives the diplomatic background, the warnings and responses, the attack and the investigations. Two of JACAR's commentaries on Japanese government documents give the Imperial Conferences of 6 September and 1 December 1941.",
+        "text": "The Naval History and Heritage Command's overview gives the background, the plan, the approach, the attack, the losses and the salvage. Britannica gives the diplomatic background, the warnings and responses, the attack and the investigations. Two of JACAR's commentaries on Japanese government documents give the Imperial Conferences of 6 September and 1 December 1941. The Japanese Navy Ministry's reply of 22 October 1945, printed in part 13 of the congressional hearings, gives the essentials of the naval orders for the attack, reconstructed from memory.",
         "evidence": "fact",
         "refs": [
           {
@@ -3253,6 +3302,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -3286,7 +3338,7 @@
         "known": "The fleet was based at Pearl Harbor and the United States was not expecting an attack there.",
         "uncertainty": "Whether the carriers would be in harbour.",
         "constraints": "The need for complete surprise and a long, secret approach.",
-        "decision": "He planned a carrier strike from the north Pacific, with meticulous preparation and special training.",
+        "decision": "He planned a carrier strike from the north Pacific, with meticulous preparation and special training; his order of 22 November called for crippling the fleet at dawn and withdrawing at once, and for turning back if the negotiations succeeded.",
         "forces": "Nagumo's six carriers with supporting ships and submarines.",
         "terrain": "The North Pacific and Oahu.",
         "logistics": "A long voyage away from shipping lanes.",
@@ -5610,6 +5662,11 @@
         "title": "Interrogation Nav No. 55 (USSBS No. 227): Vice Admiral Ozawa Jisaburō, Tokyo, 30 October 1945",
         "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-55.html",
         "publisher": "U.S. Strategic Bombing Survey, Interrogations of Japanese Officials (HyperWar)"
+      },
+      {
+        "title": "Richard W. Bates, The Battle for Leyte Gulf, October 1944: Strategical and Tactical Analysis, vol. V: Battle of Surigao Strait, October 24th–25th (Newport: Naval War College, 1958)",
+        "url": "https://archive.org/details/DTIC_ADA003030",
+        "publisher": "Internet Archive (Defense Technical Information Center copy)"
       }
     ],
     "sections": [
@@ -5670,7 +5727,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "MacArthur had overall command of the Leyte operation; Vice Admiral Thomas Kinkaid's Seventh Fleet, his principal naval force, supported the landings, while Halsey's Third Fleet, with the fast carriers and battleships, reported to Nimitz. No single commander controlled both fleets. On the Japanese side Vice Admiral Kurita Takeo led the central force with the battleships Yamato and Musashi, Vice Admirals Nishimura Shōji and Shima Kiyohide the southern forces, and Vice Admiral Ozawa Jisaburō the decoy carriers, which had few aircraft: Ozawa said many of his carrier aircraft had been sent to Formosa on Toyoda's orders. The Japanese forces were coordinated only through Toyoda, by radio.",
+        "text": "MacArthur had overall command of the Leyte operation; Vice Admiral Thomas Kinkaid's Seventh Fleet, his principal naval force, supported the landings, while Halsey's Third Fleet, with the fast carriers and battleships, reported to Nimitz. No single commander controlled both fleets. On the Japanese side Vice Admiral Kurita Takeo led the central force with the battleships Yamato and Musashi, Vice Admirals Nishimura Shōji and Shima Kiyohide the southern forces, and Vice Admiral Ozawa Jisaburō the decoy carriers, which had few aircraft: Ozawa said many of his carrier aircraft had been sent to Formosa on Toyoda's orders. The Japanese forces were coordinated only through Toyoda, by radio. The Naval War College's analysis of Surigao Strait finds the two Japanese southern forces separate and uncoordinated, with no unity of command, no common battle plan and poor intelligence of the Allied strength in Leyte Gulf. The Allies there had a single command, overwhelming numbers and better radar, but their ships were loaded with ammunition for shore bombardment, short of armour-piercing shells, and without torpedo reloads.",
         "evidence": "fact",
         "refs": [
           {
@@ -5684,6 +5741,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -5715,7 +5775,7 @@
       },
       {
         "title": "Important command decisions",
-        "text": "Halsey's decision to take the whole Third Fleet north after Ozawa's decoy, without leaving a force to guard the San Bernardino Strait, left the landing area exposed; Nimitz's signal asking where Task Force 34 was, with its padding misread as a rebuke, finally turned him back. Kurita's decision to withdraw off Samar, when he was close to the transports, saved the Seventh Fleet. Kurita told his interrogators that he expected heavy air attack inside the Gulf and judged that he could do no good there, so he turned north to join Ozawa against the American carriers; fuel, he said, was no consideration in that choice, though it governed his later withdrawal. Ozawa accepted that his force was meant to be sacrificed; he had little confidence in the lure and put its chances at even.",
+        "text": "Halsey's decision to take the whole Third Fleet north after Ozawa's decoy, without leaving a force to guard the San Bernardino Strait, left the landing area exposed; Nimitz's signal asking where Task Force 34 was, with its padding misread as a rebuke, finally turned him back. Kurita's decision to withdraw off Samar, when he was close to the transports, saved the Seventh Fleet. Kurita told his interrogators that he expected heavy air attack inside the Gulf and judged that he could do no good there, so he turned north to join Ozawa against the American carriers; fuel, he said, was no consideration in that choice, though it governed his later withdrawal. Ozawa accepted that his force was meant to be sacrificed; he had little confidence in the lure and put its chances at even. In the south, Nishimura learned on the evening of 24 October that Kurita had turned back for a time, yet held to his schedule. Bates reconstructs his reasoning from his dispatches, since Nishimura and his staff died in the night action: arriving off the transports in darkness offered the best chance, and facing the superior Allied forces by daylight without Kurita would be suicidal. Bates judges the decision to continue correct. Shima's force followed about two hours behind under a separate command.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -5729,6 +5789,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -5792,7 +5855,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "Halsey's decision has been debated from the moment it was made; the National WWII Museum lists his ambiguous orders, his wish to sink carriers, his belief that Kurita was retreating and poor intelligence on Japanese air losses. Kurita's reasons for withdrawing are also disputed: he may have taken the escort carriers for fleet carriers, could not know that the decoy had worked, and later said he feared air attack in the gulf; some officers called him a coward. His own account, given to American interrogators in October 1945, stresses the air threat and his judgment that he could not be effective in the Gulf, and plays down fuel; it should be read as testimony given to the victors after the war.",
+        "text": "Halsey's decision has been debated from the moment it was made; the National WWII Museum lists his ambiguous orders, his wish to sink carriers, his belief that Kurita was retreating and poor intelligence on Japanese air losses. Kurita's reasons for withdrawing are also disputed: he may have taken the escort carriers for fleet carriers, could not know that the decoy had worked, and later said he feared air attack in the gulf; some officers called him a coward. His own account, given to American interrogators in October 1945, stresses the air threat and his judgment that he could not be effective in the Gulf, and plays down fuel; it should be read as testimony given to the victors after the war. For Surigao Strait, Bates's analysis, written for the Naval War College from Allied and Japanese records, can only infer Nishimura's reasoning from his dispatches and his force's movements.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -5803,12 +5866,15 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the strategic setting, the landings, Sho-Go and each engagement in detail, with Nimitz's signal and its aftermath. The National WWII Museum gives the command arrangements, the Japanese plan, the course of the battle and the debates over Halsey's and Kurita's decisions. The U.S. Strategic Bombing Survey's interrogations of Kurita and Ozawa in Tokyo in October 1945 give the two Japanese commanders' own accounts of their missions and decisions.",
+        "text": "Britannica gives the strategic setting, the landings, Sho-Go and each engagement in detail, with Nimitz's signal and its aftermath. The National WWII Museum gives the command arrangements, the Japanese plan, the course of the battle and the debates over Halsey's and Kurita's decisions. The U.S. Strategic Bombing Survey's interrogations of Kurita and Ozawa in Tokyo in October 1945 give the two Japanese commanders' own accounts of their missions and decisions. Commodore Richard W. Bates's Naval War College analysis of the battle of Surigao Strait (1958) gives the strengths and weaknesses of both sides and Nishimura's and Shima's decisions on the night of 24 October.",
         "evidence": "fact",
         "refs": [
           {
@@ -5822,6 +5888,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -6582,6 +6651,11 @@
         "title": "Permanent Exhibit, Room 3: Battleground of Hell",
         "url": "https://peace-museum.okinawa.jp/english/museum/parmanent/3.html",
         "publisher": "Okinawa Prefectural Peace Memorial Museum"
+      },
+      {
+        "title": "Roy E. Appleman, James M. Burns, Russell A. Gugeler and John Stevens, Okinawa: The Last Battle (Washington: Historical Division, Department of the Army, 1948), United States Army in World War II",
+        "url": "https://archive.org/details/in.ernet.dli.2015.74585",
+        "publisher": "Internet Archive (Digital Library of India copy)"
       }
     ],
     "sections": [
@@ -6642,7 +6716,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Under the overall command of Admiral Chester Nimitz, Admiral Raymond Spruance's Fifth Fleet oversaw the landings and Lieutenant General Simon Bolivar Buckner Jr. commanded the US Tenth Army of Army and Marine divisions. Lieutenant General Ushijima Mitsuru commanded the Japanese garrison, which had thoroughly fortified the island. Japan retained enough aircraft for mass suicide attacks.",
+        "text": "Under the overall command of Admiral Chester Nimitz, Admiral Raymond Spruance's Fifth Fleet oversaw the landings and Lieutenant General Simon Bolivar Buckner Jr. commanded the US Tenth Army of Army and Marine divisions. Lieutenant General Ushijima Mitsuru commanded the Japanese garrison, which had thoroughly fortified the island. Japan retained enough aircraft for mass suicide attacks. The Army's official history describes the 32nd Army's command as Ushijima, his aggressive chief of staff Lieutenant General Chō Isamu, and Colonel Yahara Hiromichi, a conservative and calculating operations officer. The veteran 9th Division had been sent to Formosa in December 1944 for the Philippines and could not be replaced for lack of shipping.",
         "evidence": "fact",
         "refs": [
           {
@@ -6650,16 +6724,22 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Air and sea attacks began as early as October 1944, and in March 1945 the carriers of Task Force 58 destroyed hundreds of Japanese aircraft. On 26 March American troops landed on the Kerama Islands to the west, where they found boats assembled for suicide attacks, and artillery was placed on the islets of Keise to support the main landing.",
+        "text": "Air and sea attacks began as early as October 1944, and in March 1945 the carriers of Task Force 58 destroyed hundreds of Japanese aircraft. On 26 March American troops landed on the Kerama Islands to the west, where they found boats assembled for suicide attacks, and artillery was placed on the islets of Keise to support the main landing. The Japanese had first planned to destroy the invaders at the water's edge. Early in 1945 they changed the plan: the 32nd Army would fight from the fortified line north of Naha, Shuri and Yonabaru, leaving landings farther north unopposed, while kamikaze aircraft and the fleet attacked the American ships. Its artillery was not to fire on the landing, so as not to reveal its positions. The army's staff, according to the official history, assumed that the Americans could not be defeated and sought only to hold the island as long as possible and inflict the greatest losses. They correctly expected the landing at Hagushi, and also a secondary landing near Minatoga on the south-east coast.",
         "evidence": "fact",
         "refs": [
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -6678,7 +6758,7 @@
       },
       {
         "title": "Important command decisions",
-        "text": "Ushijima's decision not to contest the beaches but to hold the fortified south, using caves and ridges, forced the Americans into costly frontal assaults: the Americans advanced only about 6 kilometres in the south between early April and late May. When Shuri could no longer be held, the army withdrew to the southern tip rather than fight a decisive battle there; the museum describes this as a choice to wage a bloody war of attrition, in the area where civilians had taken refuge. The Japanese command's reliance on mass suicide attacks at sea made the battle as costly for the navy as for the army. American commanders relied on the quantity and quality of their equipment, advancing in waves by day under heavy artillery support.",
+        "text": "Ushijima's decision not to contest the beaches but to hold the fortified south, using caves and ridges, forced the Americans into costly frontal assaults: the Americans advanced only about 6 kilometres in the south between early April and late May. When Shuri could no longer be held, the army withdrew to the southern tip rather than fight a decisive battle there; the museum describes this as a choice to wage a bloody war of attrition, in the area where civilians had taken refuge. The Japanese command's reliance on mass suicide attacks at sea made the battle as costly for the navy as for the army. American commanders relied on the quantity and quality of their equipment, advancing in waves by day under heavy artillery support. Within the Japanese staff, those who wanted an all-out attack pressed Ushijima against Yahara's advice; he gave way for a counterattack on 12–13 April and again for the counteroffensive of 4–5 May, which cost about 5,000 men and gained almost nothing. The official history calls it a colossal blunder; afterwards Ushijima told Yahara that he would be guided by his opinions. On 21 May a conference under Shuri Castle weighed a last stand at Shuri, a withdrawal to the Chinen Peninsula and a withdrawal to the south, and chose the south because it would prolong the battle. American air observers at first took the columns moving south for civilians. On the American side, the 77th Division's commander urged a second landing behind the Shuri line; Buckner judged it not feasible, chiefly because the southern beaches could not supply a force ashore, and Nimitz concurred. The official history calls this a conservative choice that committed the Americans to frontal assault on the Shuri line, and records that the Japanese, who expected a landing in the south, could not understand why none was made.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -6689,6 +6769,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -6752,7 +6835,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources give different figures for civilian deaths and military losses, and date the end of the battle to 21 or 22 June. Britannica records that American naval officers at first understated the effectiveness of the kamikaze attacks. The National WWII Museum and Britannica both link the battle's cost to American planning for the invasion of Japan, while the Okinawa Prefectural Peace Memorial Museum presents the battle from the perspective of Okinawans, as a “Typhoon of Steel” in which the Japanese army's conduct was itself a cause of civilian deaths.",
+        "text": "The sources give different figures for civilian deaths and military losses, and date the end of the battle to 21 or 22 June. Britannica records that American naval officers at first understated the effectiveness of the kamikaze attacks. The National WWII Museum and Britannica both link the battle's cost to American planning for the invasion of Japan, while the Okinawa Prefectural Peace Memorial Museum presents the battle from the perspective of Okinawans, as a “Typhoon of Steel” in which the Japanese army's conduct was itself a cause of civilian deaths. The official history's account of the Japanese command rests largely on the interrogation of Yahara and other prisoners after the battle, and its account of the second-landing debate on later interviews, since no contemporary record of those largely informal discussions was found.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -6766,12 +6849,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the planning, the commanders, the course of the battle, the kamikaze campaign, the civilian deaths and the battle's significance for the invasion of Japan. The National WWII Museum gives the purpose of the battle, the landing, the Shuri line, the kamikaze attacks, Buckner's death and the civilian toll. The Okinawa Prefectural Peace Memorial Museum's English guide and exhibit text give the Okinawan civilians' experience; its figures are not used.",
+        "text": "Britannica gives the planning, the commanders, the course of the battle, the kamikaze campaign, the civilian deaths and the battle's significance for the invasion of Japan. The National WWII Museum gives the purpose of the battle, the landing, the Shuri line, the kamikaze attacks, Buckner's death and the civilian toll. The Okinawa Prefectural Peace Memorial Museum's English guide and exhibit text give the Okinawan civilians' experience; its figures are not used. The U.S. Army's official history, Okinawa: The Last Battle (1948), gives the Japanese plan of defence, the arguments within the 32nd Army's staff, the counteroffensive of 4–5 May, the decision to leave Shuri and the debate over a second landing.",
         "evidence": "fact",
         "refs": [
           {
@@ -6785,6 +6871,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -6818,7 +6907,7 @@
         "known": "Iwo Jima had shown how costly an entrenched Japanese garrison could be.",
         "uncertainty": "Where and how the Japanese would make their stand.",
         "constraints": "Fortified ridges and caves, heavy rain and a large civilian population.",
-        "decision": "He landed unopposed, cleared the north, then attacked the Shuri line frontally with heavy artillery support.",
+        "decision": "He landed unopposed, cleared the north, then attacked the Shuri line frontally with heavy artillery support, rejecting a second landing in the south because it could not be supplied.",
         "forces": "The US Tenth Army of Army and Marine divisions.",
         "terrain": "The ridges and caves of southern Okinawa.",
         "logistics": "Supplies landed over the Hagushi beaches.",
@@ -6830,7 +6919,7 @@
         "known": "He could not prevent the landing.",
         "uncertainty": "How long his garrison could hold the southern line.",
         "constraints": "No hope of relief and overwhelming American firepower.",
-        "decision": "He let the Americans land, fought from the fortified line through Naha and Shuri, and then withdrew to the southern tip rather than fight a decisive battle.",
+        "decision": "He let the Americans land and fought from the fortified line through Naha and Shuri; he gave way to his aggressive staff for the failed counteroffensive of 4–5 May, and on 21 May chose to withdraw to the southern tip to prolong the battle rather than make a last stand at Shuri.",
         "forces": "The Japanese garrison of Okinawa.",
         "terrain": "Caves, ridges and Shuri Castle in the south.",
         "logistics": "Underground positions prepared before the landing.",

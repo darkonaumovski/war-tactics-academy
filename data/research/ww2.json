@@ -596,6 +596,11 @@
         "title": "The Battle of Normandy (backgrounder)",
         "url": "https://www.veterans.gc.ca/pdf/media_kits/battle-of-normandy-backgrounder.pdf",
         "publisher": "Veterans Affairs Canada"
+      },
+      {
+        "title": "Gordon A. Harrison, Cross-Channel Attack (Washington: Office of the Chief of Military History, 1951; reprinted by the Center of Military History, 1993), United States Army in World War II",
+        "url": "https://archive.org/details/CMHPub741CrossChannelAttack",
+        "publisher": "Internet Archive (U.S. Army Center of Military History copy)"
       }
     ],
     "sections": [
@@ -656,7 +661,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Eisenhower was Supreme Allied Commander, with Montgomery commanding the ground forces. On the German side, Rundstedt commanded in the west and Rommel led Army Group B. Hitler split the panzer reserve: Rommel controlled three divisions, and four could not move without Hitler's permission.",
+        "text": "Eisenhower was Supreme Allied Commander, with Montgomery commanding the ground forces. On the German side, Rundstedt commanded in the west and Rommel led Army Group B. Hitler split the panzer reserve: Rommel controlled three divisions, and four could not move without Hitler's permission. The Army's official history traces the split to a quarrel over command. Panzer Group West under Geyr had been formed in November 1943 to train the armour and advise on its use, and in March 1944 Rommel asked for all armoured and motorized units in the west to be put under him. Hitler at first agreed, then, after Rundstedt protested, settled on a compromise: the 2nd, 21st and 116th Panzer Divisions went to Rommel, and the 1st SS Panzer, 12th SS Panzer, 17th SS Panzer Grenadier and Panzer Lehr Divisions became a reserve under the armed forces high command. Harrison judges that the arrangement left the commander in chief in the west without the means to influence the battle directly.",
         "evidence": "fact",
         "refs": [
           {
@@ -664,12 +669,15 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Americans landed at Utah and Omaha, British troops at Gold and Sword, and Canadians at Juno, with airborne forces on both flanks. Static divisions of uneven quality held most of the coast, but the veteran 352nd Infantry Division, undetected by Allied intelligence, defended Omaha. Only 21st Panzer was within striking distance.",
+        "text": "Americans landed at Utah and Omaha, British troops at Gold and Sword, and Canadians at Juno, with airborne forces on both flanks. Static divisions of uneven quality held most of the coast, but the veteran 352nd Infantry Division, undetected by Allied intelligence, defended Omaha. Only 21st Panzer was within striking distance. Harrison records that the 352nd had moved up from St-Lô to the coast in March 1944, taking over the left half of the 716th Division's sector by 19 March, so that it had been in place for almost three months by D-Day. He calls the failure to detect it one of the more interesting mysteries of the war. The defences were far from finished: Rommel thought fifty million mines were needed and five or six million had been laid, and only 15 percent of the 352nd's positions were bombproof.",
         "evidence": "fact",
         "refs": [
           {
@@ -677,12 +685,15 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Airborne landings and bombardment preceded the beach assaults on 6 June. Cherbourg fell on 27 June and St-Lô on 19 July, while British and Canadian attacks ground forward around Caen. Operation Cobra broke through from 25 July. The German counterattack at Mortain on 7 August failed, and the Falaise Pocket closed in the third week of August.",
+        "text": "Airborne landings and bombardment preceded the beach assaults on 6 June. Cherbourg fell on 27 June and St-Lô on 19 July, while British and Canadian attacks ground forward around Caen. Operation Cobra broke through from 25 July. The German counterattack at Mortain on 7 August failed, and the Falaise Pocket closed in the third week of August. On D-Day the only large German counterattack came from 21st Panzer, released at 0500 but ordered at noon to cross the Orne and attack west of it; it went in at 1600, and elements of one battalion reached the coast before the attack was halted. A storm from 19 to 22 June wrecked the artificial port off Omaha and stopped unloading until 23 June. At Cherbourg General Schlieben surrendered on 26 June and his deputy on the 27th, ending organized resistance in the city.",
         "evidence": "fact",
         "refs": [
           {
@@ -693,12 +704,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Eisenhower launched the invasion in a spell of bad weather that made the decision fraught; he had drafted a press statement for use if it failed. Hitler refused withdrawal and ordered the Mortain counterattack, which exposed his armies to encirclement.",
+        "text": "Eisenhower launched the invasion in a spell of bad weather that made the decision fraught; he had drafted a press statement for use if it failed. Hitler refused withdrawal and ordered the Mortain counterattack, which exposed his armies to encirclement. Harrison reconstructs the weather decision. At 0430 on 4 June, with some convoys already at sea, Eisenhower postponed the landing for twenty-four hours, though Montgomery was willing to go: the margin on the ground was slim, and without air support the landings should not be risked. That evening Stagg forecast a break in the weather; the next chance would be 19 June, without moonlight for the airborne drops, and at 2145 Eisenhower gave the order. On the German side Rundstedt ordered the 12th SS Panzer and Panzer Lehr Divisions toward the coast between 0330 and 0400 on 6 June, but they were in the high command's reserve, and Jodl held them until Hitler released them at 1600, when the clouds had broken and Allied aircraft forced them to wait for dark. The bulk of the two divisions could not be committed until 8 June.",
         "evidence": "fact",
         "refs": [
           {
@@ -706,16 +720,22 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Deception held the German Fifteenth Army in the Pas de Calais. Repeated British and Canadian attacks drew most German armour to Caen, leaving the western sector weaker for the American breakout.",
+        "text": "Deception held the German Fifteenth Army in the Pas de Calais. Repeated British and Canadian attacks drew most German armour to Caen, leaving the western sector weaker for the American breakout. Harrison describes the first hours at Omaha as the operation's gravest crisis, when the 1st Division landed against the one sector with the kind of continuous beach defence that Rommel had counted on. He also records that the Germans, overestimating the forces left in Britain, kept expecting a second landing on the Channel coast; not until July did the high command accept that none would come, and meanwhile the Fifteenth Army stayed there.",
         "evidence": "interpretation",
         "refs": [
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -760,7 +780,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "Casualty figures differ between and even within institutional accounts. The date the Falaise Gap closed is given as 19, 21 or 22 August, depending on whether the link-up or the end of resistance is meant. Imperial War Museums credits German defensive skill while doubting any strategy could have changed the outcome.",
+        "text": "Casualty figures differ between and even within institutional accounts. The date the Falaise Gap closed is given as 19, 21 or 22 August, depending on whether the link-up or the end of resistance is meant. Imperial War Museums credits German defensive skill while doubting any strategy could have changed the outcome. Harrison's official history, written from Allied records, captured German records and postwar interviews with German commanders, ends with the fall of Cherbourg. On the 352nd Division it is cautious: the chief intelligence officer of 21st Army Group said after the war that he learned of the move just before the invasion but could not inform the troops, and a review of 4 June hinted at it, yet Harrison still judges that for nearly two and a half months the Allies were unaware of the division's true position.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -771,12 +791,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National Army Museum covers planning and the landings. Imperial War Museums gives the German command debate and campaign. The Eisenhower Library holds planning and command documents, and Veterans Affairs Canada summarizes the Canadian part of the campaign.",
+        "text": "The National Army Museum covers planning and the landings. Imperial War Museums gives the German command debate and campaign. The Eisenhower Library holds planning and command documents, and Veterans Affairs Canada summarizes the Canadian part of the campaign. Gordon Harrison's Cross-Channel Attack, the U.S. Army's official history, gives the planning, the German command and defences, the weather decision and the American assault to the fall of Cherbourg.",
         "evidence": "fact",
         "refs": [
           {
@@ -790,6 +813,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -826,7 +852,7 @@
         "forces": "More than 5,000 ships, airborne divisions and assault divisions from several nations, with Montgomery commanding on land.",
         "terrain": "Beaches of varying strength, then enclosed bocage country inland.",
         "logistics": "Southern England was packed with men, vehicles and supplies; by 30 June over 850,000 men had landed.",
-        "decision": "He launched the invasion on 6 June despite the uncertain weather.",
+        "decision": "He postponed the landing by twenty-four hours early on 4 June because the air forces could not operate, then at 2145 that evening, on a forecast of a brief break, ordered it for 6 June rather than wait until 19 June.",
         "outcome": "The landings succeeded, and by late August the campaign had broken German resistance in Normandy."
       },
       {
@@ -834,7 +860,7 @@
         "objective": "Defeat the invasion on the beaches.",
         "known": "Invasion was imminent, and Allied air superiority would make it hard to move armour once the battle began.",
         "uncertainty": "Where the main landing would fall; deception convinced the German high command that Normandy was a feint.",
-        "constraints": "He controlled only three panzer divisions, and four more could not move without Hitler's permission.",
+        "constraints": "His bid in March 1944 for control of all the armour in the west was granted and then reversed: he received three panzer divisions, and four more were kept in reserve and could not move without Hitler's permission.",
         "forces": "Army Group B, with Seventh Army in Normandy and Brittany and Fifteenth Army north of the Seine.",
         "terrain": "An Atlantic Wall that was incomplete outside the Pas de Calais, which he strengthened with obstacles and mines.",
         "logistics": "Air attacks held up fuel, ammunition and reinforcements.",
@@ -2469,12 +2495,17 @@
         "title": "Operation Barbarossa And Germany's Failure In The Soviet Union",
         "url": "https://www.iwm.org.uk/history/second-world-war/eastern-front/operation-barbarossa-and-germanys-failure-in-the-soviet-union",
         "publisher": "Imperial War Museums"
+      },
+      {
+        "title": "George E. Blau, The German Campaign in Russia: Planning and Operations (1940–1942), Department of the Army Pamphlet 20-261a (Washington: Department of the Army, 1955)",
+        "url": "https://archive.org/details/PAM20-261A",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Since the 1920s the destruction of the Soviet Union and the seizure of its land as living space for German settlement had been core Nazi aims. Hitler treated the 1939 pact with the Soviet Union as a temporary expedient. In July 1940, weeks after the fall of France, he decided to attack the following year, and on 18 December 1940 he signed Directive 21 for Operation Barbarossa.",
+        "text": "Since the 1920s the destruction of the Soviet Union and the seizure of its land as living space for German settlement had been core Nazi aims. Hitler treated the 1939 pact with the Soviet Union as a temporary expedient. In July 1940, weeks after the fall of France, he decided to attack the following year, and on 18 December 1940 he signed Directive 21 for Operation Barbarossa. The Army's 1955 study, written from captured German records and the monographs of former generals, shows how the plan took shape. In July 1940 Halder concluded that an attack toward Moscow offered the best chance, and Erich Marcks's plan of 5 August named Moscow as the principal objective. Hitler declared on 31 July that the Soviet Union had to be smashed in one blow; the campaign would start in May 1941 and be over in five months.",
         "evidence": "fact",
         "refs": [
           {
@@ -2485,6 +2516,9 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2506,7 +2540,7 @@
       },
       {
         "title": "Campaign objectives",
-        "text": "The German plan was to destroy the Red Army in the west of the country and advance to a line from Archangel to Astrakhan within about ten weeks. Army Group North was to take the Baltic states and Leningrad, Army Group Centre Minsk, Smolensk and Moscow, and Army Group South Ukraine, Kiev and the Donets Basin. Hitler and the army command expected the Soviet state to collapse within months.",
+        "text": "The German plan was to destroy the Red Army in the west of the country and advance to a line from Archangel to Astrakhan within about ten weeks. Army Group North was to take the Baltic states and Leningrad, Army Group Centre Minsk, Smolensk and Moscow, and Army Group South Ukraine, Kiev and the Donets Basin. Hitler and the army command expected the Soviet state to collapse within months. According to the Army study, Hitler and his military advisers seriously believed the Soviet Union could be defeated in three to four months, and in June 1941 they were already drafting directives for the period after victory.",
         "evidence": "fact",
         "refs": [
           {
@@ -2514,6 +2548,9 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2532,7 +2569,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Three army groups attacked: Wilhelm von Leeb's in the north, Fedor von Bock's in the centre with the panzer groups of Heinz Guderian and Hermann Hoth, and Gerd von Rundstedt's in the south with Ewald von Kleist's panzer group, joined by Finnish and Romanian troops and later by Italian, Hungarian, Slovak and Croatian units. It was the largest invasion force to date. The Red Army had large forces on the frontier, many obsolete aircraft and tanks but also the new T-34 and KV-1. German intelligence badly underestimated the reserves that the Soviet Union could raise.",
+        "text": "Three army groups attacked: Wilhelm von Leeb's in the north, Fedor von Bock's in the centre with the panzer groups of Heinz Guderian and Hermann Hoth, and Gerd von Rundstedt's in the south with Ewald von Kleist's panzer group, joined by Finnish and Romanian troops and later by Italian, Hungarian, Slovak and Croatian units. It was the largest invasion force to date. The Red Army had large forces on the frontier, many obsolete aircraft and tanks but also the new T-34 and KV-1. German intelligence badly underestimated the reserves that the Soviet Union could raise. The study gives the German estimate in June 1941: 170 infantry divisions, 20 cavalry divisions and 46 motorized and armoured brigades, most of them in the western border regions, and 6,000 aircraft in Europe. German intercept stations could not reach far into the interior, and reports from Luftwaffe experts who had seen a large aircraft programme in factories in the Urals were not heeded.",
         "evidence": "fact",
         "refs": [
           {
@@ -2543,6 +2580,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2564,7 +2604,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "The invasion began on 22 June. By 28 June the panzer groups had encircled Soviet armies around Białystok and Minsk, and in July they closed another pocket at Smolensk, although Soviet troops escaped from both. Resistance stiffened, and a Soviet counterattack retook the German salient at Yelnya. On 21 August Hitler gave priority to Ukraine, sending Guderian's armour south; by the end of September Kiev had fallen and five Soviet armies had been destroyed in the pocket. In the north Leningrad was cut off and besieged. Operation Typhoon against Moscow opened on 2 October with huge encirclements at Vyazma and Bryansk, but the autumn mud slowed the advance. A final attack in frozen ground brought German units within sight of Moscow in early December, where they were stopped. On 5–6 December the Red Army, under Georgy Zhukov on the Moscow front, launched its first great counteroffensive.",
+        "text": "The invasion began on 22 June. By 28 June the panzer groups had encircled Soviet armies around Białystok and Minsk, and in July they closed another pocket at Smolensk, although Soviet troops escaped from both. Resistance stiffened, and a Soviet counterattack retook the German salient at Yelnya. On 21 August Hitler gave priority to Ukraine, sending Guderian's armour south; by the end of September Kiev had fallen and five Soviet armies had been destroyed in the pocket. In the north Leningrad was cut off and besieged. Operation Typhoon against Moscow opened on 2 October with huge encirclements at Vyazma and Bryansk, but the autumn mud slowed the advance. A final attack in frozen ground brought German units within sight of Moscow in early December, where they were stopped. On 5–6 December the Red Army, under Georgy Zhukov on the Moscow front, launched its first great counteroffensive. The Army study adds the cost to the Germans: by 31 August the army in the east had lost about 410,000 men, 11 percent of its average strength, and on 4 September only 47 percent of its tanks were ready for action. It dates the opening of the Moscow offensive to 30 September, when Guderian's panzer group attacked, two days ahead of the other armies; the pockets at Vyazma and Bryansk yielded 658,000 prisoners.",
         "evidence": "fact",
         "refs": [
           {
@@ -2575,12 +2615,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Hitler's diversion of armour from Army Group Centre to Kiev and Leningrad in August won a vast victory in Ukraine but, the Imperial War Museums judge, threw away Germany's only real chance of an outright victory by taking Moscow early. Stalin's refusal to allow retreats led to huge encirclements. In November Bock and the army command chose to press on toward Moscow instead of halting for the winter, believing the Soviets near collapse. The Soviet decision to evacuate industry eastward and destroy what could not be moved sustained the war effort.",
+        "text": "Hitler's diversion of armour from Army Group Centre to Kiev and Leningrad in August won a vast victory in Ukraine but, the Imperial War Museums judge, threw away Germany's only real chance of an outright victory by taking Moscow early. Stalin's refusal to allow retreats led to huge encirclements. In November Bock and the army command chose to press on toward Moscow instead of halting for the winter, believing the Soviets near collapse. The Soviet decision to evacuate industry eastward and destroy what could not be moved sustained the war effort. The study sets out the August dispute. On 18 August Halder sent Hitler a memorandum arguing that Army Group Centre should be kept together for a drive on Moscow in September and October, and Warlimont, of the armed forces operations staff, endorsed it the same day. On 20 August Hitler declared that he was not interested in Moscow, and his order of the 21st gave priority to the Crimea, the Donets Basin and Leningrad. In November the army command weighed the case for halting for the winter, with tank losses of 65 to 75 percent and the 136 divisions in the east judged worth only 83, against the hope that the Soviets were exhausted and Moscow only 40 miles away, and it decided to risk the attack.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -2588,6 +2631,9 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2625,7 +2671,7 @@
       },
       {
         "title": "Consequences",
-        "text": "The invasion began the Holocaust by shooting. Einsatzgruppen shot Jewish men, Communist officials and Roma behind the advance, and from late July SS and police units, with locally recruited auxiliaries, shot entire Jewish communities; the Holocaust Encyclopedia records that Hitler's decision of October 1941 to deport German Jews to the occupied east began the policy that became the Final Solution. Soviet prisoners of war died in vast numbers in German captivity, mainly through deliberate starvation and exposure; the Holocaust Encyclopedia calls their death toll a deliberate policy of the Nazi state. Leningrad was besieged and starved for nearly two and a half years. Millions of Soviet civilians died under German occupation.",
+        "text": "The invasion began the Holocaust by shooting. Einsatzgruppen shot Jewish men, Communist officials and Roma behind the advance, and from late July SS and police units, with locally recruited auxiliaries, shot entire Jewish communities; the Holocaust Encyclopedia records that Hitler's decision of October 1941 to deport German Jews to the occupied east began the policy that became the Final Solution. Soviet prisoners of war died in vast numbers in German captivity, mainly through deliberate starvation and exposure; the Holocaust Encyclopedia calls their death toll a deliberate policy of the Nazi state. Leningrad was besieged and starved for nearly two and a half years. Millions of Soviet civilians died under German occupation. Hitler's order of 12 October 1941, given in the Army study, laid down that a capitulation of Moscow was not to be accepted even if offered, that no German soldier was to enter Moscow or Leningrad, and that civilians trying to escape toward the German lines were to be turned back with fire.",
         "evidence": "fact",
         "refs": [
           {
@@ -2636,12 +2682,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A campaign planned on the assumption of a quick collapse, without the logistics, intelligence or winter equipment for a long war, overreached itself. Underestimating the enemy's capacity to regenerate turned tactical victories into a strategic failure. The campaign also shows that a war waged as a war of annihilation brought mass murder from its first days.",
+        "text": "A campaign planned on the assumption of a quick collapse, without the logistics, intelligence or winter equipment for a long war, overreached itself. Underestimating the enemy's capacity to regenerate turned tactical victories into a strategic failure. The campaign also shows that a war waged as a war of annihilation brought mass murder from its first days. The Army study's own critique lists political mistakes, underestimation of Soviet strength, the change of strategy in August, too few vehicles and too little fuel for so vast a theatre, and a failure to plan for the weather: winter clothing had been ordered only for the sixty divisions meant to stay on as an occupation force. By 26 November German losses had reached about 743,000, 23.5 percent of the force in the east.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -2652,12 +2701,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources weigh the causes of failure differently. The Imperial War Museums argue that the August diversion was to an extent militarily sensible but cost Germany its best chance, and they rank Soviet resistance as perhaps the most important reason; Britannica stresses the weeks lost in argument in August, the five-week delay caused by the Balkans and the severe winter. The Holocaust Encyclopedia traces the invasion to long-standing Nazi aims, not to any Soviet threat. The sources date the Soviet counteroffensive to 5 December (Imperial War Museums) or 6 December (Britannica, Holocaust Encyclopedia).",
+        "text": "The sources weigh the causes of failure differently. The Imperial War Museums argue that the August diversion was to an extent militarily sensible but cost Germany its best chance, and they rank Soviet resistance as perhaps the most important reason; Britannica stresses the weeks lost in argument in August, the five-week delay caused by the Balkans and the severe winter. The Holocaust Encyclopedia traces the invasion to long-standing Nazi aims, not to any Soviet threat. The sources date the Soviet counteroffensive to 5 December (Imperial War Museums) or 6 December (Britannica, Holocaust Encyclopedia). The Army study of 1955 reflects its German sources. It relays Jodl's description of the invasion as a preventive war, which the Holocaust Encyclopedia's account of long-standing Nazi aims contradicts, and in explaining the defeat it lays the weight on Hitler's strategy, the weather and logistics, while the war of annihilation appears only as an occupation policy that stiffened resistance. On the August diversion it is careful: the Germans may have lost their chance of a knockout by a direct thrust on Moscow, but there is no way of proving it. Its dating of Hitler's decision to 20 August, with the order of the 21st, reconciles the date the other sources give.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -2668,12 +2720,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Holocaust Encyclopedia of the United States Holocaust Memorial Museum gives the aims, the war of annihilation, the mass shootings and, in a separate article, the fate of Soviet prisoners of war. Britannica gives the plan, the forces and the course of the campaign to the Soviet counteroffensive. The Imperial War Museums give the plan, the campaign, the treatment of prisoners and an analysis of why it failed.",
+        "text": "The Holocaust Encyclopedia of the United States Holocaust Memorial Museum gives the aims, the war of annihilation, the mass shootings and, in a separate article, the fate of Soviet prisoners of war. Britannica gives the plan, the forces and the course of the campaign to the Soviet counteroffensive. The Imperial War Museums give the plan, the campaign, the treatment of prisoners and an analysis of why it failed. George Blau's study for the Department of the Army gives the German planning, the intelligence estimate, the August dispute, the debate in November, the losses and a German-records critique of the failure.",
         "evidence": "fact",
         "refs": [
           {
@@ -2687,6 +2742,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -2717,7 +2775,7 @@
       {
         "name": "Fedor von Bock",
         "objective": "Destroy the Soviet armies in front of Army Group Centre and take Moscow.",
-        "known": "His panzer groups had won great encirclements at Minsk, Smolensk and Vyazma.",
+        "known": "His panzer groups had won great encirclements at Minsk, Smolensk and Vyazma; the figures weighed by the army command in November put tank losses at 65 to 75 percent and rated the 136 divisions in the east as worth only 83.",
         "uncertainty": "How many reserves the Soviets still had.",
         "constraints": "Lengthening supply lines, mud, frost and troops without winter equipment.",
         "decision": "He pressed on toward Moscow in November, believing the Soviets close to collapse.",
@@ -2731,7 +2789,7 @@
         "objective": "Drive his panzer group deep into the Soviet rear toward Moscow.",
         "known": "His tanks had encircled Soviet armies at Minsk and Smolensk.",
         "uncertainty": "Whether Moscow could still be taken before winter.",
-        "constraints": "Hitler's order of August diverting his armour south to Kiev.",
+        "constraints": "Hitler's order of 21 August, which rejected the army command's case for Moscow and diverted his armour south to Kiev.",
         "decision": "He protested the diversion, carried out the Kiev encirclement, and later advised withdrawal before Moscow.",
         "forces": "Panzer Group 2.",
         "terrain": "The distances between Smolensk, Kiev and Moscow.",
@@ -2774,6 +2832,11 @@
         "title": "Invasion of the Soviet Union, June 1941",
         "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941",
         "publisher": "United States Holocaust Memorial Museum, Holocaust Encyclopedia"
+      },
+      {
+        "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington: Center of Military History, 1987), Army Historical Series",
+        "url": "https://archive.org/details/MoscowToStalingradDecisionInTheEast",
+        "publisher": "Internet Archive (U.S. Army Center of Military History copy)"
       }
     ],
     "sections": [
@@ -2840,7 +2903,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Fedor von Bock's Army Group Centre, reinforced with three infantry armies and three panzer groups, attacked with the Luftwaffe already weakened by months of operations. The Red Army's defence was reinforced throughout the battle by fresh divisions, including reservists and Siberian troops from the eastern frontier; Georgy Zhukov commanded on the Moscow front. Soviet air defence fought costly duels with the Luftwaffe over the city.",
+        "text": "Fedor von Bock's Army Group Centre, reinforced with three infantry armies and three panzer groups, attacked with the Luftwaffe already weakened by months of operations. The Red Army's defence was reinforced throughout the battle by fresh divisions, including reservists and Siberian troops from the eastern frontier; Georgy Zhukov commanded on the Moscow front. Soviet air defence fought costly duels with the Luftwaffe over the city. Ziemke and Bauer, writing from German records and Soviet histories, give the scale of the Soviet build-up. At the Orsha conference in November the German staff counted 160 Soviet divisions and 40 brigades, at less than half their combat value; by Soviet figures there were 279 divisions and 93 brigades on 1 December. By then 70 divisions had come from the Far East and 27 from Central Asia and the Transcaucasus, at least 30 percent of the strategic reserves committed in 1941. Moscow's workers had formed 12 militia divisions.",
         "evidence": "fact",
         "refs": [
           {
@@ -2851,12 +2914,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "A multi-layered ring of defences was built around Moscow, and its citizens were mobilised. The German panzer groups were to open the offensive with new encirclements of the Soviet armies in front of the capital.",
+        "text": "A multi-layered ring of defences was built around Moscow, and its citizens were mobilised. The German panzer groups were to open the offensive with new encirclements of the Soviet armies in front of the capital. Ziemke and Bauer note that Stalin, unlike in the summer, held his new reserve armies back under the Stavka during the November fighting, releasing First Shock, Twentieth and Tenth Armies to Zhukov only on 29 November, for the counterattack.",
         "evidence": "fact",
         "refs": [
           {
@@ -2864,12 +2930,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Typhoon opened on 2 October, Britannica dating the battle from 30 September. The panzers encircled huge Soviet forces at Vyazma and Bryansk, but the Soviet troops in the pockets fought on and delayed the advance. The autumn mud then stopped the Germans, who paused. In mid-November, with the ground frozen, they launched a final pincer attack; German units came within sight of the Kremlin, and on 2 December a reconnaissance unit got within 8 kilometres of Moscow. The advance halted on 4 December. On 5–6 December the Soviet counteroffensive struck both flanks and the centre of Army Group Centre, and by January the Germans had been driven back as much as 250 kilometres in places; Britannica ends the battle on 7 January 1942.",
+        "text": "Typhoon opened on 2 October, Britannica dating the battle from 30 September. The panzers encircled huge Soviet forces at Vyazma and Bryansk, but the Soviet troops in the pockets fought on and delayed the advance. The autumn mud then stopped the Germans, who paused. In mid-November, with the ground frozen, they launched a final pincer attack; German units came within sight of the Kremlin, and on 2 December a reconnaissance unit got within 8 kilometres of Moscow. The advance halted on 4 December. On 5–6 December the Soviet counteroffensive struck both flanks and the centre of Army Group Centre, and by January the Germans had been driven back as much as 250 kilometres in places; Britannica ends the battle on 7 January 1942. They add the crisis of 27 November, when the panzer groups' advance past Klin and Solnechnogorsk opened a gap of twenty-seven miles between Dmitrov and Krasnaya Polyana, twelve miles north of Moscow; the next day Third Panzer Group took a bridgehead over the Moscow–Volga Canal at Yakhroma. On the night of 4 December the temperature plunged. Kalinin Front attacked on 5 December and West Front and the right of Southwest Front on the 6th. On 15 January 1942 Hitler at last agreed to a general retreat to a shorter line, the first major withdrawal he had ordered in the war.",
         "evidence": "fact",
         "refs": [
           {
@@ -2883,12 +2952,15 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bock, supported by the army command and Hitler, chose to press on toward Moscow in November rather than halt for the winter, believing the Soviets to be on the verge of collapse. Stalin's decision to stay in the capital steadied its defence. When the counteroffensive came, Hitler called for every foot of ground to be held, dismissed generals who advised withdrawal, Guderian among them, and replaced the army's commander-in-chief, Walther von Brauchitsch, with himself.",
+        "text": "Bock, supported by the army command and Hitler, chose to press on toward Moscow in November rather than halt for the winter, believing the Soviets to be on the verge of collapse. Stalin's decision to stay in the capital steadied its defence. When the counteroffensive came, Hitler called for every foot of ground to be held, dismissed generals who advised withdrawal, Guderian among them, and replaced the army's commander-in-chief, Walther von Brauchitsch, with himself. Ziemke and Bauer record that on 1 December Bock told the army command that the belief in a Soviet collapse had proved a fantasy and that the offensive had lost all sense and purpose, yet he kept attacking for several more days. Zhukov's plan of 30 November aimed first at removing the immediate threat to Moscow. On 16 December Hitler told Bock there was only one correct decision, not to go a step back, and the written order demanded fanatical resistance; Bock went on leave and handed over to Kluge, and Hitler accepted Brauchitsch's resignation on 19 December and took command of the army himself.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -2899,12 +2971,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The German advance ran out of strength on the approaches to the city in early December, exhausted, frozen and short of supplies, while Soviet reserves had arrived. The counteroffensive of 5–6 December, launched against an enemy that believed the Soviets had nothing left, turned the German failure into a defeat.",
+        "text": "The German advance ran out of strength on the approaches to the city in early December, exhausted, frozen and short of supplies, while Soviet reserves had arrived. The counteroffensive of 5–6 December, launched against an enemy that believed the Soviets had nothing left, turned the German failure into a defeat. Ziemke and Bauer judge that, even without the eight armies still in reserve, the Soviet forces facing Army Group Centre on 5 December were relatively stronger than in October, while the Germans had not replaced their losses.",
         "evidence": "fact",
         "refs": [
           {
@@ -2915,6 +2990,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2936,7 +3014,7 @@
       },
       {
         "title": "Consequences",
-        "text": "The defeat ended German hopes of winning the war in the east in one campaign. In 1942 Germany turned to a new offensive toward Stalingrad and the Caucasus. Behind the front the war of annihilation went on: the shootings of Jews by the Einsatzgruppen and the mass deaths of Soviet prisoners of war continued through the battle.",
+        "text": "The defeat ended German hopes of winning the war in the east in one campaign. In 1942 Germany turned to a new offensive toward Stalingrad and the Caucasus. Behind the front the war of annihilation went on: the shootings of Jews by the Einsatzgruppen and the mass deaths of Soviet prisoners of war continued through the battle. Soviet assessments of the general offensive that Stalin ordered in January 1942 differ: Zhukov regarded it as a mistake born of the optimism that the success at Moscow had given Stalin, and the Soviet official history concluded that the Red Army lacked the reserves and arms to support offensives on every front.",
         "evidence": "fact",
         "refs": [
           {
@@ -2947,6 +3025,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2965,7 +3046,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources weigh weather and Soviet resistance differently. Britannica stresses the mud, the severe winter and the lack of winter clothing, together with the steady arrival of fresh Soviet divisions; the Imperial War Museums rank Soviet resistance and German intelligence failures as the most important causes. The sources date the battle differently, from 30 September or 2 October, and the counteroffensive to 5 or 6 December; their loss figures are given as wide ranges. The brief's points on the Sorge intelligence are not in the sources read.",
+        "text": "The sources weigh weather and Soviet resistance differently. Britannica stresses the mud, the severe winter and the lack of winter clothing, together with the steady arrival of fresh Soviet divisions; the Imperial War Museums rank Soviet resistance and German intelligence failures as the most important causes. The sources date the battle differently, from 30 September or 2 October, and the counteroffensive to 5 or 6 December; their loss figures are given as wide ranges. Ziemke and Bauer write that the spy Richard Sorge apparently gave enough information on Japanese plans for some forces to begin moving west before June, and that through him Stalin knew of Japan's decision of 30 June 1941 to keep its neutrality treaty; by the autumn Stalin was moving more troops from the east. On the weather, they report that the Germans believed Zhukov timed the counteroffensive to the cold, while Soviet accounts deny it; they judge the link coincidental up to 4 December and more likely thereafter. They also show how the Soviet figures for the strength of the two sides changed between postwar histories and do not bear out the claim of Soviet numerical inferiority. In their account the panzer spearheads north of the city stopped near Krasnaya Polyana, twelve miles from Moscow; the 8 kilometres reached on 2 December refers to a reconnaissance unit. Their dating of the counteroffensive, Kalinin Front on 5 December and West Front on the 6th, explains why the sources give either day.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -2976,12 +3057,15 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "John Swift's Britannica article gives the battle's dates, the weather, Stalin's decision and the counteroffensive. Britannica's article on Barbarossa gives Bock's decision and Zhukov's command. The Imperial War Museums give Operation Typhoon, the final attacks, the counteroffensive and its consequences. The Holocaust Encyclopedia gives the German lack of winter preparation and the war of annihilation.",
+        "text": "John Swift's Britannica article gives the battle's dates, the weather, Stalin's decision and the counteroffensive. Britannica's article on Barbarossa gives Bock's decision and Zhukov's command. The Imperial War Museums give Operation Typhoon, the final attacks, the counteroffensive and its consequences. The Holocaust Encyclopedia gives the German lack of winter preparation and the war of annihilation. Ziemke and Bauer's volume in the Army Historical Series gives the Soviet reserves and Sorge, the November crisis, the German and Soviet decisions, the timing of the counteroffensive and Hitler's stand-fast order.",
         "evidence": "fact",
         "refs": [
           {
@@ -2995,6 +3079,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -3028,7 +3115,7 @@
         "known": "Fresh divisions, including Siberian troops, were arriving, and the German advance was slackening.",
         "uncertainty": "How much strength the Germans had left.",
         "constraints": "Heavy losses in the October encirclements and the need to hold until reserves arrived.",
-        "decision": "He opened the counteroffensive on 5–6 December against the flanks and centre of Army Group Centre.",
+        "decision": "He submitted his plan on 30 November, with the first task of removing the threat to Moscow, and opened the counteroffensive on 6 December, a day after Kalinin Front, as the Germans stalled in the cold.",
         "forces": "The Soviet armies on the Moscow front with reserves from the east.",
         "terrain": "The forests and frozen approaches to Moscow.",
         "logistics": "Troops equipped for winter, against an enemy who was not.",
@@ -3044,7 +3131,7 @@
         "forces": "Army Group Centre with three panzer groups.",
         "terrain": "Dirt roads turned to mud, then frozen forest.",
         "logistics": "Supplies stuck far behind the front.",
-        "outcome": "The attack halted on 4 December and was thrown back by the counteroffensive."
+        "outcome": "The attack halted on 4 December and was thrown back by the counteroffensive; Hitler ordered him to stand fast, and on 19 December he went on leave and handed over to Kluge."
       },
       {
         "name": "Joseph Stalin",
@@ -3052,7 +3139,7 @@
         "known": "German troops were approaching Moscow, and much of the government had been evacuated.",
         "uncertainty": "Whether the city could be held.",
         "constraints": "Catastrophic losses in the encirclements of October.",
-        "decision": "He stayed in Moscow, appeared at the Red Square celebrations, and committed fresh reserves to the defence.",
+        "decision": "He stayed in Moscow and appeared at the Red Square celebrations; he fed in divisions from the east but held the new reserve armies back until 29 November, then released them to Zhukov for the counterattack.",
         "forces": "The Red Army and the mobilised population of Moscow.",
         "terrain": "Moscow and its approaches.",
         "logistics": "Reserves brought from the interior and the eastern frontier.",

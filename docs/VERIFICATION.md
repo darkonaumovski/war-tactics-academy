@@ -1,5 +1,17 @@
 # Verification record
 
+## Search index as a separate file (2 December 2026)
+
+The search page carried its whole index inside the page: with no query it showed only a prompt, but the records were still serialised into the HTML and the page data, 449 KB of HTML (127 KB gzipped) and a 417 KB payload for client-side navigation. The records are now built by `lib/search-records.ts` and published at build time as `/search-index.json`, which the search component fetches once per visit when a search starts, or as soon as the search box is focused, and keeps for later searches.
+
+| Built file                              | Before | After  | Gzipped before | Gzipped after |
+| --------------------------------------- | ------ | ------ | -------------- | ------------- |
+| Search page HTML                        | 449 KB | 21 KB  | 127 KB         | 4.9 KB        |
+| Search page payload (client navigation) | 417 KB | 5.8 KB | —              | —             |
+| Search index (fetched on first search)  | —      | 411 KB | —              | 120 KB        |
+
+The index is larger than the 262 KB measured on 13 November because the site has grown since, above all by the advanced lessons. Search results are unchanged, since the records are built by the same code. A unit test checks that the index covers every battle, commander, war, campaign, collection, course and lesson, and Leadership volume and lesson exactly once; the end-to-end search tests passed, and one now checks that the index is not requested until a search starts. In the browser, a search for Grouchy made one request for the index and listed five results with his profile first.
+
 ## Splitting the stylesheet: tried and not kept (2 December 2026)
 
 Lighthouse lists the single stylesheet (70.7 KB, 16.5 KB gzipped) as render-blocking on every page, and a count of the classes in each page’s HTML showed that a page uses at most 22–53% of it, the battle catalog about a third and the atlas a quarter. The split was made mechanically: every rule whose classes were all used by exactly one component file, outside the components every page renders, moved with its phone and light-theme variants and in its original order into a stylesheet beside that component, which imported it. That moved 41 KB, half the stylesheet, into seventeen files.

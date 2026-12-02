@@ -1,5 +1,23 @@
 # Verification record
 
+## Splitting the stylesheet: tried and not kept (2 December 2026)
+
+Lighthouse lists the single stylesheet (70.7 KB, 16.5 KB gzipped) as render-blocking on every page, and a count of the classes in each page’s HTML showed that a page uses at most 22–53% of it, the battle catalog about a third and the atlas a quarter. The split was made mechanically: every rule whose classes were all used by exactly one component file, outside the components every page renders, moved with its phone and light-theme variants and in its original order into a stylesheet beside that component, which imported it. That moved 41 KB, half the stylesheet, into seventeen files.
+
+The result was checked before it was measured. Computed styles of every element were recorded on thirty-one pages in both themes at desktop and phone widths, including an answered quiz, a revealed model answer, a decision exercise and an open menu: 124 page states. Two recordings of the old build were identical, and the new build matched them on every element. A second check navigated round the main sections twice by the sidebar, so that every split stylesheet stayed loaded, and found the same eight differences, all in content that navigation itself adds, on the old build as on the new. The unit and end-to-end suites passed.
+
+It was then measured, alternating the two builds served with gzip, three phone runs per page:
+
+| Page           | First paint (s) | Performance | CSS loaded (gzipped)             |
+| -------------- | --------------- | ----------- | -------------------------------- |
+| Battle catalog | 2.1 → 2.4       | 80 → 75     | 16.5 KB in 1 file → 13.1 KB in 4 |
+| Home           | 1.8 → 2.2       | 86 → 82     | 16.5 KB in 1 → 13.5 KB in 3      |
+| Academy lesson | 1.2 → 1.5       | 91 → 89     | 16.5 KB in 1 → 12.5 KB in 3      |
+| Waterloo study | 1.7 → 1.8       | 85 → 82     | 16.5 KB in 1 → 13.1 KB in 4      |
+| Atlas          | 2.3 → 2.3       | 81 → 83     | 16.5 KB in 1 → 11.5 KB in 2      |
+
+Each extra render-blocking request cost more on a simulated phone connection than the few kilobytes it saved. Turbopack’s experimental `cssChunking: "graph"` setting, which is meant to balance bytes against requests, produced the same files. The split was reverted; the stylesheet stays whole. A smaller render-blocking cost would need either fewer rules overall or styles scoped by CSS Modules and chunked per route, which is a larger change.
+
 ## Link-preview images (2 December 2026)
 
 Shared links had titles and descriptions but no image. Every detail page now has its own 1200×630 preview image, and every other page shares a site image: 800 PNG files in all, generated at build time from the catalog, commander, learning and Leadership data, in the site’s colours with the page’s kind, title and one line of detail.

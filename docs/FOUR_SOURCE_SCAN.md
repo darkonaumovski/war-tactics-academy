@@ -117,7 +117,7 @@ Weakest first within each period, four or five studies a batch, as in the P roun
 | X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli (done)                  |
 | X5    | Napoleon, 1793–1812            | Toulon, Arcole, Ulm, Smolensk (done)                                   |
 | X6    | Napoleon, 1809–1815            | Eckmühl, the Six Days, Waterloo (done)                                 |
-| X7    | Peninsular War                 | Bailén, Corunna, Talavera, Bussaco–Torres Vedras, Salamanca            |
+| X7    | Peninsular War                 | Bailén, Corunna, Talavera, Bussaco–Torres Vedras, Salamanca (done)     |
 | X8    | Rome, Republic                 | Cynoscephalae, Pydna, Zama, Carrhae, Actium                            |
 | X9    | Rome, Empire                   | Watling Street, the Milvian Bridge, Adrianople, the Catalaunian Plains |
 | X10   | Other periods, weakest         | Breitenfeld, Adwa, Ain Jalut, Sekigahara                               |

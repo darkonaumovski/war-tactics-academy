@@ -175,6 +175,7 @@ All releases are deployed to the live site.
 
 | Commit    | Change                                                                                                                                                                                                                                                                                   |
 | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `88f0af3` | Batch X11 of the four-source round: Panipat, Karnal, Hansan Island, Leuthen and Rymnik each gain a fifth source (Rushbrook Williams, Fraser, Yi Sun-sin’s report, Frederick II, Petrushevsky); the Leuthen feint now attributed to Beck. |
 | `361a0fd` | Batch X10 of the four-source round: Breitenfeld, Adwa, Ain Jalut and Sekigahara each gain a fifth source (Dodge, Baratieri’s memoirs, al-Maqrizi, Murdoch). |
 | `b56c7d1` | Batch X9 of the four-source round: Watling Street, the Milvian Bridge, Adrianople and the Catalaunian Plains each gain a fifth source (Cassius Dio, Zosimus, Gregory of Tours). |
 | `bdcde85` | Batch X8 of the four-source round: Cynoscephalae, Pydna, Zama, Carrhae and Actium each gain a further ancient text (Plutarch, Polybius, Appian, Cassius Dio, Velleius); Cynoscephalae debate corrected.                                                                                  |

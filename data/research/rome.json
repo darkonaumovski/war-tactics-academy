@@ -2636,6 +2636,11 @@
         "title": "Livy, History of Rome 30.29–35 (trans. Cyrus Edmonds), in The History of Rome, Books 27 to 36",
         "url": "https://www.gutenberg.org/ebooks/12582",
         "publisher": "Project Gutenberg"
+      },
+      {
+        "title": "Appian, The Punic Wars 36–48 (trans. Horace White)",
+        "url": "https://www.livius.org/sources/content/appian/appian-the-punic-wars/",
+        "publisher": "Livius.org"
       }
     ],
     "sections": [
@@ -2664,7 +2669,7 @@
       },
       {
         "title": "Campaign objectives",
-        "text": "Polybius has Hannibal ask for a meeting, at which he offered to give up Sicily, Sardinia, Spain and the islands between Italy and Africa; Scipio refused anything but surrender or battle. Livy gives the same meeting and the same offer, but says he cannot tell whether Hannibal sought it on his own initiative or on his government's instructions. Hannibal sought terms that would save Carthage, and failing that a victory; Scipio needed a decisive battle to end the war on Roman terms.",
+        "text": "Polybius has Hannibal ask for a meeting, at which he offered to give up Sicily, Sardinia, Spain and the islands between Italy and Africa; Scipio refused anything but surrender or battle. Livy gives the same meeting and the same offer, but says he cannot tell whether Hannibal sought it on his own initiative or on his government's instructions. Hannibal sought terms that would save Carthage, and failing that a victory; Scipio needed a decisive battle to end the war on Roman terms. Appian, the third ancient account, tells a fuller story of the weeks before the battle: a truce arranged through Massinissa when Hannibal was short of supplies, broken when the Carthaginian people, suspecting their generals, ordered Hannibal to fight; Scipio's showing of the captured spies round his camp; and a parley at which Hannibal offered to give up Sicily, Spain and the islands if the indemnity were remitted, and Scipio refused.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -2674,12 +2679,15 @@
           {
             "source": 3,
             "locator": "30.29–31"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Hannibal camped near Zama and then on a hill some way from Scipio's camp, short of water; Scipio camped near a town Polybius calls Naragara. Livy adds that Zama lay five days' journey from Carthage, that Scipio's camp had water within a javelin's throw, and that Hannibal's hill, about four miles off, was safe and convenient except for the distance to water. The exact battlefield is not known.",
+        "text": "Hannibal camped near Zama and then on a hill some way from Scipio's camp, short of water; Scipio camped near a town Polybius calls Naragara. Livy adds that Zama lay five days' journey from Carthage, that Scipio's camp had water within a javelin's throw, and that Hannibal's hill, about four miles off, was safe and convenient except for the distance to water. The exact battlefield is not known. Appian places the battle near a town he calls Cilla: Scipio seized a hill Hannibal had meant to occupy, leaving the Carthaginians on a waterless plain where they spent the night digging for muddy water, and Scipio attacked them the next morning, tired, hungry and thirsty.",
         "evidence": "fact",
         "refs": [
           {
@@ -2689,17 +2697,23 @@
           {
             "source": 3,
             "locator": "30.29"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Hannibal had elephants, mercenaries from Liguria, Gaul, the Balearic Islands and Mauretania, Libyan and Carthaginian troops, his veterans from Italy, and Carthaginian and Numidian cavalry. Scipio had the legions in their three lines, the velites, Italian cavalry under Laelius and Massinissa's Numidians.",
+        "text": "Hannibal had elephants, mercenaries from Liguria, Gaul, the Balearic Islands and Mauretania, Libyan and Carthaginian troops, his veterans from Italy, and Carthaginian and Numidian cavalry. Scipio had the legions in their three lines, the velites, Italian cavalry under Laelius and Massinissa's Numidians. Appian gives figures of his own: about 50,000 men and eighty elephants for Hannibal, and for Scipio about 23,000 foot and 1,500 Italian and Roman horse, with Massinissa's Numidians and 1,600 horse under another prince, Dacamas. He has Laelius on the right and Octavius on the left, where Polybius puts Laelius on the left and Massinissa on the right, and places men with heavy stakes in front of the Roman units against the elephants.",
         "evidence": "fact",
         "refs": [
           {
             "source": 0,
             "locator": "15.9, 15.11"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2720,7 +2734,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "Skirmishing between the Numidians opened the battle. The elephant charge failed: some animals panicked and turned on Hannibal's own left, some passed through the lanes and others ran off the field; Livy puts the panic down to the blare of the Roman trumpets and horns. Laelius and Massinissa drove the Carthaginian cavalry away. When the infantry met, the mercenaries were not supported by the line behind them and the two fell to fighting each other. Scipio then halted, re-formed his lines across ground covered with the dead and advanced against Hannibal's veterans.",
+        "text": "Skirmishing between the Numidians opened the battle. The elephant charge failed: some animals panicked and turned on Hannibal's own left, some passed through the lanes and others ran off the field; Livy puts the panic down to the blare of the Roman trumpets and horns. Laelius and Massinissa drove the Carthaginian cavalry away. When the infantry met, the mercenaries were not supported by the line behind them and the two fell to fighting each other. Scipio then halted, re-formed his lines across ground covered with the dead and advanced against Hannibal's veterans. In Appian's version the elephants in the centre trampled the Roman infantry until Scipio had the Italian cavalry dismount and stab them, setting the example himself; the infantry battle then turned on single combats between the commanders, Scipio and Hannibal exchanging javelins and Massinissa fighting Hannibal hand to hand, and on Hannibal's last attempt with Spanish and Celtic troops from a nearby hill. He has Hannibal escape with twenty horsemen and ride to Hadrumetum in two days and nights.",
         "evidence": "fact",
         "refs": [
           {
@@ -2730,6 +2744,9 @@
           {
             "source": 3,
             "locator": "30.33–35"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2764,7 +2781,7 @@
       },
       {
         "title": "Outcome",
-        "text": "Hannibal's army was destroyed and its camp plundered. Hannibal escaped with a few horsemen to Hadrumetum and then advised negotiation; Livy has him tell the Carthaginian senate that he had lost not only the battle but the war, and that the only hope lay in peace. Livius dates the battle to 19 October 202 BCE.",
+        "text": "Hannibal's army was destroyed and its camp plundered. Hannibal escaped with a few horsemen to Hadrumetum and then advised negotiation; Livy has him tell the Carthaginian senate that he had lost not only the battle but the war, and that the only hope lay in peace. Livius dates the battle to 19 October 202 BCE. Appian gives the Roman loss as 2,500, Massinissa's as rather more, and the enemy's as 25,000 killed and 8,500 taken; Scipio sent ten talents of gold, 2,500 of silver and captives to Rome with Laelius.",
         "evidence": "fact",
         "refs": [
           {
@@ -2777,6 +2794,9 @@
           {
             "source": 3,
             "locator": "30.35"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2809,7 +2829,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The exact site is unknown. Livius describes Hannibal as trying to repeat the encirclement of Cannae and failing, a reading that Polybius's narrative does not make explicit; Polybius also gives no sign that Hannibal's cavalry withdrew deliberately to draw the Roman horse off the field. Livy follows Polybius closely but records a different version from the annalist Valerius Antias, in which Hannibal came to Scipio's camp to sue for peace only after losing a first battle, and his Macedonian legion in Hannibal's army appears in none of the other sources read. Neither author gives a Carthaginian account, none of which survives. Polybius's and Livy's casualty figures are not repeated here.",
+        "text": "The exact site is unknown. Livius describes Hannibal as trying to repeat the encirclement of Cannae and failing, a reading that Polybius's narrative does not make explicit; Polybius also gives no sign that Hannibal's cavalry withdrew deliberately to draw the Roman horse off the field. Livy follows Polybius closely but records a different version from the annalist Valerius Antias, in which Hannibal came to Scipio's camp to sue for peace only after losing a first battle, and his Macedonian legion in Hannibal's army appears in none of the other sources read. Neither author gives a Carthaginian account, none of which survives. Polybius's and Livy's casualty figures are not repeated here. Appian differs from Polybius and Livy in the placing of the wings, the treatment of the elephants and the course of the infantry battle, and adds single combats between the commanders that neither of the earlier accounts contains; where they disagree this study follows Polybius, the earliest account, and Appian's figures are given only as his.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -2822,12 +2842,15 @@
           {
             "source": 3,
             "locator": "30.29, 30.33"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius gives the earliest detailed narrative. Livy's account, in Cyrus Edmonds's nineteenth-century translation on Project Gutenberg, follows him closely while adding details and a variant tradition. Livius's biographies of Hannibal and Massinissa supply the date, context and consequences.",
+        "text": "Polybius gives the earliest detailed narrative. Livy's account, in Cyrus Edmonds's nineteenth-century translation on Project Gutenberg, follows him closely while adding details and a variant tradition. Livius's biographies of Hannibal and Massinissa supply the date, context and consequences. Appian's Punic Wars, in Horace White's translation on Livius, gives a third, later narrative of the campaign and battle that diverges from Polybius and Livy in many details.",
         "evidence": "fact",
         "refs": [
           {
@@ -2843,6 +2866,9 @@
           {
             "source": 3,
             "locator": "30.29–35"
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -2918,6 +2944,11 @@
         "title": "Macedonia (8)",
         "url": "https://www.livius.org/articles/place/macedonia/macedonia-8/",
         "publisher": "Livius.org (Jona Lendering)"
+      },
+      {
+        "title": "Plutarch, Life of Flamininus (Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Flamininus*.html",
+        "publisher": "LacusCurtius, University of Chicago"
       }
     ],
     "sections": [
@@ -2936,7 +2967,7 @@
       },
       {
         "title": "Political and strategic context",
-        "text": "Philip had allied with Hannibal in 215, beginning the First Macedonian War, which the Peace of Phoenice ended in 205. In 197 Flamininus demanded that Philip evacuate Thessaly, Macedonian since Philip II; Philip refused and the war resumed. The Aetolian League had joined Rome.",
+        "text": "Philip had allied with Hannibal in 215, beginning the First Macedonian War, which the Peace of Phoenice ended in 205. In 197 Flamininus demanded that Philip evacuate Thessaly, Macedonian since Philip II; Philip refused and the war resumed. The Aetolian League had joined Rome. Plutarch, read directly, adds a personal motive: Flamininus, covetous of honour and afraid that another general would be sent to take the glory, had his friends in Rome secure him an extension of his command, or the power to make peace if the war ended.",
         "evidence": "fact",
         "refs": [
           {
@@ -2947,6 +2978,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -2977,7 +3011,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Flamininus commanded Roman legions, elephants, light troops and allies, including Aetolian cavalry. Philip's army centred on the phalanx, with peltasts, mercenaries and cavalry. The ancient figures for losses are not repeated here.",
+        "text": "Flamininus commanded Roman legions, elephants, light troops and allies, including Aetolian cavalry. Philip's army centred on the phalanx, with peltasts, mercenaries and cavalry. The ancient figures for losses are not repeated here. Plutarch gives Flamininus over 26,000 men, of whom the Aetolians supplied 6,000 infantry and 400 cavalry, and says Philip's army was about the same size.",
         "evidence": "fact",
         "refs": [
           {
@@ -2986,12 +3020,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Fog hid the armies from each other. Philip sent a covering force to the hills, which met Roman cavalry and light infantry by chance; each side sent reinforcements until both main bodies were committed. Flamininus placed his elephants in front of his right wing and led his left forward.",
+        "text": "Fog hid the armies from each other. Philip sent a covering force to the hills, which met Roman cavalry and light infantry by chance; each side sent reinforcements until both main bodies were committed. Flamininus placed his elephants in front of his right wing and led his left forward. Plutarch adds that on the eve of battle Philip addressed his men from a mound outside his camp that turned out to be a common grave, and that the omen so dismayed them that he put off battle that day; next morning, after a mild and damp night, mist filled the plain, and the parties sent out for ambush and reconnaissance blundered into each other near the hills.",
         "evidence": "fact",
         "refs": [
           {
@@ -3000,6 +3037,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3044,7 +3084,7 @@
       },
       {
         "title": "Outcome",
-        "text": "Philip escaped toward Tempe. Romans who went to plunder the Macedonian camp found the Aetolians there before them. Under the peace that followed, Philip had to evacuate Greece and Illyria, pay an indemnity and hand over his son Demetrius as a hostage.",
+        "text": "Philip escaped toward Tempe. Romans who went to plunder the Macedonian camp found the Aetolians there before them. Under the peace that followed, Philip had to evacuate Greece and Illyria, pay an indemnity and hand over his son Demetrius as a hostage. Plutarch puts the Macedonian losses at no fewer than 8,000 killed and 5,000 taken, and blames the Aetolians, busy plundering the camp, for Philip's escape. The Aetolians then claimed the victory, and an epigram by Alcaeus celebrating it with exaggerated numbers of dead annoyed Flamininus more than it did Philip, who answered it with a mocking couplet of his own. Plutarch gives the peace terms as an indemnity of a thousand talents, the surrender of all but ten ships and Demetrius as hostage.",
         "evidence": "fact",
         "refs": [
           {
@@ -3053,12 +3093,15 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In 196 BCE Flamininus declared the Greek cities free and autonomous. Livius notes that the withdrawal left a power vacuum that drew in Antiochus III, and that Greeks and Romans misread each other's obligations, leading to conflicts that ended with the sack of Corinth and annexation in 146.",
+        "text": "In 196 BCE Flamininus declared the Greek cities free and autonomous. Livius notes that the withdrawal left a power vacuum that drew in Antiochus III, and that Greeks and Romans misread each other's obligations, leading to conflicts that ended with the sack of Corinth and annexation in 146. Plutarch credits Flamininus with making peace in time, before Philip and Antiochus could join forces with Hannibal's advice, and with persuading the senate's commissioners to free Corinth, Chalcis and Demetrias, the cities Philip had called the fetters of Greece, before the proclamation of freedom at the Isthmian games.",
         "evidence": "fact",
         "refs": [
           {
@@ -3069,6 +3112,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3088,7 +3134,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "Polybius's comparison generalizes from an encounter battle fought in fog on broken ground. The accounts disagree on who led the decisive attack: Polybius names no tribune, while the passage of Plutarch quoted by Livius credits Flamininus himself. The Aetolians' plundering of the camp angered the Romans, according to Polybius.",
+        "text": "Polybius's comparison generalizes from an encounter battle fought in fog on broken ground. The accounts disagree on who led the decisive attack: Polybius names no tribune; Plutarch, read in full, has Flamininus ride across to his successful wing and lead it against the Macedonian left, but says only that some of the Romans then pursued while others fell on the flank of the Macedonians still fighting, without naming who led them. The Aetolians' plundering of the camp angered the Romans, according to Polybius. Plutarch writes as a biographer of Flamininus, stressing his love of honour and of Greek opinion, and his casualty figures are not confirmed by the other sources read.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -3097,12 +3143,15 @@
           {
             "source": 1,
             "locator": "18.26–32"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius is the main narrative and the basis of the legion-versus-phalanx comparison. Livius's article quotes Plutarch's Life of Flamininus and cites Hammond's study of the battlefield; Livy's account was not read.",
+        "text": "Polybius is the main narrative and the basis of the legion-versus-phalanx comparison. Livius's article quotes Plutarch's Life of Flamininus and cites Hammond's study of the battlefield; Livy's account was not read. Plutarch's Life of Flamininus, in the Loeb translation on LacusCurtius, gives the political background, the forces, the omen and the fog, the battle in outline, the quarrel with the Aetolians and the peace.",
         "evidence": "fact",
         "refs": [
           {
@@ -3111,6 +3160,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -3186,6 +3238,11 @@
         "title": "Pydna",
         "url": "https://www.livius.org/articles/place/pydna/",
         "publisher": "Livius.org (Jona Lendering)"
+      },
+      {
+        "title": "Polybius, Histories 29 (fragments; Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/29*.html",
+        "publisher": "LacusCurtius, University of Chicago"
       }
     ],
     "sections": [
@@ -3201,12 +3258,15 @@
       },
       {
         "title": "Political and strategic context",
-        "text": "Perseus held a fortified line by the sea at the foot of Mount Olympus. Plutarch says Aemilius learned of an unguarded pass and sent Scipio Nasica round by night; after Nasica drove off the force sent to stop him, Perseus fell back and chose to fight on the plain near Pydna.",
+        "text": "Perseus held a fortified line by the sea at the foot of Mount Olympus. Plutarch says Aemilius learned of an unguarded pass and sent Scipio Nasica round by night; after Nasica drove off the force sent to stop him, Perseus fell back and chose to fight on the plain near Pydna. The fragments of Polybius's account, preserved in Plutarch and in the Suda, add that Scipio Nasica volunteered first to lead the turning force and Fabius Maximus, Aemilius's eldest son, second; that Perseus learned of the turning movement only from a Cretan deserter; and that he then sent Milo with 10,000 foreign mercenaries and 2,000 Macedonians to hold the heights. Polybius says the Romans surprised this force asleep, while Nasica wrote that there was a sharp fight.",
         "evidence": "fact",
         "refs": [
           {
             "source": 1,
             "locator": "13–16"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3267,7 +3327,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "A lunar eclipse fell on the night before the battle; Plutarch says the Romans clashed bronze to call back the moon's light while the Macedonians read it as an omen for their king. On the afternoon of 22 June 168 BCE, the conventional date, a skirmish over a loose animal at the river drew in more and more troops. The phalanx advanced and at first pushed the Romans back, and the Paelignians suffered heavily. Then the phalanx lost its alignment and the Romans attacked into the gaps.",
+        "text": "A lunar eclipse fell on the night before the battle; Plutarch says the Romans clashed bronze to call back the moon's light while the Macedonians read it as an omen for their king. On the afternoon of 22 June 168 BCE, the conventional date, a skirmish over a loose animal at the river drew in more and more troops. The phalanx advanced and at first pushed the Romans back, and the Paelignians suffered heavily. Then the phalanx lost its alignment and the Romans attacked into the gaps. A fragment of Polybius on the eclipse says that the report spread that it portended the eclipse of a king, which heartened the Romans and discouraged the Macedonians, and adds that there are many empty things in war.",
         "evidence": "fact",
         "refs": [
           {
@@ -3277,12 +3337,15 @@
           {
             "source": 1,
             "locator": "17–21"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "As Plutarch describes it, Aemilius broke the battle into many separate fights, sending his units into the gaps opening in the phalanx rather than meeting it head-on. Perseus's own conduct is disputed.",
+        "text": "As Plutarch describes it, Aemilius broke the battle into many separate fights, sending his units into the gaps opening in the phalanx rather than meeting it head-on. Perseus's own conduct is disputed. Polybius records that Aemilius, who had never seen a phalanx before, often said afterwards in Rome that he had never seen anything more terrible, though he had witnessed and directed as many battles as any man. Of Perseus he writes that his courage broke down when the decisive moment came, and that at the very beginning of the battle he rode off to the town on the pretext of sacrificing to Heracles.",
         "evidence": "fact",
         "refs": [
           {
@@ -3292,6 +3355,9 @@
           {
             "source": 0,
             "locator": "44.41"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3327,7 +3393,7 @@
       },
       {
         "title": "Consequences",
-        "text": "The Antigonid kingdom ended. Macedonia was divided into four republics and annexed as a province in 148 BCE, and Pydna itself was looted. On the Senate's orders Aemilius's army plundered Epirus and enslaved its people. Perseus was led in Aemilius's triumph and died in Roman custody.",
+        "text": "The Antigonid kingdom ended. Macedonia was divided into four republics and annexed as a province in 148 BCE, and Pydna itself was looted. On the Senate's orders Aemilius's army plundered Epirus and enslaved its people. Perseus was led in Aemilius's triumph and died in Roman custody. Polybius preserves Aemilius's speech to his council with the captive Perseus before them, warning that the moments of greatest success are the time to remember the opposite extremes of fortune, and adds his own reflection, as one who says he witnessed the end of the Macedonian monarchy, on Demetrius of Phalerum's prophecy that fortune had only lent Macedon the wealth of Persia.",
         "evidence": "fact",
         "refs": [
           {
@@ -3339,6 +3405,9 @@
           {
             "source": 1,
             "locator": "29–34, 37"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -3359,7 +3428,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The opening differs between the accounts: Livy has a loose mule, Plutarch reports both a horse and an attack on foragers. Livy's text has a large gap in the middle of the narrative. Polybius, as cited by Plutarch, says Perseus left for the city on the pretext of a sacrifice, while Posidonius says he was injured and fought on. The notes to the translation question the traditional date of the eclipse. Ancient casualty figures are not repeated here.",
+        "text": "The opening differs between the accounts: Livy has a loose mule, Plutarch reports both a horse and an attack on foragers. Livy's text has a large gap in the middle of the narrative. Polybius, as cited by Plutarch, says Perseus left for the city on the pretext of a sacrifice, while Posidonius says he was injured and fought on. The notes to the translation question the traditional date of the eclipse. Ancient casualty figures are not repeated here. Polybius's book 29 survives only in fragments, chiefly quotations in Plutarch and the Suda, so its account of the battle itself is lost; what remains is his judgement on the two commanders, his version of the night march, and his moral reading of the fall of Macedon. He writes as a contemporary who says he saw the end of the Macedonian monarchy.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -3368,12 +3437,15 @@
           {
             "source": 1,
             "locator": "17–19"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Livy's account, which drew on Polybius, survives with a lacuna in Canon Roberts's translation on Livius. Plutarch cites Polybius, Posidonius and the letter of Scipio Nasica, who took part in the campaign. Livius's place articles supply the settlement of Macedonia.",
+        "text": "Livy's account, which drew on Polybius, survives with a lacuna in Canon Roberts's translation on Livius. Plutarch cites Polybius, Posidonius and the letter of Scipio Nasica, who took part in the campaign. Livius's place articles supply the settlement of Macedonia. The fragments of Polybius's book 29, in the Loeb translation on LacusCurtius, give the turning force and its opponents, the eclipse, Aemilius's view of the phalanx, Polybius's verdict on Perseus and Aemilius's speech on fortune.",
         "evidence": "fact",
         "refs": [
           {
@@ -3388,6 +3460,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -3430,7 +3505,7 @@
       {
         "name": "Perseus of Macedon",
         "objective": "Defend Macedonia by fighting on ground suited to the phalanx.",
-        "known": "The Romans had turned his position at Olympus.",
+        "known": "A Cretan deserter told him that the Romans were turning his position at Olympus; the force he sent to the heights was beaten.",
         "uncertainty": "Whether the phalanx could break the legions before it lost formation.",
         "constraints": "The outflanking of his line forced a battle on the plain.",
         "forces": "The phalanx, Thracians, mercenaries, light troops, elephants and cavalry including Cotys's Odrysians.",
@@ -4105,6 +4180,11 @@
         "title": "Parthian Empire",
         "url": "https://www.livius.org/articles/misc/parthian-empire/",
         "publisher": "Livius.org (Jona Lendering)"
+      },
+      {
+        "title": "Cassius Dio, Roman History 40 (Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/40*.html",
+        "publisher": "LacusCurtius, University of Chicago"
       }
     ],
     "sections": [
@@ -4120,7 +4200,7 @@
       },
       {
         "title": "Political and strategic context",
-        "text": "Crassus, one of the triumvirs, received Syria as his province in 55 BCE. Plutarch says he boasted of conquests as far as Bactria and India, and that Caesar encouraged the war and sent Gallic cavalry under Crassus's son Publius. Shahbazi notes that Crassus plundered temples at Jerusalem and Hierapolis during his first year in Syria.",
+        "text": "Crassus, one of the triumvirs, received Syria as his province in 55 BCE. Plutarch says he boasted of conquests as far as Bactria and India, and that Caesar encouraged the war and sent Gallic cavalry under Crassus's son Publius. Shahbazi notes that Crassus plundered temples at Jerusalem and Hierapolis during his first year in Syria. Cassius Dio says Crassus had no complaint against the Parthians and the war had not been assigned to him, but that he wanted glory and profit and expected Orodes, newly established, to be easy prey. He crossed the Euphrates the year before the battle, won over the Greek cities of Mesopotamia, but then went back to winter in Syria instead of pressing on, which Dio says gave the Parthians time to prepare.",
         "evidence": "fact",
         "refs": [
           {
@@ -4129,12 +4209,15 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Crassus aimed to strike toward Seleucia and Ctesiphon. King Artavasdes II of Armenia urged a route through the Armenian hills, where Parthian cavalry would be least effective; Crassus chose Mesopotamia, where he had garrisons. Orodes then invaded Armenia himself, while Surena waited in Mesopotamia with his own horsemen.",
+        "text": "Crassus aimed to strike toward Seleucia and Ctesiphon. King Artavasdes II of Armenia urged a route through the Armenian hills, where Parthian cavalry would be least effective; Crassus chose Mesopotamia, where he had garrisons. Orodes then invaded Armenia himself, while Surena waited in Mesopotamia with his own horsemen. Dio has Crassus intend to march down the Euphrates to Seleucia and then cross to Ctesiphon, until Abgarus of Osroene persuaded him to turn aside and attack Surena, who was near and, he said, had few men.",
         "evidence": "fact",
         "refs": [
           {
@@ -4143,6 +4226,9 @@
           },
           {
             "source": 0
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -4165,7 +4251,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Crassus led legions with cavalry and light infantry, together with Arab and Osrhoenian allies. Surena commanded his own levies: mailed cavalry and horse archers with a powerful compound bow, backed by a camel train loaded with arrows. Shahbazi notes that the Romans had no experience of such archery and, on foot, could neither escape nor catch the horsemen.",
+        "text": "Crassus led legions with cavalry and light infantry, together with Arab and Osrhoenian allies. Surena commanded his own levies: mailed cavalry and horse archers with a powerful compound bow, backed by a camel train loaded with arrows. Shahbazi notes that the Romans had no experience of such archery and, on foot, could neither escape nor catch the horsemen. Dio describes the Parthian way of war: no shields, mounted archers and armoured pikemen, droves of spare horses, and no campaigns in winter, when the damp slackens their bowstrings; almost invincible in their own country, but unable to wage a sustained offensive war abroad.",
         "evidence": "fact",
         "refs": [
           {
@@ -4174,6 +4260,9 @@
           {
             "source": 2,
             "locator": "21, 25"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -4193,7 +4282,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "Shahbazi dates the battle to the afternoon of 6 May 53 BCE, 9 June in the Roman calendar of the time. The Romans reached the Balikh tired, and Crassus pressed on rather than camp. The Parthians surrounded the square and kept shooting, their arrows resupplied from the camels. Publius led a sortie, was drawn away by a feigned retreat, surrounded and killed; the Parthians returned with his head on a lance and shot at the square until nightfall.",
+        "text": "Shahbazi dates the battle to the afternoon of 6 May 53 BCE, 9 June in the Roman calendar of the time. The Romans reached the Balikh tired, and Crassus pressed on rather than camp. The Parthians surrounded the square and kept shooting, their arrows resupplied from the camels. Publius led a sortie, was drawn away by a feigned retreat, surrounded and killed; the Parthians returned with his head on a lance and shot at the square until nightfall. In Dio's account the Parthians kept most of their army hidden in broken, wooded ground; the younger Crassus charged what he took for a small force, was drawn off by a feigned flight and cut down; the infantry then fought on, caught between the pikemen if they spread out and the archers if they closed up, and when Abgarus's Osroenians attacked their rear they wheeled back and forth until they could no longer move. Dio places the action at noon in midsummer, with heat, thirst and dust adding to the losses.",
         "evidence": "fact",
         "refs": [
           {
@@ -4202,6 +4291,9 @@
           {
             "source": 2,
             "locator": "23–26"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -4238,7 +4330,7 @@
       },
       {
         "title": "Outcome",
-        "text": "That night the legates led the army away to Carrhae, leaving the wounded, whom the Parthians killed or took prisoner. A further night march toward the Armenian hills failed for Crassus's own group. Surena offered a parley; a scuffle broke out, and Crassus and his officers were killed. His head and hand were sent to Orodes.",
+        "text": "That night the legates led the army away to Carrhae, leaving the wounded, whom the Parthians killed or took prisoner. A further night march toward the Armenian hills failed for Crassus's own group. Surena offered a parley; a scuffle broke out, and Crassus and his officers were killed. His head and hand were sent to Orodes. Dio says the Parthians broke off at nightfall because their pikes were bent and broken, their bowstrings snapped, their arrows spent and their men weary; they took no prisoners that day because the Romans still stood in their ranks. He describes the retreat to Carrhae, the full moon that betrayed the first attempt to escape, Cassius leading part of the army to Syria, and Crassus's death at the parley, either at the hands of one of his own men to save him from capture or of the enemy, adding the story, as some say, of molten gold poured into his mouth.",
         "evidence": "fact",
         "refs": [
           {
@@ -4250,6 +4342,9 @@
           },
           {
             "source": 1
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -4288,7 +4383,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "The traditional story blames Crassus's greed, a treacherous guide and a waterless desert. Shahbazi argues that the duplicity of Abgar of Osrhoene, Plutarch's Ariamnes, cannot be demonstrated, and Livius treats treachery and the desert as later excuses. Plutarch's narrative is a moral tale full of omens, though Shahbazi thinks it draws on a well-informed eyewitness. Plutarch's army sizes and losses, including his seven legions, are not repeated as fact, and the sources place the battlefield variously south and east of Carrhae.",
+        "text": "The traditional story blames Crassus's greed, a treacherous guide and a waterless desert. Shahbazi argues that the duplicity of Abgar of Osrhoene, Plutarch's Ariamnes, cannot be demonstrated, and Livius treats treachery and the desert as later excuses. Plutarch's narrative is a moral tale full of omens, though Shahbazi thinks it draws on a well-informed eyewitness. Plutarch's army sizes and losses, including his seven legions, are not repeated as fact, and the sources place the battlefield variously south and east of Carrhae. Dio is the clearest ancient witness for the treachery story: he calls Abgarus of Osroene the cause of the greatest harm, a secret Parthian partisan who diverted Crassus from the Euphrates and attacked the Romans in the battle, which Shahbazi and Livius doubt. His statement that the Parthian arrows ran out also sits uneasily with Plutarch's camel train of arrows, on which Livius rests the outcome. Dio's account is full of portents, including the eagle that would not move at the Euphrates crossing and Crassus's ill-omened promise that none of them would come back that way.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -4300,12 +4395,15 @@
           {
             "source": 2,
             "locator": "17–22"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Plutarch's Life of Crassus is the main narrative. Shahbazi's Encyclopaedia Iranica entry, read in a browser, evaluates it alongside Dio Cassius, whose account was not read here. Livius gives a shorter assessment of the supply and terrain arguments and the later course of the wars.",
+        "text": "Plutarch's Life of Crassus is the main narrative. Shahbazi's Encyclopaedia Iranica entry, read in a browser, evaluates it alongside Dio Cassius. Livius gives a shorter assessment of the supply and terrain arguments and the later course of the wars. Cassius Dio's Roman History 40, in the Loeb translation on LacusCurtius, gives the first invasion, the Parthian way of war, Abgarus's role, the battle, the retreat and Crassus's death; Shahbazi's evaluation of it can now be checked against the text.",
         "evidence": "fact",
         "refs": [
           {
@@ -4320,6 +4418,9 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 4
           }
         ]
       }
@@ -4350,7 +4451,7 @@
       {
         "name": "Marcus Licinius Crassus",
         "objective": "Win glory and conquests in the East by striking at Seleucia and Ctesiphon.",
-        "known": "His scouts found the land empty, and Arab and Osrhoenian allies offered to guide him.",
+        "known": "His scouts found the land empty, and Abgarus of Osroene, whom Dio calls a secret Parthian partisan, urged him to leave the Euphrates and attack Surena.",
         "uncertainty": "Where the Parthian army was and how it would fight; Shahbazi says he had no idea what the Parthians had prepared.",
         "constraints": "His Armenian ally was tied down by Orodes's invasion, and his army was built around heavy infantry.",
         "forces": "Legions, Gallic and other cavalry under Publius, light infantry and allied horsemen.",
@@ -6381,6 +6482,11 @@
         "title": "Cassius Dio, Roman History 50 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/50*.html",
         "publisher": "LacusCurtius, University of Chicago"
+      },
+      {
+        "title": "Velleius Paterculus, Roman History 2.84–87 (Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/2C*.html",
+        "publisher": "LacusCurtius, University of Chicago"
       }
     ],
     "sections": [
@@ -6437,7 +6543,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Antony had large, heavy warships carrying soldiers and archers; Plutarch says his crews were short and poorly trained, while Octavian's lighter ships were well manned. Agrippa, whom Octavian regarded as the better commander, led the fleet. The ancient fleet and army sizes are paper strengths and are not repeated here.",
+        "text": "Antony had large, heavy warships carrying soldiers and archers; Plutarch says his crews were short and poorly trained, while Octavian's lighter ships were well manned. Agrippa, whom Octavian regarded as the better commander, led the fleet. The ancient fleet and army sizes are paper strengths and are not repeated here. Velleius Paterculus names the commanders: on Octavian's side Marcus Lurius led the right wing and Arruntius the left, with Agrippa in charge of the whole battle at sea and Taurus commanding the army ashore; Antony's fleet was entrusted to Publicola and Sosius and his army to Canidius.",
         "evidence": "fact",
         "refs": [
           {
@@ -6449,6 +6555,9 @@
           },
           {
             "source": 2
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -6468,7 +6577,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "Agrippa's seizure of bases in the western Peloponnese and at Patras cut Antony's supply lines, and hunger wore down his army; allies such as Domitius, Amyntas and Deiotarus deserted. On 2 September 31 BCE the fleets engaged off the gulf. In Dio's account Antony's fleet drew up in dense array just outside the strait and waited; when Octavian bent his line into a crescent to envelop it, Antony advanced to meet him, and the lighter Caesarian ships fought the heavy Antonian galleys like cavalry against heavy infantry, ramming and backing off under showers of stones and arrows. Antony's centre broke through Agrippa's centre, Cleopatra's sixty ships passed through the gap and sailed south, and Antony followed with his own squadron.",
+        "text": "Agrippa's seizure of bases in the western Peloponnese and at Patras cut Antony's supply lines, and hunger wore down his army; allies such as Domitius, Amyntas and Deiotarus deserted. On 2 September 31 BCE the fleets engaged off the gulf. In Dio's account Antony's fleet drew up in dense array just outside the strait and waited; when Octavian bent his line into a crescent to envelop it, Antony advanced to meet him, and the lighter Caesarian ships fought the heavy Antonian galleys like cavalry against heavy infantry, ramming and backing off under showers of stones and arrows. Antony's centre broke through Agrippa's centre, Cleopatra's sixty ships passed through the gap and sailed south, and Antony followed with his own squadron. Velleius lists the defections before the battle, Amyntas, Dellius and Gnaeus Domitius among them, and Agrippa's storming of Leucas and capture of Patrae and Corinth, with two victories over the enemy fleet before the final battle. He has Cleopatra begin the flight and Antony follow her, and Antony's men fight on long after he had gone until Octavian, shouting that Antony had fled and promising pardon, persuaded them to surrender; the army ashore gave up when Canidius too fled.",
         "evidence": "fact",
         "refs": [
           {
@@ -6484,6 +6593,9 @@
           {
             "source": 3,
             "locator": "50.31–34"
+          },
+          {
+            "source": 4
           }
         ]
       },
@@ -6565,7 +6677,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether the escape was a planned breakout or a flight is debated: Livius treats it as a breakout that succeeded, while Plutarch presents Cleopatra's flight and Antony's pursuit of her as desertion of his men. Dio's narrative supports both readings: he describes the breakout as planned in council and disguised as preparation for battle, yet says Cleopatra, unable to bear the suspense, fled and that Antony followed believing her ships were beaten, and he explains her flight by her nature “as a woman and an Egyptian”, the hostile tradition at its plainest. Augustan propaganda, visible in Virgil and in monuments such as the Palestrina relief, cast the civil war as a foreign war and shaped later accounts. Plutarch's fleet and army figures are not repeated.",
+        "text": "Whether the escape was a planned breakout or a flight is debated: Livius treats it as a breakout that succeeded, while Plutarch presents Cleopatra's flight and Antony's pursuit of her as desertion of his men. Dio's narrative supports both readings: he describes the breakout as planned in council and disguised as preparation for battle, yet says Cleopatra, unable to bear the suspense, fled and that Antony followed believing her ships were beaten, and he explains her flight by her nature “as a woman and an Egyptian”, the hostile tradition at its plainest. Augustan propaganda, visible in Virgil and in monuments such as the Palestrina relief, cast the civil war as a foreign war and shaped later accounts. Plutarch's fleet and army figures are not repeated. Velleius gives the Augustan version at its most explicit: the victory was certain long before the battle, one side all ardour and the other dejection, Antony chose to be the companion of the fleeing queen rather than of his fighting soldiers, and no one was put to death after the victory. Writing as a partisan of Caesar's side, he is a witness to the official tradition rather than an independent account.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -6581,12 +6693,15 @@
           {
             "source": 3,
             "locator": "50.15, 50.33"
+          },
+          {
+            "source": 4
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Plutarch's Life of Antony and Cassius Dio's Roman History 50, in the Loeb translation on LacusCurtius, are the main narratives; Dio gives the Antonian council, Octavian's plans and the use of fire. Livius summarises Dio 50.32–35 and treats Virgil's Aeneid 8 and the commemorative monuments as evidence of propaganda.",
+        "text": "Plutarch's Life of Antony and Cassius Dio's Roman History 50, in the Loeb translation on LacusCurtius, are the main narratives; Dio gives the Antonian council, Octavian's plans and the use of fire. Livius summarises Dio 50.32–35 and treats Virgil's Aeneid 8 and the commemorative monuments as evidence of propaganda. Velleius Paterculus's Roman History 2.84–87, in the Loeb translation on LacusCurtius, gives the commanders, the defections, Agrippa's preliminary victories and the Augustan reading of the battle and its aftermath.",
         "evidence": "fact",
         "refs": [
           {
@@ -6602,6 +6717,9 @@
           {
             "source": 3,
             "locator": "50.14–35"
+          },
+          {
+            "source": 4
           }
         ]
       }

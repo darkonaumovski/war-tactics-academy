@@ -121,7 +121,7 @@ Weakest first within each period, four or five studies a batch, as in the P roun
 | X8    | Rome, Republic                 | Cynoscephalae, Pydna, Zama, Carrhae, Actium (done)                            |
 | X9    | Rome, Empire                   | Watling Street, the Milvian Bridge, Adrianople, the Catalaunian Plains (done) |
 | X10   | Other periods, weakest         | Breitenfeld, Adwa, Ain Jalut, Sekigahara (done)                                      |
-| X11   | Other periods, Asia and Europe | Panipat, Karnal, Hansan Island, Leuthen, Rymnik                               |
+| X11   | Other periods, Asia and Europe | Panipat, Karnal, Hansan Island, Leuthen, Rymnik (done)                               |
 | X12   | Other periods, remainder       | Constantinople, Arsuf, Mohi, Saratoga, Dien Bien Phu                          |
 
 After X12 every four-source study scoring 2 or more would have a specialist history or a primary text it lacked, and 51 of the 76 would list five sources.

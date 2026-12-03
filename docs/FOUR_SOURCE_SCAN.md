@@ -109,19 +109,19 @@ Halicarnassus, Eylau, Friedland, Maloyaroslavets, Marathon, Dara, Syrmia, Romani
 
 Weakest first within each period, four or five studies a batch, as in the P round. Each study gets its candidate, read in the passages that bear on it; the source is appended so existing references keep their numbers; the text is revised where the new source adds or disagrees, and any disagreement is stated on the page.
 
-| Batch | Period                         | Studies                                                                |
-| ----- | ------------------------------ | ---------------------------------------------------------------------- |
-| X1    | Second World War, Pacific      | Midway, Okinawa, Leyte Gulf, Pearl Harbor (done)                       |
-| X2    | Second World War, Europe       | Normandy, Barbarossa, Moscow (done)                                    |
-| X3    | First World War, West          | Jutland, Passchendaele, Amiens, the Somme, First Ypres (done)          |
-| X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli (done)                  |
-| X5    | Napoleon, 1793–1812            | Toulon, Arcole, Ulm, Smolensk (done)                                   |
-| X6    | Napoleon, 1809–1815            | Eckmühl, the Six Days, Waterloo (done)                                 |
-| X7    | Peninsular War                 | Bailén, Corunna, Talavera, Bussaco–Torres Vedras, Salamanca (done)     |
-| X8    | Rome, Republic                 | Cynoscephalae, Pydna, Zama, Carrhae, Actium (done)                     |
-| X9    | Rome, Empire                   | Watling Street, the Milvian Bridge, Adrianople, the Catalaunian Plains |
-| X10   | Other periods, weakest         | Breitenfeld, Adwa, Ain Jalut, Sekigahara                               |
-| X11   | Other periods, Asia and Europe | Panipat, Karnal, Hansan Island, Leuthen, Rymnik                        |
-| X12   | Other periods, remainder       | Constantinople, Arsuf, Mohi, Saratoga, Dien Bien Phu                   |
+| Batch | Period                         | Studies                                                                       |
+| ----- | ------------------------------ | ----------------------------------------------------------------------------- |
+| X1    | Second World War, Pacific      | Midway, Okinawa, Leyte Gulf, Pearl Harbor (done)                              |
+| X2    | Second World War, Europe       | Normandy, Barbarossa, Moscow (done)                                           |
+| X3    | First World War, West          | Jutland, Passchendaele, Amiens, the Somme, First Ypres (done)                 |
+| X4    | First World War, elsewhere     | Meuse-Argonne, Mojkovac, Tannenberg, Gallipoli (done)                         |
+| X5    | Napoleon, 1793–1812            | Toulon, Arcole, Ulm, Smolensk (done)                                          |
+| X6    | Napoleon, 1809–1815            | Eckmühl, the Six Days, Waterloo (done)                                        |
+| X7    | Peninsular War                 | Bailén, Corunna, Talavera, Bussaco–Torres Vedras, Salamanca (done)            |
+| X8    | Rome, Republic                 | Cynoscephalae, Pydna, Zama, Carrhae, Actium (done)                            |
+| X9    | Rome, Empire                   | Watling Street, the Milvian Bridge, Adrianople, the Catalaunian Plains (done) |
+| X10   | Other periods, weakest         | Breitenfeld, Adwa, Ain Jalut, Sekigahara                                      |
+| X11   | Other periods, Asia and Europe | Panipat, Karnal, Hansan Island, Leuthen, Rymnik                               |
+| X12   | Other periods, remainder       | Constantinople, Arsuf, Mohi, Saratoga, Dien Bien Phu                          |
 
 After X12 every four-source study scoring 2 or more would have a specialist history or a primary text it lacked, and 51 of the 76 would list five sources.

@@ -170,3 +170,32 @@ it("gives every extended-path lesson a diagram, seminar and traceable sources", 
     }
   }
 });
+it("gives profile bibliographies annotated, unique sources that include the linked one", () => {
+  const withBibliography = commanderSchema
+    .parse(commanders)
+    .filter((c) => c.bibliography);
+  expect(withBibliography.map((c) => c.slug)).toEqual([
+    "michel-ney",
+    "ulysses-s-grant",
+    "john-jellicoe",
+  ]);
+  for (const c of withBibliography) {
+    const list = c.bibliography!;
+    expect(list.length, c.slug).toBeGreaterThanOrEqual(3);
+    expect(new Set(list.map((s) => s.url)).size, c.slug).toBe(list.length);
+    expect(list[0].url, c.slug).toBe(c.source.url);
+  }
+  // A profile whose bibliography omits its linked source is rejected.
+  const [grant] = withBibliography.filter((c) => c.slug === "ulysses-s-grant");
+  expect(() =>
+    commanderSchema.parse([
+      {
+        ...grant,
+        bibliography: [
+          ...grant.bibliography!.slice(1),
+          { ...grant.bibliography![1], url: "https://example.org/other" },
+        ],
+      },
+    ]),
+  ).toThrow();
+});

@@ -391,6 +391,10 @@ The second step of Phase 4 of the marshals volume, which completes the revision 
 | Auguste Viesse de Marmont | Fondation Napoléon, “MARMONT, Auguste-Frédéric-Louis Viesse de”                 | Dunn-Pattison, ch. X; Las Cases; the Castiglione and Pyramids studies          | Linked to Castiglione, where the study places his horse artillery and Dunn-Pattison credits it, and to the Pyramids, where the study has him support the storming of Embabeh. The place of his death differs (Venice by the Fondation, Vienna by Dunn-Pattison) and both are given. Dunn-Pattison's figures for Salamanca and for the artillery reform are left out                                                                                                                                                                                                             |
 | Emmanuel de Grouchy       | “Grouchy, Emmanuel, Marquis de”, _Encyclopædia Britannica_, 11th edition (1911) | Dunn-Pattison, ch. XX; the Fondation Napoléon; Las Cases's account of Waterloo | Dunn-Pattison says he never regained his baton after 1815; the Britannica and the Fondation have him restored under Louis-Philippe. Both are given, and the earlier setback, which rested on the second view, is replaced. Dunn-Pattison dates his promotion to general of division to April 1795, the Britannica to 1793; the timeline gives no date. The count of his wounds at Novi differs between the sources and is not given. Waterloo stays unlinked, since he was not on the field                                                                                     |
 
+### Profile bibliographies, batch J0 (4 December 2026)
+
+A profile may now carry an annotated `bibliography` beside its linked `source`, which it lists first (see `docs/BIBLIOGRAPHY_SCAN.md` for the plan to give every profile one). The pilot gives one to Grant (Greene, his _Personal Memoirs_, the 1911 _Britannica_), Ney (Hourtoulle, Dunn-Pattison ch. VII, Kurtz in Britannica) and Jellicoe (Lambert, _The Grand Fleet, 1914–1916_, Scheer). The profile texts are unchanged; the sources read are recorded in `docs/SOURCE_AUDIT.md`.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.
@@ -404,7 +408,7 @@ The second step of Phase 4 of the marshals volume, which completes the revision 
 
 ## Next editorial work
 
-1. Add claim-level references and bibliography entries to every profile.
+1. Add claim-level references and bibliography entries to every profile (bibliographies begun in batch J0).
 2. Prioritize early Islamic, Mongol, southern African and Soviet historiography for specialist review.
 3. Add structured commands, campaigns, rank intervals and dated career events.
 4. Add portrait assets only after checking the actual file's license, authorship and provenance. This edition intentionally contains no unverified portraits.

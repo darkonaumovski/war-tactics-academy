@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Shield, Flag } from "lucide-react";
 import type {
   Battle,
-  BibliographyEntry,
   Campaign,
   CampaignDetails,
   Catalog,
@@ -18,6 +17,7 @@ import {
   SectionTitle,
   BattleCard,
   Breadcrumbs,
+  Bibliography,
   Sources,
 } from "../ui";
 import { academyLessonsUsing } from "../../lib/academy-links";
@@ -157,7 +157,10 @@ export function WarPage({ war: w, c }: { war: War; c: Catalog }) {
           : "The reading below comes from the linked battle studies and commander profiles; a dedicated war bibliography is future editorial work."}
       </p>
       {w.details?.bibliography && (
-        <Bibliography entries={w.details.bibliography} />
+        <Bibliography
+          title="War bibliography"
+          entries={w.details.bibliography}
+        />
       )}
       {!!sources.length && (
         <Sources
@@ -165,24 +168,6 @@ export function WarPage({ war: w, c }: { war: War; c: Catalog }) {
         />
       )}
     </div>
-  );
-}
-function Bibliography({ entries }: { entries: BibliographyEntry[] }) {
-  return (
-    <section className="sources bibliography" aria-labelledby="bibliography">
-      <h2 id="bibliography">War bibliography</h2>
-      <ol>
-        {entries.map((s) => (
-          <li key={s.url}>
-            <a href={s.url} target="_blank" rel="noreferrer">
-              {s.title}
-            </a>
-            <span>{s.publisher}</span>
-            <p>{s.note}</p>
-          </li>
-        ))}
-      </ol>
-    </section>
   );
 }
 export function CampaignPage({

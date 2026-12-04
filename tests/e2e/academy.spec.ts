@@ -1215,6 +1215,28 @@ test("commander portrait carries attribution and degrades if unavailable", async
     portrait.getByRole("link", { name: /Ulysses S. Grant portrait/ }),
   ).toBeVisible();
 });
+test("a profile with a bibliography lists it in place of its single source", async ({
+  page,
+}) => {
+  await page.goto("/commanders/ulysses-s-grant");
+  const bibliography = page.locator("section.bibliography");
+  await expect(
+    page.getByRole("heading", { name: "Profile bibliography" }),
+  ).toBeVisible();
+  await expect(bibliography.locator("li")).toHaveCount(3);
+  await expect(bibliography.locator("li").first()).toContainText(
+    "Encyclopedia Virginia",
+  );
+  await expect(
+    page.getByRole("heading", { name: "Sources & further reading" }),
+  ).toHaveCount(0);
+  // A profile without one keeps its single linked source.
+  await page.goto("/commanders/napoleon-bonaparte");
+  await expect(
+    page.getByRole("heading", { name: "Sources & further reading" }),
+  ).toBeVisible();
+  await expect(page.locator("section.bibliography")).toHaveCount(0);
+});
 test("commander profile shows its command record and role filter", async ({
   page,
 }) => {

@@ -5,6 +5,7 @@ import {
   SectionTitle,
   BattleCard,
   Breadcrumbs,
+  Bibliography,
   Sources,
   Empty,
   EngagementTimeline,
@@ -94,10 +95,12 @@ export function CommanderPage({
           {x.details && <p className="profile-titles">{x.details.titles}</p>}
           <span className="editorial-note">
             Editorial status: concise profile. The chronology and command record
-            summarize well-established events; the reading below offers further
-            context but is not a citation for every entry, and claim-by-claim
-            review remains future editorial work. Assessments are
-            interpretations, not performance ratings. Profiles without an
+            summarize well-established events;{" "}
+            {x.bibliography
+              ? "the bibliography below lists the sources read for the profile, with a note on what each covers, but is not a citation for every entry,"
+              : "the reading below offers further context but is not a citation for every entry,"}{" "}
+            and claim-by-claim review remains future editorial work. Assessments
+            are interpretations, not performance ratings. Profiles without an
             attributed public-domain portrait use a monogram, which is a graphic
             identifier, not a likeness.
           </span>
@@ -184,7 +187,11 @@ export function CommanderPage({
           Compare historical approaches ↔
         </Link>
       </div>
-      <Sources sources={[x.source]} />
+      {x.bibliography ? (
+        <Bibliography title="Profile bibliography" entries={x.bibliography} />
+      ) : (
+        <Sources sources={[x.source]} />
+      )}
     </div>
   );
 }

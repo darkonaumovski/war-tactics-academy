@@ -60,6 +60,8 @@ export type Commander = {
   legacy: string;
   battleSlugs: string[];
   source: Source;
+  // Sources read for the profile, each with a note; includes `source`.
+  bibliography?: BibliographyEntry[];
   editorialStatus?: string;
   details?: CommanderDetails;
 };

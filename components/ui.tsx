@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, MapPin, BookOpen } from "lucide-react";
-import type { Battle, Campaign, Source } from "../lib/types";
+import type { Battle, BibliographyEntry, Campaign, Source } from "../lib/types";
 import type { BattleListing, CommanderListing } from "../lib/projections";
 import { formatYear } from "../lib/logic";
 import { CardMap } from "./cartography";
@@ -172,6 +172,32 @@ export function Sources({ sources }: { sources: Source[] }) {
               {s.title}
             </a>
             <span>{s.publisher}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+// An annotated list of sources that were read, each with a note on what it
+// covers and where its limits lie: a war bibliography or a profile bibliography.
+export function Bibliography({
+  title,
+  entries,
+}: {
+  title: string;
+  entries: BibliographyEntry[];
+}) {
+  return (
+    <section className="sources bibliography" aria-labelledby="bibliography">
+      <h2 id="bibliography">{title}</h2>
+      <ol>
+        {entries.map((s) => (
+          <li key={s.url}>
+            <a href={s.url} target="_blank" rel="noreferrer">
+              {s.title}
+            </a>
+            <span>{s.publisher}</span>
+            <p>{s.note}</p>
           </li>
         ))}
       </ol>

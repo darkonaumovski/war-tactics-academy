@@ -4,6 +4,10 @@ export const sourceSchema = z.object({
   url: z.url().refine((v) => v.startsWith("https://")),
   publisher: z.string(),
 });
+// A source that was read, with a note on what it covers and its limits.
+export const bibliographyEntrySchema = sourceSchema.extend({
+  note: z.string().min(40),
+});
 const chronologySchema = z
   .array(z.object({ date: z.string().min(1), event: z.string().min(1) }))
   .min(1);
@@ -57,38 +61,49 @@ export const researchSchema = z.array(
   }),
 );
 export const commanderSchema = z.array(
-  z.object({
-    slug: z.string(),
-    name: z.string(),
-    years: z.string(),
-    state: z.string(),
-    eraId: z.string(),
-    role: z.string(),
-    summary: z.string(),
-    approach: z.string(),
-    strength: z.string(),
-    limitation: z.string(),
-    legacy: z.string(),
-    battleSlugs: z.array(z.string()),
-    source: sourceSchema,
-    editorialStatus: z.string().optional(),
-    details: z
-      .object({
-        category: z.enum([
-          "Ruler-commander",
-          "Field commander",
-          "Naval commander",
-          "Staff planner",
-          "Coalition and theater commander",
-        ]),
-        titles: z.string().min(1),
-        principalCommands: z.array(z.string().min(1)).min(1),
-        timeline: chronologySchema.min(4),
-        notableDecision: z.string().min(1),
-        setback: z.string().min(1),
-      })
-      .optional(),
-  }),
+  z
+    .object({
+      slug: z.string(),
+      name: z.string(),
+      years: z.string(),
+      state: z.string(),
+      eraId: z.string(),
+      role: z.string(),
+      summary: z.string(),
+      approach: z.string(),
+      strength: z.string(),
+      limitation: z.string(),
+      legacy: z.string(),
+      battleSlugs: z.array(z.string()),
+      source: sourceSchema,
+      bibliography: z.array(bibliographyEntrySchema).min(3).optional(),
+      editorialStatus: z.string().optional(),
+      details: z
+        .object({
+          category: z.enum([
+            "Ruler-commander",
+            "Field commander",
+            "Naval commander",
+            "Staff planner",
+            "Coalition and theater commander",
+          ]),
+          titles: z.string().min(1),
+          principalCommands: z.array(z.string().min(1)).min(1),
+          timeline: chronologySchema.min(4),
+          notableDecision: z.string().min(1),
+          setback: z.string().min(1),
+        })
+        .optional(),
+    })
+    // A profile bibliography lists each source once and includes the linked one.
+    .refine(
+      (c) =>
+        !c.bibliography ||
+        (new Set(c.bibliography.map((s) => s.url)).size ===
+          c.bibliography.length &&
+          c.bibliography.some((s) => s.url === c.source.url)),
+      "Profile bibliography must list unique sources, including the linked one",
+    ),
 );
 export const warDetailsSchema = z.record(
   z.string(),

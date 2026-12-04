@@ -203,53 +203,17 @@ describe("campaign narratives", () => {
 });
 
 describe("war bibliographies", () => {
-  it("have annotated, unique https sources", () => {
-    const withBibliography = Object.entries(warDetails).filter(
-      ([, d]) => d.bibliography,
-    );
-    expect(withBibliography.map(([slug]) => slug)).toEqual([
-      "greco-persian",
-      "alexander",
-      "punic",
-      "macedonian-wars",
-      "gallic",
-      "roman-parthian",
-      "roman-civil-wars",
-      "roman-germanic",
-      "roman-britain",
-      "jewish-roman",
-      "han",
-      "tetrarchy-civil-wars",
-      "gothic-war",
-      "hunnic-invasions",
-      "byzantine-sasanian-527",
-      "byzantine-arab",
-      "norman",
-      "crusades",
-      "mongol-jin",
-      "mongol-europe",
-      "mongol",
-      "hundred-years",
-      "ottoman",
-      "mughal",
-      "sengoku",
-      "imjin",
-      "thirty-years",
-      "maratha-bijapur",
-      "spanish-succession",
-      "nader-india",
-      "seven-years",
-      "french-revolutionary",
-      "napoleonic",
-      "ww1",
-      "ww2",
-    ]);
-    for (const [, d] of withBibliography) {
-      const list = d.bibliography!;
-      expect(new Set(list.map((s) => s.url)).size).toBe(list.length);
-      for (const s of list) {
-        expect(s.url).toMatch(/^https:\/\//);
-        expect(s.note.length).toBeGreaterThan(40);
+  it("give every war page annotated, unique https sources", () => {
+    const entries = Object.entries(warDetails);
+    expect(entries).toHaveLength(43);
+    for (const [slug, d] of entries) {
+      const list = d.bibliography;
+      expect(list, slug).toBeDefined();
+      expect(list!.length, slug).toBeGreaterThanOrEqual(3);
+      expect(new Set(list!.map((s) => s.url)).size, slug).toBe(list!.length);
+      for (const s of list!) {
+        expect(s.url, slug).toMatch(/^https:\/\//);
+        expect(s.note.length, slug).toBeGreaterThan(40);
       }
     }
   });

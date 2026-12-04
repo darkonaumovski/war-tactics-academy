@@ -2808,3 +2808,20 @@ The third batch of the round planned in `docs/BIBLIOGRAPHY_SCAN.md`. Nine war pa
 | Seven Years' War               | Frederick II, _History of the Seven Years War_ (1789); Britannica, "The course of the Seven Years' War"; the Deutsche Biographie on Charles of Lorraine |
 
 Choices. Coxe was read in volume 1 of the 1847 edition: the 1820 copy named in the scan is the last volume, whose Blenheim hits are index entries. The Thirty Years' War page has no primary text; Dodge is its specialist history. The notes state where sources disagree: Rushbrook Williams dates Panipat to 21 April 1526 and Iranica to the 20th; Britannica dates the Austrian capture of Breslau to 22 November 1757 and the biography of Charles of Lorraine to the 24th; Sarkar rejects as fabrications the later Maratha chronicles that Sen prints beside Sabhasad.
+
+## War bibliographies, batch J3: 1775 to 1954 (4 December 2026)
+
+The fourth batch of the round planned in `docs/BIBLIOGRAPHY_SCAN.md`, and the last for the war pages: with it all 43 have an annotated bibliography, and the unit test now requires one of at least three entries on every war page. Eight pages gain three or four entries each, every one re-read on 4 December for the passages its note describes.
+
+| War page                       | Entries                                                                                                                                                           |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| American War of Independence   | the Office of the Historian on the French alliance; Burgoyne, _A State of the Expedition_ (1780); Eelking's Riedesel, trans. Stone (1868)                         |
+| Russo-Turkish War of 1787–1791 | Petrushevsky vol. 1 (1884); Suvorov's autobiography (1790); the Deutsche Biographie on the Prince of Coburg                                                       |
+| Second Anglo-Maratha War       | Sardesai vol. 3 (1948); Gurwood vol. 2; Grant Duff vol. 3                                                                                                         |
+| American Civil War             | the 1911 _Britannica_ (Atkinson); Grant's _Personal Memoirs_; Sherman's _Memoirs_; Davis, _The Rise and Fall of the Confederate Government_ vol. 2                |
+| Franco-Prussian War            | Moltke, _The Franco-German War_; Wimpffen, _Sedan_; Ducrot, _La journée de Sedan_                                                                                 |
+| First Italo-Ethiopian War      | Baratieri, _Memorias_ (1902); Tiruneh's pictorial history (Library of Congress); Treccani on Baratieri                                                            |
+| Russo-Japanese War             | the 1911 _Britannica_, "Russo-Japanese War", new; Semenoff, _The Battle of Tsu-shima_ (Lindsay's translation, 1917 printing), new; Kawano in the JACAR newsletter |
+| First Indochina War            | Giáp, _Dien Bien Phu_ (1964); FRUS 1952–1954 vol. XIII part 1; the Office of the Historian on Dien Bien Phu                                                       |
+
+Choices. The Ministère des Armées page on Indochina in 1954 returned nothing to a script, so the Indochina page uses the two State Department sources and Giáp. The Office of the Historian's page says the siege was led by Ho Chi Minh; its note says the field commander was Giáp. Davis's note names his book as a founding text of the Lost Cause view, which the site does not adopt. In the Internet Archive copy of Ducrot's book, his narrative begins after a long preface signed 18 September 1871 that lists Wimpffen's five charges; the note describes that preface and narrative. Gutenberg's main site still answered 503, so Moltke, Sherman and Davis were read on the PGLAF mirror.

@@ -1471,6 +1471,30 @@ export const warDetails: Record<string, WarDetails> = {
       ["1781", "British surrender at Yorktown"],
       ["1783", "Treaty of Paris"],
     ),
+    bibliography: [
+      {
+        title:
+          "French Alliance, French Assistance, and European Diplomacy during the American Revolution",
+        url: "https://history.state.gov/milestones/1776-1783/french-alliance",
+        publisher: "U.S. Department of State, Office of the Historian",
+        note: "The war’s diplomacy in the State Department’s retired Milestones series: France’s secret aid through Silas Deane, Franklin’s mission and Vergennes’s hesitation, ended by news of the British surrender at Saratoga in December 1777 and the treaties of February 1778. A short official overview, no longer maintained.",
+      },
+      {
+        title:
+          "A State of the Expedition from Canada, as Laid before the House of Commons (1780)",
+        url: "https://archive.org/details/stateofexpeditio00burg",
+        publisher:
+          "Internet Archive (John Burgoyne; University of Pittsburgh copy)",
+        note: "Burgoyne’s defence of his campaign before the House of Commons, with the evidence of his officers and his own commentary. His introduction says he writes to justify himself, and it is to be read as his apologia.",
+      },
+      {
+        title:
+          "Max von Eelking, Memoirs, and Letters and Journals, of Major General Riedesel during his Residence in America, trans. William L. Stone, vol. 1 (Albany: J. Munsell, 1868)",
+        url: "https://archive.org/details/memoirslettersjo01eelkuoft",
+        publisher: "Internet Archive",
+        note: "Max von Eelking’s life of the commander of Burgoyne’s German troops, built on the journals of Riedesel and his officers, in William L. Stone’s translation. Stone, who walked the battlefields with the journals and the British engineer’s maps, judged it the fullest account of the campaign.",
+      },
+    ],
   },
   "russo-turkish-1787": {
     participants: [
@@ -1490,6 +1514,29 @@ export const warDetails: Record<string, WarDetails> = {
       ["22 September 1789", "Battle of Rymnik"],
       ["27 July 1790", "Reichenbach Convention pushes Austria toward peace"],
     ),
+    bibliography: [
+      {
+        title:
+          "A. F. Petrushevsky, Generalissimus knyaz Suvorov (Генералиссимус князь Суворов), vol. 1 (1884), in Russian",
+        url: "https://archive.org/details/generalisimusknjazsuvorovt182",
+        publisher: "Internet Archive",
+        note: "The standard nineteenth-century Russian life of Suvorov, whose first volume follows his part in the war of 1787–1791 from Kinburn and Ochakov to Rymnik and Izmail. In Russian.",
+      },
+      {
+        title:
+          "Alexander Suvorov, Автобиография (Autobiography, 1790), in Russian",
+        url: "https://ru.wikisource.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B1%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_(%D0%A1%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D0%B2)",
+        publisher: "Wikisource (Russian)",
+        note: "Suvorov’s own statement of his family and services, written at Maximeni in Moldavia in October 1790 for the diploma that made him Count Suvorov-Rymniksky. Brief and self-presented, it is his record of the war to that date. In Russian.",
+      },
+      {
+        title:
+          "Friedrich Josias, Prinz von Sachsen-Coburg-Saalfeld (Deutsche Biographie)",
+        url: "https://www.deutsche-biographie.de/sfz17465.html",
+        publisher: "Deutsche Biographie",
+        note: "The German biography of Prince Josias of Coburg, the Austrian commander who fought beside Suvorov: the capture of Khotyn in 1788, Focșani with Suvorov, the victory it calls Martinestie in September 1789, credited to the prince, and his entry into Bucharest. The Austrian side, in German.",
+      },
+    ],
   },
   "french-revolutionary": {
     participants: [
@@ -1595,6 +1642,29 @@ export const warDetails: Record<string, WarDetails> = {
         "Lake fails before Bharatpur; Lord Wellesley resigns; Holkar makes peace at Rajghat",
       ],
     ),
+    bibliography: [
+      {
+        title:
+          "Govind Sakharam Sardesai, New History of the Marathas, vol. III: Sunset over Maharashtra, 1772–1848 (Bombay: Phoenix Publications, 1948)",
+        url: "https://archive.org/details/dli.ernet.236034",
+        publisher: "Internet Archive (Digital Library of India)",
+        note: "The Maratha side of the war in the last volume of G. S. Sardesai’s history, from 1772 to the end of the Peshwas: Bajirao II, the British alliances and, in 1803, Wellesley’s capture of Ahmednagar and his victories at Assaye and Argaon.",
+      },
+      {
+        title:
+          "The Dispatches of Field Marshal the Duke of Wellington, comp. John Gurwood, new ed., vol. II (London: John Murray, 1837)",
+        url: "https://archive.org/details/in.ernet.dli.2015.76894",
+        publisher: "Internet Archive (Digital Library of India)",
+        note: "Arthur Wellesley’s own letters and orders from the Deccan, including his despatch on Assaye: how he found the Maratha infantry by the Kaitna, crossed at a ford beyond their left and formed his lines. The British commander’s account, written at the time.",
+      },
+      {
+        title:
+          "James Grant Duff, A History of the Mahrattas, vol. III (1826; Calcutta: R. Cambray, 1918)",
+        url: "https://archive.org/details/historyofthemahr030602mbp",
+        publisher: "Internet Archive",
+        note: "The last volume of Grant Duff’s history, built on the Maratha state papers he was given after 1818, which narrates the war of 1803 and Assaye.",
+      },
+    ],
   },
   napoleonic: {
     participants: [
@@ -1731,6 +1801,33 @@ export const warDetails: Record<string, WarDetails> = {
       ["April 1865", "Lee surrenders at Appomattox"],
       ["December 1865", "Thirteenth Amendment abolishes slavery"],
     ),
+    bibliography: [
+      {
+        title: "“American Civil War”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/American_Civil_War",
+        publisher: "Wikisource",
+        note: "Charles Francis Atkinson’s military narrative of the whole war, from Fort Sumter to the surrenders of 1865, by a British writer who treats it as a struggle of armed nations. Its bibliography ranks the histories and memoirs of its day and warns that the contemporary accounts must be read with caution.",
+      },
+      {
+        title: "Personal Memoirs of U. S. Grant, 2 vols. (1885–1886)",
+        url: "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant",
+        publisher: "Wikisource",
+        note: "Grant’s own account to the end of the war, written in 1884–1885 as he was dying. His preface says his sons checked the facts against the records but that the comments are his own and show how he saw events. Five studies of this war cite its chapters.",
+      },
+      {
+        title: "Memoirs of General William T. Sherman",
+        url: "https://www.gutenberg.org/ebooks/4361",
+        publisher: "Project Gutenberg",
+        note: "Sherman’s memoirs in the revised second edition, through the Atlanta campaign and the march to the sea. His preface disclaims the role of historian, calls him a witness before the tribunal of history and invites others to publish their own versions.",
+      },
+      {
+        title:
+          "Jefferson Davis, The Rise and Fall of the Confederate Government, vol. 2 (1881)",
+        url: "https://www.gutenberg.org/ebooks/42315",
+        publisher: "Project Gutenberg",
+        note: "The Confederate president’s history, whose second volume runs from the end of 1861 to the fall of the Confederacy. It argues the Confederate case and presents the war as Northern subjugation; it is a founding text of the Lost Cause view, which the site does not adopt.",
+      },
+    ],
   },
   "franco-prussian": {
     participants: [
@@ -1752,6 +1849,29 @@ export const warDetails: Record<string, WarDetails> = {
         "Treaty of Frankfurt; France cedes Alsace and part of Lorraine",
       ],
     ),
+    bibliography: [
+      {
+        title:
+          "The Franco-German War of 1870–71, translation revised by Archibald Forbes (1893)",
+        url: "https://www.gutenberg.org/ebooks/36209",
+        publisher: "Project Gutenberg (Helmuth von Moltke)",
+        note: "Moltke’s own history of the war, written in 1887–1888 at Creisau, although he disliked memoirs and held that what mattered was in the General Staff’s archives. A brief, impersonal narrative by the Prussian chief of staff.",
+      },
+      {
+        title:
+          "Emmanuel-Félix de Wimpffen, Sedan (Paris: Librairie internationale, 1871), in French",
+        url: "https://archive.org/details/sedan00wimp",
+        publisher: "Internet Archive",
+        note: "The defence of the general who took command at Sedan on the day of the battle. Wimpffen complains that his report was suppressed through Ducrot’s protector and that he was refused the court-martial he asked for. In French.",
+      },
+      {
+        title:
+          "Auguste Ducrot, La journée de Sedan (Paris: Dentu, 1871), in French",
+        url: "https://archive.org/details/lajournedesedan00ducrgoog",
+        publisher: "Internet Archive",
+        note: "Ducrot’s reply of September 1871, answering Wimpffen’s charges point by point: that by false manoeuvres he had compromised the day, left the field early, disobeyed the commander-in-chief and urged the emperor to surrender. Read with Wimpffen, it shows the French commanders’ quarrel over who lost the battle. In French.",
+      },
+    ],
   },
   "italo-ethiopian-1895": {
     participants: [
@@ -1776,6 +1896,29 @@ export const warDetails: Record<string, WarDetails> = {
       ["1 March 1896", "Battle of Adwa"],
       ["October 1896", "Treaty of Addis Ababa"],
     ),
+    bibliography: [
+      {
+        title:
+          "Oreste Baratieri, Memorias: campaña italiana en África, 1892–1896, trans. Aurelio Garcialavín (Madrid, 1902), in Spanish",
+        url: "https://archive.org/details/memoriascampaa00bara",
+        publisher: "Internet Archive",
+        note: "The Italian commander’s own history of the colony and the war, written in retirement after Adwa as, he says, an examination of conscience. The defeated general’s case, in the Spanish translation.",
+      },
+      {
+        title:
+          "Emperor Menelik II of Ethiopia and the Battle of Adwa: A Pictorial History",
+        url: "https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/",
+        publisher: "Library of Congress (Fentahun Tiruneh)",
+        note: "Fentahun Tiruneh’s illustrated essay from the Library of Congress’s Ethiopian collection: Menelik’s coronation, the Treaty of Wuchale of 1889 whose failure led to war, and images of the battle, among them Shibru Nuru’s painting of 1975. The Ethiopian side and its memory.",
+      },
+      {
+        title:
+          "Baratieri, Oreste (Dizionario Biografico degli Italiani), in Italian",
+        url: "https://www.treccani.it/enciclopedia/oreste-baratieri_(Dizionario-Biografico)/",
+        publisher: "Treccani",
+        note: "The Italian national biography of Baratieri, which follows his African command from Cassala through Coatit and Senafè to the advance on Adua, and the tension between Crispi’s colonial ambitions and Sonnino’s economies that bore on his decisions. In Italian.",
+      },
+    ],
   },
   "russo-japanese": {
     participants: [
@@ -1792,6 +1935,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["May 1905", "Battle of Tsushima"],
       ["September 1905", "Treaty of Portsmouth"],
     ),
+    bibliography: [
+      {
+        title: "“Russo-Japanese War”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Russo-Japanese_War",
+        publisher: "Wikisource",
+        note: "A narrative of the whole war on land and at sea, from Russia’s seizure of Port Arthur and the rivalry over Korea and Manchuria to Mukden, with the Baltic fleet’s voyage and the battle in the strait of Tsushima, where Togo concentrated his fire on each Russian ship in turn.",
+      },
+      {
+        title:
+          "Vladimir Semenoff, The Battle of Tsu-shima between the Japanese and Russian Fleets, fought on 27th May 1905, trans. A. B. Lindsay (New York: Dutton, 1917)",
+        url: "https://archive.org/details/battleoftsushima027406mbp",
+        publisher: "Internet Archive",
+        note: "The battle seen from the Russian flagship Suvorov by a naval officer who survived it, written from notes taken during the engagement and first published in English in 1906. Vivid on the damage and the crews’ endurance and, as its preface warns, vague on the fleets’ manoeuvres.",
+      },
+      {
+        title: "The Battle of Tsushima and Okinoshima",
+        url: "https://www.jacar.go.jp/wp/newsletter_en/newsletter_047e/newsletter_etc2_047e/",
+        publisher:
+          "JACAR Newsletter 47, Japan Center for Asian Historical Records (Kawano Yasuhiro, 2025)",
+        note: "An archival feature of 2025 on Okinoshima, the island nearest the battle: the watch posts and cables that relayed the fight to Imperial Headquarters, and the accounts of people on the island who watched it. The Japanese side, from the shore.",
+      },
+    ],
   },
   ww1: {
     participants: [
@@ -2152,5 +2317,27 @@ export const warDetails: Record<string, WarDetails> = {
       ["March–May 1954", "Siege of Điện Biên Phủ"],
       ["July 1954", "Geneva agreements"],
     ),
+    bibliography: [
+      {
+        title:
+          "Võ Nguyên Giáp, Dien Bien Phu, 3rd edition (Hanoi: Foreign Languages Publishing House, 1964)",
+        url: "https://archive.org/details/dien-bien-phu-vo-nguyen-giap",
+        publisher: "Internet Archive",
+        note: "The Viet Minh commander’s own account, published in Hanoi ten years after the battle with a foreword presenting it as the leading actor’s answer to why a peasant army defeated a modern one. The victors’ official account, to be read with the American and French records.",
+      },
+      {
+        title:
+          "Foreign Relations of the United States, 1952–1954, Indochina, Volume XIII, Part 1",
+        url: "https://history.state.gov/historicaldocuments/frus1952-54v13p1",
+        publisher: "Office of the Historian, U.S. Department of State",
+        note: "The State Department’s documentary edition, edited by Neil H. Petersen (1982): policy papers, telegrams, briefings and National Security Council meetings on Indochina, including the French requests for help during the siege. The American side.",
+      },
+      {
+        title: "Dien Bien Phu & the Fall of French Indochina, 1954",
+        url: "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+        publisher: "U.S. Department of State, Office of the Historian",
+        note: "A short overview from the State Department’s retired Milestones series that places the siege in France’s colonial retreat and the growth of American commitment. It says the siege was led by Ho Chi Minh; the commander in the field was Giáp.",
+      },
+    ],
   },
 };

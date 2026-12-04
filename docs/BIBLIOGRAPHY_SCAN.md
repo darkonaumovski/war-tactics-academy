@@ -285,7 +285,7 @@ Batch letter J, because B (bibliography), F, P, W, X and most others are taken. 
 | Batch | Scope                                                         | Pages                                                                                                                                       |
 | ----- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | J0    | Format and pilot (done)                                       | Grant, Ney, Jellicoe                                                                                                                        |
-| J1    | War pages, antiquity to 1453 (10)                             | Greco-Persian, late Han, Byzantine–Sasanian, Arab–Byzantine, Norman conquest, Crusades, the three Mongol wars, Hundred Years' War           |
+| J1    | War pages, antiquity to 1453 (10, done)                       | Greco-Persian, late Han, Byzantine–Sasanian, Arab–Byzantine, Norman conquest, Crusades, the three Mongol wars, Hundred Years' War           |
 | J2    | War pages, 1453–1763 (9)                                      | Ottoman expansion, Mughal rule, unification of Japan, Imjin, Thirty Years', Bijapur, Spanish Succession, Nader Shah, Seven Years'           |
 | J3    | War pages, 1775–1954 (8)                                      | American Independence, Russo-Turkish, Second Anglo-Maratha, American Civil War, Franco-Prussian, Italo-Ethiopian, Russo-Japanese, Indochina |
 | J4    | New source: antiquity (5)                                     | Antipater, Augustus, Agrippa, Arminius, Aetius                                                                                              |
@@ -308,5 +308,7 @@ Batch letter J, because B (bibliography), F, P, W, X and most others are taken. 
 | J21   | Ready: the Mongols to Suvorov (12)                            | as in the table above                                                                                                                       |
 | J22   | Ready: the nineteenth century and the Central Powers (14)     | as in the table above                                                                                                                       |
 | J23   | Ready: the world wars and after (15)                          | as in the table above                                                                                                                       |
+
+In J1 the Froissart candidate turned out to be the last volume of the 1808 edition, whose hits on Crécy and Poitiers come from its general index; volume 1 of the 1844 edition (`chroniclesofengl01froi1`), which narrates them, was used instead.
 
 After J23 every profile and every war page would have an annotated bibliography of at least three sources, each read for what its note says. The "Further reading" link on the comparison page would still show one source per profile; whether it should point to the bibliography instead is left to J0.

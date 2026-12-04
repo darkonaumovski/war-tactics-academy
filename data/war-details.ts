@@ -24,6 +24,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["478/477 BCE", "Delian League formed under Athenian leadership"],
       ["c. 449 BCE", "Reported Peace of Callias (its historicity is debated)"],
     ),
+    bibliography: [
+      {
+        title:
+          "Herodotus, The History of Herodotus, vol. 2 (trans. G. C. Macaulay)",
+        url: "https://www.gutenberg.org/ebooks/2456",
+        publisher: "Project Gutenberg",
+        note: "Books 5–9 of the only continuous ancient narrative of the wars, from the Ionian revolt through Marathon, Thermopylae, Salamis and Plataea to the Athenians’ return from Sestos. Book 6 tells the campaign of 490 BCE from the Athenian side, with the generals divided until Miltiades wins the polemarch Callimachus’s vote for battle. Later accounts depend on it.",
+      },
+      {
+        title:
+          "Pausanias, Description of Greece 1.32.3–7, trans. W. H. S. Jones",
+        url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=32",
+        publisher: "Perseus Digital Library, Tufts University",
+        note: "A traveller’s description of the battlefield in the second century CE: the grave of the Athenians with their names listed by tribe, and a second grave for the Plataeans and for slaves, who, he says, then fought beside their masters for the first time. A witness to memory and monuments rather than to the battle.",
+      },
+      {
+        title: "“Marathon”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marathon",
+        publisher: "Wikisource",
+        note: "A modern synthesis by M. O. B. Caspari that follows Herodotus, gives Miltiades the leading part and repeats the figures of 6,400 Persian and 192 Athenian dead, with E. A. Gardner on the excavation of the burial mound in 1891–1892. It warns that the ancient sources leave the details of the battle and the Persian plan unclear.",
+      },
+    ],
   },
   alexander: {
     participants: [
@@ -506,6 +528,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["208–209", "Battle of Red Cliffs"],
       ["220", "End of the Han; Cao Pi proclaims the Wei dynasty"],
     ),
+    bibliography: [
+      {
+        title:
+          "Chen Shou, Records of the Three Kingdoms (Sanguozhi) 1, Annals of Emperor Wu, in Chinese",
+        url: "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        publisher: "Wikisource (Chinese)",
+        note: "Cao Cao’s annals in Chen Shou’s third-century history give his defeat in a line: he fought Liu Bei at Red Cliffs without success, plague killed many of his men, and he withdrew. Pei Songzhi’s fifth-century notes add the burned fleet and the march by Huarong, and a dispute over whether Sun Quan attacked Hefei before or after the battle. In Classical Chinese.",
+      },
+      {
+        title:
+          "Chen Shou, Records of the Three Kingdoms (Sanguozhi) 54, Biography of Zhou Yu, in Chinese",
+        url: "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B754",
+        publisher: "Wikisource (Chinese)",
+        note: "The southern side: Zhou Yu’s biography tells the alliance with Liu Bei and Huang Gai’s fire ships sent under a false offer of surrender, and Pei Songzhi’s notes quote Cao Cao’s letter claiming that he burned his own ships because of sickness. Read with volume 1, it gives each side’s version of the defeat. In Classical Chinese.",
+      },
+      {
+        title: "Battle of Red Cliffs — Joshua J. Mark",
+        url: "https://www.worldhistory.org/Battle_of_Red_Cliffs/",
+        publisher: "World History Encyclopedia",
+        note: "A general overview that sets Red Cliffs in the decline of the Han, from the court eunuchs and the Yellow Turban rising to the Three Kingdoms. It was sponsored by a video-game publisher, and its reading list mixes histories with the novel Romance of the Three Kingdoms, so it serves for orientation only.",
+      },
+    ],
   },
   "tetrarchy-civil-wars": {
     participants: [
@@ -661,6 +705,28 @@ export const warDetails: Record<string, WarDetails> = {
       ],
       ["532", "Unlimited peace between Khosrow I and Justinian"],
     ),
+    bibliography: [
+      {
+        title:
+          "Procopius, History of the Wars, Books I and II (trans. H. B. Dewing)",
+        url: "https://www.gutenberg.org/ebooks/16764",
+        publisher: "Project Gutenberg",
+        note: "The main narrative, by the adviser of Belisarius, who says he saw most of what he describes. Book 1 runs from the earlier wars to Dara, Callinicum and the “endless peace” of 532 with its terms; book 2 covers the war Khosrow renewed in 540. Written close to Belisarius, and to be read with that in mind.",
+      },
+      {
+        title:
+          "The Syriac Chronicle known as that of Zachariah of Mitylene, trans. F. J. Hamilton and E. W. Brooks (London: Methuen, 1899)",
+        url: "https://archive.org/details/syriacchroniclek00zachuoft",
+        publisher: "Internet Archive",
+        note: "A Syriac church chronicle whose ninth book covers the first years of Justinian’s reign and gives a local view of the same war: Belisarius’s defeat at Thannuris, his care for the peasants and the death of the Romans’ Saracen ally Atafar, often differing in detail from Procopius.",
+      },
+      {
+        title: "Byzantine-Iranian relations",
+        url: "https://www.iranicaonline.org/articles/byzantine-iranian-relations/",
+        publisher: "Encyclopaedia Iranica (A. Shapur Shahbazi)",
+        note: "A survey of Roman and Persian relations from the third century to the Islamic conquest that places the war of 527–532 in that long rivalry. It summarises the peace of 532 from Procopius and Malalas: Dara stayed Byzantine but ceased to be the military headquarters, and Byzantium paid towards the Persian defence of the Caucasus.",
+      },
+    ],
   },
   "byzantine-arab": {
     participants: [
@@ -681,6 +747,28 @@ export const warDetails: Record<string, WarDetails> = {
       ],
       ["717–718", "Umayyad siege of Constantinople fails"],
     ),
+    bibliography: [
+      {
+        title:
+          "al-Baladhuri, The Origins of the Islamic State (Kitab Futuh al-Buldan), trans. Philip K. Hitti, vol. 1 (New York: Columbia University, 1916)",
+        url: "https://archive.org/details/originsofislamic01albauoft",
+        publisher: "Internet Archive",
+        note: "The ninth-century Arabic history of the conquests in full translation. Its part on Syria follows Khalid ibn al-Walid’s march, the battles of Ajnadayn, Fihl and Marj al-Suffar, the taking of Damascus and Hims, and the Yarmuk, in short reports each passed down through named narrators, which often disagree. Hitti’s introduction explains that method.",
+      },
+      {
+        title: "Yarmuk (Encyclopaedia Judaica, 2nd ed.)",
+        url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yarmuk",
+        publisher:
+          "Encyclopedia.com (Michael Avi-Yonah, Abraham J. Brawer and Shaked Gilboa)",
+        note: "A reference entry chiefly on the river, its gorge and its tributaries, which explains the ground. Its paragraph on the battle has the Byzantine army outflanked from the north-east, blinded by a wind from the south and lost in the ravines.",
+      },
+      {
+        title: "Battle of Yarmouk",
+        url: "https://www.britannica.com/topic/Battle-of-Yarmouk-636",
+        publisher: "Encyclopaedia Britannica (Tony Bunting)",
+        note: "A short modern account of six days’ fighting under Khalid against Heraclius’s army, which ended Byzantine rule in Syria. It gives losses of 40,000 on the Byzantine side and 5,000 Arab, where al-Baladhuri claims 70,000 enemy dead, and states without a source that Heraclius was allied with the Sasanians.",
+      },
+    ],
   },
   norman: {
     participants: [
@@ -701,6 +789,27 @@ export const warDetails: Record<string, WarDetails> = {
       ["1069–1070", "Harrying of the North"],
       ["1071", "Resistance at Ely ends"],
     ),
+    bibliography: [
+      {
+        title:
+          "The Anglo-Saxon Chronicle, ed. and trans. Benjamin Thorpe, vol. 2, Translation (London: Longman, 1861)",
+        url: "https://archive.org/details/anglosaxonchron02thor",
+        publisher: "Internet Archive",
+        note: "The English annals in Thorpe’s translation of the several manuscripts. Their entries for 1066 run from Edward’s death and Harold’s coronation through Stamford Bridge and William’s landing to the submission at Berkhamsted; one says that William caught Harold before his army was in order, another that the French held the field for the people’s sins. Brief, but the English view.",
+      },
+      {
+        title: "William of Malmesbury: The Battle of Hastings, 1066",
+        url: "https://sourcebooks.fordham.edu/source/1066malmesbury.asp",
+        publisher: "Internet History Sourcebooks (Fordham University)",
+        note: "A twelfth-century English historian writing two generations after the battle: the shield wall, the Normans’ feigned flight, Harold killed by an arrow, and a lament for the fatal day that changed England’s lords. Vivid but literary, with speeches and anecdotes such as William’s hauberk put on back to front.",
+      },
+      {
+        title: "What is the Bayeux Tapestry about? The story of the Tapestry",
+        url: "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/what-is-the-bayeux-tapestry-about/",
+        publisher: "Bayeux Museum",
+        note: "The museum’s account of the Tapestry, probably made for Bishop Odo’s cathedral in 1077, which tells the Norman case from Harold’s mission to Normandy in 1064 to the English flight at Hastings as a story of perjury punished. It notes that the makers are unknown and may have been English.",
+      },
+    ],
   },
   crusades: {
     participants: [
@@ -719,6 +828,41 @@ export const warDetails: Record<string, WarDetails> = {
       ["1204", "Fourth Crusade sacks Constantinople"],
       ["1291", "Mamluks take Acre, the last major crusader stronghold"],
     ),
+    bibliography: [
+      {
+        title: "“Crusades”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crusades",
+        publisher: "Wikisource",
+        note: "Ernest Barker’s long survey of the crusades from their meaning to their end. He treats Hattin briefly, as the defeat of a kingdom that had lost the crusading spirit, and the Third Crusade as a war of kings in which Richard’s year of negotiation with Saladin mattered more than Arsuf. Written in the idiom of 1911.",
+      },
+      {
+        title:
+          "De Expugnatione Terrae Sanctae per Saladinum: The Battle of Hattin, 1187",
+        url: "https://sourcebooks.web.fordham.edu/source/1187hattin.asp",
+        publisher: "Internet History Sourcebooks (Fordham University)",
+        note: "A Latin account of Saladin’s campaign of 1187 from the Christian side, adapted from Brundage’s translation. It gives the army 1,200 knights and 18,000 or more foot and presents the defeat as punishment for the army’s pride.",
+      },
+      {
+        title:
+          "The Battle of Hattin (1187): three accounts (trans. Peter W. Edbury)",
+        url: "https://www.deremilitari.org/RESOURCES/SOURCES/ctit2.htm",
+        publisher: "De Re Militari",
+        note: "Peter Edbury’s translations of three Christian accounts of Hattin: two versions of the Old French continuation of William of Tyre, written in the early thirteenth century, which blame the bad advice the king took on the march, and a letter to the Hospitallers in Italy written within two months of the battle.",
+      },
+      {
+        title: "Behâ ed-Dîn, The Life of Saladin",
+        url: "https://archive.org/details/lifesaladin00condgoog",
+        publisher: "Palestine Pilgrims' Text Society, 1897 (Internet Archive)",
+        note: "The life of Saladin by a member of his court, the Muslim witness to the Third Crusade. It tells Arsuf from the sultan’s camp and records the negotiations and the peace terms of 1192. It admires its subject.",
+      },
+      {
+        title:
+          "Itinerary of Richard I, attributed to Geoffrey de Vinsauf, in Chronicles of the Crusades (London: Bohn, 1848)",
+        url: "https://archive.org/details/chroniclesofcrus00join",
+        publisher: "Internet Archive",
+        note: "A Latin narrative of Richard I’s crusade from inside his army, which tells the march down the coast and the battle of Arsuf from the Christian side and centres the story on the king’s own charges.",
+      },
+    ],
   },
   "mongol-jin": {
     participants: [
@@ -741,6 +885,26 @@ export const warDetails: Record<string, WarDetails> = {
       ["1214", "The Jin ruler buys peace with a princess and gifts"],
       ["1215", "Zhongdu (Beijing) taken"],
     ),
+    bibliography: [
+      {
+        title: "The Secret History of the Mongols, trans. Igor de Rachewiltz",
+        url: "https://archive.org/details/the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
+        publisher: "Western Washington University, 2015 (Internet Archive)",
+        note: "The Mongols’ own thirteenth-century account of Chinggis Khan’s rise, in the shorter edition of de Rachewiltz’s translation. Its sections on the Jin war tell the campaign of 1211 and the siege of Zhongdu, with a Jin minister urging submission because the Mongols had crushed the Jin’s best troops.",
+      },
+      {
+        title: "Yuan Shi 119, biography of Muqali, in Chinese",
+        url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7119",
+        publisher: "Wikisource (Chinese)",
+        note: "Muqali’s biography in the official history of the Yuan dynasty, the Mongol side as later recorded: the Jin army said to number 400,000 at Yehuling, Muqali’s charge, a pursuit with the dead strewn for a hundred li, and his later campaigns in north China. In Classical Chinese.",
+      },
+      {
+        title: "Jin Shi 93, biographies including Wanyan Chengyu, in Chinese",
+        url: "https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2/%E5%8D%B793",
+        publisher: "Wikisource (Chinese)",
+        note: "Biographies in the official history of the Jin of the commanders who lost the frontier in 1211, Dugi Sizhong and Wanyan Chengyu: the unready fort at Wusha and Chengyu’s defeat at Huihe. The Jin side of the opening campaign, in Classical Chinese.",
+      },
+    ],
   },
   "mongol-europe": {
     participants: [
@@ -768,6 +932,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["11 December 1241", "Death of the Great Khan Ögedei"],
       ["May 1242", "Mongol withdrawal from Hungary completed"],
     ),
+    bibliography: [
+      {
+        title:
+          "Master Roger, Carmen miserabile, in Chronica minora, ed. M. Florianus, Historiae Hungaricae fontes domestici 4 (Budapest, 1885), in Latin",
+        url: "https://archive.org/details/ChronicaMinora",
+        publisher: "Internet Archive",
+        note: "The lament of a churchman of Várad who lived through the invasion, in Latin, cast as a letter to a prelate. It names Batu and his commanders, follows the Mongols from Rus’ into Hungary, and gives them an incredible 500,000 men.",
+      },
+      {
+        title: "Denis Sinor, The Mongols in the West",
+        url: "https://deremilitari.org/2014/07/the-mongols-in-the-west/",
+        publisher: "De Re Militari",
+        note: "A historian’s short narrative, first published in 1999, of the Mongol advance into Iran and eastern Europe, which treats the western conquests as a by-product of rulers’ choices rather than a plan. On Mohi it describes Batu’s night attack across the Sajó on 11 April 1241 and doubts that any feudal levy could have matched the Mongol army.",
+      },
+      {
+        title:
+          "Stephen Pow and József Laszlovszky, “Finding Batu’s Hill at Muhi” (Hungarian Historical Review)",
+        url: "https://hunghist.org/83-articles/564-2019-2-laszlovszky",
+        publisher: "Hungarian Historical Review",
+        note: "A study of 2019 that reconstructs the eve of the battle from two unrelated sources in which Batu climbs a hill, and argues from the landscape and archaeology that he probably climbed two: a burial mound near the field and a higher point about thirty kilometres away.",
+      },
+    ],
   },
   mongol: {
     participants: [
@@ -784,6 +970,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["1303", "Mamluk victory at Marj al-Saffar"],
       ["1323", "Treaty of Aleppo ends the conflict"],
     ),
+    bibliography: [
+      {
+        title:
+          "Rashid al-Din, Jamiʿ al-Tawarikh: the battle of ʿAyn Jalut (trans. W. M. Thackston)",
+        url: "https://deremilitari.org/2013/03/jumiut-tawarikh-the-battle-of-ayn-jalut-september-8-1260/",
+        publisher: "De Re Militari",
+        note: "The account of the Ilkhans’ own historian, written in Persian in the early fourteenth century, in Thackston’s translation: the Mongol side of the defeat, ending on Ket Buqa’s devotion and Hülegü’s favour to those he left.",
+      },
+      {
+        title:
+          "al-Maqrizi, Histoire des sultans mamlouks de l'Égypte, trans. Quatremère, vol. 1 (Paris: Oriental Translation Fund, 1837), in French",
+        url: "https://archive.org/details/bub_gb_y1QoAAAAYAAJ",
+        publisher: "Internet Archive",
+        note: "A fifteenth-century Egyptian history of the Mamluk sultans in Quatremère’s French: Qutuz’s march, his demand that the Franks of Acre stay neutral, Baybars’s vanguard and the battle on 25 Ramadan, told from the Mamluk side.",
+      },
+      {
+        title: "Baybars I",
+        url: "https://www.britannica.com/biography/Baybars-I",
+        publisher: "Encyclopaedia Britannica (Hassanein Muhammad Rabie)",
+        note: "A biography of the Mamluk commander who led the vanguard at Ayn Jalut, then killed Qutuz and took the throne. It carries the conflict beyond 1260: Baybars rebuilt the Syrian fortresses and fought the Mongols of Persia in nine battles during his seventeen-year reign.",
+      },
+    ],
   },
   "hundred-years": {
     participants: [
@@ -805,6 +1013,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["1429", "Siege of Orléans lifted"],
       ["1453", "Battle of Castillon; English hold only Calais"],
     ),
+    bibliography: [
+      {
+        title:
+          "Sir John Froissart, Chronicles of England, France, Spain and the Adjoining Countries, trans. Thomas Johnes, vol. 1 (London: William Smith, 1844)",
+        url: "https://archive.org/details/chroniclesofengl01froi1",
+        publisher: "Internet Archive",
+        note: "The great chronicle of the war’s first half, from the 1320s, in Johnes’s translation: Crécy, Calais, Poitiers and the Black Prince’s campaigns. Froissart wrote to preserve deeds of arms as examples for brave men and built his early chapters on Jean le Bel. Chivalric and partial, it is the indispensable narrative before 1400.",
+      },
+      {
+        title:
+          "The Chronicles of Enguerrand de Monstrelet, vol. 4 (trans. Thomas Johnes)",
+        url: "https://www.gutenberg.org/cache/epub/52889/pg52889-images.html",
+        publisher: "Project Gutenberg",
+        note: "The continuation of Froissart from 1400 by a French chronicler. Volume 4 sets Henry V’s campaign of 1415 inside the civil war between Orléans and Burgundy: the French council at Rouen that resolved to fight, the battle, the long list of the dead and captured, and the burial of the dead.",
+      },
+      {
+        title: "“Agincourt”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Agincourt",
+        publisher: "Wikisource",
+        note: "A short modern account of 25 October 1415 with the figures most often repeated in English: about 1,000 English men-at-arms and 6,000 archers against a French army at least four times larger, and thirteen English men-at-arms killed. It explains the defeat by the mud and the narrow ground and records Henry’s order to kill the prisoners.",
+      },
+    ],
   },
   ottoman: {
     participants: [

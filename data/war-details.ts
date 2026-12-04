@@ -1055,6 +1055,34 @@ export const warDetails: Record<string, WarDetails> = {
       ["1453", "Fall of Constantinople"],
       ["1526", "Battle of Mohács"],
     ),
+    bibliography: [
+      {
+        title:
+          "Edwin Pears, The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks (London: Longmans, Green, 1903)",
+        url: "https://archive.org/details/destructionofgr00pearuoft",
+        publisher: "Internet Archive",
+        note: "A history of the Byzantine Empire’s last two and a half centuries and of the Ottoman advance that ended it, from the Latin conquest of 1204 to the fall of Constantinople, with a full account of the siege. Pears wrote to use sources that Gibbon lacked and to correct what he saw as Gibbon’s bias.",
+      },
+      {
+        title: "The Siege of Constantinople in 1453, according to Kritovoulos",
+        url: "https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-kritovoulos/",
+        publisher: "De Re Militari",
+        note: "The siege told by a Greek in Ottoman service, Kritovoulos of Imbros, who later governed his island for Mehmed II and wrote a history of 1451–1467. The Greek account most favourable to the Ottomans, it is detailed on the besiegers’ tactics and their cannon.",
+      },
+      {
+        title:
+          "The Siege of Constantinople in 1453, according to Nicolo Barbaro",
+        url: "https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-nicolo-barbaro/",
+        publisher: "De Re Militari",
+        note: "The diary of a Venetian surgeon inside the city, with daily entries from the arrival of the Ottoman army on 5 April. It says much about the fleet and the Venetians’ part, sometimes at the expense of the Greeks and Genoese.",
+      },
+      {
+        title: "Historiographical texts of the 15th century",
+        url: "https://fhw.gr/chronos/10/en/pl/pn/pnc2b.html",
+        publisher: "Foundation of the Hellenic World",
+        note: "A short guide to the four Greek historians of the fall, Chalkokondyles, Doukas, Kritovoulos and Sphrantzes: what period each covers, from which side, and in what form each survives. It helps in weighing the narratives above.",
+      },
+    ],
   },
   mughal: {
     participants: [
@@ -1071,6 +1099,28 @@ export const warDetails: Record<string, WarDetails> = {
       ["1529", "Battle of the Ghaghra against Afghan forces"],
       ["1530", "Babur dies; Humayun succeeds"],
     ),
+    bibliography: [
+      {
+        title:
+          "The Bābur-nāma in English (Memoirs of Bābur), trans. Annette Susannah Beveridge (1922)",
+        url: "https://www.gutenberg.org/ebooks/44608",
+        publisher: "Project Gutenberg",
+        note: "Babur’s own memoirs, year by year from 1494, translated from the Turki: his loss of Central Asia, the turn to Hindustan, Panipat and the war with Rana Sanga. Vivid and frank, but with gaps of several years, and written by the conqueror about his enemies.",
+      },
+      {
+        title:
+          "L. F. Rushbrook Williams, An Empire Builder of the Sixteenth Century (London: Longmans, Green, 1918)",
+        url: "https://archive.org/details/dli.bengal.10689.19774",
+        publisher: "Internet Archive",
+        note: "A historian’s study of Babur’s career that opens with a critical list of the authorities, noting the three gaps in the memoirs and the bias of Babur’s cousin Mirza Haidar. It dates Panipat to 21 April 1526, a day later than Iranica.",
+      },
+      {
+        title: "Bābor, Ẓahīr-al-Dīn Moḥammad",
+        url: "https://www.iranicaonline.org/articles/babor-zahir-al-din/",
+        publisher: "Encyclopaedia Iranica (Fritz Lehmann)",
+        note: "Fritz Lehmann’s signed entry on Babur’s whole life, which calls him a military genius. Drawing on the memoirs, it explains how he drew Ibrahim Lodi into attacking a prepared position at Panipat and then had to persuade his troops to stay in India.",
+      },
+    ],
   },
   sengoku: {
     participants: [
@@ -1091,6 +1141,35 @@ export const warDetails: Record<string, WarDetails> = {
       ["1600", "Battle of Sekigahara"],
       ["1615", "Fall of Osaka castle"],
     ),
+    bibliography: [
+      {
+        title:
+          "James Murdoch with Isoh Yamagata, A History of Japan during the Century of Early Foreign Intercourse (1542–1651) (Kobe: Chronicle, 1903)",
+        url: "https://archive.org/details/historyofjapan02murd",
+        publisher: "Internet Archive",
+        note: "An English history of the unification under Nobunaga, Hideyoshi and Ieyasu, through Sekigahara to the early Tokugawa. Written with Isoh Yamagata, who translated Japanese authorities and manuscripts for it, and with maps from the Japanese General Staff’s military history.",
+      },
+      {
+        title:
+          "Kōyō gunkan (甲陽軍鑑), chapter 52, attributed to Kōsaka Danjō, in Japanese",
+        url: "https://ja.wikisource.org/wiki/%E7%94%B2%E9%99%BD%E8%BB%8D%E9%91%91/%E5%93%81%E7%AC%AC%E4%BA%94%E5%8D%81%E4%BA%8C",
+        publisher: "Wikisource (Japanese)",
+        note: "The Takeda house chronicle. Chapter 52 tells the relief of Nagashino in 1575 from the Takeda side, from Ieyasu’s pressure on Nobunaga to march to the Takeda elders’ advice against giving battle. In Japanese.",
+      },
+      {
+        title:
+          "Nagashino kassen monogatari (長篠合戦物語), memorandum of Obata Kagenori, in Japanese",
+        url: "https://ja.wikisource.org/wiki/%E9%95%B7%E7%AF%A0%E5%90%88%E6%88%A6%E7%89%A9%E8%AA%9E",
+        publisher: "Wikisource (Japanese)",
+        note: "A memorandum on the battle of 1575 attributed to Obata Kagenori, printed in the Shiseki shūran collection, which gives a second early account beside the Kōyō gunkan. In Japanese.",
+      },
+      {
+        title: "Sekigahara Campaign",
+        url: "https://www.nps.gov/gett/learn/historyculture/sekigahara-campaign.htm",
+        publisher: "U.S. National Park Service",
+        note: "The Park Service’s account, in its series on Sekigahara, of the campaign of 1600: the regency left by Hideyoshi in 1598, Ieyasu’s moves for power, Ishida Mitsunari’s coalition and the march against Uesugi Kagekatsu that set up the battle.",
+      },
+    ],
   },
   imjin: {
     participants: ["Joseon Korea", "Toyotomi Japan", "Ming China"],
@@ -1123,6 +1202,37 @@ export const warDetails: Record<string, WarDetails> = {
         "Yi Sun-sin killed off Noryang in the final campaign",
       ],
     ),
+    bibliography: [
+      {
+        title:
+          "W. G. Aston, “Hideyoshi's Invasion of Korea”, chapter I, Transactions of the Asiatic Society of Japan, vol. 6, part 1 (1878)",
+        url: "https://archive.org/details/in.gov.ignca.26012",
+        publisher: "Internet Archive",
+        note: "The first scholarly account of the war in English, read to the Asiatic Society of Japan in 1878 and continued in later volumes of its Transactions. Chapter I traces relations between Korea and Japan and Hideyoshi’s embassies before the invasion.",
+      },
+      {
+        title:
+          "Kawaguchi Chōju, Seikan iryaku (征韓偉略, 1831), vol. 1, in Classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E4%B8%80",
+        publisher: "Wikisource (Chinese)",
+        note: "A Japanese history of the invasions by Kawaguchi Chōju of the Mito domain’s historiographical office, compiled from Japanese and Chinese records and published in 1831. Volume 1 opens with Japan’s relations with Korea and Hideyoshi’s plans in 1586. The Japanese side, in Classical Chinese.",
+      },
+      {
+        title:
+          "Yi Sun-sin, Nanjung ilgi (war diary), 5th month of 1592 (壬辰五月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
+        url: "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0050",
+        publisher:
+          "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        note: "The Korean admiral’s own diary of the naval war, kept day by day. Its first month breaks off on the 5th and resumes on the 29th with the fight at Sacheon, where he was wounded in the shoulder. In Classical Chinese.",
+      },
+      {
+        title:
+          "Ming shi, vol. 247, biographies of Chen Lin and Deng Zilong, in Classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7247",
+        publisher: "Wikisource (Chinese)",
+        note: "Biographies of Ming commanders in Korea, Liu Ting and the admiral Chen Lin among them, in the official history of the Ming. It tells the last naval battle of 1598 from the Chinese side, ranks Chen Lin first in merit and names Yi Sun-sin only as the Korean commander sent out with Deng Zilong.",
+      },
+    ],
   },
   "thirty-years": {
     participants: [
@@ -1145,6 +1255,27 @@ export const warDetails: Record<string, WarDetails> = {
       ["1635", "France enters the war openly"],
       ["1648", "Peace of Westphalia"],
     ),
+    bibliography: [
+      {
+        title: "“Thirty Years’ War”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Thirty_Years%27_War",
+        publisher: "Wikisource",
+        note: "Charles Francis Atkinson’s narrative of the whole war, from 1618 to the peace of Westphalia, as a religious war interwoven with political and feudal quarrels and fought by plundering armies. It follows Gustavus Adolphus from his landing to Breitenfeld and gives dates in both calendars.",
+      },
+      {
+        title:
+          "Theodore Ayrault Dodge, Gustavus Adolphus (Boston and New York: Houghton, Mifflin, 1895)",
+        url: "https://archive.org/details/gustavusadolphu00dodggoog",
+        publisher: "Internet Archive",
+        note: "A volume of Dodge’s history of the art of war through its great captains, centred on Gustavus: the Swedish army, the German campaigns and two chapters on Breitenfeld. Dodge chooses events by their influence on the art of war and admires his subject.",
+      },
+      {
+        title: "“Breitenfeld”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Breitenfeld",
+        publisher: "Wikisource",
+        note: "A tactical account of 17 September 1631 that contrasts the Swedes’ small, handy brigades of pike and musket with Tilly’s deep masses, and estimates at least 32,000 Imperialists against 22,000 Swedes and 15,000 Saxons.",
+      },
+    ],
   },
   "maratha-bijapur": {
     participants: [
@@ -1163,6 +1294,28 @@ export const warDetails: Record<string, WarDetails> = {
       ],
       ["2 March 1660", "Siddi Jauhar besieges Shivaji in Panhala"],
     ),
+    bibliography: [
+      {
+        title:
+          "Krishnaji Anant Sabhasad, Sabhasad Bakhar, in Siva Chhatrapati (trans. Surendranath Sen)",
+        url: "https://archive.org/details/sivachhatrapatib00sensuoft",
+        publisher: "Internet Archive",
+        note: "The Sabhasad chronicle of Shivaji in Surendranath Sen’s literal translation (Calcutta, 1920), with extracts from the later Chitnis and Shivadigvijaya chronicles, which Sarkar rejects as nineteenth-century fabrications. It tells the meeting with Afzal Khan from the Maratha side.",
+      },
+      {
+        title: "Jadunath Sarkar, Shivaji and His Times",
+        url: "https://archive.org/details/in.ernet.dli.2015.52382",
+        publisher: "1929 edition (Internet Archive)",
+        note: "Jadunath Sarkar’s life of Shivaji in its largely rewritten third edition: it rejects the nineteenth-century chronicles, uses the eighteenth-century ones with caution and adds French and Portuguese sources. Its account of Afzal Khan has an appendix weighing the evidence.",
+      },
+      {
+        title:
+          "James Grant Duff, A History of the Mahrattas, vol. 1 (London, 1826)",
+        url: "https://archive.org/details/in.ernet.dli.2015.62851",
+        publisher: "Internet Archive",
+        note: "The first full English history of the Marathas, by a Company officer who held the Satara government’s records and was given the Peshwas’ state papers after their fall. Volume 1 covers Shivaji’s rise and his war with Bijapur.",
+      },
+    ],
   },
   "spanish-succession": {
     participants: [
@@ -1181,6 +1334,29 @@ export const warDetails: Record<string, WarDetails> = {
       ["1709", "Battle of Malplaquet"],
       ["1713–1714", "Treaties of Utrecht and Rastatt"],
     ),
+    bibliography: [
+      {
+        title:
+          "William Coxe, Memoirs of the Duke of Marlborough, with his Original Correspondence, vol. 1 (London: H. G. Bohn, 1847)",
+        url: "https://archive.org/details/memoirsofdukeofm01coxeiala",
+        publisher: "Internet Archive",
+        note: "The standard life of Marlborough, built on the family papers at Blenheim and quoting many letters. Volume 1 carries his war from 1702 through the march to the Danube and Blenheim, where Coxe sets the allied and French figures side by side and treats Tallard’s count as an excuse for defeat. An admirer’s work.",
+      },
+      {
+        title:
+          "Maximilian II. Emanuel (Ludwig Hüttl, NDB 16, 1990; Karl Theodor von Heigel, ADB 21, 1885)",
+        url: "https://www.deutsche-biographie.de/sfz59368.html",
+        publisher:
+          "Neue Deutsche Biographie and Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        note: "The two German biographies of the elector of Bavaria, France’s ally: his hopes of the Spanish inheritance, the defeat at Höchstädt in 1704 that stopped work on his new palace at Schleissheim, and Ramillies. The Bavarian side of the war, in German.",
+      },
+      {
+        title: "“Blenheim”, Encyclopædia Britannica, 11th ed. (1911)",
+        url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blenheim",
+        publisher: "Wikisource",
+        note: "A short account of 13 August 1704 that explains why the English call the battle Blenheim where the Germans say Höchstädt, and distinguishes it from the Bavarian victory on the same ground in 1703. It gives the allied losses and the 11,000 French and Bavarian prisoners.",
+      },
+    ],
   },
   "nader-india": {
     participants: [
@@ -1206,6 +1382,27 @@ export const warDetails: Record<string, WarDetails> = {
       ],
       ["On the return", "Nader campaigns against Khwarazm and Bukhara"],
     ),
+    bibliography: [
+      {
+        title:
+          "James Fraser, The History of Nadir Shah, formerly called Thamas Kuli Khan (London, 1742)",
+        url: "https://archive.org/details/b30502214",
+        publisher: "Internet Archive",
+        note: "A contemporary English history published three years after the invasion by a Briton who had lived more than ten years in India. Fraser compiled it from Persian chronicles and manuscripts and from letters exchanged with Persians and Mughals in India about the expedition.",
+      },
+      {
+        title: "Jadunath Sarkar, Nadir Shah in India (1925; 1973 reprint)",
+        url: "https://archive.org/details/in.ernet.dli.2015.107791",
+        publisher: "Internet Archive",
+        note: "Jadunath Sarkar’s lectures of 1922, compressed into three chapters: the decay of the Mughal court, Nader’s rise, the march from Peshawar, Karnal on 13 February 1739, the detention of the emperor and nobles, the Delhi massacre and the ransom.",
+      },
+      {
+        title: "Nāder Shah — Ernest Tucker",
+        url: "https://www.iranicaonline.org/articles/nader-shah/",
+        publisher: "Encyclopaedia Iranica",
+        note: "Ernest Tucker’s signed entry on Nader’s career, the Persian side: an invasion that grew from pursuing Afghans across the Mughal frontier, his ambition to emulate Timur, the massacre at Delhi and a treaty that left Muhammad Shah on the throne as his vassal.",
+      },
+    ],
   },
   "seven-years": {
     participants: [
@@ -1232,6 +1429,29 @@ export const warDetails: Record<string, WarDetails> = {
         "Treaty of Hubertusburg between Austria, Prussia and Saxony",
       ],
     ),
+    bibliography: [
+      {
+        title:
+          "Frederick II, The History of the Seven Years War, trans. Thomas Holcroft, in Posthumous Works of Frederic II, vol. 2 (London: G. G. J. and J. Robinson, 1789)",
+        url: "https://archive.org/details/bim_eighteenth-century_histoire-de-la-guerre-d_frederick-ii-king-of-p_1789_2",
+        publisher: "Internet Archive",
+        note: "Frederick’s own history of the war, written in French and translated among his posthumous works: the causes as he saw them, including the papers taken at Dresden that he called a mystery of iniquity, and his campaigns, Leuthen among them. The king’s case for himself.",
+      },
+      {
+        title:
+          "Seven Years’ War: The course of the Seven Years’ War (Encyclopaedia Britannica)",
+        url: "https://www.britannica.com/event/Seven-Years-War/The-course-of-the-Seven-Years-War",
+        publisher: "Encyclopaedia Britannica",
+        note: "A year-by-year account of the war from Frederick’s invasion of Saxony in 1756, with Leuthen as his greatest victory, 43,000 Prussians against 72,000 Austrians. It dates the Austrian capture of Breslau to 22 November 1757, where the German biography of Charles of Lorraine gives the 24th.",
+      },
+      {
+        title:
+          "Karl (Karl Alexander), Prinz von Lothringen (Deutsche Biographie)",
+        url: "https://www.deutsche-biographie.de/sfz70325.html",
+        publisher: "Deutsche Biographie",
+        note: "The German biography of Charles of Lorraine, the Austrian commander beaten at Prague and at Leuthen in 1757 and then relieved, who returned to govern the Austrian Netherlands. The Austrian side of the campaign, in German.",
+      },
+    ],
   },
   "american-revolution": {
     participants: [

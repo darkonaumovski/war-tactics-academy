@@ -415,6 +415,10 @@ Blücher (Haussherr, _Neue Deutsche Biographie_; Henderson's _Blücher_ of 1911;
 
 Meade (Rafuse, Encyclopedia Virginia; _The Life and Letters of George Gordon Meade_ vol. 2; Grant's _Personal Memoirs_), Jackson (Piston, Encyclopedia Virginia; Henderson's _Stonewall Jackson_ vol. 2; Longstreet's _From Manassas to Appomattox_), Longstreet (Piston; his memoirs; the 1911 _Britannica_) and Sheridan (_Britannica_; his _Personal Memoirs_ vol. 2; the 1911 _Britannica_). The profile texts are unchanged.
 
+### Profile bibliographies, batch J9: Africa and Japan (7 December 2026)
+
+Shaka (South African History Online's heritage route; Isaacs's _Travels and Adventures in Eastern Africa_ vol. 1; Bird's _Annals of Natal_ vol. 1, with Fynn's papers), Menelik II (the Library of Congress; Wylde's _Modern Abyssinia_; Baratieri's memoirs in Spanish) and Tōgō (the National Diet Library; Lloyd's _Admiral Togo_; Semenoff's _Battle of Tsu-shima_). The profile texts are unchanged; Shaka still has no linked engagement.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

@@ -2895,3 +2895,15 @@ The fifth batch of profiles that needed a new source. Each of the four gains a t
 | Sheridan   | _Britannica_                  | Sheridan, _Personal Memoirs_ vol. 2 (1888)                  | the 1911 _Britannica_                                       |
 
 Choices. Longstreet's memoirs serve two profiles because they argue with Jackson's admirers: Henderson answers Longstreet's charge over White Oak Swamp, and both notes say so. The 1911 article on Jackson was not used: it relies on Henderson and repeats a Lost Cause picture of Jackson and the enslaved people of Lexington, which Piston's entry corrects. Piston also says the Chancellorsville plan was entirely Lee's; Henderson, quoting Hotchkiss, has Jackson propose the route and the strength of the flank march, and the Jackson note gives both. On Longstreet at Gettysburg the bibliography adopts no verdict: Piston traces how Early's charges made him a scapegoat, Longstreet answers them, and the 1911 article says his delay was partly authorised by Lee. Sheridan's memoirs are cited for the burning around Dayton after Lieutenant Meigs's death and for his case against Warren, both in his own words.
+
+## Profile bibliographies, batch J9: Africa and Japan (7 December 2026)
+
+The sixth batch of profiles that needed a new source. Each of the three gains a three-entry bibliography, read on 7 December for the passages its notes describe, all by script (South African History Online, the Library of Congress, the National Diet Library and the Internet Archive).
+
+| Profile    | Linked source                          | New text                                                         | Third entry                                                   |
+| ---------- | -------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------- |
+| Shaka      | South African History Online           | Isaacs, _Travels and Adventures in Eastern Africa_ vol. 1 (1836) | Bird, _The Annals of Natal_ vol. 1 (1888), with Fynn's papers |
+| Menelik II | Library of Congress (Fentahun Tiruneh) | Wylde, _Modern Abyssinia_ (1901)                                 | Baratieri, _Memorias_ (Spanish, 1902), read in J3             |
+| Tōgō       | National Diet Library                  | Lloyd, _Admiral Togo_ (1905)                                     | Semenoff, _The Battle of Tsu-shima_, read in J3               |
+
+Choices. Shaka's two written sources are both European traders at Port Natal, so the notes state the traders' standpoint: Isaacs's open hostility and his quarrel with the missionary Stephen Kay, and Bird's colonial framing of Natal as emptied by Shaka's wars. The linked heritage page names its execution sites as legend, and the note says so. For Menelik, Wylde questioned both sides and warns against Baratieri's own explanations, so the two are set side by side. A Zulu or Ethiopian account would strengthen both lists; none was looked for in this batch. For Tōgō, Lloyd's biography is admiring and gives the Japanese account of the Kowshing; Semenoff gives the Russian view of Tōgō's turn at Tsushima.

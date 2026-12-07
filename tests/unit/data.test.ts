@@ -202,6 +202,9 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "thomas-j-jackson",
     "james-longstreet",
     "philip-h-sheridan",
+    "shaka",
+    "menelik-ii",
+    "togo-heihachiro",
     "john-jellicoe",
   ]);
   for (const c of withBibliography) {

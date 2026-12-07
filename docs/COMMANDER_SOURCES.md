@@ -399,6 +399,10 @@ A profile may now carry an annotated `bibliography` beside its linked `source`, 
 
 Five profiles whose sources read so far were all reference pages gain a bibliography with an ancient text: Antipater (Lendering; Diodorus 18.1–25; Britannica), Augustus (Grant in Britannica; Suetonius; the _Res Gestae_), Agrippa (Lendering; Velleius 2.59–93; Bowersock in Britannica), Arminius (Bühler in the NDB; Tacitus, _Annals_ 2; Velleius 2.117–120) and Aetius (Britannica; Gregory of Tours 2.7–8, in Latin; Jordanes, _Getica_ 38). The profile texts are unchanged.
 
+### Profile bibliographies, batch J5: Islam and East Asia (7 December 2026)
+
+Khalid ibn al-Walid (the University of Petra page; al-Baladhuri, trans. Hitti; Bunting in Britannica), Subutai (Pow and Liao; _Yuan shi_ 121; Sinor), Gwon Yul (Lee Jang-hee; the _Jingbirok_, vol. 2; Yi Sun-sin's diary for the seventh month of 1597), Ryu Seong-ryong (Lee Jang-hee; his _Jingbirok_; the Annals for 22 July 1597) and Oda Nobunaga (the Gifu City Museum page; the _Shinchō kōki_; Murdoch). Two linked sources need attention: Brill refused access to Pow and Liao on 7 December, and the Gifu City Museum's permanent-exhibition page, the only source the Nobunaga profile was written from, now reads only "Coming soon". The Nobunaga profile should be revised against the _Shinchō kōki_ and Murdoch; until then its bibliography says the linked page is empty.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

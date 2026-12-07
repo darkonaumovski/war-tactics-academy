@@ -2839,3 +2839,17 @@ The first batch of the round planned in `docs/BIBLIOGRAPHY_SCAN.md` for profiles
 | Aetius    | Britannica                | Gregory of Tours 2.7–8, in Latin                    | Jordanes, _Getica_ 38 (Fordham)               |
 
 Choices. The Britannica URL for Antipater was found with Britannica's own search after a guessed address returned 404; only the address the search gave is cited. The Velleius entry for Agrippa links the LacusCurtius page with 2.59–93, where his portrait stands, rather than the next page, which has his death. Disagreements are stated: Antipater's birth (399 BCE in Lendering, about 397 in Britannica), Agrippa's (64/63 or 63?). Augustus's profile keeps Grant as its linked source; Lendering's outline, read when the profile was written, was not re-read and is not listed.
+
+## Profile bibliographies, batch J5: Islam and East Asia (7 December 2026)
+
+The second batch of profiles that needed a new source. Each of the five gains a three-entry bibliography, read on 7 December for the passages its notes describe: Wikisource, Internet Archive and De Re Militari by script; the Encyclopedia of Korean Culture, the Korean Classics Database and Britannica in the browser.
+
+| Profile             | Linked source                                            | New text                                  | Third entry                                         |
+| ------------------- | -------------------------------------------------------- | ----------------------------------------- | --------------------------------------------------- |
+| Khalid ibn al-Walid | University of Petra, Yarmouk Battle Panorama (news item) | al-Baladhuri, trans. Hitti, vol. 1 (1916) | Bunting, Britannica, "Battle of Yarmouk"            |
+| Subutai             | Pow and Liao (2018)                                      | _Yuan shi_ 121, his biography             | Sinor, "The Mongols in the West"                    |
+| Gwon Yul            | Lee Jang-hee, Encyclopedia of Korean Culture             | _Jingbirok_, vol. 2 (Haengju and Paju)    | Yi Sun-sin's diary, seventh month of 1597           |
+| Ryu Seong-ryong     | Lee Jang-hee, Encyclopedia of Korean Culture             | his _Jingbirok_ (preface and volumes 1–2) | _Seonjo sillok_, 30th year, 7th month, 22nd day [3] |
+| Oda Nobunaga        | Gifu City Museum of History, permanent exhibition        | Ōta Gyūichi, _Shinchō kōki_               | Murdoch, vol. 2 (1903)                              |
+
+Problems found. Pow and Liao could not be re-read: Brill answered 403 to both script and browser, so their note keeps to what was recorded when the Subutai profile was written and says so. The Gifu City Museum's permanent-exhibition page, the Nobunaga profile's only linked source, now reads only "Coming soon" (checked by script and in the browser); its note says the page is empty, and `docs/COMMANDER_SOURCES.md` records that the profile should be revised against the _Shinchō kōki_ and Murdoch. The Annals entry first considered for Gwon Yul (the court meeting of 22 July 1597) does not name him, so it went to Ryu, who speaks in it; Gwon Yul's third entry is Yi's diary, in which the commander-in-chief receives the news of Chilcheollyang. The University of Petra page is a news item about a festival, and its note calls it contextual reading only.

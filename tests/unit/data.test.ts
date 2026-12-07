@@ -205,6 +205,8 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "shaka",
     "menelik-ii",
     "togo-heihachiro",
+    "aleksei-brusilov",
+    "mustafa-kemal-ataturk",
     "radomir-putnik",
     "stepa-stepanovic",
     "zivojin-misic",
@@ -217,6 +219,8 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "louis-franchet-desperey",
     "adolphe-guillaumat",
     "edmund-allenby",
+    "john-monash",
+    "arthur-currie",
   ]);
   for (const c of withBibliography) {
     const list = c.bibliography!;

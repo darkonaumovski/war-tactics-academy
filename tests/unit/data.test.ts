@@ -211,7 +211,12 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "petar-bojovic",
     "crown-prince-alexander",
     "pavle-jurisic-sturm",
+    "joseph-joffre",
     "john-jellicoe",
+    "philippe-petain",
+    "louis-franchet-desperey",
+    "adolphe-guillaumat",
+    "edmund-allenby",
   ]);
   for (const c of withBibliography) {
     const list = c.bibliography!;

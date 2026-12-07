@@ -423,6 +423,10 @@ Shaka (South African History Online's heritage route; Isaacs's _Travels and Adve
 
 Putnik (_Britannica_; Gordon-Smith's _From Serbia to Jugoslavia_; _Österreich-Ungarns letzter Krieg_ vol. 3), Stepanović (the Ministry of Defence; the _Serbia 1914_ catalogue; Laffan's _Guardians of the Gate_), Mišić (the Ministry of Defence; Laffan; Gordon-Smith), Bojović (the Ministry of Defence; the catalogue; Gordon-Smith), Jurišić Šturm (the Ministry of Defence; the catalogue; Laffan) and Crown Prince Alexander (_Britannica_; Gordon-Smith; the catalogue). The profile texts are unchanged.
 
+### Profile bibliographies, batch J11: the Entente in France, Salonika and Palestine (7 December 2026)
+
+Joffre (Panoryia, 1914-1918-online; his _1914–1915_ of 1920; the 1922 _Britannica_), Pétain (Cosson, 1914-1918-online; his _Verdun_; _Britannica_, Georges Blond), Franchet d'Espèrey (Piégais, 1914-1918-online; Villari's _Macedonian Campaign_; _Britannica_), Guillaumat (the 1922 _Britannica_; Villari; _Britannica_'s topic page) and Allenby (Kitchen, 1914-1918-online; the Egyptian Expeditionary Force's _Brief Record_; the 1922 _Britannica_). The four linked 1914-1918-online articles could not be re-read (see the source audit); their notes keep to what this file recorded when the profiles were written. The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

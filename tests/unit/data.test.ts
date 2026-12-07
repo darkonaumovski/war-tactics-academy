@@ -198,6 +198,10 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "pyotr-bagration",
     "barclay-de-tolly",
     "ulysses-s-grant",
+    "george-g-meade",
+    "thomas-j-jackson",
+    "james-longstreet",
+    "philip-h-sheridan",
     "john-jellicoe",
   ]);
   for (const c of withBibliography) {

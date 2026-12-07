@@ -411,6 +411,10 @@ Marlborough (the National Army Museum; Coxe vol. 1; the 1911 "Blenheim"), Beresf
 
 Blücher (Haussherr, _Neue Deutsche Biographie_; Henderson's _Blücher_ of 1911; Siborne's _Waterloo Campaign_), Gneisenau (Teske, _NDB_; Henderson; Seeley's _Life and Times of Stein_ vol. 2), Scharnhorst (Kunisch, _NDB_; Seeley vol. 2; _Britannica_), the Archduke Charles (Allmayer-Beck, _NDB_; Pelet's _Mémoires sur la guerre de 1809_ vol. 2; _Britannica_) and Schwarzenberg (the Fondation Napoléon; Petre's _Napoleon's Last Campaign in Germany_; _Britannica_). The profile texts are unchanged.
 
+### Profile bibliographies, batch J8: American Civil War (7 December 2026)
+
+Meade (Rafuse, Encyclopedia Virginia; _The Life and Letters of George Gordon Meade_ vol. 2; Grant's _Personal Memoirs_), Jackson (Piston, Encyclopedia Virginia; Henderson's _Stonewall Jackson_ vol. 2; Longstreet's _From Manassas to Appomattox_), Longstreet (Piston; his memoirs; the 1911 _Britannica_) and Sheridan (_Britannica_; his _Personal Memoirs_ vol. 2; the 1911 _Britannica_). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

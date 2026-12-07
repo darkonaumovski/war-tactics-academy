@@ -224,8 +224,15 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "konstantin-rokossovsky",
     "ivan-konev",
     "vasily-chuikov",
+    "dwight-d-eisenhower",
+    "bernard-montgomery",
+    "hugh-dowding",
+    "george-s-patton",
+    "erwin-rommel",
     "erich-von-manstein",
     "walter-model",
+    "chester-w-nimitz",
+    "douglas-macarthur",
   ]);
   for (const c of withBibliography) {
     const list = c.bibliography!;

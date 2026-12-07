@@ -435,6 +435,10 @@ Brusilov (Volkov, 1914-1918-online; Knox's _With the Russian Army_ vol. 2; Wichm
 
 Rokossovsky (the National WWII Museum on the Warsaw Uprising; Ziemke and Bauer, _Moscow to Stalingrad_; Ziemke, _Stalingrad to Berlin_), Konev (Fidler, Paměť národa; the same two), Chuikov (Liberation Route Europe; the same two), Manstein (LeMO; the same two) and Model (Bradley, _Neue Deutsche Biographie_; Cole, _The Ardennes_; Ziemke, _Stalingrad to Berlin_). The profile texts are unchanged.
 
+### Profile bibliographies, batch J15: the West and the Pacific, 1940–1945 (7 December 2026)
+
+Eisenhower (the National Park Service; Pogue's _Supreme Command_; the Eisenhower Library), Montgomery (the National Army Museum; Playfair and Molony vol. 4; Pogue), Rommel (the Holocaust Encyclopedia; Playfair vol. 3; Neitzel, _Neue Deutsche Biographie_), Dowding (the RAF Museum; his despatch in the _London Gazette_; the Imperial War Museums), Patton (the National WWII Museum; Cole's _Ardennes_; _Britannica_ on his controversies), Nimitz (the Naval History and Heritage Command; Vego's Naval War College study; the NHHC's H-Gram on Midway) and MacArthur (the National Museum of the U.S. Army; the _Reports of General MacArthur_ vol. 1; Vego). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

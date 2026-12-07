@@ -205,6 +205,12 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "shaka",
     "menelik-ii",
     "togo-heihachiro",
+    "radomir-putnik",
+    "stepa-stepanovic",
+    "zivojin-misic",
+    "petar-bojovic",
+    "crown-prince-alexander",
+    "pavle-jurisic-sturm",
     "john-jellicoe",
   ]);
   for (const c of withBibliography) {

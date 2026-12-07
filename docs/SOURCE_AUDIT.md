@@ -2907,3 +2907,18 @@ The sixth batch of profiles that needed a new source. Each of the three gains a 
 | Tōgō       | National Diet Library                  | Lloyd, _Admiral Togo_ (1905)                                     | Semenoff, _The Battle of Tsu-shima_, read in J3               |
 
 Choices. Shaka's two written sources are both European traders at Port Natal, so the notes state the traders' standpoint: Isaacs's open hostility and his quarrel with the missionary Stephen Kay, and Bird's colonial framing of Natal as emptied by Shaka's wars. The linked heritage page names its execution sites as legend, and the note says so. For Menelik, Wylde questioned both sides and warns against Baratieri's own explanations, so the two are set side by side. A Zulu or Ethiopian account would strengthen both lists; none was looked for in this batch. For Tōgō, Lloyd's biography is admiring and gives the Japanese account of the Kowshing; Semenoff gives the Russian view of Tōgō's turn at Tsushima.
+
+## Profile bibliographies, batch J10: the Serbian Front (7 December 2026)
+
+The seventh batch of profiles that needed a new source. Each of the six gains a three-entry bibliography, read on 7 December for the passages its notes describe: the Ministry of Defence pages, the Internet Archive texts and the _Serbia 1914_ catalogue (PDF, text extracted) by script, the two _Britannica_ entries in the browser.
+
+| Profile                | Linked source       | New text                                         | Third entry                                      |
+| ---------------------- | ------------------- | ------------------------------------------------ | ------------------------------------------------ |
+| Putnik                 | _Britannica_        | Gordon-Smith, _From Serbia to Jugoslavia_ (1920) | _Österreich-Ungarns letzter Krieg_ vol. 3 (1932) |
+| Stepanović             | Ministry of Defence | _Serbia 1914_ catalogue, read for the studies    | Laffan, _The Guardians of the Gate_ (1918)       |
+| Mišić                  | Ministry of Defence | Laffan (1918)                                    | Gordon-Smith (1920)                              |
+| Bojović                | Ministry of Defence | _Serbia 1914_ catalogue                          | Gordon-Smith (1920)                              |
+| Jurišić Šturm          | Ministry of Defence | _Serbia 1914_ catalogue                          | Laffan (1918)                                    |
+| Crown Prince Alexander | _Britannica_        | Gordon-Smith (1920)                              | _Serbia 1914_ catalogue                          |
+
+Choices. The four Ministry of Defence pages are short commemorative notices, so each list adds two sources that follow the commander in the field. Gordon-Smith (attached to Serbian headquarters, with a Serbian minister's foreword) and Laffan (lectures to British troops serving with the Serbs, published to win sympathy for an ally) are both partisan for Serbia, and the notes say so; the Austro-Hungarian official history gives the enemy's view of Putnik in 1915. The 1914–1918-online articles read for the studies were not re-read: the site now puts automated visitors through a bot check, which was not passed, so they are not cited here. Laffan names Šturm as "General Yurishitch" and says the Third Army passed to Vasić after the retreat from the Monastir plain in August 1916; the Šturm note records this.

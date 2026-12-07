@@ -419,6 +419,10 @@ Meade (Rafuse, Encyclopedia Virginia; _The Life and Letters of George Gordon Mea
 
 Shaka (South African History Online's heritage route; Isaacs's _Travels and Adventures in Eastern Africa_ vol. 1; Bird's _Annals of Natal_ vol. 1, with Fynn's papers), Menelik II (the Library of Congress; Wylde's _Modern Abyssinia_; Baratieri's memoirs in Spanish) and Tōgō (the National Diet Library; Lloyd's _Admiral Togo_; Semenoff's _Battle of Tsu-shima_). The profile texts are unchanged; Shaka still has no linked engagement.
 
+### Profile bibliographies, batch J10: the Serbian Front (7 December 2026)
+
+Putnik (_Britannica_; Gordon-Smith's _From Serbia to Jugoslavia_; _Österreich-Ungarns letzter Krieg_ vol. 3), Stepanović (the Ministry of Defence; the _Serbia 1914_ catalogue; Laffan's _Guardians of the Gate_), Mišić (the Ministry of Defence; Laffan; Gordon-Smith), Bojović (the Ministry of Defence; the catalogue; Gordon-Smith), Jurišić Šturm (the Ministry of Defence; the catalogue; Laffan) and Crown Prince Alexander (_Britannica_; Gordon-Smith; the catalogue). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

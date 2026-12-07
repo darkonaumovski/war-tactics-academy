@@ -221,6 +221,11 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "edmund-allenby",
     "john-monash",
     "arthur-currie",
+    "konstantin-rokossovsky",
+    "ivan-konev",
+    "vasily-chuikov",
+    "erich-von-manstein",
+    "walter-model",
   ]);
   for (const c of withBibliography) {
     const list = c.bibliography!;

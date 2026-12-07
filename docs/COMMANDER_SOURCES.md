@@ -431,6 +431,10 @@ Joffre (Panoryia, 1914-1918-online; his _1914–1915_ of 1920; the 1922 _Britann
 
 Brusilov (Volkov, 1914-1918-online; Knox's _With the Russian Army_ vol. 2; Wichmann, LeMO), Mustafa Kemal (the Australian War Memorial; Bean's _Story of ANZAC_ vol. 2; the 1922 _Britannica_), Monash (Pegram, 1914-1918-online; his _Australian Victories in France in 1918_; the Australian War Memorial) and Currie (Cook, _Dictionary of Canadian Biography_; his _Interim Report_ on 1918; the Canadian War Museum on Passchendaele). The linked 1914-1918-online articles for Brusilov and Monash could not be re-read; their notes keep to what was recorded. The profile texts are unchanged.
 
+### Profile bibliographies, batch J14: the Eastern Front, 1941–1945 (7 December 2026)
+
+Rokossovsky (the National WWII Museum on the Warsaw Uprising; Ziemke and Bauer, _Moscow to Stalingrad_; Ziemke, _Stalingrad to Berlin_), Konev (Fidler, Paměť národa; the same two), Chuikov (Liberation Route Europe; the same two), Manstein (LeMO; the same two) and Model (Bradley, _Neue Deutsche Biographie_; Cole, _The Ardennes_; Ziemke, _Stalingrad to Berlin_). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

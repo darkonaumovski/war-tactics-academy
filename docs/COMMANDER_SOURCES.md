@@ -395,6 +395,10 @@ The second step of Phase 4 of the marshals volume, which completes the revision 
 
 A profile may now carry an annotated `bibliography` beside its linked `source`, which it lists first (see `docs/BIBLIOGRAPHY_SCAN.md` for the plan to give every profile one). The pilot gives one to Grant (Greene, his _Personal Memoirs_, the 1911 _Britannica_), Ney (Hourtoulle, Dunn-Pattison ch. VII, Kurtz in Britannica) and Jellicoe (Lambert, _The Grand Fleet, 1914–1916_, Scheer). The profile texts are unchanged; the sources read are recorded in `docs/SOURCE_AUDIT.md`.
 
+### Profile bibliographies, batch J4: antiquity (7 December 2026)
+
+Five profiles whose sources read so far were all reference pages gain a bibliography with an ancient text: Antipater (Lendering; Diodorus 18.1–25; Britannica), Augustus (Grant in Britannica; Suetonius; the _Res Gestae_), Agrippa (Lendering; Velleius 2.59–93; Bowersock in Britannica), Arminius (Bühler in the NDB; Tacitus, _Annals_ 2; Velleius 2.117–120) and Aetius (Britannica; Gregory of Tours 2.7–8, in Latin; Jordanes, _Getica_ 38). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

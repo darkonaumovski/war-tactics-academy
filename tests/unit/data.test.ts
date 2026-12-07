@@ -175,6 +175,11 @@ it("gives profile bibliographies annotated, unique sources that include the link
     .parse(commanders)
     .filter((c) => c.bibliography);
   expect(withBibliography.map((c) => c.slug)).toEqual([
+    "antipater",
+    "augustus",
+    "marcus-agrippa",
+    "arminius",
+    "flavius-aetius",
     "michel-ney",
     "ulysses-s-grant",
     "john-jellicoe",

@@ -2825,3 +2825,17 @@ The fourth batch of the round planned in `docs/BIBLIOGRAPHY_SCAN.md`, and the la
 | First Indochina War            | Giáp, _Dien Bien Phu_ (1964); FRUS 1952–1954 vol. XIII part 1; the Office of the Historian on Dien Bien Phu                                                       |
 
 Choices. The Ministère des Armées page on Indochina in 1954 returned nothing to a script, so the Indochina page uses the two State Department sources and Giáp. The Office of the Historian's page says the siege was led by Ho Chi Minh; its note says the field commander was Giáp. Davis's note names his book as a founding text of the Lost Cause view, which the site does not adopt. In the Internet Archive copy of Ducrot's book, his narrative begins after a long preface signed 18 September 1871 that lists Wimpffen's five charges; the note describes that preface and narrative. Gutenberg's main site still answered 503, so Moltke, Sherman and Davis were read on the PGLAF mirror.
+
+## Profile bibliographies, batch J4: antiquity (7 December 2026)
+
+The first batch of the round planned in `docs/BIBLIOGRAPHY_SCAN.md` for profiles that needed a new source. Each of the five gains a three-entry bibliography: the linked source, the ancient text the scan named, and one source already read for the profile or its study. All were read on 7 December for the passages their notes describe; LacusCurtius, Livius, the Deutsche Biographie, Fordham and The Latin Library by script, Britannica in the browser.
+
+| Profile   | Linked source             | New ancient text                                    | Third entry                                   |
+| --------- | ------------------------- | --------------------------------------------------- | --------------------------------------------- |
+| Antipater | Lendering, Livius         | Diodorus 18.1–25, the Lamian War to Crannon         | Britannica, "Antipater (regent of Macedonia)" |
+| Augustus  | Michael Grant, Britannica | Suetonius, _Augustus_, and the _Res Gestae_, part I | —                                             |
+| Agrippa   | Lendering, Livius         | Velleius 2.59–93 (the portrait at 2.79)             | Bowersock, Britannica                         |
+| Arminius  | Bühler, NDB (1953)        | Tacitus, _Annals_ 2.1–26 and 2.88                   | Velleius 2.117–120 (Livius)                   |
+| Aetius    | Britannica                | Gregory of Tours 2.7–8, in Latin                    | Jordanes, _Getica_ 38 (Fordham)               |
+
+Choices. The Britannica URL for Antipater was found with Britannica's own search after a guessed address returned 404; only the address the search gave is cited. The Velleius entry for Agrippa links the LacusCurtius page with 2.59–93, where his portrait stands, rather than the next page, which has his death. Disagreements are stated: Antipater's birth (399 BCE in Lendering, about 397 in Britannica), Agrippa's (64/63 or 63?). Augustus's profile keeps Grant as its linked source; Lendering's outline, read when the profile was written, was not re-read and is not listed.

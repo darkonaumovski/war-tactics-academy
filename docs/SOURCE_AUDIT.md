@@ -2868,3 +2868,17 @@ The third batch of profiles that needed a new source. Each of the six gains a th
 | Bagration        | Garnier, Fondation Napoléon             | Wilson (1860)                                                              | Ségur vol. 1                                            |
 
 Choices. The scan had rejected the English translation of Clausewitz's _Campaign of 1812 in Russia_ as lending-only, and Wilson serves all three Russians; Ségur, already read for the Smolensk study, gives the French side for Barclay and Bagration, whose quarrel before Smolensk he describes. Wilson's hostility to Kutuzov is stated in the Kutuzov note. Oman's volume was read for Beresford's campaign in Estremadura; the bibliography adopts no single verdict on Albuera, and the 1911 note gives that article's judgement in its own terms.
+
+## Profile bibliographies, batch J7: Prussia and Austria, 1806–1815 (7 December 2026)
+
+The fourth batch of profiles that needed a new source. Each of the five gains a three-entry bibliography, read on 7 December for the passages its notes describe: the Deutsche Biographie, the Fondation Napoléon and the Internet Archive texts by script, the three _Britannica_ entries in the browser, found through the site's search.
+
+| Profile          | Linked source           | New text                                                         | Third entry                                     |
+| ---------------- | ----------------------- | ---------------------------------------------------------------- | ----------------------------------------------- |
+| Blücher          | Haussherr, _NDB_ 2      | Henderson, _Blücher and the Uprising of Prussia_ (1911)          | Siborne, _The Waterloo Campaign_ (5th ed. 1900) |
+| Gneisenau        | Teske, _NDB_ 6          | Henderson (1911)                                                 | Seeley, _Life and Times of Stein_ vol. 2 (1878) |
+| Scharnhorst      | Kunisch, _NDB_ 22       | Seeley vol. 2 (1878)                                             | _Britannica_                                    |
+| Archduke Charles | Allmayer-Beck, _NDB_ 11 | Pelet, _Mémoires sur la guerre de 1809_ vol. 2 (1824), in French | _Britannica_                                    |
+| Schwarzenberg    | Fondation Napoléon      | Petre, _Napoleon's Last Campaign in Germany, 1813_ (1912)        | _Britannica_                                    |
+
+Choices. The scan had found the German lives (Delbrück's Gneisenau, Lehmann's Scharnhorst) only in Fraktur OCR that cannot be searched, so they are not cited; Henderson serves Blücher and Gneisenau, and Seeley Gneisenau and Scharnhorst. Petre's _Napoleon and the Archduke Charles_ is not on the Internet Archive, so the Archduke's French-side entry is Pelet, whose second volume opens on 20 April 1809 with Abensberg. The sources disagree on the Archduke: _Britannica_ calls his operations aggressive and daring, Allmayer-Beck calls his stance against Napoleon largely defensive and rooted in the eighteenth century; the Archduke's note states both. Teske's view that the retreat on Wavre after Ligny was ordered in Blücher's sense is given as his, "by the most recent research". Henderson's preface openly sets out to raise Blücher to Wellington's level, and the note says so.

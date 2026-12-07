@@ -407,6 +407,10 @@ Khalid ibn al-Walid (the University of Petra page; al-Baladhuri, trans. Hitti; B
 
 Marlborough (the National Army Museum; Coxe vol. 1; the 1911 "Blenheim"), Beresford (the 1911 Britannica; Oman vol. 4; Gurwood vol. 9), Hill (the 1911 Britannica; Sidney's life of 1845; Gurwood vol. 6), Kutuzov (the Military-Historical Museum of Artillery; Wilson's _Narrative_ of 1812; the Fondation Napoléon), Barclay de Tolly and Bagration (the Fondation Napoléon; Wilson; Ségur vol. 1). The profile texts are unchanged.
 
+### Profile bibliographies, batch J7: Prussia and Austria, 1806–1815 (7 December 2026)
+
+Blücher (Haussherr, _Neue Deutsche Biographie_; Henderson's _Blücher_ of 1911; Siborne's _Waterloo Campaign_), Gneisenau (Teske, _NDB_; Henderson; Seeley's _Life and Times of Stein_ vol. 2), Scharnhorst (Kunisch, _NDB_; Seeley vol. 2; _Britannica_), the Archduke Charles (Allmayer-Beck, _NDB_; Pelet's _Mémoires sur la guerre de 1809_ vol. 2; _Britannica_) and Schwarzenberg (the Fondation Napoléon; Petre's _Napoleon's Last Campaign in Germany_; _Britannica_). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

@@ -185,7 +185,13 @@ it("gives profile bibliographies annotated, unique sources that include the link
     "gwon-yul",
     "ryu-seong-ryong",
     "oda-nobunaga",
+    "john-churchill",
     "michel-ney",
+    "william-carr-beresford",
+    "rowland-hill",
+    "mikhail-kutuzov",
+    "pyotr-bagration",
+    "barclay-de-tolly",
     "ulysses-s-grant",
     "john-jellicoe",
   ]);

@@ -2853,3 +2853,18 @@ The second batch of profiles that needed a new source. Each of the five gains a 
 | Oda Nobunaga        | Gifu City Museum of History, permanent exhibition        | Ōta Gyūichi, _Shinchō kōki_               | Murdoch, vol. 2 (1903)                              |
 
 Problems found. Pow and Liao could not be re-read: Brill answered 403 to both script and browser, so their note keeps to what was recorded when the Subutai profile was written and says so. The Gifu City Museum's permanent-exhibition page, the Nobunaga profile's only linked source, now reads only "Coming soon" (checked by script and in the browser); its note says the page is empty, and `docs/COMMANDER_SOURCES.md` records that the profile should be revised against the _Shinchō kōki_ and Murdoch. The Annals entry first considered for Gwon Yul (the court meeting of 22 July 1597) does not name him, so it went to Ryu, who speaks in it; Gwon Yul's third entry is Yi's diary, in which the commander-in-chief receives the news of Chilcheollyang. The University of Petra page is a news item about a festival, and its note calls it contextual reading only.
+
+## Profile bibliographies, batch J6: Britain and Russia, 1704–1815 (7 December 2026)
+
+The third batch of profiles that needed a new source. Each of the six gains a three-entry bibliography, read on 7 December for the passages its notes describe, all by script (Internet Archive, Wikisource, the National Army Museum, the Fondation Napoléon and the Military-Historical Museum of Artillery).
+
+| Profile          | Linked source                           | New text                                                                   | Third entry                                             |
+| ---------------- | --------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Marlborough      | National Army Museum                    | Coxe, _Memoirs of the Duke of Marlborough_ vol. 1 (Bohn, 1847), read in J2 | the 1911 _Britannica_, "Blenheim"                       |
+| Beresford        | the 1911 _Britannica_                   | Oman, _History of the Peninsular War_ vol. 4 (1911)                        | Gurwood vol. 9 (the Badajoz dispatches of 1812)         |
+| Rowland Hill     | the 1911 _Britannica_                   | Sidney, _The Life of Lord Hill_ (1845)                                     | Gurwood vol. 6 (Wellington to Hill, 1 and 2 April 1810) |
+| Kutuzov          | Military-Historical Museum of Artillery | Wilson, _Narrative of Events during the Invasion of Russia_ (1860)         | the Fondation Napoléon biography                        |
+| Barclay de Tolly | Fondation Napoléon                      | Wilson (1860)                                                              | Ségur vol. 1 (1825), read for Smolensk                  |
+| Bagration        | Garnier, Fondation Napoléon             | Wilson (1860)                                                              | Ségur vol. 1                                            |
+
+Choices. The scan had rejected the English translation of Clausewitz's _Campaign of 1812 in Russia_ as lending-only, and Wilson serves all three Russians; Ségur, already read for the Smolensk study, gives the French side for Barclay and Bagration, whose quarrel before Smolensk he describes. Wilson's hostility to Kutuzov is stated in the Kutuzov note. Oman's volume was read for Beresford's campaign in Estremadura; the bibliography adopts no single verdict on Albuera, and the 1911 note gives that article's judgement in its own terms.

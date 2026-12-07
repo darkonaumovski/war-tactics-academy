@@ -403,6 +403,10 @@ Five profiles whose sources read so far were all reference pages gain a bibliogr
 
 Khalid ibn al-Walid (the University of Petra page; al-Baladhuri, trans. Hitti; Bunting in Britannica), Subutai (Pow and Liao; _Yuan shi_ 121; Sinor), Gwon Yul (Lee Jang-hee; the _Jingbirok_, vol. 2; Yi Sun-sin's diary for the seventh month of 1597), Ryu Seong-ryong (Lee Jang-hee; his _Jingbirok_; the Annals for 22 July 1597) and Oda Nobunaga (the Gifu City Museum page; the _Shinchō kōki_; Murdoch). Two linked sources need attention: Brill refused access to Pow and Liao on 7 December, and the Gifu City Museum's permanent-exhibition page, the only source the Nobunaga profile was written from, now reads only "Coming soon". The Nobunaga profile should be revised against the _Shinchō kōki_ and Murdoch; until then its bibliography says the linked page is empty.
 
+### Profile bibliographies, batch J6: Britain and Russia, 1704–1815 (7 December 2026)
+
+Marlborough (the National Army Museum; Coxe vol. 1; the 1911 "Blenheim"), Beresford (the 1911 Britannica; Oman vol. 4; Gurwood vol. 9), Hill (the 1911 Britannica; Sidney's life of 1845; Gurwood vol. 6), Kutuzov (the Military-Historical Museum of Artillery; Wilson's _Narrative_ of 1812; the Fondation Napoléon), Barclay de Tolly and Bagration (the Fondation Napoléon; Wilson; Ségur vol. 1). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

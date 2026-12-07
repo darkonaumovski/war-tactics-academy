@@ -439,6 +439,10 @@ Rokossovsky (the National WWII Museum on the Warsaw Uprising; Ziemke and Bauer, 
 
 Eisenhower (the National Park Service; Pogue's _Supreme Command_; the Eisenhower Library), Montgomery (the National Army Museum; Playfair and Molony vol. 4; Pogue), Rommel (the Holocaust Encyclopedia; Playfair vol. 3; Neitzel, _Neue Deutsche Biographie_), Dowding (the RAF Museum; his despatch in the _London Gazette_; the Imperial War Museums), Patton (the National WWII Museum; Cole's _Ardennes_; _Britannica_ on his controversies), Nimitz (the Naval History and Heritage Command; Vego's Naval War College study; the NHHC's H-Gram on Midway) and MacArthur (the National Museum of the U.S. Army; the _Reports of General MacArthur_ vol. 1; Vego). The profile texts are unchanged.
 
+### Profile bibliographies, batch J16: the Leadership volumes (7 December 2026)
+
+Napoleon (the National Army Museum on Waterloo; Holland Rose in the 1911 _Britannica_; Johnston's _The Corsican_), Alexander (Briant, _Encyclopaedia Iranica_; Lendering on Arrian's sources; the Babylonian diary for Gaugamela), Foch (Greenhalgh, 1914-1918-online, not re-read; his _Memoirs_; _Britannica_), Haig (the National Army Museum; his _Despatches_; _Britannica_), Wellington (_Britannica_, Longford; Gurwood vol. 2; Stanhope's _Notes of Conversations_), Caesar (_Britannica_, Toynbee; Stuart Jones in the 1911 _Britannica_; Napoleon's _Précis des guerres de César_), Hannibal (_Britannica_; Lendering; Polybius book 3), Scipio (_Britannica_, Hunt; Appian, _Spanish Wars_ 21–25; Polybius book 11), Lee (Pryor, Encyclopedia Virginia; his Gettysburg report; the National Park Service on Lee and slavery), Slim (Collins Persse, ADB; his 1957 lecture; Giffard's despatch) and Yi Sun-sin (Lee Jang-hee, EncyKorea; the revised Seonjo annals for 1592; Ballard). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

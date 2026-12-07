@@ -1230,8 +1230,9 @@ test("a profile with a bibliography lists it in place of its single source", asy
   await expect(
     page.getByRole("heading", { name: "Sources & further reading" }),
   ).toHaveCount(0);
-  // A profile without one keeps its single linked source.
-  await page.goto("/commanders/napoleon-bonaparte");
+  // A profile without one keeps its single linked source (Hindenburg's
+  // batch, J13, is deferred).
+  await page.goto("/commanders/paul-von-hindenburg");
   await expect(
     page.getByRole("heading", { name: "Sources & further reading" }),
   ).toBeVisible();

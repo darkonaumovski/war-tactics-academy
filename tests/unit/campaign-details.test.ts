@@ -6,11 +6,6 @@ import { research } from "../../data/research";
 
 // One-engagement campaigns outside the collections have a short context.
 const shortContexts = new Set([
-  "persian-expedition-to-the-aegean",
-  "campaign-on-the-yangtze",
-  "mesopotamian-campaign-of-530",
-  "conquest-of-syria",
-  "invasion-of-england",
   "saladin-s-campaign-of-1187",
   "third-crusade",
   "campaign-of-1211-against-the-jin",

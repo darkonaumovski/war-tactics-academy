@@ -70,15 +70,17 @@ Every one of the 35 has at least two sources already read for the site that it d
 
 Eight batches by period, each re-reading the passages it cites and following the source rule. The Civil War is split because its campaigns share sources and are best written together, in order.
 
-| Batch | Scope                                   | Campaigns                                                                                        |
-| ----- | --------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| K8    | Antiquity and the early Middle Ages (5) | Persian expedition, the Yangtze, Mesopotamia 530, the conquest of Syria, the invasion of England |
-| K9    | The Crusades and the Mongols (5)        | Saladin 1187, the Third Crusade, the Jin 1211, Hungary, Syria and Palestine                      |
-| K10   | 1415–1600 (5)                           | Henry V, Constantinople, Babur, Nagashino, Sekigahara                                            |
-| K11   | 1631–1757 (5)                           | Sweden in Germany, Afzal Khan, the Danube 1704, India 1738–1739, Silesia 1757                    |
-| K12   | 1777–1896 (5)                           | Burgoyne, the Danube 1789, the Deccan 1803, 1870, Adwa                                           |
-| K13   | The Civil War, 1862–1863 (4)            | the western campaign of 1862, Vicksburg, Chancellorsville, Gettysburg                            |
-| K14   | The Civil War, 1864–1865 (3)            | the Overland campaign, Atlanta, Petersburg                                                       |
-| K15   | The twentieth century (3)               | the Baltic Fleet, East Africa, Dien Bien Phu                                                     |
+| Batch | Scope                                         | Campaigns                                                                                        |
+| ----- | --------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| K8    | Antiquity and the early Middle Ages (5, done) | Persian expedition, the Yangtze, Mesopotamia 530, the conquest of Syria, the invasion of England |
+| K9    | The Crusades and the Mongols (5)              | Saladin 1187, the Third Crusade, the Jin 1211, Hungary, Syria and Palestine                      |
+| K10   | 1415–1600 (5)                                 | Henry V, Constantinople, Babur, Nagashino, Sekigahara                                            |
+| K11   | 1631–1757 (5)                                 | Sweden in Germany, Afzal Khan, the Danube 1704, India 1738–1739, Silesia 1757                    |
+| K12   | 1777–1896 (5)                                 | Burgoyne, the Danube 1789, the Deccan 1803, 1870, Adwa                                           |
+| K13   | The Civil War, 1862–1863 (4)                  | the western campaign of 1862, Vicksburg, Chancellorsville, Gettysburg                            |
+| K14   | The Civil War, 1864–1865 (3)                  | the Overland campaign, Atlanta, Petersburg                                                       |
+| K15   | The twentieth century (3)                     | the Baltic Fleet, East Africa, Dien Bien Phu                                                     |
 
 After K15 every campaign page would carry a narrative of at least four sections and three sources, and `shortContexts` would be removed from the test.
+
+**K8, done 9 December 2026.** The five campaigns now have four sections each, 370 to 448 words and four sources: Pausanias and Schmitt's Iranica article on Datis for the Persian expedition; Su Shi's essay for the Yangtze, with Chen Shou's annals and Zhou Yu's biography re-read for the campaign around the battle; Zachariah's chronicle, Barker on Belisarius and Shahbazi's Iranica article for Mesopotamia; the _Encyclopaedia Judaica_ and Bunting's Britannica article for Syria; and the Anglo-Saxon Chronicle (Thorpe) for England. Two candidates are not cited because they could not be re-read here: de Crespigny's article and Historic England's battlefield report are served only as PDF downloads that no tool in this environment could turn into text.

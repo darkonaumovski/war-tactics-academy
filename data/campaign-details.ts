@@ -734,6 +734,49 @@ const malmesbury = fordham(
   "https://sourcebooks.fordham.edu/source/1066malmesbury.asp",
   "William of Malmesbury: The Battle of Hastings, 1066",
 );
+// Antiquity and the early Middle Ages (batch K8).
+const pausaniasMarathon: Source = {
+  title: "Pausanias, Description of Greece 1.32.3–7 (trans. W. H. S. Jones)",
+  url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=32",
+  publisher: "Perseus Digital Library, Tufts University",
+};
+const iranicaDatis: Source = {
+  title: "Datis — Rüdiger Schmitt (1994)",
+  url: "https://www.iranicaonline.org/articles/datis/",
+  publisher: "Encyclopaedia Iranica",
+};
+const suShiRedCliff: Source = {
+  title: "Excerpts from The Red Cliff, Part I, by Su Shi",
+  url: "https://afe.easia.columbia.edu/ps/china/sushi_redcliff.pdf",
+  publisher: "Asia for Educators, Columbia University",
+};
+const zachariah = archive(
+  "syriacchroniclek00zachuoft",
+  "The Syriac Chronicle known as that of Zachariah of Mitylene, trans. F. J. Hamilton and E. W. Brooks (London: Methuen, 1899)",
+);
+const belisariusBr = britannica(
+  "biography/Belisarius",
+  "Belisarius — John Walton Barker",
+);
+const iranicaByzantine: Source = {
+  title: "Byzantine-Iranian relations — A. Shapur Shahbazi (1990)",
+  url: "https://www.iranicaonline.org/articles/byzantine-iranian-relations/",
+  publisher: "Encyclopaedia Iranica",
+};
+const yarmukJudaica: Source = {
+  title:
+    "Yarmuk — Michael Avi-Yonah, Abraham J. Brawer and Shaked Gilboa (Encyclopaedia Judaica, 2nd ed.)",
+  url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yarmuk",
+  publisher: "Encyclopedia.com",
+};
+const yarmoukBr = britannica(
+  "topic/Battle-of-Yarmouk-636",
+  "Battle of Yarmouk — Tony Bunting",
+);
+const angloSaxonChronicle = archive(
+  "anglosaxonchron02thor",
+  "The Anglo-Saxon Chronicle, ed. and trans. Benjamin Thorpe, vol. 2, Translation (London: Longman, 1861)",
+);
 const hattinFordham = fordham(
   "https://sourcebooks.web.fordham.edu/source/1187hattin.asp",
   "De Expugnatione Terrae Sanctae per Saladinum: The Battle of Hattin, 1187",
@@ -5388,21 +5431,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "The Persian seaborne expedition of 490 BCE under Datis and Artaphernes, sent to punish Eretria and Athens, which took Eretria and was defeated at Marathon.",
     narrative: [
       {
-        title: "The expedition",
-        text: "Herodotus says Darius wanted a pretext to subdue the Greek states that had refused him earth and water, and was reminded of the Athenians by the sons of Peisistratos. After taking Eretria the Persians sailed for Attica, guided by the exiled tyrant Hippias to Marathon as the ground most convenient for cavalry and nearest Eretria. Athens appealed to Sparta, but its help did not arrive in time. After the battle the Persians sailed round Sunium, and the Athenians hurried back in time to meet them, so that the fleet lay off Phaleron and then went home.",
+        title: "The king’s expedition",
+        text: "Herodotus says Darius removed Mardonius from command after the failure of 492 and sent Datis, a Mede, and his own nephew Artaphernes to enslave Eretria and Athens. He wanted a pretext to subdue the Greek states that had refused him earth and water; a servant reminded him of the Athenians, and the sons of Peisistratos kept accusing them. Schmitt calls Datis a kind of specialist on Greek affairs and the real commander, since he alone is named in the narrative. A Persepolis tablet records a Datiya travelling from Sardis to the king early in 494, which D. M. Lewis read as experience gained in the Ionian revolt.",
         evidence: "fact",
         studies: ["marathon"],
-        refs: [{ source: 0, locator: "6.94–117" }, { source: 1 }],
+        refs: [{ source: 0, locator: "6.94" }, { source: 3 }],
+      },
+      {
+        title: "Across the islands",
+        text: "The army embarked in Cilicia on 600 triremes and sailed by Samos and the Icarian Sea rather than round Athos, where the fleet of 492 had been wrecked. Naxos was burned; at Delos Datis spared the sacred island and burned frankincense on the altar; Carystos was ravaged until it joined. Eretria, divided between flight and surrender, defended its walls for six days until two citizens betrayed it. Its temples were burned in return for those of Sardis and its people deported; Darius later settled them at Ardericca near Susa.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0, locator: "6.95–101, 119" }, { source: 3 }],
+      },
+      {
+        title: "Marathon and Phaleron",
+        text: "Hippias guided the Persians to Marathon, the ground in Attica best suited to cavalry and nearest Eretria. Athens sent to Sparta, which would not march before the full moon; the Plataeans came. The ten generals were divided until the polemarch Callimachus gave his vote for battle, and Miltiades waited for his own day of command. After the defeat the fleet rounded Sunium, but the Athenians reached the city first, and the Persians lay off Phaleron and then sailed for Asia. Two thousand Spartans arrived after the battle and viewed the dead. Schmitt sums up that Datis had taken the Cyclades and achieved nothing on the mainland.",
+        evidence: "fact",
+        studies: ["marathon"],
+        refs: [{ source: 0, locator: "6.102–120" }, { source: 3 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Herodotus gives about 6,400 Persian dead and 192 Athenian, and the Britannica article shows that a burial mound excavated in 1891–1892 does hold the Athenian dead. It estimates the Persian force at perhaps 50,000, a modern guess, against 9,000 Athenian hoplites and 1,000 Plataeans.",
+        text: "Herodotus gives about 6,400 Persian dead and 192 Athenian, and the Britannica article shows that a burial mound excavated in 1891–1892 does hold the Athenian dead. It estimates the Persian force at perhaps 50,000, a modern guess, against 9,000 Athenian hoplites and 1,000 Plataeans, and admits that the ancient sources leave the battle and the Persian plan unclear; Schmitt likewise finds Herodotus vague. Pausanias, centuries later, saw the Athenian grave with its lists of the dead, a separate grave for the Plataeans and slaves, a trophy of white marble and the marsh where fleeing Persians were lost, but could find no Persian grave. Herodotus rejects the charge that the Alcmaeonids signalled the Persians, yet grants that a shield was shown; Ctesias’ claim that Datis fell at Marathon finds no support.",
         evidence: "uncertainty",
         studies: ["marathon"],
-        refs: [{ source: 0, locator: "6.117" }, { source: 1 }],
+        refs: [
+          { source: 0, locator: "6.115–124" },
+          { source: 1 },
+          { source: 2, locator: "1.32.3–7" },
+          { source: 3 },
+        ],
       },
     ],
-    sources: [herodotus, ebMarathon],
+    sources: [herodotus, ebMarathon, pausaniasMarathon, iranicaDatis],
   },
   "campaign-on-the-yangtze": {
     summary:
@@ -5410,20 +5472,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "South to the river",
-        text: "Having won the North China Plain, Cao Cao marched against Liu Biao in the seventh month of 208. Liu Biao died, his son Liu Cong surrendered and Liu Bei fled to Xiakou. Liu Bei sent Zhuge Liang to Sun Quan, who dispatched Zhou Yu and Cheng Pu to oppose Cao Cao alongside him; they met him at Red Cliffs, where disease was already spreading in his army. Zhou Yu’s officer Huang Gai observed that the enemy ships lay stem to stern and could be burned. Cao Cao’s defeat stabilized the regions of his rivals and led toward the Three Kingdoms.",
+        text: "Having won the North China Plain, Cao Cao dug a pool at Ye early in 208 to train a fleet, and in the seventh month marched against Liu Biao. Liu Biao died, and when Cao Cao reached Xinye in the ninth month his son Liu Cong surrendered, while Liu Bei fled to Xiakou. Cao Cao advanced to Jiangling. Zhou Yu’s biography says he had gained Liu Biao’s navy, and that Sun Quan’s counsellors urged submission, since the Yangtze, their defence, was now shared with him.",
         evidence: "fact",
         studies: ["red-cliffs"],
-        refs: [{ source: 1 }, { source: 2 }, { source: 0 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "The decision to resist",
+        text: "Zhou Yu argued the opposite: the north was not yet secure, Ma Chao and Han Sui threatened Cao Cao’s rear, northern soldiers were not at home on boats, it was deep winter without fodder, and men unused to the rivers would fall sick. He asked for 30,000 picked men. A later account in Pei Songzhi’s commentary has him reckon Cao Cao’s northerners at no more than 150,000–160,000, tired, and Liu Biao’s men at 70,000–80,000 of doubtful loyalty; Pei judges that the plan to resist began with Lu Su. Liu Bei sent Zhuge Liang, and Sun Quan sent Zhou Yu and Cheng Pu to join him.",
+        evidence: "interpretation",
+        studies: ["red-cliffs"],
+        refs: [{ source: 2 }],
+      },
+      {
+        title: "Fire, plague and retreat",
+        text: "They met Cao Cao at Red Cliffs, where disease was already spreading in his army; after the first clash he drew back to the north bank. Huang Gai, seeing the ships stem to stern, sent a false offer of surrender and then fireships, and the wind carried the fire to the camps ashore. Cao Cao left Cao Ren to hold Jiangling and went north; Zhou Yu fought Cao Ren there, was wounded by an arrow, and Cao Ren withdrew. Liu Bei took the commanderies south of the river. The defeat stabilized the rivals’ regions and led toward the Three Kingdoms.",
+        evidence: "fact",
+        studies: ["red-cliffs"],
+        refs: [{ source: 2 }, { source: 1 }, { source: 0 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Cao Cao claimed nearly 800,000 men; the World History Encyclopedia reports that contemporaries and modern scholars consider that a wild exaggeration and suggest about 250,000. Chen Shou’s biography of Zhou Yu credits fire and Huang Gai, and also notes the sickness in Cao Cao’s army, which leaves open how much of the defeat was battle and how much disease.",
+        text: "Cao Cao claimed nearly 800,000 men; the World History Encyclopedia reports that contemporaries and modern scholars consider that a wild exaggeration and suggest about 250,000. Cao Cao’s own annals say only that he fought Liu Bei at Red Cliffs without advantage, that plague killed many, and that he withdrew; the biography of Zhou Yu credits fire and Huang Gai. A comment quoted by Pei Songzhi notes that the two records even disagree on whether Sun Quan attacked Hefei before or after the battle. The World History Encyclopedia follows the popular tradition of a fleet lashed together, where the biography says only that the ships lay stem to stern, and notes that the fourteenth-century Romance of the Three Kingdoms added a summoned wind. Su Shi’s essay shows how the place was remembered: the editors note that his Red Cliff was only traditionally thought to be the site, and he makes Cao Cao the hero of his age, now gone.",
         evidence: "uncertainty",
         studies: ["red-cliffs"],
-        refs: [{ source: 0 }, { source: 2 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
     ],
-    sources: [redCliffsWh, sanguozhi1, sanguozhi54],
+    sources: [redCliffsWh, sanguozhi1, sanguozhi54, suShiRedCliff],
   },
   "mesopotamian-campaign-of-530": {
     summary:
@@ -5431,20 +5507,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The frontier fortress",
-        text: "Dara had been built by the emperor Anastasius as a stronghold against Persia after his treaty with Cabades. Justinian appointed Belisarius General of the East and sent the magister Hermogenes to help him order the army, with Rufinus as ambassador. Procopius sets 25,000 Romans against 40,000 Persian horse and foot and reports about five thousand Persians killed, after which they were no longer willing to fight a pitched battle with the Romans. Mermeroes then invaded near Satala, and the war went on.",
+        text: "Dara had been built by the emperor Anastasius, about a hundred stades from Nisibis, after his treaty with Cabades, while Persia was busy with the Huns; Cabades later complained that it broke their agreement. War returned in the 520s over Iberia, and when Justinian ordered a fort at Mindouos the Persians forbade it and beat the relieving army. Zachariah’s Syriac chronicle tells the same defeat in the desert of Thannuris: the Roman generals rode into a Persian entrenchment hidden by pits and stakes, and the horsemen fled to Dara with Belisarius, whom the chronicle praises as no taker of bribes and kind to the peasants.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 1 }],
+      },
+      {
+        title: "Dara, 530",
+        text: "Justinian appointed Belisarius General of the East and sent the magister Hermogenes to help him order the army, with Rufinus as ambassador. Procopius sets 25,000 Romans behind a trench against 40,000 Persian horse and foot under the mirranes Perozes, later joined by 10,000 more. When the Persian right broke the Roman left, Heruli under Pharas fell on its rear, and about five thousand Persians were killed, after which they were no longer willing to fight a pitched battle with the Romans. Barker calls it a brilliant victory. Zachariah records the Persians beaten before Dara with two of their leaders killed, and names Sunicas and Bouzes among the Roman commanders.",
         evidence: "fact",
         studies: ["dara"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }, { source: 1 }],
+      },
+      {
+        title: "Callinicum and the endless peace",
+        text: "The war went on. Cabades told Rufinus that the Romans had caused it with Dara and Mindouos. In 531 Azarethes and the Arab king Alamoundaras invaded by the Euphrates; Belisarius shadowed them and avoided battle until his mocking troops forced him to fight on Easter eve near Callinicum, where the Roman right gave way. Cabades died that autumn, and in 532 Chosroes agreed to an endless peace for 110 centenaria of gold. Shahbazi calls the war indecisive: Dara stayed Roman but ceased to be the military headquarters, and Byzantium agreed to finance the defence of the Caucasus. Barker writes that Belisarius still emerged as the hero of the war.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 3 }, { source: 2 }],
       },
       {
         title: "The limits of the evidence",
-        text: "Procopius was chosen as Belisarius’s adviser at this time, which makes him both valuable and partial, and his figures are the only ones used here. He notes that even after their defeat the Persians would not leave until Rufinus went before Cabades, so a victory in the field did not end the war.",
+        text: "Procopius was chosen as Belisarius’s adviser in 527 and says he saw nearly everything he describes, which makes him both valuable and partial; his figures are the only ones. Zachariah’s chronicle, finished in 569, gives no army totals and does not name Belisarius at Dara. It says the Romans fled on the Euphrates and that Belisarius was dismissed, the king holding him to blame for Thannuris and the Euphrates; Procopius says he was recalled to lead the expedition against the Vandals.",
         evidence: "uncertainty",
-        studies: [],
-        refs: [{ source: 0 }],
+        studies: ["dara"],
+        refs: [{ source: 0 }, { source: 1 }],
       },
     ],
-    sources: [procopius],
+    sources: [procopius, zachariah, belisariusBr, iranicaByzantine],
   },
   "conquest-of-syria": {
     summary:
@@ -5452,20 +5542,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Into Syria",
-        text: "After the Ridda wars Abu Bakr sent his armies into Iraq and Syria. Khalid ibn al-Walid crossed the desert from Iraq with his best men to support the divisions in Syria. Umar, who succeeded Abu Bakr, stripped Khalid of his command in favour of Abu Ubaidah, and Damascus fell. Heraclius gathered a great army, which met the Muslims on the Yarmuk on 20 August 636; the victory gave them Syria. Al-Baladhuri’s account stresses the hostility of the Syrians to Byzantium and their welcome for the invaders.",
+        text: "After the Ridda wars Abu Bakr sent his armies into Iraq and Syria. Khalid ibn al-Walid crossed the desert from Iraq with his best men, using camels as water reservoirs, and defeated a Byzantine army at Ajnadayn in 634. Umar, who succeeded Abu Bakr, stripped Khalid of his command in favour of Abu Ubaidah. Damascus fell, the garrison of Palestine was beaten at Fahl (Pella) in 635, and Emesa (Hims) was taken. Heraclius gathered a great army at Antioch.",
         evidence: "fact",
         studies: ["yarmouk"],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [{ source: 1 }],
+      },
+      {
+        title: "The withdrawal from Hims",
+        text: "Al-Baladhuri says Heraclius assembled Greeks, Syrians, Mesopotamians and Armenians, with the Christian Arabs under Jabalah ibn al-Ayham as his vanguard. The Muslims gave back the tribute they had taken at Hims, saying they were too busy to protect the city; its people answered that they preferred Muslim rule and justice, and the Jews swore by the Torah that no governor of Heraclius would enter. Bunting has Khalid persuade a council of war to unite the scattered Arab forces, and the World History Encyclopedia has them fall back south to the Yarmuk plateau, reinforced from Medina.",
+        evidence: "fact",
+        studies: ["yarmouk"],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }],
+      },
+      {
+        title: "The Yarmuk and after",
+        text: "The battle lasted six days in August 636. Abu Ubaidah ceded the field command to Khalid, who seized the bridge over the Wadi Ruqqad by night and turned the Byzantine left with his massed cavalry. The Encyclopaedia Judaica describes the Byzantines outflanked from the northeast, blinded by a desert wind, perishing in the ravines of the gorge; the battle decided the fate of Syria. Heraclius left for Constantinople, bidding Syria farewell as an excellent country for the enemy. Jerusalem surrendered the next year, and Heraclius turned to the defence of Anatolia and Egypt.",
+        evidence: "fact",
+        studies: ["yarmouk"],
+        refs: [{ source: 1 }, { source: 2 }, { source: 0 }, { source: 3 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Al-Baladhuri, writing over two centuries later, numbers Heraclius’s army at about 200,000. The World History Encyclopedia warns that Arab chroniclers inflated enemy numbers and shrank their own, and puts the imperial force at around 40,000, while agreeing that the Muslims were outnumbered. The surviving accounts are episodic and personal, more concerned with who fought and was wounded than with the movement of armies.",
+        text: "Al-Baladhuri, writing over two centuries later, numbers Heraclius’s army at about 200,000, the Muslims at 24,000 and the Byzantine dead at 70,000. The World History Encyclopedia warns that Arab chroniclers inflated enemy numbers and shrank their own, and puts the imperial force at around 40,000 and Muslim losses at about 4,000, while agreeing that the Muslims were outnumbered; Bunting gives 40,000 Byzantine and 5,000 Arab losses. The Encyclopaedia Judaica and the World History Encyclopedia date the decisive day to 20 August, where Bunting makes it the first. Al-Baladhuri’s account names no Muslim commander for the battle; it is episodic and personal, more concerned with who lost an eye or fell a martyr than with the movement of armies.",
         evidence: "uncertainty",
         studies: ["yarmouk"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 3 }],
       },
     ],
-    sources: [baladhuri, yarmoukWh],
+    sources: [baladhuri, yarmoukWh, yarmukJudaica, yarmoukBr],
   },
   "invasion-of-england": {
     summary:
@@ -5473,20 +5577,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Three claimants",
-        text: "Edward the Confessor died on 5 January 1066 without a direct heir, and Harold was crowned at Westminster the next day. Two rivals threatened: Harald Hardrada of Norway and William of Normandy. Harold marched north and defeated Hardrada and Tostig at Stamford Bridge on 25 September; a few days later he heard that William had landed at Pevensey. The defeat at Hastings followed on 14 October.",
+        text: "Edward the Confessor died on 5 January 1066 without a direct heir, and Harold was crowned at Westminster the next day. Two rivals threatened: Harald Hardrada of Norway and William of Normandy. The Bayeux Tapestry begins in 1064 with Edward sending Harold to Normandy to offer William the succession, and shows Harold crowning himself when the old king died; the museum calls it a story of how perjury is punished, which is the Norman case for the conquest.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }],
+      },
+      {
+        title: "A summer of waiting",
+        text: "Harold gathered a fleet and kept a land force along the coast all summer, but by the Nativity of St Mary, 8 September, the provisions were gone and the men were sent home, the Anglo-Saxon Chronicle says. Hardrada then landed in the north and beat the earls Edwin and Morcar near York; Harold marched north and defeated Hardrada and Tostig at Stamford Bridge on 25 September. William crossed with several hundred ships, about 7,000 men and 2,000 horses, and landed at Pevensey on the 28th. Harold came south, gathering troops in London, and reached Battle on the evening of 13 October.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 3 }, { source: 0 }, { source: 1 }],
+      },
+      {
+        title: "Hastings and the submission",
+        text: "English Heritage suggests 5,000 to 7,000 men on each side and a battle that lasted all day; Malmesbury describes the English on foot behind their shields until a feigned flight drew them out. One version of the Chronicle says William came upon Harold before his army was in order, at the hoar apple-tree; Harold and his brothers Gyrth and Leofwine fell. The Londoners wanted Edgar the Ætheling as king, but William ravaged his way to Berkhamsted, where Archbishop Ealdred, Edgar and the earls submitted, and was crowned at Westminster at Christmas. William later founded Battle Abbey as atonement, its altar where Harold fell.",
         evidence: "fact",
         studies: ["hastings"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }, { source: 3 }],
       },
       {
         title: "Whose story",
-        text: "The Bayeux Tapestry begins in 1064 with Edward sending Harold to Normandy to offer William the succession, which is the Norman case for the conquest. William of Malmesbury’s account of the battle was written after the Conquest. The evidence for the crisis of 1066 therefore comes largely from the side that won or from its heirs.",
+        text: "English Heritage names the Tapestry and William of Poitiers as the principal sources, which tell more than for any other medieval battle though many details remain unclear, and notes that the extent of the battlefield is not known. The Tapestry was probably made for Bishop Odo, William’s half-brother, and Malmesbury wrote after the Conquest. The English annals are brief and disagree with each other: one version lands William at Pevensey on Michaelmas eve, another at Hastings on Michaelmas day, and one explains the defeat by the people’s sins.",
         evidence: "uncertainty",
-        studies: [],
-        refs: [{ source: 1 }, { source: 2 }],
+        studies: ["hastings"],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
     ],
-    sources: [englishHeritage, bayeuxMuseum, malmesbury],
+    sources: [englishHeritage, bayeuxMuseum, malmesbury, angloSaxonChronicle],
   },
   "saladin-s-campaign-of-1187": {
     summary:

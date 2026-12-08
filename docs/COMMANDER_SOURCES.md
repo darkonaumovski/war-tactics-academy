@@ -459,6 +459,10 @@ Darius III (Badian, _Encyclopaedia Iranica_; Arrian 3.22; Diodorus 17), Porus (L
 
 Crassus (_Britannica_; Plutarch; Dio 40), Pompey (_Britannica_, Gray; Plutarch; Caesar, _Civil War_ 3), Labienus (the 1911 _Britannica_; Caesar, _Gallic War_ 7 and _Civil War_ 3), Vercingetorix (_Britannica_; Caesar, _Gallic War_ 7; Dio 40), Mark Antony (_Britannica_, Grant and Badian; Plutarch; Appian, _Civil Wars_ 2), Boudica (the Encyclopaedia Romana; Tacitus, _Annals_ 14; Dio 62), Titus (_Britannica_; Josephus, _Jewish War_ 6; Tacitus, _Histories_ 5), Constantine (_Britannica_, Nicol; Eusebius; Lactantius), Attila (_Britannica_, Thompson; Jordanes; the 1911 _Britannica_) and Belisarius (the Command and General Staff College study, not re-read; Procopius; _Britannica_, Barker; the Syriac chronicle of Zachariah). The profile texts are unchanged.
 
+### Profile bibliographies, batch J21: from the Mongols to Suvorov (8 December 2026)
+
+Genghis Khan (the Berlin museums' exhibition page; the _Secret History_; _Britannica_, Bawden), Saladin (World History Encyclopedia; Ibn Shaddad; _De Expugnatione Terrae Sanctae_), Richard I (the royal household; the _Itinerary_; Ibn Shaddad), Mehmed II (the Sakıp Sabancı Museum; Kritovoulos; Barbaro), Won Gyun (the _Encyclopedia of Korean Culture_; the revised and original Annals of King Seonjo), Chen Lin (the _Ming shi_; the Annals; Yi's war diary for the 11th month of 1598), Tokugawa Ieyasu (the Shizuoka exhibition page; Murdoch; _Britannica_, Totman), Gustavus Adolphus (the Vasa Museum, in the Internet Archive's copy; Dodge; _Britannica_, Roberts), Frederick the Great (Mount Vernon, not re-read; his _History of the Seven Years War_; the Leuthen documents; _Britannica_, Anderson), Nader Shah (Iranica, Tucker; Fraser; Sarkar), Shivaji (the National Sanskrit University textbook; Sabhasad; Sarkar) and Suvorov (the Suvorov Museum; his autobiography; Petrushevsky). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

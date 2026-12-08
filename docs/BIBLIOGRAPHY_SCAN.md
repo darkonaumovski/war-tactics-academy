@@ -305,7 +305,7 @@ Batch letter J, because B (bibliography), F, P, W, X and most others are taken. 
 | J18   | Ready: marshals, Dunn-Pattison XIV–XXVI (13, done)                  | Jourdan to Poniatowski                                                                                                                      |
 | J19   | Ready: Alexander and Carthage (7, done)                             | Darius III to Masinissa                                                                                                                     |
 | J20   | Ready: Rome (10, done)                                              | Crassus to Belisarius                                                                                                                       |
-| J21   | Ready: the Mongols to Suvorov (12)                                  | as in the table above                                                                                                                       |
+| J21   | Ready: the Mongols to Suvorov (12, done)                            | as in the table above                                                                                                                       |
 | J22   | Ready: the nineteenth century and the Central Powers (14)           | as in the table above                                                                                                                       |
 | J23   | Ready: the world wars and after (15)                                | as in the table above                                                                                                                       |
 

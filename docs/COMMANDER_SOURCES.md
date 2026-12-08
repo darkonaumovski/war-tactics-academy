@@ -443,6 +443,10 @@ Eisenhower (the National Park Service; Pogue's _Supreme Command_; the Eisenhower
 
 Napoleon (the National Army Museum on Waterloo; Holland Rose in the 1911 _Britannica_; Johnston's _The Corsican_), Alexander (Briant, _Encyclopaedia Iranica_; Lendering on Arrian's sources; the Babylonian diary for Gaugamela), Foch (Greenhalgh, 1914-1918-online, not re-read; his _Memoirs_; _Britannica_), Haig (the National Army Museum; his _Despatches_; _Britannica_), Wellington (_Britannica_, Longford; Gurwood vol. 2; Stanhope's _Notes of Conversations_), Caesar (_Britannica_, Toynbee; Stuart Jones in the 1911 _Britannica_; Napoleon's _Précis des guerres de César_), Hannibal (_Britannica_; Lendering; Polybius book 3), Scipio (_Britannica_, Hunt; Appian, _Spanish Wars_ 21–25; Polybius book 11), Lee (Pryor, Encyclopedia Virginia; his Gettysburg report; the National Park Service on Lee and slavery), Slim (Collins Persse, ADB; his 1957 lecture; Giffard's despatch) and Yi Sun-sin (Lee Jang-hee, EncyKorea; the revised Seonjo annals for 1592; Ballard). The profile texts are unchanged.
 
+### Profile bibliographies, batch J17: the marshals, Dunn-Pattison I–XIII (8 December 2026)
+
+Berthier, Murat, Masséna, Bernadotte, Soult, Lannes, Davout, Macdonald, Marmont, Suchet, Gouvion Saint-Cyr and Moncey each pair their linked source with Dunn-Pattison's chapter and a third: the 1911 _Britannica_ (Berthier, Murat, Soult, Lannes, Davout), the Fondation Napoléon (Bernadotte, Suchet, Saint-Cyr), the marshal's own memoirs (Masséna through Koch, Macdonald, Marmont) or Oman's _Peninsular War_ vol. 1 (Moncey). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

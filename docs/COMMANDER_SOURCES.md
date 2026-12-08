@@ -451,6 +451,10 @@ Berthier, Murat, Masséna, Bernadotte, Soult, Lannes, Davout, Macdonald, Marmont
 
 Jourdan, Augereau, Brune, Mortier, Bessières, Victor, Grouchy, Kellermann, Lefebvre, Oudinot, Pérignon, Sérurier and Poniatowski each pair their linked source with Dunn-Pattison's chapter and a third: the Fondation Napoléon (Augereau, Brune, Mortier, Bessières, Sérurier, Poniatowski), memoirs (Jourdan's own on Spain; Oudinot's compiled from his widow's recollections), Oman vol. 1 (Victor), Siborne (Grouchy), the 1911 _Britannica_'s "French Revolutionary Wars" (Kellermann at Valmy), Johnston's _The Corsican_ (Lefebvre at Danzig) and the current _Britannica_ (Pérignon). All twenty-six marshals now have bibliographies. The profile texts are unchanged.
 
+### Profile bibliographies, batch J19: Alexander and Carthage (8 December 2026)
+
+Darius III (Badian, _Encyclopaedia Iranica_; Arrian 3.22; Diodorus 17), Porus (Lendering; Arrian 5.19; Diodorus 17), Parmenion (_Britannica_; Arrian 3.26; Lendering on Arrian's sources), Spitamenes (Lendering; Arrian 4.6 and 4.17), Fabius Maximus (_Britannica_; Plutarch; Polybius 3), Hasdrubal Barca (_Britannica_; Polybius 10 and 11) and Masinissa (_Britannica_; Appian, _Punic Wars_ 10–12; Polybius 15). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

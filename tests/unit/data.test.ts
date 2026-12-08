@@ -176,9 +176,16 @@ it("gives profile bibliographies annotated, unique sources that include the link
     .filter((c) => c.bibliography);
   expect(withBibliography.map((c) => c.slug)).toEqual([
     "alexander-the-great",
+    "darius-iii",
+    "porus",
+    "parmenion",
     "antipater",
+    "spitamenes",
     "hannibal-barca",
     "scipio-africanus",
+    "quintus-fabius-maximus",
+    "hasdrubal-barca",
+    "masinissa",
     "julius-caesar",
     "augustus",
     "marcus-agrippa",

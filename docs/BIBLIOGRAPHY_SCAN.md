@@ -307,7 +307,7 @@ Batch letter J, because B (bibliography), F, P, W, X and most others are taken. 
 | J20   | Ready: Rome (10, done)                                              | Crassus to Belisarius                                                                                                                       |
 | J21   | Ready: the Mongols to Suvorov (12, done)                            | as in the table above                                                                                                                       |
 | J22   | Ready: the nineteenth century and the Central Powers (14, done)     | as in the table above                                                                                                                       |
-| J23   | Ready: the world wars and after (15)                                | as in the table above                                                                                                                       |
+| J23   | Ready: the world wars and after (15; 14 done, Pećanac deferred)     | as in the table above                                                                                                                       |
 
 In J1 the Froissart candidate turned out to be the last volume of the 1808 edition, whose hits on Crécy and Poitiers come from its general index; volume 1 of the 1844 edition (`chroniclesofengl01froi1`), which narrates them, was used instead. In J2 the Coxe candidate had the same fault, the last volume of the 1820 edition with the general index; volume 1 of the 1847 edition (`memoirsofdukeofm01coxeiala`), which narrates Blenheim, was used, and it remains the candidate for the Marlborough profile.
 

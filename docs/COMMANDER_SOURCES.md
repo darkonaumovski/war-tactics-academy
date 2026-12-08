@@ -455,6 +455,10 @@ Jourdan, Augereau, Brune, Mortier, Bessières, Victor, Grouchy, Kellermann, Lefe
 
 Darius III (Badian, _Encyclopaedia Iranica_; Arrian 3.22; Diodorus 17), Porus (Lendering; Arrian 5.19; Diodorus 17), Parmenion (_Britannica_; Arrian 3.26; Lendering on Arrian's sources), Spitamenes (Lendering; Arrian 4.6 and 4.17), Fabius Maximus (_Britannica_; Plutarch; Polybius 3), Hasdrubal Barca (_Britannica_; Polybius 10 and 11) and Masinissa (_Britannica_; Appian, _Punic Wars_ 10–12; Polybius 15). The profile texts are unchanged.
 
+### Profile bibliographies, batch J20: Rome and late antiquity (8 December 2026)
+
+Crassus (_Britannica_; Plutarch; Dio 40), Pompey (_Britannica_, Gray; Plutarch; Caesar, _Civil War_ 3), Labienus (the 1911 _Britannica_; Caesar, _Gallic War_ 7 and _Civil War_ 3), Vercingetorix (_Britannica_; Caesar, _Gallic War_ 7; Dio 40), Mark Antony (_Britannica_, Grant and Badian; Plutarch; Appian, _Civil Wars_ 2), Boudica (the Encyclopaedia Romana; Tacitus, _Annals_ 14; Dio 62), Titus (_Britannica_; Josephus, _Jewish War_ 6; Tacitus, _Histories_ 5), Constantine (_Britannica_, Nicol; Eusebius; Lactantius), Attila (_Britannica_, Thompson; Jordanes; the 1911 _Britannica_) and Belisarius (the Command and General Staff College study, not re-read; Procopius; _Britannica_, Barker; the Syriac chronicle of Zachariah). The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

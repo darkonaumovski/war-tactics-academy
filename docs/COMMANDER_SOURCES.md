@@ -447,6 +447,10 @@ Napoleon (the National Army Museum on Waterloo; Holland Rose in the 1911 _Britan
 
 Berthier, Murat, Masséna, Bernadotte, Soult, Lannes, Davout, Macdonald, Marmont, Suchet, Gouvion Saint-Cyr and Moncey each pair their linked source with Dunn-Pattison's chapter and a third: the 1911 _Britannica_ (Berthier, Murat, Soult, Lannes, Davout), the Fondation Napoléon (Bernadotte, Suchet, Saint-Cyr), the marshal's own memoirs (Masséna through Koch, Macdonald, Marmont) or Oman's _Peninsular War_ vol. 1 (Moncey). The profile texts are unchanged.
 
+### Profile bibliographies, batch J18: the marshals, Dunn-Pattison XIV–XXVI (8 December 2026)
+
+Jourdan, Augereau, Brune, Mortier, Bessières, Victor, Grouchy, Kellermann, Lefebvre, Oudinot, Pérignon, Sérurier and Poniatowski each pair their linked source with Dunn-Pattison's chapter and a third: the Fondation Napoléon (Augereau, Brune, Mortier, Bessières, Sérurier, Poniatowski), memoirs (Jourdan's own on Spain; Oudinot's compiled from his widow's recollections), Oman vol. 1 (Victor), Siborne (Grouchy), the 1911 _Britannica_'s "French Revolutionary Wars" (Kellermann at Valmy), Johnston's _The Corsican_ (Lefebvre at Danzig) and the current _Britannica_ (Pérignon). All twenty-six marshals now have bibliographies. The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

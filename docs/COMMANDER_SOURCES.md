@@ -471,6 +471,10 @@ Sir John Moore (the National Army Museum; his diary, ed. Maurice; Oman vol. I), 
 
 Pershing (Forney, not re-read; his _Final Report_; _Britannica_), Wingate (_Britannica_; Kirby vol. III; Japanese Monograph 134), Stilwell (_Britannica_; Romanus and Sunderland, _Stilwell's Mission to China_ ch. IV and _Stilwell's Command Problems_ ch. VI), Mountbatten (_Britannica_, Kulik; Kirby vol. V; Saunders, RAF vol. III ch. XV), Zhukov (the Museum of Military Uniforms; Ziemke and Bauer ch. III; Ziemke ch. XX), Guderian (LeMO, Scriba; Ziemke and Bauer ch. V; DA Pam 20-261a), Rundstedt (the NDB, Neitzel; DA Pam 20-261a; Harrison, _Cross-Channel Attack_), Dönitz (LeMO, Wichmann; the Nuremberg judgment; _Britannica_), Halsey (Rems; Potter; _Britannica_), Spruance (Potter; Rems; the Naval History and Heritage Command on Midway), Yamamoto (the Naval History and Heritage Command; the Pearl Harbor hearings, part 13; Nagumo's Midway report), Yamashita (Singapore Infopedia, Wong; the NIDS archival note; _Britannica_), Kuribayashi (Alexander, _Closing In_; the NIDS archival note; _Britannica_, Hudson, on Iwo Jima) and Giáp (the Vietnamese government biography; his _Dien Bien Phu_; FRUS 1952–1954 vol. XIII, document 528). Kosta Pećanac has no bibliography yet. The profile texts are unchanged.
 
+### Profile bibliographies, batch J13: German command, 1914–1918, and Pećanac (8 December 2026)
+
+Moltke the Younger (Stachelbeck, not re-read; the NDB, Walle; _Britannica_, Limbach; Ludendorff's _War Memories_ vol. 1), Hindenburg (von der Goltz, not re-read; the NDB, Conze; Ludendorff vol. 1), Seeckt (Showalter, not re-read; the NDB, Hürten; _Britannica_), Otto von Below (the NDB, Stuhlmann; _Britannica_ on Caporetto; Ludendorff vol. 2) and Kosta Pećanac (Tasić, not re-read; Bojović, Historical Archives of Niš; Stambolija, _Istorija 20. veka_, 2024). With this batch all 156 profiles have a bibliography. The profile texts are unchanged.
+
 ## Historical caution
 
 - Approximate lifetimes are labeled with `c.`, and BCE dates are explicit. These display strings are not machine-sortable date intervals.

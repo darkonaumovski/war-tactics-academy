@@ -811,6 +811,52 @@ const rashid = deRe(
   "https://deremilitari.org/2013/03/jumiut-tawarikh-the-battle-of-ayn-jalut-september-8-1260/",
   "Rashid al-Din, Jamiʿ al-Tawarikh: the battle of ʿAyn Jalut (trans. W. M. Thackston)",
 );
+// The Crusades and the Mongols (batch K9).
+const ibnShaddad = archive(
+  "libraryofpalesti13paleuoft",
+  "Bahāʾ al-Dīn Ibn Shaddād, The Life of Saladin, trans. C. W. Wilson and C. R. Conder (London: Palestine Pilgrims’ Text Society, 1897)",
+);
+const jerusalem1187 = fordham(
+  "https://sourcebooks.web.fordham.edu/med/salahdin.asp",
+  "Hadia Dajani-Shakeel, Some Medieval Accounts of Salah al-Din’s Recovery of Jerusalem (Al-Quds)",
+);
+const omanArtOfWar = archive(
+  "historyofartofwa0001char",
+  "Charles Oman, A History of the Art of War in the Middle Ages, 2nd ed., vol. 1 (London: Methuen, 1924)",
+);
+const itinerary = archive(
+  "chroniclesofcrus00join",
+  "Itinerary of Richard I, attributed to Geoffrey de Vinsauf, in Chronicles of the Crusades (London: Bohn, 1848)",
+);
+const secretHistory = archive(
+  "the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
+  "The Secret History of the Mongols, trans. Igor de Rachewiltz, shorter version ed. John C. Street (2015)",
+);
+const genghisBr = britannica(
+  "biography/Genghis-Khan/Rise-to-power",
+  "Genghis Khan: Rise to power — Charles R. Bawden",
+);
+const rogerius = archive(
+  "ChronicaMinora",
+  "Master Roger, Carmen miserabile, in Chronica minora, ed. M. Florianus, Historiae Hungaricae fontes domestici 4 (Budapest, 1885), in Latin",
+);
+const yuanshi121 = wikisourceZh(
+  "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7121",
+  "Yuan Shi 121, biography of Subutai, in Chinese",
+);
+const belaBr = britannica("biography/Bela-IV", "Béla IV");
+const maqrizi = archive(
+  "bub_gb_y1QoAAAAYAAJ",
+  "al-Maqrizi, Histoire des sultans mamlouks de l’Égypte, trans. Étienne Quatremère, vol. 1 (Paris: Oriental Translation Fund, 1837), in French",
+);
+const aynJalutBr = britannica(
+  "event/Battle-of-Ayn-Jalut",
+  "Battle of ʿAyn Jālūt — Charles Phillips",
+);
+const baybarsBr = britannica(
+  "biography/Baybars-I",
+  "Baybars I — Hassanein Muhammad Rabie",
+);
 const southampton: Source = {
   title: "The truth about Agincourt (University of Southampton)",
   url: "https://www.southampton.ac.uk/news/2016/05/the-truth-about-agincourt.page",
@@ -5611,84 +5657,159 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "Saladin’s invasion of the Kingdom of Jerusalem in 1187, which destroyed the Frankish army at Hattin and led to the loss of Jerusalem.",
     narrative: [
       {
-        title: "A divided kingdom",
-        text: "Raymond III of Tripoli stood opposed to the king and had even allied with Saladin to protect his county, but under pressure he joined the Christian army at the Springs of Saffuriya. From there the army marched to relieve Tiberias. Saladin had water brought up from the lake by camel caravan and positioned near his camp, and the Franks, unable to reach water in the great heat, suffered from thirst and from the smoke of fires lit against them. Hattin opened the way to Saladin’s recovery of Jerusalem later in the year.",
+        title: "The broken truce",
+        text: "Ibn Shaddad, who entered Saladin’s service in 1188, traces the campaign to Reynald of Châtillon, lord of Kerak, who had attacked an Egyptian caravan during a truce; Saladin swore to kill him. Saladin called up the contingents of Egypt, Syria and Aleppo, camped at ʿAshtera at the end of May 1187, and then stormed the town of Tiberias, whose castle was held by the wife of Raymond of Tripoli. Oman puts his army at perhaps sixty or seventy thousand. The 1911 Britannica finds in it the spirit of the crusaders of 1099, which the kingdom’s own Franks had lost.",
         evidence: "fact",
         studies: ["hattin"],
-        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
+        refs: [{ source: 3 }, { source: 5 }, { source: 2 }],
       },
       {
-        title: "Blame for the disaster",
-        text: "The Christian narratives were written in the shadow of defeat, and the divisions between Raymond’s party and the king’s run through them. The Britannica article takes a longer view: Saladin’s army of 1187 had the spirit of the crusaders of 1099, while the kingdom’s own crusaders had lost it.",
-        evidence: "interpretation",
+        title: "The march to Hattin",
+        text: "King Guy gathered the kingdom’s army, 1,200 knights and 18,000 or more foot in the Latin account, at the springs of Saffuriya. Raymond advised waiting by the water although his own wife was besieged; the Old French continuation says the Master of the Temple and Reynald urged battle. On 3 July the army marched for Tiberias under attack, and halted at a waterless spot, where the Muslims fired the brush around it. Next day the infantry broke for a hill, Raymond’s division cut its way out, and the king, the True Cross and the barons were taken. Saladin killed Reynald with his own sword and had the Templars and Hospitallers executed.",
+        evidence: "fact",
         studies: ["hattin"],
-        refs: [{ source: 0 }, { source: 2 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 3 }],
+      },
+      {
+        title: "The kingdom falls",
+        text: "Acre surrendered within days, freeing more than four thousand captives, and Nazareth, Haifa, Caesarea, Sidon, Beirut, Jibeil, Ascalon and Gaza followed; Tyre held. Jerusalem surrendered on 2 October 1187, after Balian of Ibelin threatened to destroy the Dome of the Rock and kill the Muslim prisoners. Each man paid ten dinars and each woman five; Imad al-Din says the 15,000 left in the city were enslaved, while Saladin and his brother al-ʿAdil freed many others. By the end of 1189 nothing was left to the Latins in the kingdom but Tyre.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 3 }, { source: 4 }, { source: 2 }],
+      },
+      {
+        title: "Blame and memory",
+        text: "The Christian narratives were written in the shadow of defeat. The Latin author blames sin and quotes the woe of a land whose king is a child; the two versions of the Old French continuation disagree on Raymond’s advice, one having him counsel camping and the other a turn toward the springs of Hattin; a letter written within two months says no more than 200 escaped. Oman judges the battle unnecessary, the great mistake being to fight at all. The ransom of a child is one dinar in Ibn Shaddad and two in the accounts gathered by Dajani-Shakeel, who contrasts Saladin’s mercy with the massacre of 1099.",
+        evidence: "uncertainty",
+        studies: ["hattin"],
+        refs: [
+          { source: 0 },
+          { source: 1 },
+          { source: 5 },
+          { source: 3 },
+          { source: 4 },
+        ],
       },
     ],
-    sources: [hattinFordham, hattinDeRe, ebCrusades],
+    sources: [
+      hattinFordham,
+      hattinDeRe,
+      ebCrusades,
+      ibnShaddad,
+      jerusalem1187,
+      omanArtOfWar,
+    ],
   },
   "third-crusade": {
     summary:
       "The crusade of 1189–1192 launched after the fall of Jerusalem, in which Richard I retook the coast and defeated Saladin at Arsuf but did not recover the city.",
     narrative: [
       {
-        title: "Acre and the coast",
-        text: "The siege of Acre, begun in 1189 by Guy de Lusignan, became the centre of the crusade because its capture would open the way to Jerusalem. Frederick Barbarossa drowned on the march and most of his army melted away; Philip II sailed straight to Acre, while Richard stopped to conquer Cyprus. On 22 August 1191 Richard marched south from Acre with Saladin shadowing him and, keeping his cavalry between columns of infantry, refused to charge until 7 September at Arsuf.",
+        title: "Acre",
+        text: "The siege of Acre, begun in 1189 by Guy de Lusignan, became the centre of the crusade because its capture would open the way to Jerusalem. Frederick Barbarossa drowned on the march and most of his army melted away; Philip II sailed straight to Acre, while Richard stopped to conquer Cyprus. Richard arrived on 8 June 1191 and the city fell on 12 July; Philip went home at the end of the month. The surrender terms promised money, prisoners and the True Cross, and when they were not met Richard had the captive garrison killed, an act Ibn Shaddad calls treachery.",
         evidence: "fact",
-        studies: ["arsuf"],
-        refs: [{ source: 1 }, { source: 0 }],
+        studies: [],
+        refs: [{ source: 1 }, { source: 2 }, { source: 4 }],
       },
       {
-        title: "A limited result",
-        text: "The Britannica article records that Richard stayed another year, winning at Arsuf and refortifying Jaffa. A truce left the crusaders in control of the coast and Jerusalem in Muslim hands. The EBSCO summary’s round figures of 25,000 crusaders against 35,000, with 7,000 Muslim dead and perhaps 700 crusaders, are stated without their basis, and should be read as approximations.",
+        title: "The march to Arsuf",
+        text: "Richard marched south from Acre in late August with the baggage and infantry by the sea, the fleet alongside, the Templars in the van and the Hospitallers in the rear: in Oman’s words, an order of march convertible at a moment’s notice into an order of battle, covering eighty miles in nineteen days. Turkish archers shot down horse after horse. At Arsuf on 7 September the Hospitallers begged to charge and Richard told them to hold; their marshal and Baldwin le Carron charged, and the general charge came, Oman says, a moment early. Ibn Shaddad, in the Muslim centre, saw the knights mass inside the infantry and charge all along the line, and fled with the rout.",
+        evidence: "fact",
+        studies: ["arsuf"],
+        refs: [{ source: 3 }, { source: 4 }, { source: 2 }, { source: 0 }],
+      },
+      {
+        title: "Jerusalem and the truce",
+        text: "Saladin’s council, remembering Acre, judged that Ascalon could not be held and demolished it; Richard refortified Jaffa. The Templars, Hospitallers and Pisans first dissuaded him from marching on Jerusalem, fearing to be caught between Saladin’s army and the garrison, and in the summer of 1192 the army waited a month at Betenoble until a council advised Egypt instead, since the Turks had blocked the cisterns around the city. After fighting at Jaffa a peace was made on 2 September 1192 for three years: Ascalon was to be razed, Ramla and Lydda divided, and pilgrims admitted to Jerusalem. Richard sailed in October.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }, { source: 3 }, { source: 1 }],
+      },
+      {
+        title: "Where the sources disagree",
+        text: "The EBSCO summary’s round figures of 25,000 crusaders against 35,000, with 7,000 Muslim dead and perhaps 700 crusaders, are stated without their basis. The Itinerary has 300,000 Turks against 100,000 Christians; Oman repeats crusader reports of thirty-two emirs and seven thousand men slain for under seven hundred, and Ibn Shaddad admits many killed and wounded on both sides without figures. The Itinerary says the early charge spoiled a complete victory; Oman still calls Arsuf the most complete of victories and praises Richard’s restraint. Ibn Shaddad counts more than 3,000 prisoners killed at Acre, Oman 2,600. The EBSCO summary sets the truce straight after Arsuf; it came a year later.",
         evidence: "uncertainty",
         studies: ["arsuf"],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [
+          { source: 0 },
+          { source: 3 },
+          { source: 4 },
+          { source: 2 },
+          { source: 1 },
+        ],
       },
     ],
-    sources: [arsufEbsco, ebCrusades],
+    sources: [arsufEbsco, ebCrusades, ibnShaddad, itinerary, omanArtOfWar],
   },
   "campaign-of-1211-against-the-jin": {
     summary:
       "Chinggis Khan’s invasion of the Jin Empire, in which the Jin field army was defeated at Yehuling in the mountains north-west of the capital.",
     narrative: [
       {
-        title: "The war with the Jin",
-        text: "The Yuan Shi’s biography of Muqali has Jin defectors reporting the slaughter of relatives and debauchery at their court, and Chinggis declaring that he now had just cause. The Mongols took Dexing and attacked the western commanderies. A Jin army said to number 400,000 drew up north of Yehuling; Muqali argued that the many could only be broken by the few fighting to the death, and led a charge of picked men. The Jin Shi says that the commander Wanyan Chengyu lost heart when the Mongols came to Yehuling, retreated and refused the local militia’s offer to fight in the terrain they knew.",
+        title: "A just cause",
+        text: "Bawden writes that Chinggis first secured his western flank against the Tangut kingdom of Xixia and then fell upon the Jin in 1211. The Yuan Shi’s biography of Muqali has Jin defectors reporting the slaughter of relatives and debauchery at their court, and Chinggis declaring that he now had just cause. The Jin Shi says that the ministers Dujie Sizhong and Wanyan Chengyu held the frontier that year, repairing the fort of Wushabao without preparing for attack; the Mongol vanguard took their camp, Sizhong was dismissed, and Chengyu was given the command.",
         evidence: "fact",
         studies: ["yehuling"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 3 }, { source: 0 }, { source: 1 }],
+      },
+      {
+        title: "Yehuling and Huihe",
+        text: "In the eighth month the Mongols reached Yehuling. The Jin Shi says Chengyu lost heart, fell back to Xuanping and refused the local militia’s offer to lead with men who knew the ravines; that night he marched south, was pursued, and next day at Huihe his army collapsed. Mongol raiders entered the Juyong pass and the capital was put on alert. Muqali’s biography has a Jin army said to number 400,000 drawn up north of Yehuling, broken by his charge of picked men and pursued with corpses strewn for a hundred li. The Secret History adds that Jebe, before the Juyong pass, feigned a retreat and turned on his pursuers.",
+        evidence: "fact",
+        studies: ["yehuling"],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Bought off, then Beijing",
+        text: "In the Secret History the Jin emperor’s minister advised submission, and a princess with gold, silver and satin was sent, after which Chinggis withdrew. The Yuan Shi has the Mongols blocked at the Juyong pass in 1213 and besieging the capital in 1214, when the Jin ruler asked for peace. Bawden writes that in 1214 Chinggis let himself be bought off with a huge amount of booty, resumed operations in 1215 and took Beijing, leaving the conquest of the north to Muqali. The Jin historians judged that the fall of their state was decided at Huihe; Chengyu was merely struck from the rolls.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }, { source: 0 }, { source: 3 }, { source: 1 }],
       },
       {
         title: "Where the sources disagree",
-        text: "The figure of 400,000 is introduced in the Yuan Shi with the word for “claimed”. The Yuan biography places the battle after its entry for the year renshen (1212), while the Jin Shi’s biography sets the arrival at Yehuling in an eighth month, which the catalog takes as 1211. Both are dynastic histories compiled later, one celebrating the victors and the other explaining the failure of a lost state.",
+        text: "The figure of 400,000 is introduced in the Yuan Shi with the word for “claimed”. The Yuan biography places the battle after its entry for the year renshen (1212), while the Jin Shi sets the arrival at Yehuling in an eighth month, which the catalog takes as 1211. The Secret History puts the battle, and the princess and tribute, in the Year of the Sheep (1211), where the other accounts set the peace in 1214; its image of the enemy dead piled like rotten logs recurs in its later campaigns. All three were written for the victors or about a lost state.",
         evidence: "uncertainty",
         studies: ["yehuling"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
     ],
-    sources: [yuanshi119, jinshi93],
+    sources: [yuanshi119, jinshi93, secretHistory, genghisBr],
   },
   "mongol-invasion-of-hungary": {
     summary:
       "The Mongol invasion of Hungary in 1241–1242, which destroyed King Béla IV’s army at Mohi and then withdrew.",
     narrative: [
       {
-        title: "A kingdom unprepared",
-        text: "Béla IV admitted the nomadic Cumans into Hungary, a decision that seemed statesmanlike but alienated his own people; when the Cumans were provoked they left, burning and looting. Sinor estimates Béla’s army at 65,000 and the Mongol centre facing it at no less. After the defeat Béla fled toward the Adriatic and found refuge on an island off Trogir. The west offered no effective help, and Emperor Frederick II blamed an “idle and careless” king.",
+        title: "A kingdom divided",
+        text: "Béla IV received the Cuman chief Kuthen and his people, said to number about forty thousand with their families; Sinor dates the reception to Easter 1239, with Béla standing godfather at Kuthen’s baptism. Master Roger lists the grievances that followed: the Cumans’ herds trampled the fields and Hungarians could get no justice against them, while Béla took back royal grants, forbade the barons to sit in his presence and made them petition through his chancellors. Roger sets down the king’s defenders as well, and does not decide between them.",
         evidence: "fact",
         studies: ["mohi"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 2 }, { source: 0 }],
       },
       {
-        title: "Why the Mongols left",
-        text: "John of Plano Carpini attributed the withdrawal to the death of Ögödei. Sinor disagrees: he calculates that even on unrealistic assumptions the Hungarian pastures could feed the mounts of only about 83,000 warriors, far below the size of the Mongol army, and concludes that logistics compelled the retreat. Pow and Laszlovszky show that the exact stages of the battle remain uncertain, since there are no real hills near the presumed site to match the sources’ account of Batu climbing one.",
+        title: "The Russian gate and the Sajó",
+        text: "On 12 March 1241 the palatine guarding the Russian gate was routed. Subutai’s biography in the Yuan Shi has five princes, Batu among them, advance by five roads with Subutai in the vanguard. At Pest a crowd killed Kuthen, and the Cumans left, ravaging toward Bulgaria. The Mongols drew Béla’s army, some 65,000 by Sinor’s estimate, east to the Sajó. Roger says the Hungarians crossed by the bridge and camped; the Mongols found a ford far off, crossed by night and at dawn surrounded the camp. In the biography the princes attacked at the bridge before Subutai’s rafts were ready downstream, Batu lost thirty men and an officer, and Subutai refused to turn back until he reached the town of Macha on the Danube.",
+        evidence: "fact",
+        studies: ["mohi"],
+        refs: [{ source: 2 }, { source: 3 }, { source: 0 }],
+      },
+      {
+        title: "Winter and withdrawal",
+        text: "Béla fled to Austria, where Duke Frederick took his treasure and three counties as pledges, and then to an island off Trogir; Frederick II blamed an “idle and careless” king. Roger, captured and kept as a servant, saw the Mongols leave the crops standing and guessed they meant to winter. When the Danube froze they crossed on the ice, Qadan chased the king to the coast, and Esztergom was stormed. In spring 1242 they withdrew. Britannica records that three-quarters of Hungary lay in ruins, and that Hungarians still use tatárjárás, the Tatar invasion, for total calamity.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 2 }, { source: 4 }],
+      },
+      {
+        title: "Why they left, and where they fought",
+        text: "John of Plano Carpini attributed the withdrawal to Ögödei’s death, and Britannica to dynastic troubles. Sinor disagrees: Batu showed no wish to travel to Mongolia, and the Hungarian pastures could feed the mounts of only about 83,000 warriors, so logistics compelled the retreat. He calls Roger’s half-million an exaggeration and puts the Mongols at 105,000 to 150,000. Pow and Laszlovszky note that Thomas of Split gives the fullest account of the battle and Subutai’s biography derives from a lost Mongolian original; no real hills lie near Muhi to match the sources’ story of Batu climbing one.",
         evidence: "uncertainty",
         studies: ["mohi"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 4 }, { source: 1 }, { source: 3 }],
       },
     ],
-    sources: [sinor, powLaszlovszky],
+    sources: [sinor, powLaszlovszky, rogerius, yuanshi121, belaBr],
   },
   "campaign-in-syria-and-palestine": {
     summary:
@@ -5696,20 +5817,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Quduz answers Hulagu",
-        text: "When Hulagu left Syria he sent an envoy with forty men to Egypt demanding submission. Rashid al-Din describes Quduz debating with his commanders; Nasiruddin Qaymari warned that Hulagu’s promises could not be trusted, since he had killed others who surrendered. The Mamluks marched. Hulagu had taken most of his force home, leaving Ket Buqa, and at Ain Jalut the two armies were about equal at some 20,000 each. Ket Buqa was captured and executed, and on the way back to Cairo Baybars killed Quduz and became sultan.",
+        text: "Baghdad had fallen to Hülegü in 1258, and in 1259 his army under Kitbuga took Damascus and Aleppo. When Hulagu left Syria he sent an envoy with forty men to Egypt demanding submission. Rashid al-Din describes Quduz debating with his commanders; Nasiruddin Qaymari warned that Hulagu’s promises could not be trusted, and Baybars advised killing the envoys and riding against Ket Buqa. Al-Maqrizi has the emirs agree to the killing but march only reluctantly, until Quduz shamed them for having long eaten from the treasury. Baybars had returned from exile in Syria that year, welcomed back by Quduz.",
         evidence: "fact",
         studies: ["ain-jalut"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 2 }, { source: 0 }, { source: 1 }, { source: 3 }],
+      },
+      {
+        title: "Gaza and ʿAyn Jālūt",
+        text: "Baybars, sent ahead, took Gaza when its Mongol garrison withdrew; Quduz followed by the coast road, declining the help of the Franks of Acre but securing their neutrality. Hulagu had taken most of his force home, and the two armies met at ʿAyn Jālūt about equal at some 20,000 each. The Mongols broke one wing of the Mamluk army; Quduz threw his helmet to the ground and called on Islam, and the Mamluks recovered. Kitbuga was killed or taken, the Syrian auxiliaries went over, and the Mongols, turning to fight again at Baysan, were beaten a second time.",
+        evidence: "fact",
+        studies: ["ain-jalut"],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Damascus, Aleppo and a murder",
+        text: "When the news reached Damascus the Mongol governors fled, and a mob attacked the Christians, destroying churches, and plundered Jewish houses; Quduz fined the Christians and took up residence in the citadel. Baybars beat a Mongol force at Homs, Aleppo was given a governor, and Hülegü’s punitive expedition never came, leaving the Mongols contained in Iran and Mesopotamia. Baybars had expected Aleppo for himself. On the road home he asked Quduz for a captive woman and kissed his hand, the prearranged signal; the conspirators cut the sultan down, and Baybars took the throne.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Rashid al-Din was a historian of the Mongol court, writing long after the defeat; the page presenting his account dates the battle to 3 September in its introduction but to 8 September in its own address. The feigned retreat and hidden reserves come from the editor’s summary, and the numbers are approximate.",
+        text: "Rashid al-Din was a historian of the Mongol court, writing long after the defeat. He has Ket Buqa captured and executed after a defiant speech, al-Maqrizi has him killed in the action, and Phillips gives both versions. Rashid describes a feigned retreat into an ambush, which Britannica credits to Baybars; al-Maqrizi has only a broken wing rallied by the sultan. Rashid’s envoys are crucified by night, al-Maqrizi’s executed at the gates of Cairo, and Rabie has Baybars strike the sultan himself where al-Maqrizi gives the blow to another emir. The battle is dated 3 September, though the page presenting Rashid’s account gives 8 September in its title, and al-Maqrizi gives only Friday, 25 Ramadan.",
         evidence: "uncertainty",
         studies: ["ain-jalut"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
     ],
-    sources: [rashid],
+    sources: [rashid, maqrizi, aynJalutBr, baybarsBr],
   },
   "henry-v-s-campaign-of-1415": {
     summary:

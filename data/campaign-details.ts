@@ -1052,6 +1052,57 @@ const breitenfeldHw: Source = {
   url: "https://www.historyofwar.org/articles/battles_breitenfeld.html",
   publisher: "History of War",
 };
+// 1631–1757 (batch K11).
+const dodgeGustavus = archive(
+  "gustavusadolphu00dodggoog",
+  "Theodore Ayrault Dodge, Gustavus Adolphus (Boston and New York: Houghton, Mifflin, 1895)",
+);
+const gustavusBr = britannica(
+  "biography/Gustav-II-Adolf",
+  "Gustavus Adolphus — Michael Roberts",
+);
+const crisis1629Br = britannica(
+  "topic/history-of-Europe/The-crisis-of-the-war-1629-35",
+  "History of Europe: The crisis of the war, 1629–35",
+);
+const sarkarShivaji = archive(
+  "in.ernet.dli.2015.52382",
+  "Jadunath Sarkar, Shivaji and His Times, 3rd ed.",
+);
+const grantDuff1 = archive(
+  "in.ernet.dli.2015.62851",
+  "James Grant Duff, A History of the Mahrattas, vol. 1 (London, 1826)",
+);
+const coxeMarlborough = archive(
+  "memoirsofdukeofm01coxeiala",
+  "William Coxe, Memoirs of the Duke of Marlborough, with his Original Correspondence, vol. 1 (London: H. G. Bohn, 1847)",
+);
+const maxEmanuelNdb = ndb(
+  "59368",
+  "Maximilian II. Emanuel — Ludwig Hüttl (Neue Deutsche Biographie 16, 1990)",
+);
+const bavariaHdbg: Source = {
+  title: "The Electorate of Bavaria (1623–1806)",
+  url: "https://hdbg.de/geschichte-bayerns/en-02-die-geschichte-04.php",
+  publisher: "Haus der Bayerischen Geschichte",
+};
+const fraserNadir = archive(
+  "b30502214",
+  "James Fraser, The History of Nadir Shah, formerly called Thamas Kuli Khan, 2nd ed. (London: A. Millar, 1742)",
+);
+const iranicaNader: Source = {
+  title: "Nāder Shah — Ernest Tucker (2006)",
+  url: "https://www.iranicaonline.org/articles/nader-shah/",
+  publisher: "Encyclopaedia Iranica",
+};
+const frederickSevenYears = archive(
+  "bim_eighteenth-century_histoire-de-la-guerre-d_frederick-ii-king-of-p_1789_2",
+  "Frederick II, The History of the Seven Years War, trans. Thomas Holcroft, in Posthumous Works of Frederic II, vol. 2 (London: G. G. J. and J. Robinson, 1789)",
+);
+const leuthenEbsco = ebsco(
+  "https://www.ebsco.com/research-starters/military-history-and-science/battle-leuthen",
+  "Battle of Leuthen — Hermann H. Beck (2019)",
+);
 const shivajiBr = britannica(
   "biography/Shivaji",
   "Shivaji — Ranjit Ramchandra Desai",
@@ -6220,20 +6271,47 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The King of Sweden lands",
-        text: "North German opponents of the imperial cause called in Gustavus Adolphus. He landed at Peenemünde in June 1630 and spent the rest of the year securing Mecklenburg and Pomerania, partly with an eye to Swedish hegemony in the Baltic. Just as he landed, the princes of the League forced the emperor to dismiss Wallenstein. In September 1631 Tilly, having taken Leipzig, met the Swedes and Saxons at Breitenfeld.",
+        text: "The truce of Altmark in 1629 freed Gustavus Adolphus from his Polish war, and the Edict of Restitution had convinced the north Germans that one ruler would mean one religion, so they called him in. He landed at Peenemünde in June 1630, declaring that he came to save the liberties of the empire and the security of the Baltic, and spent the rest of the year in Mecklenburg and Pomerania. Just as he landed, the princes of the League forced the emperor to dismiss Wallenstein. Roberts notes that his motives, Protestant crusade, political calculation, economic empire or defence, have long been debated.",
         evidence: "fact",
         studies: ["breitenfeld"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 5 }, { source: 0 }, { source: 4 }],
       },
       {
-        title: "Numbers",
-        text: "History of War gives 36,000 imperialists against 42,000 Swedes and Saxons. The Britannica history of the war notes a swiftness of concentration in Gustavus that surprised the old-fashioned soldiers of his day.",
-        evidence: "interpretation",
+        title: "Magdeburg and Saxony",
+        text: "He allied with France at Bärwalde in January 1631, and when Tilly struck at a Swedish garrison Gustavus concentrated with a swiftness that surprised the old-fashioned soldiers of his day. He could not save Magdeburg: Tilly and Pappenheim stormed it on 20 May 1631, and Dodge writes that forty thousand perished as it burned. Roberts lays the failure to the refusal of George William of Brandenburg to cooperate; Dodge says Gustavus charged it to John George of Saxony. When Tilly invaded Saxony and took Leipzig, John George at last allied himself with Sweden.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 3 }, { source: 4 }],
+      },
+      {
+        title: "Breitenfeld",
+        text: "On 17 September 1631 the armies met north of Leipzig. Gustavus drew up his infantry in small handy brigades and set musketeers among his cavalry; Pappenheim’s horse were driven off the field, the Saxons on the left were broken and fled, and the Swedes turned on Tilly’s centre. Dodge counts 7,000 imperialists killed and 6,000 wounded or taken, with all their artillery, for a Swedish loss of about 2,100. The main Catholic field army was destroyed, and by Christmas Gustavus stood at Mainz.",
+        evidence: "fact",
         studies: ["breitenfeld"],
-        refs: [{ source: 2 }, { source: 0 }],
+        refs: [{ source: 1 }, { source: 3 }, { source: 5 }, { source: 4 }],
+      },
+      {
+        title: "Numbers and judgements",
+        text: "The 1911 Britannica estimates at least 32,000 imperialists against 22,000 Swedes and 15,000 Saxons; History of War gives 36,000 against 42,000. The landing is dated June 1630 by the 1911 article and by Roberts, but 6 July by Britannica’s history of Europe. Dodge calls Breitenfeld the first great battle of the modern era and dismisses the Saxons as only a source of weakness, and Roberts a landmark in the art of war; Dodge also warns that how Magdeburg came to burn will always remain doubtful.",
+        evidence: "uncertainty",
+        studies: ["breitenfeld"],
+        refs: [
+          { source: 1 },
+          { source: 2 },
+          { source: 5 },
+          { source: 3 },
+          { source: 4 },
+        ],
       },
     ],
-    sources: [ebThirtyYears, ebBreitenfeld, breitenfeldHw],
+    sources: [
+      ebThirtyYears,
+      ebBreitenfeld,
+      breitenfeldHw,
+      dodgeGustavus,
+      gustavusBr,
+      crisis1629Br,
+    ],
   },
   "afzal-khan-s-expedition": {
     summary:
@@ -6241,20 +6319,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "A Bijapur army in the hills",
-        text: "Shivaji had been seizing weaker Bijapur outposts from about 1655. In 1659 the sultan sent Afzal Khan against him. Shivaji appeared intimidated, drew the army deep into difficult mountains around Jawli and arranged a meeting. He killed Afzal Khan there, and troops placed in advance fell on the unsuspecting army. Britannica says he became a formidable warlord overnight, with the horses, guns and ammunition of the Bijapur force.",
+        text: "Shivaji had been seizing weaker Bijapur outposts from about 1655. Sabhasad says the nobles of the regency court shrank from the command until Afzal Khan offered to bring Shivaji back a prisoner without dismounting from his horse. Sarkar adds that the dowager queen told him to take or kill Shivaji by pretending friendship, and that he called on the Maval chiefs to join him. The army marched by Tuljapur, where Sabhasad has the image of the goddess Bhavani smashed, and by Pandharpur to Wai.",
         evidence: "fact",
         studies: ["pratapgad"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
       {
-        title: "Where the sources disagree",
-        text: "Britannica gives Afzal Khan 20,000 men; Sabhasad’s Marathi chronicle says twelve thousand horse. Sabhasad presents the plan as inspired by a dream of the goddess and tells the story from the Maratha side, and its editor warns that the Marathi chroniclers wrongly connect Afzal with the death of Sambhaji.",
+        title: "The meeting below Pratapgad",
+        text: "Shivaji appeared intimidated, sent humble messages and drew the army deep into the mountains around Jawli, then agreed to meet Afzal in a tent below Pratapgad, the escorts halting at a distance. He came in mail under his clothes, with a dagger and steel claws. Sabhasad tells that in the embrace the Khan gripped his head and struck at his side, the blade sliding off the armour, and that Shivaji tore him open and his attendant cut off the Khan’s head. At a signal from the fort, troops placed in advance fell on the unsuspecting army. Sarkar dates the day to 10 November 1659.",
+        evidence: "fact",
+        studies: ["pratapgad"],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "The spoils",
+        text: "Sabhasad lists 65 elephants, 4,000 horses, 1,200 camels and all the guns taken from the camp, and Britannica says Shivaji became a formidable warlord overnight. Sarkar follows the Marathas into south Konkan and the Kolhapur country, where they took Panhala and beat another Bijapur army that winter, and describes the ballads that greeted the victory as the dawn of Maratha independence.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Who struck first",
+        text: "Britannica gives Afzal Khan 20,000 men, Sabhasad twelve thousand horse, Grant Duff 5,000 horse and 7,000 infantry, and Sarkar the 10,000 cavalry of contemporary reports. Grant Duff has Shivaji strike first in the embrace, preparing as if for a deed he thought meritorious. Sarkar answers that Sabhasad and the other old chroniclers, writing long before Grant Duff, all say Afzal struck first, and that an English factory letter of December 1659 confirms the Khan was told to take Shivaji by treachery. Sabhasad tells the story from the Maratha side, with the plan inspired by a dream of the goddess.",
         evidence: "uncertainty",
         studies: ["pratapgad"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 3 }, { source: 2 }],
       },
     ],
-    sources: [shivajiBr, sabhasad],
+    sources: [shivajiBr, sabhasad, sarkarShivaji, grantDuff1],
   },
   "deccan-campaign-of-1803": {
     summary:
@@ -6295,42 +6387,82 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "Marlborough’s march from the Low Countries to the Danube in 1704 to save Vienna, which ended at Blenheim.",
     narrative: [
       {
-        title: "The march to the Danube",
-        text: "With enemy forces threatening Vienna, Marlborough marched 40,000 men from what is now Belgium to southern Germany, undetected by the French. Joined by Eugene, the allies faced Tallard and Marsin near Blenheim on 13 August 1704. The Britannica article reports 11,000 French and Bavarian prisoners, 100 guns and 200 colours taken; Tallard’s army was almost annihilated, while Marsin’s drew off in good order.",
+        title: "Bavaria’s gamble",
+        text: "The Neue Deutsche Biographie traces Elector Max Emanuel’s turn to France to his hope of a share in the Spanish inheritance, which had died with his son in 1699. He signed a pact with France in 1701, seized Ulm in 1702 and invaded Tyrol in 1703, where the Tyrolean militia drove him back, before taking Augsburg and Passau. The Bavarian history portal calls his ambitious foreign policy a great danger to his subjects. With French and Bavarian forces threatening Vienna, Marlborough marched 40,000 men from what is now Belgium to southern Germany, undetected by the French, and joined Prince Eugene.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 3 }, { source: 4 }, { source: 1 }],
+      },
+      {
+        title: "Burning Bavaria",
+        text: "Coxe writes that the elector, expecting Tallard to come to his aid with 35,000 men, refused to make peace, and the allies visited his conduct on his subjects: villages as far as the neighbourhood of Munich were burned. Marlborough wrote to his wife that it was so contrary to his nature that only absolute necessity could have made him consent, for the people suffered for their master’s ambition.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }],
+      },
+      {
+        title: "Blenheim and after",
+        text: "On 13 August 1704 the allies broke camp at two in the morning and caught the Franco-Bavarian army by surprise. The 1911 Britannica records 4,500 allied killed and 7,500 wounded, and 11,000 French and Bavarian prisoners, 100 guns and 200 colours taken; Tallard’s army was almost annihilated, while Marsin’s drew off in good order. Max Emanuel fled to the Netherlands, was put under the imperial ban in 1706, and recovered Bavaria only in 1714, after ten years of imperial administration in which many Bavarians died in a failed rising. The National Army Museum writes that Blenheim destroyed the illusion of French invincibility.",
         evidence: "fact",
         studies: ["blenheim"],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [
+          { source: 2 },
+          { source: 0 },
+          { source: 3 },
+          { source: 4 },
+          { source: 1 },
+        ],
       },
       {
         title: "How much is known",
-        text: "The Britannica article calls the French and Bavarian killed and wounded large but uncertain, many having drowned in the Danube. The National Army Museum’s account, like most English narratives, tells the campaign through Marlborough, although the allied army was a coalition of British, Austrian, Dutch and Prussian troops.",
+        text: "Coxe, writing from the family papers at Blenheim, finds the numbers hard to discover: he estimates 52,000 allies against 56,000 French and Bavarians, and dismisses Tallard’s reckoning of 64,560 allies as an exaggeration meant to excuse his defeat. The 1911 Britannica calls the French and Bavarian killed and wounded large but uncertain, many having drowned in the Danube. English accounts tell the campaign through Marlborough, although the allied army was a coalition; the Bavarian portal lists troops of Britain, Holland, Denmark, Prussia, Hanover and Hesse, and calls the battle Höchstädt.",
         evidence: "uncertainty",
-        studies: [],
-        refs: [{ source: 0 }, { source: 1 }],
+        studies: ["blenheim"],
+        refs: [{ source: 2 }, { source: 0 }, { source: 1 }, { source: 4 }],
       },
     ],
-    sources: [ebBlenheim, blenheimNam],
+    sources: [
+      ebBlenheim,
+      blenheimNam,
+      coxeMarlborough,
+      maxEmanuelNdb,
+      bavariaHdbg,
+    ],
   },
   "indian-campaign-of-1738-1739": {
     summary:
       "Nadir Shah’s invasion of Mughal India in 1738–1739, the victory at Karnal and the sack of Delhi.",
     narrative: [
       {
-        title: "From Kabul to Delhi",
-        text: "Nadir Shah, king of Persia since 1736, advanced into India after invading Afghanistan in 1738; the Mughal Empire had been seriously weakened since Aurangzeb’s death. On 24 February 1739 at Karnal his troops waited until the Mughal force, with its elephants, came within close range and then fired. Khan Dauran was mortally wounded and Sa’adat Khan captured. Muhammad Shah was taken, Delhi looted and the Peacock Throne carried back to Persia, though he stayed on the throne.",
+        title: "From Kandahar to the Punjab",
+        text: "Nadir Shah, king of Persia since 1736, took Kandahar in 1738, and Tucker writes that his pursuit of Afghans who had fled across the Mughal frontier grew into an invasion of India, driven by dreams of an empire like Timur’s. Sarkar describes a Mughal court that had snubbed his envoys and left the Kabul garrison unpaid for five years; Fraser reports that Nizam-ul-Mulk and Saʿadat Khan wrote inviting him. Kabul fell in June 1738, the Khyber was forced in November, and Lahore submitted in January 1739.",
+        evidence: "fact",
+        studies: ["karnal"],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "Karnal",
+        text: "The Mughal army lay in a vast entrenched camp near Karnal, north of Delhi. When it came out, the Persians waited until it was within close range and then fired, the elephants making easy targets. Khan Dauran was mortally wounded and Saʿadat Khan captured when his elephant was driven into the Persian ranks, and in less than three hours, by Sarkar’s account, the Indian army fled with the Persian horsemen in pursuit. Sarkar blames an army that had lost its mobility in its own camp.",
         evidence: "fact",
         studies: ["karnal"],
         refs: [{ source: 0 }, { source: 1 }],
       },
       {
-        title: "An empire’s decline",
-        text: "Britannica calls Karnal the effective end of the Mughal Empire. Sarkar’s lectures, drawing on Indian chronicles such as the Siyar, describe how the Indian army ran once its two leaders were gone, with the Persian horsemen in pursuit.",
-        evidence: "interpretation",
+        title: "Delhi",
+        text: "Muhammad Shah came to Nadir’s camp, and both armies moved to Delhi. In March a rumour that Nadir had been killed set the people on his soldiers, and on 11 March he let his troops plunder the city and massacre its inhabitants. He took the Peacock Throne and the Koh-i-Noor among his treasure, set the crown back on Muhammad Shah’s head as his vassal on 1 May and took the provinces west of the Indus. Britannica calls Karnal the effective end of the Mughal Empire; Sarkar sees the invasion as a symptom of a decline already under way.",
+        evidence: "fact",
         studies: [],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }, { source: 0 }],
+      },
+      {
+        title: "Numbers and dates",
+        text: "Fraser’s Delhi journal and Britannica put the Mughal army at 200,000; Sarkar thinks its fighting force could not have passed 75,000 in a camp of perhaps a million people. Fraser counts 120,000 or 150,000 killed in the massacre and 70 crores of plunder; Sarkar calls the large figures bazaar rumours, judges 20,000 the most probable toll and 70 crores clearly an exaggeration. Sarkar dates the battle 13 February, Britannica 24 February, and they differ on whether Muhammad Shah was taken in the pursuit or came in under negotiation.",
+        evidence: "uncertainty",
+        studies: ["karnal"],
+        refs: [{ source: 2 }, { source: 0 }, { source: 1 }],
       },
     ],
-    sources: [karnalBr, sarkarNadir],
+    sources: [karnalBr, sarkarNadir, fraserNadir, iranicaNader],
   },
   "silesian-campaign-of-1757": {
     summary:
@@ -6338,20 +6470,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "From Rossbach to Silesia",
-        text: "After beating the French and the imperial army at Rossbach on 5 November 1757, Frederick force-marched from Thuringia, for the Austrians had taken Schweidnitz on 11 November and Breslau on 22 November. On 5 December at Leuthen he attacked Charles of Lorraine with 43,000 men against 72,000. Charles lost 22,000, 12,000 of them captured, and Frederick 6,000.",
+        text: "Frederick beat the French and the imperial army at Rossbach on 5 November 1757, but in Silesia the Austrians under Charles of Lorraine took Schweidnitz and, on 22 November, beat the Prussian army before Breslau and captured its commander Bevern; Frederick writes that Breslau then capitulated without waiting for a shot. He had left Leipzig on 12 November with nineteen battalions and twenty-eight squadrons, reached Parchwitz on the Oder in twelve days, and joined the remains of the Silesian army on 2 December.",
         evidence: "fact",
         studies: ["leuthen"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }],
       },
       {
-        title: "A rhetoric of desperation",
-        text: "The address Frederick is said to have made to his officers before the battle was published only in 1802. It is characteristic of his rhetoric, as the German History in Documents editors note, but it is not a contemporary transcript.",
-        evidence: "uncertainty",
+        title: "On the eve",
+        text: "On 28 November Frederick wrote a military testament with instructions for his burial at Sanssouci if he fell. The address to his officers that tradition sets on 3 December describes an enemy nearly twice as strong and entrenched on high ground, and promises that they will defeat it by the same hour next day.",
+        evidence: "fact",
         studies: [],
         refs: [{ source: 2 }],
       },
+      {
+        title: "Leuthen and Breslau",
+        text: "On 5 December Frederick feigned an attack on the Austrian right while his infantry marched, hidden, against the left, about four miles to the south. In his own account Wedel’s battalions carried the wood held by Nádasdy, batteries were set on the heights before Leuthen and Driesen’s cavalry routed the Austrian cuirassiers; that night Frederick seized the bridge at Lissa. Breslau was retaken with a garrison of some 17,000, and the army went into winter quarters in January. The empress relieved Charles of his command; the older Allgemeine Deutsche Biographie wrote that he had followed the enemy with intolerable slowness.",
+        evidence: "fact",
+        studies: ["leuthen"],
+        refs: [{ source: 4 }, { source: 3 }, { source: 1 }],
+      },
+      {
+        title: "Counting Leuthen",
+        text: "Britannica gives Frederick 43,000 men against 72,000, and losses of 6,000 against 22,000, 12,000 of them prisoners. Frederick himself writes of 33,000 against a reported 60,000, puts his loss at 2,660 killed and wounded and the Austrian at 307 officers and 21,000 men; the EBSCO summary gives 33,000 against 65,000. The address to the officers was published only in 1802, and the German History in Documents editors present it as characteristic of his rhetoric rather than a transcript; their note also dates the battle 4 December.",
+        evidence: "uncertainty",
+        studies: ["leuthen"],
+        refs: [{ source: 0 }, { source: 3 }, { source: 4 }, { source: 2 }],
+      },
     ],
-    sources: [sevenYearsBr, karlLothringen, frederickLeuthen],
+    sources: [
+      sevenYearsBr,
+      karlLothringen,
+      frederickLeuthen,
+      frederickSevenYears,
+      leuthenEbsco,
+    ],
   },
   "burgoyne-s-northern-campaign": {
     summary:

@@ -1135,6 +1135,63 @@ const karlLothringen = ndb(
   "70325",
   "Karl (Karl Alexander), Prinz von Lothringen (Deutsche Biographie)",
 );
+// 1777–1896 (batch K12).
+const saratogaHandbook: Source = {
+  title:
+    "Saratoga National Historical Park (NPS Historical Handbook No. 4, 1950, revised 1959)",
+  url: "https://www.npshistory.com/handbooks/historical/4/hh4toc.htm",
+  publisher: "NPS History",
+};
+const burgoyneState = archive(
+  "stateofexpeditio00burg",
+  "John Burgoyne, A State of the Expedition from Canada, as Laid before the House of Commons (London, 1780)",
+);
+const riedeselMemoirs = archive(
+  "memoirslettersjo01eelkuoft",
+  "Max von Eelking, Memoirs, and Letters and Journals, of Major General Riedesel during his Residence in America, trans. William L. Stone, vol. 1 (Albany: J. Munsell, 1868)",
+);
+const petrushevsky = archive(
+  "generalisimusknjazsuvorovt182",
+  "A. F. Petrushevsky, Generalissimus knyaz Suvorov (Генералиссимус князь Суворов), vol. 1 (St Petersburg, 1884), in Russian",
+);
+const gurwood2 = archive(
+  "in.ernet.dli.2015.76894",
+  "The Dispatches of Field Marshal the Duke of Wellington, comp. John Gurwood, new ed., vol. II (London: John Murray, 1837)",
+);
+const grantDuff3 = archive(
+  "historyofthemahr030602mbp",
+  "James Grant Duff, A History of the Mahrattas, vol. III (1826; Calcutta: R. Cambray, 1918)",
+);
+const stanhopeConversations = archive(
+  "notesofconversat00stanuoft",
+  "Philip Henry Stanhope, Notes of Conversations with the Duke of Wellington, 1831–1851 (London: John Murray, 1888)",
+);
+const moltke1870 = gutenberg(
+  36209,
+  "Helmuth von Moltke, The Franco-German War of 1870–71, translation revised by Archibald Forbes (1893)",
+);
+const wimpffenSedan = archive(
+  "sedan00wimp",
+  "Emmanuel-Félix de Wimpffen, Sedan (Paris: Librairie internationale, 1871), in French",
+);
+const ducrotSedan = archive(
+  "lajournedesedan00ducrgoog",
+  "Auguste Ducrot, La journée de Sedan (Paris: Dentu, 1871), in French",
+);
+const wyldeAbyssinia = archive(
+  "modernabyssinia00wyldgoog",
+  "Augustus B. Wylde, Modern Abyssinia (London: Methuen, 1901)",
+);
+const adwaLoc: Source = {
+  title:
+    "Emperor Menelik II of Ethiopia and the Battle of Adwa: A Pictorial History — Fentahun Tiruneh (2020)",
+  url: "https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/",
+  publisher: "Library of Congress",
+};
+const adowaEbsco = ebsco(
+  "https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa",
+  "Battle of Adowa — Shumet Sishagne (2019)",
+);
 const saratogaAbt = battlefields(
   "https://www.battlefields.org/learn/articles/saratoga-campaign",
   "The Saratoga Campaign",
@@ -6353,18 +6410,32 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "Arthur Wellesley's campaign of 1803 against Sindia and the Raja of Berar in the Deccan, from the restoration of the Peshwa to Assaye, Argaum and the treaties that ended Maratha independence in the south.",
     narrative: [
       {
-        title: "From Poona to Assaye",
-        text: "The Company restored the Peshwa at Poona in April 1803, after Wellesley's march from Mysore. When Sindia would not withdraw from the Nizam's frontier, war was declared on 6 August; Ahmadnagar fell within days, its European officer having been bribed, Sardesai writes. On 23 September Wellesley found the combined armies of Sindia and the Raja of Berar closer than he expected, attacked alone and broke them at Assaye. Stevenson took Burhanpur and Asirgarh, Wellesley won again at Argaum in November and Gawilghur was stormed in December, and treaties with the Raja of Berar and with Sindia followed that month. Sardesai calls the result the end of Maratha independence; the 1911 Britannica, the downfall of Maratha power.",
+        title: "From Poona to Ahmadnagar",
+        text: "The Company restored the Peshwa at Poona in April 1803, after Wellesley’s march from Mysore ended in a dash of thirty-two hours to save the city. Wellesley was given control of military and political affairs in the Maratha states, and when Sindia would not withdraw north of the Narmada, war was declared on 6 August. Ahmadnagar fell within days; Sardesai writes that its European officer had been bribed.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 0 }],
+      },
+      {
+        title: "Assaye",
+        text: "On 23 September Wellesley found the combined armies of Sindia and the Raja of Berar closer than he expected. The 1911 Britannica gives him 4,500 men and 5,000 doubtful levies against 30,000 horse, 10,000 European-drilled infantry and 100 guns. His dispatch explains that he chose to attack their left, since beating their infantry would be most effectual, and crossed the Kaitna by a ford beyond their flank; he later told Stanhope he had judged a ford must exist where two villages faced each other across the river. The Maratha guns punished the 74th terribly; Grant Duff has Wellesley tell an officer whose guns were disabled to get on without them. The victory took ninety guns, but, he wrote, cost dear.",
         evidence: "fact",
         studies: ["assaye-1803"],
-        refs: [{ source: 0, locator: "pp. 407–412" }, { source: 1 }],
+        refs: [{ source: 1 }, { source: 2 }, { source: 4 }, { source: 3 }],
+      },
+      {
+        title: "Argaum, Gawilghur and the treaties",
+        text: "When Sindia’s envoys urged Wellesley not to attack the Berar army at Argaum, he answered that there was no armistice; Stanhope recorded how he and Stevenson, apart for months, met on the field just before the battle on 29 November. Gawilghur was stormed in December, and treaties with the Raja of Berar and with Sindia followed. Sardesai calls the result the end of Maratha independence; the 1911 Britannica, the downfall of Maratha power.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 3 }, { source: 4 }, { source: 0 }, { source: 1 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Sardesai, writing the Maratha history, dates Assaye 24 September and Gawilghur 25 December; the 1911 Britannica gives 23 September and 15 December. He holds that Lord Wellesley was determined to destroy the Maratha state, and that the war was won as much by diplomacy and payments as by arms; the 1911 Britannica stresses Arthur Wellesley's good faith and personal ascendancy among the Maratha chiefs.",
+        text: "Sardesai, writing the Maratha history, dates Assaye 24 September and Gawilghur 25 December; the 1911 Britannica gives 23 September and 15 December, and Wellesley’s letter to Lake, written from the camp at Assaye on the 24th, reports the battle as yesterday’s. The 1911 article puts his loss at 2,500 of perhaps 7,000. Sardesai holds that Lord Wellesley was determined to destroy the Maratha state and that the war was won as much by diplomacy and payments as by arms; the 1911 article praises Arthur Wellesley as a master of Indian statesmanship. Grant Duff heard that the Peshwa’s own troops meant to join Sindia but found no confirmation.",
         evidence: "uncertainty",
         studies: ["assaye-1803"],
-        refs: [{ source: 0, locator: "pp. 407–412, 420" }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
     ],
     sources: [
@@ -6380,6 +6451,9 @@ export const campaignDetails: Record<string, CampaignDetails> = {
         url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wellington,_Arthur_Wellesley,_1st_Duke_of",
         publisher: "Wikisource",
       },
+      gurwood2,
+      grantDuff3,
+      stanhopeConversations,
     ],
   },
   "danube-campaign": {
@@ -6511,20 +6585,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "A plan without coordination",
-        text: "Burgoyne proposed a three-pronged attack on Albany to cut New England from the colonies to the south. Germain approved it and also approved Howe’s plan to attack Philadelphia, so that the expected support up the Hudson never properly materialized. Burgoyne lost nearly 1,000 men at Bennington, fought at Freeman’s Farm and Bemis Heights, and surrendered to Gates on 17 October 1777. Vergennes decided for an alliance when the news reached him in December.",
+        text: "Burgoyne proposed a three-pronged attack on Albany to cut New England from the colonies to the south, with St. Leger coming down the Mohawk from Oswego. Germain approved it and also approved Howe’s plan to attack Philadelphia, so that the expected support up the Hudson never properly materialized. The National Park Service handbook has Burgoyne leave St. Johns on 17 June with about 9,400 men: 4,700 British regulars, 4,200 Germans and some 600 to 700 Canadians, Loyalists and Indians. He took Ticonderoga in early July, but Schuyler felled trees and broke bridges, and the march to the Hudson took nearly a month.",
         evidence: "fact",
         studies: ["saratoga"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Bennington and Freeman’s Farm",
+        text: "Burgoyne sent Baum’s detachment for the corn and cattle at Bennington, which he believed guarded only by militia; Riedesel recorded his own objection. On 16 August Stark’s militia destroyed it and drove off Breymann’s relief. St. Leger abandoned his siege of Fort Stanwix, and Gates replaced Schuyler. Burgoyne wrote that he read his orders again, he believed for the hundredth time, and crossed the Hudson on 13 September. At Freeman’s Farm on the 19th three British regiments held for some four hours until Riedesel’s Germans came up on the flank.",
+        evidence: "fact",
+        studies: ["saratoga"],
+        refs: [{ source: 3 }, { source: 4 }, { source: 2 }, { source: 0 }],
+      },
+      {
+        title: "Bemis Heights and the convention",
+        text: "On 7 October a reconnaissance of 1,500 picked men was broken; Fraser was mortally wounded, Breymann killed and Arnold wounded at the redoubt, and the army fell back to Saratoga. Riedesel urged a night retreat leaving the baggage, but it was postponed, and on 13 October a council agreed that its 3,500 fighting men could still make an honourable agreement. Burgoyne surrendered to Gates on 17 October; the convention promised the troops passage home if they did not serve again in America, terms the handbook says were never kept. Vergennes decided for an alliance when the news reached him in December, and the treaties were signed on 6 February 1778.",
+        evidence: "fact",
+        studies: ["saratoga"],
+        refs: [{ source: 2 }, { source: 4 }, { source: 1 }],
       },
       {
         title: "Who was to blame",
-        text: "The American Battlefield Trust points to confusion over Howe’s role and the contentious relations between the two generals. The State Department’s account gives Saratoga a decisive diplomatic weight, and Burgoyne received Clinton’s letter promising a diversion only after the fighting at Freeman’s Farm.",
-        evidence: "interpretation",
+        text: "Before the Commons in 1779 Burgoyne argued that his orders to force a junction were absolute, that nothing from Howe removed his expectation of support, and that Bennington failed through delay and surprise; he blamed the Indians, the Loyalists and Congress for breaking the convention, and put Gates’s army at 16,000. Riedesel’s journals, published with a biography written in his favour, show a general who would not be dissuaded and who let every chance of retreat pass. The Battlefield Trust points to the confusion over Howe’s role; the handbook notes that Germain’s order to Howe was apparently never sent. Even the surrender is counted at 5,000 by the Trust and about 5,800 by the handbook.",
+        evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 3 }, { source: 4 }, { source: 0 }, { source: 2 }],
       },
     ],
-    sources: [saratogaAbt, frenchAlliance],
+    sources: [
+      saratogaAbt,
+      frenchAlliance,
+      saratogaHandbook,
+      burgoyneState,
+      riedeselMemoirs,
+    ],
   },
   "danubian-campaign-of-1789": {
     summary:
@@ -6532,20 +6626,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Coburg and Suvorov",
-        text: "Friedrich Josias of Coburg took the fortress of Chotin in 1788 and in 1789 fought in close cooperation with the Russians under Suvorov. Their victories came at Focșani on 1 August and on the Rymnik on 22 September. The Turkish encyclopedia’s biography of Koca Yusuf Pasha records the heavy rout at the crossing of the Rymnik and on the Boza, and the surrender of Ismail on 11 October and Bender on 14 November.",
+        text: "Friedrich Josias of Coburg took the fortress of Chotin in 1788 and in 1789 fought in close cooperation with the Russians under Suvorov. Petrushevsky describes Potemkin’s main army moving slowly while an Ottoman corps advanced on Focșani to crush the Austrians first. Coburg appealed to Suvorov, who marched some fifty versts in twenty-eight hours, avoided a conference he thought would waste the time in argument, and proposed an attack at dawn. The allies won at Focșani after ten hours’ fighting.",
         evidence: "fact",
         studies: ["rymnik"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 2 }],
+      },
+      {
+        title: "The Rymnik",
+        text: "In September the grand vizier crossed the Danube at Brăila and moved against Coburg, who appealed again. Suvorov marched through mud and rain, his bridge over the Seret rebuilt overnight. When the commanders met, Coburg objected that the Turks were nearly four times their number; Petrushevsky has Suvorov answer that they were not so many as to hide the sun, and threaten to attack alone. On 22 September the allies took the Turkish camp at Tyrgo-Kukuli, beat off the cavalry at Bokza and carried the unfinished entrenchment at Kryngu-Meilor, Suvorov’s horsemen leaping its ditches. The Ottoman army broke at the crossing of the Rymnik and on the Boza.",
+        evidence: "fact",
+        studies: ["rymnik"],
+        refs: [{ source: 2 }, { source: 1 }],
+      },
+      {
+        title: "After the victory",
+        text: "Petrushevsky counts up to 15,000 Turkish dead, 80 guns and 100 banners taken, for an allied loss of about 600 that he himself doubts. Suvorov’s plan to carry the war across the Danube found no support from Potemkin. Coburg entered Bucharest in November and was made field marshal; Catherine made Suvorov Count Rymniksky and Joseph II a count of the Holy Roman Empire. The Ottoman encyclopedia records the surrender of Ismail on 11 October and Bender on 14 November, a crisis that brought a new grand vizier in December.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }, { source: 0 }, { source: 1 }],
       },
       {
         title: "Whose victory",
-        text: "The German biographies credit Coburg with beating a nearly fivefold superior force at Martinești, as they call the Rymnik, though Suvorov fought beside him; the Ottoman account measures the defeat by a situation that no change of grand vizier could repair. The disparity of numbers given in the German account should be treated with caution.",
+        text: "The German biographies credit Coburg with beating a nearly fivefold superior force at Martinești, as they call the Rymnik, or a fourfold one in the older article, though Suvorov fought beside him. Petrushevsky gives the allies about 7,000 Russians and 18,000 Austrians against estimates of 90,000 to 145,000 Turks, calls Coburg slow and of small ability, and quotes Joseph II thanking Suvorov’s swift junction for the victory. The sources also differ by the calendar: Petrushevsky dates the battle 11 September in the Russian style, the others 22 September.",
         evidence: "uncertainty",
         studies: ["rymnik"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 2 }],
       },
     ],
-    sources: [coburg, yusufPasa],
+    sources: [coburg, yusufPasa, petrushevsky],
   },
   "western-campaign-of-1862": {
     summary:
@@ -6714,41 +6822,75 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The march to relieve Metz",
-        text: "After Mars-la-Tour and Gravelotte shut Bazaine in Metz, MacMahon’s was the only French army left in the field. Instead of covering Paris, with the ailing emperor beside him, he marched north toward the Belgian border to turn and relieve Metz, because retreat would have doomed the dynasty. The Germans knew his intentions and moved to intercept. After clashes at Nouart, Beaumont and Bazeilles he retired to Sedan, a small fortress that could not feed his army, and was encircled.",
+        text: "After Mars-la-Tour and Gravelotte shut Bazaine in Metz, MacMahon’s was the only French army left in the field. Moltke writes that he first resolved to fall back on Paris, but the Paris press and the war minister warned that abandoning Bazaine would bring revolution, and the Council of Ministers ordered him to relieve Metz. With the ailing emperor beside him, he marched north toward the Belgian border. German cavalry found Châlons deserted, and the king approved the wheel to the right. After clashes at Nouart, Beaumont and Bazeilles he retired to Sedan, a small fortress that could not feed his army.",
         evidence: "fact",
         studies: ["sedan"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }],
       },
       {
         title: "Three commanders in a day",
-        text: "MacMahon was wounded at 7 a.m. on 1 September. Ducrot ordered a retreat toward Mézières; Wimpffen then produced a directive from the war minister claiming command and countermanded him. Napoleon III decided to give himself up to spare his generals the humiliation of surrender. Whether Ducrot’s retreat could have saved the army cannot be settled from the sources used here.",
+        text: "MacMahon was wounded early on 1 September. Ducrot, named over two senior corps commanders, ordered the army to gather on the plateau of Illy and retreat toward Mézières, where Vinoy’s corps and the road to Paris lay. Wimpffen then produced a letter from the war minister giving him the command, countermanded the retreat and tried to break out toward Carignan. Moltke writes that the Mézières road was already cut and the ring around Sedan nearly closed; by afternoon twenty-one German batteries lined the heights, and the French cavalry’s charges could not change the day.",
+        evidence: "fact",
+        studies: ["sedan"],
+        refs: [{ source: 2 }, { source: 4 }, { source: 3 }, { source: 1 }],
+      },
+      {
+        title: "Capitulation",
+        text: "Napoleon III, declining Wimpffen’s last breakout, had a white flag raised and sent his sword to King William. After talks at Donchery through the night, the capitulation was signed on 2 September. Moltke counts 21,000 prisoners taken in the battle and 83,000 by the capitulation, with 419 field guns, for a German loss of 460 officers and 8,500 men, and writes that with the army fell the Empire. The Republic was proclaimed in Paris on 4 September.",
+        evidence: "fact",
+        studies: ["sedan"],
+        refs: [{ source: 2 }, { source: 1 }],
+      },
+      {
+        title: "Blame",
+        text: "Wimpffen’s book of 1871 blames Ducrot for giving up the Givonne heights and the emperor for raising the white flag without his consent, conceding only that he should have claimed the command at once; Ducrot’s reply answers each charge and asks why Wimpffen did not produce his letter sooner. Moltke thinks Ducrot was perhaps relieved to hand over and that Wimpffen bore no responsibility for the straits he inherited. The accounts disagree even on the flag: Britannica has it raised the next morning, Moltke and the Fondation Napoléon that afternoon.",
         evidence: "uncertainty",
         studies: ["sedan"],
-        refs: [{ source: 1 }],
+        refs: [
+          { source: 3 },
+          { source: 4 },
+          { source: 2 },
+          { source: 0 },
+          { source: 1 },
+        ],
       },
     ],
-    sources: [sedanBr, sedanNapoleon],
+    sources: [sedanBr, sedanNapoleon, moltke1870, wimpffenSedan, ducrotSedan],
   },
   "adwa-campaign": {
     summary:
       "The Italian attempt to impose a protectorate on Ethiopia, ended by Menilek II’s victory at Adwa on 1 March 1896.",
     narrative: [
       {
-        title: "From Wichale to Adwa",
-        text: "Article XVII of the Treaty of Wichale of 1889 was read by Menilek as allowing Ethiopia to use the Italian government in foreign affairs and by Crispi as requiring it, which implied a protectorate. Menilek repudiated it in 1893. Baratieri crossed the frontier in 1895 and occupied Adigrat, Mekele, Adwa and Axum. With supplies short he hesitated before a force of more than 100,000; Crispi’s furious telegram of 28 February pressed him into advancing with 14,500 men, and his columns fought almost in isolation from each other.",
+        title: "From Wichale to Mekele",
+        text: "Article XVII of the Treaty of Wichale of 1889 was read by Menilek as allowing Ethiopia to use the Italian government in foreign affairs and by Crispi as requiring it, which implied a protectorate. Menilek repudiated it in 1893. After victories at Coatit and Senafè in January 1895, Baratieri crossed the frontier and occupied Adigrat, Mekele, Adwa and Axum. The Dizionario Biografico records that in December Toselli’s 2,000 men were overwhelmed at Amba Alagi after seven hours, and the fort at Mekele was besieged until its garrison was allowed to leave in January.",
         evidence: "fact",
         studies: ["adwa"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
       {
-        title: "The cost",
-        text: "Britannica estimates more than 6,000 killed on the Italian side, slightly over half of them Italians, and 3,000 to 4,000 prisoners, and more than 5,000 Ethiopians killed and 8,000 wounded. The Italian biographical dictionary places responsibility on the offensive argument of Arimondi at the commanders’ meeting and on the lack of coordination in the field, a focus on Italian decisions that leaves Menilek’s own management of the campaign in the background.",
-        evidence: "interpretation",
+        title: "The decision to attack",
+        text: "Menilek’s army of more than 100,000, well armed, spread false reports of its size; both armies were short of food. Crispi’s telegram complaining of “military phthisis” pressed Baratieri to act, and at the commanders’ meeting, the Dizionario says, Arimondi’s reckless argument for attack prevailed over Baratieri’s judgement. The order issued on 29 February did not say what to do once the first objectives were reached or in a retreat. Wylde gives the Italian force from the official return as 14,519 rifles and 56 guns in four brigades.",
+        evidence: "fact",
         studies: ["adwa"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "1 March",
+        text: "The columns fought almost in isolation. Wylde, who rode over the field eight times, has the attack on Albertone’s brigade begin at six in the morning and end with its surrender about eleven, its ammunition spent; Arimondi fell at the head of his troops and Dabormida was killed in the retreat, which became confused and tragic. About 4,000 prisoners were taken, and the askaris among them were sentenced to lose a hand and a foot. Hunger kept Menilek from following up. Italy was forced to recognize Ethiopia’s independence, Crispi fell, and Ethiopians still celebrate the victory every March.",
+        evidence: "fact",
+        studies: ["adwa"],
+        refs: [{ source: 2 }, { source: 1 }, { source: 4 }, { source: 3 }],
+      },
+      {
+        title: "The cost and the blame",
+        text: "Britannica estimates more than 6,000 killed on the Italian side, slightly over half of them Italians, and 3,000 to 4,000 prisoners, with more than 5,000 Ethiopians killed and 8,000 wounded; the EBSCO summary gives about 7,000 Italian-side dead, and the Dizionario 9,000 dead and prisoners against 15,000 Ethiopian losses. The Dizionario places responsibility on Arimondi’s argument and the lack of coordination; Wylde blames Baratieri, who like a gamester threw for a big coup and lost, and thought the truth did not come out at the court-martial that acquitted him. The sources even date Crispi’s telegram differently, 25 and 28 February.",
+        evidence: "uncertainty",
+        studies: ["adwa"],
+        refs: [{ source: 0 }, { source: 4 }, { source: 1 }, { source: 2 }],
       },
     ],
-    sources: [adwaBr, baratieri],
+    sources: [adwaBr, baratieri, wyldeAbyssinia, adwaLoc, adowaEbsco],
   },
   "east-african-campaign": {
     summary:

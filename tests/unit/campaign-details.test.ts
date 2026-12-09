@@ -6,11 +6,7 @@ import { research } from "../../data/research";
 
 // One-engagement campaigns outside the collections have a short context.
 const shortContexts = new Set([
-  "vicksburg-campaign",
-  "gettysburg-campaign",
   "atlanta-campaign",
-  "western-campaign-of-1862",
-  "chancellorsville-campaign",
   "overland-campaign",
   "petersburg-campaign",
   "east-african-campaign",

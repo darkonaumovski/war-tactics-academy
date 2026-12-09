@@ -1242,6 +1242,49 @@ const petersburg1911: Source = {
   url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petersburg",
   publisher: "Wikisource",
 };
+// The Civil War, 1862–1863 (batch K13).
+const grantMemoirs = (chapters: string): Source => ({
+  title: `Personal Memoirs of U. S. Grant, vol. 1, ${chapters}`,
+  url: "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant",
+  publisher: "Wikisource",
+});
+const fortDonelsonTennessee: Source = {
+  title: "Fort Donelson — B. Franklin Cooling (Tennessee Encyclopedia)",
+  url: "https://tennesseeencyclopedia.net/entries/fort-donelson/",
+  publisher: "Tennessee Encyclopedia",
+};
+const davisRiseFall = gutenberg(
+  42315,
+  "Jefferson Davis, The Rise and Fall of the Confederate Government, vol. 2 (1881)",
+);
+const championHill: Source = {
+  title: "Battle of Champion Hill — Ben Wynne (Mississippi Encyclopedia)",
+  url: "https://mississippiencyclopedia.org/entries/battle-of-champions-hill/",
+  publisher: "Mississippi Encyclopedia",
+};
+const hendersonJackson2 = archive(
+  "stonewalljackso02hend",
+  "G. F. R. Henderson, Stonewall Jackson and the American Civil War, vol. 2 (London: Longmans, Green, 1898)",
+);
+const longstreetMemoirs = archive(
+  "frommanassastoap00long",
+  "James Longstreet, From Manassas to Appomattox: Memoirs of the Civil War in America (Philadelphia: J. B. Lippincott, 1896)",
+);
+const hooker1911 = eb1911("Hooker,_Joseph", "Hooker, Joseph");
+const gettysburgHandbook: Source = {
+  title:
+    "Gettysburg National Military Park (NPS Historical Handbook No. 9, Frederick Tilberg)",
+  url: "https://npshistory.com/handbooks/historical/9/index.htm",
+  publisher: "NPS History",
+};
+const meadeLetters = archive(
+  "lifeandlettersg01meadgoog",
+  "George Meade, The Life and Letters of George Gordon Meade, ed. George Gordon Meade, vol. 2 (New York: Charles Scribner’s Sons, 1913)",
+);
+const leeToDavis = battlefields(
+  "https://www.battlefields.org/learn/primary-sources/letter-gen-robert-e-lee-confederate-president-jefferson-davis",
+  "Letter from Gen. Robert E. Lee to Confederate President Jefferson Davis, 8 July 1863",
+);
 const shilohTennessee: Source = {
   title: "Shiloh, Battle of — James L. McDonough (Tennessee Encyclopedia)",
   url: "https://tennesseeencyclopedia.net/entries/battle-of-shiloh/",
@@ -6661,48 +6704,80 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The river forts",
-        text: "The 1911 Britannica describes Forts Henry and Donelson as the centre of Albert Sidney Johnston’s line across Kentucky and Tennessee. Fort Henry fell to Foote’s gunboats on 6 February 1862; Grant marched overland to Donelson, where the garrison tried to cut its way out and then surrendered on the 16th, and Johnston’s whole line was thrust back to Corinth. McDonough adds that the Confederates retreated from northern Tennessee and that Nashville became the first Confederate state capital to fall.",
+        text: "The 1911 Britannica describes Forts Henry and Donelson as guarding the left of Albert Sidney Johnston’s line across Kentucky and Tennessee. Grant writes that Halleck at first cut his proposal short as if it were preposterous, and that only after he and Foote telegraphed again did the expedition start on 2 February. Fort Henry fell to Foote’s gunboats on the 6th, most of its garrison slipping away to Donelson. There the gunboats were driven off, and on the 15th the garrison tried to cut its way out; Floyd and Pillow escaped by night, and Buckner was told that no terms except an unconditional and immediate surrender could be accepted.",
         evidence: "fact",
         studies: ["fort-donelson"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 2 }, { source: 3 }],
+      },
+      {
+        title: "Nashville to Pittsburg Landing",
+        text: "Johnston’s whole line was thrust back to Corinth, and McDonough notes that Nashville became the first Confederate state capital to fall. Grant thought the way open for a single commander to march on Chattanooga, Corinth, Memphis and Vicksburg; instead Halleck, on reports sent to Washington, had him relieved of his command for some days in March, then sent him up the Tennessee towards Corinth, the junction of two railroads, with Buell’s army to join him.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
       {
         title: "Shiloh and Corinth",
-        text: "Halleck sent Grant up the Tennessee towards Corinth, the junction of two railroads, with Buell’s army to join him. Johnston attacked Grant’s camps at Pittsburg Landing on 6 April before Buell arrived; on the 7th the combined Union armies drove the Confederates back to Corinth, which Beauregard evacuated after a siege. The Britannica writes that the campaign, completed by the naval victory at Memphis in June, cleared the Mississippi as far as Vicksburg.",
+        text: "Johnston attacked Grant’s camps at Pittsburg Landing on 6 April before Buell arrived. He was wounded in the afternoon and bled to death; the Hornets’ Nest held until Prentiss surrendered. On the 7th, with Buell and Lew Wallace up, the Union armies drove the Confederates back to Corinth, which Beauregard evacuated after a month’s siege. McDonough counts casualties approaching 24,000, the bloodiest battle of the war to that time. The naval victory at Memphis in June cleared the Mississippi as far as Vicksburg, and Grant wrote that after Shiloh he gave up all idea of saving the Union except by complete conquest.",
         evidence: "fact",
         studies: ["shiloh"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
       },
       {
-        title: "What the campaign decided",
-        text: "McDonough judges that Shiloh turned back a major Southern counter-offensive, left a powerful Union army on the flank of the Mississippi line within reach of the Memphis and Charleston Railroad, and doomed the western Confederacy. The judgement is a historian’s reading of what followed.",
-        evidence: "interpretation",
+        title: "Counting and blaming",
+        text: "McDonough judges that Shiloh turned back a major Southern counter-offensive and doomed the western Confederacy, and Cooling that the road to Appomattox began for Grant at Donelson. Their numbers differ: the 1911 article has 15,000 surrendering at Donelson, Grant estimates the garrison at 21,000 and cites 14,623 rations issued for prisoners, and Cooling gives Johnston about 15,000 there. The 1911 article says Johnston completely surprised Grant’s camps at Shiloh; Grant denies it, calls Johnston over-estimated and vacillating, and rejects Beauregard’s casualty return as incorrect. His memoirs were written two decades later.",
+        evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 1 }],
+        refs: [{ source: 1 }, { source: 3 }, { source: 0 }, { source: 2 }],
       },
     ],
-    sources: [civilWar1911, shilohTennessee],
+    sources: [
+      civilWar1911,
+      shilohTennessee,
+      grantMemoirs("chapters XXI–XXV"),
+      fortDonelsonTennessee,
+    ],
   },
   "chancellorsville-campaign": {
     summary:
       "Hooker’s attempt in the spring of 1863 to turn Lee’s position on the Rappahannock, defeated at Chancellorsville in early May.",
     narrative: [
       {
+        title: "Two armies on the Rappahannock",
+        text: "Hooker reorganized the Army of the Potomac over the winter, abolishing the cumbrous grand divisions. The 1911 Britannica gives him 12,000 cavalry, 400 guns and 120,000 infantry and artillery; Henderson more than 130,000. Lee had sent Longstreet with two divisions south of the James, where Longstreet writes he was gathering supplies around Suffolk; Henderson calls the detachment an unpardonable blunder, and Longstreet thought Lee should have held his lines until the divisions returned.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 4 }, { source: 2 }, { source: 0 }, { source: 3 }],
+      },
+      {
         title: "Turning the Rappahannock line",
-        text: "While Sedgwick’s corps demonstrated at Fredericksburg, Hooker led the rest of the Army of the Potomac across the Rappahannock and the Rapidan and on 30 April reached Chancellorsville, in the Wilderness. Lee left Early to watch Sedgwick, met Hooker with the rest of his army and sent Jackson round the Union right. After Jackson’s attack and Lee’s blow against Sedgwick, Hooker’s army recrossed the rivers and marched back to Falmouth.",
+        text: "While Sedgwick’s corps demonstrated at Fredericksburg, Hooker led the rest of the army across the Rappahannock and the Rapidan and on 30 April reached Chancellorsville, in the Wilderness. On 1 May he advanced and then fell back; the 1911 Britannica says he checked his troops at the decisive moment, and Henderson that his resolution failed him. Lee left Early to watch Sedgwick and that night planned with Jackson to turn the Union right, which Fitzhugh Lee’s cavalry had found in the air. On 2 May Jackson marched round it and in the evening routed Howard’s XI Corps.",
         evidence: "fact",
         studies: ["chancellorsville"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 4 }, { source: 2 }],
       },
       {
         title: "The cost of the victory",
-        text: "Piston writes that the plan of the flank march was Lee’s and the execution Jackson’s, and that Jackson, wounded by his own men, died on 10 May. His death left a vacancy at corps level that was never filled, and Chancellorsville was the last decisive victory of the Army of Northern Virginia.",
+        text: "Jackson, riding forward in the dark, was wounded by his own men; Stuart took his corps and on 3 May seized Hazel Grove, and Hooker was disabled. Sedgwick carried Marye’s Heights but was stopped at Salem Church and driven back over the river, Hooker sending him no help, and on 6 May the whole army recrossed to Falmouth. Henderson counts 17,287 Federal and about 12,277 Confederate losses. Jackson died on 10 May; Piston writes that his death left a vacancy at corps level that was never filled, and that Chancellorsville was the last decisive victory of the Army of Northern Virginia.",
         evidence: "fact",
-        studies: [],
-        refs: [{ source: 1 }],
+        studies: ["chancellorsville"],
+        refs: [{ source: 2 }, { source: 4 }, { source: 1 }],
+      },
+      {
+        title: "Whose plan, and what it gained",
+        text: "Piston writes that the plan of the flank march was Lee’s and the execution Jackson’s. Henderson credits Fitzhugh Lee’s discovery and quotes Jackson saying most men would think he had planned it all from the first, but it was not so. Henderson calls the battle the tactical masterpiece of the century, yet one that bore no abiding fruits; Longstreet allows that it is usually accepted as Lee’s most brilliant achievement but judges it crippling to future progress. The strength of Lee’s army is given as 62,000 by Henderson and 45,000 effectives by the 1911 article.",
+        evidence: "uncertainty",
+        studies: ["chancellorsville"],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }, { source: 0 }],
       },
     ],
-    sources: [wilderness1911, jacksonVirginia],
+    sources: [
+      wilderness1911,
+      jacksonVirginia,
+      hendersonJackson2,
+      longstreetMemoirs,
+      hooker1911,
+    ],
   },
   "vicksburg-campaign": {
     summary:
@@ -6710,20 +6785,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The river fortress",
-        text: "Vicksburg first came under Union naval attack in early 1862. Pemberton had over a year to prepare a ring of earthworks with more than 170 guns. Having cut the city off from Jackson, Grant ordered assaults from 19 May 1863 and on the 23rd turned to siege operations, which continued until Pemberton’s surrender on 4 July. Port Hudson then had no choice but to surrender, and large operations in Mississippi ceased.",
+        text: "Vicksburg first came under Union naval attack in early 1862. Ballard writes that Lincoln saw it as the key to the Mississippi and Davis as a symbol and the guard of the railroad to Jackson. Grant’s overland advance that December ended when Van Dorn destroyed his depot at Holly Springs and Sherman was beaten at Chickasaw Bayou. Through the winter Grant tried a canal, Lake Providence, the Yazoo Pass and Steele’s Bayou; he counted the last the fourth failure, and wrote that nothing was left but to go forward to a decisive victory.",
         evidence: "fact",
-        studies: ["vicksburg"],
-        refs: [{ source: 0 }, { source: 1 }],
+        studies: [],
+        refs: [{ source: 1 }, { source: 2 }],
       },
       {
-        title: "How important was it",
-        text: "Ballard notes that historians have debated Vicksburg’s military significance, but that Davis and Lincoln both decided the town was important and the two sides fought furiously over it. Its surrender also weighed on civilian morale: after it many pro-Confederate Mississippians realized that the war was lost.",
-        evidence: "interpretation",
+        title: "Below the city",
+        text: "Porter’s fleet ran the batteries on the night of 16 April, and on 30 April Grant crossed at Bruinsburg. Learning that Banks could not join him for ten days, he decided to cut loose from his base and moved northeast, winning at Port Gibson and Raymond and taking Jackson on 14 May. Wynne calls Champion Hill on 16 May the decisive battle of the campaign: 29,000 Federals against 23,000, the hill changing hands three times, 3,840 Confederate casualties against 2,441, and Loring’s division cut off. Davis judged Pemberton’s reversal of his column to meet Johnston a misfortune.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }, { source: 4 }, { source: 3 }],
+      },
+      {
+        title: "Siege and surrender",
+        text: "Pemberton had over a year to prepare a ring of earthworks with more than 170 guns. Grant’s assaults of 19 and 22 May failed, and on the 23rd he turned to siege operations; Johnston’s army of relief did not move until too late. On 4 July Pemberton surrendered 31,600 men and 172 cannon. Grant paroled them rather than ship them north, hoping many would go home. Port Hudson then had no choice but to surrender, large operations in Mississippi ceased, and Ballard writes that after Vicksburg many Mississippians realized the war was lost.",
+        evidence: "fact",
         studies: ["vicksburg"],
-        refs: [{ source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "Two presidents, two generals",
+        text: "Ballard notes that historians have debated Vicksburg’s military significance, but that Davis and Lincoln both decided the town was important and the two sides fought furiously over it. Davis blames the confused correspondence between Johnston and Pemberton, and records Johnston’s advice to give the city up, which Pemberton’s council judged impossible. Grant writes that the assault of 19 May secured more advanced positions; the Park Service calls it a repulse costing 1,000 men. Grant also rejects Pemberton’s explanation of why he chose the Fourth of July, and credits the campaign’s course to circumstances, even to Providence.",
+        evidence: "uncertainty",
+        studies: ["vicksburg"],
+        refs: [{ source: 1 }, { source: 3 }, { source: 2 }, { source: 0 }],
       },
     ],
-    sources: [vicksburgNps, mississippiCivilWar],
+    sources: [
+      vicksburgNps,
+      mississippiCivilWar,
+      grantMemoirs("chapters XXX–XXXIX"),
+      davisRiseFall,
+      championHill,
+    ],
   },
   "gettysburg-campaign": {
     summary:
@@ -6731,20 +6826,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Into Pennsylvania",
-        text: "After Chancellorsville Lee decided to invade the North, to revive Confederate morale and relieve pressure on Vicksburg. Ewell advanced through Maryland as far as Chambersburg, and Early reached York and destroyed bridges. The Army of the Potomac followed east of the mountains under orders to protect Washington. Lee reported that he had not meant to fight a general battle so far from his base unless attacked, but having come unexpectedly on the whole Federal army could not easily withdraw through the mountains with his trains. On 4 July he began his retreat, leaving over 51,000 dead, wounded or missing on both sides.",
+        text: "After Chancellorsville Lee decided to invade the North, to revive Confederate morale and relieve pressure on Vicksburg; his own report speaks of drawing Hooker from Fredericksburg and carrying the war beyond the Potomac. Winchester yielded 4,000 prisoners, and Ewell advanced through Chambersburg toward Carlisle, and Early reached York. Stuart, riding round the Union army, was out of touch, and Lee wrote that his movements were much embarrassed by the absence of the cavalry. Hooker asked to be relieved, and on 28 June Meade received a command he called totally unexpected; that night Lee decided to concentrate.",
         evidence: "fact",
         studies: ["gettysburg"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
       {
-        title: "Lee’s own account",
-        text: "Lee’s report of January 1864 is the commander’s explanation of a defeat, and its claim that a general battle was unintended helps account for why he fought where he did. The National Park Service’s overview, by contrast, is built around the battlefield and the town left in shambles.",
+        title: "Three days",
+        text: "On 1 July Buford’s cavalry held McPherson Ridge until Reynolds came up and was killed; by evening some 6,000 of the 18,000 Union troops engaged had reached the hills south of the town. Lee reported that he had not meant to fight a general battle so far from his base, but having come unexpectedly on the whole Federal army could not easily withdraw through the mountains with his trains. On the 2nd he attacked despite Longstreet’s advice, and Little Round Top, left empty by Sickles’s advance, was held just in time. On the 3rd the charge of some 12,000 men cost Lee over 5,000 in an hour.",
+        evidence: "fact",
+        studies: ["gettysburg"],
+        refs: [{ source: 2 }, { source: 1 }, { source: 0 }],
+      },
+      {
+        title: "Retreat and pursuit",
+        text: "On 4 July Lee began his retreat, his train of wounded seventeen miles long, leaving over 51,000 dead, wounded or missing on both sides. Storms had made the Potomac unfordable, and on 8 July he wrote to Davis that the army’s confidence was unimpaired. Meade found him entrenched at Williamsport, his corps commanders voted against an attack, and Lee crossed on the night of 13 July. Lincoln was deeply mortified by the escape; Meade asked to be relieved and was refused.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 2 }, { source: 0 }, { source: 4 }, { source: 3 }],
+      },
+      {
+        title: "Two commanders’ accounts",
+        text: "Lee’s report of January 1864 is the commander’s explanation of a defeat: it calls the battle in a measure unavoidable and attributes the failure of the last day to exhausted ammunition, though on the field he had told Wilcox that all this was his fault. Meade wrote to his wife of a decided victory, though he had not annihilated the Confederate army, and told Halleck he would not make a blind attack at Williamsport. The Park Service’s overview, by contrast, is built around the battlefield and the town left in shambles.",
         evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }, { source: 0 }],
       },
     ],
-    sources: [gettysburgNps, leeReport],
+    sources: [
+      gettysburgNps,
+      leeReport,
+      gettysburgHandbook,
+      meadeLetters,
+      leeToDavis,
+    ],
   },
   "overland-campaign": {
     summary:

@@ -868,6 +868,61 @@ const monstrelet: Source = {
   url: "https://www.gutenberg.org/cache/epub/52889/pg52889-images.html",
   publisher: "Project Gutenberg",
 };
+// 1415–1600 (batch K10).
+const southamptonSoldier: Source = {
+  title:
+    "The soldier in later medieval England and the battle of Agincourt (University of Southampton)",
+  url: "https://www.southampton.ac.uk/humanities/research/impact/the_soldier_in_later_medieval_england_and_the_battle_of_agincourt.page",
+  publisher: "University of Southampton",
+};
+const pears = archive(
+  "destructionofgr00pearuoft",
+  "Edwin Pears, The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks (London: Longmans, Green, 1903)",
+);
+const fhwHistorians: Source = {
+  title: "Historiographical texts of the 15th century",
+  url: "https://fhw.gr/chronos/10/en/pl/pn/pnc2b.html",
+  publisher: "Foundation of the Hellenic World",
+};
+const baburnama = gutenberg(
+  44608,
+  "The Bābur-nāma in English (Memoirs of Bābur), trans. Annette Susannah Beveridge (1922)",
+);
+const rushbrookWilliams = archive(
+  "dli.bengal.10689.19774",
+  "L. F. Rushbrook Williams, An Empire Builder of the Sixteenth Century (London: Longmans, Green, 1918)",
+);
+const iranicaBabor: Source = {
+  title: "Bābor, Ẓahīr-al-Dīn Moḥammad — Fritz Lehmann (1988)",
+  url: "https://www.iranicaonline.org/articles/babor-zahir-al-din/",
+  publisher: "Encyclopaedia Iranica",
+};
+const shinchoKoki: Source = {
+  title: "Ōta Gyūichi, Shinchō kōki (信長公記), book 8, in Japanese",
+  url: "https://ja.wikisource.org/wiki/%E4%BF%A1%E9%95%B7%E5%85%AC%E8%A8%98",
+  publisher: "Wikisource (Japanese)",
+};
+const koyoGunkan52: Source = {
+  title: "Kōyō gunkan (甲陽軍鑑), chapter 52, in Japanese",
+  url: "https://ja.wikisource.org/wiki/%E7%94%B2%E9%99%BD%E8%BB%8D%E9%91%91/%E5%93%81%E7%AC%AC%E4%BA%94%E5%8D%81%E4%BA%8C",
+  publisher: "Wikisource (Japanese)",
+};
+const nagashinoMonogatari: Source = {
+  title:
+    "Nagashino kassen monogatari (長篠合戦物語), memorandum of Obata Kagenori, in Japanese",
+  url: "https://ja.wikisource.org/wiki/%E9%95%B7%E7%AF%A0%E5%90%88%E6%88%A6%E7%89%A9%E8%AA%9E",
+  publisher: "Wikisource (Japanese)",
+};
+const shitaraStockade: Source = {
+  title:
+    "設楽原の馬防柵と河岸段丘 (The Shitaragahara stockade and river terraces), in Japanese",
+  url: "https://www.pref.aichi.jp/shinshiroshitara/nature/geo/data/1-10_landform.html",
+  publisher: "Aichi Prefecture",
+};
+const murdochJapan = archive(
+  "historyofjapan02murd",
+  "James Murdoch with Isoh Yamagata, A History of Japan during the Century of Early Foreign Intercourse (1542–1651) (Kobe: Chronicle, 1903)",
+);
 const constantinopleBr = britannica(
   "event/Fall-of-Constantinople-1453",
   "Fall of Constantinople — Myles Hudson",
@@ -987,6 +1042,10 @@ const sekigaharaOsprey: Source = {
 const sekigaharaNps = nps(
   "https://www.nps.gov/gett/learn/historyculture/sekigahara-campaign.htm",
   "Sekigahara Campaign",
+);
+const sekigaharaBattleNps = nps(
+  "https://www.nps.gov/gett/learn/historyculture/battle-of-sekigahara.htm",
+  "Battle of Sekigahara",
 );
 const breitenfeldHw: Source = {
   title: "Battle of Breitenfeld, 17 September 1631",
@@ -5851,21 +5910,35 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "Henry V’s invasion of Normandy in 1415, from the siege of Harfleur to his interception and victory at Agincourt on the march to Calais.",
     narrative: [
       {
+        title: "Southampton to Harfleur",
+        text: "Henry dated his letter to Charles VI from Southampton castle on 5 August 1415, and before sailing had the earl of Cambridge, Lord Scrope and Sir Thomas Grey beheaded for a plot against him. Monstrelet has the army land unopposed on the eve of the Assumption, 14 August, from some 1,600 vessels; a Southampton historian puts the fleet at around 700 ships. Harfleur, defended by about 400 men-at-arms, surrendered on 22 September when no French army came to relieve it, but disease had killed upwards of two thousand in the English camp. Henry left a garrison of 500 men-at-arms and 1,000 archers.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 2 }],
+      },
+      {
         title: "The march to Calais",
-        text: "Henry took Harfleur, which Monstrelet says surrendered when the French king’s forces could not be assembled in time to relieve it. The English then marched for Calais, and d’Albret, the constable of France, barred their way in the defile between the woods of Agincourt and Tramecourt. Anne Curry stresses that the battle came at the end of a failed campaign: Henry was intercepted on the way home and rescued the situation by victory. The Britannica article gives him about 1,000 men-at-arms, 6,000 archers and a few thousand other foot.",
+        text: "After fifteen days Henry marched for Calais. Finding the ford of Blanchetaque guarded, he turned up the Somme and crossed between Béthencourt and Voyennes. The French had been summoned in the name of the dauphin, and at Rouen a council voted to fight; d’Albret, the constable, barred the English way in the defile between the woods of Agincourt and Tramecourt. Anne Curry stresses that the battle came at the end of a failed campaign: Henry was intercepted on the way home and rescued the situation by victory. The 1911 Britannica gives him about 1,000 men-at-arms, 6,000 archers and a few thousand other foot.",
         evidence: "fact",
         studies: ["agincourt"],
-        refs: [{ source: 1 }, { source: 2 }, { source: 0 }],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Agincourt",
+        text: "On 25 October the archers planted sharpened stakes before them. The French mounted men charged and were driven back, and the dismounted men-at-arms, sinking in mud on a front too narrow for their numbers, were cut down when the archers took to hatchets and swords. When an attack threatened his rear, Henry ordered the prisoners killed. The constable, three dukes, five counts and ninety barons fell, and the duke of Orléans was taken. Henry rested his army at Calais and sailed for Dover with his prisoners.",
+        evidence: "fact",
+        studies: ["agincourt"],
+        refs: [{ source: 0 }, { source: 1 }],
       },
       {
         title: "Legend and evidence",
-        text: "Curry argues that Shakespeare’s Henry V and its wartime use created the image most people have of the battle, one of little England and the common archer against French aristocrats. Monstrelet, who gives upward of ten thousand French dead on the estimate of heralds, was writing in France. Older totals for the armies should be treated with caution, and the University’s historians have been testing popular stories against the records.",
-        evidence: "interpretation",
+        text: "Monstrelet, writing in France, puts the French at 150,000, their dead at upward of ten thousand on the estimate of heralds, and the English dead at about 1,600; the 1911 Britannica has the French at least four times the English and gives English losses of thirteen men-at-arms and about a hundred foot. From the muster rolls and financial records Curry puts the English at 8,500 or 9,000 and the French at about 12,000. She argues that Shakespeare’s Henry V created the familiar image of little England and the common archer, and the University’s historians call the dominance of Welsh archers a myth.",
+        evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 2 }, { source: 1 }],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }, { source: 3 }],
       },
     ],
-    sources: [ebAgincourt, monstrelet, southampton],
+    sources: [ebAgincourt, monstrelet, southampton, southamptonSoldier],
   },
   "siege-of-constantinople": {
     summary:
@@ -5873,20 +5946,34 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Preparation",
-        text: "Byzantine territory had shrunk to the city and its immediate hinterland, and its population had fallen to perhaps 40,000–50,000. In 1452 Mehmed made peace with Hungary and Venice, built a fortress at the narrowest point of the Bosporus and had Urban cast cannon to breach the walls. Constantine XI’s appeals to Christendom brought little: the pope pressed for church union, which many in the city rejected. The siege began in April, and Mehmed’s ships were dragged overland into the Golden Horn. The land wall was breached on 29 May.",
+        text: "Byzantine territory had shrunk to the city and its immediate hinterland, and its population had fallen to perhaps 40,000–50,000. In 1452 Mehmed made peace with Hungary and Venice and built a fortress where the Bosporus is half a mile wide; Pears writes that the Turks then commanded the strait for the first time. Urban, a founder who had gone over for higher pay, cast the great gun. Constantine XI’s appeals brought little: church union was proclaimed in St Sophia in December 1452 and widely rejected. Giustiniani arrived in January with 700 Genoese and was given command of the land walls.",
         evidence: "fact",
         studies: ["constantinople"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 3 }],
+      },
+      {
+        title: "Fifty-five days",
+        text: "Barbaro has Mehmed before the walls on 5 April with a fleet of 145 vessels. Phrantzes’ census, which Pears trusts, counted 4,983 Greeks fit to fight and scarcely two thousand foreigners. On 20 April four Christian ships fought their way through the Turkish fleet into the harbour, and the admiral was disgraced. Two days later Mehmed had ships hauled over the hill behind Galata into the Golden Horn, a feat Kritovoulos ranks above Xerxes’ canal at Athos. The bombardment went on daily, and the defenders countermined the Turkish tunnels.",
+        evidence: "fact",
+        studies: ["constantinople"],
+        refs: [{ source: 2 }, { source: 3 }, { source: 1 }, { source: 0 }],
+      },
+      {
+        title: "29 May",
+        text: "The general assault began before dawn; the first two waves were thrown back, and the Janissaries attacked at daybreak. Giustiniani was badly wounded and left the stockade, and his going shook the defenders. Ducas alone tells of Janissaries entering by the forgotten Kerkoporta postern. Constantine took Giustiniani’s post and disappeared in the final charge. After the first looting Mehmed rode to Hagia Sophia, made it a mosque, and ordered the plundering to stop.",
+        evidence: "fact",
+        studies: ["constantinople"],
+        refs: [{ source: 3 }, { source: 0 }],
       },
       {
         title: "Witnesses",
-        text: "Kritovoulos describes the ships carried over the ridge as if on the sea. Barbaro, a Venetian present in the harbour, counts seventy-two fuste brought across and a fleet of 145 vessels, and calls the attackers “dogs” throughout. The two accounts complement each other but neither is neutral.",
+        text: "Barbaro, a Venetian in the harbour, calls the attackers “dogs” throughout; Pears finds his diary revised after he left and prejudiced against Genoese, Greeks and Turks. Kritovoulos dedicated his history to Mehmed. Sphrantzes left a personal diary and a version expanded later from memory, and Pears thinks Ducas constantly inaccurate. The sources number the besiegers from 80,000 to 400,000. The Genoese podestà of Pera blamed Giustiniani for deserting his gate while Leonard and Isidore excused him, and no tomb of Constantine was ever known.",
         evidence: "uncertainty",
         studies: ["constantinople"],
-        refs: [{ source: 1 }, { source: 2 }],
+        refs: [{ source: 2 }, { source: 3 }, { source: 4 }],
       },
     ],
-    sources: [constantinopleBr, kritovoulos, barbaro],
+    sources: [constantinopleBr, kritovoulos, barbaro, pears, fhwHistorians],
   },
   "babur-s-invasion-of-hindustan": {
     summary:
@@ -5894,41 +5981,82 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "A prince without a throne",
-        text: "Babur, descended from both Timur and Genghis Khan, lost Fergana, failed repeatedly to hold Samarkand and fell back on Kabul. With no prospect of recovering his old lands, he turned to India, where Ibrahim Lodi’s effort to build a centralized state had antagonized powerful Afghan chiefs such as Daulat Khan Lodi. He set out in November 1525. The battle at Panipat ended the Lodi dynasty and the Delhi sultanate.",
+        text: "Babur, descended from both Timur and Genghis Khan, lost Fergana, failed repeatedly to hold Samarkand and fell back on Kabul. With no prospect of recovering his old lands, he turned to India, where four raids had shown the cracks in the Lodi state. Ibrahim Lodi’s effort to build a centralized state had antagonized powerful Afghan chiefs; Rushbrook Williams writes that Daulat Khan Lodi, governor of the Punjab, sent his son to Kabul offering fealty, though what he really wanted was a free hand in the Punjab.",
         evidence: "fact",
         studies: ["panipat"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }],
+      },
+      {
+        title: "To Panipat",
+        text: "Babur set out in November 1525 and crossed the Indus in December, when his officers counted 12,000 with the army, great and small, good and bad. Ibrahim’s army was reckoned at 100,000 with about a thousand elephants. At Panipat, reached on 12 April, he set the town on his right, about 700 carts lashed together with rawhide in Ottoman fashion across his front, with mantlets for the matchlockmen, and ditches and branches on his left, leaving gaps for sallies of a hundred or two hundred horse. A night attack on Ibrahim’s camp miscarried.",
+        evidence: "fact",
+        studies: ["panipat"],
+        refs: [{ source: 1 }, { source: 2 }],
+      },
+      {
+        title: "Battle and conquest",
+        text: "On Friday 8 Rajab 932 Ibrahim advanced. Babur’s turning parties wheeled round to his rear, his gunners Ustad ʿAli-quli and Mustafa fired from the centre, and the Afghan wings, packed together, could neither attack nor flee; by noon they were broken, and Ibrahim’s head was brought in that afternoon. Humayun rode for Agra and others for Delhi. Babur gave away the treasure, and when his men pressed to return to Kabul before the heat, he persuaded them to stay. Lehmann counts Panipat the first of three victories over much larger forces that made him master of north India.",
+        evidence: "fact",
+        studies: ["panipat"],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }],
       },
       {
         title: "The evidence",
-        text: "The detailed account comes from Babur’s own memoirs, so the campaign is known mainly through the victor. Britannica notes that the date is usually given as 20 April 1526, though some scholars prefer 21 April, the date used in the catalog.",
+        text: "The detailed account comes from Babur’s own memoirs, so the campaign is known mainly through the victor. He counted 15,000–16,000 dead on the field and later heard in Agra that 40,000–50,000 may have died; Rushbrook Williams doubts Ibrahim had even 40,000 fighting men and gives Babur no more than 8,000 effectives. Williams calls Babur’s artillery the decisive material factor, while Lehmann notes that his Ottoman experts had only two cannon at Panipat. The date is usually given as 20 April 1526, though some scholars prefer 21 April, the date used in the catalog.",
         evidence: "uncertainty",
         studies: ["panipat"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 1 }, { source: 2 }, { source: 3 }, { source: 0 }],
       },
     ],
-    sources: [panipatBr],
+    sources: [panipatBr, baburnama, rushbrookWilliams, iranicaBabor],
   },
   "nagashino-campaign": {
     summary:
       "The Takeda siege of Nagashino castle in 1575 and its relief by the armies of Oda Nobunaga and Tokugawa Ieyasu.",
     narrative: [
       {
-        title: "Siege and relief",
-        text: "A Takeda army of 15,000 besieged Nagashino castle in Mikawa. After a week the samurai Torii Suneemon slipped out to summon help and was killed on his return, shouting to the garrison that relief was on the way. A combined force of 38,000 under Oda and Tokugawa arrived; Oda built a staggered palisade between the hills and the river and stationed 3,000 matchlock men behind it to break the Takeda cavalry charges. The Takeda lost, by Turnbull’s count, 10,000 dead, including 54 of their 97 leaders.",
+        title: "The siege",
+        text: "A Takeda army of 15,000 under Takeda Katsuyori besieged Okudaira’s castle of Nagashino in Mikawa. The Kōyō gunkan says Tokugawa Ieyasu, pressed hard, sent to Oda Nobunaga three times before he came out. After a week the samurai Torii Suneemon slipped out to summon help and was killed on his return, shouting to the garrison that relief was on the way.",
         evidence: "fact",
         studies: ["nagashino"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 3 }],
+      },
+      {
+        title: "The relief",
+        text: "The Shinchō kōki has Nobunaga leave on the 13th day of the 5th month, reach Shitara on the 18th and post his army in a hollow out of the enemy’s sight, with a palisade before Ieyasu’s position. The Aichi survey places the restored palisade on a river terrace above the Rengo stream, where in the rainy season the Takeda had to descend the slope and cross muddy lowland under fire. In the Kōyō gunkan, Baba, Naitō and Yamagata advised withdrawal, but Katsuyori swore an oath on the banners that ended the debate. On the night of the 20th Sakai led about 4,000 men round the hills to storm the Takeda post at Tobigasu.",
+        evidence: "fact",
+        studies: ["nagashino"],
+        refs: [{ source: 2 }, { source: 5 }, { source: 3 }],
+      },
+      {
+        title: "The battle",
+        text: "On the 21st the Takeda units attacked in turn from sunrise to early afternoon, and the chronicle has each wave driven back by the guns of Nobunaga’s battery before the army broke and fled. It names Yamagata, Baba and Sanada among the dead and counts about ten thousand lesser men killed, some starving in the hills and some drowned. Turnbull gives 10,000 Takeda dead, including 54 of their 97 leaders. Ieyasu was confirmed in Mikawa and Tōtōmi.",
+        evidence: "fact",
+        studies: ["nagashino"],
+        refs: [{ source: 2 }, { source: 0 }],
       },
       {
         title: "The image of the battle",
-        text: "Much of the popular picture of Nagashino descends from painted screens. The Naruse screen, made on the orders of the head of the Naruse family, who died in 1620, is thought to be the model for later versions and shows Nobunaga, Hideyoshi and Ieyasu together. Britannica calls Nagashino the first modern Japanese battle because of its firearms; the screen shows how early the battle became a celebration of the three unifiers.",
-        evidence: "interpretation",
+        text: "Turnbull gives Nobunaga 3,000 matchlock men and calls Nagashino the first modern Japanese battle; the Shinchō kōki text read here has about a thousand guns in the main battery and 500 with the raid, and Kobayashi notes that the manuscripts differ and that the famous three-rank volley is now doubted. Obata’s memorandum has a proposal for 10,000 guns and a raid of 10,000 men. The Kōyō gunkan, written from the Takeda side, blames Katsuyori’s decision to fight. The Naruse screen, made for a head of the Naruse family who died in 1620, became the model for later versions showing Nobunaga, Hideyoshi and Ieyasu together.",
+        evidence: "uncertainty",
         studies: ["nagashino"],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [
+          { source: 0 },
+          { source: 2 },
+          { source: 1 },
+          { source: 4 },
+          { source: 3 },
+        ],
       },
     ],
-    sources: [nagashinoBr, nagashinoScreen],
+    sources: [
+      nagashinoBr,
+      nagashinoScreen,
+      shinchoKoki,
+      koyoGunkan52,
+      nagashinoMonogatari,
+      shitaraStockade,
+    ],
   },
   "joseon-naval-operations-of-1592": {
     summary:
@@ -6051,20 +6179,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "After Hideyoshi",
-        text: "Hideyoshi appointed five regents for his young son, and when Ieyasu began to act independently Ishida Mitsunari formed a coalition against him. Uesugi Kagekatsu planned to draw Ieyasu east while the western army took Osaka and Fushimi, where Torii Mototada held the castle to delay it. Ieyasu sent armies along the Tōkaidō and the Nakasendō; Hidetada, disobeying orders by besieging Ueda, failed to join the others. On 21 October 1600 nearly 89,000 of Ieyasu’s men met just under 82,000 at Sekigahara, where Kobayakawa Hideaki had already secretly promised to change sides.",
+        text: "Hideyoshi appointed five regents for his young son, and when Ieyasu began arranging political marriages and, after Maeda Toshiie’s death, moved into Osaka castle, Ishida Mitsunari formed a coalition against him. Uesugi Kagekatsu planned to draw Ieyasu east while the western army took Osaka and Fushimi. Ieyasu marched toward Uesugi’s lands in July 1600. At Fushimi, Murdoch writes, Torii Mototada refused to take his own life while an hour could still be gained for his lord, and fought on until ten men were left.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0 }, { source: 2 }, { source: 3 }],
+      },
+      {
+        title: "Converging armies",
+        text: "Ieyasu turned back west, sending one army down the Tōkaidō, where it took Gifu, and his son Hidetada along the Nakasendō. Hidetada, disobeying orders, spent days trying to reduce the Sanada at Ueda castle, failed, and arrived after the battle; Murdoch says Ieyasu at first refused to see him. On the night of 20 October the western army left Ōgaki for Sekigahara, where Kobayakawa Hideaki had already secretly promised to change sides and Kikkawa Hiroie had promised that the Mōri would not move.",
         evidence: "fact",
         studies: ["sekigahara"],
-        refs: [{ source: 0 }, { source: 2 }],
+        refs: [{ source: 0 }, { source: 3 }, { source: 2 }],
+      },
+      {
+        title: "The battle",
+        text: "On 21 October nearly 89,000 of Ieyasu’s men met just under 82,000, and the fighting began when the morning fog lifted. When Mitsunari gave the signal, Kobayakawa did not move; Murdoch has Ieyasu bite his finger in anger and order fire on Kobayakawa’s position, and shortly after noon Kobayakawa’s 15,000 came down on Ōtani’s flank, with four more divisions following. The Mōri stayed still, Ukita fled and Mitsunari escaped into the mountains. He, Konishi and Ankokuji were paraded through Osaka and executed, and Kobayakawa was rewarded with a larger domain.",
+        evidence: "fact",
+        studies: ["sekigahara"],
+        refs: [{ source: 0 }, { source: 3 }],
       },
       {
         title: "Questioning the story",
-        text: "The Osprey article reports the research of the Japanese scholar Shiramine Jun, whose criticism of the traditional layout questions the familiar image of Ieyasu marching into a valley of death and being saved only when Kobayakawa changed sides after being fired upon. The standard narrative has been reinforced by constant retelling.",
+        text: "The Osprey article reports the research of Shiramine Jun, who traces the familiar maps to the General Staff’s history of 1893, finds the terms Eastern and Western army first in 1698, and argues that Kobayakawa turned at the start of the battle, making the warning shots a myth. The National Park Service gives each army about 80,000 men. Murdoch judged the western dispositions excellent and thought that, had all the allies held firm, the Tokugawa would have been destroyed in the valley they had entered; neither the western Ise division of 30,000 nor Hidetada’s 38,000 came into action.",
         evidence: "uncertainty",
         studies: ["sekigahara"],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [{ source: 1 }, { source: 4 }, { source: 3 }],
       },
     ],
-    sources: [sekigaharaBr, sekigaharaOsprey, sekigaharaNps],
+    sources: [
+      sekigaharaBr,
+      sekigaharaOsprey,
+      sekigaharaNps,
+      murdochJapan,
+      sekigaharaBattleNps,
+    ],
   },
   "swedish-intervention-in-germany": {
     summary:

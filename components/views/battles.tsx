@@ -10,6 +10,8 @@ import { BattleCatalog } from "../catalogs";
 import { BattleMap } from "../battle-map";
 import { SaveRecord } from "../persistence-ui";
 import { lessonsForBattle } from "../../data/leadership";
+import { media } from "../../lib/media";
+import { RelatedMedia } from "../media-library";
 export function BattlesPage({ c }: { c: Catalog }) {
   return (
     <div className="page-container">
@@ -26,6 +28,24 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
   const commanders = c.commanders.filter((x) => x.battleSlugs.includes(b.slug));
   const war = c.wars.find((x) => x.slug === b.warId)!;
   const campaign = c.campaigns.find((x) => x.slug === b.campaignId)!;
+  const related = media.filter((m) => m.battleSlugs.includes(b.slug));
+  const mediaSection = related.length > 0 && (
+    <section className="battle-media" aria-label="Maps, images and film">
+      <SectionTitle number="◫" title="Maps, images and film" />
+      <p className="muted">
+        Historical maps, objects and official films linked to this engagement,
+        each with its source, date and terms of use. None is a reconstruction by
+        the academy.
+      </p>
+      <RelatedMedia
+        items={related}
+        labels={Object.fromEntries(
+          [...c.battles, ...c.commanders].map((x) => [x.slug, x.name]),
+        )}
+        current={b.slug}
+      />
+    </section>
+  );
   return (
     <div className="page-container battle-detail">
       <Breadcrumbs
@@ -224,6 +244,7 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
               </div>
             </section>
           )}
+          {mediaSection}
           <Sources sources={b.research.sources} />
         </>
       ) : (
@@ -273,6 +294,7 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
               </IntentLink>
             </section>
           </div>
+          {mediaSection}
           <p className="editorial-note">
             Editorial status: introductory catalog summary. Consult the linked
             commander readings where available; this entry is not presented as a

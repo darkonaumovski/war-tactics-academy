@@ -8,6 +8,7 @@ import { scenarios } from "../../data/learning";
 import { collectionBattles, collections } from "../../data/collections";
 import commanders from "../../data/commanders.json" with { type: "json" };
 import { filterBattles } from "../../lib/logic";
+import media from "../../data/media.json" with { type: "json" };
 const searchLinks = { wars, campaigns, commanders, collections };
 // Scroll-revealed sections stay transparent until seen, and axe skips
 // transparent text. Scroll through the page so every section is audited.
@@ -1171,18 +1172,21 @@ test("media library filters records and loads official embeds on request", async
   page,
 }) => {
   await page.route(/youtube(-nocookie)?\.com/, (r) => r.abort());
+  const count = (n: number) => `${n} ${n === 1 ? "resource" : "resources"}`;
+  const portraits = media.filter((m) => m.kind === "portrait").length;
+  const videos = media.filter((m) => m.kind === "video").length;
   await page.goto("/library");
-  await expect(page.getByRole("status")).toHaveText("9 resources");
+  await expect(page.getByRole("status")).toHaveText(count(media.length));
   await page.getByLabel("Media type").selectOption("portrait");
-  await expect(page.getByRole("status")).toHaveText("2 resources");
-  await page.getByLabel("Search media").fill("Grant");
+  await expect(page.getByRole("status")).toHaveText(count(portraits));
+  await page.getByLabel("Search media").fill("Ulysses S. Grant portrait");
   await expect(page.getByRole("status")).toHaveText("1 resource");
   await page.getByLabel("Search media").fill("no such record");
   await page.getByRole("button", { name: "Clear media filters" }).click();
-  await expect(page.getByRole("status")).toHaveText("9 resources");
+  await expect(page.getByRole("status")).toHaveText(count(media.length));
   await page.getByRole("link", { name: "Documentaries & lectures" }).click();
   await expect(page).toHaveURL(/\/library\/videos\/$/);
-  await expect(page.getByRole("status")).toHaveText("2 resources");
+  await expect(page.getByRole("status")).toHaveText(count(videos));
   await expect(page.locator("iframe")).toHaveCount(0);
   await page
     .getByRole("button", {
@@ -1198,6 +1202,30 @@ test("media library filters records and loads official embeds on request", async
     .first()
     .click();
   await expect(page).toHaveURL(/battles\/normandy\/$/);
+});
+test("battle pages list their linked media and omit the section when none", async ({
+  page,
+}) => {
+  await page.goto("/battles/gettysburg");
+  const section = page.getByRole("region", { name: "Maps, images and film" });
+  await expect(
+    section.getByRole("heading", {
+      name: "Bachelder's map of the Gettysburg battlefield",
+    }),
+  ).toBeVisible();
+  // The card does not link back to the page it is on.
+  await expect(section.getByRole("link", { name: /^Study:/ })).toHaveCount(0);
+  await expect(
+    section.getByRole("link", { name: "Profile: Robert E. Lee →" }),
+  ).toBeVisible();
+  const bare = battles.find(
+    (b) => !media.some((m) => (m.battleSlugs as string[]).includes(b.slug)),
+  )!;
+  await page.goto(`/battles/${bare.slug}`);
+  await expect(page.locator("h1")).toBeVisible();
+  await expect(
+    page.getByRole("region", { name: "Maps, images and film" }),
+  ).toHaveCount(0);
 });
 test("commander portrait carries attribution and degrades if unavailable", async ({
   page,

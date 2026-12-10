@@ -22,10 +22,10 @@ it("embeds only verified privacy-enhanced YouTube players for videos", () => {
     else expect(m.embedUrl, m.id).toBeUndefined();
   }
 });
-it("lists every portrait host in the image configuration allowlist", () => {
+it("lists every image host in the image configuration allowlist", () => {
   const patterns = config.images?.remotePatterns ?? [];
   for (const m of media.filter((m) => m.imageUrl)) {
-    expect(m.kind, m.id).toBe("portrait");
+    expect(["portrait", "artwork"], m.id).toContain(m.kind);
     const url = new URL(m.imageUrl!);
     expect(
       patterns.some(

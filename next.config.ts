@@ -18,6 +18,22 @@ const config: NextConfig = {
         hostname: "catalog.archives.gov",
         pathname: "/medialz/presidential-libraries/truman/photographs/**",
       },
+      // CC0 and public-domain images, each checked to load in a browser.
+      {
+        protocol: "https",
+        hostname: "images.metmuseum.org",
+        pathname: "/CRDImages/**",
+      },
+      {
+        protocol: "https",
+        hostname: "openaccess-cdn.clevelandart.org",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "s3-ap-southeast-2.amazonaws.com",
+        pathname: "/awm-media/collection/**",
+      },
     ],
   },
 };

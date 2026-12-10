@@ -5,7 +5,7 @@ export const mediaSchema = z.array(
   z.object({
     id: z.string().min(1),
     title: z.string().min(1),
-    kind: z.enum(["video", "portrait", "map", "document"]),
+    kind: z.enum(["video", "portrait", "artwork", "map", "document"]),
     publisher: z.string().min(1),
     description: z.string().min(1),
     url: https,

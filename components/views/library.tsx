@@ -52,10 +52,11 @@ export function LibraryPage({
         </p>
         <p>
           External readings remain the property of their publishers. Links
-          provide access to documents and historic maps. Portraits use
-          item-level public-domain records; videos use official embeds. Each
-          resource records its author or institution, source and usage
-          conditions.
+          provide access to documents and historic maps. Portraits and artworks
+          use item-level public-domain or CC0 records; maps from collections
+          that ask permission to reprint are linked, not shown; videos use
+          official embeds. Each resource records its author or institution,
+          source and usage conditions.
         </p>
         <a
           className="text-link"

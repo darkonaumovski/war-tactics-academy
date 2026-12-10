@@ -36,9 +36,11 @@ export function HistoricalPortrait({ item }: { item: Media }) {
 function MediaCard({
   item,
   labels,
+  current,
 }: {
   item: Media;
   labels: Record<string, string>;
+  current?: string;
 }) {
   const [loaded, setLoaded] = useState(false);
   return (
@@ -48,7 +50,9 @@ function MediaCard({
       </span>
       <h2>{item.title}</h2>
       <p>{item.description}</p>
-      {item.kind === "portrait" && <HistoricalPortrait item={item} />}
+      {(item.kind === "portrait" || item.imageUrl) && (
+        <HistoricalPortrait item={item} />
+      )}
       {item.embedUrl && (
         <div className="video-player">
           {loaded ? (
@@ -79,16 +83,20 @@ function MediaCard({
         Open original source ↗
       </a>
       <div className="media-relations">
-        {item.battleSlugs.map((slug) => (
-          <Link key={slug} href={`/battles/${slug}`}>
-            Study: {labels[slug] ?? slug} →
-          </Link>
-        ))}
-        {item.commanderSlugs.map((slug) => (
-          <Link key={slug} href={`/commanders/${slug}`}>
-            Profile: {labels[slug] ?? slug} →
-          </Link>
-        ))}
+        {item.battleSlugs
+          .filter((slug) => slug !== current)
+          .map((slug) => (
+            <Link key={slug} href={`/battles/${slug}`}>
+              Study: {labels[slug] ?? slug} →
+            </Link>
+          ))}
+        {item.commanderSlugs
+          .filter((slug) => slug !== current)
+          .map((slug) => (
+            <Link key={slug} href={`/commanders/${slug}`}>
+              Profile: {labels[slug] ?? slug} →
+            </Link>
+          ))}
       </div>
       <details>
         <summary>Attribution and usage</summary>
@@ -143,7 +151,7 @@ export function MediaLibrary({
               onChange={(e) => setKind(e.target.value)}
             >
               <option value="all">All media</option>
-              {["video", "portrait", "map", "document"].map((k) => (
+              {["video", "portrait", "artwork", "map", "document"].map((k) => (
                 <option key={k} value={k}>
                   {k}
                 </option>
@@ -191,5 +199,29 @@ export function MediaLibrary({
         </div>
       )}
     </section>
+  );
+}
+
+// The media linked to one battle or commander, shown on its own page.
+export function RelatedMedia({
+  items,
+  labels,
+  current,
+}: {
+  items: Media[];
+  labels: Record<string, string>;
+  current: string;
+}) {
+  return (
+    <div className="media-grid">
+      {items.map((item) => (
+        <MediaCard
+          key={item.id}
+          item={item}
+          labels={labels}
+          current={current}
+        />
+      ))}
+    </div>
   );
 }

@@ -4,7 +4,9 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import {
   MediaLibrary,
   HistoricalPortrait,
+  RelatedMedia,
 } from "../../components/media-library";
+import type { Media } from "../../lib/media";
 import { media } from "../../lib/media";
 vi.mock("next/link", () => ({
   default: ({
@@ -66,4 +68,57 @@ it("replaces a failed portrait with a fallback that keeps attribution", () => {
   expect(screen.queryByRole("img")).toBeNull();
   expect(screen.getByText(/Image unavailable/)).toBeVisible();
   expect(screen.getByText(portrait.attribution)).toBeVisible();
+});
+const artwork: Media = {
+  id: "test-artwork",
+  title: "A battle print",
+  kind: "artwork",
+  publisher: "Test Museum",
+  description: "A later imagining of the battle.",
+  url: "https://example.org/record",
+  eraId: "industrial",
+  battleSlugs: ["gettysburg"],
+  commanderSlugs: ["robert-e-lee"],
+  license: "CC0",
+  attribution: "Test Museum, accession 1",
+  verifiedOn: "2026-12-10",
+};
+it("shows an artwork image only when the record has one", () => {
+  const { rerender } = render(
+    <RelatedMedia items={[artwork]} labels={{}} current="gettysburg" />,
+  );
+  expect(screen.queryByRole("img")).toBeNull();
+  expect(screen.queryByText(/Image unavailable/)).toBeNull();
+  rerender(
+    <RelatedMedia
+      items={[{ ...artwork, imageUrl: "https://example.org/print.jpg" }]}
+      labels={{}}
+      current="gettysburg"
+    />,
+  );
+  expect(screen.getByRole("img", { name: "A battle print" })).toHaveAttribute(
+    "src",
+    "https://example.org/print.jpg",
+  );
+});
+it("lists related media without linking back to the current page", () => {
+  render(
+    <RelatedMedia
+      items={[artwork]}
+      labels={{ gettysburg: "Gettysburg", "robert-e-lee": "Robert E. Lee" }}
+      current="gettysburg"
+    />,
+  );
+  expect(screen.getByRole("heading", { name: "A battle print" })).toBeVisible();
+  expect(screen.queryByRole("link", { name: /^Study:/ })).toBeNull();
+  expect(
+    screen.getByRole("link", { name: "Profile: Robert E. Lee →" }),
+  ).toHaveAttribute("href", "/commanders/robert-e-lee");
+});
+it("offers artwork as a media type", () => {
+  render(<MediaLibrary items={[...media, artwork]} labels={labels} />);
+  fireEvent.change(screen.getByLabelText("Media type"), {
+    target: { value: "artwork" },
+  });
+  expect(screen.getByRole("status")).toHaveTextContent("1 resource");
 });

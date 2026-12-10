@@ -33,6 +33,12 @@ const ebRevolutionary: Source = {
   url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars",
   publisher: "Wikisource",
 };
+const roseHood: Source = {
+  title:
+    "J. Holland Rose, Lord Hood and the Defence of Toulon (Cambridge: Cambridge University Press, 1922)",
+  url: "https://archive.org/details/lordhooddefenceo00roseuoft",
+  publisher: "Internet Archive",
+};
 const ebNapoleonic: Source = {
   title:
     "“Napoleonic Campaigns” — Frederic Natusch Maude and David Hannay, Encyclopædia Britannica, 11th ed., vol. 19 (1911)",
@@ -163,6 +169,17 @@ const falkenhayn: Source = {
     "Erich von Falkenhayn, General Headquarters, 1914–1916, and Its Critical Decisions (London: Hutchinson, 1919)",
   url: "https://archive.org/details/generalheadquart00falk",
   publisher: "Internet Archive",
+};
+const falkenhaynChristmas: Source = {
+  title:
+    "Erich von Falkenhayn, “Christmas Memorandum” (December 1915), trans. Jeffrey Verhey",
+  url: "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-812",
+  publisher: "German History in Documents and Images",
+};
+const secondYpresCwm: Source = {
+  title: "Second Ypres (Canada and the First World War)",
+  url: "https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/second-ypres/",
+  publisher: "Canadian War Museum",
 };
 const ludendorff1: Source = {
   title:
@@ -1837,10 +1854,20 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The Little Gibraltar",
-        text: "The key was Fort Mulgrave, the redoubt the British called Little Gibraltar on the heights above L’Eguillette: whoever held it could fire on the allied ships in the roads. On 15 November an outpost fight near the fort grew into an attack, which Doppet, Carteaux’s successor, called off; Dugommier then took command, the besiegers grew to 37,000 men, and the British commander O’Hara was captured in a sortie. On the night of 16–17 December, in a storm, the redoubt fell to the reserve column after two waves had been thrown back. The Neapolitans abandoned the neighbouring forts and the allied fleet prepared to leave. Before it sailed, a small British party fired the French warships in the dockyard that could not be taken away and the Spaniards blew up two powder ships. Crowds of royalists fought for places in the boats; Rose cites the representative Fréron boasting a fortnight later that two hundred royalists were dying every day.",
+        text: "The key was Fort Mulgrave, the redoubt the British called Little Gibraltar on the heights above L’Eguillette: whoever held it could fire on the allied ships in the roads. On 15 November an outpost fight near the fort grew into an attack, which Doppet, Carteaux’s successor, called off; Dugommier then took command, the besiegers grew to 37,000 men, and the British commander O’Hara was captured in a sortie. On the night of 16–17 December, in a storm, the redoubt fell to the reserve column after two waves had been thrown back. The Neapolitans abandoned the neighbouring forts and the allied fleet prepared to leave.",
         evidence: "fact",
         studies: ["toulon"],
         refs: [{ source: 0, locator: "ch. 3" }],
+      },
+      {
+        title: "Leaving Toulon",
+        text: "On the afternoon of 17 December a council of war under Hood decided to give the town up, with only 1,500 effective troops left in it; the Sardinian Revel told him that all Europe knew he had taken Toulon, but nobody could accuse him of losing it. In his later study of the defence Rose describes the Neapolitans abandoning their forts and crowding the quays, and the allied troops taken off from the rocky shore near Fort La Malgue on the night of the 19th while British and Sardinian rearguards held the forts. Sidney Smith’s parties burned nine French ships of the line, but the Spaniards blew up two powder ships instead of scuttling them, and eight of the thirteen French ships that fought at the Nile in 1798 had escaped the fire. Rose puts the refugees carried away at about 7,500, not the 14,000 later ascribed to Hood, and cites the representative Fréron boasting a fortnight later that two hundred royalists were dying every day.",
+        evidence: "fact",
+        studies: ["toulon"],
+        refs: [
+          { source: 2, locator: "ch. 6" },
+          { source: 0, locator: "ch. 3" },
+        ],
       },
       {
         title: "Whose plan?",
@@ -1851,10 +1878,13 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Did Britain mean to keep Toulon?",
-        text: "French writers charged the Pitt ministry with planning to keep Toulon. Rose, working from the British official records, argues that it did not: Britain sent only about 2,200 soldiers alongside 6,900 Spaniards, 4,900 Neapolitans, 1,600 Piedmontese and 1,600 French royalists, pressed Austria for 5,000 more, and kept the Comte de Provence away because a regency would have divided the royalists. The despatches speak of an indemnity elsewhere, such as Corsica or a French West Indian island, not of Toulon itself. Rose writes as a British historian, and the case rests on what the despatches do not say.",
+        text: "French writers charged the Pitt ministry with planning to keep Toulon. Rose, working from the British official records, argues that it did not: Britain sent only about 2,200 soldiers alongside 6,900 Spaniards, 4,900 Neapolitans, 1,600 Piedmontese and 1,600 French royalists, pressed Austria for 5,000 more, and kept the Comte de Provence away because a regency would have divided the royalists. The despatches speak of an indemnity elsewhere, such as Corsica or a French West Indian island, not of Toulon itself. In his study of 1922 he lays the failure on the coalition instead: Prussian jealousy of Austria and Austria’s quarrel with Sardinia starved the war on the Riviera, and the republican reinforcements from the Alps decided the city’s fate. Rose writes as a British historian, and the case rests on what the despatches do not say.",
         evidence: "interpretation",
         studies: [],
-        refs: [{ source: 0, locator: "ch. 3" }],
+        refs: [
+          { source: 0, locator: "ch. 3" },
+          { source: 2, locator: "ch. 7" },
+        ],
       },
       {
         title: "After Toulon",
@@ -1867,7 +1897,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
         ],
       },
     ],
-    sources: [rose, ebRevolutionary],
+    sources: [rose, ebRevolutionary, roseHood],
   },
   "paris-insurrection-of-1795": {
     summary:
@@ -3221,10 +3251,10 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Gas at Ypres",
-        text: "The one German offensive in the west was the second battle of Ypres, 22 April to 25 May, largely a test of chlorine gas released from cylinders in the front line. Where the gas was thickest the Allied line dissolved and French colonial troops fell back in panic, while Canadian troops on their flank held for days. The Germans, unconvinced the gas would work, had no plan to exploit the breach, and the battle ended in a small gain for tens of thousands of casualties.",
+        text: "The one German offensive in the west was the second battle of Ypres, 22 April to 25 May, largely a test of chlorine gas released from cylinders in the front line. The Canadian War Museum describes a limited attack meant to probe the Allied defences, cover the movement of troops to the east and test the new weapon. On 22 April the cloud fell on the French 45th (Algerian) Division, whose men suffocated or fled, tearing a gap several kilometres wide; the Canadians on its flank, gassed directly on the 24th, gave ground slowly until British troops came up, at a cost of some 6,000 casualties in four days. The Germans, unconvinced the gas would work, had no plan to exploit the breach, and the battle ended in a small gain for tens of thousands of casualties.",
         evidence: "fact",
         studies: ["second-ypres"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }],
       },
       {
         title: "Artois, Champagne and Loos",
@@ -3235,13 +3265,13 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Breaking in, not through",
-        text: "Krause sees 1915 as the year that showed the central problem of trench warfare: a well-supplied attacker could break into the enemy line, but exploiting the break was another matter. The repeated failures and the scale of French losses, he argues, shaped German strategy for 1916; Falkenhayn’s own account of the year ends with his decision to attack France.",
+        text: "Krause sees 1915 as the year that showed the central problem of trench warfare: a well-supplied attacker could break into the enemy line, but exploiting the break was another matter. The repeated failures and the scale of French losses, he argues, shaped German strategy for 1916; Falkenhayn’s own account of the year ends with his decision to attack France. In the Christmas memorandum he printed in 1920, he judged France weakened almost to the limit of what it could endure and proposed attacking a place, Verdun rather than Belfort, for which the French would throw in their last man and bleed to death whether or not Germany took it.",
         evidence: "interpretation",
         studies: [],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 3 }],
       },
     ],
-    sources: [krause, falkenhayn],
+    sources: [krause, falkenhayn, secondYpresCwm, falkenhaynChristmas],
   },
   "serbian-campaign-of-1915": {
     summary:

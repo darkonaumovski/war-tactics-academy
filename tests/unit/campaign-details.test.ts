@@ -143,6 +143,7 @@ describe("campaign narratives", () => {
   it("cite valid sources, and use every source", () => {
     for (const [slug, d] of entries) {
       expect(d.narrative.length, slug).toBeGreaterThanOrEqual(4);
+      expect(d.sources.length, slug).toBeGreaterThanOrEqual(3);
       expect(new Set(d.narrative.map((s) => s.title)).size).toBe(
         d.narrative.length,
       );

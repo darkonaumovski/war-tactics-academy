@@ -4,13 +4,6 @@ import { warDetails } from "../../data/war-details";
 import { battles, campaigns } from "../../data/catalog";
 import { research } from "../../data/research";
 
-// One-engagement campaigns outside the collections have a short context.
-const shortContexts = new Set([
-  "east-african-campaign",
-  "baltic-fleet-voyage",
-  "northwestern-campaign-of-1953-1954",
-]);
-
 describe("campaign narratives", () => {
   const entries = Object.entries(campaignDetails);
   it("cover every campaign in the catalog", () =>
@@ -149,9 +142,7 @@ describe("campaign narratives", () => {
   });
   it("cite valid sources, and use every source", () => {
     for (const [slug, d] of entries) {
-      expect(d.narrative.length).toBeGreaterThanOrEqual(
-        shortContexts.has(slug) ? 2 : 4,
-      );
+      expect(d.narrative.length, slug).toBeGreaterThanOrEqual(4);
       expect(new Set(d.narrative.map((s) => s.title)).size).toBe(
         d.narrative.length,
       );

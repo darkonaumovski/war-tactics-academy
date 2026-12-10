@@ -1353,6 +1353,34 @@ const baratieri: Source = {
   url: "https://www.treccani.it/enciclopedia/oreste-baratieri_(Dizionario-Biografico)/",
   publisher: "Treccani",
 };
+// The twentieth century (batch K15).
+const semenoffTsushima = archive(
+  "battleoftsushima027406mbp",
+  "Vladimir Semenoff, The Battle of Tsu-shima between the Japanese and Russian Fleets, fought on 27th May 1905, trans. A. B. Lindsay (New York: Dutton, 1917)",
+);
+const lloydTogo = archive(
+  "admiraltogo00lloyrich",
+  "Arthur Lloyd, Admiral Togo (Tokyo: Kinkodo, 1905)",
+);
+const russoJapanese1911 = eb1911("Russo-Japanese_War", "Russo-Japanese War");
+const wavellDespatch: Source = {
+  title:
+    "Archibald Wavell, “Operations in East Africa, November, 1940 – July, 1941”, despatch of 21 May 1942, Supplement to the London Gazette, no. 37645, 10 July 1946",
+  url: "https://www.thegazette.co.uk/London/issue/37645/data.pdf",
+  publisher: "The Gazette",
+};
+const abyssinianCampaigns = archive(
+  "abyssiniancampaigns",
+  "The Abyssinian Campaigns: The Official Story of the Conquest of Italian East Africa (London: Ministry of Information, 1942)",
+);
+const giapDienBienPhu = archive(
+  "dien-bien-phu-vo-nguyen-giap",
+  "Võ Nguyên Giáp, Dien Bien Phu, 3rd ed. (Hanoi: Foreign Languages Publishing House, 1964)",
+);
+const frusIndochina = stateDept(
+  "https://history.state.gov/historicaldocuments/frus1952-54v13p1",
+  "Foreign Relations of the United States, 1952–1954, Indochina, vol. XIII, part 1, documents 499, 626, 686, 691, 705 and 789",
+);
 const tsushimaBr = britannica("event/Battle-of-Tsushima", "Battle of Tsushima");
 const jacarTsushima: Source = {
   title:
@@ -1365,7 +1393,7 @@ const dbpState = stateDept(
   "Dien Bien Phu & the Fall of French Indochina, 1954",
 );
 const dbpDefense: Source = {
-  title: "Indochine 1954, in French",
+  title: "Indochine 1954 — Ivan Cadeau (2014), in French",
   url: "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/guerre-dindochine/indochine-1954",
   publisher: "Ministère des Armées (Chemins de mémoire)",
 };
@@ -7094,20 +7122,39 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The Sudan frontier",
-        text: "Italy took the Sudanese frontier posts of Kassala, Gallabat and Kurmuk in July 1940, a month after entering the war. Wavell ordered step-by-step action rather than a general offensive, and in November an Indian brigade under Slim attacked Gallabat to open an entry into Ethiopia for the Patriot revolt; it took the fort but gave it up when its tanks broke down and the Italian air force commanded the sky.",
+        text: "Italy took the Sudanese frontier posts of Kassala, Gallabat and Kurmuk in July 1940, a month after entering the war; the Indian official history sets over 100,000 Italian troops in East Africa against about 9,000 British in the Sudan. Wavell ordered step-by-step action rather than a general offensive. In his despatch he writes that the ruling idea in his mind was to foster the Patriot movement in Abyssinia: attacks on Kassala and Kismayu were to secure the flanks, and he did not then intend a large-scale invasion. He appointed Wingate to the Patriot effort.",
         evidence: "fact",
         studies: ["gallabat"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
+      },
+      {
+        title: "Gallabat",
+        text: "On 6 November 1940 Slim’s 10th Indian Infantry Brigade attacked Gallabat to open an entry into Ethiopia for the revolt, and the fort was overrun early that morning. But the tanks broke down, and the Italian air force gained complete command of the sky over the battlefield; after repeated heavy raids Slim withdrew. The Indian history names those two causes of failure and draws the lesson that forward troops need protection against air attack, and Playfair writes that the operation failed of its object.",
+        evidence: "fact",
+        studies: ["gallabat"],
+        refs: [{ source: 1 }, { source: 0 }],
       },
       {
         title: "From Kassala to Amba Alagi",
-        text: "Playfair describes the campaign that followed as growing from events rather than from a single design: Platt's pursuit from Kassala in January 1941, the long fight for Keren and its capture in March, Cunningham's advance from Kenya to Addis Ababa, and the encirclement of the Duke of Aosta's forces at Amba Alagi in May. The Emperor entered his capital on 5 May. The Italians had withdrawn from Gallabat at the end of January.",
+        text: "The Italians abandoned Kassala in January 1941 before they could be attacked, and Platt pursued them to Keren, where the long fight ended with its capture on 27 March; Massawa fell on 8 April. From Kenya, Wavell writes, Cunningham’s forces took over 50,000 prisoners and some 360,000 square miles in two months at a cost of about 500 casualties, entering Addis Ababa on 6 April. The Emperor entered his capital on 5 May, and the Duke of Aosta surrendered at Amba Alagi in May. The Italians had withdrawn from Gallabat at the end of January.",
         evidence: "fact",
         studies: [],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }, { source: 3 }],
+      },
+      {
+        title: "An improvisation",
+        text: "Wavell called the converging result an improvisation after the British fashion of war rather than a set piece in the German manner, not foreseen in his original plan; Playfair writes that the campaign grew from the progress of events. The Ministry of Information’s official story of 1942 is triumphant wartime publicity, calling the advance a well-organised miracle. The sources differ in detail: the Italians left Kassala on 17 or 18 January, Aosta surrendered on 16 or 18 May, and the British losses at Gallabat are given as 42 killed and 125 wounded by Playfair and 33 and 154 by the Indian history.",
+        evidence: "uncertainty",
+        studies: ["gallabat"],
+        refs: [{ source: 2 }, { source: 0 }, { source: 3 }, { source: 1 }],
       },
     ],
-    sources: [playfairEastAfrica, eastAfricaIndian],
+    sources: [
+      playfairEastAfrica,
+      eastAfricaIndian,
+      wavellDespatch,
+      abyssinianCampaigns,
+    ],
   },
   "baltic-fleet-voyage": {
     summary:
@@ -7115,20 +7162,40 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Seven months at sea",
-        text: "Russia sent the Baltic Fleet under Rozhestvensky to join the Pacific Squadron. It sailed from Liepāja on 15 October 1904; off the Dogger Bank it fired on British trawlers in the belief that they were Japanese torpedo boats, and only a prompt apology avoided war. At Nossi-Bé Rozhestvensky learned that Port Arthur had fallen and proposed turning back, but he went on, joined by reinforcements at Cam Ranh Bay, and made for Vladivostok through the Tsushima Strait, where Tōgō attacked on 27 May 1905.",
+        text: "Russia sent the Baltic Fleet under Rozhestvensky to join the Pacific Squadron. It sailed from Liepāja on 15 October 1904; off the Dogger Bank it fired on British trawlers in the belief that they were Japanese torpedo boats, and only a prompt apology avoided war. At Nossi-Bé Rozhestvensky learned that Port Arthur had fallen and proposed turning back, but he went on, joined by Nebogatov’s reinforcements at Cam Ranh Bay, and made for Vladivostok through the Tsushima Strait. Semenoff, who sailed in the flagship, calls the voyage a long indictment of the boilers and machinery, and the squadron a chance concourse of vessels rather than a fleet.",
         evidence: "fact",
         studies: ["tsushima"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 4 }, { source: 2 }],
       },
       {
-        title: "Watching the fleet",
-        text: "Japanese diplomatic archives show the effort to track the fleet’s progress through missions abroad, including reports drawn from foreign newspapers. Britannica reports two-thirds of the Russian fleet sunk, six ships captured, four reaching Vladivostok and six taking refuge in neutral ports; its dating of the battle to 27–29 May differs from the 27–28 May of the catalog.",
+        title: "Watched across the world",
+        text: "Japanese diplomatic archives show legations from Stockholm to Manila tracking the fleet through informants, foreign newspapers and telegraph companies; early reports were often wrong, but they followed it to its last anchorage in Indochina, which it left on 14 May. Lloyd describes Tōgō waiting in the Korea Strait behind a cordon of scouts, uncertain whether the Russians would come by Tsushima or by the northern straits; fog nearly let them through unseen.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 3 }],
+      },
+      {
+        title: "Tsushima",
+        text: "On 27 May Tōgō signalled that the rise or fall of the Empire depended on the battle. The 1911 Britannica describes him concentrating his fire first on the Oslyabya and then on each Russian ship in turn. Aboard the Suvorov, Semenoff saw Japanese shells burst on touching anything and set the ship ablaze; Rozhestvensky, badly wounded, was carried to a destroyer and the command passed to Nebogatov. Night torpedo attacks followed, and on the 28th Nebogatov surrendered his remaining battleships.",
+        evidence: "fact",
+        studies: ["tsushima"],
+        refs: [{ source: 3 }, { source: 4 }, { source: 2 }],
+      },
+      {
+        title: "Counting the disaster",
+        text: "Britannica reports two-thirds of the Russian fleet sunk, six ships captured, four reaching Vladivostok and six taking refuge in neutral ports; Lloyd has only the cruiser Almaz and one destroyer reach Vladivostok, the Japanese archives two destroyers. Lloyd counts 113 Japanese killed and 424 wounded and estimates that some 14,000 of about 18,000 Russians went down with their ships. Britannica dates the battle 27–29 May, the catalog 27–28 May. Semenoff wrote as a wounded survivor; Lloyd, in Tokyo in 1905, credited the victory to Japanese training and spirit.",
         evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [{ source: 0 }, { source: 3 }, { source: 1 }, { source: 2 }],
       },
     ],
-    sources: [tsushimaBr, jacarTsushima],
+    sources: [
+      tsushimaBr,
+      jacarTsushima,
+      semenoffTsushima,
+      lloydTogo,
+      russoJapanese1911,
+    ],
   },
   "northwestern-campaign-of-1953-1954": {
     summary:
@@ -7136,19 +7203,33 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Navarre’s plan",
-        text: "General Navarre, appointed in May 1953, was sent to find an honourable way out, bringing the Viet Minh to negotiate after weakening them. His plan kept the corps on the defensive in the north for the first year. Operation Castor dropped paratroops at Dien Bien Phu on 20 November 1953. Giap saw in a garrison dependent on air supply the chance of a major victory. On 7 May 1954, after 56 days of fighting, General de Castries ordered the fighting to stop.",
+        text: "General Navarre, appointed in May 1953 without knowledge of Indochina, was sent to find an honourable way out, bringing the Viet Minh to negotiate after weakening them. His two-year plan kept the corps on the defensive in the north for the first year; Cadeau calls it fragile, since it assumed no Viet Minh offensive towards Laos and no growth in Chinese aid. Giap’s answer was to attack where the French were weak, at Lai Chau, in Laos and the Central Highlands. Navarre ordered the valley of Dien Bien Phu reoccupied, and Operation Castor dropped paratroops there on 20 November 1953.",
         evidence: "fact",
         studies: ["dien-bien-phu"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }],
       },
       {
-        title: "Geneva",
-        text: "In the wake of the defeat, French and Vietnamese representatives met with the United States and China at Geneva. The State Department calls it a four-month siege where the French account counts 56 days of fighting; the difference probably lies in whether the months before the attack of March are included. Its framing through Eisenhower’s falling dominoes reflects American concerns.",
-        evidence: "uncertainty",
+        title: "The siege",
+        text: "Giap saw in a garrison dependent on air supply the chance of a major victory, and by the end of December it was surrounded by three divisions and part of a fourth, with the heavy 351st Division and its artillery. In late January he postponed the attack: he writes that the troops lacked experience against fortified camps, so he chose to strike surely and advance cautiously, hauled the guns out again and dug them into the hillsides, while supplies came forward by truck, pack-bicycle and over three million days of civilian labour. The bombardment opened on 13 March; Béatrice and Gabrielle fell, the airstrip was lost by 26 March, and after the battle for the eastern hills and the final assault de Castries ordered the fighting to stop on 7 May.",
+        evidence: "fact",
+        studies: ["dien-bien-phu"],
+        refs: [{ source: 0 }, { source: 2 }],
+      },
+      {
+        title: "Washington and Geneva",
+        text: "The American record shows the garrison’s chances discussed in Washington from January. On 21 March the French chief of staff put them at fifty-fifty; on 3 April Admiral Radford told congressional leaders that airpower was now too late, and they wanted no more Koreas. On 5 April the French asked for immediate American air intervention, and the next day Eisenhower called Indochina the first in a row of dominoes. The State Department records that Washington would act only within a coalition, which Britain declined. At Geneva, where French and Vietnamese representatives met the United States and China, a cease-fire and a temporary division of the country were agreed, though the United States did not sign the second agreement.",
+        evidence: "fact",
         studies: [],
-        refs: [{ source: 1 }, { source: 0 }],
+        refs: [{ source: 3 }, { source: 1 }],
+      },
+      {
+        title: "Counting and judging",
+        text: "Cadeau counts a little over 10,000 French Union prisoners, 60 per cent of whom died in the camps, and sets Vietnam’s official 4,020 killed against the 22,000 dead and wounded commonly accepted by historians. Giap gives the garrison as 16,200 and its battle as 55 days; Cadeau counts 56, and the State Department speaks of a four-month siege. Navarre argued that the battle saved Laos and tied down 33 Viet Minh battalions, a tactical defeat but a strategic victory; Cadeau finds the case arguable but calls the fall a major political and psychological defeat, and Giap that Navarre saw only Dien Bien Phu’s strong points.",
+        evidence: "uncertainty",
+        studies: ["dien-bien-phu"],
+        refs: [{ source: 0 }, { source: 2 }, { source: 1 }],
       },
     ],
-    sources: [dbpDefense, dbpState],
+    sources: [dbpDefense, dbpState, giapDienBienPhu, frusIndochina],
   },
 };

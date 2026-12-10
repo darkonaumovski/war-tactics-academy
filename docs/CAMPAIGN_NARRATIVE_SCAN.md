@@ -79,7 +79,7 @@ Eight batches by period, each re-reading the passages it cites and following the
 | K12   | 1777–1896 (5, done)                           | Burgoyne, the Danube 1789, the Deccan 1803, 1870, Adwa                                           |
 | K13   | The Civil War, 1862–1863 (4, done)            | the western campaign of 1862, Vicksburg, Chancellorsville, Gettysburg                            |
 | K14   | The Civil War, 1864–1865 (3, done)            | the Overland campaign, Atlanta, Petersburg                                                       |
-| K15   | The twentieth century (3)                     | the Baltic Fleet, East Africa, Dien Bien Phu                                                     |
+| K15   | The twentieth century (3, done)               | the Baltic Fleet, East Africa, Dien Bien Phu                                                     |
 
 After K15 every campaign page would carry a narrative of at least four sections and three sources, and `shortContexts` would be removed from the test.
 
@@ -96,3 +96,7 @@ After K15 every campaign page would carry a narrative of at least four sections 
 **K13, done 9 December 2026.** The four campaigns now have four sections each, 366 to 379 words and four or five sources: Grant's _Memoirs_ (vol. 1, chapters XXI–XXV) and Cooling for 1862 in the West; Grant (chapters XXX–XXXIX), Davis's _Rise and Fall_ and Wynne on Champion Hill for Vicksburg; Henderson, Longstreet and the 1911 Britannica on Hooker for Chancellorsville; and the NPS handbook (Tilberg), Meade's _Life and Letters_ and Lee's letter of 8 July for Gettysburg. Every candidate the scan named was read and cited.
 
 **K14, done 9 December 2026.** The three campaigns now have four sections each, 356 to 409 words and four to seven sources: Grant's _Memoirs_ (vol. 2, chapters L–LVI), Mertz on the Wilderness and Spotsylvania and Rafuse on Meade for the Overland campaign; Sherman's _Memoirs_, Johnston's _Narrative_ and Hood's _Advance and Retreat_ for Atlanta; and Grant (chapters LVI–LXIV) with Pryor on Lee for Petersburg. Every candidate the scan named was read and cited.
+
+**K15, done 10 December 2026.** The three campaigns now have four sections each, 347 to 454 words and four or five sources: Wavell's despatch and the Ministry of Information's _Abyssinian Campaigns_ for East Africa; Semenoff, Lloyd and the 1911 Britannica on the Russo-Japanese War for the Baltic Fleet; and Giáp's _Dien Bien Phu_ with the FRUS Indochina volume for the north-west. Not cited: the USNI article on the voyage (refused to automated reading) and the Vietnamese artillery study, whose body could not be read beyond its abstract. `shortContexts` has been removed from the test, which now asks four sections of every campaign.
+
+**Round complete.** All 104 campaign pages carry a narrative of at least four sections. The count above, that the collection narratives cite three to eight sources, was slightly wrong: the Siege of Toulon and the Western Front in 1915 cite two, and are left for a later change.

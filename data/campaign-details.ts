@@ -1244,7 +1244,7 @@ const petersburg1911: Source = {
 };
 // The Civil War, 1862–1863 (batch K13).
 const grantMemoirs = (chapters: string): Source => ({
-  title: `Personal Memoirs of U. S. Grant, vol. 1, ${chapters}`,
+  title: `Personal Memoirs of U. S. Grant, ${chapters}`,
   url: "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant",
   publisher: "Wikisource",
 });
@@ -1284,6 +1284,33 @@ const meadeLetters = archive(
 const leeToDavis = battlefields(
   "https://www.battlefields.org/learn/primary-sources/letter-gen-robert-e-lee-confederate-president-jefferson-davis",
   "Letter from Gen. Robert E. Lee to Confederate President Jefferson Davis, 8 July 1863",
+);
+// The Civil War, 1864–1865 (batch K14).
+const wildernessMertz: Source = {
+  title: "Wilderness, Battle of the — Greg Mertz (Encyclopedia Virginia)",
+  url: "https://encyclopediavirginia.org/entries/wilderness-battle-of-the/",
+  publisher: "Encyclopedia Virginia",
+};
+const spotsylvaniaMertz: Source = {
+  title:
+    "Spotsylvania Court House, Battle of — Greg Mertz (Encyclopedia Virginia)",
+  url: "https://encyclopediavirginia.org/entries/spotsylvania-court-house-battle-of/",
+  publisher: "Encyclopedia Virginia",
+};
+const meadeRafuse: Source = {
+  title:
+    "George Gordon Meade (1815–1872) — Ethan S. Rafuse (Encyclopedia Virginia)",
+  url: "https://encyclopediavirginia.org/entries/meade-george-gordon-1815-1872/",
+  publisher: "Encyclopedia Virginia",
+};
+const shermanMemoirs = gutenberg(4361, "Memoirs of General William T. Sherman");
+const johnstonNarrative = archive(
+  "narrativeofmilit00john",
+  "Joseph E. Johnston, Narrative of Military Operations, Directed, during the Late War between the States (New York: Appleton, 1874)",
+);
+const hoodAdvance = archive(
+  "01090379.3186.emory.edu",
+  "John B. Hood, Advance and Retreat: Personal Experiences (New Orleans: Hood Orphan Memorial Fund, 1880)",
 );
 const shilohTennessee: Source = {
   title: "Shiloh, Battle of — James L. McDonough (Tennessee Encyclopedia)",
@@ -6734,7 +6761,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     sources: [
       civilWar1911,
       shilohTennessee,
-      grantMemoirs("chapters XXI–XXV"),
+      grantMemoirs("vol. 1, chapters XXI–XXV"),
       fortDonelsonTennessee,
     ],
   },
@@ -6815,7 +6842,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     sources: [
       vicksburgNps,
       mississippiCivilWar,
-      grantMemoirs("chapters XXX–XXXIX"),
+      grantMemoirs("vol. 1, chapters XXX–XXXIX"),
       davisRiseFall,
       championHill,
     ],
@@ -6866,70 +6893,124 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       "Grant’s campaign of May and June 1864 against Lee, from the Rapidan to the James, fought through the Wilderness, Spotsylvania, the North Anna and Cold Harbor.",
     narrative: [
       {
-        title: "From the Rapidan",
-        text: "The Army of the Potomac, directed by Grant, crossed the Rapidan on 4 May 1864 and met Lee in the Wilderness on the 5th and 6th. Pryor writes that Lee had not expected the Union army to push on after its losses there; instead it moved to Spotsylvania Court House, where, the 1911 Britannica records, the armies fought until the third week of May, most fiercely at the salient on 12 May.",
+        title: "Grant with the Army of the Potomac",
+        text: "Meade offered to step aside when Grant came east; Rafuse writes that the offer was declined, and that Grant ended up making all the important decisions on the army’s movements, leaving their execution largely to Meade. Mertz gives the Union 118,000 men against Lee’s 65,000; the 1911 Britannica, 98,000 in the Army of the Potomac and 22,000 in the IX Corps against rather less than 70,000. The army crossed the Rapidan on the night of 3–4 May, which Grant thought undoubtedly a surprise to Lee.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 6 }, { source: 4 }, { source: 0 }, { source: 3 }],
+      },
+      {
+        title: "The Wilderness and Spotsylvania",
+        text: "In the Wilderness on 5 and 6 May Longstreet was wounded by his own men and brush fires burned wounded soldiers alive; Mertz counts 17,666 Union and 11,125 Confederate casualties, and argues that Grant’s refusal to turn back made a tactical defeat a strategic victory. Pryor writes that Lee had not expected the Union army to push on, and Grant that Lee beat him to Spotsylvania by accident. There Upton broke the Confederate line on 10 May but was not supported; on the 11th Grant wrote that he would fight it out on this line if it took all summer, and on the 12th Hancock’s corps stormed the salient, the fighting at the Bloody Angle lasting until three the next morning.",
         evidence: "fact",
         studies: ["wilderness", "spotsylvania"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 4 }, { source: 1 }, { source: 3 }, { source: 5 }],
       },
       {
         title: "Cold Harbor and the James",
-        text: "Grant kept edging south, and on 3 June the Union army attacked Lee’s fortifications at Cold Harbor and failed. Greene writes that when the campaign ended there Lee’s army still blocked the way to Richmond and could fight effectively on the defensive. Grant then moved past Lee, across the James, towards Petersburg.",
+        text: "Grant kept edging south. At the North Anna Lee’s position split the Union army, and Grant thought Lee never again had such a chance to deal a heavy blow; Grant turned him again by Hanover Town. On 3 June the Union army attacked Lee’s fortifications at Cold Harbor and failed, and Grant wrote that he always regretted that the last assault was ever made. Greene writes that Lee’s army still blocked the way to Richmond; Grant’s engineers then laid a 2,000-foot pontoon bridge, and the army crossed the James towards Petersburg, the logistical key to Richmond, leaving Lee uncertain where it had gone.",
         evidence: "fact",
         studies: [],
-        refs: [{ source: 1 }, { source: 2 }],
+        refs: [{ source: 3 }, { source: 2 }],
       },
       {
         title: "A campaign without pause",
-        text: "Greene describes the Overland Campaign as unprecedented and continuous combat. Pryor’s view is that Lee’s personal leadership in rallying his men helped him frustrate Grant’s powerful army for so long; the cost of that leadership, and of Grant’s refusal to retreat, fell on both armies.",
-        evidence: "interpretation",
+        text: "Greene describes the Overland Campaign as unprecedented and continuous combat. Pryor’s view is that Lee, sometimes acting more like a brigade commander than the general in charge, frustrated Grant’s army for so long by that personal leadership, at a cost of some 35,000 casualties to his own; critics have questioned his waste of lives. The counts differ: the 1911 Britannica puts the losses to the end of Spotsylvania at 35,000 of 120,000 Federals and 26,000 of 70,000 Confederates, and the prisoners of 12 May are some 4,000 in Grant and nearly 3,000 in Mertz. Grant’s memoirs give no campaign totals.",
+        evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 2 }, { source: 1 }],
+        refs: [
+          { source: 2 },
+          { source: 1 },
+          { source: 0 },
+          { source: 3 },
+          { source: 5 },
+        ],
       },
     ],
-    sources: [wilderness1911, leeVirginia, petersburgVirginia],
+    sources: [
+      wilderness1911,
+      leeVirginia,
+      petersburgVirginia,
+      grantMemoirs("vol. 2, chapters L–LVI"),
+      wildernessMertz,
+      spotsylvaniaMertz,
+      meadeRafuse,
+    ],
   },
   "atlanta-campaign": {
     summary:
       "Sherman’s advance on Atlanta from May to September 1864, against Johnston and then Hood, which helped secure Lincoln’s re-election.",
     narrative: [
       {
-        title: "Manoeuvre and assault",
-        text: "Johnston took strong positions around Dalton with 53,800 officers and men, soon reinforced by 15,000, and waited to be attacked. Sherman repeatedly sent McPherson’s army round his left flank against the Western & Atlantic Railroad, beginning at Rocky Face Ridge, from which Johnston retreated on 12 May. After Hood took command he attacked unsuccessfully at Peach Tree Creek on 20 July. Battle casualties for the four months came to about 34,500 for the North and 35,000 for the South.",
+        title: "Dalton",
+        text: "Sherman gathered 110,000 men in three armies around Chattanooga. Johnston took strong positions around Dalton with 53,800 officers and men, soon reinforced by 15,000, and waited to be attacked. Before the campaign he had written that an army taking the offensive should be the stronger, while Hood, then one of his corps commanders, wrote to Davis that he was eager to take the initiative.",
         evidence: "fact",
         studies: ["atlanta-campaign"],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 2 }, { source: 3 }],
       },
       {
-        title: "Politics",
-        text: "The American Battlefield Trust writes that Sherman’s capture of Atlanta all but assured Lincoln’s re-election two months later and set the stage for the March to the Sea. It describes Johnston’s plan as one of waiting to be attacked, and Hood’s first attack as a failure, without settling which approach served the South better.",
-        evidence: "interpretation",
+        title: "Manoeuvre and assault",
+        text: "Sherman sent McPherson’s army round Johnston’s left against the Western & Atlantic Railroad. On 9 May McPherson passed through Snake Creek Gap, undefended, but found Resaca too strong to surprise, and Johnston retreated from Rocky Face Ridge on 12 May. The same turning movement pushed him back again and again until, at Kennesaw, Sherman judged he could stretch his lines no further and attacked fortified works on 27 June. By half past eleven the assault had failed; Sherman counts about 2,500 killed and wounded against the 808 Johnston admitted, and turned again to the flank.",
+        evidence: "fact",
+        studies: ["atlanta-campaign"],
+        refs: [{ source: 0 }, { source: 1 }],
+      },
+      {
+        title: "Hood and the fall of Atlanta",
+        text: "Johnston was relieved on 17 July. He writes that he had meant to strike the Federals as they crossed Peach Tree Creek, or else to hold Atlanta with state troops and march out with his three corps against one flank. Sherman learned that Hood was bold even to rashness and took the change to mean fight. Hood attacked at Peach Tree Creek on 20 July, hours later than he had ordered, and blamed Hardee. When Atlanta fell, Sherman writes, Lincoln told him the news came when Grant seemed checkmated before Richmond, and the Battlefield Trust that it all but assured Lincoln’s re-election.",
+        evidence: "fact",
+        studies: ["atlanta-campaign"],
+        refs: [{ source: 2 }, { source: 1 }, { source: 3 }, { source: 0 }],
+      },
+      {
+        title: "Johnston or Hood",
+        text: "Battle casualties for the four months came to about 34,500 for the North and 35,000 for the South. Hood calls Johnston’s retreats a ruinous policy that left the army downcast and a third weaker, and says the gaps at Dalton should have been fortified. Johnston answers that Hood misstated the army’s strength and losses, and that his own plan could have held Atlanta. Sherman thought Johnston overstated the Union losses at Kennesaw. All three wrote after the war in their own defence, and the Battlefield Trust does not settle which approach served the South better.",
+        evidence: "uncertainty",
         studies: [],
-        refs: [{ source: 0 }],
+        refs: [{ source: 0 }, { source: 3 }, { source: 2 }, { source: 1 }],
       },
     ],
-    sources: [atlantaAbt],
+    sources: [atlantaAbt, shermanMemoirs, johnstonNarrative, hoodAdvance],
   },
   "petersburg-campaign": {
     summary:
       "The siege of Petersburg and Richmond from June 1864 to April 1865, which ended with Lee’s evacuation of both cities and his surrender at Appomattox.",
     narrative: [
       {
-        title: "The siege",
-        text: "The 1911 Britannica describes Richmond and Petersburg as one vast fortress fed by canal and railroads. After the first assaults of 15–18 June 1864 failed to take Petersburg, Grant extended his lines west to cut those railroads one after another, while Lee answered each thrust with a counter-attack. Greene calls it the peak of field fortification in the war.",
+        title: "The missed chance",
+        text: "The 1911 Britannica describes Richmond and Petersburg as the salients of a vast fortress fed by canal and railroads. On 15 June 1864 Smith’s corps took five redans east of Petersburg after a long delay, and Grant wrote that the city itself could then have been carried without much loss. Beauregard held on with few men and fell back to a new line; the 1911 article counts 10,000 Union casualties in the assaults of 15–18 June for half a mile of ground. Grant then gave the Army of the Potomac the investment of the city: thus began the siege.",
         evidence: "fact",
         studies: ["petersburg"],
-        refs: [{ source: 0 }, { source: 1 }],
+        refs: [{ source: 0 }, { source: 2 }],
+      },
+      {
+        title: "The siege",
+        text: "Grant extended his lines west to cut the railroads one after another, while Lee answered each thrust with a counter-attack. Greene counts eight distinct offensives; the Weldon Railroad was taken in August and never lost, and the lines grew to thirty-seven miles, in places less than four hundred yards apart. Greene calls it the peak of field fortification in the war. The mine exploded under the Confederate works on 30 July ended in the Crater, which Grant called a stupendous failure costing some 4,000 men through the inefficiency of the corps and division commanders. Pryor writes that Lee’s army held on in miserable trenches for nearly nine months, unable to get the supplies it needed.",
+        evidence: "fact",
+        studies: ["petersburg"],
+        refs: [{ source: 0 }, { source: 1 }, { source: 2 }, { source: 3 }],
       },
       {
         title: "The end of the siege",
-        text: "After Sheridan’s victory at Five Forks on 1 April 1865, the Union army broke Lee’s lines on the 2nd, and Lee evacuated Petersburg and Richmond that night. Greene writes that the surrender at Appomattox on 9 April hastened the surrender of the other Confederate forces, making the Petersburg Campaign the proximate cause of the end of the war.",
+        text: "Gordon’s attack on Fort Stedman on 25 March 1865 failed, and Pryor judges that Lee’s defeat was then only a matter of time. After Sheridan’s victory at Five Forks on 1 April, where Grant counts some 6,000 prisoners and Sheridan relieved Warren, the Union army broke Lee’s lines on the 2nd, and Lee told Davis that Petersburg and Richmond must be abandoned. Greene writes that the surrender at Appomattox on 9 April hastened the surrender of the other Confederate forces, making the Petersburg Campaign the proximate cause of the end of the war.",
         evidence: "fact",
         studies: [],
-        refs: [{ source: 1 }],
+        refs: [{ source: 3 }, { source: 2 }, { source: 1 }],
+      },
+      {
+        title: "Counting the siege",
+        text: "Greene estimates about 70,000 casualties for the 292 days, some 42,000 Union and 28,000 Confederate. The 1911 article measures the lines at forty miles, Greene at thirty-seven. Greene quotes Grant calling the Crater the saddest affair he witnessed in the war, while the memoirs’ own verdict is a stupendous failure; and Grant’s 6,000 prisoners at Five Forks compare with 100 taken in the position itself in the 1911 account. Grant wrote twenty years later, laying the missed chances of June on Smith and Hancock’s orders and the Crater on Burnside and Ledlie.",
+        evidence: "uncertainty",
+        studies: ["petersburg"],
+        refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
       },
     ],
-    sources: [petersburg1911, petersburgVirginia],
+    sources: [
+      petersburg1911,
+      petersburgVirginia,
+      grantMemoirs("vol. 2, chapters LVI–LXIV"),
+      leeVirginia,
+    ],
   },
   "campaign-of-1870": {
     summary:

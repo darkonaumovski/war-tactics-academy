@@ -1213,11 +1213,20 @@ test("battle pages list their linked media and omit the section when none", asyn
       name: "Bachelder's map of the Gettysburg battlefield",
     }),
   ).toBeVisible();
-  // The card does not link back to the page it is on.
+  await expect(section.locator(".media-card")).toHaveCount(
+    media.filter((m) => (m.battleSlugs as string[]).includes("gettysburg"))
+      .length,
+  );
+  // The cards do not link back to the page they are on.
   await expect(section.getByRole("link", { name: /^Study:/ })).toHaveCount(0);
   await expect(
-    section.getByRole("link", { name: "Profile: Robert E. Lee →" }),
+    section.getByRole("link", { name: "Profile: Robert E. Lee →" }).first(),
   ).toBeVisible();
+  // An artwork shows its image, credited and licensed in its caption.
+  const photo = section.locator("figure", {
+    has: page.getByRole("img", { name: /A Harvest of Death/ }),
+  });
+  await expect(photo).toContainText("CC0");
   const bare = battles.find(
     (b) => !media.some((m) => (m.battleSlugs as string[]).includes(b.slug)),
   )!;

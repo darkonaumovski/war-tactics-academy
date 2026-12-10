@@ -120,5 +120,8 @@ it("offers artwork as a media type", () => {
   fireEvent.change(screen.getByLabelText("Media type"), {
     target: { value: "artwork" },
   });
-  expect(screen.getByRole("status")).toHaveTextContent("1 resource");
+  const artworks = media.filter((m) => m.kind === "artwork").length + 1;
+  expect(screen.getByRole("status")).toHaveTextContent(
+    `${artworks} ${artworks === 1 ? "resource" : "resources"}`,
+  );
 });

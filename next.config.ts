@@ -46,6 +46,12 @@ const config: NextConfig = {
         hostname: "collections.smvk.se",
         pathname: "/carlotta-em/web/image/**",
       },
+      // Gallica (BnF) IIIF images, reused non-commercially with the source credit.
+      {
+        protocol: "https",
+        hostname: "gallica.bnf.fr",
+        pathname: "/iiif/ark:/12148/**",
+      },
       // British Library images on Flickr Commons.
       {
         protocol: "https",

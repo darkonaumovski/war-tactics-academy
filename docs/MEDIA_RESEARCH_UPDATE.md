@@ -102,3 +102,14 @@ Six records, from the source check in `docs/MEDIA_SOURCE_CHECK.md`, each read ag
 - **National Palace Museum, Taipei.** 元代帝半身像 冊 元太祖 (Yuan Taizu), object 中畫00032400001, open data record 15475, read on its open-data page, which offers a 1-megapixel file under CC0 and a 6-megapixel file under CC BY 4.0 behind a CAPTCHA. Linked, not shown.
 - **Gongju National Museum (e-museum).** 이순신 초상, 공주 5774, paper, 39.3 × 48.1 cm, catalogued as Joseon with no date or painter, KOGL Type 1; read at its short address, whose download asks for a usage purpose. Linked, not shown.
 - **Code.** `HistoricalPortrait` now tells a link-only portrait (no image in the record) from one whose image failed to load; a unit test covers it.
+
+## Batch I10: Gallica (11 December 2026)
+
+Five records, each found through Gallica's SRU search, read through its IIIF manifest (title, date, creator, format, shelfmark) with its rights field "domaine public / public domain", and each image viewed at 600 pixels through Gallica's IIIF service before it was described.
+
+- **Agence Rol, 1914.** Général Putnik, généralissime serbe (btv1b69310497, EI-13 (379)).
+- **Agence Rol, 1918.** Le prince Alexandre de Serbie parlant à ses officiers (btv1b53004688r, EI-13 (590)); recorded as an artwork, not a portrait, because the prince cannot be picked out.
+- **François Masnou for Agence Rol, 1916.** Devant Monastir, un cavalier serbe demandant des renseignements aux habitants (btv1b53235149g, EI4-13 (boîte 21)).
+- **Gustave Doré and Paul Jonnard, 1877.** [Bataille d'Arsur] (btv1b103194995) and [Saladin !] (btv1b10319538m), proof plates for J. Michaud, _Histoire des croisades_, FOL-DC-298 (K); described as later imaginings.
+- **Terms.** Gallica allows free non-commercial reuse with the credit "Source gallica.bnf.fr / BnF"; the user confirmed on 11 December 2026 that the site is non-commercial. Every record carries the credit.
+- **Not found.** Public-domain images for Adwa, Mojkovac, Kajmakčalan, Dobro Pole and Toplica, and wartime portraits of Mišić, Stepanović and Bojović.

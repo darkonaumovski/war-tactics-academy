@@ -85,3 +85,14 @@ Fourteen records, each read again on 11 December 2026.
 - **Videos.** The National Army Museum's film on Wootton's Blenheim and the American Battlefield Trust's animated map of Saratoga, each found from the channel the institution's site links to and checked through oEmbed and on its watch page (`playableInEmbed: true`).
 - **Maps (West Point).** Five maps from the Dawn of Modern Warfare and American Revolution atlases, each title and file read from the atlas page, each image viewed and each file fetched (HTTP 206, image/jpeg). The Saratoga campaign map stops at Freeman's Farm on 19 September, so the Bemis Heights map was added.
 - **Not added.** Depictions of Granicus, Issus, Pharsalus and Jerusalem: the Art Institute's tapestries and drawings do not load in browsers, and searches of the Met and Cleveland found none.
+
+## Batch I8: first records outside Europe and America (11 December 2026)
+
+Six records, from the source check in `docs/MEDIA_SOURCE_CHECK.md`, each read again and each image viewed before it was described.
+
+- **Cleveland Museum of Art.** "Babur receives booty and Humayun's salute after the victory over Sultan Ibrahim in 1526", from an Akbar-nama of about 1596–97 or 1604 (2013.308), read through the Open Access API (CC0, the museum's description); linked to Panipat as the court's later picture of the victory.
+- **National Diet Library.** Tōgō Heihachirō (`/portrait/e/datas/141`, first image) and Yamamoto Isoroku (`/portrait/e/datas/344`, first image), each with the source book the NDL names on its Japanese page: 近世名士写真 其1 (1935) and 東亜建設聖戦史大東亜戦争写真史大観 (1942). The exhibition states that all its images are in the public domain and may be reused with the source cited.
+- **British Library (Flickr Commons).** "Menelek, Prince of Shoa and Emperor of Abyssinia", scanned page 26 of Atteridge, _The Wars of the 'Nineties_ (Cassell, 1899), shelfmark Digital Store 9009.dd.6; marked "No known copyright restrictions" on Flickr and with the Public Domain Mark on Europeana.
+- **Museum of Ethnography, Stockholm.** A painting of a feast with Menelik II (inventory 1939.39.0003, object 1189977), read on the museum's Carlotta page and on Europeana, which gives CC0; the museum gives no date or painter.
+- **West Point.** "Indochina, 1954" (Vietnam01-01.png), fetched (HTTP 206, image/png) and viewed; Dien Bien Phu is named on it but no operations are drawn, and the card says so.
+- **Code.** Three image hosts added to `next.config.ts`, each limited to the path its images use.

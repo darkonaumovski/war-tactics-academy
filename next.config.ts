@@ -34,6 +34,24 @@ const config: NextConfig = {
         hostname: "s3-ap-southeast-2.amazonaws.com",
         pathname: "/awm-media/collection/**",
       },
+      // National Diet Library, "Portraits of Modern Japanese Historical Figures".
+      {
+        protocol: "https",
+        hostname: "www.ndl.go.jp",
+        pathname: "/portrait/img/portrait/**",
+      },
+      // Museum of Ethnography, Stockholm (Carlotta image service).
+      {
+        protocol: "https",
+        hostname: "collections.smvk.se",
+        pathname: "/carlotta-em/web/image/**",
+      },
+      // British Library images on Flickr Commons.
+      {
+        protocol: "https",
+        hostname: "farm4.staticflickr.com",
+        pathname: "/**",
+      },
     ],
   },
 };

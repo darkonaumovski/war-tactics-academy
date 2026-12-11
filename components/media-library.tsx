@@ -19,8 +19,13 @@ export function HistoricalPortrait({ item }: { item: Media }) {
           sizes="(max-width: 768px) 90vw, 320px"
           onError={() => setFailed(true)}
         />
-      ) : (
+      ) : item.imageUrl ? (
         <p>Image unavailable. The archive record remains linked below.</p>
+      ) : (
+        <p>
+          No image is shown here. The portrait is on the archive&apos;s page,
+          linked below.
+        </p>
       )}
       <figcaption>
         <a href={item.url} target="_blank" rel="noreferrer">

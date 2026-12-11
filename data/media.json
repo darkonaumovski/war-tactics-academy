@@ -2622,5 +2622,33 @@
     "license": "Offered for download by West Point's Digital History Center, which asks that permission to reprint be sought from the Department of History. Linked here, not reproduced.",
     "attribution": "U.S. Military Academy, Department of History, Vietnam War atlas, “Indochina, 1954” (Vietnam01-01.png); Digital History Center, West Point.",
     "verifiedOn": "2026-12-11"
+  },
+  {
+    "id": "genghis-khan-yuan-album-npm",
+    "title": "Genghis Khan (Yuan Taizu), leaf from the album of half-length portraits of the Yuan emperors",
+    "kind": "portrait",
+    "publisher": "National Palace Museum, Taipei",
+    "description": "A leaf of the court album of portraits of the Yuan emperors, the one identified as Taizu, the temple name given to Genghis Khan. Made under the Yuan dynasty, founded decades after his death, it is the official image of the founder, not a likeness from life. The museum offers it as open data; it is linked here because its images cannot be embedded.",
+    "url": "https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/15475?dep=P&mode=full",
+    "eraId": "medieval",
+    "battleSlugs": [],
+    "commanderSlugs": ["genghis-khan"],
+    "license": "Offered by the National Palace Museum's open data under CC0 (1-megapixel file) and CC BY 4.0 (6-megapixel file). Linked here, not reproduced.",
+    "attribution": "元代帝半身像 冊 元太祖 (Yuan Taizu), from the album of half-length portraits of the Yuan emperors; National Palace Museum, Taipei, 中畫00032400001.",
+    "verifiedOn": "2026-12-11"
+  },
+  {
+    "id": "yi-sun-sin-portrait-gongju",
+    "title": "Portrait of Yi Sun-sin, Gongju National Museum",
+    "kind": "portrait",
+    "publisher": "Gongju National Museum (e-museum, National Museum of Korea)",
+    "description": "A painted portrait of Yi Sun-sin on paper, 39.3 by 48.1 centimetres, which the museum catalogues as Joseon but gives no date or painter for. Read it as an image of Yi made by others, not a likeness from life. Linked here because the e-museum's images cannot be embedded.",
+    "url": "https://www.emuseum.go.kr/detail?relicId=PS0100100400100577400000",
+    "eraId": "early-modern",
+    "battleSlugs": [],
+    "commanderSlugs": ["yi-sun-sin"],
+    "license": "Korea Open Government License (공공누리) Type 1, attribution required, as the e-museum record states. Linked here, not reproduced.",
+    "attribution": "이순신 초상 (Portrait of Yi Sun-sin), Joseon, paper; Gongju National Museum, 공주 5774; via e-museum, National Museum of Korea.",
+    "verifiedOn": "2026-12-11"
   }
 ]

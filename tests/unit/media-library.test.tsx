@@ -69,6 +69,17 @@ it("replaces a failed portrait with a fallback that keeps attribution", () => {
   expect(screen.getByText(/Image unavailable/)).toBeVisible();
   expect(screen.getByText(portrait.attribution)).toBeVisible();
 });
+it("says a link-only portrait has no image here, not that it failed", () => {
+  const portrait = media.find((m) => m.kind === "portrait")!;
+  const linkOnly: Media = { ...portrait, imageUrl: undefined };
+  render(<HistoricalPortrait item={linkOnly} />);
+  expect(screen.queryByRole("img")).toBeNull();
+  expect(screen.queryByText(/Image unavailable/)).toBeNull();
+  expect(screen.getByText(/No image is shown here/)).toBeVisible();
+  expect(
+    screen.getByRole("link", { name: (name) => name.includes(portrait.title) }),
+  ).toHaveAttribute("href", portrait.url);
+});
 const artwork: Media = {
   id: "test-artwork",
   title: "A battle print",

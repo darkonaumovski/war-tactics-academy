@@ -96,3 +96,9 @@ Six records, from the source check in `docs/MEDIA_SOURCE_CHECK.md`, each read ag
 - **Museum of Ethnography, Stockholm.** A painting of a feast with Menelik II (inventory 1939.39.0003, object 1189977), read on the museum's Carlotta page and on Europeana, which gives CC0; the museum gives no date or painter.
 - **West Point.** "Indochina, 1954" (Vietnam01-01.png), fetched (HTTP 206, image/png) and viewed; Dien Bien Phu is named on it but no operations are drawn, and the card says so.
 - **Code.** Three image hosts added to `next.config.ts`, each limited to the path its images use.
+
+## Batch I9: two link-only portraits (11 December 2026)
+
+- **National Palace Museum, Taipei.** 元代帝半身像 冊 元太祖 (Yuan Taizu), object 中畫00032400001, open data record 15475, read on its open-data page, which offers a 1-megapixel file under CC0 and a 6-megapixel file under CC BY 4.0 behind a CAPTCHA. Linked, not shown.
+- **Gongju National Museum (e-museum).** 이순신 초상, 공주 5774, paper, 39.3 × 48.1 cm, catalogued as Joseon with no date or painter, KOGL Type 1; read at its short address, whose download asks for a usage purpose. Linked, not shown.
+- **Code.** `HistoricalPortrait` now tells a link-only portrait (no image in the record) from one whose image failed to load; a unit test covers it.

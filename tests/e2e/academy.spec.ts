@@ -191,7 +191,7 @@ test("timeline selection, playback, zoom and accessible alternative", async ({
   await expect(phases.nth(2)).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator(".phase-info .eyebrow")).toContainText("03");
   await page.getByRole("button", { name: "Zoom in", exact: true }).click();
-  await page.getByRole("group", { name: /Battle schematic/ }).focus();
+  await page.getByRole("group", { name: /Battle diagram/ }).focus();
   await page.keyboard.press("ArrowRight");
   await page.getByRole("button", { name: "Reset map view" }).click();
   await page.getByRole("button", { name: "Phase 3 event" }).click();
@@ -204,6 +204,30 @@ test("timeline selection, playback, zoom and accessible alternative", async ({
   await page.getByRole("button", { name: "Pause timeline" }).click();
   await page.getByText("Read the complete accessible timeline").click();
   await expect(page.locator(".text-timeline li")).toHaveCount(4);
+});
+test("a sourced battle diagram switches between disputed reconstructions", async ({
+  page,
+}) => {
+  await page.goto("/battles/cannae");
+  await expect(
+    page.getByText("Diagram after the sources below · not a survey"),
+  ).toBeVisible();
+  const first = page.getByRole("button", { name: "Dodge's first theory" });
+  const second = page.getByRole("button", { name: "Dodge's second theory" });
+  await expect(first).toHaveAttribute("aria-pressed", "true");
+  await second.click();
+  await expect(second).toHaveAttribute("aria-pressed", "true");
+  await expect(first).toHaveAttribute("aria-pressed", "false");
+  await expect(page.locator(".diagram-dispute")).toContainText("Arnold");
+  await page.getByText("How this diagram was drawn").click();
+  await expect(
+    page.locator('.diagram-sources a[href*="hannibalhistoryo02dodg"]'),
+  ).toBeVisible();
+  // A battle without a diagram keeps the conceptual schematic.
+  await page.goto("/battles/gaugamela");
+  await expect(
+    page.getByRole("group", { name: /Battle schematic/ }),
+  ).toBeVisible();
 });
 test("every detailed study has a functional timeline", async ({ page }) => {
   // One page visit per study (127 and growing) outlasts the default timeout;

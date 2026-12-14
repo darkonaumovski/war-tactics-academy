@@ -4,6 +4,7 @@ import type { Catalog, Scenario } from "../../lib/types";
 import { academyLessonsForScenario } from "../../lib/academy-links";
 import { AcademyLinks, Heading, Breadcrumbs, Sources } from "../ui";
 import { BattleMap } from "../battle-map";
+import { diagramFor } from "../../lib/diagrams";
 import { ScenarioStatus } from "../persistence-ui";
 import { DecisionExercise } from "../learning";
 export function SimulatorPage({ c }: { c: Catalog }) {
@@ -75,7 +76,7 @@ export function ScenarioPage({
         This replay describes the known sequence. If you want to reason from the
         briefing alone, complete your choice before exploring it.
       </p>
-      <BattleMap battle={b} />
+      <BattleMap battle={b} diagram={diagramFor(b.slug)} />
       <Link className="text-link" href={`/battles/${b.slug}`}>
         Read the full {b.name} analysis →
       </Link>

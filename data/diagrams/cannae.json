@@ -1,0 +1,857 @@
+{
+  "slug": "cannae",
+  "after": "Dodge, Hannibal (1891), plans of the battle at pp. 362, 368 and 371, with the order of battle from Polybius, Histories 3.113–116",
+  "scaleNote": "Laid out after Dodge's plans and turned so that the lines run across the panel; the arrow marks north. Dodge reckons each line at least three miles long (p. 364). Distances are approximate, not surveyed.",
+  "sources": [
+    {
+      "title": "Polybius, Histories, Book 3, trans. W. R. Paton (Loeb Classical Library)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+      "publisher": "LacusCurtius, University of Chicago",
+      "supplies": "The order of battle, the facing of both armies and the sequence of the fighting (3.113–116)"
+    },
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891)",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the placing of the lines: plans \"First Theory — First Phase\" (p. 362), \"First Theory — Final Phase\" (p. 368) and \"Second Theory — First Phase\" (p. 371), and the argument over the bank (pp. 360–364)"
+    }
+  ],
+  "dispute": {
+    "question": "How was the Roman line drawn up?",
+    "options": [
+      {
+        "id": "first",
+        "label": "Dodge's first theory",
+        "note": "Both armies cross to the north bank. Varro forms facing east with his cavalry on the river, then swings his centre and left round to face Hannibal, so that his right stays on the river, as Polybius and Livy say. Dodge holds that this alone fits every ancient statement.",
+        "refs": [
+          {
+            "source": 1,
+            "locator": "pp. 361–362"
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "label": "Dodge's second theory",
+        "note": "Both armies on the north bank, the whole Roman army in one straight line facing south-east. It fits every ancient statement except that the Roman right was on the river. Arnold read the sources the other way, with the battle on the south bank and the armies reversed; Dodge rejects that reading, and it is not drawn here.",
+        "refs": [
+          {
+            "source": 1,
+            "locator": "pp. 362–363"
+          },
+          {
+            "source": 0,
+            "locator": "3.113"
+          }
+        ]
+      }
+    ]
+  },
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Aufidus (Ofanto)",
+      "points": [
+        [0, 373],
+        [54, 373],
+        [147, 417],
+        [260, 412],
+        [364, 453],
+        [477, 448],
+        [581, 489],
+        [694, 483],
+        [798, 524],
+        [911, 519],
+        [1000, 555]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "plans pp. 362, 368, 371; p. 363"
+        },
+        {
+          "source": 0,
+          "locator": "3.113"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Smaller Roman camp",
+      "points": [[87, 272]],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "plans pp. 362, 371"
+        },
+        {
+          "source": 0,
+          "locator": "3.113"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cannae",
+      "points": [[254, 520]],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "plans pp. 362, 371; pp. 363–364"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Hannibal's camp",
+      "points": [[152, 572]],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "plans pp. 362, 371"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Formation",
+      "units": [
+        {
+          "side": 1,
+          "label": "Roman horse",
+          "kind": "cavalry",
+          "points": [
+            [40, 360],
+            [98, 286]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 362"
+            }
+          ],
+          "confidence": "attested",
+          "variant": "first"
+        },
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [110, 272],
+            [234, 186],
+            [746, 173]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 362"
+            }
+          ],
+          "confidence": "attested",
+          "variant": "first"
+        },
+        {
+          "side": 1,
+          "label": "Allied horse",
+          "kind": "cavalry",
+          "points": [
+            [759, 171],
+            [868, 177]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 362"
+            }
+          ],
+          "confidence": "attested",
+          "variant": "first"
+        },
+        {
+          "side": 1,
+          "label": "Velites",
+          "kind": "light",
+          "points": [
+            [240, 224],
+            [748, 222]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 362"
+            }
+          ],
+          "confidence": "attested",
+          "variant": "first"
+        },
+        {
+          "side": 1,
+          "label": "Roman horse",
+          "kind": "cavalry",
+          "points": [
+            [107, 85],
+            [185, 82]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 371"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "second"
+        },
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [198, 80],
+            [716, 94]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 371"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "second"
+        },
+        {
+          "side": 1,
+          "label": "Allied horse",
+          "kind": "cavalry",
+          "points": [
+            [729, 93],
+            [837, 98]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 371"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "second"
+        },
+        {
+          "side": 1,
+          "label": "Velites",
+          "kind": "light",
+          "points": [
+            [217, 133],
+            [732, 152]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 371"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "second"
+        },
+        {
+          "side": 0,
+          "label": "Spanish & Celtic horse",
+          "kind": "cavalry",
+          "points": [
+            [143, 335],
+            [218, 330]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113; 3.114"
+            },
+            {
+              "source": 1,
+              "locator": "plans pp. 362, 371"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [229, 328],
+            [342, 332]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plans pp. 362, 371"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Spanish & Celtic foot",
+          "kind": "infantry",
+          "points": [
+            [353, 330],
+            [451, 295],
+            [562, 309],
+            [656, 356]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plans pp. 362, 371"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [668, 356],
+            [773, 361]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            },
+            {
+              "source": 1,
+              "locator": "plans pp. 362, 371"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Numidians",
+          "kind": "cavalry",
+          "points": [
+            [785, 361],
+            [880, 368]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113; 3.114"
+            },
+            {
+              "source": 1,
+              "locator": "plans pp. 362, 371"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Slingers & pikemen",
+          "kind": "light",
+          "points": [
+            [273, 336],
+            [774, 334]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.113"
+            }
+          ],
+          "confidence": "conjectural",
+          "labelBelow": true
+        }
+      ],
+      "moves": [],
+      "text": "Both armies are drawn up on the plain, the Romans facing south, the Carthaginians north, with the Aufidus behind Hannibal. Polybius gives the order of battle: Roman cavalry on the right by the river, the legions packed deep in the centre, the allied horse on the left and light troops in front; opposite them, from the river, Hasdrubal's Spanish and Celtic horse, half the Africans, the Spanish and Celtic foot pushed forward in a crescent, the other Africans and Hanno's Numidians. Where the lines stood is Dodge's reconstruction, in two versions: switch between his two theories to compare them. Hannibal's light troops are placed in front of his line by this diagram, since Polybius says only that they stood in front."
+    },
+    {
+      "title": "Roman advance",
+      "units": [
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [315, 289],
+            [457, 292],
+            [627, 306]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Allied horse",
+          "kind": "cavalry",
+          "points": [
+            [786, 238],
+            [881, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Spanish & Celtic foot",
+          "kind": "infantry",
+          "points": [
+            [340, 358],
+            [442, 386],
+            [551, 402],
+            [640, 402]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [226, 342],
+            [335, 347]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [655, 396],
+            [765, 380]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Numidians",
+          "kind": "cavalry",
+          "points": [
+            [802, 352],
+            [893, 360]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Legions press in",
+          "points": [
+            [484, 249],
+            [482, 347]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            }
+          ],
+          "confidence": "attested",
+          "labelAt": [600, 236]
+        },
+        {
+          "side": 0,
+          "label": "Roman horse routed",
+          "points": [
+            [175, 327],
+            [49, 312],
+            [0, 284]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested",
+          "labelAt": [110, 348]
+        }
+      ],
+      "text": "The Roman cavalry by the river is beaten in a hard, dismounted fight and driven along the bank by Hasdrubal's horse. In the centre the legions crowd in from the wings and push back the Spanish and Celtic foot, turning Hannibal's crescent inside out; the Africans on either flank have not yet moved. On the far wing Hanno's Numidians keep the allied cavalry busy. From here the two theories draw the fighting alike, so the diagram no longer divides."
+    },
+    {
+      "title": "Envelopment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [354, 323],
+            [477, 356],
+            [610, 372]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Spanish & Celtic foot",
+          "kind": "infantry",
+          "points": [
+            [342, 379],
+            [443, 410],
+            [591, 427]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "reconstructed",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [272, 351],
+            [355, 288]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [665, 437],
+            [691, 338]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Africans wheel in",
+          "points": [
+            [245, 318],
+            [316, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "points": [
+            [737, 387],
+            [673, 399]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.115"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Hasdrubal's ride",
+          "points": [
+            [58, 298],
+            [107, 149],
+            [373, 75],
+            [742, 123],
+            [900, 285]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368, \"Hannibal's circuit\""
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Allied horse flees",
+          "points": [
+            [873, 232],
+            [1000, 304]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "Once the legions have pushed far enough into the centre, the Africans on each flank face inward and charge them from both sides, as Hannibal intended. Hasdrubal, having finished the Roman cavalry by the river, rides round behind the Roman line to the far wing; the allied horse breaks and flees, and the Numidians follow it. The route of his ride is Dodge's; Polybius says only that he came up from the left."
+    },
+    {
+      "title": "Army defeated",
+      "units": [
+        {
+          "side": 1,
+          "label": "Romans surrounded",
+          "kind": "infantry",
+          "points": [
+            [383, 333],
+            [489, 336],
+            [604, 363],
+            [625, 412],
+            [514, 423],
+            [400, 383],
+            [383, 333]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [307, 365],
+            [379, 295]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true,
+          "labelAt": [290, 318]
+        },
+        {
+          "side": 0,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [643, 460],
+            [676, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true,
+          "labelAt": [730, 420]
+        },
+        {
+          "side": 0,
+          "label": "Spanish & Celtic foot",
+          "kind": "infantry",
+          "points": [
+            [359, 390],
+            [468, 434],
+            [589, 450]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "reconstructed",
+          "labelBelow": true
+        },
+        {
+          "side": 0,
+          "label": "Hasdrubal's horse",
+          "kind": "cavalry",
+          "points": [
+            [424, 287],
+            [534, 296],
+            [636, 331]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            },
+            {
+              "source": 1,
+              "locator": "plan p. 368"
+            }
+          ],
+          "confidence": "attested",
+          "labelBelow": true,
+          "labelAt": [534, 258]
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Numidian pursuit",
+          "points": [
+            [929, 303],
+            [1000, 367]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "3.116"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "The Romans, closed in on every side, are packed together and cut down where they stand; Aemilius and the consuls of the previous year die with them. The Numidians pursue the fleeing cavalry, and Varro escapes to Venusia with a few. The ring is drawn after Dodge's final plan; Polybius describes the encirclement, not its shape."
+    }
+  ],
+  "north": 32
+}

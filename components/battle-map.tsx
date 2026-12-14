@@ -15,9 +15,18 @@ import {
 import { nextPhase } from "../lib/logic";
 import type { Battle } from "../lib/types";
 import { Cartography } from "./cartography";
-export function BattleMap({ battle }: { battle: Battle }) {
+import type { Diagram } from "../lib/diagrams";
+import { BattleDiagram } from "./battle-diagram";
+export function BattleMap({
+  battle,
+  diagram,
+}: {
+  battle: Battle;
+  diagram?: Diagram;
+}) {
   const phases = battle.research?.phases ?? [];
   const [phase, setPhase] = useState(0);
+  const [variant, setVariant] = useState(diagram?.dispute?.options[0].id);
   const [playing, setPlaying] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
@@ -69,7 +78,10 @@ export function BattleMap({ battle }: { battle: Battle }) {
           BATTLEFIELD STUDY / {naval ? "NAVAL" : "LAND"}
         </span>
         <span className="schematic-label">
-          <Info size={13} /> Conceptual schematic · not to scale
+          <Info size={13} />{" "}
+          {diagram
+            ? "Diagram after the sources below · not a survey"
+            : "Conceptual schematic · not to scale"}
         </span>
       </div>
       <div className="replay-layout">
@@ -78,7 +90,10 @@ export function BattleMap({ battle }: { battle: Battle }) {
             className="schematic"
             tabIndex={0}
             role="group"
-            aria-label="Battle schematic. Use arrow keys to pan; use zoom buttons to magnify."
+            aria-label={
+              (diagram ? "Battle diagram" : "Battle schematic") +
+              ". Use arrow keys to pan; use zoom buttons to magnify."
+            }
             onKeyDown={(e) => {
               const v: Record<string, [number, number]> = {
                 ArrowLeft: [20, 0],
@@ -122,80 +137,90 @@ export function BattleMap({ battle }: { battle: Battle }) {
                 transform: `translate(${pan.x}px,${pan.y}px) scale(${zoom})`,
               }}
             >
-              <Cartography variant={battle.name} />
-              <svg
-                viewBox="0 0 700 420"
-                className="force-overlay"
-                role="img"
-                aria-label={`${current.title}. Abstract force relationship; formations and arrows are explanatory, not verified troop positions.`}
-              >
-                <defs>
-                  <marker
-                    id={arrow}
-                    markerWidth="8"
-                    markerHeight="8"
-                    refX="7"
-                    refY="4"
-                    orient="auto"
+              {diagram ? (
+                <BattleDiagram
+                  diagram={diagram}
+                  phase={phase}
+                  variant={variant}
+                />
+              ) : (
+                <>
+                  <Cartography variant={battle.name} />
+                  <svg
+                    viewBox="0 0 700 420"
+                    className="force-overlay"
+                    role="img"
+                    aria-label={`${current.title}. Abstract force relationship; formations and arrows are explanatory, not verified troop positions.`}
                   >
-                    <path d="m0 0 8 4-8 4z" fill="#e0bf7c" />
-                  </marker>
-                </defs>
-                <g fill="#84a9ae" stroke="#d2e5df" strokeWidth="1.4">
-                  {[0, 1, 2].map((i) => (
-                    <rect
-                      key={i}
-                      x={195 + i * 82}
-                      y={125 + advance / 2}
-                      width="56"
-                      height={naval ? 12 : 18}
-                      rx={naval ? 9 : 1}
-                    />
-                  ))}
-                </g>
-                <g fill="#a75b4d" stroke="#e8b1a1" strokeWidth="1.4">
-                  {[0, 1, 2].map((i) => (
-                    <rect
-                      key={i}
-                      x={210 + i * (phase === 3 ? 105 : 72)}
-                      y={300 - advance}
-                      width="48"
-                      height={naval ? 12 : 18}
-                      rx={naval ? 9 : 1}
-                    />
-                  ))}
-                </g>
-                {phase > 0 && (
-                  <path
-                    d={`M350 295 Q${phase === 2 ? 470 : 350} 230 350 ${170 + advance / 2}`}
-                    fill="none"
-                    stroke="#e0bf7c"
-                    strokeWidth="2.5"
-                    strokeDasharray="7 6"
-                    markerEnd={`url(#${arrow})`}
-                  />
-                )}
-                <text
-                  x="340"
-                  y="85"
-                  textAnchor="middle"
-                  fill="#f5f1e8"
-                  fontSize="14"
-                  fontFamily="monospace"
-                >
-                  {battle.factions[0]}
-                </text>
-                <text
-                  x="340"
-                  y="365"
-                  textAnchor="middle"
-                  fill="#f5f1e8"
-                  fontSize="14"
-                  fontFamily="monospace"
-                >
-                  {battle.factions[1]}
-                </text>
-              </svg>
+                    <defs>
+                      <marker
+                        id={arrow}
+                        markerWidth="8"
+                        markerHeight="8"
+                        refX="7"
+                        refY="4"
+                        orient="auto"
+                      >
+                        <path d="m0 0 8 4-8 4z" fill="#e0bf7c" />
+                      </marker>
+                    </defs>
+                    <g fill="#84a9ae" stroke="#d2e5df" strokeWidth="1.4">
+                      {[0, 1, 2].map((i) => (
+                        <rect
+                          key={i}
+                          x={195 + i * 82}
+                          y={125 + advance / 2}
+                          width="56"
+                          height={naval ? 12 : 18}
+                          rx={naval ? 9 : 1}
+                        />
+                      ))}
+                    </g>
+                    <g fill="#a75b4d" stroke="#e8b1a1" strokeWidth="1.4">
+                      {[0, 1, 2].map((i) => (
+                        <rect
+                          key={i}
+                          x={210 + i * (phase === 3 ? 105 : 72)}
+                          y={300 - advance}
+                          width="48"
+                          height={naval ? 12 : 18}
+                          rx={naval ? 9 : 1}
+                        />
+                      ))}
+                    </g>
+                    {phase > 0 && (
+                      <path
+                        d={`M350 295 Q${phase === 2 ? 470 : 350} 230 350 ${170 + advance / 2}`}
+                        fill="none"
+                        stroke="#e0bf7c"
+                        strokeWidth="2.5"
+                        strokeDasharray="7 6"
+                        markerEnd={`url(#${arrow})`}
+                      />
+                    )}
+                    <text
+                      x="340"
+                      y="85"
+                      textAnchor="middle"
+                      fill="#f5f1e8"
+                      fontSize="14"
+                      fontFamily="monospace"
+                    >
+                      {battle.factions[0]}
+                    </text>
+                    <text
+                      x="340"
+                      y="365"
+                      textAnchor="middle"
+                      fill="#f5f1e8"
+                      fontSize="14"
+                      fontFamily="monospace"
+                    >
+                      {battle.factions[1]}
+                    </text>
+                  </svg>
+                </>
+              )}
             </div>
             <div className="map-controls">
               <button
@@ -245,8 +270,41 @@ export function BattleMap({ battle }: { battle: Battle }) {
               <i className="force-red" />
               {battle.factions[1]}
             </span>
-            <span>⇢ conceptual pressure</span>
+            {diagram ? (
+              <>
+                <span>
+                  <b className="line-attested" /> stated by a source
+                </span>
+                <span>
+                  <b className="line-reconstructed" /> placed by a historian
+                </span>
+                <span>
+                  <b className="line-conjectural" /> inferred here
+                </span>
+              </>
+            ) : (
+              <span>⇢ conceptual pressure</span>
+            )}
           </div>
+          {diagram?.dispute && (
+            <div className="diagram-dispute">
+              <span className="eyebrow">{diagram.dispute.question}</span>
+              <div role="group" aria-label={diagram.dispute.question}>
+                {diagram.dispute.options.map((o) => (
+                  <button
+                    key={o.id}
+                    aria-pressed={variant === o.id}
+                    onClick={() => setVariant(o.id)}
+                  >
+                    {o.label}
+                  </button>
+                ))}
+              </div>
+              <p>
+                {diagram.dispute.options.find((o) => o.id === variant)?.note}
+              </p>
+            </div>
+          )}
         </div>
         <div className="phase-info" aria-live="polite">
           <span className="eyebrow">
@@ -258,14 +316,21 @@ export function BattleMap({ battle }: { battle: Battle }) {
             <h2>{current.title}</h2>
             <p>{current.description}</p>
           </FadeIn>
-          <div className="note">
-            <Info size={15} />
-            <span>
-              Blocks and arrows illustrate relationships only. Their placement
-              is not a reconstruction of historical units. Read the
-              source-backed timeline below.
-            </span>
-          </div>
+          {diagram ? (
+            <div className="note diagram-text">
+              <Info size={15} />
+              <span>{diagram.phases[phase]?.text}</span>
+            </div>
+          ) : (
+            <div className="note">
+              <Info size={15} />
+              <span>
+                Blocks and arrows illustrate relationships only. Their placement
+                is not a reconstruction of historical units. Read the
+                source-backed timeline below.
+              </span>
+            </div>
+          )}
         </div>
       </div>
       <div className="timeline-controls">
@@ -331,16 +396,35 @@ export function BattleMap({ battle }: { battle: Battle }) {
       <details className="text-timeline">
         <summary>Read the complete accessible timeline</summary>
         <ol>
-          {phases.map((p) => (
+          {phases.map((p, i) => (
             <li key={p.title}>
               <strong>
                 {p.time} — {p.title}
               </strong>
               <p>{p.description}</p>
+              {diagram?.phases[i] && <p>{diagram.phases[i].text}</p>}
             </li>
           ))}
         </ol>
       </details>
+      {diagram && (
+        <details className="diagram-sources">
+          <summary>How this diagram was drawn</summary>
+          <p>
+            After {diagram.after}. {diagram.scaleNote}
+          </p>
+          <ol>
+            {diagram.sources.map((s) => (
+              <li key={s.url}>
+                <a href={s.url} target="_blank" rel="noreferrer">
+                  {s.title}
+                </a>{" "}
+                ({s.publisher}). {s.supplies}.
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
     </section>
   );
 }

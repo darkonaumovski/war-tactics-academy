@@ -1,0 +1,985 @@
+{
+  "slug": "waterloo",
+  "after": "Siborne, The Waterloo Campaign (5th ed., 1900), plans of the field at ¼ past 11 a.m., ¼ to 2 p.m., ¼ before 8 p.m. and 5 min. past 8 p.m., with his account of the battle",
+  "scaleNote": "Laid out after Siborne's plans, north at the top: the Allied ridge runs across the upper half, the French position across the lower. Dashed lines are roads: the Brussels road runs north to south past La Haye Sainte and La Belle Alliance, the Nivelles road branches south-west past Hougoumont, and the Ohain road follows the Allied ridge. The plans' troop blocks are simplified to lines, and distances are approximate.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "William Siborne, The Waterloo Campaign, 1815, 5th edition (Westminster: Archibald Constable, 1900)",
+      "url": "https://archive.org/details/waterloocampaign00sibouoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the positions: plans \"Battle of Waterloo at ¼ past 11 o'clock, a.m.\" (facing p. 328), \"at ¼ to 2 o'clock p.m.\" (facing p. 394), \"at ¼ before 8 o'clock p.m.\" (facing p. 528) and \"at 5 min. past 8 o'clock p.m.\" (facing p. 550); the course of the fighting (pp. 375–583)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "road",
+      "points": [
+        [512, 0],
+        [501, 183],
+        [466, 336],
+        [437, 456],
+        [408, 589]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [469, 0],
+        [224, 241],
+        [5, 425]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [360, 105],
+        [504, 108],
+        [696, 117],
+        [824, 84],
+        [997, 34]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [245, 225],
+        [360, 225],
+        [363, 322],
+        [251, 325],
+        [245, 225]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "river",
+      "label": "Lasne",
+      "points": [
+        [664, 589],
+        [792, 569],
+        [904, 547],
+        [1000, 522]
+      ],
+      "labelAt": [856, 589],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Mont St Jean",
+      "points": [[520, 22]],
+      "labelAt": [632, 19],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Hougoumont",
+      "points": [[272, 253]],
+      "labelAt": [136, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "La Haye Sainte",
+      "points": [[501, 183]],
+      "labelAt": [616, 203],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Papelotte",
+      "points": [[757, 180]],
+      "labelAt": [827, 169],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Frischermont",
+      "points": [[872, 258]],
+      "labelAt": [971, 269],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "La Belle Alliance",
+      "points": [[461, 336]],
+      "labelAt": [461, 383],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Plancenoit",
+      "points": [[536, 553]],
+      "labelAt": [440, 581],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+        }
+      ],
+      "confidence": "attested"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Strongpoints attacked",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied line",
+          "kind": "infantry",
+          "points": [
+            [192, 105],
+            [368, 120],
+            [488, 131],
+            [523, 134],
+            [728, 163]
+          ],
+          "labelAt": [232, 84],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Light troops",
+          "kind": "light",
+          "points": [
+            [312, 164],
+            [504, 163],
+            [728, 184]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Heavy cavalry",
+          "kind": "cavalry",
+          "points": [
+            [416, 66],
+            [576, 78]
+          ],
+          "labelAt": [459, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Light cavalry",
+          "kind": "cavalry",
+          "points": [
+            [768, 50],
+            [864, 47]
+          ],
+          "labelAt": [856, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [152, 269],
+            [312, 325],
+            [453, 350]
+          ],
+          "labelAt": [104, 303],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "D'Erlon",
+          "kind": "infantry",
+          "points": [
+            [475, 328],
+            [632, 297],
+            [779, 266]
+          ],
+          "labelAt": [720, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kellermann",
+          "kind": "cavalry",
+          "points": [
+            [176, 350],
+            [341, 384]
+          ],
+          "labelAt": [208, 402],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Milhaud",
+          "kind": "cavalry",
+          "points": [
+            [581, 375],
+            [709, 363]
+          ],
+          "labelAt": [648, 409],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lobau",
+          "kind": "infantry",
+          "points": [
+            [395, 403],
+            [427, 444]
+          ],
+          "labelAt": [360, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [368, 500],
+            [472, 522]
+          ],
+          "labelAt": [312, 534],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 328 (¼ past 11 a.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Jérôme",
+          "points": [
+            [176, 300],
+            [245, 272]
+          ],
+          "labelAt": [104, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 375–383"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "Siborne's plan of the field at a quarter past eleven. Wellington's army stands along the ridge south of Mont St Jean, behind the Ohain road, with light troops on the forward slope and the farms of Hougoumont and La Haye Sainte held in front of its right and centre; the cavalry waits behind the line. Napoleon's army is drawn up on the opposite rise: Reille's corps on the left facing Hougoumont, d'Erlon's on the right, Kellermann's and Milhaud's cuirassiers and Lobau's corps behind them, and the Imperial Guard in reserve astride the Brussels road. Jérôme's division opens the battle against the wood and enclosures of Hougoumont, and the fight for the farm goes on through the day (Siborne pp. 375–383)."
+    },
+    {
+      "title": "Assaults on the ridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied line",
+          "kind": "infantry",
+          "points": [
+            [192, 105],
+            [368, 120],
+            [488, 131],
+            [523, 134],
+            [728, 163]
+          ],
+          "labelAt": [232, 84],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Heavy cavalry",
+          "kind": "cavalry",
+          "points": [
+            [416, 66],
+            [576, 78]
+          ],
+          "labelAt": [459, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [152, 269],
+            [312, 325],
+            [453, 350]
+          ],
+          "labelAt": [104, 303],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "D'Erlon",
+          "kind": "infantry",
+          "points": [
+            [403, 233],
+            [539, 233],
+            [667, 264],
+            [747, 248]
+          ],
+          "labelAt": [768, 308],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kellermann",
+          "kind": "cavalry",
+          "points": [
+            [232, 391],
+            [376, 428]
+          ],
+          "labelAt": [216, 441],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Milhaud",
+          "kind": "cavalry",
+          "points": [
+            [587, 366],
+            [715, 381]
+          ],
+          "labelAt": [728, 409],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [368, 500],
+            [472, 522]
+          ],
+          "labelAt": [312, 534],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 394 (¼ to 2 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [560, 247],
+            [565, 150]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 392–415"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "points": [
+            [672, 272],
+            [680, 169]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 392–415"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "British charge",
+          "points": [
+            [504, 94],
+            [536, 316]
+          ],
+          "labelAt": [696, 319],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 406–425"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Ney's cavalry",
+          "points": [
+            [584, 363],
+            [427, 169]
+          ],
+          "labelAt": [472, 316],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 443–469"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "In the early afternoon d'Erlon's four divisions advance in columns against the Allied left centre. They reach the crest, are met by Picton's infantry and are broken by the charge of Somerset's and Ponsonby's heavy cavalry brigades, which ride on into the French guns and are cut up in their turn (Siborne pp. 392–425). Later in the afternoon Ney sends the massed French cavalry again and again against the Allied right centre, between Hougoumont and La Haye Sainte, where the infantry stands in squares; the charges fail (pp. 443–469). Positions are from Siborne's plan of the field at a quarter to two; the cavalry attacks came later and are drawn only as an arrow."
+    },
+    {
+      "title": "A second front",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied line",
+          "kind": "infantry",
+          "points": [
+            [192, 105],
+            [368, 120],
+            [488, 131],
+            [523, 134],
+            [728, 163]
+          ],
+          "labelAt": [232, 84],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [152, 269],
+            [312, 325],
+            [453, 350]
+          ],
+          "labelAt": [104, 303],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "D'Erlon",
+          "kind": "infantry",
+          "points": [
+            [472, 244],
+            [728, 244]
+          ],
+          "labelAt": [688, 272],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lobau & Young Guard",
+          "kind": "infantry",
+          "points": [
+            [627, 322],
+            [659, 431],
+            [595, 541]
+          ],
+          "labelAt": [520, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 495–502"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [400, 394],
+            [464, 413]
+          ],
+          "labelAt": [344, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [787, 275],
+            [811, 400],
+            [763, 509]
+          ],
+          "labelAt": [880, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 528 (¼ before 8 p.m.)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 490–502"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "La Haye Sainte falls",
+          "points": [
+            [530, 256],
+            [507, 197]
+          ],
+          "labelAt": [584, 303],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 459, 478"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "points": [
+            [1000, 425],
+            [856, 413]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 490–496"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Plancenoit",
+          "points": [
+            [776, 506],
+            [571, 550]
+          ],
+          "labelAt": [800, 550],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 500–502"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "From the late afternoon Bülow's Prussian corps comes up from St Lambert against the French right. Napoleon turns Lobau's corps to face it, and then the Young Guard; Plancenoit is taken and retaken, and battalions of the Old Guard are sent to hold it (Siborne pp. 490–502). In the centre La Haye Sainte falls when Baring's King's German Legion garrison runs out of ammunition, and French infantry and guns come close against the Allied centre (pp. 459, 478). Positions are from Siborne's plan of the field at a quarter before eight."
+    },
+    {
+      "title": "Final repulse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maitland",
+          "kind": "infantry",
+          "points": [
+            [312, 120],
+            [384, 123]
+          ],
+          "labelAt": [347, 94],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 519–524"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Adam",
+          "kind": "infantry",
+          "points": [
+            [216, 141],
+            [283, 163]
+          ],
+          "labelAt": [192, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 527–532"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied left",
+          "kind": "infantry",
+          "points": [
+            [488, 131],
+            [523, 134],
+            [728, 163]
+          ],
+          "labelAt": [664, 128],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Zieten",
+          "kind": "infantry",
+          "points": [
+            [768, 172],
+            [821, 209]
+          ],
+          "labelAt": [869, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 538–539"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow & Pirch",
+          "kind": "infantry",
+          "points": [
+            [792, 316],
+            [770, 425],
+            [728, 516]
+          ],
+          "labelAt": [888, 417],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [480, 400],
+            [512, 425]
+          ],
+          "labelAt": [400, 438],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French right",
+          "kind": "infantry",
+          "points": [
+            [627, 322],
+            [651, 425],
+            [595, 534]
+          ],
+          "labelAt": [536, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan facing p. 550 (5 min. past 8 p.m.)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guard attack",
+          "points": [
+            [450, 331],
+            [392, 156]
+          ],
+          "labelAt": [504, 269],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 507–527"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "points": [
+            [421, 338],
+            [331, 169]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 507–527"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "52nd",
+          "points": [
+            [251, 172],
+            [341, 231]
+          ],
+          "labelAt": [216, 191],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 527–532"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "points": [
+            [536, 169],
+            [520, 297]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 553–571"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "points": [
+            [792, 198],
+            [680, 225]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 538–539"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "points": [
+            [752, 500],
+            [571, 547]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 539, 553–571"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "In the evening the Imperial Guard attacks the Allied right centre. Maitland's brigade of British Guards meets the leading column with volleys at close range, and Adam's brigade, led by the 52nd, wheels forward against the flank of the next (Siborne pp. 507–532). Zieten's Prussians arrive on Wellington's left near Smohain and Papelotte (pp. 538–539); the whole Allied line advances, the Prussians break into Plancenoit, and the French army gives way, the squares of the Old Guard covering the retreat (pp. 552–571). Positions are from Siborne's plans at a quarter before eight and five minutes past eight."
+    }
+  ]
+}

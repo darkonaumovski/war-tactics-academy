@@ -1,0 +1,438 @@
+{
+  "slug": "midway",
+  "after": "Office of Naval Intelligence, The Battle of Midway, June 3–6, 1942 (Combat Narrative, 1943), charts \"June 4th\" and \"June 5th\", with Nagumo's Detailed Battle Report No. 6",
+  "scaleNote": "Laid out after the ONI charts, north at the top: Midway lies south-east of the Japanese carriers, the American task forces north-east of Midway. Positions are those the charts give for the morning of 4 June, and ships move between phases, so this is a sketch of the day, not a track chart. At this latitude a degree of longitude is about 52 nautical miles.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Office of Naval Intelligence, The Battle of Midway, June 3–6, 1942 (Combat Narrative, 1943)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Midway/index.html",
+      "publisher": "HyperWar Foundation",
+      "supplies": "The positions and the American side: charts \"June 4th\" and \"June 5th\" with their legends, and the times in \"The enemy attack on Midway\", \"Our carrier attack on the enemy carriers\", \"The attack on the Yorktown\" and \"The fourth Japanese carrier\""
+    },
+    {
+      "title": "“The Japanese Story of the Battle of Midway”: CinC First Air Fleet (Vice Admiral Nagumo Chūichi), Detailed Battle Report No. 6, 15 June 1942, trans. ONI (1947)",
+      "url": "https://www.ibiblio.org/hyperwar/Japan/IJN/rep/Midway/Nagumo/index.html",
+      "publisher": "HyperWar Foundation",
+      "supplies": "The Japanese side: the search report, the second attack on Midway, Hiryū's strikes and her loss (part III)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Midway",
+      "points": [[616, 438]],
+      "labelBelow": true,
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"June 4th\""
+        }
+      ],
+      "confidence": "attested"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Midway attacked",
+      "units": [
+        {
+          "side": 1,
+          "label": "Nagumo's carriers",
+          "kind": "ships",
+          "points": [
+            [424, 240],
+            [476, 271]
+          ],
+          "labelAt": [315, 296],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "American carriers",
+          "kind": "ships",
+          "points": [
+            [683, 124],
+            [721, 149]
+          ],
+          "labelAt": [753, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Strike on Midway",
+          "points": [
+            [429, 236],
+            [599, 425]
+          ],
+          "labelAt": [385, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "“The enemy attack on Midway”"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Midway's aircraft",
+          "points": [
+            [627, 429],
+            [497, 271]
+          ],
+          "labelAt": [732, 324],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "chart legend 1, 3"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "At 0545 a Midway patrol plane reports many planes heading for the island, and at 0552 two carriers and the main body, 180 miles from Midway on bearing 320°. The first bombs fall on Midway at about 0630, and the island's own bombers and torpedo planes attack the carriers between about 0710 and 0830. Nagumo's report records the strike's command plane signalling that a second attack is needed, and the decision to make one. The two American carrier task forces wait north-east of Midway. Times are local, as in the ONI narrative; Nagumo's report keeps Tokyo time."
+    },
+    {
+      "title": "Search and launch",
+      "units": [
+        {
+          "side": 1,
+          "label": "Nagumo's carriers",
+          "kind": "ships",
+          "points": [
+            [424, 240],
+            [476, 271]
+          ],
+          "labelAt": [315, 296],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "American carriers",
+          "kind": "ships",
+          "points": [
+            [683, 124],
+            [721, 149]
+          ],
+          "labelAt": [753, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Strikes launched",
+          "points": [
+            [697, 142],
+            [490, 250]
+          ],
+          "labelAt": [613, 236],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "“Our carrier attack on the enemy carriers”"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "points": [
+            [683, 170],
+            [487, 268]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "“Our carrier attack on the enemy carriers”"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "While the second attack on Midway is being prepared, one of the cruiser Tone's search planes reports about ten enemy ships 240 miles north of Midway (Nagumo, part III). By 0700 the American carriers reckon the Japanese carriers 155 miles away on bearing 239°, and Enterprise and Hornet begin launching; Yorktown follows at 0838. The torpedo squadrons find the carriers first and attack from 0920 without support. They lose heavily, but they keep the carriers manoeuvring so that they cannot launch their own bombers (ONI)."
+    },
+    {
+      "title": "Carrier crisis",
+      "units": [
+        {
+          "side": 1,
+          "label": "Akagi, Kaga, Sōryū on fire",
+          "kind": "ships",
+          "points": [
+            [424, 250],
+            [476, 275]
+          ],
+          "labelAt": [315, 348],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "chart legend 5"
+            },
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Hiryū",
+          "kind": "ships",
+          "points": [[469, 212]],
+          "labelAt": [434, 187],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Enterprise & Hornet",
+          "kind": "ships",
+          "points": [
+            [683, 124],
+            [721, 149]
+          ],
+          "labelAt": [753, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Yorktown",
+          "kind": "ships",
+          "points": [[581, 245]],
+          "labelAt": [634, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Dive bombers",
+          "points": [
+            [648, 158],
+            [483, 240]
+          ],
+          "labelAt": [662, 198],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "chart legend 5"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Hiryū's first strike",
+          "points": [
+            [480, 212],
+            [571, 240]
+          ],
+          "labelAt": [551, 296],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "“The attack on the Yorktown”"
+            },
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "At 1022 Enterprise's dive bombers and at 1025 Yorktown's dive on the carriers, one of them turning into the wind to launch her planes. Akagi, Kaga and Sōryū are set on fire, with their planes on deck, and are later lost (ONI). Only Hiryū is untouched (Nagumo). Her first strike, eighteen dive bombers with fighters, reaches Yorktown at 1208 and hits her. Where Hiryū stood is this diagram's inference: the chart marks her only where she was attacked that evening."
+    },
+    {
+      "title": "Counterattack and withdrawal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hiryū",
+          "kind": "ships",
+          "points": [[460, 131]],
+          "labelAt": [403, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "chart legend 7"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Yorktown abandoned",
+          "kind": "ships",
+          "points": [[581, 245]],
+          "labelAt": [613, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "“The attack on the Yorktown”"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Enterprise & Hornet",
+          "kind": "ships",
+          "points": [
+            [683, 124],
+            [721, 149]
+          ],
+          "labelAt": [753, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Torpedo planes",
+          "points": [
+            [473, 158],
+            [574, 233]
+          ],
+          "labelAt": [446, 219],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "“The attack on the Yorktown”"
+            },
+            {
+              "source": 1,
+              "locator": "III-2"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 0,
+          "label": "Strike on Hiryū",
+          "points": [
+            [683, 124],
+            [473, 131]
+          ],
+          "labelAt": [595, 88],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 4th\""
+            },
+            {
+              "source": 0,
+              "locator": "“The fourth Japanese carrier”"
+            }
+          ],
+          "confidence": "attested"
+        },
+        {
+          "side": 1,
+          "label": "Withdrawal",
+          "points": [
+            [446, 117],
+            [333, 35]
+          ],
+          "labelAt": [359, 26],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"June 5th\""
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "Hiryū's torpedo planes hit Yorktown at about 1445, and at 1455 she is abandoned. A Yorktown search plane has already found Hiryū; Enterprise launches 24 dive bombers at 1530 and Hornet 16 at 1603, and from 1705 they hit Hiryū repeatedly and leave her in flames (ONI). She is later scuttled by a torpedo from a Japanese destroyer (Nagumo). With all four carriers lost, the Japanese striking force turns away to the north-west (ONI chart \"June 5th\")."
+    }
+  ]
+}

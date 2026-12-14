@@ -1809,6 +1809,134 @@ p.progress-transfer-message {
 .text-timeline p {
   margin-top: 5px;
 }
+/* Battle diagrams drawn from named plans (components/battle-diagram.tsx). */
+.battle-diagram {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.diagram-ground {
+  fill: #172a2e;
+}
+.diagram-terrain path {
+  fill: none;
+}
+.terrain-river path {
+  stroke: #4f88a0;
+  stroke-linejoin: round;
+}
+.terrain-coast path {
+  stroke: #6f97a4;
+}
+.terrain-sea path {
+  fill: #1c3a49;
+  stroke: #3d6474;
+}
+.terrain-land path {
+  fill: #23362f;
+  stroke: #4f6656;
+}
+.terrain-height path {
+  fill: #2e3f33;
+  stroke: #586b4f;
+}
+.terrain-wood path {
+  fill: #253f2c;
+  stroke: #3f6146;
+}
+.terrain-reef path {
+  fill: none;
+  stroke: #8fa9a8;
+}
+.terrain-road path {
+  stroke: #8a7d5e;
+}
+.terrain-town circle {
+  fill: #d8cfb6;
+}
+.terrain-camp rect {
+  fill: none;
+  stroke: #d8cfb6;
+}
+.battle-diagram text {
+  font-family: var(--font-mono);
+  paint-order: stroke;
+  stroke: #10201f;
+  stroke-linejoin: round;
+}
+.diagram-terrain text {
+  fill: #c8c0a6;
+}
+.terrain-label {
+  font-style: italic;
+}
+.unit-label {
+  fill: #f5f1e8;
+}
+.diagram-north path {
+  fill: #d8cfb6;
+}
+.diagram-north text {
+  fill: #d8cfb6;
+}
+.move-label {
+  fill: #e0bf7c;
+}
+.map-legend b {
+  display: block;
+  width: 22px;
+  border-top: 3px solid #d8cfb6;
+}
+.map-legend .line-reconstructed {
+  border-top-style: dashed;
+}
+.map-legend .line-conjectural {
+  border-top-style: dotted;
+}
+.diagram-dispute {
+  padding: 12px 15px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+}
+.diagram-dispute [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.diagram-dispute button {
+  border: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+  padding: 5px 10px;
+  font-size: 11px;
+}
+.diagram-dispute button[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.diagram-dispute p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.diagram-sources {
+  border-top: 1px solid var(--line);
+  padding: 13px 20px;
+  font-size: 11px;
+}
+.diagram-sources summary {
+  cursor: pointer;
+  color: var(--gold);
+}
+.diagram-sources p,
+.diagram-sources ol {
+  margin-top: 8px;
+  line-height: 1.6;
+}
+.diagram-sources ol {
+  padding-left: 20px;
+}
 .atlas {
   border: 1px solid var(--line);
   background: var(--panel);

@@ -8,6 +8,7 @@ import { collectionBattles, collections } from "../../data/collections";
 import { Heading, SectionTitle, Breadcrumbs, Sources } from "../ui";
 import { BattleCatalog } from "../catalogs";
 import { BattleMap } from "../battle-map";
+import { diagramFor } from "../../lib/diagrams";
 import { SaveRecord } from "../persistence-ui";
 import { lessonsForBattle } from "../../data/leadership";
 import { media } from "../../lib/media";
@@ -87,7 +88,7 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
       </div>
       {b.research ? (
         <>
-          <BattleMap battle={b} />
+          <BattleMap battle={b} diagram={diagramFor(b.slug)} />
           <div className="article-layout">
             <article>
               <span className="eyebrow">READING THE BATTLE</span>

@@ -96,3 +96,13 @@ The panel would draw the diagram where one exists: line style showing confidence
 | D11   | A source check for the text-only engagements (Korea, Japan, India, the Mongols, the Middle East, Africa, the Serbian Front) before any diagrams                                                                                                                                                                                                                                                                                                                                                                                     |
 
 After D0–D10 about 120 studies would have a battle-specific diagram, each tied to a named plan, with its uncertainties drawn rather than hidden.
+
+## Progress
+
+**Decisions taken (December 2026).** The three recommendations above were adopted: West Point maps are a cross-check only, there is no georeferencing for now, and battles without a diagram keep the conceptual panel.
+
+**D0 done.** The format is `lib/diagrams.ts` (a zod schema in a 1000 × 600 frame; every terrain feature, unit and movement names its source, a locator and a confidence level, and may belong to one alternative of a dispute), the records are in `data/diagrams/`, and the renderer is `components/battle-diagram.tsx`, drawn by the battle panel in place of the schematic when a study has a diagram. Lines are solid where a source states the placement, dashed where a historian placed it and dotted where the diagram infers it; a legend says so, a switch shows the alternatives of a dispute, each phase carries a text equivalent, and "How this diagram was drawn" lists the sources. The three pilots:
+
+- **Cannae**, after Dodge's plans (pp. 362, 368, 371) and Polybius 3.113–116, with Dodge's two theories of the Roman line as a dispute; Arnold's south-bank reading is described, not drawn. Kromayer–Veith was not needed for the pilot.
+- **Waterloo**, after Siborne's four plans in the 1900 edition (¼ past 11, ¼ to 2, ¼ before 8 and 5 minutes past 8) and his account (pp. 375–583). The National Archives plans (MPH 1/387) were not viewed and are not cited by the diagram.
+- **Midway**, after the charts "June 4th" and "June 5th" in the Office of Naval Intelligence's _Combat Narrative_ (1943) and Nagumo's report. The Naval History and Heritage Command pages the study cites carry no chart, so the ONI narrative, reproduced by HyperWar, was added as the diagram's source.

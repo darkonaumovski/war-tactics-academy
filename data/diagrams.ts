@@ -6,6 +6,10 @@ import lakeTrasimene from "./diagrams/lake-trasimene.json" with { type: "json" }
 import metaurus from "./diagrams/metaurus.json" with { type: "json" };
 import ilipa from "./diagrams/ilipa.json" with { type: "json" };
 import zama from "./diagrams/zama.json" with { type: "json" };
+import granicus from "./diagrams/granicus.json" with { type: "json" };
+import issus from "./diagrams/issus.json" with { type: "json" };
+import gaugamela from "./diagrams/gaugamela.json" with { type: "json" };
+import hydaspes from "./diagrams/hydaspes.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -21,4 +25,8 @@ export const diagrams = [
   zama,
   cynoscephalae,
   pydna,
+  granicus,
+  issus,
+  gaugamela,
+  hydaspes,
 ];

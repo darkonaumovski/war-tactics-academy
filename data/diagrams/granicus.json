@@ -1,0 +1,677 @@
+{
+  "slug": "granicus",
+  "after": "Dodge, Alexander (1890), vol. 1, plan \"Battle of the Granicus\" (p. 237), with his account after Arrian (pp. 236–245)",
+  "scaleNote": "Laid out after Dodge's plan and turned a quarter turn so that the river runs across the panel: north is to the left, the Macedonians on the near (west) bank below, the Persians on the steep far bank above. Dodge's plan has no scale. Dodge follows Arrian, in whose account Alexander attacks the same evening across the river.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The river and the lines: plan \"Battle of the Granicus\" (p. 237); the course of the battle (pp. 236–245)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Granicus",
+      "points": [
+        [29, 312],
+        [131, 293],
+        [247, 278],
+        [377, 264],
+        [522, 258],
+        [638, 268],
+        [725, 273],
+        [798, 261]
+      ],
+      "labelAt": [150, 245],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 237"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Advance to the river",
+      "units": [
+        {
+          "side": 0,
+          "label": "Parmenio's horse",
+          "kind": "cavalry",
+          "points": [
+            [220, 384],
+            [322, 365]
+          ],
+          "labelAt": [250, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 237–239"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [336, 348],
+            [595, 348]
+          ],
+          "labelAt": [465, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 237–239"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander & Companions",
+          "kind": "cavalry",
+          "points": [
+            [609, 334],
+            [658, 318],
+            [708, 302]
+          ],
+          "labelAt": [670, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 237–239"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers & Agrianians",
+          "kind": "light",
+          "points": [
+            [628, 354],
+            [725, 325]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Amyntas & Ptolemy",
+          "kind": "cavalry",
+          "points": [
+            [719, 258],
+            [757, 247]
+          ],
+          "labelAt": [760, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 237–239"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [307, 199],
+            [711, 189]
+          ],
+          "labelAt": [560, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 238, 240"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Greek mercenaries",
+          "kind": "infantry",
+          "points": [
+            [261, 80],
+            [667, 73]
+          ],
+          "labelAt": [460, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 238, 240"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Couriers bring word that the Persians hold the far bank in order of battle. Their cavalry lines the steep bank, with the Greek mercenary infantry behind it on the rising ground, where it can do nothing. Parmenio advises camping for the night, the day being far spent; Alexander, seeing the faulty Persian order, decides to force the passage at once and files his columns into line, Parmenio commanding the left and he the right (Dodge pp. 237–240)."
+    },
+    {
+      "title": "Into the river",
+      "units": [
+        {
+          "side": 0,
+          "label": "Parmenio's horse",
+          "kind": "cavalry",
+          "points": [
+            [220, 384],
+            [322, 365]
+          ],
+          "labelAt": [250, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 239–241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [336, 348],
+            [595, 348]
+          ],
+          "labelAt": [465, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 239–241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander & Companions",
+          "kind": "cavalry",
+          "points": [
+            [609, 334],
+            [658, 318],
+            [708, 302]
+          ],
+          "labelAt": [670, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 239–241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers & Agrianians",
+          "kind": "light",
+          "points": [
+            [628, 354],
+            [725, 325]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Amyntas & Ptolemy",
+          "kind": "cavalry",
+          "points": [
+            [719, 258],
+            [757, 247]
+          ],
+          "labelAt": [760, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 239–241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [307, 199],
+            [711, 189]
+          ],
+          "labelAt": [560, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 240"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Greek mercenaries",
+          "kind": "infantry",
+          "points": [
+            [261, 80],
+            [667, 73]
+          ],
+          "labelAt": [460, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 240"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Advance guard",
+          "points": [
+            [725, 254],
+            [679, 203]
+          ],
+          "labelAt": [810, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 240–241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander, obliquely",
+          "points": [
+            [674, 307],
+            [597, 215]
+          ],
+          "labelAt": [520, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 241"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Parmenio below",
+          "points": [
+            [261, 363],
+            [254, 215]
+          ],
+          "labelAt": [250, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 239, 241"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "To trumpets and the war-cry Amyntas leads the lancers, the Paeonians and a battalion of hypaspists into the fords, with Ptolemy's squadron behind. Alexander follows with the Companions, edging to the right with the line of the ford, the phalanx on his left, so that his wing falls into an oblique order. Parmenio, with the Thessalian and allied horse, crosses lower down against the Persian right (Dodge pp. 239–241)."
+    },
+    {
+      "title": "Mêlée on the bank",
+      "units": [
+        {
+          "side": 0,
+          "label": "Parmenio's horse",
+          "kind": "cavalry",
+          "points": [
+            [220, 384],
+            [322, 365]
+          ],
+          "labelAt": [250, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [336, 348],
+            [595, 348]
+          ],
+          "labelAt": [465, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander & Companions",
+          "kind": "cavalry",
+          "points": [
+            [609, 334],
+            [658, 318],
+            [708, 302]
+          ],
+          "labelAt": [670, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers & Agrianians",
+          "kind": "light",
+          "points": [
+            [628, 354],
+            [725, 325]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Amyntas & Ptolemy",
+          "kind": "cavalry",
+          "points": [
+            [719, 258],
+            [757, 247]
+          ],
+          "labelAt": [760, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [307, 199],
+            [711, 189]
+          ],
+          "labelAt": [560, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–244"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Greek mercenaries",
+          "kind": "infantry",
+          "points": [
+            [261, 80],
+            [667, 73]
+          ],
+          "labelAt": [460, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 242–244"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Phalanx crosses",
+          "points": [
+            [406, 341],
+            [399, 209]
+          ],
+          "labelAt": [395, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [537, 341],
+            [529, 209]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian horse breaks",
+          "points": [
+            [595, 177],
+            [551, 109]
+          ],
+          "labelAt": [640, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 243–244"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Persians throw their javelins from the high bank and drive the leading Macedonians back into the river. Alexander breaks his spear, kills Mithridates, Darius's son-in-law, and is saved by Clitus, who cuts off the arm of Spithridates as he strikes from behind. The landing is won, the rest of the right wing crosses, Parmenio's horse gets in on the Persian right, and the Persian cavalry breaks first where Alexander fights, then everywhere (Dodge pp. 242–244). The direction of its flight is this diagram's inference."
+    },
+    {
+      "title": "Mercenaries surrounded",
+      "units": [
+        {
+          "side": 1,
+          "label": "Greek mercenaries",
+          "kind": "infantry",
+          "points": [
+            [261, 80],
+            [667, 73]
+          ],
+          "labelAt": [460, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 237"
+            },
+            {
+              "source": 0,
+              "locator": "p. 244"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "points": [
+            [464, 203],
+            [464, 99]
+          ],
+          "labelAt": [470, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 244"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Companions",
+          "points": [
+            [703, 189],
+            [703, 46],
+            [645, 46]
+          ],
+          "labelAt": [700, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 244"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Thessalians",
+          "points": [
+            [239, 203],
+            [235, 46],
+            [283, 46]
+          ],
+          "labelAt": [230, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 244"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Asiatic infantry flees. The Greek mercenaries stand in close order and ask for quarter, which Alexander refuses. The phalanx attacks them in front, the cavalry of the right closes on one flank and the Thessalians ride round the other; they are cut down where they stand and two thousand are taken. Alexander's horse is killed under him in this last attack (Dodge p. 244). The lines of the encirclement are this diagram's inference."
+    }
+  ]
+}

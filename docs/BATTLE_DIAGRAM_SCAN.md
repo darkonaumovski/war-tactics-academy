@@ -114,3 +114,10 @@ After D0–D10 about 120 studies would have a battle-specific diagram, each tied
 - **Lake Trasimene** as a dispute, on Kromayer and Veith's 1 : 50,000 map (Blatt 4, Karte 2): the plain of Tuoro after the same plate's inset of Fuchs's reading, and Dodge's second plain between Passignano and Torricella after his plan (vol. 1 p. 301) and account. Kromayer and Veith's own reconstruction is not drawn.
 
 The renderer now draws a north arrow only where the orientation is known, from a north point or from the places the plan shows (Ilipa, Zama and Cynoscephalae have neither). Dodge's list of illustrations is a page early for the Trebia (it gives 267; the plan is on 268) and Trasimene (300; the plan is on 301).
+
+**D2 done.** Four diagrams for Alexander, all after Dodge's _Alexander_ (1890) and his accounts, which follow Arrian:
+
+- **The Granicus** after his plan (vol. 1 p. 237), which has a north point; turned a quarter turn so that the river runs across the panel.
+- **Issus** after his two plans, before the battle and of Alexander's manœuvre (vol. 1 pp. 305 and 311), the second fitted to the first by the river; drawn north up, as the sea on the west shows.
+- **Gaugamela** after his four plans of "Arbela" (vol. 2 pp. 370, 376, 379 and 383), fitted to one another by the Persian line; the opening plan shows only the Macedonians, so the Persian line in the first phase is placed from the later plans.
+- **The Hydaspes** on his map of the river after Cunningham (vol. 2 p. 546), with the battle from his separate plan (p. 556) drawn larger than the map's scale, as for the Metaurus.

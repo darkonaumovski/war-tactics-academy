@@ -1,0 +1,601 @@
+{
+  "slug": "issus",
+  "after": "Dodge, Alexander (1890), vol. 1, plans \"Issus before the Battle\" (p. 305) and \"Issus (Alexander's manœuvre)\" (p. 311), with his account after Arrian (pp. 298–318)",
+  "scaleNote": "Laid out after Dodge's plans, north at the top as the sea on the west shows: the foothills to the east, and the Pinarus between the armies. Dodge gives the plain at the Pinarus as then about a mile and a half wide (p. 305). His plans have no scale; the second is fitted to the first by the river, so the later positions are approximate.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the lines: plans \"Issus before the Battle\" (p. 305) and \"Issus (Alexander's manœuvre)\" (p. 311); the course of the campaign and battle (pp. 298–318)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Gulf of Issus",
+      "points": [
+        [65, 52],
+        [68, 286],
+        [59, 416],
+        [52, 600]
+      ],
+      "labelAt": [0, 507],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 305"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Pinarus",
+      "points": [
+        [72, 286],
+        [195, 276],
+        [286, 263],
+        [351, 244],
+        [410, 185],
+        [449, 124],
+        [481, 52]
+      ],
+      "labelAt": [410, 286],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 305"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Persian camp",
+      "points": [[221, 124]],
+      "labelAt": [143, 114],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "pp. 304, 317"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Darius behind the lines",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Darius by the Amanic Gates",
+          "points": [
+            [520, 39],
+            [377, 91],
+            [241, 143]
+          ],
+          "labelAt": [403, 59],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Boat sent to look",
+          "points": [
+            [33, 600],
+            [33, 338]
+          ],
+          "labelAt": [104, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander marches back",
+          "points": [
+            [221, 600],
+            [221, 507]
+          ],
+          "labelAt": [351, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 303–304"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Darius crosses the mountains by the Amanic Gates and comes down behind Alexander, reaching Issus on the day Alexander camps at Myriandrus; he kills the Macedonian sick he finds there and moves forward to the Pinarus. Alexander, loath to believe it, sends Companions up the coast in a fast boat to look, then countermarches by night to the seashore pass and at dawn marches north into the narrowing plain (Dodge pp. 301–304). The routes are this diagram's inference."
+    },
+    {
+      "title": "Deployment on the Pinarus",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mercenaries & Cardaces",
+          "kind": "infantry",
+          "points": [
+            [163, 257],
+            [338, 251]
+          ],
+          "labelAt": [117, 273],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [78, 237],
+            [156, 237]
+          ],
+          "labelAt": [13, 237],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian levies",
+          "kind": "infantry",
+          "points": [
+            [78, 204],
+            [351, 208]
+          ],
+          "labelAt": [215, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Force on the hills",
+          "kind": "infantry",
+          "points": [
+            [338, 189],
+            [390, 137],
+            [449, 98]
+          ],
+          "labelAt": [507, 156],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Screen, recalled",
+          "kind": "light",
+          "points": [
+            [91, 319],
+            [351, 312]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305, 307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Thessalians & allies",
+          "kind": "cavalry",
+          "points": [
+            [75, 423],
+            [130, 423]
+          ],
+          "labelAt": [33, 481],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 304, 307–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx & hypaspists",
+          "kind": "infantry",
+          "points": [
+            [133, 423],
+            [270, 423]
+          ],
+          "labelAt": [208, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 304, 307–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Companions",
+          "kind": "cavalry",
+          "points": [
+            [273, 423],
+            [319, 423]
+          ],
+          "labelAt": [358, 481],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 304, 307–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "light",
+          "points": [
+            [85, 403],
+            [143, 403]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "light",
+          "points": [
+            [254, 397],
+            [371, 397]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Greek mercenaries",
+          "kind": "infantry",
+          "points": [
+            [169, 507],
+            [202, 507]
+          ],
+          "labelAt": [185, 533],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 305"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 304, 307–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Screen withdraws",
+          "points": [
+            [221, 315],
+            [221, 267]
+          ],
+          "labelAt": [390, 309],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 307"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Darius throws thirty thousand horse and twenty thousand light foot across the river as a screen and forms behind the Pinarus, its steep north bank his ditch: the Greek mercenaries in the centre, Cardaces on either side, the levies behind, a force on the hills to threaten Alexander's right. He then recalls the screen and, finding cavalry useless near the hills, masses it on his right by the sea. Alexander's column unfolds into line as the plain widens, the phalanx in the centre, the Companions on the right; seeing the Persian horse moving toward the sea, he sends his Thessalians over to the left (Dodge pp. 304–309, with his plan)."
+    },
+    {
+      "title": "Charge on the right",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian left",
+          "kind": "infantry",
+          "points": [
+            [329, 197],
+            [450, 109],
+            [571, 28]
+          ],
+          "labelAt": [533, 16],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mercenaries & Cardaces",
+          "kind": "infantry",
+          "points": [
+            [80, 254],
+            [354, 254]
+          ],
+          "labelAt": [156, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [99, 294],
+            [176, 383]
+          ],
+          "labelAt": [33, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            },
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Thessalians",
+          "kind": "cavalry",
+          "points": [
+            [128, 386],
+            [209, 354]
+          ],
+          "labelAt": [130, 416],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            },
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [209, 338],
+            [289, 305],
+            [354, 299]
+          ],
+          "labelAt": [286, 351],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Companions",
+          "kind": "cavalry",
+          "points": [
+            [370, 205],
+            [383, 262]
+          ],
+          "labelAt": [449, 241],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 311–312"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander's charge",
+          "points": [
+            [378, 254],
+            [341, 197]
+          ],
+          "labelAt": [436, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 311"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 311–312"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mercenaries into the gap",
+          "points": [
+            [289, 257],
+            [313, 302]
+          ],
+          "labelAt": [351, 276],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 313"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [144, 310],
+            [160, 363]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At a signal the Macedonian right, led by Alexander and the agema, dashes into the river at the double; the Persian left gives way at once, and Alexander falls on the flank of the Greek mercenaries in Darius's centre. But the phalanx, crossing where the bank is steep and staked, opens a gap toward its right, and the mercenaries attack into it; the fight is desperate until the phalanx regains its ground. By the sea the Persian cavalry crosses and presses the outnumbered Thessalians hard, but they hold (Dodge pp. 310–314, with his plan)."
+    },
+    {
+      "title": "Flight and pursuit",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Darius flees",
+          "points": [
+            [221, 221],
+            [215, 117],
+            [221, 39]
+          ],
+          "labelAt": [156, 46],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [260, 286],
+            [247, 117]
+          ],
+          "labelAt": [312, 156],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 315–316"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Cavalry breaks",
+          "points": [
+            [144, 334],
+            [85, 156]
+          ],
+          "labelAt": [39, 182],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 315–316"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander cuts his way toward Darius's chariot in the centre. Darius flees, first in a lighter chariot and then on a mare kept ready, and the Persian left and centre dissolve after him; the cavalry by the sea, seeing the king gone, breaks too, pursued by the Thessalians. Eight thousand Greek mercenaries cut their way out; the Persian camp, where Darius's family had been left, is taken (Dodge pp. 315–317). The lines of flight are this diagram's inference."
+    }
+  ]
+}

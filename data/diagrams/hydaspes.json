@@ -1,0 +1,460 @@
+{
+  "slug": "hydaspes",
+  "after": "Dodge, Alexander (1890), vol. 2: the map \"Topography of the Hydaspes, after Cunningham\" (p. 546) and the plan \"Battle of the Hydaspes\" (p. 556), with his account after Arrian (pp. 543–561)",
+  "scaleNote": "Laid out after Dodge's map, which follows Cunningham's survey of the river near Jalalpur: Alexander's camp on the high right bank, Porus on the plain across the main channel, and the river bending north-east upstream. The map has no north point, so none is drawn. The battle in the last phase follows Dodge's separate plan of it and is drawn larger than the map's scale.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The river and the camps: map \"Topography of the Hydaspes, after Cunningham\" (p. 546); the battle: plan \"Battle of the Hydaspes\" (p. 556); the course of the campaign (pp. 543–561)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Hydaspes",
+      "points": [
+        [722, 20],
+        [702, 124],
+        [670, 228],
+        [631, 299],
+        [598, 384],
+        [527, 436],
+        [436, 468],
+        [306, 507],
+        [176, 540],
+        [33, 585]
+      ],
+      "labelAt": [72, 568],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 546"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jalalpur",
+      "points": [[280, 468]],
+      "labelAt": [221, 446],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 546"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Feints on the river",
+      "units": [
+        {
+          "side": 0,
+          "label": "Alexander's camp",
+          "kind": "infantry",
+          "points": [
+            [111, 501],
+            [358, 501]
+          ],
+          "labelAt": [189, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 544"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Porus",
+          "kind": "infantry",
+          "points": [
+            [228, 579],
+            [410, 579]
+          ],
+          "labelAt": [319, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Feints",
+          "points": [
+            [189, 511],
+            [358, 494]
+          ],
+          "labelAt": [280, 533],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 544–545"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Porus follows",
+          "points": [
+            [280, 589],
+            [403, 579]
+          ],
+          "labelAt": [449, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "It is May, and the river is swollen with Himalayan snow-melt and rain. Alexander makes feint after feint, often by night, up and down the bank; at first Porus marches his elephants out to meet each one, until, worn out, he stays in camp and merely watches the likely crossings (Dodge pp. 543–546). The arrows only stand for the feints, which were made at many places."
+    },
+    {
+      "title": "Crossing in the storm",
+      "units": [
+        {
+          "side": 0,
+          "label": "Craterus in the camp",
+          "kind": "infantry",
+          "points": [
+            [111, 501],
+            [358, 501]
+          ],
+          "labelAt": [189, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 547"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Porus",
+          "kind": "infantry",
+          "points": [
+            [228, 579],
+            [410, 579]
+          ],
+          "labelAt": [319, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 550"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hidden march upstream",
+          "points": [
+            [358, 459],
+            [462, 397],
+            [540, 347],
+            [579, 308]
+          ],
+          "labelAt": [384, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 547–548"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Across by the island",
+          "points": [
+            [579, 308],
+            [624, 338],
+            [598, 403]
+          ],
+          "labelAt": [696, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 548–550"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander picks a crossing seventeen miles upstream, at a wooded headland screened by a wooded island. Leaving Craterus in the main camp with orders to cross only if Porus is beaten or moves his army and elephants away, he marches the Companion cavalry, the eastern horse and horse-archers, the hypaspists, two brigades of the phalanx and the archers and Agrianians up the river by a route well back from it, unseen. The night is wild with thunder and rain; at dawn the army crosses to the island unseen, finds a deep, swollen channel still between it and the far bank, and wades through it with difficulty (Dodge pp. 547–550). The line of the crossing is this diagram's inference."
+    },
+    {
+      "title": "Porus's son",
+      "units": [
+        {
+          "side": 1,
+          "label": "Porus",
+          "kind": "infantry",
+          "points": [
+            [228, 579],
+            [410, 579]
+          ],
+          "labelAt": [319, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 550"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's force",
+          "kind": "cavalry",
+          "points": [
+            [546, 410],
+            [598, 397]
+          ],
+          "labelAt": [670, 416],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 550–551"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Porus's son",
+          "points": [
+            [384, 572],
+            [475, 501],
+            [533, 442]
+          ],
+          "labelAt": [501, 553],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 551–552"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Porus marches out",
+          "points": [
+            [319, 589],
+            [462, 579],
+            [514, 546]
+          ],
+          "labelAt": [371, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 546"
+            },
+            {
+              "source": 0,
+              "locator": "p. 552"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Porus sends his son with two thousand horse and a hundred and twenty chariots to hold the Macedonians. Alexander, seeing no army behind them, charges with the Companions; the Indian formation breaks, Porus's son is killed with four hundred men, and the heavy chariots, bogged in the wet ground, are taken. Porus, leaving a few elephants to watch Craterus, marches out with his army to meet Alexander on the plain (Dodge pp. 551–552). The routes are this diagram's inference."
+    },
+    {
+      "title": "Cavalry and elephants",
+      "units": [
+        {
+          "side": 1,
+          "label": "Indian infantry",
+          "kind": "infantry",
+          "points": [
+            [380, 546],
+            [543, 546]
+          ],
+          "labelAt": [462, 578],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            },
+            {
+              "source": 0,
+              "locator": "p. 553"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [375, 535],
+            [543, 535]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            },
+            {
+              "source": 0,
+              "locator": "p. 553"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Chariots",
+          "kind": "cavalry",
+          "points": [
+            [543, 532],
+            [584, 533]
+          ],
+          "labelAt": [616, 519],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [389, 521],
+            [439, 521]
+          ],
+          "labelAt": [411, 508],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's horse",
+          "kind": "cavalry",
+          "points": [
+            [325, 541],
+            [343, 569],
+            [366, 596]
+          ],
+          "labelAt": [270, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            },
+            {
+              "source": 0,
+              "locator": "p. 553"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Coenus's ride",
+          "points": [
+            [516, 369],
+            [589, 391],
+            [584, 446],
+            [580, 501],
+            [571, 555],
+            [543, 578],
+            [462, 592],
+            [398, 582],
+            [371, 573]
+          ],
+          "labelAt": [625, 446],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 556, 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [489, 359],
+            [416, 446],
+            [361, 537]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 556"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Porus draws up his two hundred elephants a hundred feet apart in front of his infantry, with chariots and cavalry on the flanks. Alexander will not send his horse at the elephants; he leads his cavalry against the Indian left, with the phalanx refused, and sends Coenus by a hidden circuit toward the Indian right. When Porus moves the cavalry of his right across to his left, Coenus rides behind the Indian line and takes it in the rear. The Indian cavalry is destroyed, the chariots prove useless, and the elephants, at first deadly, are driven back on their own infantry. After eight hours Porus is taken, and Alexander makes him his friend and viceroy (Dodge pp. 553–561, with his plan of the battle)."
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "slug": "gaugamela",
+  "after": "Dodge, Alexander (1890), vol. 2, the four plans of \"Arbela\" (pp. 370, 376, 379 and 383), with his account after Arrian (pp. 356–388)",
+  "scaleNote": "Laid out after Dodge's plans, which have no scale or north point: the Persian army above, the Macedonians below with their camp behind them. Dodge draws each phase separately; here they are fitted to one another by the Persian line, and the opening position, which he draws larger and without the Persians, is fitted beneath it, so the distances between the armies are approximate.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The lines and movements: the plans \"Position of Troops before the opening of the Battle of Arbela\" (p. 370) and \"Arbela (second phase)\", \"(third phase)\" and \"(fourth phase)\" (pp. 376, 379, 383); the course of the campaign and battle (pp. 356–388)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "camp",
+      "label": "Macedonian camp",
+      "points": [[319, 479]],
+      "labelAt": [450, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 379"
+        },
+        {
+          "source": 0,
+          "locator": "p. 380"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Approach and omens",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian front",
+          "kind": "infantry",
+          "points": [
+            [87, 104],
+            [848, 104]
+          ],
+          "labelAt": [848, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 368–369"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Persian second line",
+          "kind": "infantry",
+          "points": [
+            [87, 58],
+            [848, 58]
+          ],
+          "labelAt": [457, 36],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 368–369"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Thessalians & Greek horse",
+          "kind": "cavalry",
+          "points": [
+            [193, 203],
+            [267, 203]
+          ],
+          "labelAt": [184, 179],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [267, 203],
+            [432, 203]
+          ],
+          "labelAt": [349, 183],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Companions",
+          "kind": "cavalry",
+          "points": [
+            [432, 203],
+            [562, 203]
+          ],
+          "labelAt": [497, 183],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flying column",
+          "kind": "cavalry",
+          "points": [
+            [193, 238],
+            [193, 307]
+          ],
+          "labelAt": [132, 274],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flying column",
+          "kind": "cavalry",
+          "points": [
+            [536, 262],
+            [536, 313]
+          ],
+          "labelAt": [610, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [180, 338],
+            [249, 338]
+          ],
+          "labelAt": [214, 361],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [488, 340],
+            [523, 383]
+          ],
+          "labelAt": [445, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Alexander crosses the Tigris unopposed. While his army rests after the crossing the moon is totally eclipsed, and his soothsayer Aristander reads it as a good omen: it is the moon, the goddess of the peoples under Persian rule, that is darkened (Dodge pp. 356–358). Darius waits on a plain levelled for his cavalry and two hundred scythed chariots, and, expecting a night attack, keeps his men under arms all night. At dawn the Macedonians deploy, the Companions on the right, Parmenio and the Thessalians on the left, and, because the Persians far outflank them, two flying columns stand behind the wings to face outward or to the rear as needed (pp. 362–372, with Dodge's plan of the opening position). Dodge's opening plan shows only the Macedonians; the Persian line here is placed from his later plans."
+    },
+    {
+      "title": "Drift to the right",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian front",
+          "kind": "infantry",
+          "points": [
+            [87, 104],
+            [848, 104]
+          ],
+          "labelAt": [848, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian second line",
+          "kind": "infantry",
+          "points": [
+            [87, 58],
+            [848, 58]
+          ],
+          "labelAt": [457, 36],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Parmenio",
+          "kind": "cavalry",
+          "points": [
+            [196, 167],
+            [261, 167]
+          ],
+          "labelAt": [225, 203],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's wing",
+          "kind": "infantry",
+          "points": [
+            [392, 210],
+            [457, 189],
+            [537, 162]
+          ],
+          "labelAt": [413, 254],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bessus",
+          "kind": "cavalry",
+          "points": [
+            [587, 297],
+            [660, 363]
+          ],
+          "labelAt": [711, 319],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            },
+            {
+              "source": 0,
+              "locator": "p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scythed chariots",
+          "kind": "light",
+          "points": [
+            [348, 145],
+            [399, 145]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Taking ground to the right",
+          "points": [
+            [457, 225],
+            [558, 203]
+          ],
+          "labelAt": [645, 276],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 375"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Chariots charge",
+          "points": [
+            [373, 148],
+            [392, 189]
+          ],
+          "labelAt": [290, 138],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [740, 138],
+            [703, 247],
+            [645, 305]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 376"
+            },
+            {
+              "source": 0,
+              "locator": "p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "To keep clear of the ground the Persians have prepared, Alexander takes ground to the right, and Darius's line edges left to follow. Darius sends Bessus's cavalry round the Macedonian right, where the flying column and the cavalry of the right hold it in a stubborn fight, and launches his scythed chariots. The light troops meet them with arrows, stones and javelins and kill the drivers, many pass through ranks opened for them and are taken in the rear, and others turn back on their own lines, so that the chariots achieve little (Dodge pp. 374–377, with his plan)."
+    },
+    {
+      "title": "The gap",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian line",
+          "kind": "infantry",
+          "points": [
+            [87, 102],
+            [885, 102]
+          ],
+          "labelAt": [769, 138],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's wedge",
+          "kind": "cavalry",
+          "points": [
+            [508, 181],
+            [566, 138]
+          ],
+          "labelAt": [624, 203],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 378–379"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mazaeus",
+          "kind": "cavalry",
+          "points": [
+            [131, 203],
+            [152, 261]
+          ],
+          "labelAt": [73, 189],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            },
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Left of the phalanx",
+          "kind": "infantry",
+          "points": [
+            [189, 244],
+            [312, 244]
+          ],
+          "labelAt": [254, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            },
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bessus",
+          "kind": "cavalry",
+          "points": [
+            [653, 174],
+            [711, 218]
+          ],
+          "labelAt": [754, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [537, 160],
+            [450, 104]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 378–379"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Darius flees",
+          "points": [
+            [439, 87],
+            [479, 0]
+          ],
+          "labelAt": [522, 15],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 379"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Raid on the camp",
+          "points": [
+            [319, 109],
+            [334, 261],
+            [341, 406]
+          ],
+          "labelAt": [421, 363],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 379"
+            },
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Persian first line, edging left after Alexander, opens a gap near Darius. Alexander forms the Companions and the brigades of Coenus and Perdiccas into a wedge and drives it into the gap; Darius, his charioteer killed, turns and flees, and the Persian centre and left begin to melt away. But Parmenio, held by Mazaeus's attack, cannot follow the drift right, so a gap opens in the Macedonian line too, and Persian cavalry rides through it to the camp, where the Thracian foot fight at the stockade (Dodge pp. 378–381, with his plan)."
+    },
+    {
+      "title": "Left wing and pursuit",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian line breaking",
+          "kind": "infantry",
+          "points": [
+            [87, 102],
+            [442, 102],
+            [645, 33],
+            [848, 4]
+          ],
+          "labelAt": [225, 77],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander & Companions",
+          "kind": "cavalry",
+          "points": [
+            [341, 251],
+            [428, 251]
+          ],
+          "labelAt": [486, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            },
+            {
+              "source": 0,
+              "locator": "p. 383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [247, 244],
+            [319, 244]
+          ],
+          "labelAt": [261, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mazaeus",
+          "kind": "cavalry",
+          "points": [
+            [73, 222],
+            [131, 186]
+          ],
+          "labelAt": [109, 157],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            },
+            {
+              "source": 0,
+              "locator": "p. 383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bessus",
+          "kind": "cavalry",
+          "points": [
+            [754, 128],
+            [834, 200]
+          ],
+          "labelAt": [877, 229],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            },
+            {
+              "source": 0,
+              "locator": "p. 382"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander rides back",
+          "points": [
+            [442, 110],
+            [399, 186],
+            [377, 236]
+          ],
+          "labelAt": [544, 171],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 383"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 382–383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit to Arbela",
+          "points": [
+            [486, 84],
+            [515, 0]
+          ],
+          "labelAt": [645, 19],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 367, 386–388"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Parmenio, hard pressed, sends to Alexander for help. Alexander gives up the pursuit for the moment and gallops back with the Companions; he meets the Persian cavalry coming back from the camp with the left's reserves at their heels, and in the hardest fighting of the day destroys it. Mazaeus is beaten, Bessus has drawn off, and the whole Persian army is in flight. Alexander pursues and reaches Arbela, seventy miles off, the next day (Dodge pp. 382–388, with his plan)."
+    }
+  ]
+}

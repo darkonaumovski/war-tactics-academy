@@ -247,18 +247,21 @@ export function BattleDiagram({
           );
         })}
       </g>
-      <g
-        className="diagram-north"
-        transform={`translate(${box.x + box.width - 50 * s} ${box.y + 60 * s}) rotate(${diagram.north ?? 0})`}
-        aria-hidden="true"
-      >
-        <path
-          d={`M0 ${-26 * s} L${9 * s} ${10 * s} L0 ${4 * s} L${-9 * s} ${10 * s} Z`}
-        />
-        <text y={-32 * s} textAnchor="middle" style={font(22)}>
-          N
-        </text>
-      </g>
+      {/* Only where the diagram knows its orientation. */}
+      {diagram.north !== undefined && (
+        <g
+          className="diagram-north"
+          transform={`translate(${box.x + box.width - 50 * s} ${box.y + 60 * s}) rotate(${diagram.north})`}
+          aria-hidden="true"
+        >
+          <path
+            d={`M0 ${-26 * s} L${9 * s} ${10 * s} L0 ${4 * s} L${-9 * s} ${10 * s} Z`}
+          />
+          <text y={-32 * s} textAnchor="middle" style={font(22)}>
+            N
+          </text>
+        </g>
+      )}
       <g className="diagram-units">
         {units.map((u, i) => {
           const dash = scaleDash(UNIT_DASH[u.confidence], s);

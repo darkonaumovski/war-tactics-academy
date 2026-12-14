@@ -43,13 +43,30 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the pilot battles and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 and D1 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "cannae",
+    "cynoscephalae",
+    "ilipa",
+    "lake-trasimene",
+    "metaurus",
     "midway",
+    "pydna",
+    "trebia",
     "waterloo",
+    "zama",
   ]);
   expect(diagramFor("gaugamela")).toBeUndefined();
+});
+
+it("draws a north arrow only where the diagram knows its orientation", () => {
+  const draw = (slug: string) =>
+    renderToStaticMarkup(
+      createElement(BattleDiagram, { diagram: diagramFor(slug)!, phase: 0 }),
+    );
+  expect(diagramFor("ilipa")!.north).toBeUndefined();
+  expect(draw("ilipa")).not.toContain("diagram-north");
+  expect(draw("trebia")).toContain("diagram-north");
 });
 
 it("shows a disputed placement only for its chosen alternative", () => {

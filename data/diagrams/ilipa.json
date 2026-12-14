@@ -1,0 +1,703 @@
+{
+  "slug": "ilipa",
+  "after": "Dodge, Hannibal (1891), vol. 2, plan \"Battle of Bæcula\" (p. 568), which is his name for Ilipa, with his account (pp. 566–570) and Polybius, Histories 11.21–24",
+  "scaleNote": "Laid out after Dodge's plan: the Carthaginian camp on the slope above the valley, the Roman camp on the opposite slope, and a small tributary of the Baetis on the left. Dodge's plan carries no scale or north point, so the arrow is omitted; Scipio's wings struck when about two hundred paces from the enemy (Dodge p. 569).",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 2",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the camps and the lines: plan \"Battle of Bæcula\" (p. 568); the course of the battle (pp. 566–570)"
+    },
+    {
+      "title": "Polybius, Histories, Book 11 (Loeb translation by W. R. Paton)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11*.html",
+      "publisher": "LacusCurtius, University of Chicago",
+      "supplies": "The attack on the Roman camp, the days of display, the early attack and the storm (11.21–24)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "points": [
+        [246, 6],
+        [210, 36],
+        [252, 144],
+        [228, 240],
+        [120, 288],
+        [84, 396],
+        [24, 552]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Carthaginian camp",
+      "points": [[378, 126]],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 566"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Roman camp",
+      "points": [[420, 562]],
+      "labelBelow": true,
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 567"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The camp attacked",
+      "units": [
+        {
+          "side": 0,
+          "label": "Romans making camp",
+          "kind": "infantry",
+          "points": [
+            [372, 528],
+            [468, 528]
+          ],
+          "labelAt": [576, 518],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.21"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Mago & Masinissa",
+          "points": [
+            [372, 150],
+            [396, 324],
+            [414, 492]
+          ],
+          "labelAt": [264, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.21"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hidden horse",
+          "points": [
+            [624, 552],
+            [528, 504],
+            [456, 468]
+          ],
+          "labelAt": [654, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.21"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "As the Romans are making their camp, Mago and Masinissa charge them with their cavalry. Scipio has kept a body of horse in hiding; the foot holds the Carthaginians in front, the Roman cavalry takes them in flank, and they are driven back to their own camp with loss (Polybius 11.21; Dodge p. 567). Where the Roman horse lay hidden is this diagram's inference."
+    },
+    {
+      "title": "Days of display",
+      "units": [
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [204, 324],
+            [366, 306]
+          ],
+          "labelAt": [276, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [378, 302],
+            [518, 282]
+          ],
+          "labelAt": [444, 264],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [528, 282],
+            [710, 246]
+          ],
+          "labelAt": [624, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spanish allies",
+          "kind": "infantry",
+          "points": [
+            [228, 470],
+            [348, 458]
+          ],
+          "labelAt": [252, 499],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [360, 456],
+            [528, 432]
+          ],
+          "labelAt": [444, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Spanish allies",
+          "kind": "infantry",
+          "points": [
+            [540, 428],
+            [684, 406]
+          ],
+          "labelAt": [642, 439],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 567"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "For several days the armies draw up in front of their camps without fighting. Hasdrubal always comes out late, with his Africans in the centre and his Spaniards on the wings; Scipio, also late, puts his Romans in the centre and his Spanish allies on the wings, until both camps take this to be the order of the coming battle (Polybius 11.22; Dodge p. 567). The Carthaginian line is drawn where Dodge's plan places it; the Roman line of those days is this diagram's inference."
+    },
+    {
+      "title": "The reversed line",
+      "units": [
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [204, 324],
+            [366, 306]
+          ],
+          "labelAt": [276, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [378, 302],
+            [518, 282]
+          ],
+          "labelAt": [444, 264],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [528, 282],
+            [710, 246]
+          ],
+          "labelAt": [624, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 1,
+              "locator": "11.22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Romans",
+          "kind": "infantry",
+          "points": [
+            [230, 358],
+            [302, 377],
+            [374, 398]
+          ],
+          "labelAt": [252, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 568–569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [408, 394],
+            [552, 372]
+          ],
+          "labelAt": [480, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Romans",
+          "kind": "infantry",
+          "points": [
+            [570, 362],
+            [624, 330],
+            [686, 288]
+          ],
+          "labelAt": [720, 336],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 568–569"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Out at dawn, fed",
+          "points": [
+            [420, 534],
+            [456, 468],
+            [480, 420]
+          ],
+          "labelAt": [576, 492],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "11.22"
+            },
+            {
+              "source": 0,
+              "locator": "p. 568"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the day he means to fight, Scipio has his men fed at dawn and sends his cavalry and light troops up to the Carthaginian camp, so that Hasdrubal's men must arm and form without breakfast. Behind the skirmish Scipio forms with his Romans on the wings and his Spaniards in the centre, too late for Hasdrubal to change his own order (Polybius 11.22; Dodge pp. 568–569)."
+    },
+    {
+      "title": "The wings",
+      "units": [
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [204, 324],
+            [366, 306]
+          ],
+          "labelAt": [276, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 569–570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [378, 302],
+            [518, 282]
+          ],
+          "labelAt": [444, 264],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 569–570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Spaniards",
+          "kind": "infantry",
+          "points": [
+            [528, 282],
+            [710, 246]
+          ],
+          "labelAt": [624, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 569–570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Romans",
+          "kind": "infantry",
+          "points": [
+            [230, 358],
+            [302, 377],
+            [374, 398]
+          ],
+          "labelAt": [252, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spaniards held back",
+          "kind": "infantry",
+          "points": [
+            [408, 394],
+            [552, 372]
+          ],
+          "labelAt": [480, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Romans",
+          "kind": "infantry",
+          "points": [
+            [570, 362],
+            [624, 330],
+            [686, 288]
+          ],
+          "labelAt": [720, 336],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Legions strike the wings",
+          "points": [
+            [312, 374],
+            [306, 324]
+          ],
+          "labelAt": [192, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [630, 329],
+            [630, 266]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Horse & light foot",
+          "points": [
+            [348, 446],
+            [144, 420],
+            [168, 330]
+          ],
+          "labelAt": [108, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [624, 414],
+            [780, 312],
+            [744, 242]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Two hundred paces from the enemy, Scipio's centre keeps a slow pace while the wings oblique outward at speed and strike the Carthaginian Spaniards at the ends of the line, and the cavalry and light infantry go round both flanks. His own Spaniards, held back, pin the African centre without engaging it. The Carthaginian wings and their cavalry are broken, the wounded elephants turn back on their own line, and the Africans, never engaged, fall back in good order (Dodge pp. 569–570, with his plan)."
+    },
+    {
+      "title": "Rain, desertion and pursuit",
+      "units": [
+        {
+          "side": 1,
+          "label": "Africans",
+          "kind": "infantry",
+          "points": [
+            [348, 228],
+            [492, 210]
+          ],
+          "labelAt": [516, 186],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 570"
+            },
+            {
+              "source": 1,
+              "locator": "11.24"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Back to the camp",
+          "points": [
+            [432, 276],
+            [408, 168]
+          ],
+          "labelAt": [252, 192],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "11.24"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [456, 384],
+            [444, 264]
+          ],
+          "labelAt": [576, 288],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "11.24"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the heat of the day the hungry Carthaginians give way, first step by step, then in a body to the foot of their hill, and then in rout. Their camp is saved only by a sudden storm of heavy, continuous rain that stops the Romans (Polybius 11.24). Nearly all of Hasdrubal's Spanish allies then desert him; Scipio follows his retreat down the right bank of the Baetis, attacks him again near its mouth, and Hasdrubal escapes by sea to Gades (Dodge p. 570)."
+    }
+  ]
+}

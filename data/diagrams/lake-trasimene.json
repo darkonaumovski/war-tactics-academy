@@ -1,0 +1,726 @@
+{
+  "slug": "lake-trasimene",
+  "after": "the ground of Kromayer and Veith's Schlachten-Atlas, Römische Abteilung Blatt 4, Karte 2, with two readings of the site: Fuchs's, from the same plate's inset 4, and Dodge's, from his plan (Hannibal, vol. 1, p. 301) and account (pp. 287–306)",
+  "scaleNote": "Laid out after Kromayer and Veith's map of the north and east shores of the lake (1 : 50,000), north at the top: Borghetto at the west end, Tuoro on the plain behind the north shore, the headland at Passignano, and Torricella at the south end of the second plain. Dodge's positions are placed on this ground from his sketch plan and his description, so they are less exact than the map itself. Kromayer and Veith's own reconstruction, drawn on the same map, is not reproduced here.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The ground: Römische Abteilung Blatt 4, Karte 2, \"Schlacht am Trasimenischen See\"; the reading of Fuchs and others: inset Karte 4"
+    },
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 1",
+      "url": "https://archive.org/details/hannibalhistoryo01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "His reading of the site and the dispositions: plan \"Battle of Lake Trasimene\" (p. 301); the march and the battle (pp. 287–306)"
+    }
+  ],
+  "dispute": {
+    "question": "Where did Hannibal spring the trap?",
+    "options": [
+      {
+        "id": "tuoro",
+        "label": "The plain of Tuoro",
+        "note": "The usual site: the Romans enter by the defile at Borghetto and are caught on the plain between the hills of Tuoro and the north shore, with Hannibal's heavy infantry blocking the far end below Passignano. Kromayer and Veith draw this as the reading of Fuchs and others; Dodge says it is the field shown to tourists.",
+        "refs": [
+          {
+            "source": 0,
+            "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+          },
+          {
+            "source": 1,
+            "locator": "p. 299"
+          }
+        ]
+      },
+      {
+        "id": "passignano",
+        "label": "Dodge: south of Passignano",
+        "note": "Dodge, who walked the ground, puts the trap on the second, narrower plain between the headland at Passignano and the hill at Torricella, with Hannibal's camp in view on that hill and the Numidians and Gauls hidden at the Passignano end. He holds that only this plain fits Polybius and Livy: an entrance defile, a narrow plain and a hill closing the exit.",
+        "refs": [
+          {
+            "source": 1,
+            "locator": "pp. 299–301"
+          },
+          {
+            "source": 1,
+            "locator": "plan p. 301"
+          }
+        ]
+      }
+    ]
+  },
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Lake Trasimene",
+      "points": [
+        [23, 251],
+        [122, 243],
+        [243, 233],
+        [350, 223],
+        [456, 230],
+        [524, 263],
+        [590, 309],
+        [669, 321],
+        [745, 334],
+        [806, 357],
+        [844, 403],
+        [851, 471],
+        [828, 517],
+        [768, 555],
+        [730, 570]
+      ],
+      "labelAt": [319, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 2"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Borghetto",
+      "points": [[30, 274]],
+      "labelBelow": true,
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 2"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Tuoro",
+      "points": [[327, 122]],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 2"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Passignano",
+      "points": [[590, 312]],
+      "labelAt": [593, 354],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 2"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Torricella",
+      "points": [[848, 476]],
+      "labelAt": [760, 464],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 2"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "camp",
+      "label": "Hannibal's camp",
+      "points": [[579, 163]],
+      "variant": "tuoro",
+      "labelAt": [632, 194],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Hannibal's camp",
+      "points": [[894, 527]],
+      "variant": "passignano",
+      "labelAt": [790, 562],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "plan p. 301"
+        },
+        {
+          "source": 1,
+          "locator": "p. 301"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Roman camp",
+      "points": [[53, 248]],
+      "variant": "passignano",
+      "labelAt": [30, 213],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "p. 302"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Through the marshes",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Toward Perusia",
+          "points": [
+            [0, 269],
+            [243, 230],
+            [590, 309],
+            [848, 476],
+            [988, 585]
+          ],
+          "labelAt": [654, 372],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 294–299"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Hannibal crosses the Apennines and takes the flooded road through the marshes, his Spaniards and Africans in front, the Gauls behind, Mago's horse driving them on; the army is four days and three nights in water, and Hannibal, riding the last elephant, loses an eye (Dodge p. 287). He then marches past the consul Flaminius, laying waste the country, and comes by the lake on the road to Perusia (pp. 294–299). His route along the shore is this diagram's inference."
+    },
+    {
+      "title": "Provocation",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Toward Perusia",
+          "points": [
+            [0, 269],
+            [243, 230],
+            [590, 309],
+            [848, 476],
+            [988, 585]
+          ],
+          "labelAt": [654, 372],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 294–299"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Flaminius from Cortona",
+          "points": [
+            [0, 312],
+            [0, 281],
+            [46, 258]
+          ],
+          "labelAt": [46, 327],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 295, 302"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Stung by the devastation, Flaminius overrules his council, which advises waiting for his colleague, and moves on Cortona, and from there after Hannibal toward the lake, without any particular order or precaution (Dodge p. 295). Seeing the ground by the lake and learning that Flaminius is following, Hannibal decides to lay an ambush with his whole army (p. 299)."
+    },
+    {
+      "title": "The trap set",
+      "units": [
+        {
+          "side": 0,
+          "label": "Africans & Spaniards",
+          "kind": "infantry",
+          "points": [
+            [537, 131],
+            [542, 247]
+          ],
+          "variant": "tuoro",
+          "labelAt": [632, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Balearic slingers",
+          "kind": "light",
+          "points": [
+            [336, 52],
+            [442, 63],
+            [547, 73]
+          ],
+          "variant": "tuoro",
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gauls & cavalry",
+          "kind": "cavalry",
+          "points": [
+            [146, 57],
+            [178, 110],
+            [199, 163]
+          ],
+          "variant": "tuoro",
+          "labelAt": [104, 26],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spaniards & Africans",
+          "kind": "infantry",
+          "points": [
+            [851, 491],
+            [894, 506]
+          ],
+          "variant": "passignano",
+          "labelAt": [752, 517],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 301–302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Heavy cavalry",
+          "kind": "cavalry",
+          "points": [
+            [894, 467],
+            [920, 436]
+          ],
+          "variant": "passignano",
+          "labelAt": [973, 395],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "light",
+          "points": [
+            [626, 274],
+            [730, 290],
+            [813, 315],
+            [874, 385]
+          ],
+          "variant": "passignano",
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Numidians & Gauls",
+          "kind": "cavalry",
+          "points": [
+            [570, 248],
+            [608, 233]
+          ],
+          "variant": "passignano",
+          "labelAt": [547, 208],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Hannibal camps in full view on the hill closing the far end of the plain and spends the night placing his army: the Spanish and African heavy infantry on a rise below the camp, his heavy cavalry beside it, the slingers and archers hidden along the heights over the plain, and the Numidian and Gallic horse and the Gallic foot far back in a wooded valley at the end the Romans will enter first. Flaminius camps at sunset short of the entrance (Dodge pp. 301–302). Where this happened is disputed; switch between the two readings to compare them."
+    },
+    {
+      "title": "Ambush in the mist",
+      "units": [
+        {
+          "side": 0,
+          "label": "Africans & Spaniards",
+          "kind": "infantry",
+          "points": [
+            [537, 131],
+            [542, 247]
+          ],
+          "variant": "tuoro",
+          "labelAt": [632, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Balearic slingers",
+          "kind": "light",
+          "points": [
+            [336, 52],
+            [442, 63],
+            [547, 73]
+          ],
+          "variant": "tuoro",
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gauls & cavalry",
+          "kind": "cavalry",
+          "points": [
+            [146, 57],
+            [178, 110],
+            [199, 163]
+          ],
+          "variant": "tuoro",
+          "labelAt": [104, 26],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spaniards & Africans",
+          "kind": "infantry",
+          "points": [
+            [851, 491],
+            [894, 506]
+          ],
+          "variant": "passignano",
+          "labelAt": [752, 517],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 301–302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Heavy cavalry",
+          "kind": "cavalry",
+          "points": [
+            [894, 467],
+            [920, 436]
+          ],
+          "variant": "passignano",
+          "labelAt": [973, 395],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "light",
+          "points": [
+            [626, 274],
+            [730, 290],
+            [813, 315],
+            [874, 385]
+          ],
+          "variant": "passignano",
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Numidians & Gauls",
+          "kind": "cavalry",
+          "points": [
+            [570, 248],
+            [608, 233]
+          ],
+          "variant": "passignano",
+          "labelAt": [547, 208],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Roman column",
+          "kind": "infantry",
+          "points": [
+            [125, 253],
+            [252, 221],
+            [379, 194],
+            [505, 194]
+          ],
+          "variant": "tuoro",
+          "labelAt": [305, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Roman column",
+          "kind": "infantry",
+          "points": [
+            [608, 315],
+            [699, 327],
+            [775, 348],
+            [828, 400],
+            [844, 456]
+          ],
+          "variant": "passignano",
+          "labelAt": [699, 388],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "plan p. 301"
+            },
+            {
+              "source": 1,
+              "locator": "p. 303"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Down from the hills",
+          "points": [
+            [168, 110],
+            [220, 194]
+          ],
+          "variant": "tuoro",
+          "labelAt": [252, 152],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [379, 73],
+            [410, 163]
+          ],
+          "variant": "tuoro",
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Down from the heights",
+          "points": [
+            [730, 281],
+            [745, 327]
+          ],
+          "variant": "passignano",
+          "labelAt": [790, 269],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 303–304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [608, 236],
+            [623, 304]
+          ],
+          "variant": "passignano",
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Flaminius breaks camp before daylight in a thick morning fog and pushes on, seeing Hannibal's tents ahead and thinking the Carthaginian army gathered there. When the head of his column nears the far exit, trumpets sound along the hills, the heavy infantry comes down on the van, the cavalry charges it from the flank, the light troops pour missiles into the strung-out column, and the Numidians and Gauls fall on its rear. With the lake on one side and the hills on the other there is no way out (Dodge pp. 302–305)."
+    },
+    {
+      "title": "Surrender and release",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Six thousand break out",
+          "points": [
+            [526, 194],
+            [642, 194]
+          ],
+          "variant": "tuoro",
+          "labelAt": [579, 152],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 4, Karte 4 (\"Schlacht nach Fuchs u.a.\")"
+            },
+            {
+              "source": 1,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Six thousand break out",
+          "points": [
+            [851, 471],
+            [988, 585]
+          ],
+          "variant": "passignano",
+          "labelAt": [973, 479],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [894, 527],
+            [1000, 600]
+          ],
+          "variant": "passignano",
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 306"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Some six thousand men cut their way through toward Perusia under cover of the fog; of the rest about half are killed and half taken, and Flaminius falls. Hannibal sends Maharbal with the Spanish foot, archers and heavy cavalry after the six thousand, who are surrounded next day on a hill and surrender. The Romans are kept as prisoners; the allies are sent home without ransom (Dodge pp. 305–306)."
+    }
+  ]
+}

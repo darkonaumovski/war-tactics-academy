@@ -1,0 +1,741 @@
+{
+  "slug": "trebia",
+  "after": "Dodge, Hannibal (1891), vol. 1, plan of the battle of the Trebia (p. 268), with his account after Polybius and Livy (pp. 266–272)",
+  "scaleNote": "Laid out after Dodge's plan and turned a quarter turn so that the field lies across the panel: north is to the left, the Po beyond it, Placentia near the junction of the Po and the Trebiola. Dodge's plan has no scale. He notes that no field for the battle can be fixed with certainty and that his plan is the placing that best fits the authorities and the ground (p. 266).",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 1",
+      "url": "https://archive.org/details/hannibalhistoryo01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the camps, the ambush and the lines: plan of the battle (p. 268); the course of the battle (pp. 266–272)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Po",
+      "points": [
+        [5, 560],
+        [45, 460],
+        [70, 350],
+        [80, 260],
+        [25, 190],
+        [30, 130],
+        [75, 10]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Trebia",
+      "points": [
+        [65, 465],
+        [165, 520],
+        [275, 550],
+        [405, 580],
+        [545, 590],
+        [735, 585]
+      ],
+      "labelAt": [645, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Trebiola",
+      "points": [
+        [165, 250],
+        [235, 290],
+        [325, 320],
+        [415, 360],
+        [455, 390],
+        [525, 420],
+        [580, 440],
+        [685, 440]
+      ],
+      "labelAt": [295, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Placentia",
+      "points": [[160, 280]],
+      "labelAt": [155, 220],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Scipio's camp",
+      "points": [[572, 585]],
+      "labelAt": [595, 600],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Hannibal's camp",
+      "points": [[465, 390]],
+      "labelAt": [485, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 268"
+        },
+        {
+          "source": 0,
+          "locator": "p. 266"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Provocation",
+      "units": [
+        {
+          "side": 1,
+          "label": "Romans in camp",
+          "kind": "infantry",
+          "points": [
+            [555, 590],
+            [590, 580]
+          ],
+          "labelAt": [645, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hannibal in camp",
+          "kind": "infantry",
+          "points": [
+            [445, 395],
+            [485, 385]
+          ],
+          "labelAt": [525, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Through December 218 the two armies face each other across the Trebia: the consuls' camp on the west bank, Hannibal's camp on the Trebiola to the east. Sempronius, who has lately beaten some Numidians in a skirmish, is eager for battle (Dodge pp. 266, 268). Dodge's chapter tells the raids that led up to it; this panel shows only the camps."
+    },
+    {
+      "title": "The ambush laid",
+      "units": [
+        {
+          "side": 1,
+          "label": "Romans in camp",
+          "kind": "infantry",
+          "points": [
+            [555, 590],
+            [590, 580]
+          ],
+          "labelAt": [545, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mago",
+          "kind": "cavalry",
+          "points": [
+            [575, 448],
+            [587, 438]
+          ],
+          "labelAt": [625, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Mago into the ravine",
+          "points": [
+            [475, 395],
+            [525, 420],
+            [570, 438]
+          ],
+          "labelAt": [555, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "South of the open plain between the armies runs an overgrown watercourse, a branch of the Trebiola, with high banks thick with brush. There Hannibal hides his brother Mago with a thousand picked horse and a thousand of his best light troops, and orders his army to eat before daylight (Dodge pp. 266–267, with his plan)."
+    },
+    {
+      "title": "Across the river",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic allies",
+          "kind": "infantry",
+          "points": [
+            [245, 466],
+            [297, 468]
+          ],
+          "labelAt": [275, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 268–269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [305, 468],
+            [455, 473]
+          ],
+          "labelAt": [380, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 268–269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied foot",
+          "kind": "infantry",
+          "points": [
+            [463, 474],
+            [510, 478]
+          ],
+          "labelAt": [487, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 268–269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hannibal's foot",
+          "kind": "infantry",
+          "points": [
+            [250, 428],
+            [340, 434],
+            [435, 440],
+            [523, 445]
+          ],
+          "labelAt": [380, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [225, 426],
+            [247, 426]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [525, 445],
+            [547, 446]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mago",
+          "kind": "cavalry",
+          "points": [
+            [575, 448],
+            [587, 438]
+          ],
+          "labelAt": [625, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Numidians lure",
+          "points": [
+            [425, 430],
+            [505, 510],
+            [555, 565]
+          ],
+          "labelAt": [455, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 267–268"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Over the fords",
+          "points": [
+            [425, 575],
+            [415, 490]
+          ],
+          "labelAt": [375, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [325, 580],
+            [325, 485]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At dawn the Numidians ride across the Trebia to the Roman camp, skirmish, feign defeat and fall back. Sempronius sends out his cavalry and six thousand velites, then the whole army: unfed, in falling snow, the men wade the fords breast-deep and come out on the far bank too chilled to hold their weapons. Hannibal's fed and oiled army forms a mile in front of its camp, Gauls in the centre, Africans either side, Spaniards on the flanks, the elephants beyond them (Dodge pp. 267–270, with his plan)."
+    },
+    {
+      "title": "The wings broken",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic allies",
+          "kind": "infantry",
+          "points": [
+            [245, 466],
+            [297, 468]
+          ],
+          "labelAt": [275, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [305, 468],
+            [455, 473]
+          ],
+          "labelAt": [380, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied foot",
+          "kind": "infantry",
+          "points": [
+            [463, 474],
+            [510, 478]
+          ],
+          "labelAt": [487, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hannibal's foot",
+          "kind": "infantry",
+          "points": [
+            [250, 428],
+            [340, 434],
+            [435, 440],
+            [523, 445]
+          ],
+          "labelAt": [380, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [225, 426],
+            [247, 426]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [525, 445],
+            [547, 446]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Cavalry on the flanks",
+          "points": [
+            [220, 425],
+            [215, 455],
+            [250, 485]
+          ],
+          "labelAt": [185, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [550, 445],
+            [550, 465],
+            [510, 485]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Carthaginian skirmishers drive in the velites. Hannibal's cavalry breaks the Roman horse and drives it from the field; part of it, with the light troops and the Balearic slingers, turns in on the flanks of the Roman infantry, and the elephants go against the Gallic allies on the Roman left. The Roman centre, meanwhile, pushes into the Gauls and Africans in front of it (Dodge p. 270). The lines of the cavalry attacks are this diagram's inference."
+    },
+    {
+      "title": "The ambush",
+      "units": [
+        {
+          "side": 1,
+          "label": "Legions",
+          "kind": "infantry",
+          "points": [
+            [325, 458],
+            [445, 462]
+          ],
+          "labelAt": [380, 495],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Hannibal's foot",
+          "kind": "infantry",
+          "points": [
+            [250, 428],
+            [340, 434],
+            [435, 440],
+            [523, 445]
+          ],
+          "labelAt": [380, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [225, 426],
+            [247, 426]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [525, 445],
+            [547, 446]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Mago strikes the rear",
+          "points": [
+            [570, 445],
+            [550, 465],
+            [517, 485]
+          ],
+          "labelAt": [595, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "To Placentia",
+          "points": [
+            [375, 440],
+            [285, 370],
+            [180, 290]
+          ],
+          "labelAt": [235, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 268"
+            },
+            {
+              "source": 0,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Mago comes out of hiding, rides round the Roman right and falls on its rear. The wings are cut to pieces; those who reach the river are mostly killed or drowned. Ten thousand men of the Roman centre, under Sempronius, hold together, break through and march to Placentia, and Scipio follows them there by night with the troops left in the camps (Dodge p. 271, with his plan)."
+    }
+  ]
+}

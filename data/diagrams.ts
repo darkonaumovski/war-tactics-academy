@@ -1,6 +1,24 @@
 import cannae from "./diagrams/cannae.json" with { type: "json" };
 import midway from "./diagrams/midway.json" with { type: "json" };
 import waterloo from "./diagrams/waterloo.json" with { type: "json" };
+import trebia from "./diagrams/trebia.json" with { type: "json" };
+import lakeTrasimene from "./diagrams/lake-trasimene.json" with { type: "json" };
+import metaurus from "./diagrams/metaurus.json" with { type: "json" };
+import ilipa from "./diagrams/ilipa.json" with { type: "json" };
+import zama from "./diagrams/zama.json" with { type: "json" };
+import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
+import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
 // (lib/diagrams.ts). See docs/BATTLE_DIAGRAM_SCAN.md.
-export const diagrams = [cannae, waterloo, midway];
+export const diagrams = [
+  cannae,
+  waterloo,
+  midway,
+  trebia,
+  lakeTrasimene,
+  metaurus,
+  ilipa,
+  zama,
+  cynoscephalae,
+  pydna,
+];

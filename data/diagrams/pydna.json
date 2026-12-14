@@ -1,0 +1,562 @@
+{
+  "slug": "pydna",
+  "after": "Kromayer and Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (1922–29), Römische Abteilung Blatt 10, Karte 3, \"Schlacht von Pydna\", with Plutarch's Life of Aemilius 15–21",
+  "scaleNote": "Laid out after Kromayer and Veith's plan, north at the top: the Roman camp on the foothills of Mount Olocrus to the west, the Macedonian camp on the plain to the east, the river Leukos between them. The plan is at 1 : 50,000; each line is close to three kilometres long. Distances are approximate.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The ground, the camps and the battle lines: Römische Abteilung Blatt 10, Karte 3, \"Schlacht von Pydna, 22. Juni 168 v. Chr.\""
+    },
+    {
+      "title": "Plutarch, Life of Aemilius Paulus (Loeb translation)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Aemilius*.html",
+      "publisher": "LacusCurtius, University of Chicago",
+      "supplies": "Nasica's march, the eclipse and the course of the battle (chapters 15–21)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Leukos",
+      "points": [
+        [101, 17],
+        [182, 63],
+        [252, 129],
+        [329, 196],
+        [392, 259],
+        [431, 311],
+        [451, 385],
+        [483, 455],
+        [521, 532],
+        [563, 600]
+      ],
+      "labelAt": [543, 525],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 10, Karte 3"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Aeson",
+      "points": [
+        [462, 3],
+        [448, 98],
+        [437, 196],
+        [428, 302]
+      ],
+      "labelAt": [490, 77],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 10, Karte 3"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Roman camp",
+      "points": [[210, 266]],
+      "labelAt": [133, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 10, Karte 3"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Perseus's camp",
+      "points": [[490, 154]],
+      "labelAt": [567, 182],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 10, Karte 3"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Turning the Olympus line",
+      "units": [
+        {
+          "side": 1,
+          "label": "Macedonian horse",
+          "kind": "cavalry",
+          "points": [
+            [283, 28],
+            [315, 91]
+          ],
+          "labelAt": [364, 39],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [315, 91],
+            [395, 238]
+          ],
+          "labelAt": [413, 147],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [395, 238],
+            [427, 301]
+          ],
+          "labelAt": [476, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Aemilius & Nasica",
+          "points": [
+            [182, 560],
+            [196, 434],
+            [207, 308]
+          ],
+          "labelAt": [98, 476],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "15–17.1"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Nasica takes a picked force round Mount Olympus and seizes the heights, turning the Macedonian position, and Perseus falls back to the plain near Pydna, ground that suits his phalanx (Plutarch, Aemilius 15–16). Aemilius joins Nasica and comes down in battle order, but on seeing the Macedonian army drawn up he halts (17.1–2). The Macedonian line is Kromayer and Veith's; the Roman line of approach is this diagram's inference."
+    },
+    {
+      "title": "Eclipse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Macedonian horse",
+          "kind": "cavalry",
+          "points": [
+            [283, 28],
+            [315, 91]
+          ],
+          "labelAt": [364, 39],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [315, 91],
+            [395, 238]
+          ],
+          "labelAt": [413, 147],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [395, 238],
+            [427, 301]
+          ],
+          "labelAt": [476, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.1–2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman army in camp",
+          "kind": "infantry",
+          "points": [
+            [190, 246],
+            [232, 286]
+          ],
+          "labelAt": [126, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "17.3–6"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Aemilius will not fight a phalanx straight after a march; he camps on the foothills (Plutarch, Aemilius 17.3–6). That night the full moon is eclipsed. The Romans, after their custom, try to call back her light with clashing bronze and torches held up to the sky, and both armies take the darkened moon as an omen (17.7–9)."
+    },
+    {
+      "title": "Skirmish and phalanx",
+      "units": [
+        {
+          "side": 0,
+          "label": "Roman horse",
+          "kind": "cavalry",
+          "points": [
+            [196, 49],
+            [227, 112]
+          ],
+          "labelAt": [143, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "18–20"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Legions & allies",
+          "kind": "infantry",
+          "points": [
+            [227, 112],
+            [291, 224],
+            [357, 333]
+          ],
+          "labelAt": [329, 367],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "18–20"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Macedonian horse",
+          "kind": "cavalry",
+          "points": [
+            [283, 28],
+            [315, 91]
+          ],
+          "labelAt": [364, 39],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "18–20"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [315, 91],
+            [395, 238]
+          ],
+          "labelAt": [413, 147],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "18–20"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [395, 238],
+            [427, 301]
+          ],
+          "labelAt": [476, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "18–20"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Phalanx advances",
+          "points": [
+            [371, 168],
+            [297, 207]
+          ],
+          "labelAt": [448, 217],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.1–5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [399, 235],
+            [325, 269]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.1–5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Back toward Olocrus",
+          "points": [
+            [266, 217],
+            [185, 232]
+          ],
+          "labelAt": [91, 231],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.5–6"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Toward evening a skirmish near the river, over a loose horse as some tell it or over Roman foragers, grows into a battle (Plutarch, Aemilius 18.1–2). The phalanx comes on; the Romans cannot force a way through its pikes, the first line is cut down, and those behind fall back toward Mount Olocrus (20.1–6). The battle lines are Kromayer and Veith's."
+    },
+    {
+      "title": "Into the gaps",
+      "units": [
+        {
+          "side": 0,
+          "label": "Roman horse",
+          "kind": "cavalry",
+          "points": [
+            [196, 49],
+            [227, 112]
+          ],
+          "labelAt": [143, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Legions & allies",
+          "kind": "infantry",
+          "points": [
+            [227, 112],
+            [291, 224],
+            [357, 333]
+          ],
+          "labelAt": [329, 367],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 10, Karte 3"
+            },
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Phalanx breaking up",
+          "kind": "infantry",
+          "points": [
+            [297, 105],
+            [325, 161],
+            [342, 210],
+            [372, 266]
+          ],
+          "labelAt": [434, 126],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Into the gaps",
+          "points": [
+            [241, 137],
+            [308, 137]
+          ],
+          "labelAt": [119, 147],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [273, 196],
+            [333, 185]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [308, 259],
+            [358, 241]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "20.7–9"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Flight across the Leukos",
+          "points": [
+            [364, 217],
+            [448, 259],
+            [532, 294]
+          ],
+          "labelAt": [574, 336],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "21.6"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On uneven ground the long phalanx cannot keep its shields locked, and gaps open in it. Aemilius sends his men into them in small bodies, and the Macedonians, attacked in flank, break (Plutarch, Aemilius 20.7–9). The three thousand picked men are cut down where they stand, and so many of the fugitives fall that the Leucus still runs with blood when the Romans cross it the next day (21.6). The arrows into the gaps and the line of flight are this diagram's inference."
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "slug": "metaurus",
+  "after": "Dodge, Hannibal (1891), vol. 2: the map \"Metaurus Country\" (p. 535) and the plan \"Battle of the Metaurus\" (p. 554), with his account of the campaign after Livy and Polybius (pp. 545–556)",
+  "scaleNote": "Laid out after Dodge's map of the Metaurus country, north at the top: the Adriatic coast runs from Ariminum south-east to Sena Gallica, and the Via Flaminia leaves the coast at Fanum Fortunae. The battle lines in the last phase follow Dodge's plan of the battle and are drawn larger than the map's scale.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 2",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground: map \"Metaurus Country\" (p. 535); the battle: plan \"Battle of the Metaurus\" (p. 554); the course of the campaign (pp. 545–556)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "points": [
+        [0, 0],
+        [9, 0],
+        [71, 47],
+        [233, 155],
+        [357, 236],
+        [496, 316],
+        [629, 397],
+        [713, 521]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "river",
+      "label": "Metaurus",
+      "points": [
+        [0, 450],
+        [124, 397],
+        [217, 357],
+        [288, 304],
+        [350, 242]
+      ],
+      "labelAt": [93, 341],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [0, 0],
+        [65, 40],
+        [350, 236],
+        [233, 335],
+        [164, 419],
+        [115, 589]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Fanum Fortunae",
+      "points": [[357, 233]],
+      "labelAt": [270, 186],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Sena Gallica",
+      "points": [[499, 316]],
+      "labelAt": [611, 341],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    },
+    {
+      "kind": "town",
+      "label": "Pisaurum",
+      "points": [[248, 158]],
+      "labelAt": [177, 118],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 535"
+        }
+      ],
+      "confidence": "attested"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Hasdrubal in Italy",
+      "units": [
+        {
+          "side": 0,
+          "label": "Livius",
+          "kind": "infantry",
+          "points": [
+            [468, 329],
+            [493, 347]
+          ],
+          "labelAt": [549, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 535, 550"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hasdrubal",
+          "kind": "infantry",
+          "points": [
+            [425, 378],
+            [450, 397]
+          ],
+          "labelAt": [388, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 546, 550"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Down the coast",
+          "points": [
+            [65, 19],
+            [233, 130],
+            [357, 211],
+            [431, 347]
+          ],
+          "labelAt": [146, 47],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 535, 546"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hasdrubal, over the Alps with an army to join his brother, comes down the Adriatic coast by the Via Flaminia. The consul Livius waits for him at Sena, although at Fanum, at the mouth of the Metaurus, he could have covered both branches of the road to Rome; Hasdrubal camps less than half a mile from the Roman camp (Dodge pp. 535, 546, 550, following Livy). Where Hasdrubal's camp stood is this diagram's inference."
+    },
+    {
+      "title": "The captured letters",
+      "units": [
+        {
+          "side": 0,
+          "label": "Livius",
+          "kind": "infantry",
+          "points": [
+            [468, 329],
+            [493, 347]
+          ],
+          "labelAt": [549, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 535, 550"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hasdrubal",
+          "kind": "infantry",
+          "points": [
+            [425, 378],
+            [450, 397]
+          ],
+          "labelAt": [388, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 546, 550"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Messengers to Hannibal",
+          "points": [
+            [443, 403],
+            [527, 496],
+            [611, 583]
+          ],
+          "labelAt": [388, 533],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Hasdrubal sends messengers south to tell Hannibal where they are to meet: in Umbria. Roman foragers take them and bring them to the pro-praetor at Tarentum, who sends them, with Hasdrubal's unopened letter, to the consul Nero facing Hannibal (Dodge pp. 545–546). The messengers' road runs far beyond this map; the arrow only points the way."
+    },
+    {
+      "title": "Nero's march",
+      "units": [
+        {
+          "side": 0,
+          "label": "Livius & Nero",
+          "kind": "infantry",
+          "points": [
+            [468, 329],
+            [493, 347]
+          ],
+          "labelAt": [549, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 549"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hasdrubal",
+          "kind": "infantry",
+          "points": [
+            [425, 378],
+            [450, 397]
+          ],
+          "labelAt": [388, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 546, 550"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Nero from Apulia",
+          "points": [
+            [713, 564],
+            [611, 434],
+            [512, 353]
+          ],
+          "labelAt": [636, 527],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 546, 549"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Nero tells the senate what he has learned and marches north with picked troops, about 250 miles in seven days. He hides in the valleys until night and joins Livius in his camp, where his men share the tents so that the camp is not enlarged and no more fires are lit: Hasdrubal knows nothing of his arrival, as Hannibal knows nothing of his departure (Dodge pp. 546–549)."
+    },
+    {
+      "title": "The night retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Livius & Nero",
+          "kind": "infantry",
+          "points": [
+            [468, 329],
+            [493, 347]
+          ],
+          "labelAt": [549, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 549"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hasdrubal withdraws",
+          "points": [
+            [425, 372],
+            [363, 316],
+            [288, 329],
+            [239, 353]
+          ],
+          "labelAt": [233, 273],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 551–553"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [468, 360],
+            [388, 397],
+            [288, 384]
+          ],
+          "labelAt": [388, 446],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 553"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hasdrubal hears the trumpet sound twice in the Roman camp, guesses that both consuls are there, and after nightfall abandons his camp and falls back toward the Metaurus, meaning to cross. His guides fail him, and the army wanders all night and most of the next day along the steepening banks looking for a ford, until Nero's cavalry and Porcius's light troops catch its rear, about ten miles west of Fanum (Dodge pp. 551–553). The routes are drawn after Dodge's account."
+    },
+    {
+      "title": "Battle on the Metaurus",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hasdrubal",
+          "kind": "infantry",
+          "points": [
+            [177, 384],
+            [223, 363],
+            [270, 335]
+          ],
+          "labelAt": [146, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 554"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 554–555"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Livius & Porcius",
+          "kind": "infantry",
+          "points": [
+            [189, 415],
+            [239, 391]
+          ],
+          "labelAt": [164, 471],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 554"
+            },
+            {
+              "source": 0,
+              "locator": "p. 555"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Nero",
+          "kind": "infantry",
+          "points": [
+            [245, 384],
+            [288, 357]
+          ],
+          "labelAt": [363, 341],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 554"
+            },
+            {
+              "source": 0,
+              "locator": "p. 555"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Nero's flank march",
+          "points": [
+            [282, 378],
+            [270, 434],
+            [202, 453],
+            [158, 409]
+          ],
+          "labelAt": [264, 502],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 554"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 555–556"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hasdrubal draws up on a slight rise, his left covered by an obstacle: the Gauls on the left, the Ligurians in the centre, the Spaniards and Africans on the right, the elephants in front. Livius and Porcius cannot break his right, and Nero, on the Roman right, cannot cross the ground in front of the Gauls. Nero then takes the principes and triarii behind the Roman army to its left and falls on the flank and rear of the Spaniards. The Carthaginian army is destroyed and Hasdrubal killed (Dodge pp. 554–556, with his plan of the battle)."
+    }
+  ]
+}

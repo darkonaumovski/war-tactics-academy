@@ -1,0 +1,685 @@
+{
+  "slug": "zama",
+  "after": "Dodge, Hannibal (1891), vol. 2, plans \"Troops in line at Zama\" (p. 599) and \"Zama. Final Phase\" (p. 607), with his account after Polybius and Livy (pp. 596–609)",
+  "scaleNote": "Laid out after Dodge's two plans, Hannibal's army above and Scipio's below. The plans have no scale, no ground and no north point; Dodge places the battle on an open plain and notes that the exact site of Zama is unknown (pp. 597, 609). The final phase is fitted to the first plan by Hannibal's third line, so where the lines met is this diagram's inference.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 2",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The order of battle: plans \"Troops in line at Zama\" (p. 599) and \"Zama. Final Phase\" (p. 607); the course of the battle (pp. 596–609)"
+    }
+  ],
+  "terrain": [],
+  "phases": [
+    {
+      "title": "Hannibal recalled",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hannibal from Hadrumetum",
+          "points": [
+            [462, 0],
+            [473, 42]
+          ],
+          "labelAt": [735, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 597"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Scipio",
+          "points": [
+            [462, 600],
+            [473, 504]
+          ],
+          "labelAt": [630, 578],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 597–598"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Masinissa joins",
+          "points": [
+            [1000, 600],
+            [882, 483]
+          ],
+          "labelAt": [1000, 546],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 600"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Back in Africa, Hannibal leaves Hadrumetum and advances toward Zama, while Masinissa brings Scipio six thousand Numidian horse; Scipio's army is stronger in cavalry and better in quality (Dodge pp. 596–600). The directions of approach are this diagram's inference."
+    },
+    {
+      "title": "Meeting and deployment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gauls & Ligurians",
+          "kind": "infantry",
+          "points": [
+            [351, 231],
+            [645, 231]
+          ],
+          "labelAt": [815, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Africans & Carthaginians",
+          "kind": "infantry",
+          "points": [
+            [315, 195],
+            [676, 195]
+          ],
+          "labelAt": [172, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Italians",
+          "kind": "infantry",
+          "points": [
+            [204, 128],
+            [767, 134]
+          ],
+          "labelAt": [485, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Elephants",
+          "kind": "light",
+          "points": [
+            [36, 263],
+            [966, 263]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Carthaginian horse",
+          "kind": "cavalry",
+          "points": [
+            [101, 227],
+            [298, 227]
+          ],
+          "labelAt": [147, 284],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Numidian horse",
+          "kind": "cavalry",
+          "points": [
+            [704, 227],
+            [899, 227]
+          ],
+          "labelAt": [840, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hastati",
+          "kind": "infantry",
+          "points": [
+            [256, 420],
+            [725, 420]
+          ],
+          "labelAt": [489, 403],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Principes",
+          "kind": "infantry",
+          "points": [
+            [256, 456],
+            [725, 456]
+          ],
+          "labelAt": [489, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Triarii",
+          "kind": "infantry",
+          "points": [
+            [256, 485],
+            [725, 485]
+          ],
+          "labelAt": [489, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Laelius",
+          "kind": "cavalry",
+          "points": [
+            [21, 420],
+            [235, 420]
+          ],
+          "labelAt": [126, 458],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Masinissa",
+          "kind": "cavalry",
+          "points": [
+            [746, 424],
+            [962, 424]
+          ],
+          "labelAt": [855, 466],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 601"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Hannibal and Scipio meet on a hill between their camps, four miles apart near Naraggara, but Scipio demands unconditional surrender and the talk ends (Dodge p. 598). Scipio sets his maniples one behind another, not checkerwise, leaving long lanes from front to rear for the elephants, with the light troops in them, Laelius's Roman horse on the left and Masinissa's Numidians on the right. Hannibal puts his eighty elephants in front, then the Gauls and Ligurians, then the Carthaginians and Africans, and holds his Italians farther back as a reserve (pp. 600–602)."
+    },
+    {
+      "title": "Elephants and cavalry",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gauls & Ligurians",
+          "kind": "infantry",
+          "points": [
+            [351, 231],
+            [645, 231]
+          ],
+          "labelAt": [815, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Africans & Carthaginians",
+          "kind": "infantry",
+          "points": [
+            [315, 195],
+            [676, 195]
+          ],
+          "labelAt": [172, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Italians",
+          "kind": "infantry",
+          "points": [
+            [204, 128],
+            [767, 134]
+          ],
+          "labelAt": [485, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hastati",
+          "kind": "infantry",
+          "points": [
+            [256, 420],
+            [725, 420]
+          ],
+          "labelAt": [489, 403],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Principes",
+          "kind": "infantry",
+          "points": [
+            [256, 456],
+            [725, 456]
+          ],
+          "labelAt": [489, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Triarii",
+          "kind": "infantry",
+          "points": [
+            [256, 485],
+            [725, 485]
+          ],
+          "labelAt": [489, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 599"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Elephants",
+          "points": [
+            [357, 269],
+            [357, 525]
+          ],
+          "labelAt": [210, 347],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [546, 269],
+            [546, 525]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [714, 269],
+            [819, 399],
+            [756, 252]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Masinissa",
+          "points": [
+            [855, 431],
+            [819, 231],
+            [861, 21]
+          ],
+          "labelAt": [966, 147],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Laelius",
+          "points": [
+            [126, 416],
+            [147, 231],
+            [105, 21]
+          ],
+          "labelAt": [32, 147],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Scared by trumpets and the clash of arms, the elephants rush through the Roman lanes or off to the flanks; many stampede toward the Roman right and are driven back onto Hannibal's Numidian horse. Masinissa charges the confusion and drives the Numidians from the field, Laelius does the same to the Carthaginian horse on the other wing, and both ride off in pursuit, leaving Hannibal's flanks bare (Dodge p. 603)."
+    },
+    {
+      "title": "Return of the horse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Italians",
+          "kind": "infantry",
+          "points": [
+            [204, 232],
+            [766, 232]
+          ],
+          "labelAt": [485, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 606–608"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Triarii",
+          "kind": "infantry",
+          "points": [
+            [50, 420],
+            [187, 420]
+          ],
+          "labelAt": [118, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 607"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Principes",
+          "kind": "infantry",
+          "points": [
+            [204, 420],
+            [347, 420]
+          ],
+          "labelAt": [275, 458],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 607"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hastati",
+          "kind": "infantry",
+          "points": [
+            [357, 420],
+            [630, 420]
+          ],
+          "labelAt": [494, 458],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 607"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Principes",
+          "kind": "infantry",
+          "points": [
+            [640, 420],
+            [783, 420]
+          ],
+          "labelAt": [712, 458],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 607"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Triarii",
+          "kind": "infantry",
+          "points": [
+            [801, 420],
+            [937, 420]
+          ],
+          "labelAt": [869, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 607"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Laelius returns",
+          "points": [
+            [0, 0],
+            [42, 42],
+            [147, 147]
+          ],
+          "labelAt": [84, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 609"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Masinissa returns",
+          "points": [
+            [1000, 0],
+            [924, 42],
+            [819, 147]
+          ],
+          "labelAt": [882, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 607"
+            },
+            {
+              "source": 0,
+              "locator": "p. 609"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With the first two Carthaginian lines beaten, Scipio uses a lull to lengthen his front: the principes close up on either side of the hastati and the triarii move out to the ends, overlapping Hannibal's third line, while the velites and the picked extraordinarii stay in reserve. Hannibal's Italians and veterans come on and the fight is close, until Laelius and Masinissa return from the pursuit and fall on Hannibal's line in flank and rear (Dodge pp. 606–609, with his plan of the final phase)."
+    }
+  ]
+}

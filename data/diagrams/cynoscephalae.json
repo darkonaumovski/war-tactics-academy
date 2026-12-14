@@ -1,0 +1,440 @@
+{
+  "slug": "cynoscephalae",
+  "after": "Dodge, Hannibal (1891), vol. 2, plan \"Battle of Cynocephalæ\" (p. 657), with his account after Polybius and Livy (pp. 655–661)",
+  "scaleNote": "Laid out after Dodge's plan: the Macedonian camp beyond the ridge, the Roman camp on the plain, and the rough Cynoscephalae hills between them. Turned a quarter turn so that the field lies across the panel: the Macedonian camp is on the left and the Roman camp on the right. The plan has no scale or north point, so no direction is implied; the hill lines are simplified away, and the Macedonians face down the slope toward the Romans.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 2",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The camps, the hills and the lines: plan \"Battle of Cynocephalæ\" (p. 657); the course of the battle (pp. 655–661)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "camp",
+      "label": "Macedonian camp",
+      "points": [[29, 479]],
+      "labelAt": [90, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 657"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Roman camp",
+      "points": [[796, 32]],
+      "labelAt": [796, 72],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 657"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Manoeuvre near Pherae",
+      "units": [
+        {
+          "side": 1,
+          "label": "Macedonian outpost",
+          "kind": "light",
+          "points": [
+            [277, 380],
+            [277, 263]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 656"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Detachment to the hills",
+          "points": [
+            [58, 453],
+            [161, 380],
+            [263, 329]
+          ],
+          "labelAt": [150, 318],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 656"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Roman scouts",
+          "points": [
+            [745, 58],
+            [584, 131],
+            [409, 204]
+          ],
+          "labelAt": [640, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 656"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Flamininus and Philip, near Pherae in Thessaly, both decide to make for the grain-fields of Scotussa across a range of hills. On the third day, in rain and fog, Philip camps and sends a detachment to hold the Cynoscephalae hills, while the consul sends a thousand light foot and ten troops of horse to find the Macedonians (Dodge pp. 655–656). The routes are this diagram's inference."
+    },
+    {
+      "title": "Contact in the fog",
+      "units": [
+        {
+          "side": 1,
+          "label": "Macedonian outpost",
+          "kind": "light",
+          "points": [
+            [277, 380],
+            [277, 263]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 656"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Aetolians push uphill",
+          "points": [
+            [540, 131],
+            [365, 234]
+          ],
+          "labelAt": [520, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 656"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Mercenaries & horse",
+          "points": [
+            [73, 467],
+            [277, 350],
+            [540, 234],
+            [672, 146]
+          ],
+          "labelAt": [400, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 656–657"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The scouts run into the Macedonian outpost on the hills. Both sides send back for help: Flamininus sends up two thousand Aetolian foot and five hundred horse, who push the Macedonians up to the summit; Philip sends most of his mercenaries and his Macedonian and Thessalian horse, who drive the Romans down almost to the plain, where only the Aetolian cavalry prevents a rout. Encouraged, Philip brings out his whole army for battle (Dodge pp. 656–657). The lines of advance are this diagram's inference."
+    },
+    {
+      "title": "Two wings",
+      "units": [
+        {
+          "side": 1,
+          "label": "Philip's right",
+          "kind": "infantry",
+          "points": [
+            [445, 518],
+            [456, 372]
+          ],
+          "labelAt": [360, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 658–659"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Centre",
+          "kind": "infantry",
+          "points": [
+            [343, 397],
+            [321, 321]
+          ],
+          "labelAt": [240, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 659"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nicanor's left, in column",
+          "kind": "infantry",
+          "points": [
+            [234, 299],
+            [277, 277],
+            [350, 263]
+          ],
+          "labelAt": [190, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 658–659"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman left",
+          "kind": "infantry",
+          "points": [
+            [511, 499],
+            [523, 347]
+          ],
+          "labelAt": [610, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 658"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman right & elephants",
+          "kind": "infantry",
+          "points": [
+            [397, 299],
+            [372, 161]
+          ],
+          "labelAt": [530, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 658"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Phalanx drives downhill",
+          "points": [
+            [464, 445],
+            [540, 441]
+          ],
+          "labelAt": [540, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 659"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Elephants & legion",
+          "points": [
+            [368, 226],
+            [314, 256]
+          ],
+          "labelAt": [330, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 660"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Philip forms his right on the ridge, doubles the phalanx to thirty-two deep, and with the advantage of the slope throws the Roman left back in confusion. His centre stands still, and his left, under Nicanor, is still climbing out of the camp in disorder. Flamininus leaves his left to fend for itself, takes his right wing up to the summit, and with the elephants in front strikes Nicanor's column before it can deploy; it breaks at once (Dodge pp. 658–660, with his plan)."
+    },
+    {
+      "title": "The tribune's attack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Philip's right",
+          "kind": "infantry",
+          "points": [
+            [445, 518],
+            [456, 372]
+          ],
+          "labelAt": [360, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 660"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman left",
+          "kind": "infantry",
+          "points": [
+            [511, 499],
+            [523, 347]
+          ],
+          "labelAt": [610, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tribune's twenty centuries",
+          "kind": "infantry",
+          "points": [
+            [406, 412],
+            [423, 380]
+          ],
+          "labelAt": [300, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 660"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman right",
+          "kind": "infantry",
+          "points": [
+            [397, 299],
+            [372, 161]
+          ],
+          "labelAt": [530, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [377, 307],
+            [358, 350],
+            [397, 391]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 657"
+            },
+            {
+              "source": 0,
+              "locator": "p. 660"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [350, 248],
+            [190, 277]
+          ],
+          "labelAt": [230, 236],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 660"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Philip leaves the field",
+          "points": [
+            [438, 467],
+            [234, 526]
+          ],
+          "labelAt": [300, 566],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 660–661"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A military tribune of the victorious Roman right, whose name is lost, takes twenty centuries round by a circuit to the rear of Philip's right, which has advanced far beyond the rest of the line, and falls on the back of the thirty-two-deep phalanx. Unable to face about, it wavers; the Roman left takes heart and attacks again. Philip, watching from a nearby height, sees the field is lost and leaves it (Dodge pp. 660–661, with his plan)."
+    }
+  ]
+}

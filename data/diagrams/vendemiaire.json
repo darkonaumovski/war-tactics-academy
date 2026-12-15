@@ -1,0 +1,572 @@
+{
+  "slug": "vendemiaire",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"The Defeat of the Sections\" (p. 173), with his account of 13 Vendémiaire (pp. 170–174)",
+  "scaleNote": "Laid out after Dodge's street plan, which has no scale or north point, so none is drawn: the Seine runs across the bottom, the Tuileries and the Louvre stand along it, and the rue St. Honoré runs parallel to the river behind them, past the church of St. Roch. The guns are drawn where Dodge's plan marks them; the streets are simplified.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The streets and the guns: plan \"The Defeat of the Sections\" (p. 173); the rising and its defeat (pp. 170–174)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Seine",
+      "points": [
+        [94, 366],
+        [289, 377],
+        [468, 456],
+        [587, 507],
+        [706, 536],
+        [799, 558]
+      ],
+      "labelAt": [706, 578],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Rue St. Honoré",
+      "points": [
+        [179, 68],
+        [366, 156],
+        [570, 238],
+        [706, 306],
+        [859, 357]
+      ],
+      "labelAt": [332, 111],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        },
+        {
+          "source": 0,
+          "locator": "p. 172"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Pont Louis XV",
+      "points": [
+        [301, 340],
+        [267, 411]
+      ],
+      "labelAt": [162, 442],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        },
+        {
+          "source": 0,
+          "locator": "p. 172"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Pont Royal",
+      "points": [
+        [604, 462],
+        [578, 553]
+      ],
+      "labelAt": [629, 587],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        },
+        {
+          "source": 0,
+          "locator": "p. 172"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Roch",
+      "points": [[685, 309]],
+      "labelAt": [680, 221],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        },
+        {
+          "source": 0,
+          "locator": "p. 172"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tuileries",
+      "points": [[655, 422]],
+      "labelAt": [706, 476],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Louvre",
+      "points": [[791, 502]],
+      "labelAt": [859, 527],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 173"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The decrees",
+      "units": [
+        {
+          "side": 0,
+          "label": "Convention troops",
+          "kind": "infantry",
+          "points": [
+            [617, 400],
+            [663, 425],
+            [706, 445]
+          ],
+          "labelAt": [791, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sections",
+          "kind": "infantry",
+          "points": [
+            [706, 264],
+            [757, 286]
+          ],
+          "labelAt": [808, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "In 1795 a new constitution is being made: tax-paying residents are to vote, a Council of Ancients is to steady the Deputies, and the Committee of Public Safety is to become a Directory of five with more moderate powers. But the Convention does not willingly cede its enormous powers, and shortly the Sections of Paris rise against it (Dodge pp. 170–171)."
+    },
+    {
+      "title": "Barras and Bonaparte",
+      "units": [
+        {
+          "side": 0,
+          "label": "Convention troops",
+          "kind": "infantry",
+          "points": [
+            [617, 400],
+            [663, 425],
+            [706, 445]
+          ],
+          "labelAt": [791, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sections",
+          "kind": "infantry",
+          "points": [
+            [706, 264],
+            [757, 286]
+          ],
+          "labelAt": [808, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [
+            [315, 286],
+            [340, 299]
+          ],
+          "labelAt": [289, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gun up the rue du Dauphin",
+          "kind": "artillery",
+          "points": [
+            [643, 371],
+            [651, 384]
+          ],
+          "labelAt": [468, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns at the Pont Royal",
+          "kind": "artillery",
+          "points": [
+            [583, 451],
+            [600, 459]
+          ],
+          "labelAt": [434, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Murat brings the guns from Sablons",
+          "points": [
+            [51, 196],
+            [179, 247],
+            [301, 289]
+          ],
+          "labelAt": [94, 306],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Barras is given the task of protecting the Convention: thirty thousand National Guards without artillery against five thousand regulars with several batteries, and fifteen hundred citizens. General Menou, who had been in charge, had weakly dallied with the Sections. Bonaparte, one of Barras's seven lieutenants, is the ruling spirit; Murat fetches the guns from Sablons only just ahead of the Sections, and Bonaparte trains them on the bridges and on the rues de Rohan, du Dauphin, St. Florentin and St. Honoré, while the troops hold the whole mass of the Louvre and the Tuileries (Dodge pp. 171–172)."
+    },
+    {
+      "title": "13 Vendémiaire",
+      "units": [
+        {
+          "side": 0,
+          "label": "Convention troops",
+          "kind": "infantry",
+          "points": [
+            [617, 400],
+            [663, 425],
+            [706, 445]
+          ],
+          "labelAt": [791, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sections",
+          "kind": "infantry",
+          "points": [
+            [706, 264],
+            [757, 286]
+          ],
+          "labelAt": [808, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [
+            [315, 286],
+            [340, 299]
+          ],
+          "labelAt": [289, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gun up the rue du Dauphin",
+          "kind": "artillery",
+          "points": [
+            [643, 371],
+            [651, 384]
+          ],
+          "labelAt": [468, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns at the Pont Royal",
+          "kind": "artillery",
+          "points": [
+            [583, 451],
+            [600, 459]
+          ],
+          "labelAt": [434, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "From St. Roch",
+          "points": [
+            [706, 275],
+            [675, 323],
+            [655, 364]
+          ],
+          "labelAt": [859, 323],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Across the Pont Royal",
+          "points": [
+            [561, 587],
+            [578, 536],
+            [590, 473]
+          ],
+          "labelAt": [400, 561],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About four in the afternoon, after a few stray shots from the houses, the Sections advance by the issues of the rue St. Honoré, first near the church of St. Roch, their headquarters. Only a single gun can be trained up the narrow rue du Dauphin, but the batteries are so well managed that the columns are blown away with a few rounds of grape and canister; an attack from across the Seine by the Pont Royal is dispersed the same way. By six it is over, with about two hundred casualties on each side (Dodge p. 172)."
+    },
+    {
+      "title": "Aftermath",
+      "units": [
+        {
+          "side": 0,
+          "label": "Convention troops",
+          "kind": "infantry",
+          "points": [
+            [617, 400],
+            [663, 425],
+            [706, 445]
+          ],
+          "labelAt": [791, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [
+            [315, 286],
+            [340, 299]
+          ],
+          "labelAt": [289, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gun up the rue du Dauphin",
+          "kind": "artillery",
+          "points": [
+            [643, 371],
+            [651, 384]
+          ],
+          "labelAt": [468, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns at the Pont Royal",
+          "kind": "artillery",
+          "points": [
+            [583, 451],
+            [600, 459]
+          ],
+          "labelAt": [434, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 173"
+            },
+            {
+              "source": 0,
+              "locator": "p. 172"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Bonaparte is promoted general of division and made second in command of the Army of the Interior. The citizens are disarmed, strictly; he reorganises the National Guard and forms the Guard of the Directory and Legislative Assembly, the body that later becomes the Consular and Imperial Guard. Through Eugène de Beauharnais, who comes to ask for his dead father's sword, he meets Josephine (Dodge pp. 172–174)."
+    }
+  ]
+}

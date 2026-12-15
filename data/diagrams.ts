@@ -18,6 +18,13 @@ import ilerda from "./diagrams/ilerda.json" with { type: "json" };
 import dyrrhachium from "./diagrams/dyrrhachium.json" with { type: "json" };
 import pharsalus from "./diagrams/pharsalus.json" with { type: "json" };
 import munda from "./diagrams/munda.json" with { type: "json" };
+import toulon from "./diagrams/toulon.json" with { type: "json" };
+import vendemiaire from "./diagrams/vendemiaire.json" with { type: "json" };
+import montenotte from "./diagrams/montenotte.json" with { type: "json" };
+import lodi from "./diagrams/lodi.json" with { type: "json" };
+import castiglione from "./diagrams/castiglione.json" with { type: "json" };
+import arcole from "./diagrams/arcole.json" with { type: "json" };
+import rivoli from "./diagrams/rivoli.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -45,4 +52,11 @@ export const diagrams = [
   dyrrhachium,
   pharsalus,
   munda,
+  toulon,
+  vendemiaire,
+  montenotte,
+  lodi,
+  castiglione,
+  arcole,
+  rivoli,
 ];

@@ -1,0 +1,875 @@
+{
+  "slug": "montenotte",
+  "after": "Dodge, Napoleon, vol. 1 (1904), map \"Battle of Montenotte\" (p. 199), with his account of the campaign from the opening moves to the truce of Cherasco (pp. 191–212)",
+  "scaleNote": "Laid out after Dodge's map of the whole campaign, north at the top: the Riviera coast from Loano to Voltri along the bottom, the Apennine watershed above it, the Piedmontese about Ceva and Mondovì on the Tanaro to the west, and the Austrians toward Acqui and Alessandria to the north-east. The map carries a scale of twenty miles. The streams are traced in simplified form; the Great Bormida's course is only approximate.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The theatre, the towns and the passes: map \"Battle of Montenotte\" (p. 199); the campaign (pp. 191–212)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "points": [
+        [348, 594],
+        [390, 549],
+        [458, 509],
+        [537, 481],
+        [598, 448],
+        [671, 429],
+        [720, 415],
+        [763, 420]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Tanaro",
+      "points": [
+        [250, 472],
+        [281, 405],
+        [295, 344],
+        [281, 283],
+        [262, 198],
+        [244, 112],
+        [238, 70]
+      ],
+      "labelAt": [220, 173],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 191"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Little Bormida",
+      "points": [
+        [437, 407],
+        [466, 344],
+        [490, 301],
+        [525, 253],
+        [573, 198],
+        [622, 163]
+      ],
+      "labelAt": [586, 228],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 191"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Great Bormida",
+      "points": [
+        [409, 436],
+        [384, 375],
+        [372, 320],
+        [384, 259],
+        [415, 198],
+        [458, 161]
+      ],
+      "labelAt": [360, 167],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 191"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "town",
+      "label": "Ceva",
+      "points": [[293, 342]],
+      "labelAt": [305, 375],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mondovì",
+      "points": [[242, 326]],
+      "labelAt": [183, 356],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cherasco",
+      "points": [[246, 63]],
+      "labelAt": [293, 51],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cosseria",
+      "points": [[421, 381]],
+      "labelAt": [366, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dego",
+      "points": [[488, 301]],
+      "labelAt": [451, 283],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sassello",
+      "points": [[610, 311]],
+      "labelAt": [659, 295],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Acqui",
+      "points": [[625, 161]],
+      "labelAt": [659, 146],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Savona",
+      "points": [[537, 481]],
+      "labelAt": [549, 509],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Voltri",
+      "points": [[720, 411]],
+      "labelAt": [732, 387],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monte Legino",
+      "points": [[519, 390]],
+      "labelAt": [580, 393],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 195"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Opening moves",
+      "units": [
+        {
+          "side": 1,
+          "label": "Colli",
+          "kind": "infantry",
+          "points": [
+            [281, 329],
+            [307, 346]
+          ],
+          "labelAt": [329, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 191, 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serurier",
+          "kind": "infantry",
+          "points": [
+            [244, 460],
+            [266, 472]
+          ],
+          "labelAt": [195, 497],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Argenteau",
+          "kind": "infantry",
+          "points": [
+            [561, 350],
+            [580, 362]
+          ],
+          "labelAt": [622, 356],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–195"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sebottendorf",
+          "kind": "infantry",
+          "points": [
+            [695, 387],
+            [710, 399]
+          ],
+          "labelAt": [708, 356],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–195"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Redoubt: 1,300 men",
+          "kind": "infantry",
+          "points": [
+            [512, 386],
+            [525, 393]
+          ],
+          "labelAt": [451, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 195"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Laharpe",
+          "kind": "infantry",
+          "points": [
+            [525, 466],
+            [543, 473]
+          ],
+          "labelAt": [586, 481],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 195"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Argenteau from Sassello",
+          "points": [
+            [608, 320],
+            [580, 350],
+            [531, 383]
+          ],
+          "labelAt": [671, 326],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–195"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [683, 356],
+            [715, 405]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 195"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Colli's Piedmontese, about twenty-five thousand, stand about Ceva and Mondovì covering Turin; Beaulieu's Austrians, about thirty-five thousand, stretch toward Genoa, against not over thirty-seven thousand French. On April 9 Beaulieu sends Sebottendorf on Voltri while Argenteau, with a column of nine thousand, pushes from Sassello to march on Savona by the Montenotte pass; Serurier's feints from Garessio hold Colli at Ceva. On the 11th Argenteau is checked by thirteen hundred Frenchmen in an old redoubt on Monte Legino, and thrown back three times (Dodge pp. 191–195)."
+    },
+    {
+      "title": "Montenotte",
+      "units": [
+        {
+          "side": 1,
+          "label": "Colli",
+          "kind": "infantry",
+          "points": [
+            [281, 329],
+            [307, 346]
+          ],
+          "labelAt": [329, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 191, 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serurier",
+          "kind": "infantry",
+          "points": [
+            [244, 460],
+            [266, 472]
+          ],
+          "labelAt": [195, 497],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Argenteau",
+          "kind": "infantry",
+          "points": [
+            [534, 356],
+            [551, 346]
+          ],
+          "labelAt": [598, 356],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Laharpe",
+          "kind": "infantry",
+          "points": [
+            [510, 400],
+            [532, 405]
+          ],
+          "labelAt": [598, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [490, 375],
+            [503, 362]
+          ],
+          "labelAt": [433, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 196–197"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [534, 472],
+            [525, 411]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena by Altare",
+          "points": [
+            [473, 423],
+            [490, 381],
+            [531, 346]
+          ],
+          "labelAt": [378, 448],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 196–197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Argenteau retreats",
+          "points": [
+            [551, 344],
+            [573, 310],
+            [506, 300]
+          ],
+          "labelAt": [634, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 197–198"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Bonaparte strikes at Argenteau, to place himself between Colli and Beaulieu. On April 12 Laharpe with seven thousand men files in on each flank of the Monte Legino battalions, while Massena with nine thousand comes over by Altare against Argenteau's right; Augereau, sent toward Cairo, does not reach the field. Attacked in front and about to be turned, Argenteau fights in retreat and, lest he be cut off from Dego, falls back down the mountain roads with a loss of nearly twenty-five hundred men. Bonaparte directs from a hill near Carcare (Dodge pp. 195–198)."
+    },
+    {
+      "title": "Millesimo and Dego",
+      "units": [
+        {
+          "side": 1,
+          "label": "Colli",
+          "kind": "infantry",
+          "points": [
+            [281, 329],
+            [307, 346]
+          ],
+          "labelAt": [329, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 191, 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Provera",
+          "kind": "infantry",
+          "points": [
+            [416, 376],
+            [427, 383]
+          ],
+          "labelAt": [451, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 199–200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [390, 393],
+            [405, 403]
+          ],
+          "labelAt": [360, 454],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 199"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Dego garrison",
+          "kind": "infantry",
+          "points": [
+            [486, 295],
+            [498, 307]
+          ],
+          "labelAt": [409, 253],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena and Laharpe",
+          "kind": "infantry",
+          "points": [
+            [508, 326],
+            [527, 334]
+          ],
+          "labelAt": [580, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [403, 395],
+            [417, 383]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 199–200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [510, 322],
+            [495, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 200–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wukassovich, April 15",
+          "points": [
+            [608, 310],
+            [549, 298],
+            [503, 300]
+          ],
+          "labelAt": [659, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On April 13 Augereau strikes the Piedmontese left; Provera throws himself into the old castle of Cosseria between the two Bormidas and holds for a day and a night, then, without water or ammunition, surrenders with fifteen hundred men. On the 14th Massena and Laharpe, with Bonaparte coming in from Cosseria, storm Dego, held by some three thousand Austrians on six fortified hillocks; the two days cost the enemy six thousand men and thirty guns. Next morning Wukassovich with five battalions from Sassello surprises the careless French and retakes Dego, but by afternoon is driven out again toward Spigno (Dodge pp. 199–202)."
+    },
+    {
+      "title": "Mondovì and Cherasco",
+      "units": [
+        {
+          "side": 1,
+          "label": "Colli",
+          "kind": "infantry",
+          "points": [
+            [222, 295],
+            [237, 314]
+          ],
+          "labelAt": [177, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 205–206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [268, 277],
+            [283, 289]
+          ],
+          "labelAt": [329, 273],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serurier",
+          "kind": "infantry",
+          "points": [
+            [262, 350],
+            [278, 362]
+          ],
+          "labelAt": [220, 399],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [290, 342],
+            [254, 327]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 204–206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Colli retires",
+          "points": [
+            [229, 295],
+            [217, 222]
+          ],
+          "labelAt": [171, 204],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Massena to Cherasco",
+          "points": [
+            [273, 273],
+            [262, 173],
+            [249, 76]
+          ],
+          "labelAt": [329, 124],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On April 16 Augereau, Serurier and Massena drive the Piedmontese from their entrenched camp at Ceva. Colli stands behind the Cursaglia with his right on Vico and throws back Serurier on the 19th, but does not await a second attack and retires through Mondovì; on the 22nd he is beaten at Vico with a loss of a thousand men and eighteen guns, and the French enter Mondovì that night. By the 25th Massena is in Cherasco. Turin asks for a truce, signed at Cherasco on April 28, and Coni and Tortona are given up to the French (Dodge pp. 203–212)."
+    }
+  ]
+}

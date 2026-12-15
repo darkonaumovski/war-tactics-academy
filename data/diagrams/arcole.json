@@ -1,0 +1,677 @@
+{
+  "slug": "arcole",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Battle of Arcole\" (p. 361), with his account of the three days (pp. 359–371)",
+  "scaleNote": "Laid out after Dodge's plan, north at the top: the Adige sweeping down from the west past Ronco, where the French bridged it, the Alpone coming down from San Bonifacio past Arcole to join it near Albaredo, and between the two the triangle of marsh crossed by the causeways to Arcole and to Porcile. Verona lies off the plan to the west. The plan carries a scale of two miles. The marsh is drawn in simplified outline.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The marsh, the causeways and the bridge: plan \"Battle of Arcole\" (p. 361); the battle (pp. 359–371)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Marsh",
+      "points": [
+        [342, 124],
+        [528, 112],
+        [570, 190],
+        [594, 274],
+        [600, 346],
+        [564, 406],
+        [522, 370],
+        [468, 310],
+        [360, 268],
+        [324, 214]
+      ],
+      "labelAt": [402, 226],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        },
+        {
+          "source": 0,
+          "locator": "p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Adige",
+      "points": [
+        [186, 238],
+        [300, 262],
+        [396, 298],
+        [468, 328],
+        [522, 358],
+        [526, 394],
+        [492, 430],
+        [486, 466],
+        [528, 514],
+        [570, 562],
+        [582, 600]
+      ],
+      "labelAt": [288, 288],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Alpone",
+      "points": [
+        [552, 82],
+        [576, 142],
+        [594, 214],
+        [612, 274],
+        [624, 310],
+        [606, 358],
+        [586, 406],
+        [574, 466],
+        [570, 538]
+      ],
+      "labelAt": [624, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        },
+        {
+          "source": 0,
+          "locator": "p. 360"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [186, 12],
+        [540, 31],
+        [648, 22],
+        [738, 4]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [514, 420],
+        [564, 391],
+        [600, 355],
+        [630, 310]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        },
+        {
+          "source": 0,
+          "locator": "p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [504, 412],
+        [492, 328],
+        [408, 274],
+        [324, 180]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        },
+        {
+          "source": 0,
+          "locator": "p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arcole",
+      "points": [[636, 304]],
+      "labelAt": [684, 295],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ronco",
+      "points": [[466, 454]],
+      "labelAt": [420, 468],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Porcile",
+      "points": [[298, 166]],
+      "labelAt": [264, 148],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Caldiero",
+      "points": [[198, 52]],
+      "labelAt": [246, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Bonifacio",
+      "points": [[558, 96]],
+      "labelAt": [648, 88],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Albaredo",
+      "points": [[600, 571]],
+      "labelAt": [660, 576],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Out of Verona",
+      "units": [
+        {
+          "side": 1,
+          "label": "Brigido and Mitrowsky",
+          "kind": "infantry",
+          "points": [
+            [631, 293],
+            [646, 310]
+          ],
+          "labelAt": [720, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 363–364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Alvinzi",
+          "kind": "infantry",
+          "points": [
+            [240, 24],
+            [360, 29]
+          ],
+          "labelAt": [312, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 363"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Night march down the Adige",
+          "points": [
+            [186, 274],
+            [324, 310],
+            [426, 360],
+            [450, 442]
+          ],
+          "labelAt": [252, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 360"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Across at Ronco",
+          "points": [
+            [466, 451],
+            [506, 427]
+          ],
+          "labelAt": [360, 514],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 360"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With Alvinzi's superior army before Verona and Davidovich coming down the Adige, Bonaparte resolves to turn the Austrian left and fall on its rear at Villanova. At nightfall on November 14 the divisions file out of Verona by the Milan gate, to the dismay of the men, then turn down the Adige to Ronco, where a bridge has been built; on the morning of the 15th the army, about eighteen thousand men, crosses into the triangle of marsh between the Adige and the Alpone. Arcole is held by two battalions, a squadron and two guns under Colonel Brigido (Dodge pp. 359–363)."
+    },
+    {
+      "title": "The bridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Brigido and Mitrowsky",
+          "kind": "infantry",
+          "points": [
+            [631, 293],
+            [646, 310]
+          ],
+          "labelAt": [720, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 363–364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Provera",
+          "kind": "infantry",
+          "points": [
+            [294, 154],
+            [314, 170]
+          ],
+          "labelAt": [228, 196],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Augereau at the Arcole bridge",
+          "points": [
+            [518, 424],
+            [564, 391],
+            [612, 328]
+          ],
+          "labelAt": [648, 418],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 364–365"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena toward Porcile",
+          "points": [
+            [498, 412],
+            [487, 331],
+            [410, 276],
+            [330, 187]
+          ],
+          "labelAt": [360, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guyeux by Albaredo",
+          "points": [
+            [576, 568],
+            [648, 478],
+            [648, 328]
+          ],
+          "labelAt": [720, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 366"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [264, 29],
+            [546, 82]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Along the causeways, where only the head of a column can fight, Massena takes Bionde but is checked before Porcile, while Augereau's attacks on the little stone bridge at Arcole wither under fire from the Croats in the town and sharpshooters along the Alpone. Verdier, Bon, Verne and Lannes fall; Augereau plants a flag at the end of the bridge in vain. Bonaparte himself leads a column, is hustled off the causeway into the marsh in a Croat counter-charge, and is saved by Belliard. Guyeux, sent round by Albaredo, reaches Arcole only at seven in the evening, and the French recross the Adige (Dodge pp. 363–366)."
+    },
+    {
+      "title": "Renewed attacks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Brigido and Mitrowsky",
+          "kind": "infantry",
+          "points": [
+            [631, 293],
+            [646, 310]
+          ],
+          "labelAt": [720, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 363–364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [506, 415],
+            [523, 427]
+          ],
+          "labelAt": [408, 424],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 367"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [554, 396],
+            [569, 384]
+          ],
+          "labelAt": [648, 406],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 367"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Provera from Bionde",
+          "points": [
+            [470, 310],
+            [498, 376],
+            [511, 408]
+          ],
+          "labelAt": [360, 346],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 367"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mitrowsky from Arcole",
+          "points": [
+            [626, 316],
+            [586, 364]
+          ],
+          "labelAt": [708, 364],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 367"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On November 16 Alvinzi takes the initiative: Provera from Bionde and Mitrowsky from Arcole advance along the causeways to force their way to Ronco. Massena meets Provera before Zerpa, and with French riflemen firing into its flank the column dissolves and flees almost to Caldiero; Augereau throws Mitrowsky back at the point of the bayonet, but is again stopped short of Arcole by flank fire from the Alpone. All day the fighting sways along the dykes; an artificial ford of fascines at the confluence takes too long, and at night Bonaparte again recrosses the Adige (Dodge pp. 366–368)."
+    },
+    {
+      "title": "Crossing the Alpone",
+      "units": [
+        {
+          "side": 1,
+          "label": "Miloradovich",
+          "kind": "infantry",
+          "points": [
+            [612, 370],
+            [626, 328]
+          ],
+          "labelAt": [708, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Croats ambushed in the willows",
+          "points": [
+            [622, 322],
+            [558, 396],
+            [518, 424]
+          ],
+          "labelAt": [360, 406],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau over the Alpone at its mouth",
+          "points": [
+            [492, 478],
+            [564, 520],
+            [612, 478],
+            [630, 388]
+          ],
+          "labelAt": [330, 538],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 368–369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Legnano garrison",
+          "points": [
+            [612, 600],
+            [672, 490]
+          ],
+          "labelAt": [480, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Withdrawal toward Cologna",
+          "points": [
+            [648, 316],
+            [720, 418],
+            [804, 490]
+          ],
+          "labelAt": [804, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 361"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 17th the French cross for the third time. Robert's attack on the bridge fails, and a Croat column pursuing him toward Ronco is caught by a half-brigade hidden in a willow copse along the causeway: three thousand are taken. Augereau crosses the Alpone on a trestle bridge built at its mouth in the night and attacks Miloradovich's line. About five in the afternoon, with the small garrison from Legnano coming up by Albaredo and twenty-five guides with trumpets bursting in on the Austrian left, the worn-out defenders give way, and Alvinzi's force withdraws along the road to Cologna, leaving Arcole to the French (Dodge pp. 368–371)."
+    }
+  ]
+}

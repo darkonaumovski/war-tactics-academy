@@ -1,0 +1,772 @@
+{
+  "slug": "toulon",
+  "after": "Dodge, Napoleon, vol. 1 (1904), map \"Toulon\" (p. 155), with his account of the siege (pp. 153–161)",
+  "scaleNote": "Laid out after Dodge's map, north at the top: the city on the inner harbour, Mont Faron behind it, the defile of Ollioules to the west, and the promontory of l'Eguillette, where Fort Mulgrave stood on the hill of La Grasse, across the water. The map carries a scale of four miles. The harbour shores are traced in simplified form; where the troops stood beyond what the map marks is not drawn by Dodge.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The town, the forts and the batteries: map \"Toulon\" (p. 155); the siege (pp. 153–161)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Inner harbour",
+      "points": [
+        [434, 228],
+        [403, 248],
+        [381, 263],
+        [336, 267],
+        [301, 276],
+        [280, 295],
+        [273, 318],
+        [280, 339],
+        [291, 357],
+        [325, 368],
+        [371, 357],
+        [406, 349],
+        [427, 343],
+        [448, 322],
+        [444, 290],
+        [455, 266],
+        [448, 242]
+      ],
+      "labelAt": [329, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Roadstead",
+      "points": [
+        [427, 346],
+        [448, 329],
+        [490, 308],
+        [546, 293],
+        [602, 315],
+        [651, 343],
+        [658, 406],
+        [588, 416],
+        [490, 406],
+        [448, 392],
+        [417, 374]
+      ],
+      "labelAt": [616, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Mont Faron",
+      "points": [
+        [434, 28],
+        [504, 18],
+        [588, 28],
+        [630, 56],
+        [630, 119],
+        [602, 168],
+        [560, 196],
+        [490, 189],
+        [441, 147],
+        [427, 91]
+      ],
+      "labelAt": [532, 42],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "La Grasse",
+      "points": [
+        [308, 368],
+        [336, 363],
+        [361, 374],
+        [353, 399],
+        [322, 406],
+        [302, 392]
+      ],
+      "labelAt": [294, 427],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Toulon",
+      "points": [[455, 245]],
+      "labelAt": [511, 266],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ollioules",
+      "points": [[154, 147]],
+      "labelAt": [154, 119],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Seine",
+      "points": [[238, 364]],
+      "labelAt": [196, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 160"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Valette",
+      "points": [[714, 123]],
+      "labelAt": [756, 102],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Ft Malbosquet",
+      "points": [[364, 256]],
+      "labelAt": [357, 234],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Ft Malque",
+      "points": [[560, 290]],
+      "labelAt": [602, 280],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Ft Mulgrave",
+      "points": [[332, 382]],
+      "labelAt": [259, 413],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "L'Eguillette",
+      "points": [[413, 350]],
+      "labelAt": [437, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Ft Balaquier",
+      "points": [[427, 381]],
+      "labelAt": [469, 389],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 155"
+        },
+        {
+          "source": 0,
+          "locator": "p. 160"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Toulon handed over",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied garrison",
+          "kind": "infantry",
+          "points": [
+            [448, 234],
+            [473, 248]
+          ],
+          "labelAt": [511, 217],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hood's fleet",
+          "kind": "ships",
+          "points": [
+            [343, 301],
+            [385, 318]
+          ],
+          "labelAt": [353, 329],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Carteaux",
+          "kind": "infantry",
+          "points": [
+            [161, 168],
+            [203, 189]
+          ],
+          "labelAt": [133, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 155"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lapoype",
+          "kind": "infantry",
+          "points": [
+            [686, 147],
+            [728, 168]
+          ],
+          "labelAt": [728, 196],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 155, 159"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hood sails in",
+          "points": [
+            [686, 385],
+            [588, 343],
+            [448, 332],
+            [389, 312]
+          ],
+          "labelAt": [700, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On August 28, 1793, the English fleet under Admiral Hood sails into the harbour and takes possession of the city for the king of France, only the day before the van of the Republican army appears in the defile of Ollioules. Hood lands Royalists, Spaniards, Neapolitans, Piedmontese and two English regiments under O'Hara, some seventeen thousand men, too few to man the extensive outlying works. Carteaux has eight thousand men west of Ollioules, and Lapoype brings little over five thousand from the Army of Italy (Dodge pp. 153–155)."
+    },
+    {
+      "title": "Siege and artillery",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied garrison",
+          "kind": "infantry",
+          "points": [
+            [448, 234],
+            [473, 248]
+          ],
+          "labelAt": [511, 217],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hood's fleet",
+          "kind": "ships",
+          "points": [
+            [343, 301],
+            [385, 318]
+          ],
+          "labelAt": [353, 329],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Fort Mulgrave garrison",
+          "kind": "infantry",
+          "points": [
+            [325, 385],
+            [343, 393]
+          ],
+          "labelAt": [161, 469],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 155"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "La Brega battery",
+          "kind": "artillery",
+          "points": [
+            [274, 304],
+            [280, 315]
+          ],
+          "labelAt": [196, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 155"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Convention battery",
+          "kind": "artillery",
+          "points": [
+            [319, 228],
+            [333, 237]
+          ],
+          "labelAt": [301, 203],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 159"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Carteaux",
+          "kind": "infantry",
+          "points": [
+            [161, 168],
+            [203, 189]
+          ],
+          "labelAt": [133, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 155"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lapoype",
+          "kind": "infantry",
+          "points": [
+            [686, 147],
+            [728, 168]
+          ],
+          "labelAt": [728, 196],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 155, 159"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "O'Hara's attack",
+          "points": [
+            [367, 259],
+            [336, 239]
+          ],
+          "labelAt": [455, 161],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 159"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Bonaparte, put in the wounded Dommartin's place at the artillery on September 16, places guns at La Brega to annoy the English fleet; the allies answer by landing three thousand men at l'Eguillette and building Fort Mulgrave, the \"Little Gibraltar\", on the hill of La Grasse: so long as it holds, the French cannot reach ground that commands the harbour. His Battery of the Convention on the heights of Arènes fires on Fort Malbosquet; O'Hara lands twenty-three hundred men to take the battery and spikes several guns, but is taken in flank and captured. Bonaparte argues that if l'Eguillette is taken, the fleet cannot stay and the garrison must go (Dodge pp. 155–160)."
+    },
+    {
+      "title": "The forts stormed",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied garrison",
+          "kind": "infantry",
+          "points": [
+            [448, 234],
+            [473, 248]
+          ],
+          "labelAt": [511, 217],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hood's fleet",
+          "kind": "ships",
+          "points": [
+            [343, 301],
+            [385, 318]
+          ],
+          "labelAt": [353, 329],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Storming column",
+          "kind": "infantry",
+          "points": [
+            [315, 374],
+            [339, 388]
+          ],
+          "labelAt": [161, 469],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lapoype",
+          "kind": "infantry",
+          "points": [
+            [581, 119],
+            [609, 133]
+          ],
+          "labelAt": [658, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From La Seine",
+          "points": [
+            [245, 368],
+            [287, 378],
+            [315, 382]
+          ],
+          "labelAt": [196, 343],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "To the boats",
+          "points": [
+            [347, 385],
+            [389, 374],
+            [423, 379]
+          ],
+          "labelAt": [448, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [700, 154],
+            [644, 140],
+            [613, 130]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "With thirty guns and fifteen mortars in position by December 14, two days' bombardment breaks the works. In the night of December 17–18 a column of eight thousand starts from La Seine towards Fort Mulgrave; pickets at the foot of La Grasse give the alarm and the first assault is thrown back, but a small party climbs in by a broken casemate, more men follow, and the fort is taken. By five in the morning the allies have gone to Fort Balaquier and the boats of the fleet; at the same time Lapoype seizes the hill and redoubts of Faron (Dodge p. 160)."
+    },
+    {
+      "title": "Evacuation and reprisals",
+      "units": [
+        {
+          "side": 0,
+          "label": "Guns on l'Eguillette",
+          "kind": "artillery",
+          "points": [
+            [406, 343],
+            [423, 351]
+          ],
+          "labelAt": [395, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 161"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fleet",
+          "kind": "ships",
+          "points": [
+            [511, 343],
+            [567, 357]
+          ],
+          "labelAt": [546, 332],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 155"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "The fleet passes out",
+          "points": [
+            [448, 343],
+            [560, 343],
+            [672, 385]
+          ],
+          "labelAt": [700, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 161"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Bonaparte turns every available gun on the fleet. Dundas holds a council of war, and with the garrison down to twelve thousand men the allies decide to evacuate; during December 18 the troops embark and the fleet passes out under the French guns, burning the arsenal and twenty ships of the line and frigates. Next day the Republicans enter the town; all the property of the citizens is declared forfeit to the army, and redeemed by the citizens for two million francs (Dodge p. 161)."
+    }
+  ]
+}

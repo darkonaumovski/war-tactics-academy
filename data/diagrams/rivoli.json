@@ -1,0 +1,819 @@
+{
+  "slug": "rivoli",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Battle of Rivoli\" (p. 390), with his account of the battle and of La Favorita (pp. 385–401)",
+  "scaleNote": "Laid out after Dodge's plan, north at the top: Monte Baldo and the Corona heights to the north, the Adige coming down on the east past Dolce, Incanale and the Osteria defile, Lake Garda on the west, and the Rivoli plateau between, closed on the south by Monte Pipolo. The plan carries a scale of three miles. La Favorita, outside Mantua, lies far off the plan to the south, so its fight is told in the text only.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The plateau, the defile and the Austrian columns: plan \"Battle of Rivoli\" (p. 390); the battle and La Favorita (pp. 385–401)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake Garda",
+      "points": [
+        [171, 397],
+        [211, 420],
+        [192, 442],
+        [203, 488],
+        [214, 534],
+        [234, 596],
+        [171, 600]
+      ],
+      "labelAt": [137, 511],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Monte Baldo",
+      "points": [
+        [376, 66],
+        [433, 21],
+        [524, 9],
+        [536, 78],
+        [502, 135],
+        [433, 146],
+        [388, 123]
+      ],
+      "labelAt": [462, 83],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 386"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Adige",
+      "points": [
+        [804, 7],
+        [764, 78],
+        [707, 169],
+        [667, 237],
+        [633, 306],
+        [599, 363],
+        [593, 408],
+        [610, 465],
+        [627, 522],
+        [638, 579]
+      ],
+      "labelAt": [730, 140],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [625, 340],
+        [621, 372],
+        [570, 388],
+        [530, 425]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rivoli",
+      "points": [[524, 442]],
+      "labelAt": [490, 459],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Corona",
+      "points": [[650, 66]],
+      "labelAt": [656, 46],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Marco",
+      "points": [[613, 311]],
+      "labelAt": [673, 303],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 389"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Osteria",
+      "points": [[627, 374]],
+      "labelAt": [684, 374],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Incanale",
+      "points": [[625, 340]],
+      "labelAt": [675, 342],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chiusa",
+      "points": [[636, 467]],
+      "labelAt": [678, 486],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 386"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dolce",
+      "points": [[690, 306]],
+      "labelAt": [752, 317],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Garda",
+      "points": [[217, 433]],
+      "labelAt": [245, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Affi",
+      "points": [[393, 551]],
+      "labelAt": [365, 568],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monte Pipolo",
+      "points": [[547, 488]],
+      "labelAt": [570, 516],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 390"
+        },
+        {
+          "source": 0,
+          "locator": "p. 386"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "To the plateau",
+      "units": [
+        {
+          "side": 0,
+          "label": "Joubert",
+          "kind": "infantry",
+          "points": [
+            [439, 420],
+            [502, 402],
+            [564, 410]
+          ],
+          "labelAt": [456, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 387"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lusignan",
+          "kind": "infantry",
+          "points": [
+            [294, 152],
+            [314, 166]
+          ],
+          "labelAt": [262, 129],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Liptay",
+          "kind": "infantry",
+          "points": [
+            [413, 283],
+            [454, 274]
+          ],
+          "labelAt": [382, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Koblos",
+          "kind": "infantry",
+          "points": [
+            [490, 266],
+            [534, 254]
+          ],
+          "labelAt": [502, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ocskay",
+          "kind": "infantry",
+          "points": [
+            [576, 260],
+            [604, 266]
+          ],
+          "labelAt": [593, 239],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Quosdanovich",
+          "kind": "infantry",
+          "points": [
+            [747, 43],
+            [769, 64]
+          ],
+          "labelAt": [730, 23],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wukassovich",
+          "kind": "infantry",
+          "points": [
+            [716, 258],
+            [752, 271]
+          ],
+          "labelAt": [775, 237],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Vial retakes San Marco",
+          "points": [
+            [564, 402],
+            [606, 319]
+          ],
+          "labelAt": [684, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Joubert, who had begun to leave the plateau, is turned back in time by Bonaparte's orders and holds a position in front of Rivoli between Campana and Monte Castello. Alvinzi comes on in six columns: Lusignan on the west slope of Monte Baldo, Liptay, Koblos and Ocskay in the plain before the plateau, Quosdanovich and Wukassovich down the two banks of the Adige. Bonaparte arrives on a clear, cold moonlit night, sees the camp-fires, and orders Joubert forward before daylight; by four o'clock Vial has retaken San Marco (Dodge pp. 385–389)."
+    },
+    {
+      "title": "The columns attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Joubert's line",
+          "kind": "infantry",
+          "points": [
+            [445, 351],
+            [519, 328],
+            [570, 303],
+            [606, 311]
+          ],
+          "labelAt": [376, 328],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Liptay and Koblos",
+          "kind": "infantry",
+          "points": [
+            [433, 303],
+            [502, 288]
+          ],
+          "labelAt": [410, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ocskay",
+          "kind": "infantry",
+          "points": [
+            [593, 283],
+            [616, 294]
+          ],
+          "labelAt": [656, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Quosdanovich",
+          "kind": "infantry",
+          "points": [
+            [638, 323],
+            [656, 334]
+          ],
+          "labelAt": [798, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 391"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Break in to Matole",
+          "points": [
+            [479, 300],
+            [507, 323],
+            [522, 334]
+          ],
+          "labelAt": [365, 391],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena from Verona",
+          "points": [
+            [536, 596],
+            [524, 459],
+            [515, 357]
+          ],
+          "labelAt": [638, 579],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 390, 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lusignan round by Affi",
+          "points": [
+            [306, 169],
+            [325, 301],
+            [302, 372],
+            [393, 545],
+            [519, 497]
+          ],
+          "labelAt": [268, 474],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 390, 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At daylight the Austrians attack. Liptay and Koblos push in on the French left centre, take a half-brigade in flank and drive two back in confusion as far as Matole, until Berthier's veterans stand and Massena's leading half-brigade, just arrived from Verona, restores the line in a half-circle from Rovina through Zovo to Brenzon. But Ocskay holds the San Marco height, Quosdanovich is ready to force the defile from Incanale, and Lusignan, four thousand strong, is circling the plateau by Affi toward the French rear. By noon Alvinzi seems on the eve of a handsome victory (Dodge pp. 390–393)."
+    },
+    {
+      "title": "Into the ravine",
+      "units": [
+        {
+          "side": 0,
+          "label": "Lasalle",
+          "kind": "cavalry",
+          "points": [
+            [536, 394],
+            [549, 402]
+          ],
+          "labelAt": [467, 374],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 394–395"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wukassovich",
+          "kind": "artillery",
+          "points": [
+            [641, 459],
+            [648, 467]
+          ],
+          "labelAt": [758, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 394"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lusignan",
+          "kind": "infantry",
+          "points": [
+            [530, 494],
+            [570, 488]
+          ],
+          "labelAt": [456, 547],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 396"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Quosdanovich up the defile",
+          "points": [
+            [641, 311],
+            [627, 349],
+            [616, 380],
+            [564, 391]
+          ],
+          "labelAt": [747, 417],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 394–395"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rey from Orza",
+          "points": [
+            [445, 585],
+            [513, 511]
+          ],
+          "labelAt": [388, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 396"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Back behind the Tasso",
+          "points": [
+            [490, 306],
+            [513, 249],
+            [542, 209]
+          ],
+          "labelAt": [376, 214],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 396"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Quosdanovich's grenadiers drive the French from Osteria and climb the zigzag defile nearly to the top, while Wukassovich shells the French from Chiusa across the river. As the head of the column emerges, French foot strike both its flanks, a battery sweeps it with canister and Lasalle's hussars charge it in front; a caisson blown up by a French shell throws the column back in wild flight to Incanale. A renewed attack by the Austrian centre is broken by Joubert and Massena with Lasalle's dragoons, and the regiments fall back behind the Tasso. Lusignan, astride the road in the rear at Monte Pipolo, is cut off and dispersed as Rey comes up from Orza (Dodge pp. 393–396)."
+    },
+    {
+      "title": "La Favorita",
+      "units": [
+        {
+          "side": 1,
+          "label": "Alvinzi's centre",
+          "kind": "infantry",
+          "points": [
+            [530, 212],
+            [564, 201]
+          ],
+          "labelAt": [547, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Vial on La Corona",
+          "points": [
+            [610, 303],
+            [638, 180],
+            [650, 78]
+          ],
+          "labelAt": [720, 182],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Vaux toward Ferrara",
+          "points": [
+            [479, 283],
+            [513, 180],
+            [545, 100]
+          ],
+          "labelAt": [410, 169],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 390"
+            },
+            {
+              "source": 0,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena to Mantua",
+          "points": [
+            [536, 448],
+            [534, 534],
+            [527, 600]
+          ],
+          "labelAt": [638, 556],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 397, 400"
+            }
+          ],
+          "confidence": "attested"
+        }
+      ],
+      "text": "Learning that Provera has crossed the Adige to relieve Mantua, Bonaparte leaves the pursuit to Joubert and marches Massena off at daylight on the 15th. Joubert closes on Alvinzi's centre with both wings, Vial along Monte Magnone on La Corona and Vaux along Monte Baldo, and takes five thousand more prisoners; Alvinzi can barely muster ten thousand of his twenty-six. At La Favorita outside Mantua on the morning of the 16th, Provera finds the whole French army closing in, Serurier in front, Massena and Victor under Bonaparte on one flank, Augereau in his rear, and lays down his arms with nine thousand men, while Wurmser's sortie is driven back (Dodge pp. 397–401)."
+    }
+  ]
+}

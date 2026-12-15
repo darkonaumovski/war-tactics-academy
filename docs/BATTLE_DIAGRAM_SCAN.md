@@ -132,3 +132,13 @@ The renderer now draws a north arrow only where the orientation is known, from a
 - **Dyrrhachium** on his theatre map (p. 517), turned a quarter turn, with the lettered positions of his text.
 - **Pharsalus** after the two panels of his plan "Armies at Pharsalus" (p. 561), before the battle and at the moment of contact.
 - **Munda** after his plan (p. 721), which follows his argument that Munda lay near Corduba rather than at modern Monda.
+
+**D4 done.** Napoleon's battles are split by period: D4 takes 1793–1797, D5 Egypt, Zürich, Marengo and 1805–1807, D6 1809–1815 (the Peninsula and 1813–14 stay in D7). D4 has seven diagrams, all after the first volume of Dodge's _Napoleon_ (1904) and his account in it; the scan used is the complete 1904 copy at the Internet Archive, since another lacks the Toulon map:
+
+- **Toulon** on his map of the town and harbour (p. 155), with the forts and batteries his text names.
+- **13 Vendémiaire** on his street plan "The Defeat of the Sections" (p. 173), with the guns where he marks them.
+- **Montenotte** on his map of the whole campaign (p. 199), from Monte Legino to Cherasco.
+- **Lodi** on his map "Placentia-Lodi Country" (p. 227), with the fight at the bridge from his separate plan (p. 229) drawn at the country map's scale.
+- **Castiglione** on his map "Lonato-Castiglione Country" (p. 271), from Wurmser's descent to the battle of August 5; Medole is not on the map, so Wurmser's left is placed by the text.
+- **Arcole** on his plan of the marshes and causeways (p. 361), over the three days.
+- **Rivoli** on his plan of the plateau and the Austrian columns (p. 390); La Favorita, off the plan, is told in the text.

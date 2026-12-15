@@ -1,0 +1,852 @@
+{
+  "slug": "castiglione",
+  "after": "Dodge, Napoleon, vol. 1 (1904), map \"Lonato-Castiglione Country\" (p. 271), with his account of Wurmser's first relief of Mantua and the battles of Lonato and Castiglione (pp. 259–283)",
+  "scaleNote": "Laid out after Dodge's map, north at the top: Lake Garda in the upper middle, Brescia and Salò to the west of it, Verona and the Adige to the east, the Mincio running south from Peschiera past Valeggio and Goito to Mantua, and the Chiese to the west. The map carries a scale of fifteen miles. Medole, where Wurmser's left stood, is not on the map, so that end of his line is placed by Dodge's text only.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The country between Brescia, Verona and Mantua: map \"Lonato-Castiglione Country\" (p. 271); the campaign (pp. 259–283)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake Garda",
+      "points": [
+        [451, 10],
+        [445, 59],
+        [458, 95],
+        [436, 132],
+        [431, 174],
+        [451, 199],
+        [506, 215],
+        [549, 229],
+        [561, 199],
+        [570, 162],
+        [562, 120],
+        [555, 71],
+        [555, 12]
+      ],
+      "labelAt": [506, 71],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Mincio",
+      "points": [
+        [553, 239],
+        [562, 278],
+        [570, 312],
+        [567, 364],
+        [571, 418],
+        [586, 467],
+        [606, 492],
+        [653, 534],
+        [702, 571]
+      ],
+      "labelAt": [665, 510],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Chiese",
+      "points": [
+        [384, 52],
+        [375, 144],
+        [362, 242],
+        [354, 327],
+        [360, 412],
+        [372, 498]
+      ],
+      "labelAt": [336, 495],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Adige",
+      "points": [
+        [641, 16],
+        [634, 120],
+        [665, 187],
+        [716, 235],
+        [744, 266]
+      ],
+      "labelAt": [677, 120],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brescia",
+      "points": [[244, 138]],
+      "labelAt": [238, 113],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Salò",
+      "points": [[443, 37]],
+      "labelAt": [403, 20],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gavardo",
+      "points": [[375, 49]],
+      "labelAt": [323, 37],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lonato",
+      "points": [[421, 221]],
+      "labelAt": [372, 221],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montechiaro",
+      "points": [[350, 251]],
+      "labelAt": [281, 251],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Castiglione",
+      "points": [[348, 270]],
+      "labelAt": [281, 288],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Solferino",
+      "points": [[477, 312]],
+      "labelAt": [472, 337],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Peschiera",
+      "points": [[553, 239]],
+      "labelAt": [594, 248],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Verona",
+      "points": [[716, 235]],
+      "labelAt": [716, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Goito",
+      "points": [[567, 418]],
+      "labelAt": [525, 427],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mantua",
+      "points": [[606, 495]],
+      "labelAt": [647, 488],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 271"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Wurmser's offensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [586, 232],
+            [604, 242]
+          ],
+          "labelAt": [653, 284],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 261"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sauret",
+          "kind": "infantry",
+          "points": [
+            [445, 198],
+            [458, 205]
+          ],
+          "labelAt": [397, 174],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 261"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [601, 400],
+            [614, 410]
+          ],
+          "labelAt": [665, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serurier besieging Mantua",
+          "kind": "infantry",
+          "points": [
+            [586, 479],
+            [598, 498]
+          ],
+          "labelAt": [482, 522],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 259"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Quosdanovich",
+          "points": [
+            [378, 10],
+            [375, 44],
+            [299, 107],
+            [253, 134]
+          ],
+          "labelAt": [268, 65],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 260–261"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [445, 5],
+            [443, 34]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 261"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wurmser down the Adige",
+          "points": [
+            [641, 5],
+            [606, 120],
+            [594, 223]
+          ],
+          "labelAt": [689, 59],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 260–261"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Wurmser, nearly fifty thousand strong, comes down from Trent at the end of July in two halves, one round each side of Lake Garda. On the west Quosdanovich, about eighteen thousand, throws Sauret's detachment out of Salò back to Desenzano and takes Gavardo and Brescia, cutting the French road to Milan; on the east Wurmser himself turns Massena's post at La Corona and takes Rivoli, and Massena falls back on Castelnuovo. For a few hours Bonaparte fears he must retreat from the Mincio (Dodge pp. 259–264)."
+    },
+    {
+      "title": "The siege lifted",
+      "units": [
+        {
+          "side": 1,
+          "label": "Quosdanovich at Gavardo",
+          "kind": "infantry",
+          "points": [
+            [367, 41],
+            [384, 51]
+          ],
+          "labelAt": [299, 71],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [370, 185],
+            [384, 193]
+          ],
+          "labelAt": [311, 199],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Augereau to Montechiaro",
+          "points": [
+            [604, 403],
+            [570, 418],
+            [482, 351],
+            [357, 256]
+          ],
+          "labelAt": [293, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [348, 248],
+            [253, 144]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Liptay by Goito",
+          "points": [
+            [573, 412],
+            [488, 333],
+            [357, 275]
+          ],
+          "labelAt": [451, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bayalich on Lonato",
+          "points": [
+            [553, 244],
+            [470, 229],
+            [428, 223]
+          ],
+          "labelAt": [519, 207],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wurmser into Mantua",
+          "points": [
+            [570, 312],
+            [604, 406],
+            [606, 483]
+          ],
+          "labelAt": [653, 449],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 269"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Bonaparte decides to fall first on the western column. In the night of July 31 Serurier raises the siege of Mantua, destroying the siege equipment; Augereau and Kilmaine march by Goito and Guidizzolo toward Montechiaro, Massena to Lonato, and on August 1 Augereau retakes Brescia while Quosdanovich rallies at Gavardo. Wurmser, too deliberate, enters Mantua in state; on the 2nd Liptay crosses at Goito toward Castiglione, and Bayalich, crossing below Peschiera, drives Massena out of Lonato to Ponte San Marco (Dodge pp. 264–270)."
+    },
+    {
+      "title": "Lonato",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bayalich",
+          "kind": "infantry",
+          "points": [
+            [423, 215],
+            [436, 229]
+          ],
+          "labelAt": [470, 203],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 272"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ocskay",
+          "kind": "infantry",
+          "points": [
+            [440, 207],
+            [453, 215]
+          ],
+          "labelAt": [497, 166],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 272, 274"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Liptay",
+          "kind": "infantry",
+          "points": [
+            [357, 268],
+            [372, 278]
+          ],
+          "labelAt": [403, 261],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [336, 256],
+            [345, 266]
+          ],
+          "labelAt": [268, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Massena from San Marco",
+          "points": [
+            [377, 188],
+            [414, 215]
+          ],
+          "labelAt": [299, 168],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 272"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [436, 229],
+            [506, 244],
+            [545, 244]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 272"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guyeux from Salò",
+          "points": [
+            [440, 44],
+            [440, 132],
+            [448, 190]
+          ],
+          "labelAt": [366, 134],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 274"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Despinoy on Gavardo",
+          "points": [
+            [256, 134],
+            [362, 54]
+          ],
+          "labelAt": [268, 77],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 272–274"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On August 3 Bonaparte heads Massena's division from San Marco against Bayalich at Lonato; when the Austrians stretch their wings to lap the French line, two half-brigades in close columns with dragoons behind break through the centre. Bayalich retires on the Mincio, and Ocskay, trying to go back the way he came, is caught between Massena and Guyeux, moving south from Salò, and lays down his arms. Guyeux and Despinoy have meanwhile been repulsed at Gavardo, and near Castiglione Augereau holds Liptay by hard fighting until Wurmser's column comes up. Quosdanovich retreats up the lake (Dodge pp. 271–277)."
+    },
+    {
+      "title": "Castiglione",
+      "units": [
+        {
+          "side": 1,
+          "label": "Wurmser",
+          "kind": "infantry",
+          "points": [
+            [477, 307],
+            [455, 334],
+            [427, 361]
+          ],
+          "labelAt": [519, 378],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 279–280"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [403, 271],
+            [431, 285]
+          ],
+          "labelAt": [451, 251],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 280"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [384, 296],
+            [403, 317]
+          ],
+          "labelAt": [323, 327],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 280"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Fiorella by Guidizzolo",
+          "points": [
+            [458, 443],
+            [479, 357],
+            [494, 327]
+          ],
+          "labelAt": [397, 461],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 280"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [406, 312],
+            [451, 327]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 282"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "To Borghetto",
+          "points": [
+            [479, 312],
+            [543, 327],
+            [565, 334]
+          ],
+          "labelAt": [573, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 271"
+            },
+            {
+              "source": 0,
+              "locator": "p. 282"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On August 5, his whole force now in hand, Bonaparte attacks Wurmser's twenty battalions drawn up with the right on Solferino and the left entrenched at Medole: Massena on the left, Augereau in the centre, and Serurier's division under Fiorella, coming up from Marcaria, sent by Guidizzolo on Cavriana to turn the Austrian left and roll it away from the bridges at Borghetto. After feints, Verdier storms the redoubt in the plain and takes Medole, Augereau breaks the weakened Austrian centre, and Wurmser retires to the Mincio, holding his bridges with heavy loss. He crosses with two thousand killed and wounded and twenty guns left behind (Dodge pp. 279–282)."
+    }
+  ]
+}

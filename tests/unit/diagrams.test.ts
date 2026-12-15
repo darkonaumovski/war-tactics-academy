@@ -43,11 +43,13 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D3 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D4 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "alesia",
+    "arcole",
     "bibracte",
     "cannae",
+    "castiglione",
     "cynoscephalae",
     "dyrrhachium",
     "gaugamela",
@@ -58,13 +60,18 @@ it("draws the battles of batches D0 to D3 and leaves the others to the schematic
     "ilipa",
     "issus",
     "lake-trasimene",
+    "lodi",
     "metaurus",
     "midway",
+    "montenotte",
     "munda",
     "pharsalus",
     "pydna",
+    "rivoli",
     "sabis",
+    "toulon",
     "trebia",
+    "vendemiaire",
     "waterloo",
     "zama",
   ]);

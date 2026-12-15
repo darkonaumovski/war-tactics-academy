@@ -1,0 +1,765 @@
+{
+  "slug": "lodi",
+  "after": "Dodge, Napoleon, vol. 1 (1904), map \"Placentia-Lodi Country\" (p. 227) and plan \"The Bridge of Lodi\" (p. 229), with his account from the crossing of the Po to the entry into Milan (pp. 223–235)",
+  "scaleNote": "Laid out after Dodge's map of the country between Pavia, Milan and Placentia, north at the top: the Po along the bottom, the Adda running down from Cassano past Lodi and Pizzighettone to meet it, Milan to the north-west. The map carries a scale of twenty miles. The fight at the bridge follows Dodge's separate plan of it, drawn here at the scale of the country map, so its detail is small; the rivers are simplified.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The country and the bridge: map \"Placentia-Lodi Country\" (p. 227) and plan \"The Bridge of Lodi\" (p. 229); the campaign (pp. 223–235)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Po",
+      "points": [
+        [114, 462],
+        [172, 448],
+        [257, 426],
+        [358, 426],
+        [443, 448],
+        [515, 462],
+        [572, 433],
+        [644, 455],
+        [694, 505],
+        [758, 483],
+        [815, 448],
+        [901, 412]
+      ],
+      "labelAt": [443, 483],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Adda",
+      "points": [
+        [518, 11],
+        [515, 112],
+        [529, 209],
+        [586, 233],
+        [658, 272],
+        [712, 312],
+        [746, 362],
+        [787, 412],
+        [815, 443]
+      ],
+      "labelAt": [758, 312],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ticino",
+      "points": [
+        [107, 290],
+        [172, 333],
+        [243, 369],
+        [279, 419]
+      ],
+      "labelAt": [129, 269],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Milan",
+      "points": [[257, 47]],
+      "labelAt": [300, 26],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lodi",
+      "points": [[529, 212]],
+      "labelAt": [546, 249],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        },
+        {
+          "source": 0,
+          "locator": "plan p. 229"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pavia",
+      "points": [[243, 369]],
+      "labelAt": [243, 347],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Placentia",
+      "points": [[694, 529]],
+      "labelAt": [686, 562],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fombio",
+      "points": [[684, 426]],
+      "labelAt": [615, 419],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        },
+        {
+          "source": 0,
+          "locator": "p. 226"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Borghetto",
+      "points": [[522, 347]],
+      "labelAt": [458, 329],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        },
+        {
+          "source": 0,
+          "locator": "p. 228"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Casalpusterlengo",
+      "points": [[651, 383]],
+      "labelAt": [651, 362],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        },
+        {
+          "source": 0,
+          "locator": "p. 228"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pizzighettone",
+      "points": [[758, 366]],
+      "labelAt": [829, 355],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Crema",
+      "points": [[672, 154]],
+      "labelAt": [686, 133],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cassano",
+      "points": [[522, 11]],
+      "labelAt": [572, 9],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Po",
+      "units": [
+        {
+          "side": 1,
+          "label": "Liptay",
+          "kind": "infantry",
+          "points": [
+            [675, 422],
+            [695, 430]
+          ],
+          "labelAt": [758, 433],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Beaulieu",
+          "kind": "infantry",
+          "points": [
+            [365, 400],
+            [398, 412]
+          ],
+          "labelAt": [358, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 225"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Dallemagne",
+          "points": [
+            [486, 523],
+            [615, 529],
+            [681, 523]
+          ],
+          "labelAt": [536, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 224"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Crossing, May 7",
+          "points": [
+            [686, 512],
+            [684, 472],
+            [684, 438]
+          ],
+          "labelAt": [794, 512],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 224, 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [695, 419],
+            [752, 372]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Bonaparte steals the passage of the Po at Placentia, below the Austrians. On May 7 Dallemagne's column reaches Placentia and finds only a squadron of Austrian horse across the river; Lannes is the first ashore, and with boats, rafts and a big ferry the army crosses slowly, the bridge being finished only on the 9th. Beaulieu, strung out to hold the Ticino and the Adda, sends Liptay down too late: on the 8th Lannes, Dallemagne's grenadiers and Lanusse drive him from his entrenchments at Fombio and back on Pizzighettone with the loss of twenty-five hundred prisoners. That night Laharpe is killed at Codogno by the fire of his own men (Dodge pp. 223–227)."
+    },
+    {
+      "title": "To Lodi",
+      "units": [
+        {
+          "side": 1,
+          "label": "Sebottendorf",
+          "kind": "infantry",
+          "points": [
+            [538, 206],
+            [555, 200]
+          ],
+          "labelAt": [615, 183],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [515, 355],
+            [532, 363]
+          ],
+          "labelAt": [443, 398],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [641, 386],
+            [661, 395]
+          ],
+          "labelAt": [686, 398],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Menard",
+          "kind": "infantry",
+          "points": [
+            [729, 376],
+            [744, 386]
+          ],
+          "labelAt": [815, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [601, 490],
+            [558, 426],
+            [526, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [522, 343],
+            [526, 233]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [644, 376],
+            [586, 297],
+            [538, 229]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Beaulieu toward Cremona",
+          "points": [
+            [565, 223],
+            [686, 276],
+            [872, 319]
+          ],
+          "labelAt": [815, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Serurier to Pavia",
+          "points": [
+            [672, 533],
+            [443, 519],
+            [257, 380]
+          ],
+          "labelAt": [322, 512],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Beaulieu, seeing he cannot fight concentrated, withdraws behind the Adda, marching his main column toward Cremona and leaving Sebottendorf with ten thousand men to hold Lodi, where there is an excellent bridge, until it has filed past. By the evening of the 9th Massena and Augereau are over the Po; Augereau reaches Borghetto, Massena Casalpusterlengo, Dallemagne Zorlesco, Menard the neighbourhood of Pizzighettone, while Serurier is sent to Pavia to threaten Milan. At three in the morning of May 10 Bonaparte heads Massena and Augereau for Lodi (Dodge pp. 227–228)."
+    },
+    {
+      "title": "The bridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Rearguard",
+          "kind": "infantry",
+          "points": [
+            [538, 200],
+            [552, 206]
+          ],
+          "labelAt": [644, 186],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 228–229"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [552, 186],
+            [563, 180]
+          ],
+          "labelAt": [583, 119],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Corte del Palasio",
+          "kind": "infantry",
+          "points": [
+            [572, 217],
+            [581, 220]
+          ],
+          "labelAt": [686, 233],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [
+            [518, 216],
+            [525, 222]
+          ],
+          "labelAt": [443, 233],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 230"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Grenadiers",
+          "kind": "infantry",
+          "points": [
+            [509, 209],
+            [521, 212]
+          ],
+          "labelAt": [422, 186],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 230"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Storm of the bridge",
+          "points": [
+            [522, 210],
+            [543, 203]
+          ],
+          "labelAt": [393, 133],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 230"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Beaumont's horse",
+          "points": [
+            [515, 200],
+            [506, 157],
+            [523, 149],
+            [546, 180]
+          ],
+          "labelAt": [379, 83],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 229"
+            },
+            {
+              "source": 0,
+              "locator": "p. 230"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Before noon on May 10 the French van takes the town; the Austrians retire across the bridge so closely followed that they cannot destroy it. Bonaparte, believing Beaulieu's whole army is in front, cannonades until evening and sends Beaumont's two thousand horse upstream to a ford near Montanaso. At seven his grenadiers, a battalion of carbineers at the head, charge the bridge, some three hundred feet long; grape sweeps away the head of the column, but Dallemagne, Massena, Berthier, Lannes and Cervoni lead them on, men drop to islands and wade over, and the guns are taken. Sebottendorf retires with the loss of two thousand men and fourteen guns (Dodge pp. 228–231)."
+    },
+    {
+      "title": "Milan",
+      "units": [
+        {
+          "side": 0,
+          "label": "Menard",
+          "kind": "infantry",
+          "points": [
+            [698, 398],
+            [712, 406]
+          ],
+          "labelAt": [772, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 234"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Massena to Milan",
+          "points": [
+            [526, 200],
+            [400, 119],
+            [269, 54]
+          ],
+          "labelAt": [429, 83],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 234"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau to Pavia",
+          "points": [
+            [518, 223],
+            [372, 312],
+            [255, 363]
+          ],
+          "labelAt": [322, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 227"
+            },
+            {
+              "source": 0,
+              "locator": "p. 234"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Beaulieu beyond the Oglio",
+          "points": [
+            [701, 297],
+            [872, 326]
+          ],
+          "labelAt": [815, 269],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 233"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The gain at the bridge is forfeited, for Beaulieu is already ahead on the road to Mantua; he concentrates at Cremona and retires across the Oglio, and Pizzighettone surrenders after half an hour's bombardment, which gives the French the whole course of the Adda. Bonaparte sends Massena to Milan and Augereau to Pavia, leaves Serurier at Cremona and Placentia and Menard at Codogno and Pizzighettone, and on May 15 makes his triumphal entry into Milan (Dodge pp. 231–235)."
+    }
+  ]
+}

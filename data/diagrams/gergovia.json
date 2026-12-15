@@ -1,0 +1,400 @@
+{
+  "slug": "gergovia",
+  "after": "Dodge, Caesar (1892), map \"Gergovia and Vicinity\" (p. 253), with his account after the Commentaries and Stoffel's excavations (pp. 247–266)",
+  "scaleNote": "Laid out after Dodge's map, which he prints sideways: turned upright, the plateau of Gergovia stands in the middle with the Auzon below it to the south, the Roche Blanche and the small camp on its southern spur, and Caesar's large camp to the south-east. The map has no scale. Where the Gallic camps stood on the slope, and the ridge of the feint to the west, are this diagram's inference from Dodge's text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the camps: map \"Gergovia and Vicinity\" (p. 253); the course of the campaign and the assault (pp. 247–266)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Gergovia",
+      "points": [[376, 200]],
+      "labelAt": [376, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 253"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Large camp",
+      "points": [[736, 280]],
+      "labelAt": [816, 240],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 253"
+        },
+        {
+          "source": 0,
+          "locator": "p. 254"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Small camp",
+      "points": [[416, 384]],
+      "labelAt": [368, 432],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 253"
+        },
+        {
+          "source": 0,
+          "locator": "p. 256"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [440, 400],
+        [560, 368],
+        [704, 312]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 253"
+        },
+        {
+          "source": 0,
+          "locator": "p. 256"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Auzon",
+      "points": [
+        [40, 488],
+        [208, 528],
+        [368, 472],
+        [512, 448],
+        [608, 432],
+        [720, 384],
+        [896, 288]
+      ],
+      "labelAt": [176, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 253"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Crossing the Allier",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic camps on the slope",
+          "kind": "infantry",
+          "points": [
+            [280, 320],
+            [368, 339],
+            [456, 323]
+          ],
+          "labelAt": [280, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 253"
+            },
+            {
+              "source": 0,
+              "locator": "p. 254"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Over the Allier and on to Gergovia",
+          "points": [
+            [992, 160],
+            [880, 224],
+            [760, 269]
+          ],
+          "labelAt": [848, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 250–251"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Vercingetorix breaks the bridges over the Allier and marches along the far bank to keep Caesar from crossing. Caesar sends on two thirds of his army in six columns so that it looks like the whole force, hides with two legions in the woods by a broken bridge, rebuilds it on the old piles as soon as the Gauls have moved on, and recalls the rest. In five days he is before Gergovia, the Arverni's hill town, where Vercingetorix has camped his army on the slope below the wall (Dodge pp. 250–254). The line of march is this diagram's inference."
+    },
+    {
+      "title": "Before the town",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic camps on the slope",
+          "kind": "infantry",
+          "points": [
+            [280, 320],
+            [368, 339],
+            [456, 323]
+          ],
+          "labelAt": [280, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 253"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 254–255"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Roche Blanche taken by night",
+          "points": [
+            [720, 312],
+            [464, 403]
+          ],
+          "labelAt": [640, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 253"
+            },
+            {
+              "source": 0,
+              "locator": "p. 256"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Caesar camps south-east of the town and, seeing the place too strong to storm, waits for corn. By a night attack he seizes the Roche Blanche, a hill below the town on the south, builds a second, smaller camp on it and joins the two camps with a double trench, cutting the Gauls off from the stream (Dodge pp. 254–257, with his map)."
+    },
+    {
+      "title": "The Aeduan crisis",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic camps on the slope",
+          "kind": "infantry",
+          "points": [
+            [280, 320],
+            [368, 339],
+            [456, 323]
+          ],
+          "labelAt": [280, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 253"
+            },
+            {
+              "source": 0,
+              "locator": "p. 259"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fabius holds the camps",
+          "kind": "infantry",
+          "points": [
+            [696, 304],
+            [720, 264]
+          ],
+          "labelAt": [848, 336],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 257–259"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar with four legions",
+          "points": [
+            [760, 264],
+            [880, 192],
+            [992, 128]
+          ],
+          "labelAt": [912, 96],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 257–258"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Attack on the camps",
+          "points": [
+            [384, 336],
+            [560, 336],
+            [688, 296]
+          ],
+          "labelAt": [560, 296],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 259"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Aeduan contingent marching to join Caesar is turned against Rome by Litaviccus. Leaving Fabius with two legions in the camps, Caesar marches out with four in light order, brings the column back to its allegiance, and returns, fifty miles in twenty-four hours; meanwhile Vercingetorix has attacked the camps, too large for two legions to man, and Fabius has held them only with difficulty (Dodge pp. 254, 257–259). The routes are this diagram's inference."
+    },
+    {
+      "title": "The assault",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gallic camps on the slope",
+          "kind": "infantry",
+          "points": [
+            [280, 320],
+            [368, 339],
+            [456, 323]
+          ],
+          "labelAt": [280, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 253"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 260–263"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Feint toward the west",
+          "points": [
+            [400, 392],
+            [208, 368],
+            [96, 352]
+          ],
+          "labelAt": [160, 416],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 261–262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Legions to the walls",
+          "points": [
+            [416, 376],
+            [368, 240]
+          ],
+          "labelAt": [528, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 262–264"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [448, 371],
+            [432, 240]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 262–264"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gauls return",
+          "points": [
+            [176, 272],
+            [320, 256]
+          ],
+          "labelAt": [160, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Learning from deserters that Vercingetorix fears for the Risolles, a height joined to the town on the west by a narrow wooded neck, and seeing the plateau stripped of defenders, Caesar sends cavalry round toward it by night and muleteers in helmets at dawn, with a legion to pretend to hide below Puy Giroux, and the Gauls hurry to that side. Then he throws the legions from the small camp up the slope: they take three Gallic camps and reach the wall. The recall is sounded, but the legions do not hear it or do not heed it; the Gauls return from the west, and the attackers are thrown back down the hill with seven hundred dead and forty-six centurions (Dodge pp. 260–265)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To the Allier",
+          "points": [
+            [736, 280],
+            [880, 216],
+            [992, 176]
+          ],
+          "labelAt": [880, 272],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar censures the legions for their rashness while praising their courage. For two days he leads them into the plain and offers battle, which Vercingetorix declines, and then he withdraws in open daylight; Vercingetorix does not pursue (Dodge pp. 265–266). The line of march is this diagram's inference."
+    }
+  ]
+}

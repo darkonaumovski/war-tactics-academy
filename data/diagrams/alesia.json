@@ -1,0 +1,552 @@
+{
+  "slug": "alesia",
+  "after": "Dodge, Caesar (1892), plan \"Battle of Alesia\" (p. 302), with his account of the siege and battle after the Commentaries and Napoleon III's excavations (pp. 283–306)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, Mont Auxois and the town stand in the middle between the Ose and the Oserain, the plain of Les Laumes lies to the west, and the relief army's camps are on the hills to the south-west. The plan has no scale or north point, so none is drawn. Caesar's two lines are traced from the plan in simplified form, and the courses of the streams are approximate.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The works, the camps and the attacks: plan \"Battle of Alesia\" (p. 302); the siege and the battle (pp. 283–306)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Alesia",
+      "points": [[576, 320]],
+      "labelAt": [576, 280],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 302"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ose",
+      "points": [
+        [304, 240],
+        [464, 235],
+        [608, 248],
+        [752, 328]
+      ],
+      "labelAt": [464, 216],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 302"
+        },
+        {
+          "source": 0,
+          "locator": "p. 284"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "river",
+      "label": "Oserain",
+      "points": [
+        [344, 408],
+        [464, 419],
+        [608, 424],
+        [752, 416]
+      ],
+      "labelAt": [544, 451],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 302"
+        },
+        {
+          "source": 0,
+          "locator": "p. 284"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "camp",
+      "label": "Gallic camps",
+      "points": [[112, 408]],
+      "labelAt": [56, 336],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 302"
+        },
+        {
+          "source": 0,
+          "locator": "p. 296"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "North-west camp",
+      "points": [[400, 152]],
+      "labelAt": [352, 120],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 302"
+        },
+        {
+          "source": 0,
+          "locator": "p. 300"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Investment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Vercingetorix in Alesia",
+          "kind": "infantry",
+          "points": [
+            [512, 312],
+            [640, 320]
+          ],
+          "labelAt": [584, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "p. 283"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Inner line",
+          "kind": "infantry",
+          "points": [
+            [384, 216],
+            [344, 336],
+            [368, 408],
+            [480, 429],
+            [672, 429],
+            [752, 384],
+            [760, 296],
+            [704, 216],
+            [576, 192],
+            [464, 195]
+          ],
+          "labelAt": [672, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 284–291"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Vercingetorix shuts himself into Alesia, a plateau above two streams, with eighty thousand men; Caesar sits down before it with sixty thousand and begins his lines of contravallation round the hill, skirmishing all the while with the Gallic cavalry. Vercingetorix has corn for thirty days; he sends his cavalry away through the gaps with word to all Gaul that he must be relieved within that time (Dodge pp. 283–291)."
+    },
+    {
+      "title": "Double front",
+      "units": [
+        {
+          "side": 1,
+          "label": "Vercingetorix in Alesia",
+          "kind": "infantry",
+          "points": [
+            [512, 312],
+            [640, 320]
+          ],
+          "labelAt": [584, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "p. 283"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Inner line",
+          "kind": "infantry",
+          "points": [
+            [384, 216],
+            [344, 336],
+            [368, 408],
+            [480, 429],
+            [672, 429],
+            [752, 384],
+            [760, 296],
+            [704, 216],
+            [576, 192],
+            [464, 195]
+          ],
+          "labelAt": [672, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 290–294"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Outer line",
+          "kind": "infantry",
+          "points": [
+            [416, 80],
+            [320, 224],
+            [288, 384],
+            [328, 464],
+            [464, 496],
+            [672, 504],
+            [816, 432],
+            [840, 288],
+            [776, 160],
+            [608, 88]
+          ],
+          "labelAt": [864, 496],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 290–294"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Knowing that a relieving army will come, Caesar adds a second line facing outward, the circumvallation, with ditches, ramparts, towers and fields of hidden obstacles — the sharpened stakes and the pits Dodge calls lilia and stimuli — strongest toward the western plain. The Commentaries give the two lines as eleven and fourteen miles round, figures Dodge notes excavation has confirmed, and each man lays in provisions for thirty days so that the army can stand a siege itself (Dodge pp. 283, 290–296)."
+    },
+    {
+      "title": "Relief assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Vercingetorix in Alesia",
+          "kind": "infantry",
+          "points": [
+            [512, 312],
+            [640, 320]
+          ],
+          "labelAt": [584, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 296–305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Inner line",
+          "kind": "infantry",
+          "points": [
+            [384, 216],
+            [344, 336],
+            [368, 408],
+            [480, 429],
+            [672, 429],
+            [752, 384],
+            [760, 296],
+            [704, 216],
+            [576, 192],
+            [464, 195]
+          ],
+          "labelAt": [672, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Outer line",
+          "kind": "infantry",
+          "points": [
+            [416, 80],
+            [320, 224],
+            [288, 384],
+            [328, 464],
+            [464, 496],
+            [672, 504],
+            [816, 432],
+            [840, 288],
+            [776, 160],
+            [608, 88]
+          ],
+          "labelAt": [864, 496],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Relief army",
+          "kind": "infantry",
+          "points": [
+            [192, 384],
+            [280, 472],
+            [368, 560]
+          ],
+          "labelAt": [192, 528],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 296–300"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gallic horse",
+          "kind": "cavalry",
+          "points": [
+            [416, 120],
+            [448, 184]
+          ],
+          "labelAt": [376, 211],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's horse",
+          "kind": "cavalry",
+          "points": [
+            [504, 48],
+            [544, 160]
+          ],
+          "labelAt": [608, 32],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Attack on the north-west camp",
+          "points": [
+            [192, 80],
+            [320, 128],
+            [392, 152]
+          ],
+          "labelAt": [120, 8],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 300"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Vercingetorix from within",
+          "points": [
+            [512, 296],
+            [416, 240]
+          ],
+          "labelAt": [416, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 300"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Sortie and charge in flank",
+          "points": [
+            [512, 112],
+            [400, 48],
+            [304, 88]
+          ],
+          "labelAt": [704, 112],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 300, 305"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After about six weeks a relieving army of nearly a quarter of a million men arrives and attacks; Vercingetorix comes out to meet it from within, but two partial assaults fail. For the third the Gauls find the weakest point, the camp on the hill to the north-west, and throw sixty thousand picked men against it while their cavalry demonstrates in the western plain and Vercingetorix attacks the inner line. Caesar, everywhere at once, feeds in reserves; at last a sortie with the sword and a cavalry charge on their flank drive the attackers off (Dodge pp. 283, 296–305, with his plan)."
+    },
+    {
+      "title": "Surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Vercingetorix in Alesia",
+          "kind": "infantry",
+          "points": [
+            [512, 312],
+            [640, 320]
+          ],
+          "labelAt": [584, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Inner line",
+          "kind": "infantry",
+          "points": [
+            [384, 216],
+            [344, 336],
+            [368, 408],
+            [480, 429],
+            [672, 429],
+            [752, 384],
+            [760, 296],
+            [704, 216],
+            [576, 192],
+            [464, 195]
+          ],
+          "labelAt": [672, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Outer line",
+          "kind": "infantry",
+          "points": [
+            [416, 80],
+            [320, 224],
+            [288, 384],
+            [328, 464],
+            [464, 496],
+            [672, 504],
+            [816, 432],
+            [840, 288],
+            [776, 160],
+            [608, 88]
+          ],
+          "labelAt": [864, 496],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            },
+            {
+              "source": 0,
+              "locator": "plan p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Relief army retires",
+          "points": [
+            [192, 384],
+            [64, 464],
+            [0, 496]
+          ],
+          "labelAt": [0, 544],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Beaten for the third time, the army of relief breaks up and goes home, and Vercingetorix surrenders. The siege of Alesia practically seals the fate of Gaul (Dodge pp. 300, 305–306)."
+    }
+  ]
+}

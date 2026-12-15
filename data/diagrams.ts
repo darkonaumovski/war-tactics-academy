@@ -10,6 +10,14 @@ import granicus from "./diagrams/granicus.json" with { type: "json" };
 import issus from "./diagrams/issus.json" with { type: "json" };
 import gaugamela from "./diagrams/gaugamela.json" with { type: "json" };
 import hydaspes from "./diagrams/hydaspes.json" with { type: "json" };
+import bibracte from "./diagrams/bibracte.json" with { type: "json" };
+import sabis from "./diagrams/sabis.json" with { type: "json" };
+import gergovia from "./diagrams/gergovia.json" with { type: "json" };
+import alesia from "./diagrams/alesia.json" with { type: "json" };
+import ilerda from "./diagrams/ilerda.json" with { type: "json" };
+import dyrrhachium from "./diagrams/dyrrhachium.json" with { type: "json" };
+import pharsalus from "./diagrams/pharsalus.json" with { type: "json" };
+import munda from "./diagrams/munda.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -29,4 +37,12 @@ export const diagrams = [
   issus,
   gaugamela,
   hydaspes,
+  bibracte,
+  sabis,
+  gergovia,
+  alesia,
+  ilerda,
+  dyrrhachium,
+  pharsalus,
+  munda,
 ];

@@ -224,7 +224,7 @@ test("a sourced battle diagram switches between disputed reconstructions", async
     page.locator('.diagram-sources a[href*="hannibalhistoryo02dodg"]'),
   ).toBeVisible();
   // A battle without a diagram keeps the conceptual schematic.
-  await page.goto("/battles/alesia");
+  await page.goto("/battles/austerlitz");
   await expect(
     page.getByRole("group", { name: /Battle schematic/ }),
   ).toBeVisible();

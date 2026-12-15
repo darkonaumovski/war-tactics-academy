@@ -1,0 +1,553 @@
+{
+  "slug": "dyrrhachium",
+  "after": "Dodge, Caesar (1892), map \"Dyrrachium, Theatre of Operations\" (p. 517), with his account after the Commentaries (pp. 511–546)",
+  "scaleNote": "Laid out after Dodge's map and turned a quarter turn so that the long lines lie across the panel: north is to the left, the sea along the bottom, Pompey's camp on Petra at the left and the southern end of the lines, where Pompey broke out, at the right. The lines are traced from the map in simplified form; the map has no scale.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the lines: map \"Dyrrachium, Theatre of Operations\" (p. 517); the campaign (pp. 511–546)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Adriatic",
+      "points": [
+        [248, 585],
+        [300, 480],
+        [360, 413],
+        [450, 390],
+        [555, 383],
+        [675, 383],
+        [795, 390],
+        [855, 420]
+      ],
+      "labelAt": [500, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 517"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Pompey's camp (Petra)",
+      "points": [[273, 450]],
+      "labelAt": [270, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 517"
+        },
+        {
+          "source": 0,
+          "locator": "p. 514"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Caesar's camp",
+      "points": [[203, 570]],
+      "labelAt": [150, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 517"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Old camp (A)",
+      "points": [[428, 248]],
+      "labelAt": [430, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 517"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 519, 534"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Race to Dyrrhachium",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar round Pompey",
+          "points": [
+            [135, 30],
+            [75, 270],
+            [120, 480],
+            [180, 555]
+          ],
+          "labelAt": [150, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 511–514"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pompey to Petra",
+          "points": [
+            [435, 180],
+            [345, 330],
+            [285, 435]
+          ],
+          "labelAt": [330, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 511–514"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar marches round Pompey and places himself between him and his base at Dyrrachium; Pompey, who can still reach the town by sea, camps on the height of Petra by the shore (Dodge pp. 511–515). The routes are this diagram's inference."
+    },
+    {
+      "title": "The lines",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's lines",
+          "kind": "infantry",
+          "points": [
+            [180, 540],
+            [135, 405],
+            [150, 270],
+            [195, 180],
+            [315, 120],
+            [450, 83],
+            [630, 60],
+            [735, 45],
+            [773, 30],
+            [795, 165],
+            [818, 285]
+          ],
+          "labelAt": [470, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 515–521"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompey's lines",
+          "kind": "infantry",
+          "points": [
+            [248, 398],
+            [195, 300],
+            [255, 248],
+            [405, 233],
+            [555, 195],
+            [698, 173],
+            [720, 285],
+            [735, 368]
+          ],
+          "labelAt": [420, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 515–521"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Though the weaker, Caesar begins to shut Pompey in: he takes the outer ring of hills, builds twenty-six redoubts and joins them with works, while Pompey seizes as many inner hills as he can to enclose ground. When the Ninth is driven off one hill (A), Caesar fortifies another (C) and has to carry his left across a long plain (D) to the sea, where his works stay weak. Pompey is fed from the sea but short of water and forage; Caesar has water, but his men are reduced to bread made from a root called chara (Dodge pp. 515–523, with his map)."
+    },
+    {
+      "title": "Six fights in a day",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's lines",
+          "kind": "infantry",
+          "points": [
+            [180, 540],
+            [135, 405],
+            [150, 270],
+            [195, 180],
+            [315, 120],
+            [450, 83],
+            [630, 60],
+            [735, 45],
+            [773, 30],
+            [795, 165],
+            [818, 285]
+          ],
+          "labelAt": [470, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 524–527"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompey's lines",
+          "kind": "infantry",
+          "points": [
+            [248, 398],
+            [195, 300],
+            [255, 248],
+            [405, 233],
+            [555, 195],
+            [698, 173],
+            [720, 285],
+            [735, 368]
+          ],
+          "labelAt": [420, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 524–527"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Attacks on the redoubts",
+          "points": [
+            [218, 285],
+            [195, 210]
+          ],
+          "labelAt": [170, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 524–527"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [450, 210],
+            [405, 105]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 524–527"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [585, 188],
+            [600, 83]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 524–527"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "While Caesar is away, Pompey attacks several points of the lines on one day; Sulla, left in command of the large camp, drives off the attack on it, and in Minucius' redoubt, where thirty thousand arrows are counted afterward, the centurion Scaeva shows Caesar a shield with two hundred and thirty holes in it. The Caesarians hold everywhere (Dodge pp. 523–528). Which redoubts were attacked is this diagram's inference."
+    },
+    {
+      "title": "The breakout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's lines",
+          "kind": "infantry",
+          "points": [
+            [180, 540],
+            [135, 405],
+            [150, 270],
+            [195, 180],
+            [315, 120],
+            [450, 83],
+            [630, 60],
+            [735, 45],
+            [773, 30],
+            [795, 165],
+            [818, 285]
+          ],
+          "labelAt": [470, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 531–535"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompey's lines",
+          "kind": "infantry",
+          "points": [
+            [248, 398],
+            [195, 300],
+            [255, 248],
+            [405, 233],
+            [555, 195],
+            [698, 173],
+            [720, 285],
+            [735, 368]
+          ],
+          "labelAt": [420, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 531–535"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "By sea",
+          "points": [
+            [795, 480],
+            [803, 360]
+          ],
+          "labelAt": [820, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 531–533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Over the inner works",
+          "points": [
+            [705, 285],
+            [810, 293]
+          ],
+          "labelAt": [760, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 531–533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Antony and Caesar",
+          "points": [
+            [773, 30],
+            [795, 165],
+            [788, 225]
+          ],
+          "labelAt": [870, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Learning from deserters that the southern end of Caesar's works, across the plain to the sea, is unfinished, Pompey attacks it by night, cohorts against the front and auxiliaries and light troops, brought by sea, against the rear, and the defenders give way. Antony comes to the rescue and stops the advance, but Pompey has broken out of the lines and his legions begin to entrench by the sea (Dodge pp. 531–535, with his map)."
+    },
+    {
+      "title": "Counterattack and rout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's lines",
+          "kind": "infantry",
+          "points": [
+            [180, 540],
+            [135, 405],
+            [150, 270],
+            [195, 180],
+            [315, 120],
+            [450, 83],
+            [630, 60],
+            [735, 45],
+            [773, 30],
+            [795, 165],
+            [818, 285]
+          ],
+          "labelAt": [470, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 535–538"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompey's lines",
+          "kind": "infantry",
+          "points": [
+            [248, 398],
+            [195, 300],
+            [255, 248],
+            [405, 233],
+            [555, 195],
+            [698, 173],
+            [720, 285],
+            [735, 368]
+          ],
+          "labelAt": [420, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 517"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 535–538"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar attacks the old camp",
+          "points": [
+            [525, 150],
+            [435, 225]
+          ],
+          "labelAt": [600, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 535–537"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompey's legions arrive",
+          "points": [
+            [375, 360],
+            [413, 278]
+          ],
+          "labelAt": [420, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 537–538"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Caesar strikes back at the camp the Ninth had built earlier (A), which a Pompeian legion now holds; his left wing breaks in, but his right, following a rampart that runs down to the river in search of a gate, loses touch with it. Pompey comes up with five legions and his cavalry; Caesar's right panics, then his left, and not even Caesar laying hold of an eagle can stop them. Only Pompey's caution saves them from destruction (Dodge pp. 534–539)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Baggage to Apollonia, then the army",
+          "points": [
+            [660, 60],
+            [795, 15],
+            [855, 0]
+          ],
+          "labelAt": [770, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 541–546"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pursuit",
+          "points": [
+            [630, 210],
+            [795, 90]
+          ],
+          "labelAt": [700, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 541–546"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar gives up the siege: he sends his baggage and wounded ahead to Apollonia by night and follows with the legions, and his cavalry turns on the Pompeian horse at the crossing of the Genusus and checks the pursuit (Dodge pp. 541–546). The routes are this diagram's inference."
+    }
+  ]
+}

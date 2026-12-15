@@ -1,0 +1,592 @@
+{
+  "slug": "munda",
+  "after": "Dodge, Caesar (1892), plan \"Battle of Munda\" (p. 721), with his account after the Commentaries (pp. 712–729)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, the town of Munda and Pompey's camp stand on the heights to the west, Caesar's camp lies on the Carchena to the east, and the brook Dodge identifies as the S. Cristobal runs at the foot of the Pompeian slope. The plan carries a scale of five miles. Dodge argues at length that Munda was near Corduba, not at modern Monda (pp. 713–719); the plan follows his reading.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the lines: plan \"Battle of Munda\" (p. 721); the campaign, the site and the battle (pp. 712–729)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Munda",
+      "points": [[111, 400]],
+      "labelAt": [111, 459],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 721"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Pompey's camp",
+      "points": [[247, 349]],
+      "labelAt": [349, 442],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 721"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Caesar's camp",
+      "points": [[570, 238]],
+      "labelAt": [570, 196],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 721"
+        },
+        {
+          "source": 0,
+          "locator": "p. 722"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Carchena",
+      "points": [
+        [272, 26],
+        [306, 102],
+        [391, 136],
+        [459, 187],
+        [544, 230],
+        [646, 247],
+        [765, 272],
+        [867, 298]
+      ],
+      "labelAt": [408, 85],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 721"
+        },
+        {
+          "source": 0,
+          "locator": "p. 722"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "S. Cristobal",
+      "points": [
+        [255, 119],
+        [332, 221],
+        [357, 289],
+        [343, 391]
+      ],
+      "labelAt": [196, 179],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 721"
+        },
+        {
+          "source": 0,
+          "locator": "p. 722"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "War of sieges",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar from Ucubis",
+          "points": [
+            [867, 306],
+            [731, 269],
+            [595, 241]
+          ],
+          "labelAt": [799, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 712"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pompey to Munda",
+          "points": [
+            [187, 544],
+            [170, 459],
+            [230, 374]
+          ],
+          "labelAt": [272, 561],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 712"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Pompey's son Gnaeus breaks camp and moves from position to position; Caesar destroys his camp at Ucubis, takes Ventipo and follows him by Carruca, trying to force a battle. Gnaeus moves to Munda, and Caesar camps over against him (Dodge pp. 712–713). The Commentaries give few details of these marches, and the routes here are this diagram's inference."
+    },
+    {
+      "title": "The armies meet",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompeian legions",
+          "kind": "infantry",
+          "points": [
+            [275, 213],
+            [289, 298],
+            [303, 377]
+          ],
+          "labelAt": [170, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 722"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tenth",
+          "kind": "infantry",
+          "points": [
+            [388, 184],
+            [400, 230]
+          ],
+          "labelAt": [408, 162],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's legions",
+          "kind": "infantry",
+          "points": [
+            [400, 233],
+            [422, 326]
+          ],
+          "labelAt": [527, 289],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 722–723"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third, Fifth & auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [423, 330],
+            [442, 377]
+          ],
+          "labelAt": [527, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Gnaeus Pompey draws up his thirteen legions on a rugged slope below the town, cavalry, light infantry and auxiliaries on the wings, and will not come down to the plain. Caesar, with eighty cohorts and eight thousand horse, forms opposite with the Tenth on his right and the Third and Fifth with the cavalry and auxiliaries on his left; at the foot of the slope is a marshy brook (Dodge pp. 722–724, with his plan)."
+    },
+    {
+      "title": "Battle on the slope",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompeian legions",
+          "kind": "infantry",
+          "points": [
+            [275, 213],
+            [289, 298],
+            [303, 377]
+          ],
+          "labelAt": [170, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 723–725"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tenth",
+          "kind": "infantry",
+          "points": [
+            [388, 184],
+            [400, 230]
+          ],
+          "labelAt": [408, 162],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's legions",
+          "kind": "infantry",
+          "points": [
+            [400, 233],
+            [422, 326]
+          ],
+          "labelAt": [527, 289],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 723–725"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third, Fifth & auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [423, 330],
+            [442, 377]
+          ],
+          "labelAt": [527, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Across the brook and up the slope",
+          "points": [
+            [408, 272],
+            [332, 281]
+          ],
+          "labelAt": [527, 136],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 723"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [425, 340],
+            [343, 340]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 723"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [394, 207],
+            [320, 218]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 723"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Caesar halts his line at the brook and points out to his officers how bad the ground is for an attack, but the men murmur at being held back, and the line crosses and climbs. The Pompeians come down a little way to meet them, the auxiliaries on both sides flee, and the legions fight hand to hand with no room for manoeuvre; Caesar, who later said he had fought for his life that day, is everywhere along the line (Dodge pp. 723–726)."
+    },
+    {
+      "title": "The break",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompeian legions",
+          "kind": "infantry",
+          "points": [
+            [275, 213],
+            [289, 298],
+            [303, 377]
+          ],
+          "labelAt": [170, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 726–727"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tenth",
+          "kind": "infantry",
+          "points": [
+            [388, 184],
+            [400, 230]
+          ],
+          "labelAt": [408, 162],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's legions",
+          "kind": "infantry",
+          "points": [
+            [400, 233],
+            [422, 326]
+          ],
+          "labelAt": [527, 289],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 726–727"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third, Fifth & auxiliaries",
+          "kind": "infantry",
+          "points": [
+            [423, 330],
+            [442, 377]
+          ],
+          "labelAt": [527, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 721"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Tenth presses the left",
+          "points": [
+            [391, 201],
+            [309, 221]
+          ],
+          "labelAt": [408, 119],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 726"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bogud round the right",
+          "points": [
+            [459, 391],
+            [357, 442],
+            [264, 391]
+          ],
+          "labelAt": [408, 493],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 726"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Labienus's five cohorts",
+          "points": [
+            [292, 357],
+            [252, 366]
+          ],
+          "labelAt": [136, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 726"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Flight to the town",
+          "points": [
+            [281, 289],
+            [187, 357],
+            [128, 391]
+          ],
+          "labelAt": [102, 527],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 726–727"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar appeals to the Tenth, which presses Gnaeus's left so hard that he has to draw a legion from his right to support it; Caesar's cavalry falls on the weakened wing. Then King Bogud's Numidians ride round the Pompeian right toward their camp, and Labienus detaches five cohorts to stop them. Caesar shouts that the enemy is running; the Pompeians, seeing troops moving to the rear, think their line is broken and waver, and the Caesarians break through and drive them toward the town. Thirty thousand are cut down, Labienus among them (Dodge pp. 726–727)."
+    },
+    {
+      "title": "The town and the pursuit",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fabius invests Munda",
+          "kind": "infantry",
+          "points": [
+            [51, 357],
+            [68, 459],
+            [170, 468]
+          ],
+          "labelAt": [17, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 728"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar to Corduba",
+          "points": [
+            [289, 272],
+            [408, 68],
+            [493, 17]
+          ],
+          "labelAt": [595, 51],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 728"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar leaves Fabius Maximus to invest Munda and marches on Corduba, which Sextus Pompey has already left; there he storms the town with great slaughter. Gnaeus flees toward the fleet at Carteia but is overtaken and killed (Dodge p. 728). The lines of the investment and the march are this diagram's inference."
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "slug": "sabis",
+  "after": "Dodge, Caesar (1892), plans \"Battle on the Sabis\" and \"(second phase)\" (pp. 115 and 119), with his account after the Commentaries (pp. 112–125)",
+  "scaleNote": "Laid out after Dodge's plans: the Roman camp on the slope north of the Sabis (Sambre), the wooded heights where the Nervii, Veromandui and Atrebates waited on the far bank. Dodge's plans carry a scale of two miles across; they have no north point, so none is drawn. The second plan is fitted to the first by the two camps.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the lines: plans \"Battle on the Sabis\" (p. 115) and \"Battle on the Sabis (second phase)\" (p. 119); the course of the battle (pp. 112–125)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Sabis (Sambre)",
+      "points": [
+        [621, 193],
+        [519, 209],
+        [433, 257],
+        [369, 310],
+        [273, 364],
+        [198, 407],
+        [150, 449],
+        [139, 503],
+        [144, 556],
+        [123, 594],
+        [70, 583],
+        [11, 524]
+      ],
+      "labelAt": [572, 177],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 115"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Roman camp",
+      "points": [[273, 230]],
+      "labelAt": [241, 198],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 115"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Belgian camp",
+      "points": [[510, 428]],
+      "labelAt": [562, 482],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 115"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "March to the river",
+      "units": [
+        {
+          "side": 1,
+          "label": "Nervii",
+          "kind": "infantry",
+          "points": [
+            [230, 471],
+            [300, 449],
+            [369, 423]
+          ],
+          "labelAt": [273, 519],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 114–115"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Veromandui",
+          "kind": "infantry",
+          "points": [
+            [407, 385],
+            [444, 358],
+            [476, 337]
+          ],
+          "labelAt": [423, 321],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 114–115"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Atrebates",
+          "kind": "infantry",
+          "points": [
+            [492, 310],
+            [514, 268],
+            [535, 230]
+          ],
+          "labelAt": [583, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 114–115"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Cavalry, six legions, baggage, two new legions",
+          "points": [
+            [16, 11],
+            [123, 86],
+            [198, 139],
+            [251, 209]
+          ],
+          "labelAt": [187, 64],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "p. 115"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Neighbouring tribes and deserters tell the Nervii how the Roman army marches, each legion followed by its own baggage, and they wait in the woods beyond the Sabis with the Atrebates and Veromandui, their camp hidden, a few vedettes showing on the river flats. But Caesar, knowing the enemy near, changes his order: first the cavalry, then the six old legions, then all the baggage in one train, then the two new legions as rearguard (Dodge pp. 114–115, with his plan)."
+    },
+    {
+      "title": "The surprise",
+      "units": [
+        {
+          "side": 0,
+          "label": "9th & 10th",
+          "kind": "infantry",
+          "points": [
+            [310, 171],
+            [348, 219]
+          ],
+          "labelAt": [369, 171],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "p. 116"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "8th & 11th",
+          "kind": "infantry",
+          "points": [
+            [310, 262],
+            [268, 289]
+          ],
+          "labelAt": [337, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "p. 116"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "7th & 12th",
+          "kind": "infantry",
+          "points": [
+            [166, 257],
+            [214, 284]
+          ],
+          "labelAt": [139, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "p. 116"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nervii",
+          "kind": "infantry",
+          "points": [
+            [230, 471],
+            [300, 449],
+            [369, 423]
+          ],
+          "labelAt": [273, 519],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Veromandui",
+          "kind": "infantry",
+          "points": [
+            [407, 385],
+            [444, 358],
+            [476, 337]
+          ],
+          "labelAt": [423, 321],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Atrebates",
+          "kind": "infantry",
+          "points": [
+            [492, 310],
+            [514, 268],
+            [535, 230]
+          ],
+          "labelAt": [583, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 115"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [305, 444],
+            [241, 332]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Out of the woods",
+          "points": [
+            [439, 353],
+            [369, 273]
+          ],
+          "labelAt": [487, 407],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [514, 268],
+            [401, 214]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 116–117"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The cavalry crosses and skirmishes along the edge of the wood while the six legions begin to fortify the camp: the 9th and 10th on the left front, the 8th and 11th facing the river, the 7th and 12th on the right. When the head of the baggage train comes into sight, the whole Gallic host breaks out of the woods, scatters the cavalry, fords the river and is up the slope among the legions before they can form; they fight where they stand, by whatever standard is nearest (Dodge pp. 116–118, with his plan)."
+    },
+    {
+      "title": "Wings apart",
+      "units": [
+        {
+          "side": 0,
+          "label": "10th, across the river",
+          "kind": "infantry",
+          "points": [
+            [515, 234],
+            [525, 258]
+          ],
+          "labelAt": [579, 202],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 118"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "8th & 11th",
+          "kind": "infantry",
+          "points": [
+            [376, 277],
+            [408, 315]
+          ],
+          "labelAt": [440, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 118"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "7th & 12th",
+          "kind": "infantry",
+          "points": [
+            [210, 256],
+            [194, 279]
+          ],
+          "labelAt": [172, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 119"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nervii",
+          "kind": "infantry",
+          "points": [
+            [226, 384],
+            [279, 331],
+            [333, 299]
+          ],
+          "labelAt": [269, 427],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 119"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Into the camp",
+          "points": [
+            [290, 320],
+            [258, 234]
+          ],
+          "labelAt": [172, 331],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 119"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [369, 246],
+            [476, 235]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 118"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the left the 9th and 10th drive the Atrebates into the river and up the far slope to their camp; in the centre the 8th and 11th drive the Veromandui down to the bank. Their success leaves the front of the camp bare and the flank of the 7th and 12th open, and sixty thousand Nervii under Boduognatus fall on those two legions and envelop them, while others reach the camp; the camp followers and the auxiliary horse flee (Dodge pp. 118–119, with his plan of the second phase)."
+    },
+    {
+      "title": "The right wing",
+      "units": [
+        {
+          "side": 0,
+          "label": "7th & 12th, back to back",
+          "kind": "infantry",
+          "points": [
+            [210, 256],
+            [194, 279]
+          ],
+          "labelAt": [151, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 119–121"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nervii",
+          "kind": "infantry",
+          "points": [
+            [172, 320],
+            [226, 299],
+            [279, 277]
+          ],
+          "labelAt": [247, 341],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 120"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "In the 12th the standards are crowded together, the ranks too close to use the sword, and in some cohorts every centurion is down. Caesar snatches a shield from a man in the rear and goes on foot to the front; the men take heart and open their ranks. He does the same with the 7th and brings it up to support the 12th, and, as some read the Commentaries, sets the two legions back to back so that they cannot be surrounded (Dodge pp. 120–121)."
+    },
+    {
+      "title": "Relief",
+      "units": [
+        {
+          "side": 0,
+          "label": "13th & 14th arrive",
+          "kind": "infantry",
+          "points": [
+            [129, 117],
+            [183, 138]
+          ],
+          "labelAt": [119, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 121"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nervii",
+          "kind": "infantry",
+          "points": [
+            [172, 320],
+            [226, 299],
+            [279, 277]
+          ],
+          "labelAt": [247, 341],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 119"
+            },
+            {
+              "source": 0,
+              "locator": "p. 122"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Labienus sends the 10th",
+          "points": [
+            [515, 234],
+            [408, 224],
+            [301, 245]
+          ],
+          "labelAt": [450, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 121"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [183, 138],
+            [215, 224]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 121"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The two rearguard legions, coming up with the baggage, see the danger and hurry forward, and Labienus, from the captured Gallic camp across the river, sends the 10th back. They take the Nervii in the rear; the beaten men rally, even the camp followers turn on the enemy, and the Nervii, fighting where they stand, are almost annihilated: Dodge gives five hundred fit for service left of sixty thousand (pp. 112, 121–123)."
+    }
+  ]
+}

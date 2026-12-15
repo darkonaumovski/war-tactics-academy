@@ -43,24 +43,32 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D2 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D3 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
+    "alesia",
+    "bibracte",
     "cannae",
     "cynoscephalae",
+    "dyrrhachium",
     "gaugamela",
+    "gergovia",
     "granicus",
     "hydaspes",
+    "ilerda",
     "ilipa",
     "issus",
     "lake-trasimene",
     "metaurus",
     "midway",
+    "munda",
+    "pharsalus",
     "pydna",
+    "sabis",
     "trebia",
     "waterloo",
     "zama",
   ]);
-  expect(diagramFor("alesia")).toBeUndefined();
+  expect(diagramFor("austerlitz")).toBeUndefined();
 });
 
 it("draws a north arrow only where the diagram knows its orientation", () => {

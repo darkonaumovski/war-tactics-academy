@@ -1,0 +1,533 @@
+{
+  "slug": "pharsalus",
+  "after": "Dodge, Caesar (1892), plan \"Armies at Pharsalus\" (p. 561), before the battle and at the moment of contact, with his account after the Commentaries (pp. 541–567)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, Pompey's army stands above with its right on the Enipeus, Caesar's below with its left on the river, and the open plain to the right where the cavalry fought. The plan has no scale or north point. Its second panel, at the moment of contact, is fitted to the first by the river and the lines.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The lines and the fourth line: plan \"Armies at Pharsalus\" (p. 561); the retreat into Thessaly and the battle (pp. 541–567)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Enipeus",
+      "points": [
+        [133, 124],
+        [86, 171],
+        [48, 209],
+        [29, 266],
+        [48, 323],
+        [124, 399],
+        [105, 456],
+        [57, 494]
+      ],
+      "labelAt": [0, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 561"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Dyrrhachium and retreat",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar into Thessaly",
+          "points": [
+            [485, 494],
+            [485, 352]
+          ],
+          "labelAt": [675, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 541–556"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pompey follows",
+          "points": [
+            [485, 19],
+            [485, 143]
+          ],
+          "labelAt": [675, 29],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 549–556"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Beaten at Dyrrhachium, Caesar withdraws by Apollonia into Thessaly, and Pompey follows. The armies meet on the plain of Pharsalus, the Pompeians two to one and confident after their victory (Dodge pp. 541–557). The arrows only point the way."
+    },
+    {
+      "title": "The fourth line",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompey's legions",
+          "kind": "infantry",
+          "points": [
+            [105, 167],
+            [808, 167]
+          ],
+          "labelAt": [447, 141],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 557–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [105, 186],
+            [808, 186]
+          ],
+          "labelAt": [912, 194],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 557–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Third line",
+          "kind": "infantry",
+          "points": [
+            [105, 209],
+            [808, 209]
+          ],
+          "labelAt": [912, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 557–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Labienus' cavalry",
+          "kind": "cavalry",
+          "points": [
+            [817, 118],
+            [903, 209]
+          ],
+          "labelAt": [960, 76],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's three lines",
+          "kind": "infantry",
+          "points": [
+            [114, 285],
+            [808, 285]
+          ],
+          "labelAt": [447, 348],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 559–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourth line",
+          "kind": "infantry",
+          "points": [
+            [760, 346],
+            [817, 452]
+          ],
+          "labelAt": [884, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 559–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's horse",
+          "kind": "cavalry",
+          "points": [
+            [823, 285],
+            [876, 285]
+          ],
+          "labelAt": [960, 323],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Pompey rests his right on the Enipeus and masses his cavalry under Labienus on his left, meaning to ride round Caesar's right and take the legions in flank and rear before the infantry meets; he orders his foot to stand and receive the charge. Each army draws up in three lines. Caesar, seeing the cavalry gathered against his right, forms a fourth line of six cohorts, a picked cohort from the third line of each legion but the Eighth and Ninth, and sets it obliquely behind his right (Dodge pp. 557–562, with his plan)."
+    },
+    {
+      "title": "Cavalry charge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompey's legions",
+          "kind": "infantry",
+          "points": [
+            [105, 162],
+            [808, 162]
+          ],
+          "labelAt": [447, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 561–563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [105, 184],
+            [808, 184]
+          ],
+          "labelAt": [912, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 561–563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Third line",
+          "kind": "infantry",
+          "points": [
+            [105, 209],
+            [808, 209]
+          ],
+          "labelAt": [912, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 561–563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's front lines",
+          "kind": "infantry",
+          "points": [
+            [114, 234],
+            [808, 234]
+          ],
+          "labelAt": [447, 276],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "p. 562"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pompeian cavalry",
+          "kind": "cavalry",
+          "points": [
+            [827, 181],
+            [903, 228],
+            [969, 285]
+          ],
+          "labelAt": [1000, 171],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "p. 563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourth line",
+          "kind": "infantry",
+          "points": [
+            [779, 323],
+            [855, 380],
+            [931, 447]
+          ],
+          "labelAt": [960, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "p. 563"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Cavalry rides round the right",
+          "points": [
+            [884, 162],
+            [960, 257],
+            [941, 352]
+          ],
+          "labelAt": [1000, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourth line charges",
+          "points": [
+            [855, 409],
+            [960, 276]
+          ],
+          "labelAt": [770, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 563"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Pompey has ordered his legions to stand and receive the charge, trusting that Caesar's men will arrive tired and disordered; Caesar's first two lines advance at the run and close. On the flank Pompey's cavalry drives back Caesar's small body of horse and swings round to take the legions in the rear; but the fourth line charges out against it, striking at the horses' breasts and the riders' legs and faces, and the cavalry, lacking cohesion, breaks and flies to the hills. The fourth line follows and falls on the archers and slingers, then on the flank of Pompey's left (Dodge pp. 561–564, with his plan of the moment of contact)."
+    },
+    {
+      "title": "Collapse and flight",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pompey's legions",
+          "kind": "infantry",
+          "points": [
+            [105, 162],
+            [808, 162]
+          ],
+          "labelAt": [447, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 564–566"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [105, 184],
+            [808, 184]
+          ],
+          "labelAt": [912, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 564–566"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Third line",
+          "kind": "infantry",
+          "points": [
+            [105, 209],
+            [808, 209]
+          ],
+          "labelAt": [912, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 564–566"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar's lines",
+          "kind": "infantry",
+          "points": [
+            [114, 234],
+            [808, 234]
+          ],
+          "labelAt": [447, 276],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 561"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Third line goes in",
+          "points": [
+            [447, 314],
+            [447, 241]
+          ],
+          "labelAt": [675, 342],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 564"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourth line on the left flank",
+          "points": [
+            [960, 257],
+            [846, 181]
+          ],
+          "labelAt": [1000, 257],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 564"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight to the camp",
+          "points": [
+            [447, 143],
+            [447, 19]
+          ],
+          "labelAt": [675, 38],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 565–566"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar now sends in his fresh third line; with the fourth line on their flank and rear, Pompey's legions give way. Pompey rides back to his camp and then flees; the camp is stormed, and the Pompeians who escape to the hills surrender the next day. Pompey makes his way to Egypt, where he is murdered (Dodge pp. 564–570)."
+    }
+  ]
+}

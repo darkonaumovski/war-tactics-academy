@@ -1,0 +1,473 @@
+{
+  "slug": "ilerda",
+  "after": "Dodge, Caesar (1892), map \"Theatre of Operations near Ilerda\" (p. 458), with his account after the Commentaries (pp. 438–473)",
+  "scaleNote": "Laid out after Dodge's map, north at the top: Ilerda (Lérida) on the Sicoris (Segre) at the top right, the river running south-west to the Iberus (Ebro) at Octogesa, and the hills through which Afranius tried to reach the Ebro. The map carries a scale of ten miles. The numbered positions are Dodge's, from his text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The theatre and the numbered positions: map \"Theatre of Operations near Ilerda\" (p. 458); the campaign (pp. 438–473)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Sicoris (Segre)",
+      "points": [
+        [552, 27],
+        [492, 93],
+        [439, 133],
+        [386, 186],
+        [319, 239],
+        [253, 299],
+        [160, 372],
+        [93, 452],
+        [47, 505],
+        [27, 519]
+      ],
+      "labelAt": [266, 259],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 458"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Cinga",
+      "points": [
+        [13, 200],
+        [93, 293],
+        [113, 372],
+        [80, 452],
+        [40, 512]
+      ],
+      "labelAt": [27, 293],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 458"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Iberus (Ebro)",
+      "points": [
+        [47, 519],
+        [93, 572],
+        [106, 600],
+        [146, 600],
+        [226, 600]
+      ],
+      "labelAt": [60, 600],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 458"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ilerda",
+      "points": [[412, 113]],
+      "labelAt": [386, 80],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 458"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Octogesa",
+      "points": [[40, 519]],
+      "labelAt": [27, 552],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 458"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Arrival",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's camp",
+          "kind": "infantry",
+          "points": [
+            [442, 69],
+            [466, 80]
+          ],
+          "labelAt": [519, 53],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 441"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Afranius & Petreius",
+          "kind": "infantry",
+          "points": [
+            [399, 122],
+            [432, 136]
+          ],
+          "labelAt": [333, 106],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 439–440"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Afranius and Petreius hold Ilerda, a town on a bold rock above the Sicoris, with a stone bridge, and camp on a hill south of it. Caesar, coming up behind Fabius, offers battle below their camp; when they decline he entrenches close by (Dodge pp. 438–443)."
+    },
+    {
+      "title": "The mound and the flood",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's camp",
+          "kind": "infantry",
+          "points": [
+            [442, 69],
+            [466, 80]
+          ],
+          "labelAt": [519, 53],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 441"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Afranius & Petreius",
+          "kind": "infantry",
+          "points": [
+            [399, 122],
+            [432, 136]
+          ],
+          "labelAt": [333, 106],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 439–440"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Attack on the mound",
+          "points": [
+            [452, 86],
+            [423, 117]
+          ],
+          "labelAt": [519, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 443–447"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar tries to seize a mound between the Pompeian camp and the town; the Afranians win the race to it, and his veterans are thrown back in a long fight under the walls. Then rains and melting snow bring the greatest flood ever seen there: both of Caesar's bridges are carried away, Caesar is cut off from his corn and his convoys, while the enemy keep their stone bridge, and hunger sets in (Dodge pp. 443–451)."
+    },
+    {
+      "title": "The bridge upstream",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's camp",
+          "kind": "infantry",
+          "points": [
+            [442, 69],
+            [466, 80]
+          ],
+          "labelAt": [519, 53],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 441"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Afranius & Petreius",
+          "kind": "infantry",
+          "points": [
+            [399, 122],
+            [432, 136]
+          ],
+          "labelAt": [333, 106],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 439–440"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Boats carried by night; bridge 22 miles upstream",
+          "points": [
+            [545, 0],
+            [505, 13],
+            [463, 67]
+          ],
+          "labelAt": [359, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 451–453"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Caesar has light boats built of timber covered with wickerwork and hides, carries them by night on wagons twenty-two miles up the river, puts a legion across and bridges the Sicoris there. The convoy is saved, the army fed, and the communities round about begin to come over to him (Dodge pp. 451–458)."
+    },
+    {
+      "title": "The race for the defiles",
+      "units": [
+        {
+          "side": 1,
+          "label": "Afranius",
+          "kind": "infantry",
+          "points": [
+            [239, 459],
+            [266, 472]
+          ],
+          "labelAt": [173, 472],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 462"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar",
+          "kind": "infantry",
+          "points": [
+            [246, 519],
+            [279, 532]
+          ],
+          "labelAt": [346, 552],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 465"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Afranius makes for the Ebro",
+          "points": [
+            [412, 140],
+            [392, 253],
+            [366, 379],
+            [253, 466]
+          ],
+          "labelAt": [452, 346],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 459–462"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar fords the Sicoris",
+          "points": [
+            [479, 120],
+            [446, 239],
+            [386, 372],
+            [275, 415]
+          ],
+          "labelAt": [532, 239],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 460–462"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [279, 415],
+            [352, 459],
+            [319, 519],
+            [273, 525]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 463–465"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Pompeians set out for the Ebro at midnight. Caesar's legions, eager to follow, ford the Sicoris with cavalry stationed across the current above and below, and by three in the afternoon catch the column, which his cavalry has held to six miles. The next day both race for the defile leading to the Ebro; Caesar, leaving his camp by the far gate as if retiring, swings round to the east over broken country and is drawn up across the mouth of the defile, at Dodge's position 5, before Afranius arrives (Dodge pp. 459–465, with his map)."
+    },
+    {
+      "title": "Water and surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Afranius",
+          "kind": "infantry",
+          "points": [
+            [299, 346],
+            [319, 335]
+          ],
+          "labelAt": [239, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 469–471"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Caesar",
+          "kind": "infantry",
+          "points": [
+            [352, 372],
+            [372, 386]
+          ],
+          "labelAt": [426, 386],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "p. 469"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Back toward Ilerda",
+          "points": [
+            [253, 466],
+            [302, 392],
+            [313, 343]
+          ],
+          "labelAt": [186, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 458"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 469–470"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Cut off from the Ebro and pressed by the cavalry, Afranius turns back toward Ilerda; Caesar camps close by and attacks the watering parties, and the Pompeians fraternise with his men until their generals put a stop to it. Beset on all sides, without fodder, water, wood or corn, they ask for terms; Caesar disbands their army (Dodge pp. 466–473, with his map)."
+    }
+  ]
+}

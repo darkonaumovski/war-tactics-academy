@@ -121,3 +121,14 @@ The renderer now draws a north arrow only where the orientation is known, from a
 - **Issus** after his two plans, before the battle and of Alexander's manœuvre (vol. 1 pp. 305 and 311), the second fitted to the first by the river; drawn north up, as the sea on the west shows.
 - **Gaugamela** after his four plans of "Arbela" (vol. 2 pp. 370, 376, 379 and 383), fitted to one another by the Persian line; the opening plan shows only the Macedonians, so the Persian line in the first phase is placed from the later plans.
 - **The Hydaspes** on his map of the river after Cunningham (vol. 2 p. 546), with the battle from his separate plan (p. 556) drawn larger than the map's scale, as for the Metaurus.
+
+**D3 done.** Eight diagrams for Caesar, all after Dodge's _Cæsar_ (1892) and his accounts, which follow the Commentaries:
+
+- **Bibracte** on his map of the Helvetian campaign (p. 67), with the battle near Toulon-sur-Arroux from his separate plan (p. 75) drawn larger than the map's scale.
+- **The Sabis** after his two plans of the battle (pp. 115 and 119), the second fitted to the first by the camps.
+- **Gergovia** after his map of the town and its vicinity (p. 253), printed sideways and drawn upright.
+- **Alesia** after his plan of the battle (p. 302), with Caesar's two lines traced in simplified form.
+- **Ilerda** on his theatre map (p. 458), whose numbered positions his text explains.
+- **Dyrrhachium** on his theatre map (p. 517), turned a quarter turn, with the lettered positions of his text.
+- **Pharsalus** after the two panels of his plan "Armies at Pharsalus" (p. 561), before the battle and at the moment of contact.
+- **Munda** after his plan (p. 721), which follows his argument that Munda lay near Corduba rather than at modern Monda.

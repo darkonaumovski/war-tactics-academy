@@ -1,0 +1,503 @@
+{
+  "slug": "bibracte",
+  "after": "Dodge, Caesar (1892): the map \"Theatre of Helvetian Campaign\" (p. 67) and the plan \"Battle of Bibracte\" (p. 75), with his account after the Commentaries and Stoffel (pp. 57–80)",
+  "scaleNote": "Laid out after Dodge's map of the Helvetian campaign, north at the top, from the Rhône at Geneva to the hills west of the Arar (Saône). The battle, which Dodge places near Toulon-sur-Arroux after Colonel Stoffel, follows his separate plan and is drawn much larger than the map's scale.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Cæsar: A History of the Art of War among the Romans down to the End of the Roman Empire (Boston: Houghton Mifflin, 1892)",
+      "url": "https://archive.org/details/csarhistoryofart00dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The theatre: map \"Theatre of Helvetian Campaign\" (p. 67); the battle: plan \"Battle of Bibracte\" (p. 75); the course of the campaign (pp. 57–80)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Arar (Saône)",
+      "points": [
+        [525, 15],
+        [475, 113],
+        [424, 192],
+        [362, 237],
+        [333, 299],
+        [322, 390],
+        [314, 469],
+        [311, 537]
+      ],
+      "labelAt": [367, 356],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 67"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Rhône",
+      "points": [
+        [554, 373],
+        [537, 458],
+        [508, 503],
+        [429, 531],
+        [350, 542],
+        [311, 546],
+        [283, 582]
+      ],
+      "labelAt": [452, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 67"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Geneva",
+      "points": [[548, 441]],
+      "labelAt": [588, 424],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 67"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lugdunum (Lyon)",
+      "points": [[299, 542]],
+      "labelAt": [237, 576],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 67"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bibracte",
+      "points": [[190, 232]],
+      "labelAt": [175, 209],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 67"
+        },
+        {
+          "source": 0,
+          "locator": "p. 74"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The Rhone closed",
+      "units": [
+        {
+          "side": 0,
+          "label": "Caesar's wall",
+          "kind": "infantry",
+          "points": [
+            [548, 444],
+            [529, 497]
+          ],
+          "labelAt": [593, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 62–63"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Helvetii",
+          "kind": "infantry",
+          "points": [
+            [565, 401],
+            [593, 379]
+          ],
+          "labelAt": [582, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 57–60"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "By the Pas de l'Ecluse",
+          "points": [
+            [559, 412],
+            [520, 458],
+            [452, 486],
+            [350, 486]
+          ],
+          "labelAt": [452, 458],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 67"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 64–66"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Helvetii burn their towns and set out with their families and ten thousand wagons. Of the two roads out of their country, Caesar shuts the easy one through the Province: he breaks the bridge at Geneva and walls the south bank of the Rhône from the lake to the Jura, sixteen feet high and eighteen miles long, and refuses them passage. With the Sequani's leave they take the other road, through the narrow pass between the Rhône and the Jura, and reach the Arar near Trévoux (Dodge pp. 57–66)."
+    },
+    {
+      "title": "The Saône",
+      "units": [
+        {
+          "side": 1,
+          "label": "Helvetii across the Arar",
+          "kind": "infantry",
+          "points": [
+            [273, 458],
+            [299, 492]
+          ],
+          "labelAt": [220, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 68–69"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Tigurini",
+          "kind": "infantry",
+          "points": [
+            [337, 483],
+            [356, 492]
+          ],
+          "labelAt": [395, 508],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 69–70"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Caesar at midnight",
+          "points": [
+            [362, 593],
+            [350, 542],
+            [346, 497]
+          ],
+          "labelAt": [418, 593],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 69–70"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bridge in a day",
+          "points": [
+            [346, 478],
+            [307, 473]
+          ],
+          "labelAt": [322, 441],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Helvetii take many days to ferry themselves across the Arar on rafts and boats. Caesar learns that a quarter of them, the Tigurini, are still on the near bank, marches out after midnight with three legions and destroys them. He then bridges the river in a single day and crosses after the rest, who, astonished, send envoys (Dodge pp. 68–70). The routes are this diagram's inference."
+    },
+    {
+      "title": "The pursuit",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Helvetii",
+          "points": [
+            [288, 469],
+            [249, 401],
+            [220, 322]
+          ],
+          "labelAt": [192, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 70–74"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Caesar follows",
+          "points": [
+            [322, 469],
+            [273, 401],
+            [240, 333]
+          ],
+          "labelAt": [311, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 70–74"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The armies march on in the narrow space between the Arar and the mountains, and Caesar can only follow. Five hundred Helvetian horse worst his Gallic cavalry under Dumnorix; the Aedui delay the corn they have promised; and a plan to trap the enemy near Toulon fails when Considius reports, wrongly, that the hill Labienus has seized is held by the Gauls. Short of corn, Caesar turns aside for Bibracte, and the Helvetii turn on him (Dodge pp. 70–75)."
+    },
+    {
+      "title": "Battle on the hill",
+      "units": [
+        {
+          "side": 0,
+          "label": "Four veteran legions",
+          "kind": "infantry",
+          "points": [
+            [284, 296],
+            [266, 355],
+            [266, 418]
+          ],
+          "labelAt": [356, 278],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "11th & 12th with baggage",
+          "kind": "infantry",
+          "points": [
+            [315, 377],
+            [351, 377]
+          ],
+          "labelAt": [374, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Helvetii",
+          "kind": "infantry",
+          "points": [
+            [238, 301],
+            [220, 359],
+            [238, 414]
+          ],
+          "labelAt": [157, 386],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 76–77"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boii & Tulingi",
+          "kind": "infantry",
+          "points": [
+            [130, 294],
+            [243, 312]
+          ],
+          "labelAt": [103, 332],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third line faces about",
+          "kind": "infantry",
+          "points": [
+            [134, 271],
+            [252, 296]
+          ],
+          "labelAt": [175, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Helvetii on the hill",
+          "kind": "infantry",
+          "points": [
+            [116, 197],
+            [193, 183],
+            [275, 165]
+          ],
+          "labelAt": [193, 156],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "First and second lines follow",
+          "points": [
+            [266, 305],
+            [202, 244]
+          ],
+          "labelAt": [329, 219],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Caesar forms his four veteran legions in three lines of cohorts on a hillside, with the new legions and the baggage on the summit. The Helvetii park their wagons, come on in a dense mass with locked shields, and are broken by the volley of pila, whose bent heads pin their shields together; they fall back in good order to a height three quarters of a mile away. As the first two lines follow, the Boii and Tulingi, the rearguard, strike them in flank and rear, and the Helvetii come on again. Caesar faces his third line about against the new attack and fights on two fronts until both enemies give way (Dodge pp. 75–78, with his plan)."
+    },
+    {
+      "title": "The wagons and the surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Defenders of the wagon laager",
+          "kind": "infantry",
+          "points": [
+            [71, 305],
+            [107, 314]
+          ],
+          "labelAt": [49, 278],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Assault on the wagons",
+          "points": [
+            [202, 278],
+            [121, 305]
+          ],
+          "labelAt": [229, 242],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight to the Lingones",
+          "points": [
+            [85, 296],
+            [40, 242],
+            [12, 179]
+          ],
+          "labelAt": [85, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 79"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The fight for the wagon laager goes on late into the night; the Gauls throw their weapons from the wagons until it is taken. A large part of the people escapes and marches four days and nights to the Lingones, near Tonnerre, who on Caesar's warning refuse to help them, and they ask for peace. Caesar takes hostages and their arms and sends them back to rebuild their own country, ordering the Allobroges to supply them with corn (Dodge pp. 78–80). The line of flight is this diagram's inference."
+    }
+  ]
+}

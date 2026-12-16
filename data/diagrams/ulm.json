@@ -1,0 +1,563 @@
+{
+  "slug": "ulm",
+  "after": "Dodge, Napoleon, vol. 2 (1904), map \"Ulm Country\" (p. 199), with his account of the campaign from the crossing of the Rhine to the surrender (pp. 185–214)",
+  "scaleNote": "Laid out after Dodge's map: the Danube running north-east from Ulm past Elchingen and Günzburg, the Iller coming in at Ulm from the south, the plateau of Albeck and Langenau north of the river. The map carries a scale of twenty miles but no north point, so none is drawn. The Rhine, Donauwörth and the roads by which the French wheeled round Mack lie off the map to the north and east.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "The Danube and the Iller about Ulm: map \"Ulm Country\" (p. 199); the campaign (pp. 185–214)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [135, 578],
+        [230, 504],
+        [317, 419],
+        [419, 369],
+        [527, 328],
+        [621, 297],
+        [716, 220],
+        [743, 159],
+        [797, 126],
+        [864, 119]
+      ],
+      "labelAt": [648, 254],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Iller",
+      "points": [
+        [317, 423],
+        [365, 524],
+        [394, 600]
+      ],
+      "labelAt": [405, 551],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ulm",
+      "points": [[317, 416]],
+      "labelAt": [263, 416],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Elchingen",
+      "points": [[446, 321]],
+      "labelAt": [486, 297],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 208"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Albeck",
+      "points": [[365, 274]],
+      "labelAt": [416, 267],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 207"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Haslach",
+      "points": [[338, 308]],
+      "labelAt": [257, 308],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 209"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Günzburg",
+      "points": [[608, 312]],
+      "labelAt": [648, 338],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Herbrechtingen",
+      "points": [[520, 49]],
+      "labelAt": [520, 22],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 209"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pfuhl",
+      "points": [[354, 405]],
+      "labelAt": [394, 419],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        },
+        {
+          "source": 0,
+          "locator": "p. 207"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Weissenhorn",
+      "points": [[493, 558]],
+      "labelAt": [493, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 199"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Rhine",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mack on the Iller",
+          "kind": "infantry",
+          "points": [
+            [317, 429],
+            [340, 477],
+            [362, 521]
+          ],
+          "labelAt": [230, 497],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The French wheel to the Danube",
+          "points": [
+            [864, 18],
+            [851, 78],
+            [824, 132]
+          ],
+          "labelAt": [743, 51],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 186–194"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "When word comes at the end of September that the Austrians will stand on the Iller, Napoleon's corps, already across the Rhine, march on narrowing routes round Mack's right toward the Danube below him. Early in October Mack finds his position turned, but neither retreats to the Tyrol nor strikes at the French communications north of the river; he stays on the Iller and in Ulm (Dodge pp. 185–194)."
+    },
+    {
+      "title": "Behind the Danube",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mack",
+          "kind": "infantry",
+          "points": [
+            [305, 405],
+            [329, 427]
+          ],
+          "labelAt": [257, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dupont",
+          "kind": "infantry",
+          "points": [
+            [354, 267],
+            [375, 281]
+          ],
+          "labelAt": [284, 227],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [540, 375],
+            [574, 389]
+          ],
+          "labelAt": [608, 402],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Werneck toward Heidenheim",
+          "points": [
+            [327, 396],
+            [398, 220],
+            [506, 58]
+          ],
+          "labelAt": [581, 112],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Riesch to the Elchingen bridge",
+          "points": [
+            [335, 402],
+            [439, 338]
+          ],
+          "labelAt": [486, 369],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By October 8 the French are crossing the Danube at Donauwörth, Neuburg and Ingolstadt; Murat and Lannes destroy an Austrian detachment at Wertingen that day, Soult nears Augsburg and Davout takes Aichach. Under Murat's orders Ney's corps is drawn to the right bank, leaving Dupont alone on the left at Albeck, where he fights hard against odds. On the 13th Mack sallies along the left bank: Werneck marches for Heidenheim, and Riesch's column throws back the French post at the Elchingen bridge and half destroys it, while the bulk of the army stays in Ulm (Dodge pp. 194–207)."
+    },
+    {
+      "title": "Elchingen",
+      "units": [
+        {
+          "side": 1,
+          "label": "Riesch",
+          "kind": "infantry",
+          "points": [
+            [424, 313],
+            [462, 305]
+          ],
+          "labelAt": [452, 248],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dupont",
+          "kind": "infantry",
+          "points": [
+            [354, 267],
+            [375, 281]
+          ],
+          "labelAt": [284, 227],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 209"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [346, 397],
+            [365, 410]
+          ],
+          "labelAt": [405, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marmont",
+          "kind": "infantry",
+          "points": [
+            [335, 504],
+            [354, 517]
+          ],
+          "labelAt": [277, 524],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Ney storms Elchingen",
+          "points": [
+            [470, 378],
+            [452, 338],
+            [432, 316]
+          ],
+          "labelAt": [567, 429],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Back on Haslach and Ulm",
+          "points": [
+            [425, 319],
+            [344, 315],
+            [324, 389]
+          ],
+          "labelAt": [203, 348],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 209"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Napoleon sees the danger on the left bank and sends Ney back across. At dawn on October 14 Ney forces the half-repaired bridge and storms Elchingen, a village climbing in walled gardens to a great monastery, held by fifteen thousand men; garden by garden the French take the heights, a regiment of Italy veterans clears the wood that threatens the bridge, and the Austrians are thrown back on Haslach and Ulm with the loss of twenty guns and three thousand prisoners. Lannes holds the heights of Pfuhl and Marmont reaches the Iller at Kirchberg; Dupont holds off Werneck (Dodge pp. 207–209)."
+    },
+    {
+      "title": "Capitulation",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mack",
+          "kind": "infantry",
+          "points": [
+            [305, 405],
+            [329, 427]
+          ],
+          "labelAt": [257, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [305, 375],
+            [332, 383]
+          ],
+          "labelAt": [270, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 210"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [346, 397],
+            [365, 410]
+          ],
+          "labelAt": [405, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 199"
+            },
+            {
+              "source": 0,
+              "locator": "p. 209"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Murat and Dupont after Werneck",
+          "points": [
+            [371, 267],
+            [446, 146],
+            [500, 38]
+          ],
+          "labelAt": [621, 173],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On the 15th Ney's divisions take the Michelsberg above Ulm and Suchet the Tuillerie, and Mack retires within the walls with nearly thirty thousand men and scant food. After a bombardment he agrees on the 17th to yield unless relieved by the 25th, and is persuaded to surrender on the 19th; on October 20 twenty-four thousand foot and three thousand horse lay down their arms before Napoleon. Werneck's column, pursued by Dupont and Murat, surrenders at Trochtelfingen; only Ferdinand, Jellachic and Kienmayer escape. The campaign is over three weeks after the crossing of the Rhine (Dodge pp. 209–214)."
+    }
+  ]
+}

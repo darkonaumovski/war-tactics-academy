@@ -1,0 +1,943 @@
+{
+  "slug": "austerlitz",
+  "after": "Dodge, Napoleon, vol. 2 (1904), plan \"Battle of Austerlitz, December 2\" (p. 288), with his account of the battle (pp. 281–294)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, Brünn is on the left, the Olmütz post-road runs east past the Santon hill and Bosenitz, the Goldbach brook runs south past Puntowitz, Sokolnitz and Tellnitz to the Satschan ponds, the Pratzen plateau rises east of it, and the Littawa flows down from Austerlitz. The plan carries a scale of five miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the positions of December 2: plan \"Battle of Austerlitz, December 2\" (p. 288); the battle (pp. 281–294)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Pratzen plateau",
+      "points": [
+        [456, 275],
+        [552, 259],
+        [616, 307],
+        [600, 395],
+        [520, 427],
+        [464, 387]
+      ],
+      "labelAt": [568, 427],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        },
+        {
+          "source": 0,
+          "locator": "p. 267"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Satschan ponds",
+      "points": [
+        [357, 499],
+        [411, 486],
+        [440, 512],
+        [418, 538],
+        [368, 539]
+      ],
+      "labelAt": [304, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        },
+        {
+          "source": 0,
+          "locator": "p. 292"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Goldbach",
+      "points": [
+        [440, 115],
+        [424, 195],
+        [400, 267],
+        [389, 339],
+        [373, 411],
+        [395, 475],
+        [392, 499]
+      ],
+      "labelAt": [299, 310],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Littawa",
+      "points": [
+        [864, 27],
+        [800, 115],
+        [728, 203],
+        [688, 275],
+        [648, 371],
+        [616, 435],
+        [552, 475],
+        [440, 515]
+      ],
+      "labelAt": [792, 171],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [112, 83],
+        [440, 102],
+        [696, 115],
+        [856, 51]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        },
+        {
+          "source": 0,
+          "locator": "p. 287"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brünn",
+      "points": [[101, 70]],
+      "labelAt": [101, 43],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Austerlitz",
+      "points": [[837, 259]],
+      "labelAt": [880, 283],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pratzen",
+      "points": [[488, 336]],
+      "labelAt": [440, 363],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sokolnitz",
+      "points": [[352, 424]],
+      "labelAt": [299, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tellnitz",
+      "points": [[416, 480]],
+      "labelAt": [480, 499],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aujezd",
+      "points": [[539, 475]],
+      "labelAt": [592, 496],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Puntowitz",
+      "points": [[395, 259]],
+      "labelAt": [320, 256],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Blasowitz",
+      "points": [[568, 198]],
+      "labelAt": [597, 192],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        },
+        {
+          "source": 0,
+          "locator": "p. 287"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Krzenowitz",
+      "points": [[749, 307]],
+      "labelAt": [760, 339],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Santon",
+      "points": [
+        [523, 128],
+        [549, 125],
+        [552, 150],
+        [526, 154]
+      ],
+      "labelAt": [539, 109],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 288"
+        },
+        {
+          "source": 0,
+          "locator": "p. 282"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Allied movement south",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [664, 83],
+            [712, 99]
+          ],
+          "labelAt": [712, 59],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 282"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [480, 128],
+            [523, 144]
+          ],
+          "labelAt": [408, 134],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bernadotte",
+          "kind": "infantry",
+          "points": [
+            [504, 208],
+            [536, 227]
+          ],
+          "labelAt": [469, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Soult, in the fog",
+          "kind": "infantry",
+          "points": [
+            [392, 275],
+            [437, 304]
+          ],
+          "labelAt": [288, 304],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 284"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Legrand",
+          "kind": "infantry",
+          "points": [
+            [363, 403],
+            [379, 459]
+          ],
+          "labelAt": [288, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 284"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied left: four columns",
+          "kind": "infantry",
+          "points": [
+            [520, 323],
+            [576, 355],
+            [592, 395]
+          ],
+          "labelAt": [680, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 282–283"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "On Tellnitz",
+          "points": [
+            [568, 390],
+            [488, 451],
+            [424, 477]
+          ],
+          "labelAt": [616, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 284"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "On Sokolnitz",
+          "points": [
+            [536, 347],
+            [440, 403],
+            [363, 422]
+          ],
+          "labelAt": [408, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 284"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout from Raigern",
+          "points": [
+            [136, 531],
+            [232, 499],
+            [304, 454]
+          ],
+          "labelAt": [168, 579],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 284–285"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Weyrother's plan sends the allied left, some thirty thousand men under Buxhowden, in columns down off the Pratzen plateau to force the Goldbach at Tellnitz and Sokolnitz and turn the French right, while Bagration, Lichtenstein and the Guard under Constantine advance along the post-road on the north. Napoleon has thinned his right to draw them on and massed his centre. When the sun burns through the fog after seven, he sees the plateau being emptied; Soult's columns wait hidden in the valley before Puntowitz. Kienmayer and Doctorov take Tellnitz and Langeron Sokolnitz from the thin line of Legrand, until Davout comes up from Raigern with Friant (Dodge pp. 281–285)."
+    },
+    {
+      "title": "Assault on Pratzen",
+      "units": [
+        {
+          "side": 1,
+          "label": "Miloradovich, Kollowrath",
+          "kind": "infantry",
+          "points": [
+            [555, 304],
+            [587, 339]
+          ],
+          "labelAt": [688, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 286"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied left",
+          "kind": "infantry",
+          "points": [
+            [379, 411],
+            [408, 480]
+          ],
+          "labelAt": [440, 454],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 285"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [304, 422],
+            [315, 467]
+          ],
+          "labelAt": [240, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 285"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [664, 83],
+            [712, 99]
+          ],
+          "labelAt": [712, 59],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 282"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [480, 128],
+            [523, 144]
+          ],
+          "labelAt": [408, 134],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bernadotte",
+          "kind": "infantry",
+          "points": [
+            [504, 208],
+            [536, 227]
+          ],
+          "labelAt": [469, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Vandamme",
+          "points": [
+            [440, 262],
+            [512, 304]
+          ],
+          "labelAt": [411, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 285"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "St. Hilaire",
+          "points": [
+            [416, 304],
+            [496, 347]
+          ],
+          "labelAt": [360, 331],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 285"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Toward nine Napoleon gives the word, and Soult, with St. Hilaire and Vandamme, debouches from the valley of Puntowitz and Kobelnitz up the Pratzen heights. The fourth allied column, with Alexander and Kutusov, is climbing the other side in route order and is astounded to meet them; Kutusov throws Miloradovich into the village and deploys the Russians with Kollowrath's Austrians behind, and they fight bravely for an hour, but Soult is stronger and has twenty battalions in reserve, and the allies drift back off the plateau, leaving their guns in the mud. On the Goldbach Davout fights for Sokolnitz, taken and retaken (Dodge pp. 285–287)."
+    },
+    {
+      "title": "Contest for the center",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [664, 83],
+            [712, 99]
+          ],
+          "labelAt": [712, 59],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 282"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [480, 128],
+            [523, 144]
+          ],
+          "labelAt": [408, 134],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bernadotte",
+          "kind": "infantry",
+          "points": [
+            [504, 208],
+            [536, 227]
+          ],
+          "labelAt": [469, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Constantine",
+          "kind": "infantry",
+          "points": [
+            [608, 203],
+            [640, 224]
+          ],
+          "labelAt": [712, 214],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lichtenstein",
+          "kind": "cavalry",
+          "points": [
+            [587, 243],
+            [616, 259]
+          ],
+          "labelAt": [683, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 287"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guard cavalry",
+          "points": [
+            [488, 227],
+            [592, 214]
+          ],
+          "labelAt": [389, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 289"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [640, 235],
+            [736, 299]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 289"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Drouet",
+          "points": [
+            [528, 243],
+            [584, 299]
+          ],
+          "labelAt": [555, 298],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 290"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the north Bernadotte and Murat press on Krug and Blasowitz while Lannes, with Caffarelli and Suchet, moves astride the post-road. Constantine's Guard strikes Rivaud at Blasowitz and Lichtenstein's cavalry, come up late, meets Murat in a confused cavalry fight; Napoleon sends in Bessières with the cavalry of the Guard, and by eleven the Russians are drifting back on Krzenowitz and over the Littawa. Bagration and Lannes meet about Bosenitz. Drouet is sent against the right of Miloradovich and Kollowrath, whose column is wholly broken: the allied army is cut in two, with a gap of three miles between its wings (Dodge pp. 287–290)."
+    },
+    {
+      "title": "Allied withdrawal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allied left, trapped",
+          "kind": "infantry",
+          "points": [
+            [379, 427],
+            [411, 483]
+          ],
+          "labelAt": [440, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 291–292"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Vandamme to Aujezd",
+          "points": [
+            [520, 331],
+            [539, 464]
+          ],
+          "labelAt": [664, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 291"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "St. Hilaire to Sokolnitz",
+          "points": [
+            [496, 355],
+            [384, 419]
+          ],
+          "labelAt": [488, 291],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 291"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "points": [
+            [304, 443],
+            [368, 443]
+          ],
+          "labelAt": [240, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 291"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Onto the frozen ponds",
+          "points": [
+            [408, 483],
+            [395, 518]
+          ],
+          "labelAt": [344, 587],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 292"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration to Austerlitz",
+          "points": [
+            [696, 102],
+            [832, 75],
+            [837, 246]
+          ],
+          "labelAt": [904, 131],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 288"
+            },
+            {
+              "source": 0,
+              "locator": "p. 290"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Soult, master of the plateau, wheels right to St. Anthony's Chapel and sends Vandamme on Aujezd and St. Hilaire on Sokolnitz, while Davout takes the offensive from the west: the allied left is caught between the brook, the ponds and the Littawa. Przebyszewski's division lays down its arms, half of Langeron's is captured, Buxhowden gets away with the head of his column, and Doctorov's men are penned among the Satschan ponds, where the French guns break the ice under them. Bagration retreats by Rausnitz to Austerlitz. The allies lose not less than twenty-five thousand men and a hundred and sixty guns (Dodge pp. 290–293)."
+    }
+  ]
+}

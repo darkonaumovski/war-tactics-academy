@@ -1,0 +1,566 @@
+{
+  "slug": "acre",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Siege of Acre\" (p. 535), with his account of the Syrian expedition from Jaffa to the retreat (pp. 527–552)",
+  "scaleNote": "Laid out after Dodge's plan, which has no scale or north point, so none is drawn: Acre on its promontory with the sea on two sides, the roadstead to the south, the land wall with its great tower at the salient angle, the French approaches dug toward it, and the aqueduct running inland. Jaffa and Mount Tabor lie far off the plan, so those phases show only the marches to and from them; the French camp positions are placed by Dodge's text.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The walls, the tower and the approaches: plan \"Siege of Acre\" (p. 535); Jaffa, the siege, Mount Tabor and the retreat (pp. 527–552)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Mediterranean",
+      "points": [
+        [130, 16],
+        [859, 16],
+        [859, 65],
+        [413, 68],
+        [251, 59],
+        [186, 97],
+        [194, 178],
+        [219, 254],
+        [294, 321],
+        [332, 400],
+        [351, 594],
+        [130, 594]
+      ],
+      "labelAt": [170, 481],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 535"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Acre",
+      "points": [
+        [197, 103],
+        [251, 73],
+        [413, 81],
+        [432, 143],
+        [459, 238],
+        [427, 278],
+        [367, 297],
+        [313, 313],
+        [259, 292],
+        [216, 238],
+        [200, 170]
+      ],
+      "labelAt": [251, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 535"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Great tower",
+      "points": [[459, 238]],
+      "labelAt": [513, 216],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 535"
+        },
+        {
+          "source": 0,
+          "locator": "p. 534"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Djezzar's palace",
+      "points": [[346, 143]],
+      "labelAt": [319, 103],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 535"
+        },
+        {
+          "source": 0,
+          "locator": "p. 546"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Aqueduct",
+      "points": [
+        [454, 373],
+        [643, 400],
+        [845, 440]
+      ],
+      "labelAt": [778, 481],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 535"
+        },
+        {
+          "source": 0,
+          "locator": "p. 533"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Jaffa",
+      "units": [
+        {
+          "side": 1,
+          "label": "Djezzar's garrison",
+          "kind": "infantry",
+          "points": [
+            [292, 170],
+            [373, 189],
+            [413, 238]
+          ],
+          "labelAt": [319, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 532"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Jaffa, by Mount Carmel",
+          "points": [
+            [778, 594],
+            [670, 494],
+            [589, 400]
+          ],
+          "labelAt": [535, 548],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 530–531"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Jaffa, with forty guns and four thousand men, refuses terms and is stormed late in the day; two thousand of the garrison are killed, and two thousand prisoners, whom Bonaparte cannot feed or guard, are taken to the shore and shot. With plague breaking out, he leaves Jaffa in a state of defence and on March 14 marches on Acre by the inland road round Mount Carmel, entering the plain of Acre on the 17th (Dodge pp. 527–531)."
+    },
+    {
+      "title": "First assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Djezzar's garrison",
+          "kind": "infantry",
+          "points": [
+            [292, 170],
+            [373, 189],
+            [413, 238]
+          ],
+          "labelAt": [319, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 532"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sidney Smith's ships",
+          "kind": "ships",
+          "points": [
+            [278, 38],
+            [400, 43]
+          ],
+          "labelAt": [589, 38],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 536–537"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [548, 270],
+            [621, 170]
+          ],
+          "labelAt": [670, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kleber",
+          "kind": "infantry",
+          "points": [
+            [637, 124],
+            [697, 92]
+          ],
+          "labelAt": [778, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [567, 351],
+            [629, 373]
+          ],
+          "labelAt": [697, 346],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Assault on the tower",
+          "points": [
+            [535, 265],
+            [475, 246]
+          ],
+          "labelAt": [629, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 534–536"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The French camp with Lannes and Bon in the centre of the trenches, Kleber on one side of the aqueduct and Reynier on the other, and open parallels against the east front, whose two curtains meet at a strong tower. The assault of March 28 runs into a counterscarp and a fifteen-foot ditch the engineers had not found; a mine is exploded and the breach attacked again, but the leading officer falls and the grenadiers are driven back. Phelippeaux directs the defence, and Sidney Smith's ships have taken the French siege guns at sea and keep the garrison supplied (Dodge pp. 532–537)."
+    },
+    {
+      "title": "Mount Tabor",
+      "units": [
+        {
+          "side": 1,
+          "label": "Djezzar's garrison",
+          "kind": "infantry",
+          "points": [
+            [292, 170],
+            [373, 189],
+            [413, 238]
+          ],
+          "labelAt": [319, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 532"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [548, 270],
+            [621, 170]
+          ],
+          "labelAt": [670, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [567, 351],
+            [629, 373]
+          ],
+          "labelAt": [697, 346],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Bonaparte and Bon to Mount Tabor",
+          "points": [
+            [656, 400],
+            [778, 494],
+            [853, 540]
+          ],
+          "labelAt": [521, 494],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 540"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A Turkish army of relief crosses the Jordan, and Kleber, sent forward to meet it, is surrounded under Mount Tabor on April 16 with three thousand men in battalion squares. Bonaparte marches out from Acre with Bon's division, comes up unseen through the tall wheat, and with Vial and Rampon forms a triangle with Kleber round the enemy; the horsemen break and flee to the Jordan and the infantry to the hills, leaving their camp and stores. Bonaparte returns to the siege (Dodge pp. 537–544)."
+    },
+    {
+      "title": "The May assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Djezzar's garrison",
+          "kind": "infantry",
+          "points": [
+            [292, 170],
+            [373, 189],
+            [413, 238]
+          ],
+          "labelAt": [319, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 532"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [548, 270],
+            [621, 170]
+          ],
+          "labelAt": [670, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kleber",
+          "kind": "infantry",
+          "points": [
+            [637, 124],
+            [697, 92]
+          ],
+          "labelAt": [778, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [567, 351],
+            [629, 373]
+          ],
+          "labelAt": [697, 346],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Reinforcements land, May 7",
+          "points": [
+            [216, 38],
+            [265, 103]
+          ],
+          "labelAt": [481, 35],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 546"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Into the town",
+          "points": [
+            [513, 224],
+            [427, 189],
+            [362, 157]
+          ],
+          "labelAt": [589, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 546"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A big mine under the tower does not have the expected effect. When a Turkish fleet appears on May 7, Bonaparte attacks before its troops can land: the French lodge in the town and reach the garden of Djezzar's palace, but are checked by the landed troops and fire from the houses; Lannes is badly wounded, Rambaud killed, and two hundred men cut off are rescued from massacre by Sidney Smith. The assault on the curtain breach at dawn on May 10, led by Bon, enters the breach but is taken in rear from the ditch; Bon falls and the French withdraw (Dodge pp. 544–547)."
+    },
+    {
+      "title": "Retreat",
+      "units": [
+        {
+          "side": 1,
+          "label": "Djezzar's garrison",
+          "kind": "infantry",
+          "points": [
+            [292, 170],
+            [373, 189],
+            [413, 238]
+          ],
+          "labelAt": [319, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 535"
+            },
+            {
+              "source": 0,
+              "locator": "p. 532"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Retreat by Tanturah",
+          "points": [
+            [589, 278],
+            [535, 454],
+            [440, 594]
+          ],
+          "labelAt": [670, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 551–552"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After sixty-two days, five mines and twelve assaults, with ammunition low and the plague spreading, Bonaparte gives up. The wounded and sick are sent ahead, the guns spiked or thrown into the sea, and at nightfall on May 20 the army slips away, Lannes leading and Kleber as rearguard, while the Turks fire all night into the empty trenches. The march goes by Tanturah along the coast, the officers giving up their horses to the wounded, to Jaffa on the 24th (Dodge pp. 547–552)."
+    }
+  ]
+}

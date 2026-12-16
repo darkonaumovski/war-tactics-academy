@@ -1,0 +1,651 @@
+{
+  "slug": "aboukir-1799",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Battle of Aboukir\" (p. 557), with his account of the landing and the battle (pp. 555–562)",
+  "scaleNote": "Laid out after Dodge's plan, which has no scale or north point, so none is drawn: the narrow Aboukir peninsula between the sea along the top and the Lake of Madieh on the right, Fort Aboukir at the point, the village and camp before it, and the two Turkish lines drawn across the neck. The shores are simplified.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The peninsula, the two lines and the fort: plan \"Battle of Aboukir\" (p. 557); the landing, the battle and the fort's surrender (pp. 555–562)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Mediterranean",
+      "points": [
+        [102, 0],
+        [897, 0],
+        [897, 33],
+        [805, 33],
+        [620, 33],
+        [490, 24],
+        [361, 33],
+        [231, 43],
+        [176, 80],
+        [194, 172],
+        [157, 246],
+        [111, 292],
+        [102, 292]
+      ],
+      "labelAt": [620, 11],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake of Madieh",
+      "points": [
+        [879, 85],
+        [851, 111],
+        [768, 148],
+        [712, 176],
+        [648, 213],
+        [620, 252],
+        [598, 302],
+        [601, 403],
+        [635, 459],
+        [675, 500],
+        [731, 561],
+        [740, 588],
+        [897, 588],
+        [897, 85]
+      ],
+      "labelAt": [796, 348],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "points": [
+        [102, 524],
+        [287, 566],
+        [472, 598],
+        [620, 600],
+        [734, 592]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Hill of the Sheiks",
+      "points": [
+        [246, 107],
+        [324, 85],
+        [401, 122],
+        [389, 209],
+        [305, 218],
+        [241, 181]
+      ],
+      "labelAt": [305, 56],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        },
+        {
+          "source": 0,
+          "locator": "p. 558"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Hill of the Wells",
+      "points": [
+        [475, 403],
+        [555, 381],
+        [635, 413],
+        [620, 487],
+        [537, 500],
+        [472, 468]
+      ],
+      "labelAt": [546, 533],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        },
+        {
+          "source": 0,
+          "locator": "p. 558"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aboukir",
+      "points": [[703, 107]],
+      "labelAt": [712, 67],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Fort Aboukir",
+      "points": [[836, 74]],
+      "labelAt": [851, 33],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        },
+        {
+          "source": 0,
+          "locator": "p. 558"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Redoubt",
+      "points": [[564, 139]],
+      "labelAt": [620, 144],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 557"
+        },
+        {
+          "source": 0,
+          "locator": "p. 558"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The landing",
+      "units": [
+        {
+          "side": 1,
+          "label": "1,000",
+          "kind": "infantry",
+          "points": [
+            [296, 154],
+            [333, 172]
+          ],
+          "labelAt": [231, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "2,000",
+          "kind": "infantry",
+          "points": [
+            [527, 426],
+            [564, 444]
+          ],
+          "labelAt": [648, 407],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "1,200 and four guns",
+          "kind": "infantry",
+          "points": [
+            [427, 178],
+            [453, 196]
+          ],
+          "labelAt": [379, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line: 7,000",
+          "kind": "infantry",
+          "points": [
+            [537, 44],
+            [564, 135],
+            [612, 192]
+          ],
+          "labelAt": [444, 144],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fort: 1,500",
+          "kind": "infantry",
+          "points": [
+            [823, 63],
+            [845, 81]
+          ],
+          "labelAt": [786, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Mustapha Pasha lands",
+          "points": [
+            [564, 0],
+            [601, 43],
+            [638, 85]
+          ],
+          "labelAt": [786, 191],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 555–556"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the bay where Nelson had destroyed the French fleet a year before, Mustapha Pasha of Rhodes lands twelve to fifteen thousand Turks under escort of Sidney Smith's fleet on July 15. The fort at the point is lost by a careless sortie. The Turks entrench: a first line across the peninsula from the Hill of the Sheiks by the sea to the Hill of the Wells by the lake, with a village between; a second line by Aboukir village round a redoubt the French had built; fifteen hundred men in the fort. Bonaparte gathers seven thousand men and marches up on the night of July 24 (Dodge pp. 555–558)."
+    },
+    {
+      "title": "The first line",
+      "units": [
+        {
+          "side": 1,
+          "label": "1,000",
+          "kind": "infantry",
+          "points": [
+            [296, 154],
+            [333, 172]
+          ],
+          "labelAt": [231, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "2,000",
+          "kind": "infantry",
+          "points": [
+            [527, 426],
+            [564, 444]
+          ],
+          "labelAt": [648, 407],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "1,200 and four guns",
+          "kind": "infantry",
+          "points": [
+            [427, 178],
+            [453, 196]
+          ],
+          "labelAt": [379, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line: 7,000",
+          "kind": "infantry",
+          "points": [
+            [537, 44],
+            [564, 135],
+            [612, 192]
+          ],
+          "labelAt": [444, 144],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fort: 1,500",
+          "kind": "infantry",
+          "points": [
+            [823, 63],
+            [845, 81]
+          ],
+          "labelAt": [786, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Destaing and Lanusse",
+          "points": [
+            [204, 320],
+            [287, 218]
+          ],
+          "labelAt": [148, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 559"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "points": [
+            [370, 524],
+            [494, 450]
+          ],
+          "labelAt": [324, 561],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 559"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat round the rear",
+          "points": [
+            [287, 403],
+            [435, 320],
+            [481, 228]
+          ],
+          "labelAt": [564, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 559"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About seven on the morning of July 25 the French come up. After an hour's cannonade Destaing, with Lanusse in support, attacks the Hill of the Sheiks and Lannes the Hill of the Wells, while Murat's cavalry rides through the plain between them to the rear of both. Both hills are carried at the first effort; the fleeing Turks fall under Murat's sabres or are driven into the sea. The two columns then close on the entrenched village, which is taken in front and flank while Murat rides round again; its defenders, refusing to surrender, nearly all perish in the sea (Dodge pp. 558–560)."
+    },
+    {
+      "title": "The redoubt",
+      "units": [
+        {
+          "side": 1,
+          "label": "Second line: 7,000",
+          "kind": "infantry",
+          "points": [
+            [537, 44],
+            [564, 135],
+            [612, 192]
+          ],
+          "labelAt": [444, 144],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fort: 1,500",
+          "kind": "infantry",
+          "points": [
+            [823, 63],
+            [845, 81]
+          ],
+          "labelAt": [786, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Fuguière",
+          "points": [
+            [407, 89],
+            [531, 67]
+          ],
+          "labelAt": [287, 107],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 560"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes and Destaing",
+          "points": [
+            [453, 218],
+            [549, 148]
+          ],
+          "labelAt": [407, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 560"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat through the gap",
+          "points": [
+            [537, 311],
+            [616, 218],
+            [648, 126]
+          ],
+          "labelAt": [712, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 560–561"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Lured on by success, Bonaparte attacks the second line, whose centre is the redoubt covering Aboukir, joined by ditches to the sea and the lake with a gap by the lake. Fuguière's battalions attack the Turkish right, Lannes and Destaing storm the redoubt, and the cavalry is thrown at the gap. Fuguière is beaten back, and Turks rush out to take heads; then the redoubt is attacked on both flanks at once, Murat breaks through the gap and rides down on its rear, and a butchery follows. Murat, wounded, takes Mustapha Pasha prisoner (Dodge pp. 560–561)."
+    },
+    {
+      "title": "The fort",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fort: 1,500",
+          "kind": "infantry",
+          "points": [
+            [823, 63],
+            [845, 81]
+          ],
+          "labelAt": [786, 126],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 558"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Besiegers",
+          "kind": "infantry",
+          "points": [
+            [740, 107],
+            [777, 93]
+          ],
+          "labelAt": [712, 204],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 557"
+            },
+            {
+              "source": 0,
+              "locator": "p. 562"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Nothing is left of the Turkish army but a small remnant in Fort Aboukir; the Memoirs claim two thousand killed and ten thousand drowned, against a French loss Dodge puts at a thousand at least. Kleber arrives after the battle is won. The fort, shut in and bombarded for seven days, surrenders with many killed and wounded, and on August 5 Bonaparte leaves Alexandria for Cairo (Dodge pp. 561–562)."
+    }
+  ]
+}

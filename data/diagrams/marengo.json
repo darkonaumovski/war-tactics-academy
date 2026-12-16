@@ -1,0 +1,729 @@
+{
+  "slug": "marengo",
+  "after": "Dodge, Napoleon, vol. 2 (1904), plans \"Battle of Marengo. The Defeat\" (p. 59) and \"The Victory\" (p. 69), with his account of the battle (pp. 59–74)",
+  "scaleNote": "Laid out after Dodge's two plans of the battle, the second fitted to the first by Marengo, San Giuliano and Castel Ceriolo: Alessandria and the Bormida bridge-head on the left, the Fontanone brook in front of Marengo, the plain running east past Castel Ceriolo and Villanova to San Giuliano, with the old and new roads to Tortona. The plans carry a scale of two miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the positions: plans \"Battle of Marengo. The Defeat\" (p. 59) and \"The Victory\" (p. 69); the battle (pp. 59–74)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Bormida",
+      "points": [
+        [189, 566],
+        [257, 465],
+        [291, 380],
+        [248, 313],
+        [223, 245],
+        [240, 161],
+        [308, 93],
+        [392, 42]
+      ],
+      "labelAt": [181, 465],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Fontanone",
+      "points": [
+        [480, 177],
+        [463, 262],
+        [444, 350],
+        [426, 448]
+      ],
+      "labelAt": [412, 177],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        },
+        {
+          "source": 0,
+          "locator": "p. 62"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [451, 363],
+        [629, 380],
+        [874, 338],
+        [984, 313]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [240, 558],
+        [527, 448],
+        [984, 313]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Alessandria",
+      "points": [[155, 245]],
+      "labelAt": [139, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Marengo",
+      "points": [[448, 360]],
+      "labelAt": [477, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pietra Bona",
+      "points": [[350, 321]],
+      "labelAt": [333, 292],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        },
+        {
+          "source": 0,
+          "locator": "p. 62"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Castel Ceriolo",
+      "points": [[527, 194]],
+      "labelAt": [553, 161],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Villanova",
+      "points": [[662, 223]],
+      "labelAt": [696, 194],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Giuliano",
+      "points": [[874, 338]],
+      "labelAt": [916, 309],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cassina Grossa",
+      "points": [[705, 465]],
+      "labelAt": [713, 495],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Spinetta",
+      "points": [[485, 431]],
+      "labelAt": [477, 461],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Bormida",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gardanne",
+          "kind": "infantry",
+          "points": [
+            [345, 309],
+            [365, 333]
+          ],
+          "labelAt": [392, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Victor",
+          "kind": "infantry",
+          "points": [
+            [412, 330],
+            [460, 350]
+          ],
+          "labelAt": [527, 367],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 61"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [848, 330],
+            [882, 350]
+          ],
+          "labelAt": [848, 389],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 61"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "O'Reilly, Haddick, Frimont",
+          "kind": "infantry",
+          "points": [
+            [287, 282],
+            [304, 350]
+          ],
+          "labelAt": [172, 363],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [304, 313],
+            [341, 321]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ott on Castel Ceriolo",
+          "points": [
+            [299, 254],
+            [409, 208],
+            [514, 198]
+          ],
+          "labelAt": [358, 161],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62–63"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Believing Melas means to escape, Bonaparte has sent Desaix with Boudet's division off toward Novi and left his army spread out for the night. But Melas has resolved to fight his way through. At dawn on June 14 O'Reilly, with Frimont and Haddick in support, debouches from the single gate of the Bormida bridge-head and falls on Gardanne at Pietra Bona, while Ott is ordered on Castel Ceriolo. The Austrians are three hours deploying, which gives Victor time to make ready to hold the Fontanone brook (Dodge pp. 59–63)."
+    },
+    {
+      "title": "The French driven back",
+      "units": [
+        {
+          "side": 0,
+          "label": "Victor",
+          "kind": "infantry",
+          "points": [
+            [436, 282],
+            [448, 360],
+            [384, 414]
+          ],
+          "labelAt": [333, 414],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 63–64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [477, 282],
+            [527, 254]
+          ],
+          "labelAt": [553, 296],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Consular Guard",
+          "kind": "infantry",
+          "points": [
+            [586, 211],
+            [607, 228]
+          ],
+          "labelAt": [637, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Melas",
+          "kind": "infantry",
+          "points": [
+            [333, 296],
+            [375, 397]
+          ],
+          "labelAt": [248, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 63"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ott",
+          "kind": "infantry",
+          "points": [
+            [514, 177],
+            [544, 191]
+          ],
+          "labelAt": [460, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 64"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [531, 198],
+            [514, 254]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Back along the old road",
+          "points": [
+            [477, 380],
+            [646, 384],
+            [848, 350]
+          ],
+          "labelAt": [679, 423],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 66"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "From eight the Austrians storm the brook again and again; Gardanne holds Marengo, Chambarlhac the line to Stortigliona, and Kellermann's cavalry beats off Pilatti's horse. Bonaparte arrives about eleven, recalls Desaix and sends Lannes up on the right, but Ott comes round by Castel Ceriolo onto Lannes's open flank. The Consular Guard, eight hundred foot and three hundred and sixty horse, stands in square between Castel Ceriolo and Villanova until it is crippled; Victor is cut off from the brook, Marengo is lost, and the French drift back three miles along the old Tortona road, two-thirds of their guns taken (Dodge pp. 63–68)."
+    },
+    {
+      "title": "Desaix returns",
+      "units": [
+        {
+          "side": 0,
+          "label": "Desaix",
+          "kind": "infantry",
+          "points": [
+            [840, 372],
+            [848, 431]
+          ],
+          "labelAt": [916, 448],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 69–70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kellermann",
+          "kind": "cavalry",
+          "points": [
+            [899, 282],
+            [916, 296]
+          ],
+          "labelAt": [975, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes and Monnier",
+          "kind": "infantry",
+          "points": [
+            [801, 161],
+            [823, 245]
+          ],
+          "labelAt": [933, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Zach",
+          "kind": "infantry",
+          "points": [
+            [696, 390],
+            [781, 384]
+          ],
+          "labelAt": [739, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 71"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kaim",
+          "kind": "infantry",
+          "points": [
+            [578, 385],
+            [629, 401]
+          ],
+          "labelAt": [595, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 68"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ott",
+          "kind": "infantry",
+          "points": [
+            [646, 181],
+            [713, 186]
+          ],
+          "labelAt": [679, 113],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 71"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Boudet from Rivalta",
+          "points": [
+            [862, 532],
+            [852, 439]
+          ],
+          "labelAt": [747, 532],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 69"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Melas, sure of victory and lightly wounded, rides back to Alessandria and leaves Zach to follow up; the pursuit forms slowly, in marching column over a broad front, with Ott heading for La Ghilina. Just in time Boudet's division of fifty-three hundred men comes up from Rivalta and files across the Tortona road behind a roll in the ground. Marmont masses guns on its right, Kellermann draws up behind the interval, Lannes and Monnier fall in on the right facing Villanova, and Victor rallies three thousand men in second line (Dodge pp. 68–71)."
+    },
+    {
+      "title": "The counterattack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Zach",
+          "kind": "infantry",
+          "points": [
+            [696, 390],
+            [747, 387]
+          ],
+          "labelAt": [679, 439],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Desaix",
+          "points": [
+            [840, 380],
+            [772, 387]
+          ],
+          "labelAt": [848, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 71–72"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kellermann's charge",
+          "points": [
+            [899, 289],
+            [815, 304],
+            [755, 367]
+          ],
+          "labelAt": [899, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 69"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight to the Bormida",
+          "points": [
+            [679, 384],
+            [477, 363],
+            [304, 292]
+          ],
+          "labelAt": [527, 414],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 59"
+            },
+            {
+              "source": 0,
+              "locator": "p. 73"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About six, as Zach's five thousand picked troops come in sight of the new line, Marmont's guns open with canister and Desaix breaks out of cover with the 9th, 30th and 59th; Desaix is killed at the first fire. Kellermann, unbidden, wheels his squadrons down on the flank of Zach's foot, and in half an hour Zach and nearly two thousand men are captured. The Austrian horse breaks, Lannes advances between Kaim and Ott, and the Austrians are driven back to the Bormida, where O'Reilly and Weidenfeld hold Marengo and the bridge-head until Ott gets across. By ten the French camp from Castel Ceriolo to La Bolla (Dodge pp. 71–74)."
+    }
+  ]
+}

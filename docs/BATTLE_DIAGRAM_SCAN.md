@@ -142,3 +142,18 @@ The renderer now draws a north arrow only where the orientation is known, from a
 - **Castiglione** on his map "Lonato-Castiglione Country" (p. 271), from Wurmser's descent to the battle of August 5; Medole is not on the map, so Wurmser's left is placed by the text.
 - **Arcole** on his plan of the marshes and causeways (p. 361), over the three days.
 - **Rivoli** on his plan of the plateau and the Austrian columns (p. 390); La Favorita, off the plan, is told in the text.
+
+**D5 done.** Ten diagrams from Egypt to Friedland. The Egyptian and Swiss battles follow the first volume of Dodge's _Napoleon_ (1904); the rest follow the second volume, scanned from the complete 1904 copy at the Internet Archive:
+
+- **The Pyramids** on his plan of the battle (vol. 1 p. 485), with the five division squares where he draws them.
+- **Acre** on his plan of the siege (vol. 1 p. 535); Jaffa and Mount Tabor, off the plan, are shown only by the marches to and from them.
+- **Aboukir** on his plan of the peninsula and the two Turkish lines (vol. 1 p. 557).
+- **Zürich** on his plan of the Limmat crossing (vol. 1 p. 615); Suvorov's retreat through the Alps is told in the text.
+- **Marengo** on his two plans, "The Defeat" (vol. 2 p. 59) and "The Victory" (p. 69), the second fitted to the first by Marengo, San Giuliano and Castel Ceriolo.
+- **Ulm** on his map of the Ulm country (vol. 2 p. 199); the wheel from the Rhine lies off the map.
+- **Austerlitz** on his plan of December 2 (vol. 2 p. 288), printed sideways and drawn upright.
+- **Jena–Auerstedt** on his plan of both fields (vol. 2 p. 387), printed sideways; its crowded villages are placed approximately.
+- **Eylau** on his plan of the morning of February 8 (vol. 2 p. 479).
+- **Friedland** on his plan (vol. 2 p. 532), printed sideways.
+
+The tests' example of a battle without a diagram is now Wagram (D6).

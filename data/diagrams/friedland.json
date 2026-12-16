@@ -1,0 +1,602 @@
+{
+  "slug": "friedland",
+  "after": "Dodge, Napoleon, vol. 2 (1904), plan \"Battle of Friedland\" (p. 532), with his account of the battle (pp. 525–535)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, Friedland stands in an elbow of the Alle on the right, the mill-brook runs west from the town past Posthenen and cuts the Russian position in two, Heinrichsdorf and the Königsberg road are to the north-west and the Sortlack wood to the south. The plan carries a scale of two miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "The town, the river, the brook and the positions: plan \"Battle of Friedland\" (p. 532); the battle (pp. 525–535)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Alle",
+      "points": [
+        [852, 25],
+        [922, 83],
+        [940, 171],
+        [834, 201],
+        [711, 241],
+        [655, 303],
+        [644, 370],
+        [672, 401],
+        [614, 444],
+        [588, 496],
+        [662, 523],
+        [649, 593]
+      ],
+      "labelAt": [887, 136],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Mill brook",
+      "points": [
+        [385, 412],
+        [500, 415],
+        [627, 419]
+      ],
+      "labelAt": [482, 387],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 526, 529"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Sortlack wood",
+      "points": [
+        [421, 532],
+        [500, 523],
+        [535, 558],
+        [500, 593],
+        [426, 588]
+      ],
+      "labelAt": [482, 600],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 528"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [77, 144],
+        [324, 171],
+        [500, 232],
+        [667, 405]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 528"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Friedland",
+      "points": [[685, 417]],
+      "labelAt": [755, 422],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Heinrichsdorf",
+      "points": [[426, 271]],
+      "labelAt": [324, 282],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 528"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Posthenen",
+      "points": [[389, 496]],
+      "labelAt": [297, 505],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 527"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kloschenen",
+      "points": [[711, 282]],
+      "labelAt": [781, 282],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 535"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Lannes holds",
+      "units": [
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [373, 400],
+            [394, 482]
+          ],
+          "labelAt": [289, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 527"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gortchakov",
+          "kind": "infantry",
+          "points": [
+            [496, 224],
+            [521, 303],
+            [532, 377]
+          ],
+          "labelAt": [597, 312],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [544, 444],
+            [567, 496],
+            [579, 546]
+          ],
+          "labelAt": [623, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Over the Alle",
+          "points": [
+            [697, 417],
+            [579, 400]
+          ],
+          "labelAt": [729, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 528"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier's Dupas",
+          "points": [
+            [315, 162],
+            [415, 259]
+          ],
+          "labelAt": [236, 136],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 528"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About three in the morning of June 14 Oudinot's division, the head of Lannes's corps, takes post astride the road at Posthenen along the mill-brook. Bennigsen, believing Lannes alone, crosses the Alle at Friedland to crush him, and by nine has much of his army over, from the Sortlack wood to beyond Heinrichsdorf; but Lannes has taken Heinrichsdorf, and Mortier's leading division, Dupas, comes up in time to keep it. In open order, with skirmishers and bluff, Lannes holds the Russians for hours while the rest of the army hurries up (Dodge pp. 526–529)."
+    },
+    {
+      "title": "Napoleon arrives",
+      "units": [
+        {
+          "side": 1,
+          "label": "Gortchakov",
+          "kind": "infantry",
+          "points": [
+            [496, 224],
+            [521, 303],
+            [532, 377]
+          ],
+          "labelAt": [597, 312],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [544, 444],
+            [567, 496],
+            [579, 546]
+          ],
+          "labelAt": [623, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [479, 153],
+            [451, 250]
+          ],
+          "labelAt": [385, 194],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes",
+          "kind": "infantry",
+          "points": [
+            [440, 294],
+            [415, 377]
+          ],
+          "labelAt": [333, 356],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [401, 444],
+            [426, 523]
+          ],
+          "labelAt": [324, 549],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Victor and the Guard",
+          "kind": "infantry",
+          "points": [
+            [315, 553],
+            [385, 567]
+          ],
+          "labelAt": [183, 593],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 531"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Napoleon reaches the field by noon, on the anniversary of Marengo, with some eighty thousand men against Bennigsen's sixty thousand. The Russians stand with their backs to the Alle in a pocket, the left under Bagration in the river bend above the town, the right under Gortchakov facing Heinrichsdorf, cut apart by the mill-pond and linked only by bridges. His orders: Ney on the right from Posthenen toward Sortlack to break the Russian left and seize the bridges, Lannes in the centre, Mortier on the left holding Heinrichsdorf and never advancing, Victor and the Guard in reserve (Dodge pp. 529–531)."
+    },
+    {
+      "title": "Ney and the guns",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [544, 444],
+            [567, 496],
+            [579, 546]
+          ],
+          "labelAt": [623, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gortchakov",
+          "kind": "infantry",
+          "points": [
+            [496, 224],
+            [521, 303],
+            [532, 377]
+          ],
+          "labelAt": [597, 312],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Ney from Sortlack",
+          "points": [
+            [433, 535],
+            [535, 496],
+            [632, 447]
+          ],
+          "labelAt": [649, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dupont and Senarmont's guns",
+          "points": [
+            [368, 549],
+            [500, 479],
+            [579, 447]
+          ],
+          "labelAt": [201, 444],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 533–534"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At five Ney's divisions under Marchand and Bisson advance on the Russian left and Friedland under cover of thirty guns; they sweep back the first line, but canister and the Russian Imperial Guard throw them back. Victor's Dupont marches up through Ney's retreating ranks and drives the Guard back, and Senarmont gallops Victor's thirty-six guns close to the Russian line to fire grape into the masses crowded between pond and river. Friedland catches fire; Ney rallies, and Bennigsen begins pulling his artillery back over the bridges (Dodge pp. 532–534)."
+    },
+    {
+      "title": "The bridges",
+      "units": [
+        {
+          "side": 0,
+          "label": "Friedland taken, 8 p.m.",
+          "kind": "infantry",
+          "points": [
+            [662, 405],
+            [697, 426]
+          ],
+          "labelAt": [799, 382],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Gortchakov tries for the town",
+          "points": [
+            [526, 303],
+            [632, 391]
+          ],
+          "labelAt": [553, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 535"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes and Mortier",
+          "points": [
+            [433, 303],
+            [535, 329]
+          ],
+          "labelAt": [350, 329],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 535"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Into the Alle",
+          "points": [
+            [649, 320],
+            [693, 285]
+          ],
+          "labelAt": [732, 201],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 535"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By eight Friedland is in French hands and Bennigsen burns the bridges behind his last battalions. Gortchakov's right wing, held in play all day by Lannes and Mortier, tries too late to regain the town and is caught between Ney and Victor in front and Lannes and Mortier behind; the lower bridge is already burning under Lannes's guns, and thousands throw themselves into the Alle opposite Kloschenen. No quarter is given or asked. The Russians lose at least twenty thousand men, and Bennigsen retires on Wehlau (Dodge pp. 534–535)."
+    }
+  ]
+}

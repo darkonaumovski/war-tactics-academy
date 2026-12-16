@@ -1,0 +1,636 @@
+{
+  "slug": "jena-auerstedt",
+  "after": "Dodge, Napoleon, vol. 2 (1904), plan \"Battles of Jena and Auerstädt, October 14\" (p. 387), with his account of the two battles (pp. 381–403)",
+  "scaleNote": "Laid out after Dodge's plan of both fields, which he prints sideways; turned upright, Weimar is on the left, the Saale runs up the right from Jena past Dornburg and Camburg to Kösen and Naumburg, the Jena field lies west of Jena, and Auerstädt and Hassenhausen are near the top, a dozen miles to the north. The plan carries a scale of five miles but no north point, so none is drawn. Its villages are crowded; those placed here are approximate.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "Both fields and the Saale crossings: plan \"Battles of Jena and Auerstädt, October 14\" (p. 387); the battles (pp. 381–403)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Saale",
+      "points": [
+        [594, 585],
+        [580, 495],
+        [594, 441],
+        [639, 396],
+        [675, 351],
+        [711, 279],
+        [729, 225],
+        [711, 180],
+        [720, 117],
+        [738, 72],
+        [828, 45]
+      ],
+      "labelAt": [765, 324],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [243, 409],
+        [576, 486]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [828, 45],
+        [734, 67],
+        [612, 103],
+        [495, 63]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 397"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Weimar",
+      "points": [[239, 409]],
+      "labelAt": [180, 441],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jena",
+      "points": [[580, 486]],
+      "labelAt": [639, 517],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Landgrafenberg",
+      "points": [
+        [526, 441],
+        [558, 434],
+        [565, 463],
+        [533, 470]
+      ],
+      "labelAt": [630, 459],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 381"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vierzehnheiligen",
+      "points": [[472, 427]],
+      "labelAt": [369, 463],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "town",
+      "label": "Apolda",
+      "points": [[495, 306]],
+      "labelAt": [522, 279],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Auerstädt",
+      "points": [[612, 103]],
+      "labelAt": [594, 144],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hassenhausen",
+      "points": [[688, 77]],
+      "labelAt": [657, 49],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 397"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "town",
+      "label": "Kösen",
+      "points": [[734, 67]],
+      "labelAt": [765, 90],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 397"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Naumburg",
+      "points": [[832, 45]],
+      "labelAt": [846, 18],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Eckartsberga",
+      "points": [[495, 63]],
+      "labelAt": [441, 36],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dornburg",
+      "points": [[666, 337]],
+      "labelAt": [603, 351],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 387"
+        },
+        {
+          "source": 0,
+          "locator": "p. 388"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Through the Frankenwald",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hohenlohe",
+          "kind": "infantry",
+          "points": [
+            [382, 427],
+            [432, 419],
+            [472, 427]
+          ],
+          "labelAt": [360, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout at Naumburg",
+          "kind": "infantry",
+          "points": [
+            [806, 54],
+            [832, 63]
+          ],
+          "labelAt": [846, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 396"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lannes takes Jena and the Landgrafenberg",
+          "points": [
+            [598, 581],
+            [583, 499],
+            [544, 455]
+          ],
+          "labelAt": [450, 549],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "The main army marches for Auerstädt",
+          "points": [
+            [252, 396],
+            [486, 279],
+            [598, 113]
+          ],
+          "labelAt": [297, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 395"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By October 12 the Prussians find the French across their line of retreat and resolve to fall back toward the Elbe: next day the king and Brunswick march the main army from Weimar for Auerstädt, while Hohenlohe stays near Kapellendorf to cover it and Rüchel comes to Weimar. On the 13th Lannes takes Jena and the steep heights of the Landgrafenberg behind it; Napoleon, seeing forty or fifty thousand men before him, takes them for the whole Prussian army and spends the night crowding his corps onto the plateau. Davout and Bernadotte reach Naumburg, and Davout holds the pass of Kösen (Dodge pp. 381–383, 395–396)."
+    },
+    {
+      "title": "Jena",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hohenlohe",
+          "kind": "infantry",
+          "points": [
+            [382, 427],
+            [432, 419],
+            [472, 427]
+          ],
+          "labelAt": [360, 387],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lannes and Ney",
+          "kind": "infantry",
+          "points": [
+            [482, 437],
+            [526, 434]
+          ],
+          "labelAt": [504, 369],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 388–390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Soult",
+          "kind": "infantry",
+          "points": [
+            [540, 396],
+            [572, 378]
+          ],
+          "labelAt": [648, 391],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [500, 473],
+            [536, 484]
+          ],
+          "labelAt": [450, 522],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Rüchel from Weimar",
+          "points": [
+            [252, 414],
+            [351, 455]
+          ],
+          "labelAt": [225, 527],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 393"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [472, 434],
+            [405, 427]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At six on October 14 Lannes advances through thick fog to win room on the plateau, and by ten has driven Tauenzien from Closwitz. Hohenlohe forms on a line through Vierzehnheiligen and Isserstedt; Ney pushes in too early and clings to Vierzehnheiligen through the morning against superior numbers. About noon, with Soult's and Ney's belated divisions up, Napoleon sends the whole line forward: Lannes and Ney take Vierzehnheiligen, Suchet and Desjardins break the Saxons at Isserstedt, and the Prussian foot falls back through the Romstadts. Rüchel, arriving too late, attacks in front and is overwhelmed; by four the battle is decided and the pursuit runs into Weimar (Dodge pp. 388–394)."
+    },
+    {
+      "title": "Auerstedt",
+      "units": [
+        {
+          "side": 1,
+          "label": "Brunswick's main army",
+          "kind": "infantry",
+          "points": [
+            [580, 99],
+            [626, 88],
+            [662, 77]
+          ],
+          "labelAt": [477, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [680, 81],
+            [706, 70]
+          ],
+          "labelAt": [819, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 397–401"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [734, 68],
+            [702, 76]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 397"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bernadotte to Dornburg",
+          "points": [
+            [819, 59],
+            [756, 207],
+            [673, 329]
+          ],
+          "labelAt": [837, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 397"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Ordered to march on Apolda, Davout finds the Prussian main army, some fifty thousand men, coming the other way; Bernadotte, obeying the letter of his orders, leaves him for Dornburg. Gudin wins the heights of Hassenhausen beyond the Kösen defile just ahead of Blücher's cavalry, and holds the village against attack after attack while Friant comes up on the right and enfilades the Prussian line. Brunswick is mortally wounded, Schmettau and Wartensleben hit; Morand arrives before noon to stop a turning attack, and his squares empty half of Prince Wilhelm's saddles. With thirty thousand men Davout holds and then drives the whole main army (Dodge pp. 395–402)."
+    },
+    {
+      "title": "Collapse",
+      "units": [
+        {
+          "side": 0,
+          "label": "Davout on the Eckartsberga heights",
+          "kind": "infantry",
+          "points": [
+            [508, 67],
+            [540, 77]
+          ],
+          "labelAt": [360, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 402"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Brunswick's army falls back toward Weimar",
+          "points": [
+            [603, 113],
+            [486, 225],
+            [270, 387]
+          ],
+          "labelAt": [342, 306],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 402–403"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit into Weimar",
+          "points": [
+            [459, 434],
+            [261, 412]
+          ],
+          "labelAt": [342, 531],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 387"
+            },
+            {
+              "source": 0,
+              "locator": "p. 394"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "From one o'clock the Prussians at Auerstädt yield ground on their reserves, and Davout sends Gudin and Friant on the Eckartsberga heights to cut them from the Freiburg road; with no news of Hohenlohe, the king orders a retreat toward Weimar to fight again next day in one body. That night the column marching for Weimar sees French camp-fires on the heights of Apolda and learns that its road is cut, while Hohenlohe's and Rüchel's beaten troops are being driven through Weimar. Napoleon, back at Jena, believes he has beaten the main army; it was Davout's thirty thousand who had done it (Dodge pp. 394, 402–403)."
+    }
+  ]
+}

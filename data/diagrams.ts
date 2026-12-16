@@ -25,6 +25,16 @@ import lodi from "./diagrams/lodi.json" with { type: "json" };
 import castiglione from "./diagrams/castiglione.json" with { type: "json" };
 import arcole from "./diagrams/arcole.json" with { type: "json" };
 import rivoli from "./diagrams/rivoli.json" with { type: "json" };
+import pyramids from "./diagrams/pyramids.json" with { type: "json" };
+import acre from "./diagrams/acre.json" with { type: "json" };
+import aboukir1799 from "./diagrams/aboukir-1799.json" with { type: "json" };
+import zurich1799 from "./diagrams/zurich-1799.json" with { type: "json" };
+import marengo from "./diagrams/marengo.json" with { type: "json" };
+import ulm from "./diagrams/ulm.json" with { type: "json" };
+import austerlitz from "./diagrams/austerlitz.json" with { type: "json" };
+import jenaAuerstedt from "./diagrams/jena-auerstedt.json" with { type: "json" };
+import eylau from "./diagrams/eylau.json" with { type: "json" };
+import friedland from "./diagrams/friedland.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -59,4 +69,14 @@ export const diagrams = [
   castiglione,
   arcole,
   rivoli,
+  pyramids,
+  acre,
+  aboukir1799,
+  zurich1799,
+  marengo,
+  ulm,
+  austerlitz,
+  jenaAuerstedt,
+  eylau,
+  friedland,
 ];

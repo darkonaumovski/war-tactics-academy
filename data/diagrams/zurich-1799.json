@@ -1,0 +1,817 @@
+{
+  "slug": "zurich-1799",
+  "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Battle of Zürich\" (p. 615), with his account of Massena's crossing of the Limmat and the battle (pp. 612–618)",
+  "scaleNote": "Laid out after Dodge's plan: the Limmat running north-west from Zürich and its lake past Höngg, Fahr and Dietikon to join the Aare at Vogelsang, the Reuss coming in from the south-west, the Sihl reaching Zürich from the south, and the road to Winterthur leaving to the north-east. The plan carries a scale of five miles but no north point, so none is drawn. The Linth and the Alpine passes where Soult and Suvorov fought lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The Limmat, Zürich and the positions: plan \"Battle of Zürich\" (p. 615); the campaign and the battle (pp. 612–618)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake of Zürich",
+      "points": [
+        [741, 388],
+        [758, 382],
+        [787, 410],
+        [815, 467],
+        [832, 536],
+        [809, 547],
+        [781, 490],
+        [758, 445]
+      ],
+      "labelAt": [849, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Limmat",
+      "points": [
+        [749, 367],
+        [656, 333],
+        [553, 306],
+        [496, 287],
+        [427, 228],
+        [388, 188],
+        [365, 137],
+        [291, 108],
+        [211, 71]
+      ],
+      "labelAt": [291, 137],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Reuss",
+      "points": [
+        [188, 114],
+        [234, 205],
+        [291, 291],
+        [348, 342],
+        [405, 399],
+        [427, 479],
+        [418, 570]
+      ],
+      "labelAt": [365, 410],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sihl",
+      "points": [
+        [735, 570],
+        [741, 490],
+        [747, 433],
+        [756, 393]
+      ],
+      "labelAt": [775, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [775, 365],
+        [804, 285],
+        [817, 171],
+        [821, 46]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zürich",
+      "points": [[767, 374]],
+      "labelAt": [809, 393],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dietikon",
+      "points": [[462, 319]],
+      "labelAt": [450, 302],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 614"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fahr",
+      "points": [[553, 299]],
+      "labelAt": [570, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 614"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Höngg",
+      "points": [[656, 302]],
+      "labelAt": [667, 279],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 614"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vogelsang",
+      "points": [[188, 89]],
+      "labelAt": [228, 108],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 614"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Uetliberg",
+      "points": [[667, 433]],
+      "labelAt": [599, 439],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 615"
+        },
+        {
+          "source": 0,
+          "locator": "p. 614"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The gap",
+      "units": [
+        {
+          "side": 1,
+          "label": "Korsakov: 18,000",
+          "kind": "infantry",
+          "points": [
+            [707, 401],
+            [735, 388],
+            [758, 376]
+          ],
+          "labelAt": [656, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Three battalions",
+          "kind": "infantry",
+          "points": [
+            [544, 292],
+            [562, 299]
+          ],
+          "labelAt": [553, 257],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Durassov",
+          "kind": "infantry",
+          "points": [
+            [302, 97],
+            [359, 125],
+            [414, 154]
+          ],
+          "labelAt": [439, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot, Lorges, Mesnard",
+          "kind": "infantry",
+          "points": [
+            [425, 342],
+            [462, 337],
+            [496, 348]
+          ],
+          "labelAt": [405, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Klein",
+          "kind": "infantry",
+          "points": [
+            [621, 365],
+            [646, 363]
+          ],
+          "labelAt": [610, 393],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [695, 547],
+            [712, 530]
+          ],
+          "labelAt": [656, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "With the Archduke Charles gone from the Limmat and Suvorov still coming over the St. Gothard from Italy, Massena strikes in the gap. He has seventy-five thousand men from Basle to Geneva, over half of them along the Limmat from Brugg to Zürich, against Korsakov's twenty-six thousand, with Hotze's fourteen thousand on the Linth above the lake. Korsakov keeps eighteen thousand in and before Zürich, three battalions at an easy ford at Fahr, and sends Durassov down to Wettingen and Kirchdorf; Massena sets his attack for September 25 (Dodge pp. 612–614)."
+    },
+    {
+      "title": "Dietikon",
+      "units": [
+        {
+          "side": 1,
+          "label": "Korsakov: 18,000",
+          "kind": "infantry",
+          "points": [
+            [707, 401],
+            [735, 388],
+            [758, 376]
+          ],
+          "labelAt": [656, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Durassov",
+          "kind": "infantry",
+          "points": [
+            [302, 97],
+            [359, 125],
+            [414, 154]
+          ],
+          "labelAt": [439, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot, Lorges, Mesnard",
+          "kind": "infantry",
+          "points": [
+            [425, 342],
+            [462, 337],
+            [496, 348]
+          ],
+          "labelAt": [405, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Klein",
+          "kind": "infantry",
+          "points": [
+            [621, 365],
+            [646, 363]
+          ],
+          "labelAt": [610, 393],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [695, 547],
+            [712, 530]
+          ],
+          "labelAt": [656, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Crossing, 5 a.m.",
+          "points": [
+            [462, 333],
+            [482, 294],
+            [507, 274]
+          ],
+          "labelAt": [382, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot by Höngg",
+          "points": [
+            [507, 271],
+            [621, 285],
+            [741, 314]
+          ],
+          "labelAt": [633, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Durassov to Freudenau",
+          "points": [
+            [359, 123],
+            [266, 48]
+          ],
+          "labelAt": [353, 46],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Feint at Vogelsang",
+          "points": [
+            [165, 143],
+            [186, 100]
+          ],
+          "labelAt": [199, 171],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Bridging material is gathered in secret at Dietikon while a feint at Vogelsang draws Durassov off to Freudenau. In the night of September 24–25 the boats are launched under cover of batteries; at five in the morning six thousand men cross, the Russian battalions at Fahr are captured, the bridge is finished in two hours, and by nine sixteen thousand men are over the Limmat. Six thousand hold Oetwyl and Regensdorf against Durassov; with the rest Oudinot marches by Höngg toward the Geisberg to seize the roads to Winterthur (Dodge p. 614)."
+    },
+    {
+      "title": "Zurich and the Linth",
+      "units": [
+        {
+          "side": 1,
+          "label": "Korsakov: 18,000",
+          "kind": "infantry",
+          "points": [
+            [707, 401],
+            [735, 388],
+            [758, 376]
+          ],
+          "labelAt": [656, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Klein",
+          "kind": "infantry",
+          "points": [
+            [621, 365],
+            [646, 363]
+          ],
+          "labelAt": [610, 393],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [695, 547],
+            [712, 530]
+          ],
+          "labelAt": [656, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [718, 308],
+            [747, 319]
+          ],
+          "labelAt": [712, 342],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Mortier on Wiedikon",
+          "points": [
+            [703, 536],
+            [695, 416]
+          ],
+          "labelAt": [576, 536],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [710, 405],
+            [678, 439]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 614"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [646, 367],
+            [703, 393]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Mortier, advancing down the Sihl on Wiedikon, meets the bulk of the Russian corps and is driven back to the Uetliberg, until Massena sends Klein's four thousand grenadiers up from Altstetten and Korsakov retires into Zürich. Hearing fire in his rear, he sends out battalions that cannot stand against Oudinot, and by evening Zürich is shut in. On the same day Soult, on the Linth, drives Hotze's corps back toward St. Gall and Constance; Hotze is killed (Dodge pp. 614–616)."
+    },
+    {
+      "title": "Breakout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [787, 291],
+            [804, 274]
+          ],
+          "labelAt": [741, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 616"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Korsakov breaks out toward Winterthur",
+          "points": [
+            [775, 367],
+            [804, 287],
+            [817, 171]
+          ],
+          "labelAt": [656, 182],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 615–616"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Klein and Mortier into the town",
+          "points": [
+            [707, 401],
+            [758, 381]
+          ],
+          "labelAt": [656, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 616"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Korsakov's only chance is to cut his way out toward Winterthur, and he puts his infantry at the head of the column, cavalry next, train and guns last, a fatal order. The foot fight their way through the French on the Winterthur road, but Oudinot's troops close in again and drive the cavalry and the train back on Zürich, while Klein and Mortier push into the town from the other side. Guns, cavalry, army chest and train are lost; what Korsakov escapes with gets beyond the Rhine at Schaffhausen (Dodge pp. 615–616)."
+    },
+    {
+      "title": "Suvorov's retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Massena holds Zürich",
+          "kind": "infantry",
+          "points": [
+            [752, 370],
+            [781, 365]
+          ],
+          "labelAt": [667, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 615"
+            },
+            {
+              "source": 0,
+              "locator": "p. 618"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Korsakov to Schaffhausen",
+          "points": [
+            [817, 171],
+            [821, 34]
+          ],
+          "labelAt": [712, 63],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 616"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Suvorov, coming over the St. Gothard, fights his way past the Devil's Bridge down the Reuss to Altdorf and the Lake of Lucerne, only to find no road on. Blocked by Massena from Schwyz and by Molitor on the Linth, he turns up from Glarus and crosses the Haustock, eight thousand feet high, to the Rhine valley and Chur, losing all his guns, and gets there with ten thousand men; from September 21 to October 7 he has surmounted untold obstacles. Massena holds almost all Switzerland (Dodge pp. 616–618)."
+    }
+  ]
+}

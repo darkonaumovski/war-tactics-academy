@@ -1,0 +1,638 @@
+{
+  "slug": "eylau",
+  "after": "Dodge, Napoleon, vol. 2 (1904), plan \"Battle of Eylau. February 8, a.m.\" (p. 479), with his account of the pursuit and the battle (pp. 474–487)",
+  "scaleNote": "Laid out after Dodge's plan of the morning: Eylau on the left with the church and cemetery hill south-east of it, the Russian line on the low plateau from Schloditten down to Serpallen, Kutschitten and Klein-Sausgarten behind it, and the road from Bartenstein, by which Davout came, entering at the bottom past Mollwitten. The plan carries a scale of two miles but no north point, so none is drawn. The ridges and frozen ponds are left out.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the morning positions: plan \"Battle of Eylau. February 8, a.m.\" (p. 479); the pursuit and the battle (pp. 474–487)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "road",
+      "points": [
+        [351, 303],
+        [426, 425],
+        [496, 547],
+        [510, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Eylau",
+      "points": [[337, 284]],
+      "labelAt": [290, 226],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Cemetery",
+      "points": [[369, 376]],
+      "labelAt": [360, 401],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 480"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Schloditten",
+      "points": [[423, 129]],
+      "labelAt": [468, 115],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Schmoditten",
+      "points": [[473, 30]],
+      "labelAt": [478, 11],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 486"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kutschitten",
+      "points": [[637, 190]],
+      "labelAt": [656, 169],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Auklappen",
+      "points": [[513, 223]],
+      "labelAt": [557, 218],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 485"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kl. Sausgarten",
+      "points": [[557, 373]],
+      "labelAt": [600, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 484"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Serpallen",
+      "points": [[483, 412]],
+      "labelAt": [525, 432],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 484"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rothenen",
+      "points": [[398, 479]],
+      "labelAt": [346, 495],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 478"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mollwitten",
+      "points": [[557, 519]],
+      "labelAt": [604, 538],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 479"
+        },
+        {
+          "source": 0,
+          "locator": "p. 484"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The pursuit",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bennigsen",
+          "kind": "infantry",
+          "points": [
+            [379, 124],
+            [431, 199],
+            [459, 256],
+            [473, 321],
+            [485, 411]
+          ],
+          "labelAt": [525, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 477"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Soult",
+          "kind": "infantry",
+          "points": [
+            [327, 274],
+            [348, 293]
+          ],
+          "labelAt": [275, 303],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Murat and Soult from Landsberg",
+          "points": [
+            [252, 387],
+            [322, 307]
+          ],
+          "labelAt": [252, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Bennigsen falls back for a week through the snow, his rearguards fighting at Hof, Heilsberg and Landsberg. On the afternoon of February 7 Murat's cavalry and Soult's corps reach Eylau; the Russian rearguard fights in front of the town and in it, Barclay's and Gallitzin's men hold the churchyard against Legrand, and the place is taken and retaken until Bennigsen gives it up in the evening. His main army, seventy-five to eighty thousand men with far more guns, stands on the low plateau north-east of the town from Schloditten to Serpallen; Davout is half a day away on the Bartenstein road and Ney is chasing Lestocq (Dodge pp. 474–478)."
+    },
+    {
+      "title": "Davout on the flank",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bennigsen",
+          "kind": "infantry",
+          "points": [
+            [379, 124],
+            [431, 199],
+            [459, 256],
+            [473, 321],
+            [485, 411]
+          ],
+          "labelAt": [525, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 477"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Soult",
+          "kind": "infantry",
+          "points": [
+            [275, 265],
+            [304, 276]
+          ],
+          "labelAt": [243, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Augereau",
+          "kind": "infantry",
+          "points": [
+            [398, 298],
+            [426, 312]
+          ],
+          "labelAt": [374, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "St. Hilaire",
+          "kind": "infantry",
+          "points": [
+            [429, 373],
+            [442, 385]
+          ],
+          "labelAt": [429, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [318, 336],
+            [329, 359]
+          ],
+          "labelAt": [275, 354],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Tuchkov and Doctorov on Eylau",
+          "points": [
+            [379, 218],
+            [341, 265]
+          ],
+          "labelAt": [327, 171],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 481"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout from Bartenstein",
+          "points": [
+            [543, 600],
+            [555, 528],
+            [496, 425]
+          ],
+          "labelAt": [628, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 480, 484"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At first light the Russian guns open on Eylau and Bennigsen forms columns to retake it. Napoleon, on the hill by the church and cemetery, posts the Guard artillery between Eylau and Rothenen and orders Ney and Davout to hurry in: his plan is to hold with his left and, when Davout comes up on the right, to strike the Russian line of retreat. About nine Tuchkov and Doctorov attack the left, and Soult, drawn back into the town, holds its gardens and houses for hours. Davout's corps is coming up the Bartenstein road toward Mollwitten and Serpallen (Dodge pp. 478–481)."
+    },
+    {
+      "title": "Snowstorm and the charge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bennigsen",
+          "kind": "infantry",
+          "points": [
+            [379, 124],
+            [431, 199],
+            [459, 256],
+            [473, 321],
+            [485, 411]
+          ],
+          "labelAt": [525, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 477"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Soult",
+          "kind": "infantry",
+          "points": [
+            [275, 265],
+            [304, 276]
+          ],
+          "labelAt": [243, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [318, 336],
+            [329, 359]
+          ],
+          "labelAt": [275, 354],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 480"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Augereau into the snowstorm",
+          "points": [
+            [412, 307],
+            [454, 293]
+          ],
+          "labelAt": [374, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 481–482"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [468, 265],
+            [432, 298]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 482"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat's charge",
+          "points": [
+            [388, 368],
+            [463, 312],
+            [501, 265]
+          ],
+          "labelAt": [562, 331],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 482–483"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Augereau and St. Hilaire wheel against the Russian left while wind drives the snow across the field; they lose touch, and Augereau's corps, blundering between Russian foot and horse with muskets wet, is caught by the reserve artillery and loses half its strength; Desjardins is killed and Augereau wounded. A Russian column rides almost to the cemetery hill before a battalion of the Guard stops it. To save the day Napoleon sends Murat's cavalry through the Russian centre; it rides through to the third line, and cuts its way back with Hautpoul and Dahlman killed (Dodge pp. 481–484)."
+    },
+    {
+      "title": "L'Estocq and nightfall",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bennigsen's new line",
+          "kind": "infantry",
+          "points": [
+            [423, 129],
+            [513, 223],
+            [628, 199]
+          ],
+          "labelAt": [459, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 485"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Davout to Kutschitten",
+          "points": [
+            [496, 420],
+            [557, 378],
+            [628, 204]
+          ],
+          "labelAt": [656, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 484–485"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lestocq from Schmoditten",
+          "points": [
+            [473, 35],
+            [572, 115],
+            [628, 185]
+          ],
+          "labelAt": [600, 72],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 479"
+            },
+            {
+              "source": 0,
+              "locator": "p. 486"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney at nightfall",
+          "points": [
+            [271, 105],
+            [412, 126]
+          ],
+          "labelAt": [299, 86],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 486"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From noon Davout drives the Russians from Serpallen to Klein-Sausgarten and, with St. Hilaire and Milhaud's cavalry, turns their left as far as Kutschitten; Bennigsen takes a new line from Schloditten to behind Kutschitten. About four Lestocq's Prussians, having slipped past Ney, come in by Schmoditten, retake the wood and push the French back toward Klein-Sausgarten. Darkness ends ten hours of fighting with neither side the victor. Ney reaches Schloditten only after nightfall; about midnight the Russians retire on Königsberg, leaving the field to the French and nearly ten thousand dead on each side (Dodge pp. 484–487)."
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "slug": "maloyaroslavets",
+  "after": "Dodge, Napoleon, vol. 3 (1904), map \"Gshask-Moscow-Medyni Country\" (p. 598), with his plan \"Battle of Maloyaroslavez\" (p. 632) and his account from Tarutino to the turn back on Mozhaisk (pp. 614–637)",
+  "scaleNote": "Laid out after Dodge's map of the country south-west of Moscow, which he prints sideways; turned upright, Moscow is in the upper right, Mozhaisk and the new Smolensk road to the left, and the roads to Kaluga run south-west past Fominskoi, Borovsk and Maloyaroslavets, with Tarutino on the Nara to the east of them. The map carries a scale of forty miles but no north point, so none is drawn. The fight in the town follows his separate plan, drawn here at the map's scale.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country south-west of Moscow and the town: map \"Gshask-Moscow-Medyni Country\" (p. 598) and plan \"Battle of Maloyaroslavez\" (p. 632); Tarutino, the march and the battle (pp. 614–637)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "road",
+      "points": [
+        [739, 196],
+        [539, 231],
+        [347, 246],
+        [154, 196],
+        [54, 188]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [736, 206],
+        [585, 280],
+        [439, 303],
+        [370, 373],
+        [408, 468],
+        [347, 573]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 627"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [736, 211],
+        [693, 323],
+        [601, 357],
+        [539, 416]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 627"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Moscow",
+      "points": [[739, 191]],
+      "labelAt": [801, 176],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mozhaisk",
+      "points": [[347, 246]],
+      "labelAt": [339, 219],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fominskoi",
+      "points": [[439, 303]],
+      "labelAt": [516, 323],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 627"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Borovsk",
+      "points": [[370, 373]],
+      "labelAt": [308, 376],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 630"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vereia",
+      "points": [[347, 319]],
+      "labelAt": [285, 319],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 630"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maloyaroslavets",
+      "points": [[408, 468]],
+      "labelAt": [308, 488],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tarutino",
+      "points": [[539, 416]],
+      "labelAt": [601, 427],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 615"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Medyni",
+      "points": [[270, 457]],
+      "labelAt": [223, 442],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 598"
+        },
+        {
+          "source": 0,
+          "locator": "p. 632"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Tarutino",
+      "units": [
+        {
+          "side": 1,
+          "label": "Kutusov",
+          "kind": "infantry",
+          "points": [
+            [516, 431],
+            [567, 442]
+          ],
+          "labelAt": [616, 457],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat",
+          "kind": "cavalry",
+          "points": [
+            [542, 385],
+            [582, 396]
+          ],
+          "labelAt": [624, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Orlov Denisov round Murat's left",
+          "points": [
+            [505, 442],
+            [516, 388],
+            [547, 370]
+          ],
+          "labelAt": [416, 396],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "While Napoleon waits in burned Moscow for an answer from the Tsar, Kutusov, grown to a hundred and ten thousand men, lies behind the Nara at Tarutino with Murat's twenty thousand five miles in front of him. Early on October 18 Bennigsen's attack falls on Murat's careless outposts: Orlov Denisov's cavalry drives in Sébastiani on the left and seizes the defile in Murat's rear, but Murat drives him out before he can be supported and recovers his road, with a loss of three thousand men, mostly cavalry, and some guns (Dodge pp. 614–615)."
+    },
+    {
+      "title": "Leaving Moscow",
+      "units": [
+        {
+          "side": 1,
+          "label": "Kutusov",
+          "kind": "infantry",
+          "points": [
+            [516, 431],
+            [567, 442]
+          ],
+          "labelAt": [616, 457],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The army leaves Moscow",
+          "points": [
+            [727, 211],
+            [647, 280],
+            [539, 296],
+            [447, 303],
+            [377, 365]
+          ],
+          "labelAt": [647, 326],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 627–630"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poniatowski to Vereia",
+          "points": [
+            [447, 296],
+            [354, 319]
+          ],
+          "labelAt": [293, 277],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 630"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Doctorov to Aristovo",
+          "points": [
+            [527, 422],
+            [470, 385]
+          ],
+          "labelAt": [539, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 630"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On October 19 the army leaves Moscow by the old Kaluga road, as if to threaten Kutusov, then files right toward Borovsk to reach an untouched road to Smolensk by way of Kaluga before the Russians; Eugene leads by Fominskoi, Poniatowski takes Vereia, and Mortier leaves the Kremlin at midnight of the 22nd, blowing up only the arsenal and part of the walls. Kutusov sends Doctorov toward Fominskoi to cut off what he takes for a detachment; at Aristovo Doctorov learns from a prisoner that Moscow is evacuated, and pushes on for Maloyaroslavets (Dodge pp. 627–630)."
+    },
+    {
+      "title": "Maloyaroslavets",
+      "units": [
+        {
+          "side": 1,
+          "label": "Kutusov",
+          "kind": "infantry",
+          "points": [
+            [516, 431],
+            [567, 442]
+          ],
+          "labelAt": [616, 457],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 615"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Delzons and Eugène from Borovsk",
+          "points": [
+            [373, 380],
+            [403, 457]
+          ],
+          "labelAt": [216, 511],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 630–632"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Doctorov",
+          "points": [
+            [474, 388],
+            [419, 462]
+          ],
+          "labelAt": [508, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 631"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [531, 434],
+            [431, 477]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 632"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 23rd Delzons reaches Maloyaroslavets, the crossroads for the southern road to Smolensk, and begins to repair the bridge over the Lusha. Early on the 24th Doctorov drives his two battalions out of the town; Delzons and Broussier fight to regain it, and the burning town is taken and retaken as many as seven times while Raevski, Kutusov's van, comes up and Napoleon arrives about noon. Eugene's last divisions, Pino and Lecchi, finally hold it, and at nightfall Kutusov retires to the heights. Some twenty-five thousand fought on each side; Delzons and Dorkov are killed (Dodge pp. 630–632)."
+    },
+    {
+      "title": "The Cossacks and the council",
+      "units": [
+        {
+          "side": 1,
+          "label": "The Russian army",
+          "kind": "infantry",
+          "points": [
+            [377, 499],
+            [454, 493]
+          ],
+          "labelAt": [431, 534],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 633"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Napoleon at Gorodnia",
+          "kind": "infantry",
+          "points": [
+            [431, 419],
+            [454, 431]
+          ],
+          "labelAt": [539, 403],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 633"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "The whole Russian army comes up round Maloyaroslavets. At his headquarters in Gorodnia at daylight on October 25 Napoleon asks Murat, Bessières and Lobau whether to give battle; they agree that retreat alone is advisable, Lobau by Mozhaisk, the others toward Smolensk. He rides out to reconnoitre and cannot decide; next morning, reconnoitring again under cover of the Guard, he is nearly taken by Cossacks hidden in a wood, until the Guard gallops to the rescue (Dodge pp. 633–634)."
+    },
+    {
+      "title": "Back to Mozhaisk",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kutusov toward Kaluga",
+          "points": [
+            [416, 499],
+            [362, 573]
+          ],
+          "labelAt": [277, 573],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 634–636"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Back by Borovsk to Mozhaisk",
+          "points": [
+            [403, 457],
+            [370, 376],
+            [348, 323],
+            [348, 253]
+          ],
+          "labelAt": [531, 388],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 598"
+            },
+            {
+              "source": 0,
+              "locator": "p. 636"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About nine on the 26th word comes that Kutusov is retiring toward Kaluga. Instead of taking the road through Medyni, held by hard fighting two days before, Napoleon turns back on Borovsk and Mozhaisk to retreat by the devastated road through Gzhatsk and Viazma: four marching days have been lost, and Kutusov is nearer than the French to their communications. Dodge calls it the worst route of the three (Dodge pp. 634–637)."
+    }
+  ]
+}

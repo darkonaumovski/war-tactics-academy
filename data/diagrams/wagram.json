@@ -1,0 +1,876 @@
+{
+  "slug": "wagram",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Wagram, 3 a.m., July 6\" (p. 307), with his account of the crossing and the two days (pp. 283–310)",
+  "scaleNote": "Laid out after Dodge's plan of the armies before dawn on July 6: the braided Danube in the lower left with Lobau, Aspern and Essling, the Marchfeld rising to the Russbach and the low plateau behind it from Wagram to Neusiedl, and the Bisamberg in the upper left. The plan carries a scale of three miles but no north point, so none is drawn. The positions of the evening of July 5 and of the afternoon of the 6th are placed by Dodge's text on the same ground.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the positions: plan \"Battle of Wagram, 3 a.m., July 6\" (p. 307); Lobau, the crossing and the battle (pp. 283–310)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [237, 221],
+        [268, 294],
+        [319, 376],
+        [371, 438],
+        [422, 500],
+        [474, 551],
+        [515, 600]
+      ],
+      "labelAt": [268, 355],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Russbach",
+      "points": [
+        [587, 219],
+        [628, 252],
+        [670, 275],
+        [721, 299],
+        [767, 314]
+      ],
+      "labelAt": [783, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        },
+        {
+          "source": 0,
+          "locator": "p. 303"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Lobau",
+      "points": [
+        [438, 530],
+        [494, 536],
+        [525, 561],
+        [505, 597],
+        [453, 592]
+      ],
+      "labelAt": [422, 577],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        },
+        {
+          "source": 0,
+          "locator": "p. 283"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wagram",
+      "points": [[597, 227]],
+      "labelAt": [628, 213],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aderklaa",
+      "points": [[551, 270]],
+      "labelAt": [515, 258],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Süssenbrunn",
+      "points": [[474, 283]],
+      "labelAt": [427, 273],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Neusiedl",
+      "points": [[729, 319]],
+      "labelAt": [767, 299],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Glinzendorf",
+      "points": [[733, 384]],
+      "labelAt": [783, 381],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aspern",
+      "points": [[453, 464]],
+      "labelAt": [417, 456],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Essling",
+      "points": [[520, 476]],
+      "labelAt": [546, 464],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gross Enzersdorf",
+      "points": [[564, 517]],
+      "labelAt": [628, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        },
+        {
+          "source": 0,
+          "locator": "p. 297"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Bisamberg",
+      "points": [
+        [232, 118],
+        [278, 110],
+        [314, 127],
+        [304, 147],
+        [242, 147]
+      ],
+      "labelAt": [268, 98],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 307"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Lobau",
+      "units": [
+        {
+          "side": 0,
+          "label": "The army in Lobau",
+          "kind": "infantry",
+          "points": [
+            [458, 546],
+            [505, 561]
+          ],
+          "labelAt": [386, 551],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 283, 294"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Klenau, Kollowrath",
+          "kind": "infantry",
+          "points": [
+            [294, 227],
+            [361, 227]
+          ],
+          "labelAt": [319, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bellegarde, Hohenzollern, Rosenberg",
+          "kind": "infantry",
+          "points": [
+            [561, 247],
+            [628, 242],
+            [685, 252],
+            [731, 278]
+          ],
+          "labelAt": [700, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Legrand at the old crossing",
+          "points": [
+            [474, 530],
+            [505, 479]
+          ],
+          "labelAt": [391, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 295"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After Essling, Napoleon turns Lobau into a fortress and a bridgehead: bridges from the south bank, batteries, roads through the woods, five crossings ready from Essling to Mühlleuten. Eugene, Marmont and Bernadotte come in until the whole army, a quarter of a million men, is gathered between Vienna and Pressburg. To fix Charles's attention, Massena throws a bridge on June 30 at the old Essling crossing and puts Legrand over; Charles fortifies the ground between Aspern and Essling, while his army lies behind the Russbach with its right out to the Bisamberg (Dodge pp. 283, 294–296)."
+    },
+    {
+      "title": "The crossing",
+      "units": [
+        {
+          "side": 1,
+          "label": "Klenau, Kollowrath",
+          "kind": "infantry",
+          "points": [
+            [294, 227],
+            [361, 227]
+          ],
+          "labelAt": [319, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bellegarde, Hohenzollern, Rosenberg",
+          "kind": "infantry",
+          "points": [
+            [561, 247],
+            [628, 242],
+            [685, 252],
+            [731, 278]
+          ],
+          "labelAt": [700, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "points": [
+            [515, 561],
+            [572, 536],
+            [618, 479]
+          ],
+          "labelAt": [649, 559],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 297"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "points": [
+            [536, 577],
+            [649, 520],
+            [721, 397]
+          ],
+          "labelAt": [700, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 297–298, 300"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "points": [
+            [474, 541],
+            [458, 479],
+            [443, 427]
+          ],
+          "labelAt": [371, 479],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 297, 300"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In a dark and stormy night, July 4–5, Oudinot crosses first below Lobau and deploys at Mühlleuten; under a continuous cannonade that sets Gross Enzersdorf burning, six more bridges are thrown in a couple of hours, and from two in the morning the army files across. By daylight Massena stands with his left on the Danube and Davout with his right toward Wittau, and Charles's defences between Aspern and Essling are turned without a shot. Through the afternoon the army fans out over the plain, Massena on the left, then Bernadotte, Eugene, Oudinot and Davout, about a hundred and eighty thousand men (Dodge pp. 297–301)."
+    },
+    {
+      "title": "Wagram attacked",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bellegarde, Hohenzollern, Rosenberg",
+          "kind": "infantry",
+          "points": [
+            [561, 247],
+            [628, 242],
+            [685, 252],
+            [731, 278]
+          ],
+          "labelAt": [700, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [427, 433],
+            [474, 376]
+          ],
+          "labelAt": [391, 397],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bernadotte",
+          "kind": "infantry",
+          "points": [
+            [515, 299],
+            [541, 291]
+          ],
+          "labelAt": [474, 319],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugène",
+          "kind": "infantry",
+          "points": [
+            [577, 294],
+            [608, 299]
+          ],
+          "labelAt": [587, 316],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [644, 314],
+            [680, 333]
+          ],
+          "labelAt": [628, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [711, 381],
+            [736, 397]
+          ],
+          "labelAt": [757, 417],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Bernadotte's Saxons",
+          "points": [
+            [536, 288],
+            [589, 237]
+          ],
+          "labelAt": [464, 201],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [603, 294],
+            [616, 252]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [664, 319],
+            [664, 275]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 305"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Learning that the Archduke John has not yet come up from Pressburg, Napoleon attacks before seven in the evening of July 5 to break the Austrian left behind the Russbach: Eugene against the plateau between Wagram and Baumersdorf, Bernadotte through Aderklaa on Wagram, Oudinot on Baumersdorf, Davout on Neusiedl. Eugene's divisions cross the brook and are hustled back one after another by Charles's reserves; the Saxons get into the edge of Wagram but give it up, French and Saxon columns mistaking each other in the dark, and Bernadotte falls back behind Aderklaa. The attack fails (Dodge pp. 303–306)."
+    },
+    {
+      "title": "The Austrian attacks",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bernadotte",
+          "kind": "infantry",
+          "points": [
+            [515, 299],
+            [541, 291]
+          ],
+          "labelAt": [474, 319],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugène",
+          "kind": "infantry",
+          "points": [
+            [577, 294],
+            [608, 299]
+          ],
+          "labelAt": [587, 316],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [644, 314],
+            [680, 333]
+          ],
+          "labelAt": [628, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [711, 381],
+            [736, 397]
+          ],
+          "labelAt": [757, 417],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Klenau and Kollowrath along the Danube",
+          "points": [
+            [299, 237],
+            [371, 355],
+            [435, 446]
+          ],
+          "labelAt": [288, 427],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rosenberg",
+          "points": [
+            [736, 288],
+            [733, 371]
+          ],
+          "labelAt": [832, 361],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena turns south",
+          "points": [
+            [505, 319],
+            [458, 412]
+          ],
+          "labelAt": [431, 384],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bessières and 100 guns",
+          "points": [
+            [536, 366],
+            [505, 324]
+          ],
+          "labelAt": [525, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Charles strikes first, at three in the morning of July 6. Rosenberg falls on Davout, who holds; Bellegarde keeps the centre; and Kollowrath and Klenau come down along the Danube, drive Massena in and threaten the bridges at Essling, turning the French left. Napoleon hurls Bessières and what cavalry he can gather on the Austrian centre, follows it with a hundred guns under Lauriston, and puts in what infantry is nearest to stop the advance (Dodge p. 304)."
+    },
+    {
+      "title": "The centre breaks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bellegarde, Hohenzollern, Rosenberg",
+          "kind": "infantry",
+          "points": [
+            [561, 247],
+            [628, 242],
+            [685, 252],
+            [731, 278]
+          ],
+          "labelAt": [700, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Davout round Neusiedl",
+          "points": [
+            [731, 397],
+            [757, 335],
+            [721, 273]
+          ],
+          "labelAt": [829, 252],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Macdonald's column",
+          "points": [
+            [546, 366],
+            [510, 304]
+          ],
+          "labelAt": [433, 397],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Charles withdraws",
+          "points": [
+            [577, 242],
+            [525, 139]
+          ],
+          "labelAt": [520, 124],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 307"
+            },
+            {
+              "source": 0,
+              "locator": "p. 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The battle is to be won on the right. Napoleon launches a heavy column under Macdonald, with cavalry on each flank, toward Süssenbrunn; Austrian gallantry brings it to a pause, but meanwhile Davout keeps advancing and forces Rosenberg back past Neusiedl, and Eugene and Bernadotte push across the Russbach. Macdonald's column moves on again, and Charles falls back from a lost field, in good order. John has not arrived; Charles retires on Znaim, where a truce is agreed after fighting on July 11 and 12 (Dodge p. 304)."
+    }
+  ]
+}

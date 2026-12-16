@@ -1,0 +1,685 @@
+{
+  "slug": "eckmuhl",
+  "after": "Dodge, Napoleon, vol. 3 (1904), map \"The Danube-Isar Country\" (p. 156), with his account of the campaign from the Austrian advance to the storming of Ratisbon (pp. 127–216)",
+  "scaleNote": "Laid out after Dodge's map, which he prints sideways; turned upright, the Danube runs along the top from Ingolstadt past Kelheim to Ratisbon and on to Straubing, the Isar crosses the bottom past Freising, Moosburg and Landshut, and the Abens and the Gross Laber run between them, with Abensberg on the one and Eckmühl on the other. The map carries a scale of fifteen miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country between the Danube and the Isar: map \"The Danube-Isar Country\" (p. 156); the campaign (pp. 127–216)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [85, 294],
+        [213, 267],
+        [317, 235],
+        [357, 179],
+        [405, 115],
+        [453, 67],
+        [501, 35],
+        [549, 19],
+        [645, 32],
+        [757, 67],
+        [813, 99],
+        [869, 128],
+        [925, 134]
+      ],
+      "labelAt": [693, 22],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Isar",
+      "points": [
+        [341, 579],
+        [461, 528],
+        [589, 459],
+        [725, 403],
+        [821, 371],
+        [925, 323]
+      ],
+      "labelAt": [765, 419],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Gross Laber",
+      "points": [
+        [485, 219],
+        [597, 192],
+        [709, 155],
+        [805, 115]
+      ],
+      "labelAt": [733, 179],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Abens",
+      "points": [
+        [349, 419],
+        [357, 323],
+        [341, 243],
+        [333, 195]
+      ],
+      "labelAt": [301, 419],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ratisbon",
+      "points": [[530, 32]],
+      "labelAt": [581, 3],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Abensberg",
+      "points": [[344, 195]],
+      "labelAt": [277, 171],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Eckmühl",
+      "points": [[597, 192]],
+      "labelAt": [645, 214],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Landshut",
+      "points": [[589, 459]],
+      "labelAt": [653, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rohr",
+      "points": [[469, 267]],
+      "labelAt": [421, 267],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 190"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pfeffenhausen",
+      "points": [[445, 347]],
+      "labelAt": [421, 374],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 190"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Moosburg",
+      "points": [[461, 531]],
+      "labelAt": [437, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 198"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ingolstadt",
+      "points": [[101, 283]],
+      "labelAt": [101, 256],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Straubing",
+      "points": [[845, 152]],
+      "labelAt": [877, 179],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Austria invades Bavaria",
+      "units": [
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [507, 45],
+            [539, 58]
+          ],
+          "labelAt": [445, 54],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lefebvre's Bavarians",
+          "kind": "infantry",
+          "points": [
+            [322, 203],
+            [344, 224]
+          ],
+          "labelAt": [221, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 177"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [181, 474],
+            [206, 490]
+          ],
+          "labelAt": [181, 518],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Charles over the Isar",
+          "points": [
+            [661, 579],
+            [597, 475],
+            [533, 347]
+          ],
+          "labelAt": [725, 571],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Austria has armed for months under the Archduke Charles. Sent ahead to open the campaign, Berthier has orders to fall back behind the Lech if the Austrians attack before April 15; they do, but instead he strings the army out from Augsburg to Ratisbon, so that Charles, once over the Isar, has only to march straight forward to cut it in two. Napoleon reaches the theatre on the 16th and sets out to mend it: Davout, out on the left at Ratisbon, is to come in to the centre, and Massena, on the right, to swing round the Austrian left toward Landshut (Dodge pp. 127, 216)."
+    },
+    {
+      "title": "Teugen-Hausen and Abensberg",
+      "units": [
+        {
+          "side": 1,
+          "label": "Charles's centre",
+          "kind": "infantry",
+          "points": [
+            [421, 243],
+            [469, 267],
+            [493, 307]
+          ],
+          "labelAt": [549, 283],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Davout to the centre, April 19",
+          "points": [
+            [530, 51],
+            [488, 115],
+            [469, 163]
+          ],
+          "labelAt": [621, 99],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 177–178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Napoleon's centre, April 20",
+          "points": [
+            [349, 211],
+            [413, 235],
+            [466, 267]
+          ],
+          "labelAt": [173, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 189–190"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Back on Pfeffenhausen",
+          "points": [
+            [472, 283],
+            [450, 342]
+          ],
+          "labelAt": [565, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On April 19 Davout marches in from Ratisbon and, after a short sharp fight in the woods about Teugen and Hausen, drives the Austrians back in a thunderstorm and joins Lefebvre. Charles has been stretching his right toward Ratisbon; Napoleon, his own front now shortened, sees the gap between the Austrian wings and on the 20th drives his centre straight into it. At Abensberg Lannes sweeps the Austrians from Rohr and Rottenburg across the Laber while the Bavarians and Württembergers push them back on Pfeffenhausen: the Austrian army is cut in two, at a cost of over seven thousand men (Dodge pp. 177–191)."
+    },
+    {
+      "title": "Landshut",
+      "units": [
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [552, 182],
+            [578, 195]
+          ],
+          "labelAt": [509, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 200–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Charles",
+          "kind": "infantry",
+          "points": [
+            [597, 163],
+            [632, 150]
+          ],
+          "labelAt": [661, 131],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lannes by Rottenburg",
+          "points": [
+            [498, 315],
+            [581, 448]
+          ],
+          "labelAt": [613, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena by Moosburg",
+          "points": [
+            [349, 571],
+            [461, 534],
+            [573, 475]
+          ],
+          "labelAt": [293, 539],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 198"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hiller over the Isar",
+          "points": [
+            [600, 467],
+            [693, 555]
+          ],
+          "labelAt": [765, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 199"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On April 21 Napoleon follows the beaten Austrian left to Landshut. Batteries fire along the causeways into the town, Bessières clears the Austrian horse back on the Isar, and Mouton leads Morand's grenadiers across the burning wooden bridge into the town; Massena's horse, coming by Moosburg, saves the bridge there from fire but comes up too late to cut off the retreat, and Hiller retires through Geisenhausen toward the Inn. Meanwhile Davout, at Leuchling near Eckmühl, holds Charles with nearly his whole army through the day (Dodge pp. 197–202)."
+    },
+    {
+      "title": "Eckmühl",
+      "units": [
+        {
+          "side": 0,
+          "label": "Davout, Lefebvre",
+          "kind": "infantry",
+          "points": [
+            [541, 179],
+            [578, 195]
+          ],
+          "labelAt": [453, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208–210"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rosenberg",
+          "kind": "infantry",
+          "points": [
+            [600, 166],
+            [632, 154]
+          ],
+          "labelAt": [669, 131],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 210"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Napoleon from Landshut",
+          "points": [
+            [589, 448],
+            [597, 323],
+            [605, 214]
+          ],
+          "labelAt": [677, 307],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 209"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Charles back on Ratisbon",
+          "points": [
+            [613, 155],
+            [573, 99],
+            [536, 48]
+          ],
+          "labelAt": [421, 99],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 211–212"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Charles plans to turn Davout's left on April 22, but his columns are slow, and by one o'clock Napoleon comes up the road from Landshut. Davout's 10th Light carries Leuchling, Lefebvre's Bavarians the heights by Schierling, Gudin crosses the Laber below Eckmühl to take the woods of Rocking on the Austrian left, and St. Sulpice's cuirassiers ride through the guns at Eckmühl. Rosenberg fights for two hours against eight divisions before Charles orders the retreat on Ratisbon; a great cavalry fight lasts until nightfall, and Napoleon, for once, does not pursue (Dodge pp. 206–213)."
+    },
+    {
+      "title": "Regensburg",
+      "units": [
+        {
+          "side": 1,
+          "label": "Austrian rearguard",
+          "kind": "infantry",
+          "points": [
+            [526, 22],
+            [539, 35]
+          ],
+          "labelAt": [685, 67],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lannes storms Ratisbon",
+          "points": [
+            [565, 99],
+            [533, 42]
+          ],
+          "labelAt": [421, 99],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Over the Danube",
+          "points": [
+            [533, 27],
+            [542, 0]
+          ],
+          "labelAt": [421, 16],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Charles throws a second bridge below Ratisbon in the night and on April 23 crosses the Danube, leaving six regiments in the town. The French attack about nine; through a breach near the Straubing gate Lannes gets a battalion into the town, eight thousand prisoners are taken, and the bridge is fought for until midnight, by which time the whole Austrian army is across. Napoleon is slightly wounded in the heel. He always counted these manoeuvres, from Abensberg to Eckmühl, as the greatest he ever made (Dodge pp. 214–216)."
+    }
+  ]
+}

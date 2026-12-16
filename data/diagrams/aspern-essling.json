@@ -1,0 +1,672 @@
+{
+  "slug": "aspern-essling",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Essling or Asparn\" (p. 257), with his account of the crossing and the two days (pp. 252–273)",
+  "scaleNote": "Laid out after Dodge's plan: the braided Danube running down from the upper left past Vienna, the island of Lobau in its arms at the bottom, and the Marchfeld plain north of it with Aspern and Essling a mile and a half apart by the river, Gross Enzersdorf to their right, and the Austrian villages from Kagran to Rahsdorf beyond. The plan carries a scale of two miles but no north point, so none is drawn. The river's many channels are drawn as one.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The villages, the island and the Austrian columns: plan \"Battle of Essling or Asparn\" (p. 257); the crossing and the battle (pp. 252–273)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [241, 107],
+        [305, 214],
+        [358, 289],
+        [423, 353],
+        [487, 428],
+        [540, 503],
+        [594, 578]
+      ],
+      "labelAt": [332, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Lobau",
+      "points": [
+        [542, 452],
+        [605, 462],
+        [635, 487],
+        [617, 546],
+        [564, 562],
+        [532, 514]
+      ],
+      "labelAt": [647, 524],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        },
+        {
+          "source": 0,
+          "locator": "p. 254"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aspern",
+      "points": [[530, 417]],
+      "labelAt": [498, 401],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Essling",
+      "points": [[607, 433]],
+      "labelAt": [639, 419],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gross Enzersdorf",
+      "points": [[653, 471]],
+      "labelAt": [722, 473],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        },
+        {
+          "source": 0,
+          "locator": "p. 254"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Breitenlee",
+      "points": [[551, 314]],
+      "labelAt": [572, 297],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        },
+        {
+          "source": 0,
+          "locator": "p. 266"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vienna",
+      "points": [[316, 482]],
+      "labelAt": [305, 508],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kaiser-Ebersdorf",
+      "points": [[412, 594]],
+      "labelAt": [375, 578],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        },
+        {
+          "source": 0,
+          "locator": "p. 252"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Bisamberg",
+      "points": [
+        [284, 75],
+        [337, 66],
+        [364, 96],
+        [348, 128],
+        [294, 126]
+      ],
+      "labelAt": [321, 48],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 257"
+        },
+        {
+          "source": 0,
+          "locator": "p. 253"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The bridges",
+      "units": [
+        {
+          "side": 1,
+          "label": "Charles on the Bisamberg",
+          "kind": "infantry",
+          "points": [
+            [305, 96],
+            [337, 107]
+          ],
+          "labelAt": [401, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 253"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Molitor",
+          "kind": "infantry",
+          "points": [
+            [567, 476],
+            [585, 484]
+          ],
+          "labelAt": [465, 487],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 252, 254"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Bridges to Lobau and the left bank",
+          "points": [
+            [417, 589],
+            [503, 572],
+            [570, 508],
+            [560, 449]
+          ],
+          "labelAt": [455, 546],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 254"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From Kaiser-Ebersdorf, Molitor's riflemen are ferried over on May 18–19 to the big island of Lobau. By noon on the 20th two long bridges of country boats and rafts join the south bank to the island; a third, of fifteen pontoons, is thrown from the island to the left bank in a sheltered bend and finished at six that evening, and Molitor, Legrand and Bessières's cavalry pass over toward Aspern and Essling. Charles, watching from the Bisamberg, means to let part of the French army cross and then attack it with the river at its back (Dodge pp. 252–255)."
+    },
+    {
+      "title": "Masséna crosses",
+      "units": [
+        {
+          "side": 1,
+          "label": "Charles: five columns",
+          "kind": "infantry",
+          "points": [
+            [431, 337],
+            [514, 337],
+            [578, 340],
+            [658, 310]
+          ],
+          "labelAt": [465, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 257–258"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [517, 423],
+            [536, 433]
+          ],
+          "labelAt": [465, 444],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258, 263"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bessières",
+          "kind": "cavalry",
+          "points": [
+            [564, 426],
+            [581, 433]
+          ],
+          "labelAt": [570, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boudet",
+          "kind": "infantry",
+          "points": [
+            [602, 437],
+            [617, 445]
+          ],
+          "labelAt": [663, 444],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258, 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Aspern and Essling, stone villages on a single street, a church and cemetery in the one and a granary in the other, are the obvious bulwarks of the bridgehead, yet Dodge finds no order to hold them in force; Molitor stands behind Aspern, Boudet behind Essling with only a small part of his division in it, and the cavalry skirmishes between them. In the night the bridges need constant repair and the troops cross slowly. Between one and two in the afternoon of May 21 Charles breaks up from beyond the Russbach in five columns, some eighty thousand men with three hundred guns, against less than half that number (Dodge pp. 254–258)."
+    },
+    {
+      "title": "The Austrian attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [517, 423],
+            [536, 433]
+          ],
+          "labelAt": [465, 444],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258, 263"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bessières",
+          "kind": "cavalry",
+          "points": [
+            [564, 426],
+            [581, 433]
+          ],
+          "labelAt": [570, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boudet",
+          "kind": "infantry",
+          "points": [
+            [602, 437],
+            [617, 445]
+          ],
+          "labelAt": [663, 444],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258, 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hiller and Bellegarde",
+          "points": [
+            [444, 345],
+            [521, 413]
+          ],
+          "labelAt": [364, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 257, 260"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hohenzollern",
+          "points": [
+            [578, 345],
+            [570, 417]
+          ],
+          "labelAt": [628, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rosenberg",
+          "points": [
+            [663, 316],
+            [615, 428]
+          ],
+          "labelAt": [733, 334],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258, 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [738, 375],
+            [658, 465]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 258"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "From about three in the afternoon Hiller and Bellegarde fall on Aspern; it is lost at once and taken and retaken six times, Massena fighting in every lane and garden until dark, while Rosenberg drives the French from Gross Enzersdorf and attacks Essling, which Lannes holds with Boudet alone. Bessières charges Hohenzollern's line between the villages and is thrown back by squares and Lichtenstein's cavalry; Espagne is killed. At three the long bridge gives way under the rising river and its drift, and until midnight no more troops can cross. At nightfall Essling and half of Aspern are still French (Dodge pp. 260–264)."
+    },
+    {
+      "title": "The second day",
+      "units": [
+        {
+          "side": 1,
+          "label": "Charles",
+          "kind": "infantry",
+          "points": [
+            [519, 332],
+            [583, 334],
+            [647, 326]
+          ],
+          "labelAt": [690, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [517, 423],
+            [536, 433]
+          ],
+          "labelAt": [428, 433],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boudet",
+          "kind": "infantry",
+          "points": [
+            [602, 437],
+            [617, 445]
+          ],
+          "labelAt": [685, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lannes on Breitenlee",
+          "points": [
+            [572, 428],
+            [564, 369],
+            [555, 323]
+          ],
+          "labelAt": [465, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 266–268"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With some fifty-five thousand men over by daylight on May 22, Napoleon sends Lannes, with St. Hilaire, Oudinot and Bessières's cavalry, against the thin Austrian centre toward Breitenlee, counting on Davout to follow. The column breaks through Hohenzollern's first line and the cuirassiers reach Breitenlee, until Charles himself, flag in hand, leads his reserves into the gap. Then, soon after eight, word comes that the main bridge has broken again: Davout cannot cross and the ammunition is running out, and Lannes is ordered back between the villages. St. Hilaire is killed (Dodge pp. 264–269)."
+    },
+    {
+      "title": "Back to Lobau",
+      "units": [
+        {
+          "side": 0,
+          "label": "Massena",
+          "kind": "infantry",
+          "points": [
+            [517, 423],
+            [536, 433]
+          ],
+          "labelAt": [428, 433],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 269–270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boudet",
+          "kind": "infantry",
+          "points": [
+            [602, 437],
+            [617, 445]
+          ],
+          "labelAt": [685, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Rosenberg on Essling",
+          "points": [
+            [658, 375],
+            [615, 430]
+          ],
+          "labelAt": [712, 369],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "p. 270"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Into Lobau by night",
+          "points": [
+            [567, 441],
+            [589, 487]
+          ],
+          "labelAt": [465, 476],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 257"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 272–273"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The French cling to the villages under the fire of two hundred guns they can no longer answer. Legrand keeps Aspern, Boudet holds the granary of Essling against four assaults, Lannes and Bessières stop Hohenzollern's grenadiers between the villages, and when Essling is lost about three Mouton retakes it with the Young Guard. Lannes is mortally struck in both knees. At dusk the marshals urge retreat over the Danube; Napoleon will give up only the left bank, and in the night the army withdraws into Lobau, which Massena is to hold for a new crossing (Dodge pp. 269–273)."
+    }
+  ]
+}

@@ -157,3 +157,16 @@ The renderer now draws a north arrow only where the orientation is known, from a
 - **Friedland** on his plan (vol. 2 p. 532), printed sideways.
 
 The tests' example of a battle without a diagram is now Wagram (D6).
+
+**D6 done.** Eight diagrams from 1809 to 1815. The 1809 and 1812 battles follow the third volume of Dodge's _Napoleon_ (1904) and Ligny the fourth, both scanned from complete 1904 copies at the Internet Archive:
+
+- **Eckmühl** on his map "The Danube-Isar Country" (vol. 3 p. 156), printed sideways, from the Austrian invasion of Bavaria to Regensburg.
+- **Aspern-Essling** on his plan of the battle (vol. 3 p. 257), with the bridges to Lobau and both days; the river's many channels are drawn as one.
+- **Wagram** on his plan of 3 a.m., July 6 (vol. 3 p. 307); the positions of the evening of July 5 and the afternoon of the 6th are placed by his text on the same ground.
+- **Smolensk** on his plan "Smolensk and Valutino" (vol. 3 p. 532), printed sideways; Krasnoi and the crossings at Rosasna lie off the plan.
+- **Borodino** on his plan (vol. 3 p. 568), printed sideways.
+- **Maloyaroslavets** on his map "Gshask-Moscow-Medyni Country" (vol. 3 p. 598), printed sideways, with the fight in the town from his separate plan (p. 632) drawn at the map's scale.
+- **The Berezina** on his plan (vol. 3 p. 685); the bridges at Studianka are drawn as one crossing.
+- **Ligny** on his fold-out plan (vol. 4, after p. 574); Charleroi and Wavre lie off the plan.
+
+The tests' example of a battle without a diagram is now Salamanca (D7).

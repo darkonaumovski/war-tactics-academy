@@ -43,18 +43,22 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D5 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D6 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
     "alesia",
     "arcole",
+    "aspern-essling",
     "austerlitz",
+    "berezina",
     "bibracte",
+    "borodino",
     "cannae",
     "castiglione",
     "cynoscephalae",
     "dyrrhachium",
+    "eckmuhl",
     "eylau",
     "friedland",
     "gaugamela",
@@ -66,7 +70,9 @@ it("draws the battles of batches D0 to D5 and leaves the others to the schematic
     "issus",
     "jena-auerstedt",
     "lake-trasimene",
+    "ligny",
     "lodi",
+    "maloyaroslavets",
     "marengo",
     "metaurus",
     "midway",
@@ -77,15 +83,17 @@ it("draws the battles of batches D0 to D5 and leaves the others to the schematic
     "pyramids",
     "rivoli",
     "sabis",
+    "smolensk-1812",
     "toulon",
     "trebia",
     "ulm",
     "vendemiaire",
+    "wagram",
     "waterloo",
     "zama",
     "zurich-1799",
   ]);
-  expect(diagramFor("wagram")).toBeUndefined();
+  expect(diagramFor("salamanca-1812")).toBeUndefined();
 });
 
 it("draws a north arrow only where the diagram knows its orientation", () => {

@@ -1,0 +1,804 @@
+{
+  "slug": "ligny",
+  "after": "Dodge, Napoleon, vol. 4 (1904), fold-out plan \"Battle of Ligny\" (after p. 574), with his account of the crossing of the Sambre and the battle (pp. 544–580)",
+  "scaleNote": "Laid out after Dodge's plan: the Ligny brook runs east past St. Amand and Ligny below the Prussian line from Brye to Sombreffe and Tongrinelle, Fleurus stands south of it, the Sambre curves along the bottom, and Quatre Bras and Frasnes lie to the west on the Brussels road. The plan carries a scale of three miles but no north point, so none is drawn. Charleroi and Wavre lie off the plan to the south and north.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the positions: fold-out plan \"Battle of Ligny\" (after p. 574); the crossing of the Sambre and the battle (pp. 544–580)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Ligny brook",
+      "points": [
+        [444, 281],
+        [494, 310],
+        [551, 302],
+        [601, 290],
+        [658, 285]
+      ],
+      "labelAt": [620, 312],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        },
+        {
+          "source": 0,
+          "locator": "p. 571"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sambre",
+      "points": [
+        [525, 514],
+        [557, 558],
+        [633, 587],
+        [683, 577],
+        [733, 527]
+      ],
+      "labelAt": [696, 600],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [192, 350],
+        [822, 23]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [242, 92],
+        [444, 186],
+        [595, 212],
+        [784, 262]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ligny",
+      "points": [[551, 300]],
+      "labelAt": [570, 281],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Amand",
+      "points": [[488, 312]],
+      "labelAt": [403, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brye",
+      "points": [[494, 247]],
+      "labelAt": [513, 231],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        },
+        {
+          "source": 0,
+          "locator": "p. 570"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sombreffe",
+      "points": [[595, 209]],
+      "labelAt": [620, 189],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fleurus",
+      "points": [[513, 411]],
+      "labelAt": [557, 428],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Quatre Bras",
+      "points": [[248, 83]],
+      "labelAt": [248, 58],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Frasnes",
+      "points": [[255, 256]],
+      "labelAt": [210, 256],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        },
+        {
+          "source": 0,
+          "locator": "p. 545"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gosselies",
+      "points": [[248, 470]],
+      "labelAt": [204, 489],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        },
+        {
+          "source": 0,
+          "locator": "p. 545"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tilly",
+      "points": [[488, 98]],
+      "labelAt": [519, 86],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        },
+        {
+          "source": 0,
+          "locator": "p. 579"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gembloux",
+      "points": [[796, 73]],
+      "labelAt": [784, 48],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan after p. 574"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Sambre",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ziethen",
+          "kind": "infantry",
+          "points": [
+            [500, 401],
+            [525, 411]
+          ],
+          "labelAt": [582, 401],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The centre from Charleroi",
+          "points": [
+            [538, 590],
+            [525, 514],
+            [513, 432]
+          ],
+          "labelAt": [620, 501],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ney to Frasnes",
+          "points": [
+            [248, 564],
+            [252, 470],
+            [255, 268]
+          ],
+          "labelAt": [166, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Napoleon gathers a hundred and twenty-five thousand men unseen behind Charleroi and on June 15 crosses the Sambre to fall between the Prussians and Wellington. Vandamme's orders go astray and he starts four hours late, but Pajol enters Charleroi at noon; Pirch holds Vandamme and Grouchy at Gilly until the emperor comes up at five, and Ziethen falls back on Fleurus. On the left Reille crosses at Marchienne, and Ney, taking command at Gosselies at five, drives Prince Bernhard's posts from Frasnes back to Quatre Bras (Dodge pp. 544–546)."
+    },
+    {
+      "title": "The villages",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ziethen and Pirch",
+          "kind": "infantry",
+          "points": [
+            [454, 247],
+            [484, 302],
+            [544, 294]
+          ],
+          "labelAt": [406, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Thielemann",
+          "kind": "infantry",
+          "points": [
+            [595, 219],
+            [651, 272],
+            [670, 310]
+          ],
+          "labelAt": [727, 237],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Vandamme",
+          "kind": "infantry",
+          "points": [
+            [428, 335],
+            [469, 328]
+          ],
+          "labelAt": [393, 357],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gérard",
+          "kind": "infantry",
+          "points": [
+            [532, 335],
+            [567, 340]
+          ],
+          "labelAt": [532, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pajol and Exelmans",
+          "kind": "cavalry",
+          "points": [
+            [601, 353],
+            [635, 369]
+          ],
+          "labelAt": [702, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [491, 403],
+            [534, 408]
+          ],
+          "labelAt": [456, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [450, 331],
+            [484, 312]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [549, 335],
+            [551, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 16th Blücher accepts battle behind the Ligny brook with three corps, some eighty-eight thousand men and two hundred and twenty guns: Ziethen and Pirch from Sombreffe through Ligny, St. Amand and Brye, their right in the air; Thielemann from Sombreffe to Tongrinelle and Balatre, covering the road to Namur. Napoleon, with less than seventy thousand, attacks at half-past two, Gérard on Ligny and Vandamme on St. Amand, holding the Guard and Milhaud near Fleurus, and sends Ney orders to fall on the Prussian right and rear from Quatre Bras. The villages are taken and retaken; by six nothing has been won (Dodge pp. 570–575)."
+    },
+    {
+      "title": "The column",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ziethen and Pirch",
+          "kind": "infantry",
+          "points": [
+            [454, 247],
+            [484, 302],
+            [544, 294]
+          ],
+          "labelAt": [406, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Thielemann",
+          "kind": "infantry",
+          "points": [
+            [595, 219],
+            [651, 272],
+            [670, 310]
+          ],
+          "labelAt": [727, 237],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Vandamme",
+          "kind": "infantry",
+          "points": [
+            [428, 335],
+            [469, 328]
+          ],
+          "labelAt": [393, 357],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gérard",
+          "kind": "infantry",
+          "points": [
+            [532, 335],
+            [567, 340]
+          ],
+          "labelAt": [532, 368],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pajol and Exelmans",
+          "kind": "cavalry",
+          "points": [
+            [601, 353],
+            [635, 369]
+          ],
+          "labelAt": [702, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [491, 403],
+            [534, 408]
+          ],
+          "labelAt": [456, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 572"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Erlon's column",
+          "points": [
+            [267, 281],
+            [336, 350],
+            [393, 388]
+          ],
+          "labelAt": [280, 407],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 576–577"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [387, 375],
+            [299, 312]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 577"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Some time before six Napoleon is ready to throw the Guard at Ligny when Vandamme reports a column coming out of the woods on the left, two miles off, heading for Fleurus. Fearing it may be part of Wellington's army, Napoleon stops the Guard and sends an aide to find out. It is Erlon, who, on his way to Quatre Bras, had of his own motion turned toward the battle; but before he receives any effective order from the emperor, Ney sharply recalls him, and he marches back, leaving only Durutte's division. More than an hour and a half is lost (Dodge pp. 575–577)."
+    },
+    {
+      "title": "The Guard",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ziethen and Pirch",
+          "kind": "infantry",
+          "points": [
+            [454, 247],
+            [484, 302],
+            [544, 294]
+          ],
+          "labelAt": [406, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Thielemann",
+          "kind": "infantry",
+          "points": [
+            [595, 219],
+            [651, 272],
+            [670, 310]
+          ],
+          "labelAt": [727, 237],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Guard through Ligny",
+          "points": [
+            [517, 401],
+            [551, 310],
+            [582, 243]
+          ],
+          "labelAt": [664, 357],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 578"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Blücher's charge",
+          "points": [
+            [513, 237],
+            [538, 281]
+          ],
+          "labelAt": [428, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 578"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Guard attack goes in. Blücher, who has massed his forces at St. Amand against Vandamme instead of at Ligny, leads a cavalry charge, has his horse shot under him and is nearly taken in the dusk; Gneisenau acts for him. The heavy column cannot be stopped: the brook is crossed, Ligny is taken, and by half-past eight the French are on the heights between Ligny and Sombreffe and on the windmill hill of Bussy. The Prussian centre is broken, at a loss of eighteen thousand men to the French twelve thousand (Dodge pp. 578–579)."
+    },
+    {
+      "title": "To Wavre",
+      "units": [
+        {
+          "side": 0,
+          "label": "Lobau on the Bussy heights",
+          "kind": "infantry",
+          "points": [
+            [563, 252],
+            [588, 262]
+          ],
+          "labelAt": [752, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 579"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ziethen and Pirch toward Wavre",
+          "points": [
+            [494, 231],
+            [484, 111],
+            [476, 16]
+          ],
+          "labelAt": [343, 8],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 579"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Thielemann by Gembloux",
+          "points": [
+            [610, 209],
+            [790, 83]
+          ],
+          "labelAt": [733, 136],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan after p. 574"
+            },
+            {
+              "source": 0,
+              "locator": "p. 579"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The battle ends about ten, a handsome victory but not a decisive one: had Ney, or even Erlon, come down on Brye, Blücher would have been thrown off toward the Rhine. Before the night is out Ziethen and Pirch march north by country roads through Tilly and Mont St. Guibert toward Wavre, where Gneisenau wisely orders the retreat so as to keep in touch with the English, while Thielemann goes by Gembloux. Napoleon supposes them thrown back toward Namur (Dodge pp. 579–580)."
+    }
+  ]
+}

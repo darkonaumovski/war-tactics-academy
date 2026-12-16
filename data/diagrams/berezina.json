@@ -1,0 +1,525 @@
+{
+  "slug": "berezina",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"The Beresina\" (p. 685), with his account from the loss of Borisov to the burning of the bridges (pp. 674–686)",
+  "scaleNote": "Laid out after Dodge's plan: the Berezina running down from Viesolovo past Studianka and Brili to Stakov, then east to Borisov at the bottom right, with the causeway road to Zembin and Vilna leaving to the north-west through marsh and forest. The plan carries a scale of three miles but no north point, so none is drawn. The bridges at Studianka are drawn as one crossing.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The river, the crossing and the positions: plan \"The Beresina\" (p. 685); Borisov, the bridges and the battle on both banks (pp. 674–686)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Berezina",
+      "points": [
+        [444, 9],
+        [434, 88],
+        [452, 162],
+        [476, 235],
+        [486, 298],
+        [497, 361],
+        [507, 403],
+        [554, 414],
+        [607, 408],
+        [649, 414],
+        [670, 456],
+        [686, 508],
+        [701, 571]
+      ],
+      "labelAt": [554, 435],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [423, 188],
+        [397, 109],
+        [365, 46],
+        [313, 25]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 682"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Studianka",
+      "points": [[486, 156]],
+      "labelAt": [533, 146],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 679"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brili",
+      "points": [[431, 181]],
+      "labelAt": [392, 183],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 680"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Stakov",
+      "points": [[449, 408]],
+      "labelAt": [413, 424],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 682"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Stari-Borisov",
+      "points": [[659, 387]],
+      "labelAt": [707, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 680"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Borisov",
+      "points": [[696, 513]],
+      "labelAt": [738, 503],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zembin road",
+      "points": [[365, 46]],
+      "labelAt": [344, 25],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 685"
+        },
+        {
+          "source": 0,
+          "locator": "p. 682"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The Borisov bridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Chichagov",
+          "kind": "infantry",
+          "points": [
+            [620, 538],
+            [647, 559]
+          ],
+          "labelAt": [586, 576],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 674"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Oudinot retakes Borisov",
+          "points": [
+            [754, 477],
+            [704, 508]
+          ],
+          "labelAt": [754, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 675"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [686, 513],
+            [649, 545]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 675"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Chichagov, coming up from the south, takes Minsk with its stores and on November 20 drives Dombrovski out of Borisov with the bridge intact, across the line of retreat of the Grand Army. The thaw has filled the Berezina with floating ice. On the 23rd Oudinot falls so furiously on the Russian van that it flees in panic; he retakes Borisov, but Chichagov, believing the whole French army upon him, recrosses and destroys the bridge (Dodge pp. 674–675)."
+    },
+    {
+      "title": "The bridges",
+      "units": [
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [494, 149],
+            [512, 162]
+          ],
+          "labelAt": [554, 172],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 679–680"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Chaplitz",
+          "kind": "infantry",
+          "points": [
+            [418, 188],
+            [434, 198]
+          ],
+          "labelAt": [344, 227],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 680"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Chichagov marches down river",
+          "points": [
+            [638, 555],
+            [654, 600]
+          ],
+          "labelAt": [512, 576],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 680"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Corbineau has found a ford at Studianka above Borisov, and Napoleon sends Eblé there with what is left of the pontoon tools; Oudinot demonstrates at Stakov and Ukolodi to deceive the twenty thousand Russians across the river. Misled into expecting a crossing below Borisov, Chichagov marches twenty miles down river, leaving only Chaplitz's division up toward Brili. Early on November 26 the throwing of two bridges begins at Studianka under the guns of Oudinot, the sappers standing chest-deep in the icy water (Dodge pp. 678–682)."
+    },
+    {
+      "title": "The crossing",
+      "units": [
+        {
+          "side": 1,
+          "label": "Wittgenstein",
+          "kind": "infantry",
+          "points": [
+            [649, 377],
+            [675, 384]
+          ],
+          "labelAt": [717, 351],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 683"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Partouneaux surrenders",
+          "kind": "infantry",
+          "points": [
+            [689, 503],
+            [701, 513]
+          ],
+          "labelAt": [565, 534],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 683"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Oudinot and Ney over the bridges",
+          "points": [
+            [489, 160],
+            [452, 167],
+            [423, 188]
+          ],
+          "labelAt": [470, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 682"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chaplitz pushed back on Stakov",
+          "points": [
+            [423, 198],
+            [439, 298],
+            [449, 398]
+          ],
+          "labelAt": [355, 298],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 682"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The upper bridge is finished at one on November 26 and Oudinot and Ney cross; the lower, for the guns, at four; by the next morning over ten thousand men are on the right bank. Oudinot seizes the causeway to Zembin and pushes Chaplitz back on Stakov. On the 27th Napoleon and the Guard file across. Wittgenstein reaches Stari-Borisov and cuts off Victor's rearguard division under Partouneaux, which surrenders at Borisov with over two thousand men (Dodge pp. 682–683)."
+    },
+    {
+      "title": "Both banks",
+      "units": [
+        {
+          "side": 0,
+          "label": "Victor",
+          "kind": "infantry",
+          "points": [
+            [518, 141],
+            [554, 174]
+          ],
+          "labelAt": [586, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 684"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney and Oudinot",
+          "kind": "infantry",
+          "points": [
+            [426, 251],
+            [452, 258]
+          ],
+          "labelAt": [365, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 684"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Chichagov from Stakov",
+          "points": [
+            [452, 401],
+            [441, 298]
+          ],
+          "labelAt": [355, 361],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 684"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wittgenstein",
+          "points": [
+            [649, 277],
+            [560, 183]
+          ],
+          "labelAt": [654, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 684"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On November 28 the Russians attack on both banks. On the right bank Chichagov advances from Stakov along the Zembin road against Oudinot, Ney and the Guard; in the woods his cavalry is useless, and in an all-day fight Ney keeps him from debouching. On the left bank Victor, with six or seven thousand men and few guns, holds the heights beyond Studianka against Wittgenstein, drawing in toward the bridges as he is nearly surrounded (Dodge p. 684)."
+    },
+    {
+      "title": "The bridges burn",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Victor over by midnight",
+          "points": [
+            [523, 162],
+            [455, 167]
+          ],
+          "labelAt": [670, 198],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 685–686"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Toward Vilna by Zembin",
+          "points": [
+            [418, 177],
+            [392, 104],
+            [365, 48]
+          ],
+          "labelAt": [287, 107],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 685"
+            },
+            {
+              "source": 0,
+              "locator": "p. 686"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The mass of stragglers and camp-followers on the left bank cannot be got to move until Russian guns on the heights shell them; then thousands rush the bridges, carts and guns jam the approaches, and hundreds fall into the river. At nightfall Victor begins to cross, and by midnight some three thousand armed men are over; how many were left to the Cossacks will never be known. In the morning the bridges are set on fire, and on the 29th the army files through Zembin toward Vilna with fewer than ten thousand men under arms within three days (Dodge pp. 685–686)."
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "slug": "smolensk-1812",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Smolensk and Valutino\" (p. 532), with his account from the passage of the Dnieper to Valutino (pp. 527–547)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, the Dnieper flows west past Smolensk, the old town and its walls on the south bank and the St. Petersburg suburb on the north, and the Moscow road runs east along the north bank past Valutino and Gorbunovo to the Kolodnia and Stragan brooks and Lubino. The plan carries a scale of five miles but no north point, so none is drawn. Krasnoi and the crossings at Rosasna lie off the plan to the south-west.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The town, the river and the Moscow road: plan \"Smolensk and Valutino\" (p. 532); the passage of the Dnieper, the assault and Valutino (pp. 527–547)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Dnieper",
+      "points": [
+        [24, 291],
+        [144, 320],
+        [240, 331],
+        [352, 299],
+        [464, 288],
+        [520, 320],
+        [560, 403],
+        [600, 499],
+        [624, 587]
+      ],
+      "labelAt": [584, 566],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [256, 307],
+        [400, 243],
+        [568, 267],
+        [704, 307],
+        [832, 347],
+        [976, 363]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 536"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Smolensk",
+      "points": [[240, 355]],
+      "labelAt": [227, 310],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Petersburg suburb",
+      "points": [[152, 291]],
+      "labelAt": [80, 230],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 532"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Valutino",
+      "points": [[568, 267]],
+      "labelAt": [544, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 544"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lubino",
+      "points": [[920, 331]],
+      "labelAt": [992, 278],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 545"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prudichevo",
+      "points": [[504, 547]],
+      "labelAt": [448, 579],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 532"
+        },
+        {
+          "source": 0,
+          "locator": "p. 544"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Dnieper",
+      "units": [
+        {
+          "side": 1,
+          "label": "Nevrovski",
+          "kind": "infantry",
+          "points": [
+            [128, 515],
+            [160, 531]
+          ],
+          "labelAt": [208, 563],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Krasnoi",
+          "points": [
+            [24, 587],
+            [96, 555],
+            [141, 531]
+          ],
+          "labelAt": [32, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 530"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [152, 515],
+            [216, 395]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 530, 533"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Screened by forests and marshes, Napoleon gathers some hundred and eighty-five thousand men on his right and on August 13–14 crosses the Dnieper on bridges thrown at Rosasna, to seize Smolensk behind Barclay and cut him off from Moscow. On the 14th Murat and Ney catch Nevrovski's ten thousand at Krasnoi; forming square in the ravines, the Russians lose a quarter of their number and fall back toward Smolensk. Bagration, warned, sends a corps to the town and follows (Dodge pp. 527–530)."
+    },
+    {
+      "title": "Before the walls",
+      "units": [
+        {
+          "side": 1,
+          "label": "Raevski in the town",
+          "kind": "infantry",
+          "points": [
+            [200, 339],
+            [272, 363]
+          ],
+          "labelAt": [280, 411],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [72, 379],
+            [96, 443]
+          ],
+          "labelAt": [32, 467],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [184, 475],
+            [237, 491]
+          ],
+          "labelAt": [184, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poniatowski",
+          "kind": "infantry",
+          "points": [
+            [312, 451],
+            [360, 443]
+          ],
+          "labelAt": [352, 491],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat",
+          "kind": "cavalry",
+          "points": [
+            [384, 363],
+            [416, 395]
+          ],
+          "labelAt": [467, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Barclay",
+          "kind": "infantry",
+          "points": [
+            [176, 139],
+            [248, 131]
+          ],
+          "labelAt": [216, 99],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Ney on the citadel",
+          "points": [
+            [96, 411],
+            [184, 371]
+          ],
+          "labelAt": [8, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 533"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On August 16 the French come in sight of Smolensk, an old walled town in an amphitheatre on the south bank, held by some twenty thousand men under Raevski. Ney's first assault on the citadel twice reaches the counterscarp and is twice thrown back. By night a hundred and fifty thousand French stand in a semicircle round the town, Ney on the left, Davout in the centre, then Poniatowski, and Murat by the river, while Barclay comes up on the heights of the north bank (Dodge pp. 531–534)."
+    },
+    {
+      "title": "The suburbs",
+      "units": [
+        {
+          "side": 1,
+          "label": "Doctorov in the town",
+          "kind": "infantry",
+          "points": [
+            [200, 339],
+            [272, 363]
+          ],
+          "labelAt": [280, 411],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 536"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [72, 379],
+            [96, 443]
+          ],
+          "labelAt": [32, 467],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [184, 475],
+            [237, 491]
+          ],
+          "labelAt": [184, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poniatowski",
+          "kind": "infantry",
+          "points": [
+            [312, 451],
+            [360, 443]
+          ],
+          "labelAt": [352, 491],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat",
+          "kind": "cavalry",
+          "points": [
+            [384, 363],
+            [416, 395]
+          ],
+          "labelAt": [467, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 534"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Bagration to the Moscow road",
+          "points": [
+            [256, 291],
+            [400, 240],
+            [576, 272]
+          ],
+          "labelAt": [416, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 536"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout on the Roslavl suburb",
+          "points": [
+            [211, 470],
+            [237, 390]
+          ],
+          "labelAt": [64, 563],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 537"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [333, 443],
+            [280, 371]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 537"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the night Barclay relieves the garrison with thirty thousand fresh men under Doctorov and sends Bagration east to hold the Moscow road behind the Kolodnia, the very move Napoleon should have forestalled. Through the morning of the 17th Napoleon waits for a battle that does not come; between one and two he attacks. The suburbs and ravines are taken, Ney comes close to the citadel and Poniatowski to a breach, Davout drives Doctorov from the southern suburbs, and the guns set the wooden houses on fire, but the walls hold, and at nine the attack is called off (Dodge pp. 535–538)."
+    },
+    {
+      "title": "The withdrawal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Korv",
+          "kind": "infantry",
+          "points": [
+            [128, 283],
+            [184, 291]
+          ],
+          "labelAt": [264, 272],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 540"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Barclay to the heights north",
+          "points": [
+            [232, 339],
+            [216, 227],
+            [216, 131]
+          ],
+          "labelAt": [368, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 538–539"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney across the river",
+          "points": [
+            [216, 363],
+            [176, 307]
+          ],
+          "labelAt": [64, 371],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 540"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the night of August 17–18 Barclay evacuates the burning town, breaks the bridges and retires to the heights north of the river; at two in the morning the French grenadiers mount the walls and find no one. On the 18th Ney is ordered across, but Korv drives the first French back and holds the St. Petersburg suburb until four, then sets it on fire and retires. The losses have been about twelve thousand French to ten thousand Russians, and the town that was to end the campaign is half burned and stripped of food (Dodge pp. 538–541)."
+    },
+    {
+      "title": "Valutina",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tuchkov",
+          "kind": "infantry",
+          "points": [
+            [832, 331],
+            [896, 363]
+          ],
+          "labelAt": [896, 403],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 544–545"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [720, 291],
+            [760, 299]
+          ],
+          "labelAt": [736, 259],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 545"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gudin",
+          "kind": "infantry",
+          "points": [
+            [736, 323],
+            [755, 339]
+          ],
+          "labelAt": [808, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 546"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Junot, idle",
+          "kind": "infantry",
+          "points": [
+            [640, 483],
+            [664, 499]
+          ],
+          "labelAt": [749, 534],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "p. 546"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [288, 278],
+            [568, 275],
+            [712, 294]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 544–545"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Barclay's columns by the north",
+          "points": [
+            [352, 67],
+            [640, 75],
+            [896, 299]
+          ],
+          "labelAt": [640, 43],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 532"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 544–545"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On August 19 Ney follows the Russians along the Moscow road. Tuchkov holds the Kolodnia and then the Stragan brook in front of Lubino while Barclay's columns complete a long circuit back to the road. Napoleon, having sent Ney to attack, rides back to the rear and leaves him to it; Murat cannot manoeuvre in the woods and marshes, and Junot, across the river at Prudichevo, refuses to move on the Russian rear. Gudin's division renews the assault at five and is checked, Gudin killed; five or six thousand fall on each side, and the Russian army escapes toward Moscow (Dodge pp. 544–547)."
+    }
+  ]
+}

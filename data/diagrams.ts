@@ -35,6 +35,14 @@ import austerlitz from "./diagrams/austerlitz.json" with { type: "json" };
 import jenaAuerstedt from "./diagrams/jena-auerstedt.json" with { type: "json" };
 import eylau from "./diagrams/eylau.json" with { type: "json" };
 import friedland from "./diagrams/friedland.json" with { type: "json" };
+import eckmuhl from "./diagrams/eckmuhl.json" with { type: "json" };
+import aspernEssling from "./diagrams/aspern-essling.json" with { type: "json" };
+import wagram from "./diagrams/wagram.json" with { type: "json" };
+import smolensk1812 from "./diagrams/smolensk-1812.json" with { type: "json" };
+import borodino from "./diagrams/borodino.json" with { type: "json" };
+import maloyaroslavets from "./diagrams/maloyaroslavets.json" with { type: "json" };
+import berezina from "./diagrams/berezina.json" with { type: "json" };
+import ligny from "./diagrams/ligny.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -79,4 +87,12 @@ export const diagrams = [
   jenaAuerstedt,
   eylau,
   friedland,
+  eckmuhl,
+  aspernEssling,
+  wagram,
+  smolensk1812,
+  borodino,
+  maloyaroslavets,
+  berezina,
+  ligny,
 ];

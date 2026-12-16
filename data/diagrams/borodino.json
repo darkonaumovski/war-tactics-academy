@@ -1,0 +1,888 @@
+{
+  "slug": "borodino",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Borodino\" (p. 568), with his account of Shevardino and the battle (pp. 567–589)",
+  "scaleNote": "Laid out after Dodge's plan, which he prints sideways; turned upright, the new Moscow road runs across the middle through Valuieva and Borodino, the Kolocha winds north past Borodino to the Moskva in the upper right, the great redoubt stands south of Borodino, the three redans and Semenovskoi south of that, and the old road crosses the bottom through Utitza. The plan carries a scale of a mile and a half but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The field, the works and the two lines: plan \"Battle of Borodino\" (p. 568); Shevardino and the battle (pp. 567–589)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Kolocha",
+      "points": [
+        [295, 302],
+        [394, 266],
+        [485, 233],
+        [530, 196],
+        [576, 163],
+        [622, 117],
+        [660, 71],
+        [690, 26]
+      ],
+      "labelAt": [664, 53],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Moskva",
+      "points": [
+        [667, 11],
+        [743, 3],
+        [865, 56],
+        [895, 132]
+      ],
+      "labelAt": [827, 11],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [90, 315],
+        [295, 292],
+        [500, 251],
+        [682, 246],
+        [880, 257]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [333, 596],
+        [546, 485],
+        [743, 436],
+        [895, 391]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Borodino",
+      "points": [[500, 205]],
+      "labelAt": [492, 175],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Great redoubt",
+      "points": [[527, 261]],
+      "labelAt": [477, 277],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 569"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Redans",
+      "points": [[530, 368]],
+      "labelAt": [492, 394],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 569"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Semenovskoi",
+      "points": [[561, 333]],
+      "labelAt": [606, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 569"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Shevardino",
+      "points": [[427, 368]],
+      "labelAt": [363, 383],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 569"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Utitza",
+      "points": [[546, 497]],
+      "labelAt": [508, 527],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 569"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gorki",
+      "points": [[599, 178]],
+      "labelAt": [606, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 570"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Valuieva",
+      "points": [[295, 292]],
+      "labelAt": [234, 318],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 568"
+        },
+        {
+          "source": 0,
+          "locator": "p. 570"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Shevardino",
+      "units": [
+        {
+          "side": 1,
+          "label": "Shevardino redoubt",
+          "kind": "infantry",
+          "points": [
+            [421, 360],
+            [436, 375]
+          ],
+          "labelAt": [500, 436],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 569–570"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Murat and Davout",
+          "points": [
+            [257, 345],
+            [348, 322]
+          ],
+          "labelAt": [219, 383],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Compans",
+          "points": [
+            [356, 375],
+            [416, 369]
+          ],
+          "labelAt": [318, 421],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 569–570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poniatowski from Jelnia",
+          "points": [
+            [226, 573],
+            [333, 444]
+          ],
+          "labelAt": [219, 512],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 569"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 5 the French come up to the Russian army at Borodino, where the new Moscow road crosses the Kolocha. Napoleon first takes the entrenched villages in front of the Russian left: Murat and Davout cross at Fomkina and take Alexinki, Poniatowski comes up from Jelnia and takes Doronino, and the redoubt of Shevardino, lost and retaken, is yielded to Compans by ten at night. Napoleon bivouacs near Valuieva with the Guard and Eugene before him (Dodge pp. 567–570)."
+    },
+    {
+      "title": "The council",
+      "units": [
+        {
+          "side": 1,
+          "label": "Barclay",
+          "kind": "infantry",
+          "points": [
+            [606, 170],
+            [698, 147],
+            [743, 64]
+          ],
+          "labelAt": [774, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Doctorov, Raevski",
+          "kind": "infantry",
+          "points": [
+            [543, 257],
+            [561, 315]
+          ],
+          "labelAt": [652, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [540, 348],
+            [549, 394]
+          ],
+          "labelAt": [637, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tuchkov",
+          "kind": "infantry",
+          "points": [
+            [558, 485],
+            [584, 470]
+          ],
+          "labelAt": [644, 494],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugène",
+          "kind": "infantry",
+          "points": [
+            [386, 242],
+            [424, 226]
+          ],
+          "labelAt": [348, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [401, 337],
+            [421, 360]
+          ],
+          "labelAt": [348, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Davout",
+          "kind": "infantry",
+          "points": [
+            [432, 413],
+            [462, 436]
+          ],
+          "labelAt": [394, 459],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poniatowski",
+          "kind": "infantry",
+          "points": [
+            [470, 527],
+            [500, 524]
+          ],
+          "labelAt": [409, 558],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Kutusov has perhaps a hundred and twenty thousand men on a slightly convex line from the Moskva by Gorki and the great redoubt to Semenovskoi and Utitza, Barclay commanding the right and Bagration the left, with three redans and the redoubt thrown up hastily in the sandy soil; on the 6th he moves Tuchkov and the Moscow militia to strengthen his left. Napoleon's plan is simple: Eugene to contain the Russian right and take the great redoubt, Davout and Ney to break the left at the redans and Semenovskoi, Poniatowski to turn it by the old road. Davout's proposal to turn the left in force is refused (Dodge pp. 570–575)."
+    },
+    {
+      "title": "The flèches",
+      "units": [
+        {
+          "side": 1,
+          "label": "Barclay",
+          "kind": "infantry",
+          "points": [
+            [606, 170],
+            [698, 147],
+            [743, 64]
+          ],
+          "labelAt": [774, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Doctorov, Raevski",
+          "kind": "infantry",
+          "points": [
+            [543, 257],
+            [561, 315]
+          ],
+          "labelAt": [652, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bagration",
+          "kind": "infantry",
+          "points": [
+            [540, 348],
+            [549, 394]
+          ],
+          "labelAt": [637, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 570"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tuchkov",
+          "kind": "infantry",
+          "points": [
+            [558, 485],
+            [584, 470]
+          ],
+          "labelAt": [644, 494],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 571"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Compans and Dessaix",
+          "points": [
+            [447, 424],
+            [523, 372]
+          ],
+          "labelAt": [348, 494],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 576"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "points": [
+            [421, 348],
+            [523, 353]
+          ],
+          "labelAt": [394, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 576–577"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugène takes Borodino",
+          "points": [
+            [416, 231],
+            [492, 208]
+          ],
+          "labelAt": [348, 193],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 578"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Morand into the redoubt",
+          "points": [
+            [477, 239],
+            [521, 257]
+          ],
+          "labelAt": [606, 223],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 578"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [485, 527],
+            [540, 500]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 578"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At six on September 7 the guns open along the line. Compans and Dessaix storm the southern redans and are thrown out again; at nine Davout and Ney attack afresh with Murat's cavalry and take all three, and Bagration's counter-attacks win one back. Eugene takes Borodino within the hour, and about eight Morand rushes the great redoubt, but Doctorov and Iermolov throw him out and capture Bonami's brigade in it. Poniatowski takes Utitza but cannot get through the marshy woods. By nine every French assault, delivered too much in detail, has broken on the Russian defence (Dodge pp. 576–579)."
+    },
+    {
+      "title": "The great redoubt",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ostermann",
+          "kind": "infantry",
+          "points": [
+            [561, 257],
+            [591, 272]
+          ],
+          "labelAt": [660, 254],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 581"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Konovnitsin",
+          "kind": "infantry",
+          "points": [
+            [579, 342],
+            [594, 383]
+          ],
+          "labelAt": [667, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 580"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Ney and Davout to Semenovskoi",
+          "points": [
+            [527, 360],
+            [568, 337]
+          ],
+          "labelAt": [439, 429],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 580"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ouvarov's diversion",
+          "points": [
+            [705, 49],
+            [561, 125],
+            [508, 178]
+          ],
+          "labelAt": [804, 64],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 580"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Cuirassiers and Eugène",
+          "points": [
+            [439, 269],
+            [538, 266]
+          ],
+          "labelAt": [348, 239],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 581"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Friant joins Ney and Davout and the redans and the site of Semenovskoi are taken; Bagration is badly wounded and succeeded by Konovnitsin, and the Russians re-form behind the ravine. Ney calls for the Young Guard, but a cavalry raid by Ouvarov and Platov on the French left makes Napoleon hold it back for a critical hour. Eugene then sends Gérard, Morand and Broussier at the great redoubt with Montbrun's cavalry beside them; Montbrun is killed, and Caulaincourt leads the cuirassiers round the redoubt into its rear gorge while the infantry storms it, over eight hundred guns firing from Borodino to Semenovskoi (Dodge pp. 579–581)."
+    },
+    {
+      "title": "Cannonade and withdrawal",
+      "units": [
+        {
+          "side": 0,
+          "label": "The Guard, held back",
+          "kind": "infantry",
+          "points": [
+            [348, 368],
+            [386, 383]
+          ],
+          "labelAt": [272, 406],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 583"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Poniatowski and Junot",
+          "points": [
+            [500, 515],
+            [584, 470]
+          ],
+          "labelAt": [439, 573],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 582–583"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kutusov toward Moscow",
+          "points": [
+            [622, 254],
+            [865, 257]
+          ],
+          "labelAt": [774, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 583"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [606, 467],
+            [880, 398]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 568"
+            },
+            {
+              "source": 0,
+              "locator": "p. 583"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By evening Poniatowski and Junot have driven in the Russian left beyond Utitza, but in the centre, from three o'clock, only the guns are at work, with losses unparalleled on both sides, and neither army can move the other. Napoleon, at his post near Shevardino all day, will not put in the Guard. In the night Kutusov retires toward Moscow by the old and new roads in good order. The French have won the field, but it is a Pyrrhic victory: the Russian army is still intact (Dodge pp. 582–583)."
+    }
+  ]
+}

@@ -43,6 +43,14 @@ import borodino from "./diagrams/borodino.json" with { type: "json" };
 import maloyaroslavets from "./diagrams/maloyaroslavets.json" with { type: "json" };
 import berezina from "./diagrams/berezina.json" with { type: "json" };
 import ligny from "./diagrams/ligny.json" with { type: "json" };
+import bailen1808 from "./diagrams/bailen-1808.json" with { type: "json" };
+import corunna1809 from "./diagrams/corunna-1809.json" with { type: "json" };
+import talavera1809 from "./diagrams/talavera-1809.json" with { type: "json" };
+import bussacoTorresVedras1810 from "./diagrams/bussaco-torres-vedras-1810.json" with { type: "json" };
+import badajoz1812 from "./diagrams/badajoz-1812.json" with { type: "json" };
+import salamanca1812 from "./diagrams/salamanca-1812.json" with { type: "json" };
+import burgos1812 from "./diagrams/burgos-1812.json" with { type: "json" };
+import vitoria1813 from "./diagrams/vitoria-1813.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -95,4 +103,12 @@ export const diagrams = [
   maloyaroslavets,
   berezina,
   ligny,
+  bailen1808,
+  corunna1809,
+  talavera1809,
+  bussacoTorresVedras1810,
+  badajoz1812,
+  salamanca1812,
+  burgos1812,
+  vitoria1813,
 ];

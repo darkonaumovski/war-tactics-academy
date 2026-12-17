@@ -1,0 +1,602 @@
+{
+  "slug": "bussaco-torres-vedras-1810",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Busaco\" (p. 391), with his account of Massena's advance, the battle and the Lines of Torres Vedras (pp. 387–395)",
+  "scaleNote": "Laid out after the part of Dodge's plan around the battlefield: the Busaco ridge runs down the left from the convent toward Penacova, the roads from Mortagoa climb it by San Antonio and by the convent, the Mondego winds past its eastern foot with the Alva coming in from the east, and the road over the Boyalva pass leads west to the Oporto–Coimbra road at the left edge. The plan carries a scale of miles but no north point, so none is drawn. Viseu, Coimbra and the Lines of Torres Vedras lie off this part of the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ridge and the two armies: plan \"Battle of Busaco\" (p. 391); Massena's advance, the battle, the turning march and the Lines of Torres Vedras (pp. 387–395)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Busaco ridge",
+      "points": [
+        [230, 120],
+        [300, 125],
+        [360, 300],
+        [380, 420],
+        [360, 560],
+        [250, 560],
+        [210, 430],
+        [210, 250]
+      ],
+      "labelAt": [145, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 389"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Mondego",
+      "points": [
+        [680, 0],
+        [620, 60],
+        [645, 105],
+        [580, 140],
+        [520, 200],
+        [495, 260],
+        [510, 330],
+        [550, 420],
+        [555, 480],
+        [520, 540],
+        [480, 600]
+      ],
+      "labelAt": [570, 280],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Alva",
+      "points": [
+        [555, 485],
+        [660, 490],
+        [780, 480],
+        [890, 450]
+      ],
+      "labelAt": [720, 510],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [538, 68],
+        [245, 103],
+        [100, 85]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 392"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [485, 85],
+        [445, 226],
+        [400, 330],
+        [345, 450],
+        [330, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [485, 85],
+        [400, 180],
+        [355, 265],
+        [305, 313],
+        [250, 420],
+        [205, 485],
+        [195, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [100, 60],
+        [108, 420],
+        [140, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mortagoa",
+      "points": [[538, 68]],
+      "labelAt": [570, 45],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Boyalva",
+      "points": [[245, 103]],
+      "labelAt": [200, 80],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 392"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Antonio",
+      "points": [[445, 226]],
+      "labelAt": [510, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Convent",
+      "points": [[305, 313]],
+      "labelAt": [170, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        },
+        {
+          "source": 0,
+          "locator": "p. 390"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Penacova",
+      "points": [[490, 498]],
+      "labelAt": [520, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 391"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The advance",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Massena from Viseu",
+          "points": [
+            [620, 0],
+            [570, 40],
+            [500, 90]
+          ],
+          "labelAt": [720, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 389–390"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [410, 600],
+            [400, 520],
+            [385, 480]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Ney takes Ciudad Rodrigo on July 10, 1810, and Almeida on August 27, while Wellington watches and lays the country waste before the French. In mid-September Massena advances with sixty thousand men and eighty-four guns, but is led by the worst road and does not reach Viseu until the 23rd. Wellington, needing a success and not yet ready to enter the Lines, resolves to stand on the plateau of Busaco, three hundred feet above the valley, and draws in Hill and Leith; his divisions are united on the 26th, just as Massena comes up (Dodge pp. 387–390)."
+    },
+    {
+      "title": "Bussaco",
+      "units": [
+        {
+          "side": 0,
+          "label": "Cole",
+          "kind": "infantry",
+          "points": [
+            [288, 240],
+            [300, 252]
+          ],
+          "labelAt": [250, 228],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Craufurd",
+          "kind": "infantry",
+          "points": [
+            [315, 280],
+            [328, 292]
+          ],
+          "labelAt": [268, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Spencer",
+          "kind": "infantry",
+          "points": [
+            [330, 322],
+            [345, 335]
+          ],
+          "labelAt": [270, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Picton",
+          "kind": "infantry",
+          "points": [
+            [335, 402],
+            [355, 412]
+          ],
+          "labelAt": [285, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Leith",
+          "kind": "infantry",
+          "points": [
+            [318, 462],
+            [335, 472]
+          ],
+          "labelAt": [275, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [438, 468],
+            [460, 480]
+          ],
+          "labelAt": [410, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [340, 245],
+            [400, 262]
+          ],
+          "labelAt": [390, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [395, 345],
+            [425, 362]
+          ],
+          "labelAt": [465, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Junot",
+          "kind": "infantry",
+          "points": [
+            [440, 128],
+            [465, 145]
+          ],
+          "labelAt": [505, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 390"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [415, 355],
+            [380, 352],
+            [350, 368]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 390–391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [370, 258],
+            [345, 278],
+            [322, 298]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 392"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Forty thousand men hold a crest five miles long, their second line hidden behind it; only two roads climb the plateau, one to the convent and one by San Antonio. Massena puts off the attack until the morning of September 27. Reynier comes up the San Antonio road in two columns, brigade after brigade; at the summit his men are met by grape and canister and a counter-charge, and for a moment threaten to break Picton's line until Leith restores the fight and Hill comes up from the right. Two hours later Ney attacks by the convent road in three columns and is hurled back. The French lose six thousand men, the allies under fifteen hundred (Dodge pp. 390–392)."
+    },
+    {
+      "title": "The turning march and the retreat",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Massena by the Boyalva pass",
+          "points": [
+            [538, 75],
+            [400, 92],
+            [250, 110],
+            [120, 120],
+            [125, 330]
+          ],
+          "labelAt": [375, 172],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 392–393"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wellington to Coimbra",
+          "points": [
+            [260, 330],
+            [190, 460],
+            [140, 590]
+          ],
+          "labelAt": [190, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "p. 393"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Massena cannot go forward over the ridge, nor back, nor cross the Mondego; but he finds a road west over the hills by the Boyalva pass to the Oporto–Coimbra road, which the allies have neglected to hold. Covering the march with skirmishing on the 28th, he turns the position. Wellington does not fall on his flank but quietly retires south through Coimbra, which he leaves empty, and reaches Torres Vedras on October 10 (Dodge pp. 392–393)."
+    },
+    {
+      "title": "Before the Lines",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "The French after him",
+          "points": [
+            [130, 330],
+            [135, 470],
+            [145, 600]
+          ],
+          "labelAt": [260, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 391"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 393–394"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Not until Leiria does Massena hear of the Lines, on which Wellington has worked for nearly a year: eighty-seven redoubts on two ranges across the Lisbon peninsula, with a third line to cover an embarkation, held by sixty thousand men with two hundred and ninety guns. The French, dwindled to fifty thousand hungry men, cannot attack them and cannot live before them; Massena sits down on a line facing them, Reynier, Junot and Ney from the left, and by October 12 waits for news from Soult (Dodge pp. 393–395)."
+    }
+  ]
+}

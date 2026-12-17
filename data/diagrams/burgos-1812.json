@@ -1,0 +1,433 @@
+{
+  "slug": "burgos-1812",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Burgos Citadel\" (p. 725), with Oman's narrative of the siege (History of the Peninsular War, vol. 6, pp. 21–49)",
+  "scaleNote": "Laid out after Dodge's plan of the citadel, which is taller than it is wide: the hornwork of San Miguel on its hill at the top, the castle with its three lines of wall below it, the suburb of San Pedro to the south-west and the city of Burgos at the bottom; his letters A, B and C mark the first, second and third breaches and D the Portuguese attack of the 22nd. The plan carries no scale or north point, so none is drawn. The church of San Román and the batteries on San Miguel are placed only from Oman's text.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The citadel, the hornwork and the breaches: plan \"Burgos Citadel\" (p. 725); the siege and the retreat in outline (pp. 723–727)"
+    },
+    {
+      "title": "Charles Oman, A History of the Peninsular War, vol. VI: September 1812–August 1813 (Oxford: Clarendon Press, 1922)",
+      "url": "https://archive.org/details/historyofpeninsu06oman",
+      "publisher": "Internet Archive",
+      "supplies": "The course of the siege: the storm of San Miguel, the escalade, the mines and breaches, the last assault and the night retreat (pp. 21–49)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "San Miguel",
+      "points": [
+        [385, 46],
+        [447, 21],
+        [571, 26],
+        [581, 139],
+        [550, 242],
+        [468, 263],
+        [396, 211],
+        [365, 129]
+      ],
+      "labelAt": [339, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 23"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Castle",
+      "points": [
+        [354, 335],
+        [447, 314],
+        [581, 324],
+        [622, 366],
+        [622, 448],
+        [581, 489],
+        [478, 510],
+        [396, 500],
+        [365, 438]
+      ],
+      "labelAt": [550, 397],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 23"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Hornwork",
+      "points": [[488, 118]],
+      "labelAt": [591, 103],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 23"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Breach I",
+      "points": [[375, 361]],
+      "labelAt": [318, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 36"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Breach II",
+      "points": [[396, 433]],
+      "labelAt": [334, 443],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 36"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Breach III",
+      "points": [[483, 355]],
+      "labelAt": [535, 333],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 36"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Pedro",
+      "points": [[303, 520]],
+      "labelAt": [344, 541],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        },
+        {
+          "source": 1,
+          "locator": "p. 29"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Burgos",
+      "points": [[540, 561]],
+      "labelAt": [442, 556],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 725"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "San Miguel",
+      "units": [
+        {
+          "side": 1,
+          "label": "34th of the Line",
+          "kind": "infantry",
+          "points": [
+            [470, 108],
+            [507, 129]
+          ],
+          "labelAt": [622, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Pack and the 42nd",
+          "points": [
+            [488, 5],
+            [488, 77]
+          ],
+          "labelAt": [612, 36],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 26–27"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Somers Cocks at the gorge",
+          "points": [
+            [354, 201],
+            [426, 180],
+            [480, 160]
+          ],
+          "labelAt": [313, 227],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 27–28"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Wellington invests the castle of Burgos on September 19, 1812, with the 1st and 6th Divisions and Pack's Portuguese, and resolves first to take the unfinished hornwork of San Miguel, whose hill overlooks the castle. That night, without artillery preparation, Pack's Portuguese and the 42nd attack its front by moonlight and are beaten off, but Somers Cocks with three light companies breaks through the palisades of the gorge; the French battalion inside runs for the castle. The hornwork is won for a loss of 421, half of them from the 42nd (Oman pp. 23–28)."
+    },
+    {
+      "title": "The first escalade",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Volunteers of the 1st Division",
+          "points": [
+            [303, 500],
+            [339, 438],
+            [363, 388]
+          ],
+          "labelAt": [282, 469],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 29"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Portuguese",
+          "points": [
+            [514, 567],
+            [488, 508]
+          ],
+          "labelAt": [581, 536],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 29"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Encouraged, Wellington tries a second escalade without artillery on the night of the 22nd, against the outer wall on the north-west, approached by a hollow road out of the suburb of San Pedro. Four hundred volunteers of the 1st Division plant four ladders in the ditch, but all who near the top are shot or bayoneted and their leader is killed; the Portuguese diversion on the south side retires as soon as it is fired on. The stormers lose 158 men, the French 22 (Oman pp. 29–30)."
+    },
+    {
+      "title": "Mines and breaches",
+      "units": [
+        {
+          "side": 0,
+          "label": "Batteries on San Miguel",
+          "kind": "artillery",
+          "points": [
+            [447, 216],
+            [499, 227]
+          ],
+          "labelAt": [581, 247],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 29, 34–35"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [313, 438],
+            [370, 368]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 36"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "The 2/24th",
+          "points": [
+            [323, 464],
+            [388, 436]
+          ],
+          "labelAt": [277, 489],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 36"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Without a proper battering train Wellington turns to sap and mine. The first mine is fired on September 29; a new battery close under the walls is shot to pieces before it fires, disabling two of his three 18-pounders. On October 4 the guns on San Miguel widen the first breach and a second mine throws down a hundred feet of rampart, and the 2/24th carries both breaches and drives the French into the second line. But Dubreton's sorties on the 5th and 8th wreck the new trenches, Somers Cocks is killed, and powder and shot run out (Oman pp. 31–39)."
+    },
+    {
+      "title": "The last assault",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guards",
+          "points": [
+            [349, 402],
+            [396, 376]
+          ],
+          "labelAt": [287, 397],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 46"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "King's German Legion",
+          "points": [
+            [447, 268],
+            [480, 345]
+          ],
+          "labelAt": [596, 247],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On October 18, with Souham at last advancing to relieve the place, a mine is fired under the church of San Román at half-past four and two small storming parties go in. The King's German Legion carries the third breach and some even reach the inner wall, but they are penned between the lines and driven out; the Guards escalade the second wall and hold it for ten minutes until a French reserve throws them out. Each loses about a quarter of its three hundred men; Wellington has sent too few (Oman pp. 43–47)."
+    },
+    {
+      "title": "The retreat",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Toward Valladolid",
+          "points": [
+            [540, 556],
+            [504, 600]
+          ],
+          "labelAt": [602, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 725"
+            },
+            {
+              "source": 1,
+              "locator": "p. 48"
+            },
+            {
+              "source": 0,
+              "locator": "p. 724"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Souham and Caffarelli now outnumber him, and on October 21 Wellington gives up the siege after a month, having lost nearly three thousand men to the garrison's six hundred. That night the army files through Burgos and over the town bridge under the castle's guns, the wheels muffled with straw; the French discover the departure only when the camp fires die down. After rearguard fights as far as the Carrión he crosses the Douro on the 29th, joins Hill on the Tormes and falls back to Ciudad Rodrigo by November 19, having lost nine thousand men in the campaign (Oman pp. 48–49; Dodge pp. 724–727)."
+    }
+  ]
+}

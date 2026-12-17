@@ -1,0 +1,858 @@
+{
+  "slug": "talavera-1809",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Talavera\" (p. 358), with his account of the campaign and the battle (pp. 352–368)",
+  "scaleNote": "Laid out after Dodge's plan: Talavera on the Tagus at the bottom, the Portina brook coming down from the north past the Medellín hill on the allied side and the Cascajal hill on the French, the valley north of the Medellín held by the allied left, and the Sierra de Segurilla beyond it; the road to Madrid runs east and the roads to Almaraz and Arzobispo west. The plan carries no scale or north point, so none is drawn. The Alberche lies off the plan to the east.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the two lines: plan \"Battle of Talavera\" (p. 358); the advance from the Alberche, the battle and the crossing of the Tagus (pp. 352–368)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Sierra de Segurilla",
+      "points": [
+        [250, 95],
+        [360, 45],
+        [520, 15],
+        [560, 45],
+        [480, 115],
+        [390, 135],
+        [280, 135]
+      ],
+      "labelAt": [540, 25],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Medellín",
+      "points": [
+        [240, 245],
+        [300, 205],
+        [400, 185],
+        [430, 235],
+        [400, 285],
+        [300, 285]
+      ],
+      "labelAt": [275, 260],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Cascajal",
+      "points": [
+        [450, 145],
+        [520, 115],
+        [580, 115],
+        [570, 175],
+        [500, 215],
+        [455, 205]
+      ],
+      "labelAt": [555, 140],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Tagus",
+      "points": [
+        [260, 595],
+        [350, 535],
+        [410, 485],
+        [450, 470],
+        [480, 495],
+        [540, 545],
+        [620, 510],
+        [700, 475],
+        [765, 450]
+      ],
+      "labelAt": [570, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Portina",
+      "points": [
+        [455, 125],
+        [450, 205],
+        [445, 285],
+        [440, 355],
+        [430, 425]
+      ],
+      "labelAt": [468, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [430, 435],
+        [560, 380],
+        [760, 335]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [250, 443],
+        [400, 437]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [240, 555],
+        [400, 455]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Talavera",
+      "points": [[420, 445]],
+      "labelAt": [340, 460],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The advance",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [355, 217],
+            [405, 220]
+          ],
+          "labelAt": [325, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherbrooke",
+          "kind": "infantry",
+          "points": [
+            [395, 267],
+            [405, 310]
+          ],
+          "labelAt": [350, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Campbell, Mackenzie",
+          "kind": "infantry",
+          "points": [
+            [418, 320],
+            [430, 350]
+          ],
+          "labelAt": [350, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cuesta",
+          "kind": "infantry",
+          "points": [
+            [400, 360],
+            [412, 425]
+          ],
+          "labelAt": [355, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 354"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Cuesta back into Talavera",
+          "points": [
+            [740, 340],
+            [570, 380],
+            [445, 427]
+          ],
+          "labelAt": [660, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 354"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Victor from the Alberche",
+          "points": [
+            [760, 315],
+            [660, 285],
+            [570, 235]
+          ],
+          "labelAt": [700, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 354–355"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Wellesley and Cuesta meet Victor on the Alberche on July 22, but Cuesta will not attack, and Victor falls back toward Toledo, where Joseph joins him with Sébastiani and the Madrid reserve. Wellesley stays at Talavera, where he judges the ground good; Cuesta follows the French, is turned on and falls back into the town on the 27th. Joseph will not wait for Soult, who is coming down on Plasencia, and about seven that evening the French army comes up and forms opposite the allies, its right on the Cascajal hill (Dodge pp. 352–355)."
+    },
+    {
+      "title": "The night attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [355, 217],
+            [405, 220]
+          ],
+          "labelAt": [325, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherbrooke",
+          "kind": "infantry",
+          "points": [
+            [395, 267],
+            [405, 310]
+          ],
+          "labelAt": [350, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Campbell, Mackenzie",
+          "kind": "infantry",
+          "points": [
+            [418, 320],
+            [430, 350]
+          ],
+          "labelAt": [350, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cuesta",
+          "kind": "infantry",
+          "points": [
+            [400, 360],
+            [412, 425]
+          ],
+          "labelAt": [355, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 354"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Villatte",
+          "kind": "infantry",
+          "points": [
+            [472, 165],
+            [490, 220]
+          ],
+          "labelAt": [525, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lapisse",
+          "kind": "infantry",
+          "points": [
+            [492, 230],
+            [505, 270]
+          ],
+          "labelAt": [540, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ruffin by night",
+          "points": [
+            [500, 195],
+            [450, 205],
+            [400, 220]
+          ],
+          "labelAt": [400, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The allied right rests on Talavera and its walled olive groves, held by Cuesta's thirty-two thousand Spaniards; the British line runs north behind the Portina brook to the Medellín hill, the key of the field, with a valley and the Sierra de Segurilla beyond. A slight French attack throws part of Cuesta's line into panic but is not pushed home. Then Victor, who knows the ground, sends Ruffin at nine at night against the Medellín while Hill's troops are still taking post; the attack comes close to winning, but fails in the dark, and the hill is made safe before day (Dodge pp. 354–356)."
+    },
+    {
+      "title": "The general attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [355, 217],
+            [405, 220]
+          ],
+          "labelAt": [325, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherbrooke",
+          "kind": "infantry",
+          "points": [
+            [395, 267],
+            [405, 310]
+          ],
+          "labelAt": [350, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Campbell, Mackenzie",
+          "kind": "infantry",
+          "points": [
+            [418, 320],
+            [430, 350]
+          ],
+          "labelAt": [350, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cuesta",
+          "kind": "infantry",
+          "points": [
+            [400, 360],
+            [412, 425]
+          ],
+          "labelAt": [355, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 354"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ruffin",
+          "kind": "infantry",
+          "points": [
+            [362, 77],
+            [370, 110]
+          ],
+          "labelAt": [315, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Villatte",
+          "kind": "infantry",
+          "points": [
+            [472, 165],
+            [490, 220]
+          ],
+          "labelAt": [525, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lapisse",
+          "kind": "infantry",
+          "points": [
+            [492, 230],
+            [505, 270]
+          ],
+          "labelAt": [540, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sébastiani",
+          "kind": "infantry",
+          "points": [
+            [518, 270],
+            [540, 297]
+          ],
+          "labelAt": [585, 277],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 359"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Leval",
+          "kind": "infantry",
+          "points": [
+            [525, 307],
+            [540, 335]
+          ],
+          "labelAt": [570, 323],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 360"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Latour-Maubourg",
+          "kind": "cavalry",
+          "points": [
+            [598, 183],
+            [625, 230]
+          ],
+          "labelAt": [710, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Milhaud",
+          "kind": "cavalry",
+          "points": [
+            [565, 380],
+            [595, 440]
+          ],
+          "labelAt": [635, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Joseph's Guard",
+          "kind": "infantry",
+          "points": [
+            [740, 175],
+            [745, 220]
+          ],
+          "labelAt": [740, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bassecourt",
+          "kind": "infantry",
+          "points": [
+            [285, 180],
+            [330, 170]
+          ],
+          "labelAt": [218, 187],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 359–360"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [500, 250],
+            [445, 267],
+            [415, 283]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 360"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [530, 321],
+            [465, 335],
+            [435, 341]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 360"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Victor round by the valley",
+          "points": [
+            [362, 113],
+            [345, 145],
+            [325, 165]
+          ],
+          "labelAt": [250, 123],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 359–360"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At five on the 28th Ruffin goes up the Medellín again and is broken in forty minutes by Hill's volley and Sherbrooke's flank attack. After a truce at the brook the French try once more about three: Leval is repulsed at the field-works where the Spanish and British lines meet; Lapisse and Sébastiani cross the Portina and are stopped by Sherbrooke's volley and charge, then nearly break the centre when the British follow too far, until Mackenzie, who is killed, brings up the reserves. Victor's turn by the valley is checked by Bassecourt and the allied cavalry, and twelve thousand French reserves are never used (Dodge pp. 357–360)."
+    },
+    {
+      "title": "Retreat",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Joseph and Victor withdraw",
+          "points": [
+            [570, 255],
+            [660, 305],
+            [760, 335]
+          ],
+          "labelAt": [690, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 361"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Wellesley and Cuesta to Arzobispo",
+          "points": [
+            [410, 450],
+            [320, 505],
+            [240, 555]
+          ],
+          "labelAt": [315, 550],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 367–368"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The lines face each other next day, until news that Wilson's column is at Escalona leads Joseph to retreat on Madrid. The French have lost over seven thousand men and Wellesley over five thousand; he does not pursue, and stays in his lines until August 2. Then, learning that Soult with three corps is coming through Plasencia on Almaraz behind him, he gives up the road and crosses the Tagus at Arzobispo, Cuesta following, and goes back toward Badajoz (Dodge pp. 361–368)."
+    }
+  ]
+}

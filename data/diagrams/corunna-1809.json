@@ -1,0 +1,888 @@
+{
+  "slug": "corunna-1809",
+  "after": "Oman, A History of the Peninsular War, vol. 1 (1902), map \"Battle of Corunna. January 16, 1809\" (facing p. 584), with his account of the end of the retreat, the battle and the embarkation (pp. 580–596)",
+  "scaleNote": "Laid out after Oman's map, which is taller than it is wide, so the frame runs only from Corunna and its harbour at the top to the heights of Peñasquedo and Palavea at the bottom: the British ridge of Monte Moro crosses the middle above Elviña, the heights of San Cristóbal and Santa Margarita lie to the west, and the high road runs south-east past Piedralonga to the bridge of El Burgo on the Mero. The map carries a scale of one mile but no north point, so none is drawn. Betanzos lies off the map beyond El Burgo.",
+  "sources": [
+    {
+      "title": "Charles Oman, A History of the Peninsular War, vol. I: 1807–1809 (Oxford: Clarendon Press, 1902)",
+      "url": "https://www.gutenberg.org/ebooks/53264",
+      "publisher": "Project Gutenberg",
+      "supplies": "The field and the two lines: map \"Battle of Corunna. January 16, 1809\" (facing p. 584); the arrival at Corunna, the battle and the embarkation (pp. 580–596)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Harbour",
+      "points": [
+        [529, 110],
+        [762, 110],
+        [762, 307],
+        [660, 350],
+        [587, 307],
+        [543, 248],
+        [507, 183]
+      ],
+      "labelAt": [660, 175],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Mero",
+      "points": [
+        [587, 350],
+        [631, 423],
+        [660, 482],
+        [696, 540],
+        [726, 587]
+      ],
+      "labelAt": [696, 482],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 581"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Santa Margarita",
+      "points": [
+        [258, 183],
+        [324, 153],
+        [390, 161],
+        [383, 197],
+        [295, 204]
+      ],
+      "labelAt": [215, 146],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 590"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Monte Moro",
+      "points": [
+        [365, 359],
+        [426, 350],
+        [485, 365],
+        [543, 380],
+        [543, 420],
+        [485, 418],
+        [412, 403],
+        [362, 385]
+      ],
+      "labelAt": [587, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 583"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "San Cristóbal",
+      "points": [
+        [225, 307],
+        [292, 298],
+        [317, 365],
+        [295, 431],
+        [234, 423]
+      ],
+      "labelAt": [178, 307],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 589"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Peñasquedo",
+      "points": [
+        [295, 445],
+        [383, 460],
+        [485, 499],
+        [543, 529],
+        [514, 572],
+        [397, 572],
+        [312, 517]
+      ],
+      "labelAt": [383, 555],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 584"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Palavea",
+      "points": [
+        [543, 518],
+        [599, 511],
+        [613, 566],
+        [561, 591]
+      ],
+      "labelAt": [642, 543],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 584"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [448, 102],
+        [438, 175],
+        [453, 256],
+        [477, 350],
+        [485, 442],
+        [543, 482],
+        [631, 533],
+        [711, 584]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Corunna",
+      "points": [[477, 51]],
+      "labelAt": [565, 15],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fort San Diego",
+      "points": [[492, 201]],
+      "labelAt": [565, 207],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 595"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Elviña",
+      "points": [[438, 346]],
+      "labelAt": [473, 333],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 587"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Piedralonga",
+      "points": [[485, 442]],
+      "labelAt": [543, 445],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 591"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "El Burgo",
+      "points": [[715, 584]],
+      "labelAt": [769, 566],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 584"
+        },
+        {
+          "source": 0,
+          "locator": "p. 581"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Paget at El Burgo",
+          "kind": "infantry",
+          "points": [
+            [689, 566],
+            [712, 578]
+          ],
+          "labelAt": [587, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 581"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hope, Baird and Fraser into Corunna",
+          "points": [
+            [711, 584],
+            [631, 533],
+            [543, 482],
+            [485, 442],
+            [477, 350],
+            [453, 256],
+            [444, 117]
+          ],
+          "labelAt": [339, 277],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 581"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Moore leaves Betanzos on January 11, his army much recovered on the coast road, but the fleet from Vigo has not yet rounded Cape Finisterre. That night the divisions of Hope, Baird and Fraser reach Corunna while Paget's Reserve halts at El Burgo, four miles out, where the high road crosses the tidal Mero, and blows up the bridge. On the 12th the French infantry can only bicker with Paget across the water; not until the 13th does Franceschi find a passage at Celas, seven miles inland (Oman pp. 580–581)."
+    },
+    {
+      "title": "Waiting for the fleet",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hope",
+          "kind": "infantry",
+          "points": [
+            [463, 406],
+            [531, 410]
+          ],
+          "labelAt": [584, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Baird",
+          "kind": "infantry",
+          "points": [
+            [371, 372],
+            [404, 390],
+            [453, 402]
+          ],
+          "labelAt": [365, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Paget",
+          "kind": "infantry",
+          "points": [
+            [390, 245],
+            [404, 285]
+          ],
+          "labelAt": [339, 241],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fraser in Corunna",
+          "kind": "infantry",
+          "points": [
+            [456, 66],
+            [485, 80]
+          ],
+          "labelAt": [339, 58],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mermet",
+          "kind": "infantry",
+          "points": [
+            [298, 426],
+            [339, 412],
+            [383, 435]
+          ],
+          "labelAt": [263, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Merle",
+          "kind": "infantry",
+          "points": [
+            [390, 453],
+            [434, 467],
+            [473, 489]
+          ],
+          "labelAt": [394, 493],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Delaborde",
+          "kind": "infantry",
+          "points": [
+            [485, 493],
+            [529, 489],
+            [580, 475]
+          ],
+          "labelAt": [602, 508],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Soult over the Mero",
+          "points": [
+            [748, 599],
+            [660, 555],
+            [587, 511]
+          ],
+          "labelAt": [631, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 581, 583–584"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Paget draws back to the heights before the town and the French begin to rebuild the bridge, but Soult, his divisions thinned by straggling, waits for Delaborde. On the 14th the transports run in and Moore ships his sick, his cavalry and all but nine guns, leaving some fifteen thousand infantry. On the 15th Soult seizes the heights of Palavea and Peñasquedo, and Moore ranges Hope's and Baird's divisions on the shorter ridge of Monte Moro, two miles outside the walls, with Paget in the hollow behind and Fraser in Corunna to guard the open right (Oman pp. 581–584)."
+    },
+    {
+      "title": "Elvina",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hope",
+          "kind": "infantry",
+          "points": [
+            [463, 406],
+            [531, 410]
+          ],
+          "labelAt": [584, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Baird",
+          "kind": "infantry",
+          "points": [
+            [371, 372],
+            [404, 390],
+            [453, 402]
+          ],
+          "labelAt": [365, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 584"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mermet",
+          "kind": "infantry",
+          "points": [
+            [298, 426],
+            [339, 412],
+            [383, 435]
+          ],
+          "labelAt": [263, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Merle",
+          "kind": "infantry",
+          "points": [
+            [390, 453],
+            [434, 467],
+            [473, 489]
+          ],
+          "labelAt": [394, 493],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Delaborde",
+          "kind": "infantry",
+          "points": [
+            [485, 493],
+            [529, 489],
+            [580, 475]
+          ],
+          "labelAt": [602, 508],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fraser",
+          "kind": "infantry",
+          "points": [
+            [292, 165],
+            [371, 169]
+          ],
+          "labelAt": [283, 134],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 590"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lahoussaye",
+          "kind": "cavalry",
+          "points": [
+            [269, 339],
+            [283, 356]
+          ],
+          "labelAt": [193, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 589"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Franceschi",
+          "kind": "cavalry",
+          "points": [
+            [234, 257],
+            [248, 272]
+          ],
+          "labelAt": [178, 234],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 590"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [339, 412],
+            [383, 380],
+            [423, 362]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 587"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Paget's advance",
+          "points": [
+            [400, 285],
+            [346, 336],
+            [321, 383]
+          ],
+          "labelAt": [482, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 589–590"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [448, 110],
+            [383, 139],
+            [339, 161]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 590"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Between half-past one and two on January 16, when Moore has already sent Paget's division toward the harbour, the battery opposite Elviña opens on Baird's division, Mermet's columns come down on Bentinck's brigade, and Lahoussaye's and Franceschi's horse ride round to cut in between Monte Moro and Corunna. Moore takes the 42nd and 50th down into Elviña and brings up Warde's Guards, and is mortally wounded by a cannon-ball; Baird has already lost an arm. Paget sweeps the low ground below San Cristóbal clear of cavalry and infantry, Fraser covers the neck of the peninsula from Santa Margarita, and Manningham holds off Merle. At dusk the French are back on their heights (Oman pp. 586–592)."
+    },
+    {
+      "title": "Embarkation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Beresford",
+          "kind": "infantry",
+          "points": [
+            [463, 73],
+            [485, 85]
+          ],
+          "labelAt": [353, 58],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 595"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "French guns",
+          "kind": "artillery",
+          "points": [[507, 234]],
+          "labelAt": [602, 251],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 595"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Mermet",
+          "kind": "infantry",
+          "points": [
+            [298, 426],
+            [339, 412],
+            [383, 435]
+          ],
+          "labelAt": [263, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Merle",
+          "kind": "infantry",
+          "points": [
+            [390, 453],
+            [434, 467],
+            [473, 489]
+          ],
+          "labelAt": [394, 493],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Delaborde",
+          "kind": "infantry",
+          "points": [
+            [485, 493],
+            [529, 489],
+            [580, 475]
+          ],
+          "labelAt": [602, 508],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 586"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To the ships",
+          "points": [
+            [456, 397],
+            [453, 256],
+            [444, 117]
+          ],
+          "labelAt": [529, 307],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 584"
+            },
+            {
+              "source": 0,
+              "locator": "p. 595"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At nine that night the troops leave Monte Moro to their pickets and file down to the harbour; Moore dies in his quarters, and at dawn on the 17th is buried on the central bastion of the ramparts. By evening all are aboard but Beresford's brigade. Soult brings field-pieces up to the heights above Fort San Diego, and their fire sends the transports hurrying out to sea and runs four of them aground, but the troops are taken off. Beresford embarks behind the citadel on the 18th, leaving the town to its Spanish garrison (Oman pp. 594–596)."
+    }
+  ]
+}

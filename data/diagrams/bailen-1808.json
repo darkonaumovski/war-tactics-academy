@@ -1,0 +1,720 @@
+{
+  "slug": "bailen-1808",
+  "after": "Oman, A History of the Peninsular War, vol. 1 (1902), map \"Battle of Baylen July 19, 1808\" (facing p. 184), with his account of Dupont in Andalusia and the capitulation (pp. 176–200)",
+  "scaleNote": "Laid out after Oman's map of the field at the moment of Dupont's third attack: the road from Andujar comes in from the left over the bridge of the Rumblar, runs east through the olive groves and the open ground to Baylen in its amphitheatre of bare hills, the Cerrajon to the south and the Zumacar heights to the north, and goes on north-east toward La Carolina past San Cristóbal and the Cerro del Ahorcado; the roads to Mengibar and Linares leave to the south. The map carries a scale of one mile but no north point, so none is drawn. Andujar, the ferry of Mengibar and La Carolina lie off the map.",
+  "sources": [
+    {
+      "title": "Charles Oman, A History of the Peninsular War, vol. I: 1807–1809 (Oxford: Clarendon Press, 1902)",
+      "url": "https://www.gutenberg.org/ebooks/53264",
+      "publisher": "Project Gutenberg",
+      "supplies": "The field and the two lines: map \"Battle of Baylen July 19, 1808, at the moment of Dupont's third attack\" (facing p. 184); Dupont in Andalusia, the battle and the capitulation (pp. 176–200)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Olive groves",
+      "points": [
+        [256, 122],
+        [415, 73],
+        [427, 317],
+        [378, 525],
+        [207, 525],
+        [195, 317]
+      ],
+      "labelAt": [287, 488],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 187"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "El Cerrajon",
+      "points": [
+        [403, 354],
+        [500, 317],
+        [549, 354],
+        [512, 427],
+        [427, 451]
+      ],
+      "labelAt": [433, 317],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 187"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Zumacar Grande",
+      "points": [
+        [537, 159],
+        [622, 146],
+        [671, 195],
+        [622, 244],
+        [561, 244]
+      ],
+      "labelAt": [586, 134],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 187"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "San Cristóbal",
+      "points": [
+        [695, 226],
+        [769, 214],
+        [805, 256],
+        [769, 299],
+        [708, 293]
+      ],
+      "labelAt": [799, 189],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Cerro del Ahorcado",
+      "points": [
+        [805, 329],
+        [891, 317],
+        [915, 372],
+        [854, 403],
+        [805, 378]
+      ],
+      "labelAt": [872, 433],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 194"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Rumblar",
+      "points": [
+        [314, 0],
+        [295, 61],
+        [271, 146],
+        [244, 195],
+        [207, 222],
+        [134, 256],
+        [67, 283],
+        [24, 305]
+      ],
+      "labelAt": [332, 49],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 187"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [24, 278],
+        [207, 222],
+        [268, 242],
+        [415, 251],
+        [500, 293],
+        [586, 317],
+        [702, 344]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [702, 344],
+        [805, 287],
+        [891, 214],
+        [976, 146]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [720, 372],
+        [805, 451],
+        [891, 537],
+        [946, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [677, 360],
+        [573, 439],
+        [500, 525],
+        [445, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Baylen",
+      "points": [[702, 344]],
+      "labelAt": [647, 366],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Dispersal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Vedel at Baylen",
+          "kind": "infantry",
+          "points": [
+            [689, 332],
+            [726, 354]
+          ],
+          "labelAt": [756, 390],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 177"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Liger-Belair to the Mengibar ferry",
+          "points": [
+            [677, 360],
+            [573, 439],
+            [500, 525],
+            [445, 600]
+          ],
+          "labelAt": [378, 567],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 179"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Dupont, fallen back from Cordova, holds the upper Guadalquivir on a front of some fifteen miles: his own division at Andujar, Vedel's sixteen miles further east at Baylen with two thousand men under Liger-Belair pushed forward to the ferry of Mengibar, and Gobert's division come down to La Carolina at the foot of the passes. Over twenty thousand French face Castaños's thirty-three thousand Andalusians, but they are widely scattered, and Dupont stands on the defensive (Oman pp. 176–179)."
+    },
+    {
+      "title": "Mengibar",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Reding from Mengibar",
+          "points": [
+            [445, 600],
+            [500, 525],
+            [573, 439],
+            [659, 372]
+          ],
+          "labelAt": [628, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 181–182, 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Dufour, then Vedel, to La Carolina",
+          "points": [
+            [732, 327],
+            [805, 287],
+            [891, 214],
+            [976, 146]
+          ],
+          "labelAt": [866, 39],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 182–184"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On July 16, while Castaños only demonstrates before Andujar, Reding fords the river at Mengibar and routs Liger-Belair and Gobert, who has come down from Baylen with three battalions; Gobert is mortally wounded and Dufour falls back on Baylen and then on La Carolina. Vedel, who had marched to Andujar, is sent back to Baylen, finds it empty and, believing that Reding has made for the passes, follows Dufour to La Carolina without a look toward Mengibar. On the 18th Reding and Coupigny, some seventeen thousand men, walk into Baylen unopposed (Oman pp. 181–185)."
+    },
+    {
+      "title": "Baylen",
+      "units": [
+        {
+          "side": 0,
+          "label": "Reding",
+          "kind": "infantry",
+          "points": [
+            [571, 137],
+            [567, 195],
+            [545, 217],
+            [534, 262],
+            [537, 299]
+          ],
+          "labelAt": [525, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Coupigny",
+          "kind": "infantry",
+          "points": [
+            [531, 336],
+            [490, 372],
+            [466, 403],
+            [415, 445]
+          ],
+          "labelAt": [555, 439],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rearguard brigade",
+          "kind": "infantry",
+          "points": [
+            [775, 344],
+            [799, 356]
+          ],
+          "labelAt": [900, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 188, 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pannetier, the Swiss, Chabert",
+          "kind": "infantry",
+          "points": [
+            [464, 165],
+            [466, 220],
+            [471, 287]
+          ],
+          "labelAt": [354, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 189–190"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Dupré",
+          "kind": "cavalry",
+          "points": [
+            [421, 242],
+            [437, 251]
+          ],
+          "labelAt": [368, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Privé",
+          "kind": "cavalry",
+          "points": [
+            [311, 357],
+            [336, 367]
+          ],
+          "labelAt": [295, 332],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Dupont from Andujar",
+          "points": [
+            [24, 278],
+            [207, 222],
+            [378, 248]
+          ],
+          "labelAt": [128, 201],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 186–187"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Privé on the Cerrajon",
+          "points": [
+            [336, 372],
+            [415, 400],
+            [470, 412]
+          ],
+          "labelAt": [317, 439],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [378, 251],
+            [482, 278],
+            [549, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Dupont leaves Andujar at nine at night on the 18th with about eleven thousand men and a convoy of five hundred wagons, and at dawn his van runs into Reding and Coupigny drawn up across the road in the amphitheatre of hills about Baylen. He attacks piecemeal as his troops come up past the convoy: Chabert first, then the Swiss and Privé's dragoons, who clear the Cerrajon but are thrown back, then Pannetier against the Zumacar heights. At half-past twelve he leads the Marines of the Guard up the high road himself; Dupré is killed, Dupont wounded, and the attack collapses (Oman pp. 185–191)."
+    },
+    {
+      "title": "Capitulation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Reding",
+          "kind": "infantry",
+          "points": [
+            [571, 137],
+            [567, 195],
+            [545, 217],
+            [534, 262],
+            [537, 299]
+          ],
+          "labelAt": [525, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Coupigny",
+          "kind": "infantry",
+          "points": [
+            [531, 336],
+            [490, 372],
+            [466, 403],
+            [415, 445]
+          ],
+          "labelAt": [555, 439],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rearguard brigade",
+          "kind": "infantry",
+          "points": [
+            [775, 344],
+            [799, 356]
+          ],
+          "labelAt": [900, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 188, 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Dupont's broken division",
+          "kind": "infantry",
+          "points": [
+            [378, 229],
+            [421, 271]
+          ],
+          "labelAt": [323, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 191–192"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "La Peña",
+          "kind": "infantry",
+          "points": [
+            [146, 242],
+            [195, 227]
+          ],
+          "labelAt": [134, 317],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 192"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Vedel",
+          "kind": "infantry",
+          "points": [
+            [881, 201],
+            [909, 217]
+          ],
+          "labelAt": [970, 189],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 193–194"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [24, 278],
+            [140, 244]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 193"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Vedel's attack",
+          "points": [
+            [885, 222],
+            [854, 293],
+            [824, 339]
+          ],
+          "labelAt": [1000, 378],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 194"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With his men fought out and without water, and Cruz-Murgeon and then La Peña's division at the Rumblar bridge behind him, Dupont asks at two o'clock for a suspension of arms. Vedel, back from La Carolina at five, attacks the brigade on San Cristóbal and the Cerro del Ahorcado and takes a thousand prisoners, but halts on Dupont's order. Castaños will grant nothing less than surrender, and on July 23 Dupont's troops lay down their arms by the Rumblar bridge; Vedel's men, called back by Dupont, give up theirs the next day: 8,242 and 9,393 men (Oman pp. 191–200)."
+    }
+  ]
+}

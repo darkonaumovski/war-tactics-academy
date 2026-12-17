@@ -170,3 +170,16 @@ The tests' example of a battle without a diagram is now Wagram (D6).
 - **Ligny** on his fold-out plan (vol. 4, after p. 574); Charleroi and Wavre lie off the plan.
 
 The tests' example of a battle without a diagram is now Salamanca (D7).
+
+**D7, first part, done.** D7 has twenty battles, so it is delivered in two parts: the eight Peninsular battles here, and the twelve of 1813–14 next. In these studies the allies are the first faction, so they are side 0 and the French side 1. Bailén and Corunna follow Oman's maps in the first volume of his _History of the Peninsular War_ (1902, Project Gutenberg). The others follow the plans in the third volume of Dodge's _Napoleon_, and Burgos also follows Oman's account of the siege in his sixth volume (1922, Internet Archive):
+
+- **Bailén** on Oman's map of the field at Dupont's third attack (facing p. 184); Andujar, Mengibar and La Carolina lie off the map.
+- **Corunna** on Oman's map of January 16 (facing p. 584), which is taller than it is wide, so the frame runs from the town to the heights of Palavea.
+- **Talavera** on Dodge's plan (vol. 3 p. 358); the Alberche and the crossing at Arzobispo lie off it.
+- **Bussaco and Torres Vedras** on the part of Dodge's plan from Mortagoa to Penacova (vol. 3 p. 391); the Lines are told in the text.
+- **Badajoz** on Dodge's plan of the town and its attacks (vol. 3 p. 415).
+- **Salamanca** on Dodge's plan with the three allied positions (vol. 3 p. 716).
+- **Burgos** on Dodge's plan of the citadel (vol. 3 p. 725), with his breaches A–C, and Oman's narrative (vol. 6 pp. 21–49).
+- **Vitoria** on Dodge's plan of the basin (vol. 3 p. 743).
+
+The tests' example of a battle without a diagram is now Lützen (the second part of D7).

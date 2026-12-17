@@ -1,0 +1,743 @@
+{
+  "slug": "vitoria-1813",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Vittoria\" (p. 743), with his account of the campaign and the battle (pp. 733–744)",
+  "scaleNote": "Laid out after Dodge's plan: the basin of Vitoria with the town in the upper right, the Zadora winding down past Gamarra Mayor, Tres Puentes and La Puebla to the Ebro at Miranda, the Morillas hills on the west, the Puebla heights on the south, and the roads to Orduña, Durana and Bayonne, Pamplona and Logroño leaving the town. The plan carries a scale of ten miles but no north point, so none is drawn. Burgos and the passages of the Ebro lie off the plan to the west.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The basin and the two lines: plan \"Battle of Vittoria\" (p. 743); the march from Portugal, the battle and the pursuit (pp. 733–744)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Puebla heights",
+      "points": [
+        [513, 461],
+        [574, 410],
+        [646, 369],
+        [717, 338],
+        [728, 359],
+        [666, 410],
+        [584, 451],
+        [523, 482]
+      ],
+      "labelAt": [697, 459],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 741"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Morillas",
+      "points": [
+        [308, 246],
+        [359, 215],
+        [379, 308],
+        [420, 430],
+        [430, 482],
+        [389, 471],
+        [338, 338]
+      ],
+      "labelAt": [338, 430],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Zadora",
+      "points": [
+        [666, 10],
+        [651, 82],
+        [630, 144],
+        [579, 174],
+        [523, 210],
+        [471, 251],
+        [430, 292],
+        [400, 328],
+        [436, 343],
+        [466, 359],
+        [477, 410],
+        [456, 461],
+        [441, 502],
+        [451, 554],
+        [456, 584]
+      ],
+      "labelAt": [554, 193],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 740"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ebro",
+      "points": [
+        [215, 487],
+        [318, 533],
+        [420, 584],
+        [523, 569],
+        [625, 554],
+        [779, 533]
+      ],
+      "labelAt": [554, 584],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [456, 584],
+        [451, 482],
+        [492, 389],
+        [533, 338],
+        [564, 302],
+        [589, 246],
+        [622, 182]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 741"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [622, 182],
+        [707, 138],
+        [779, 128]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 738"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [622, 182],
+        [646, 123],
+        [661, 77],
+        [666, 10]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 738"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [364, 51],
+        [523, 123],
+        [574, 164],
+        [622, 182]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [622, 182],
+        [748, 384]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vitoria",
+      "points": [[622, 182]],
+      "labelAt": [666, 197],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gamarra Mayor",
+      "points": [[600, 133]],
+      "labelAt": [682, 151],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 742"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Durana",
+      "points": [[659, 72]],
+      "labelAt": [697, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 742"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tres Puentes",
+      "points": [[418, 323]],
+      "labelAt": [346, 326],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mendoza",
+      "points": [[433, 277]],
+      "labelAt": [395, 261],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 742"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ariñez",
+      "points": [[513, 344]],
+      "labelAt": [446, 366],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 742"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Subijana",
+      "points": [[540, 412]],
+      "labelAt": [584, 422],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 742"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Puebla",
+      "points": [[438, 502]],
+      "labelAt": [484, 513],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 743"
+        },
+        {
+          "source": 0,
+          "locator": "p. 741"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The march to Vitoria",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allies before the battle",
+          "kind": "infantry",
+          "points": [
+            [287, 328],
+            [313, 400],
+            [343, 482]
+          ],
+          "labelAt": [277, 513],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Joseph into the basin",
+          "points": [
+            [379, 574],
+            [451, 482],
+            [523, 359],
+            [605, 205]
+          ],
+          "labelAt": [533, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 736"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In May 1813 Graham crosses the Douro and marches through Tras-os-Montes while Wellington comes on by Salamanca; the two wings meet at Toro, and seventy thousand Anglo-Portuguese with twenty thousand Spaniards stand on the French right. Joseph leaves Madrid for the last time on May 17 and falls back past Burgos, which he blows up, and Pancorbo, while Wellington keeps turning him by his left over the mountains and crosses the Ebro. On June 18 Joseph retires into the basin of Vitoria, a pot-hole astride the one good road to France, his army choked with convoys and Clausel and Foy far away (Dodge pp. 734–740)."
+    },
+    {
+      "title": "Hill at La Puebla",
+      "units": [
+        {
+          "side": 1,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [562, 128],
+            [597, 115]
+          ],
+          "labelAt": [543, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 740–742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gazan",
+          "kind": "infantry",
+          "points": [
+            [461, 297],
+            [492, 338],
+            [523, 374],
+            [559, 410]
+          ],
+          "labelAt": [584, 381],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 741"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Erlon",
+          "kind": "infantry",
+          "points": [
+            [490, 303],
+            [515, 330]
+          ],
+          "labelAt": [541, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 741"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hill",
+          "points": [
+            [443, 500],
+            [484, 451],
+            [541, 415]
+          ],
+          "labelAt": [523, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 741–742"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Joseph draws up in lines behind the Zadora: Reille on the right holding the bridges where the roads from Durango and Orduña cross, the centre astride the royal road in front of Ariñez, Gazan on the left toward the mountains and Erlon in second line; seven bridges are left unbroken. Wellington's plan is that Graham shall go round by the north and cut the road to France, Hill fall on Gazan through the pass of La Puebla, and he himself cross the ridges in the centre. On June 21 Hill and the Spaniards attack Subijana about one o'clock (Dodge pp. 740–742)."
+    },
+    {
+      "title": "Arinez",
+      "units": [
+        {
+          "side": 1,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [562, 128],
+            [597, 115]
+          ],
+          "labelAt": [543, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 740–742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gazan",
+          "kind": "infantry",
+          "points": [
+            [461, 297],
+            [492, 338],
+            [523, 374],
+            [559, 410]
+          ],
+          "labelAt": [584, 381],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 741"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Erlon",
+          "kind": "infantry",
+          "points": [
+            [490, 303],
+            [515, 330]
+          ],
+          "labelAt": [541, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 741"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "3rd Division",
+          "kind": "infantry",
+          "points": [
+            [425, 269],
+            [439, 282]
+          ],
+          "labelAt": [369, 217],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allied centre",
+          "kind": "infantry",
+          "points": [
+            [469, 357],
+            [480, 377]
+          ],
+          "labelAt": [405, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [439, 279],
+            [480, 308],
+            [510, 341]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [420, 326],
+            [466, 330]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Wellington sends the 3rd Division toward Mendoza, from where it comes upon the right of the French centre, and little by little his divisions cross the Zadora. The fighting is hard for some hours about Margarita and Hermandad; to meet it the French thin their line at Ariñez, and Picton is thrown in there and takes it. Joseph's left is in danger, and he gives up the fight in the centre (Dodge p. 742)."
+    },
+    {
+      "title": "The rout",
+      "units": [
+        {
+          "side": 1,
+          "label": "Second French line",
+          "kind": "infantry",
+          "points": [
+            [559, 220],
+            [595, 236],
+            [636, 261]
+          ],
+          "labelAt": [697, 269],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Reille",
+          "kind": "infantry",
+          "points": [
+            [562, 128],
+            [597, 115]
+          ],
+          "labelAt": [543, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Graham",
+          "points": [
+            [513, 72],
+            [554, 97],
+            [586, 125]
+          ],
+          "labelAt": [477, 61],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [554, 61],
+            [625, 64],
+            [654, 72]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 742"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight toward Pamplona",
+          "points": [
+            [625, 195],
+            [697, 154],
+            [779, 128]
+          ],
+          "labelAt": [774, 97],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 743"
+            },
+            {
+              "source": 0,
+              "locator": "p. 743"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By six the French stand again on the heights before Armentia, but the train blocks the roads and the guns cannot pass. Reille holds his two bridges gallantly until Graham takes Gamarra Mayor with the bayonet and sends a force to Durana, cutting the road to Bayonne and leaving only the road to Pamplona. The retreat becomes a flight: a hundred and fifty guns, twenty-five million francs of treasure and a mass of plunder are left behind. The French lose six thousand men, the allies fifty-two hundred (Dodge pp. 742–743)."
+    }
+  ]
+}

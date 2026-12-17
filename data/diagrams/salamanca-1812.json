@@ -1,0 +1,914 @@
+{
+  "slug": "salamanca-1812",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Battle of Salamanca\" (p. 716), with his account of the manoeuvres and the battle (pp. 711–719)",
+  "scaleNote": "Laid out after Dodge's plan: Salamanca on the Tormes in the upper left, the river running east past Santa Marta and Aldea Lengua to Huerta and then south past Alba on the right; the road to Ciudad Rodrigo leaves Salamanca southward by Aldea Tejada, the two Arapiles knolls stand in the middle, the Calvariza heights and La Peña to the north-east of them, and the woods through which the French came up lie to the east. The plan carries a scale of five miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the three allied positions: plan \"Battle of Salamanca\" (p. 716); the manoeuvres along the Douro and the Tormes and the battle (pp. 711–719)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Woods",
+      "points": [
+        [626, 156],
+        [698, 168],
+        [734, 264],
+        [746, 384],
+        [698, 492],
+        [602, 516],
+        [548, 480],
+        [578, 360],
+        [608, 264]
+      ],
+      "labelAt": [686, 204],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 715"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "La Peña",
+      "points": [
+        [434, 120],
+        [470, 108],
+        [488, 192],
+        [470, 312],
+        [440, 300],
+        [434, 204]
+      ],
+      "labelAt": [422, 102],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 714"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Lesser Arapiles",
+      "points": [
+        [428, 336],
+        [464, 330],
+        [470, 366],
+        [434, 372]
+      ],
+      "labelAt": [428, 386],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 715"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Greater Arapiles",
+      "points": [
+        [476, 378],
+        [518, 372],
+        [524, 408],
+        [482, 414]
+      ],
+      "labelAt": [584, 426],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 715"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Tormes",
+      "points": [
+        [104, 228],
+        [164, 204],
+        [269, 144],
+        [362, 78],
+        [494, 36],
+        [602, 14],
+        [686, 66],
+        [782, 168],
+        [830, 264],
+        [845, 312],
+        [854, 420],
+        [878, 528],
+        [896, 600]
+      ],
+      "labelAt": [470, 38],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [164, 216],
+        [158, 342],
+        [146, 468],
+        [134, 594]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [170, 222],
+        [482, 228],
+        [578, 300],
+        [698, 348],
+        [845, 312]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Salamanca",
+      "points": [[164, 210]],
+      "labelAt": [134, 186],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Santa Marta",
+      "points": [[269, 142]],
+      "labelAt": [212, 126],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Huerta",
+      "points": [[602, 12]],
+      "labelAt": [656, 12],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 714"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Calvarrasa de Arriba",
+      "points": [[482, 228]],
+      "labelAt": [578, 204],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 714"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arapiles",
+      "points": [[401, 374]],
+      "labelAt": [338, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 715"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Aldea Tejada",
+      "points": [[158, 342]],
+      "labelAt": [86, 366],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 715"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Alba de Tormes",
+      "points": [[845, 312]],
+      "labelAt": [848, 342],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 716"
+        },
+        {
+          "source": 0,
+          "locator": "p. 718"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Morning on the Arapiles",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allies, first position",
+          "kind": "infantry",
+          "points": [
+            [296, 180],
+            [368, 278]
+          ],
+          "labelAt": [338, 226],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 714"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Foy, Ferey",
+          "kind": "infantry",
+          "points": [
+            [452, 222],
+            [494, 270]
+          ],
+          "labelAt": [554, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 714–715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Maucune",
+          "kind": "infantry",
+          "points": [
+            [566, 310],
+            [569, 372]
+          ],
+          "labelAt": [620, 324],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [530, 324],
+            [504, 378]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wellington files to the right",
+          "points": [
+            [338, 264],
+            [290, 318],
+            [254, 346]
+          ],
+          "labelAt": [134, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After a week of marching and counter-marching along the Douro and the Tormes, in which Marmont outmarches the allies and keeps edging round their right toward the road to Ciudad Rodrigo, both armies cross the Tormes on July 21 and Wellington draws up south of Salamanca. Early on the 22nd Marmont pushes Foy and Ferey onto the Calvarrasa heights and the knoll of La Peña. Both sides race for the two Arapiles knolls: the French take the larger, southern one and put guns on it; the allies hold the other. While Marmont waits for his divisions to come up through the woods, Wellington files to the right and almost changes front to the rear, his left on the English Arapiles and his right at Aldea Tejada (Dodge pp. 712–715)."
+    },
+    {
+      "title": "The French left runs on",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allies, second position",
+          "kind": "infantry",
+          "points": [
+            [206, 360],
+            [350, 314]
+          ],
+          "labelAt": [242, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Foy, Ferey",
+          "kind": "infantry",
+          "points": [
+            [452, 222],
+            [494, 270]
+          ],
+          "labelAt": [554, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 714–715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Maucune",
+          "kind": "infantry",
+          "points": [
+            [566, 310],
+            [569, 372]
+          ],
+          "labelAt": [620, 324],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Clausel, Sarrut, Brennier",
+          "kind": "infantry",
+          "points": [
+            [434, 398],
+            [437, 492]
+          ],
+          "labelAt": [578, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bonnet",
+          "kind": "infantry",
+          "points": [
+            [476, 474],
+            [518, 450]
+          ],
+          "labelAt": [554, 466],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Thomières toward the Ciudad Rodrigo road",
+          "points": [
+            [500, 474],
+            [422, 534],
+            [326, 542],
+            [236, 518]
+          ],
+          "labelAt": [314, 588],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [482, 456],
+            [416, 386]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About noon Marmont, fearing that the allies will slip away before he can attack, sends Thomières' division westward along the southern heights to threaten the Ciudad Rodrigo road and puts Bonnet in against the village of Arapiles. About three o'clock Wellington sees that the march has opened a gap between the French centre and left, and at once prepares to fall upon Thomières with a heavy force and to move into the gap (Dodge p. 715)."
+    },
+    {
+      "title": "Wellington attacks",
+      "units": [
+        {
+          "side": 0,
+          "label": "Pakenham",
+          "kind": "infantry",
+          "points": [
+            [168, 426],
+            [188, 414]
+          ],
+          "labelAt": [98, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 716"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allied centre",
+          "kind": "infantry",
+          "points": [
+            [254, 450],
+            [392, 386]
+          ],
+          "labelAt": [278, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 716"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Thomières",
+          "kind": "infantry",
+          "points": [
+            [296, 538],
+            [368, 546]
+          ],
+          "labelAt": [350, 582],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 716–717"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Foy, Ferey",
+          "kind": "infantry",
+          "points": [
+            [452, 222],
+            [494, 270]
+          ],
+          "labelAt": [554, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 714–715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Maucune",
+          "kind": "infantry",
+          "points": [
+            [566, 310],
+            [569, 372]
+          ],
+          "labelAt": [620, 324],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Clausel, Sarrut, Brennier",
+          "kind": "infantry",
+          "points": [
+            [434, 398],
+            [437, 492]
+          ],
+          "labelAt": [578, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bonnet",
+          "kind": "infantry",
+          "points": [
+            [476, 474],
+            [518, 450]
+          ],
+          "labelAt": [554, 466],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [182, 432],
+            [224, 492],
+            [281, 528]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 716"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [326, 420],
+            [350, 480],
+            [362, 522]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 716"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pack",
+          "points": [
+            [446, 362],
+            [482, 386]
+          ],
+          "labelAt": [488, 354],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 716, 718"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Pakenham marches on the right parallel to the Ciudad Rodrigo road to head off Thomières, the centre moves forward to strike him in flank and cut him off, and Pack assaults the French Arapiles. About five Pakenham falls on Thomières' head of column, the cavalry charges on his left, and the French left is broken; Thomières is killed. Marmont, riding to his aid, is badly wounded, Bonnet after him, and Clausel takes command. In less than an hour the French manoeuvre has become a disaster (Dodge pp. 716–718)."
+    },
+    {
+      "title": "Clausel's counter-attack and the retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied centre",
+          "kind": "infantry",
+          "points": [
+            [254, 450],
+            [392, 386]
+          ],
+          "labelAt": [228, 414],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 718"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Foy, Ferey",
+          "kind": "infantry",
+          "points": [
+            [452, 222],
+            [494, 270]
+          ],
+          "labelAt": [554, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 714–715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Maucune",
+          "kind": "infantry",
+          "points": [
+            [566, 310],
+            [569, 372]
+          ],
+          "labelAt": [620, 324],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Clausel, Sarrut, Brennier",
+          "kind": "infantry",
+          "points": [
+            [434, 398],
+            [437, 492]
+          ],
+          "labelAt": [578, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bonnet",
+          "kind": "infantry",
+          "points": [
+            [476, 474],
+            [518, 450]
+          ],
+          "labelAt": [554, 466],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 715"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Clausel's counter-attack",
+          "points": [
+            [482, 458],
+            [434, 438],
+            [386, 430]
+          ],
+          "labelAt": [314, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "p. 718"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Retreat to Alba",
+          "points": [
+            [578, 384],
+            [698, 360],
+            [833, 319]
+          ],
+          "labelAt": [722, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 716"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 718–719"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Clausel will not yet retreat. Ferey comes over from Calvarrasa to support Bonnet, Maucune's fresh line rallies the broken brigades, Pack's assault is thrown back and for half an hour the allies are checked and Beresford is wounded. But Wellington brings up a division from his second line and the southern ridge is won; Ferey is mortally wounded, Maucune falls back behind the French Arapiles and Foy abandons Calvarrasa. Clausel draws in Foy and Maucune to cover the retreat to Alba, and the French get away over the Tormes. They have lost six thousand men, the allies a thousand fewer (Dodge pp. 718–719)."
+    }
+  ]
+}

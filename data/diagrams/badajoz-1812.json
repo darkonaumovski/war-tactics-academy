@@ -1,0 +1,512 @@
+{
+  "slug": "badajoz-1812",
+  "after": "Dodge, Napoleon, vol. 3 (1904), plan \"Badajoz\" (p. 415), with his account of the siege and the storm (pp. 414–416)",
+  "scaleNote": "Laid out after Dodge's plan: the walled town on the left bank of the Guadiana with the castle at its north-east corner above the river, the bridge-head and Fort San Cristóbal across the river, the bastion of San Vicente at the north-west, the outworks of Pardaleras to the west and Picurina and San Roque to the south-east, and the breaches by the Trinidad bastion on the south. The plan carries no scale or north point, so none is drawn. Elvas and the covering army lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+      "publisher": "Internet Archive",
+      "supplies": "The town, the outworks and the attacks: plan \"Badajoz\" (p. 415); the siege and the storm (pp. 414–416)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Guadiana",
+      "points": [
+        [620, 12],
+        [632, 138],
+        [638, 270],
+        [668, 366],
+        [692, 462],
+        [728, 582]
+      ],
+      "labelAt": [728, 438],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Badajoz",
+      "points": [
+        [410, 150],
+        [506, 96],
+        [584, 108],
+        [626, 180],
+        [641, 318],
+        [608, 380],
+        [482, 412],
+        [416, 360],
+        [401, 258]
+      ],
+      "labelAt": [506, 246],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Castle",
+      "points": [[596, 318]],
+      "labelAt": [584, 282],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 416"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "San Vicente",
+      "points": [[564, 108]],
+      "labelAt": [518, 66],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 416"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Pardaleras",
+      "points": [[374, 196]],
+      "labelAt": [296, 204],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 416"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Picurina",
+      "points": [[410, 454]],
+      "labelAt": [380, 486],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "San Roque",
+      "points": [[560, 430]],
+      "labelAt": [620, 428],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "San Cristóbal",
+      "points": [[734, 306]],
+      "labelAt": [770, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Bridge-head",
+      "points": [[672, 176]],
+      "labelAt": [752, 176],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 415"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Trinidad",
+      "points": [[452, 392]],
+      "labelAt": [380, 390],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 415"
+        },
+        {
+          "source": 0,
+          "locator": "p. 416"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Investment",
+      "units": [
+        {
+          "side": 0,
+          "label": "Beresford",
+          "kind": "infantry",
+          "points": [
+            [332, 504],
+            [482, 522]
+          ],
+          "labelAt": [302, 546],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 415"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Ciudad Rodrigo taken on January 19, 1812, Wellington moves the bulk of his army south and on March 16 appears before Badajoz with fifty thousand men, his siege material already gathered secretly at Elvas. On the 18th Beresford opens the parallels before Picurina and San Roque under the fire of San Cristóbal across the river, while Hill and Graham cover the siege against Erlon on the road to Cordova. The governor, Philippon, has made the place strong, though he lacks munitions (Dodge pp. 414–415)."
+    },
+    {
+      "title": "The breaches",
+      "units": [
+        {
+          "side": 0,
+          "label": "Leith",
+          "kind": "infantry",
+          "points": [
+            [776, 234],
+            [800, 354]
+          ],
+          "labelAt": [842, 354],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 415"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Beresford",
+          "kind": "infantry",
+          "points": [
+            [332, 504],
+            [482, 522]
+          ],
+          "labelAt": [302, 546],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 415"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Picurina stormed",
+          "points": [
+            [380, 510],
+            [404, 468]
+          ],
+          "labelAt": [236, 438],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 415–416"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A sally on March 19 is driven back, but the rains swell the Guadiana and carry away the bridges, and for a moment it seems that the siege must be raised for the third time. Leith comes up and invests San Cristóbal and the bridge-head on the right bank. On the night of March 24–25 Picurina is stormed, and the batteries go on with the breaching; early in April three breaches are practicable (Dodge pp. 415–416)."
+    },
+    {
+      "title": "The assault on the breaches",
+      "units": [
+        {
+          "side": 0,
+          "label": "Light Division",
+          "kind": "infantry",
+          "points": [
+            [216, 372],
+            [264, 372]
+          ],
+          "labelAt": [236, 344],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cole",
+          "kind": "infantry",
+          "points": [
+            [260, 432],
+            [296, 414]
+          ],
+          "labelAt": [212, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [272, 368],
+            [380, 360]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [302, 414],
+            [374, 396]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With Soult advancing from Cordova toward Llerena, time is precious, and Wellington storms the town at night with several columns from different sides. The main attack, by Cole's division and the Light Division, Craufurd's old command, goes in at the breaches by the Trinidad bastion; the defence is as heroic as the assault, which lasts for hours, and it fails with heavy loss (Dodge p. 416)."
+    },
+    {
+      "title": "The escalades",
+      "units": [
+        {
+          "side": 0,
+          "label": "Leith",
+          "kind": "infantry",
+          "points": [
+            [320, 60],
+            [362, 96]
+          ],
+          "labelAt": [260, 78],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Picton",
+          "kind": "infantry",
+          "points": [
+            [632, 468],
+            [650, 510]
+          ],
+          "labelAt": [602, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [398, 60],
+            [518, 54],
+            [614, 90]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [350, 102],
+            [368, 162]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Picton on the castle",
+          "points": [
+            [638, 468],
+            [626, 390],
+            [602, 330]
+          ],
+          "labelAt": [800, 522],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 415"
+            },
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Elsewhere the attacks succeed. Leith feints against Pardaleras and San Vicente and an entrance is made at San Vicente, while Picton escalades the castle; together they take the defenders of the breaches in the rear, and after murderous work on both sides the allies are masters of the town (Dodge p. 416)."
+    },
+    {
+      "title": "The sack",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Soult, two days late",
+          "points": [
+            [518, 600],
+            [506, 600],
+            [482, 558]
+          ],
+          "labelAt": [626, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 416"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Badajoz is pillaged in the worst sense of the word. The British have lost five thousand men in the siege, thirty-six hundred of them in the assault. Soult joins Erlon and pushes back Hill and Graham, but reaches the neighbourhood two days too late. With Ciudad Rodrigo and Badajoz, the two gates of Portugal, both lost early in 1812, the French pay for Marmont's and Soult's failure to work together (Dodge p. 416)."
+    }
+  ]
+}

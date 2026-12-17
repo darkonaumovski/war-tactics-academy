@@ -183,3 +183,20 @@ The tests' example of a battle without a diagram is now Salamanca (D7).
 - **Vitoria** on Dodge's plan of the basin (vol. 3 p. 743).
 
 The tests' example of a battle without a diagram is now Lützen (the second part of D7).
+
+**D7, second part, done.** Twelve diagrams for 1813–14, all after the plans in the fourth volume of Dodge's _Napoleon_ (1904, Internet Archive); Petre, named in the plan above, was not needed. In these studies the French are the first faction, side 0:
+
+- **Lützen** on his plan (vol. 4 p. 35).
+- **Bautzen** on his plan of May 21 (p. 75); the day of the Spree is told on the same ground.
+- **Gross Beeren** on his plan (p. 135).
+- **The Katzbach** on his plan (p. 140).
+- **Dresden** on his plan of August 27 (p. 156), printed sideways; Kulm lies off it and is told in the text.
+- **Dennewitz** on his plan (p. 184); Zahna lies off it.
+- **Leipzig** on his plan of October 18 (p. 259), with the days of the 16th and 19th on the same ground.
+- **Hanau** on his plan (p. 277).
+- **La Rothière** on his plan (p. 349), with Brienne at its edge.
+- **The Six Days** on his map "Montmirail-Etoges Country" (p. 373), printed sideways; Château-Thierry lies off it.
+- **Laon** on his plan (p. 424); the Aisne and Craonne lie off it and are told in the text.
+- **Arcis-sur-Aube** on his plan of March 21 (p. 448).
+
+With D7 done, every Napoleonic study has a diagram. The tests' example of a battle without a diagram is now Hastings.

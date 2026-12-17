@@ -1,0 +1,505 @@
+{
+  "slug": "six-days-campaign",
+  "after": "Dodge, Napoleon, vol. 4 (1904), map \"Montmirail-Etoges Country\" (p. 373), with his account of Champaubert, Montmirail, Château-Thierry and Vauchamps (pp. 362–377)",
+  "scaleNote": "Laid out after Dodge's map, which he prints sideways; turned upright, the high road runs from La Ferté in the west through Haute-Épine and Montmirail, then east past Vauchamps, Janvilliers and Fromentières to Champaubert and Étoges, with the Petit Morin below it, the road to Château-Thierry going off north from Haute-Épine and the road to Sézanne south from Champaubert. The map carries a scale of five miles but no north point, so none is drawn. Château-Thierry lies off the map to the north-west.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The country between Montmirail and Étoges and the positions of February 11 and 14: map \"Montmirail-Etoges Country\" (p. 373); the four combats (pp. 362–377)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Petit Morin",
+      "points": [
+        [7, 353],
+        [118, 359],
+        [248, 353],
+        [314, 386],
+        [444, 405],
+        [575, 412],
+        [667, 451],
+        [732, 490]
+      ],
+      "labelAt": [484, 431],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 369"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [7, 242],
+        [105, 255],
+        [255, 333],
+        [418, 310],
+        [588, 274],
+        [765, 327],
+        [993, 346]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [98, 111],
+        [107, 252]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [765, 327],
+        [725, 490]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montmirail",
+      "points": [[255, 333]],
+      "labelAt": [301, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 368"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Haute-Épine",
+      "points": [[102, 252]],
+      "labelAt": [46, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 370"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Marchais",
+      "points": [[170, 307]],
+      "labelAt": [183, 281],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 369"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vauchamps",
+      "points": [[418, 314]],
+      "labelAt": [392, 346],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 374"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Janvilliers",
+      "points": [[484, 255]],
+      "labelAt": [484, 229],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 375"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Champaubert",
+      "points": [[765, 327]],
+      "labelAt": [758, 359],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 366"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Étoges",
+      "points": [[928, 320]],
+      "labelAt": [941, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 373"
+        },
+        {
+          "source": 0,
+          "locator": "p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Champaubert",
+      "units": [
+        {
+          "side": 1,
+          "label": "Olsufiev",
+          "kind": "infantry",
+          "points": [
+            [745, 314],
+            [784, 331]
+          ],
+          "labelAt": [771, 281],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 366"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Marmont from Sézanne",
+          "points": [
+            [725, 490],
+            [752, 353]
+          ],
+          "labelAt": [601, 464],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 365–366"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "While Schwarzenberg presses toward Troyes, Blücher's army is strung out along the Marne road toward Paris: Sacken near La Ferté, Yorck at Château-Thierry, Olsufiev resting at Champaubert, Blücher himself back at Vertus. Napoleon marches north from the Seine through Sézanne over roads deep in mud, and on February 10 falls on Olsufiev at Champaubert. Surrounded and outnumbered, the Russians fight all day; fifteen hundred are killed and three thousand taken with twenty guns, and the Army of Silesia is cut in two (Dodge pp. 364–367)."
+    },
+    {
+      "title": "Montmirail",
+      "units": [
+        {
+          "side": 1,
+          "label": "Sacken",
+          "kind": "infantry",
+          "points": [
+            [39, 268],
+            [85, 314]
+          ],
+          "labelAt": [26, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yorck",
+          "kind": "infantry",
+          "points": [
+            [111, 183],
+            [150, 203]
+          ],
+          "labelAt": [105, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney, Ricard",
+          "kind": "infantry",
+          "points": [
+            [157, 297],
+            [193, 327]
+          ],
+          "labelAt": [118, 383],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [176, 203],
+            [203, 218]
+          ],
+          "labelAt": [235, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Guard on Haute-Épine",
+          "points": [
+            [222, 248],
+            [118, 255]
+          ],
+          "labelAt": [369, 271],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Sacken, ordered back on Montmirail, finds Nansouty across his road and tries to cut his way through by turning the French left, while Yorck is slowed by the roads from Château-Thierry. On February 11 Napoleon holds the junction of the roads with Ricard at Pomesson, Ney at Marchais and the Guard in the woods, lets Sacken think he is winning, and then sends the Guard with Ney at its head against Haute-Épine; Marchais is taken and retaken three times before the Russians are thrown out. Mortier and Friant drive Yorck back on Fontenelle (Dodge pp. 368–371)."
+    },
+    {
+      "title": "Château-Thierry",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Yorck and Sacken to Château-Thierry",
+          "points": [
+            [111, 242],
+            [98, 111]
+          ],
+          "labelAt": [294, 124],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 371–372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [144, 268],
+            [118, 137]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 12th the French follow toward Château-Thierry, hoping that Macdonald will hold the crossing of the Marne, but his orders have been delayed. Halfway there Nansouty's cavalry breaks Yorck's rearguard, and three thousand more men are lost before the allies get across the river and burn the bridges. On the 13th Napoleon rebuilds them and puts the army over, sending Mortier after the enemy toward Soissons (Dodge pp. 371–372)."
+    },
+    {
+      "title": "Vauchamps",
+      "units": [
+        {
+          "side": 1,
+          "label": "Blücher",
+          "kind": "infantry",
+          "points": [
+            [510, 268],
+            [536, 314]
+          ],
+          "labelAt": [575, 327],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 374"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Marmont and the Guard",
+          "points": [
+            [268, 331],
+            [405, 315]
+          ],
+          "labelAt": [314, 399],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 374"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Grouchy",
+          "points": [
+            [379, 203],
+            [575, 176],
+            [810, 255],
+            [850, 320]
+          ],
+          "labelAt": [575, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 375–376"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [542, 291],
+            [765, 329],
+            [928, 327]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 373"
+            },
+            {
+              "source": 0,
+              "locator": "p. 376"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Blücher, at last advancing, pushes Marmont back toward Montmirail. On February 14 Napoleon turns on him at Vauchamps. Recognizing whom he faces, Blücher retires in battalion squares along the road; past Janvilliers Grouchy breaks into his flank, and Drouot's guns follow the squares; Grouchy then rides round by farm roads and throws himself across the road near Champaubert, and the Prussians break through only in the dark. In the six days Blücher's army has lost some twenty thousand men (Dodge pp. 373–377)."
+    }
+  ]
+}

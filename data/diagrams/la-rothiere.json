@@ -1,0 +1,613 @@
+{
+  "slug": "la-rothiere",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of La Rothière\" (p. 349), with his account of the opening of the campaign of 1814, Brienne and La Rothière (pp. 330–351)",
+  "scaleNote": "Laid out after Dodge's plan, which is taller than it is wide: the Aube along the left with Brienne, Dienville and Unienville on it, the French line from Dienville through La Rothière and Chaumesnil to Morvilliers, the Ajou wood behind it, the Soulaines wood and La Chaise on the right, and the Beaulieu woods and Eclance in front, toward Trannes. The plan carries a scale of miles but no north point, so none is drawn. Saint-Dizier, Lesmont and Troyes lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the two lines: plan \"Battle of La Rothière\" (p. 349); Saint-Dizier, Brienne, La Rothière and the retreat (pp. 330–351)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Ajou wood",
+      "points": [
+        [397, 87],
+        [469, 77],
+        [489, 200],
+        [479, 313],
+        [428, 323],
+        [397, 200]
+      ],
+      "labelAt": [433, 56],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 348"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Soulaines wood",
+      "points": [
+        [623, 5],
+        [736, 5],
+        [736, 303],
+        [664, 323],
+        [592, 251],
+        [602, 97]
+      ],
+      "labelAt": [684, 103],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 348"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Beaulieu woods",
+      "points": [
+        [541, 477],
+        [613, 405],
+        [705, 457],
+        [705, 549],
+        [561, 559]
+      ],
+      "labelAt": [643, 528],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 348"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Aube",
+      "points": [
+        [279, 292],
+        [305, 333],
+        [325, 385],
+        [341, 436],
+        [356, 487],
+        [371, 539],
+        [387, 600]
+      ],
+      "labelAt": [300, 528],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 347"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [264, 164],
+        [315, 231],
+        [346, 292],
+        [407, 400],
+        [448, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [346, 292],
+        [500, 344],
+        [602, 323],
+        [736, 298]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brienne-le-Château",
+      "points": [[300, 180]],
+      "labelAt": [315, 154],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 338"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Rothière",
+      "points": [[407, 400]],
+      "labelAt": [430, 428],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 347"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dienville",
+      "points": [[341, 400]],
+      "labelAt": [300, 410],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 347"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chaumesnil",
+      "points": [[500, 344]],
+      "labelAt": [520, 359],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 347"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Morvilliers",
+      "points": [[546, 251]],
+      "labelAt": [530, 231],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 347"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Giberie",
+      "points": [[536, 426]],
+      "labelAt": [510, 438],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 348"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Chaise",
+      "points": [[684, 323]],
+      "labelAt": [695, 344],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 348"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maizières",
+      "points": [[443, 21]],
+      "labelAt": [489, 21],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 349"
+        },
+        {
+          "source": 0,
+          "locator": "p. 338"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Saint-Dizier",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Napoleon from Saint-Dizier",
+          "points": [
+            [592, 0],
+            [459, 21]
+          ],
+          "labelAt": [602, 58],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 336–337"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "With the allies over the Rhine and two armies converging on Paris, Napoleon takes the field in late January 1814 from Châlons and Vitry with what troops he has, and drives Landskoi's Russians out of Saint-Dizier. He learns that Blücher has passed on toward the Aube, with Sacken and Olsufiev heading for Brienne and the vital bridge at Lesmont, while Schwarzenberg comes on from the south and Mortier has fallen back on Troyes. He resolves to fall on Blücher before the two allied armies can join (Dodge pp. 330–337)."
+    },
+    {
+      "title": "Brienne",
+      "units": [
+        {
+          "side": 1,
+          "label": "Blücher in Brienne",
+          "kind": "infantry",
+          "points": [
+            [300, 167],
+            [327, 182]
+          ],
+          "labelAt": [325, 219],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 337"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Napoleon from Maizières",
+          "points": [
+            [443, 26],
+            [366, 118],
+            [320, 174]
+          ],
+          "labelAt": [433, 113],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 338"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Warned by captured dispatches, Blücher orders Sacken to break the Lesmont bridge and prepares to fall back on Trannes. About two on January 29 Napoleon reaches Maizières with only his van, is nearly captured by Pahlen's cavalry, and about four attacks Brienne. The French take the château, Blücher escaping from it with Gneisenau, but Olsufiev holds the old town until near midnight, when Blücher withdraws toward Trannes; each side has lost some three thousand men (Dodge pp. 337–339)."
+    },
+    {
+      "title": "La Rothière",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gérard",
+          "kind": "infantry",
+          "points": [
+            [346, 383],
+            [392, 390]
+          ],
+          "labelAt": [315, 364],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 347"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Victor",
+          "kind": "infantry",
+          "points": [
+            [407, 369],
+            [479, 349]
+          ],
+          "labelAt": [448, 331],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 347"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marmont",
+          "kind": "infantry",
+          "points": [
+            [515, 303],
+            [561, 264]
+          ],
+          "labelAt": [597, 272],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 347"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney, Oudinot",
+          "kind": "infantry",
+          "points": [
+            [356, 328],
+            [428, 313]
+          ],
+          "labelAt": [407, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 347"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Giulay",
+          "kind": "infantry",
+          "points": [
+            [320, 441],
+            [336, 477]
+          ],
+          "labelAt": [284, 462],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sacken and the Russians",
+          "kind": "infantry",
+          "points": [
+            [397, 472],
+            [500, 457]
+          ],
+          "labelAt": [448, 498],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 347"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wrede",
+          "kind": "infantry",
+          "points": [
+            [623, 303],
+            [684, 282]
+          ],
+          "labelAt": [695, 257],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Württemberg",
+          "kind": "infantry",
+          "points": [
+            [561, 451],
+            [592, 469]
+          ],
+          "labelAt": [623, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [438, 467],
+            [412, 407]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 347–348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [330, 457],
+            [341, 408]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [674, 308],
+            [525, 321]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Schwarzenberg's army comes up behind Blücher, and on February 1, as Napoleon is starting to fall back across the Aube, the allies attack in driving snow. The French stand on the defensive from Dienville through La Rothière and Chaumesnil to Morvilliers. Victor's cavalry charges the batteries in vain; the Russian infantry takes La Rothière and twenty-four guns of the Young Guard; Giulay presses on the Dienville bridge; Wrede's Bavarians come out of the Soulaines wood at La Chaise and break Marmont's over-extended line; and Württemberg takes La Giberie. A last attack on La Rothière after dark fails, and by eight the village is yielded (Dodge pp. 345–350)."
+    },
+    {
+      "title": "Retreat to Troyes",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Lesmont and Troyes",
+          "points": [
+            [351, 303],
+            [315, 231],
+            [264, 164]
+          ],
+          "labelAt": [356, 251],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 349"
+            },
+            {
+              "source": 0,
+              "locator": "p. 350"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At nine that night Napoleon retires with his army much broken, Marmont gallantly covering the retreat, and falls back over the Lesmont bridge toward Mortier at Troyes. Had Schwarzenberg supported Blücher and pursued, Dodge judges, the French could have been crushed there and then. Strategically and politically everything looks at its worst: Murat has joined the allies, Holland is overrun, and the Congress of Châtillon now demands still harder terms (Dodge pp. 330, 350–351)."
+    }
+  ]
+}

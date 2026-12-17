@@ -1,0 +1,570 @@
+{
+  "slug": "laon",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Laon\" (p. 424), with his account of the Aisne, Craonne and Laon (pp. 417–431)",
+  "scaleNote": "Laid out after Dodge's plan: the town of Laon on its hill in the middle, the suburbs of Vaux and St. Marcel at its foot, the road from Soissons coming up from the south-west through Étouvelle and Chivy, the road to Reims leaving south-east past Athies, the villages of Clacy, Semilly and Ardon before the hill, and the road to Belgium going off north. The plan carries a scale of two miles but no north point, so none is drawn. The Aisne, Berry-au-Bac and Craonne lie off the plan to the south.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The hill, the villages and the two lines: plan \"Battle of Laon\" (p. 424); the march to the Aisne, Craonne, Laon and Athies (pp. 417–431)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Laon hill",
+      "points": [
+        [274, 239],
+        [314, 213],
+        [394, 206],
+        [473, 219],
+        [500, 253],
+        [473, 306],
+        [394, 313],
+        [301, 306],
+        [267, 273]
+      ],
+      "labelAt": [400, 346],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 426"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [241, 599],
+        [247, 519],
+        [340, 386],
+        [447, 326],
+        [467, 226]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 425"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [467, 186],
+        [739, 200],
+        [952, 359]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 426"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [467, 186],
+        [547, 7]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [114, 100],
+        [367, 186]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Laon",
+      "points": [[467, 226]],
+      "labelAt": [513, 246],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Athies",
+      "points": [[706, 153]],
+      "labelAt": [739, 126],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 427"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Clacy",
+      "points": [[181, 359]],
+      "labelAt": [227, 356],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 427"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Semilly",
+      "points": [[340, 315]],
+      "labelAt": [290, 322],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 426"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ardon",
+      "points": [[447, 319]],
+      "labelAt": [500, 313],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 426"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Étouvelle",
+      "points": [[247, 535]],
+      "labelAt": [307, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 425"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mons",
+      "points": [[114, 443]],
+      "labelAt": [74, 446],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 427"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bruyères",
+      "points": [[633, 492]],
+      "labelAt": [686, 512],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 424"
+        },
+        {
+          "source": 0,
+          "locator": "p. 429"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The Aisne",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Over the Aisne at Berry-au-Bac",
+          "points": [
+            [859, 599],
+            [766, 505]
+          ],
+          "labelAt": [739, 572],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 418–420"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Leaving Macdonald and Oudinot on the Seine and turning against Blücher, Napoleon has Reims taken, fails to retake Soissons on March 5, and on the night of the 5th–6th has Nansouty seize the bridge over the Aisne at Berry-au-Bac by surprise, Blücher having posted his army to defend Vailly. To be master of Blücher's line of retreat toward Belgium he must hold the cross-roads at Laon; Blücher sees the move, starts his train for Laon and throws a force along the plateau toward Craonne to threaten the flank of the French column (Dodge pp. 417–420)."
+    },
+    {
+      "title": "Craonne",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Back on Laon",
+          "points": [
+            [633, 599],
+            [540, 426],
+            [473, 259]
+          ],
+          "labelAt": [633, 386],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 423"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On March 7 Woronzov holds the narrow plateau of Craonne in three lines with Sacken behind him, while Winzingerode tries to come round the French right by night roads and fails. Ney attacks too early and is saved by Victor, who is wounded; Grouchy is wounded too, and Woronzov's counter-attack throws the French down the slope. But Blücher, his turning columns not up, orders Sacken back on Laon, and at nightfall the French drive the Russians off the plateau. Each side loses some three thousand or more; Clausewitz calls it a brilliant rearguard fight (Dodge pp. 420–423)."
+    },
+    {
+      "title": "Laon",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [360, 233],
+            [454, 233]
+          ],
+          "labelAt": [394, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Winzingerode",
+          "kind": "infantry",
+          "points": [
+            [94, 313],
+            [141, 290]
+          ],
+          "labelAt": [74, 273],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sacken, Langeron",
+          "kind": "infantry",
+          "points": [
+            [154, 266],
+            [241, 226]
+          ],
+          "labelAt": [174, 213],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yorck, Kleist",
+          "kind": "infantry",
+          "points": [
+            [500, 126],
+            [666, 100]
+          ],
+          "labelAt": [580, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [214, 459],
+            [274, 426]
+          ],
+          "labelAt": [207, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mortier",
+          "kind": "infantry",
+          "points": [
+            [340, 399],
+            [434, 446]
+          ],
+          "labelAt": [400, 472],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 426"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [247, 572],
+            [247, 519]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 425"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [221, 412],
+            [188, 372]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 427"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [354, 372],
+            [380, 313]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 430"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Blücher now has nearly a hundred thousand men at Laon, and Napoleon, with thirty-five thousand, attacks him in front. Ney takes the defile of Étouvelle by night with a detachment of the Old Guard on its flank, but cannot rush the hill; by daylight Bülow holds the town and slopes, the Russians the right and Yorck and Kleist the left. In fog the French take Semilly and Ardon and draw up between Leuilly and Clacy, waiting for Marmont on the Reims road; Clacy and Mons are fought for all day, and a last assault by Curial and Meunier on the slopes is thrown back by artillery and the bayonet (Dodge pp. 424–430)."
+    },
+    {
+      "title": "Athies",
+      "units": [
+        {
+          "side": 0,
+          "label": "Marmont",
+          "kind": "infantry",
+          "points": [
+            [733, 200],
+            [793, 233]
+          ],
+          "labelAt": [819, 253],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 427"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [606, 140],
+            [713, 166]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 428"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ziethen's cavalry",
+          "points": [
+            [806, 106],
+            [886, 239]
+          ],
+          "labelAt": [899, 86],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 428"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Marmont's flight",
+          "points": [
+            [773, 226],
+            [952, 359]
+          ],
+          "labelAt": [872, 386],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 424"
+            },
+            {
+              "source": 0,
+              "locator": "p. 428"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Marmont has fought his way to Athies and his tired men bivouac. Blücher, who has learned from captured messages what Napoleon intends, brings Langeron and Sacken over to Yorck and Kleist, and after dark they fall on Marmont in close column without firing a shot while Ziethen's cavalry turns his right. The raw troops panic and flee as far as Festieux, losing their guns, the reserve park and three thousand prisoners. Napoleon renews the fight next day, then gives up and retires on Soissons; the whole march from Troyes to Laon has cost him twelve thousand men (Dodge pp. 427–431)."
+    }
+  ]
+}

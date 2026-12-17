@@ -1,0 +1,615 @@
+{
+  "slug": "gross-beeren",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Gross Beeren\" (p. 135), with his account of Oudinot's advance on Berlin and the battle (pp. 133–137)",
+  "scaleNote": "Laid out after Dodge's plan: the road from Trebbin running north-east through the woods past Gross Beeren toward Berlin in the middle, Arensdorf and the road to Potsdam on the left with the Russians and Swedes before Ruhlsdorf, and Blankenfelde and Jühnsdorf on the right by the lake of Rangsdorf; the ground between is cut up by woods and marshes. The plan carries a scale of four miles but no north point, so none is drawn. Berlin lies off the plan to the north and Wittenberg to the south.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the three columns: plan \"Battle of Gross Beeren\" (p. 135); Oudinot's advance and the battle (pp. 133–137)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "points": [
+        [69, 38],
+        [163, 13],
+        [325, 50],
+        [288, 113],
+        [250, 213],
+        [225, 313],
+        [113, 288],
+        [69, 188]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [325, 375],
+        [450, 313],
+        [600, 275],
+        [638, 363],
+        [538, 463],
+        [350, 488]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake of Rangsdorf",
+      "points": [
+        [838, 450],
+        [900, 338],
+        [913, 438],
+        [888, 538],
+        [825, 538]
+      ],
+      "labelAt": [788, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 134"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [288, 600],
+        [450, 375],
+        [625, 250],
+        [663, 100],
+        [625, 13]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [269, 419],
+        [225, 213],
+        [75, 44]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [800, 588],
+        [788, 463],
+        [794, 313],
+        [794, 25]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gross Beeren",
+      "points": [[625, 250]],
+      "labelAt": [700, 244],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Blankenfelde",
+      "points": [[850, 319]],
+      "labelAt": [888, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jühnsdorf",
+      "points": [[788, 463]],
+      "labelAt": [719, 475],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arensdorf",
+      "points": [[269, 419]],
+      "labelAt": [213, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ruhlsdorf",
+      "points": [[481, 138]],
+      "labelAt": [506, 113],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hennersdorf",
+      "points": [[669, 94]],
+      "labelAt": [738, 88],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        },
+        {
+          "source": 0,
+          "locator": "p. 136"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Potsdam",
+      "points": [[75, 44]],
+      "labelAt": [125, 31],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 135"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The advance on Berlin",
+      "units": [
+        {
+          "side": 1,
+          "label": "Russians and Swedes",
+          "kind": "infantry",
+          "points": [
+            [263, 134],
+            [413, 134]
+          ],
+          "labelAt": [288, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [606, 144],
+            [625, 206]
+          ],
+          "labelAt": [563, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tauenzien",
+          "kind": "infantry",
+          "points": [
+            [788, 335],
+            [863, 375]
+          ],
+          "labelAt": [900, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Reynier",
+          "points": [
+            [288, 600],
+            [400, 425]
+          ],
+          "labelAt": [400, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "points": [
+            [175, 600],
+            [275, 438]
+          ],
+          "labelAt": [163, 550],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bertrand",
+          "points": [
+            [800, 600],
+            [788, 488]
+          ],
+          "labelAt": [863, 563],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "When the armistice ends, Napoleon sends Oudinot with nearly seventy thousand men to take Berlin, Girard and Davout to help on his flanks. Bernadotte has ninety thousand, and Bülow will not hear of giving up the capital: the Army of the North takes post at Gross Beeren, Tauenzien on the left by the lake of Rangsdorf, Bülow astride the post road, the Russians and Swedes on the right. Oudinot comes on from Baruth in three columns, Bertrand on the right, Reynier in the centre, his own corps on the left, takes Trebbin on August 21 and pushes Bülow and Tauenzien back on the 22nd (Dodge pp. 133–135)."
+    },
+    {
+      "title": "Blankenfelde",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tauenzien",
+          "kind": "infantry",
+          "points": [
+            [788, 335],
+            [863, 375]
+          ],
+          "labelAt": [900, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bertrand",
+          "kind": "infantry",
+          "points": [
+            [756, 363],
+            [819, 419]
+          ],
+          "labelAt": [688, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [788, 431],
+            [823, 365]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 135–136"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 23rd the three columns advance without supporting each other: the ground is cut up by woods and marshes, the main roads all run toward Berlin, and there are no good cross-roads between them. Bertrand, marching on Blankenfelde through Jühnsdorf, is the first to make contact and finds Tauenzien defending the village so gallantly that he can make no headway (Dodge pp. 135–136)."
+    },
+    {
+      "title": "Gross Beeren",
+      "units": [
+        {
+          "side": 0,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [450, 338],
+            [575, 298]
+          ],
+          "labelAt": [488, 281],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [606, 144],
+            [625, 206]
+          ],
+          "labelAt": [563, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [294, 406],
+            [350, 344]
+          ],
+          "labelAt": [375, 388],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [575, 298],
+            [615, 260]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [615, 206],
+            [623, 244]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot's van",
+          "points": [
+            [350, 344],
+            [450, 300],
+            [538, 275]
+          ],
+          "labelAt": [319, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Reynier and the Saxons strike Bülow's van at Gross Beeren and drive it from the village. While his men are getting their dinner, Bülow falls on him with the main body and hustles him out with the loss of three thousand men; many Saxons desert. The head of Oudinot's column turns toward the cannonade but can only cover Reynier's withdrawal, and the French cavalry west of the village is charged in flank by the Prussians (Dodge p. 136)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Oudinot to Wittenberg",
+          "points": [
+            [450, 338],
+            [363, 488],
+            [288, 600]
+          ],
+          "labelAt": [450, 550],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [788, 413],
+            [798, 525],
+            [800, 600]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 135"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Learning of the defeat of his centre, Oudinot retreats on Wittenberg, the nearest point of the Elbe but away from his communications with Napoleon; Bernadotte does not follow him up with his cavalry. Girard, coming from Magdeburg unaware of the defeat, is beaten at Hagelberg on the 27th, and Davout, whose advance from Hamburg depended on Oudinot's, falls back. By the 31st the Army of the North has followed to Treuenbrietzen, and the raw Prussian levies have found their confidence (Dodge pp. 136–137)."
+    }
+  ]
+}

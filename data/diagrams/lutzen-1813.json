@@ -1,0 +1,645 @@
+{
+  "slug": "lutzen-1813",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Lützen\" (p. 35), with his account of the advance and the battle (pp. 26–42)",
+  "scaleNote": "Laid out after Dodge's plan: Lützen at the top, the group of villages three miles south of it, Starsiedl, Kaja, Rahna and Klein and Gross Görschen, with the French line through them and the allied line behind a ridge to the south, Eisdorf and Kitzen on the Flossgraben to the east, and Pegau on the Elster at the bottom right. The plan carries a scale of five miles but no north point, so none is drawn. Leipzig lies off the plan to the north-east.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The villages and the two lines: plan \"Battle of Lützen\" (p. 35); the advance on Leipzig, the battle and the pursuit (pp. 26–42)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Flossgraben",
+      "points": [
+        [444, 50],
+        [456, 139],
+        [481, 189],
+        [557, 214],
+        [607, 233],
+        [651, 258],
+        [645, 315],
+        [633, 378],
+        [626, 454],
+        [620, 529],
+        [633, 567]
+      ],
+      "labelAt": [683, 466],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [242, 170],
+        [393, 57],
+        [456, 0]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [217, 233],
+        [355, 246],
+        [469, 231],
+        [595, 237],
+        [784, 233]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lützen",
+      "points": [[393, 57]],
+      "labelAt": [444, 50],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Starsiedl",
+      "points": [[359, 275]],
+      "labelAt": [330, 252],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kaja",
+      "points": [[466, 231]],
+      "labelAt": [431, 202],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rahna",
+      "points": [[475, 287]],
+      "labelAt": [441, 355],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gross Görschen",
+      "points": [[522, 290]],
+      "labelAt": [570, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Klein Görschen",
+      "points": [[529, 249]],
+      "labelAt": [570, 183],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Eisdorf",
+      "points": [[597, 239]],
+      "labelAt": [597, 258],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 34"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kitzen",
+      "points": [[662, 256]],
+      "labelAt": [731, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 37"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Werben",
+      "points": [[668, 412]],
+      "labelAt": [714, 416],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 30"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pegau",
+      "points": [[742, 561]],
+      "labelAt": [733, 592],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 30"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gosserau",
+      "points": [[261, 265]],
+      "labelAt": [236, 221],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 35"
+        },
+        {
+          "source": 0,
+          "locator": "p. 37"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The advance on Leipzig",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [368, 292],
+            [444, 280],
+            [513, 287]
+          ],
+          "labelAt": [381, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lauriston and the emperor toward Leipzig",
+          "points": [
+            [399, 50],
+            [431, 19],
+            [456, 0]
+          ],
+          "labelAt": [620, 82],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 31"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allies over the Elster",
+          "points": [
+            [742, 554],
+            [620, 479],
+            [513, 401]
+          ],
+          "labelAt": [733, 504],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 30"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Napoleon's new army joins Eugene on the Saale on April 28, 1813, and moves on Leipzig, its corps echeloned on the roads from Naumburg; on May 1 Ney occupies Lützen, Starsiedl and Kaja, and Bessières is killed in a skirmish at the Rippach. Wanting cavalry, Napoleon does not know that the allies, about seventy thousand under Wittgenstein, have crossed the Elster near Pegau in the night to strike his right flank on the march. On the morning of May 2 he rides with Lauriston toward Leipzig (Dodge pp. 26–31)."
+    },
+    {
+      "title": "Surprise at Gross-Görschen",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [368, 292],
+            [444, 280],
+            [513, 287]
+          ],
+          "labelAt": [381, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied line",
+          "kind": "infantry",
+          "points": [
+            [368, 393],
+            [481, 378],
+            [582, 365]
+          ],
+          "labelAt": [462, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 30"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [481, 378],
+            [494, 309]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [412, 384],
+            [393, 315]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Shortly after eleven the cannonade breaks out behind him, where Ney's divisions are cooking their dinner in the villages, three miles south of Lützen. Blücher attacks sharply in first line, but the allies come on in successive waves and Winzingerode's cavalry is slow; Ney's conscripts hold with astonishing constancy, and Gross and Klein Görschen, Rahna and Kaja are taken and retaken. Napoleon changes his plan at once: Eugene and Macdonald are to come in on Ney's left, Marmont on his right, Bertrand against the allied left, and the Guard to the centre (Dodge pp. 31–36)."
+    },
+    {
+      "title": "Concentration at Kaja",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [368, 292],
+            [444, 280],
+            [513, 287]
+          ],
+          "labelAt": [381, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Allied line",
+          "kind": "infantry",
+          "points": [
+            [368, 393],
+            [481, 378],
+            [582, 365]
+          ],
+          "labelAt": [462, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 30"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marmont",
+          "kind": "infantry",
+          "points": [
+            [330, 277],
+            [355, 287]
+          ],
+          "labelAt": [267, 302],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 36"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugene, Macdonald",
+          "kind": "infantry",
+          "points": [
+            [605, 234],
+            [660, 252]
+          ],
+          "labelAt": [721, 202],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bertrand",
+          "kind": "infantry",
+          "points": [
+            [248, 277],
+            [257, 340]
+          ],
+          "labelAt": [248, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Drouot's guns",
+          "kind": "artillery",
+          "points": [[381, 258]],
+          "labelAt": [318, 176],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 38"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Young Guard on Kaja",
+          "points": [
+            [444, 176],
+            [459, 214]
+          ],
+          "labelAt": [507, 151],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 38"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Past two Marmont comes in at Starsiedl and his squares beat off the allied horse; Eugene's head arrives from Leipzig at Kitzen and checks the Russian grenadiers, and about four Bertrand appears at Gosserau and Pobles on the allied left. About five, when Kaja is lost for the third time, Napoleon sends Mortier with sixteen battalions of the Young Guard against it and has Drouot form a battery of eighty guns on the hill behind Starsiedl, with the Old Guard in echelon behind. Kaja is retaken and the Prussians fall back behind Gross Görschen (Dodge pp. 36–38)."
+    },
+    {
+      "title": "Nightfall",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [368, 292],
+            [444, 280],
+            [513, 287]
+          ],
+          "labelAt": [381, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Blücher's charge in the dark",
+          "points": [
+            [381, 378],
+            [368, 309]
+          ],
+          "labelAt": [292, 416],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "p. 39"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Retreat over the Flossgraben",
+          "points": [
+            [519, 378],
+            [620, 479],
+            [733, 554]
+          ],
+          "labelAt": [532, 529],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 35"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39–40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After six Macdonald debouches from Eisdorf on the allied right, and the Russian reserve can win the Prussians only a short halt between Gross Görschen and the Flossgraben. After dark Blücher's cavalry rides blindly into the French lines and causes a moment's panic before it is driven off. In the night the allies recross the Flossgraben and retreat behind the Elbe; for lack of cavalry the French pursuit achieves little. Dodge cites Berndt for losses of thirteen thousand French and ten thousand allies (Dodge pp. 38–42)."
+    }
+  ]
+}

@@ -43,16 +43,18 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D6 and the Peninsula from D7, and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D7 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
     "alesia",
+    "arcis-sur-aube",
     "arcole",
     "aspern-essling",
     "austerlitz",
     "badajoz-1812",
     "bailen-1808",
+    "bautzen",
     "berezina",
     "bibracte",
     "borodino",
@@ -62,6 +64,8 @@ it("draws the battles of batches D0 to D6 and the Peninsula from D7, and leaves 
     "castiglione",
     "corunna-1809",
     "cynoscephalae",
+    "dennewitz",
+    "dresden",
     "dyrrhachium",
     "eckmuhl",
     "eylau",
@@ -69,14 +73,21 @@ it("draws the battles of batches D0 to D6 and the Peninsula from D7, and leaves 
     "gaugamela",
     "gergovia",
     "granicus",
+    "gross-beeren",
+    "hanau",
     "hydaspes",
     "ilerda",
     "ilipa",
     "issus",
     "jena-auerstedt",
+    "katzbach",
+    "la-rothiere",
     "lake-trasimene",
+    "laon",
+    "leipzig",
     "ligny",
     "lodi",
+    "lutzen-1813",
     "maloyaroslavets",
     "marengo",
     "metaurus",
@@ -89,6 +100,7 @@ it("draws the battles of batches D0 to D6 and the Peninsula from D7, and leaves 
     "rivoli",
     "sabis",
     "salamanca-1812",
+    "six-days-campaign",
     "smolensk-1812",
     "talavera-1809",
     "toulon",
@@ -101,7 +113,7 @@ it("draws the battles of batches D0 to D6 and the Peninsula from D7, and leaves 
     "zama",
     "zurich-1799",
   ]);
-  expect(diagramFor("lutzen-1813")).toBeUndefined();
+  expect(diagramFor("hastings")).toBeUndefined();
 });
 
 it("draws a north arrow only where the diagram knows its orientation", () => {

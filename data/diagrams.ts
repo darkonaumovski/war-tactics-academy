@@ -51,6 +51,18 @@ import badajoz1812 from "./diagrams/badajoz-1812.json" with { type: "json" };
 import salamanca1812 from "./diagrams/salamanca-1812.json" with { type: "json" };
 import burgos1812 from "./diagrams/burgos-1812.json" with { type: "json" };
 import vitoria1813 from "./diagrams/vitoria-1813.json" with { type: "json" };
+import lutzen1813 from "./diagrams/lutzen-1813.json" with { type: "json" };
+import bautzen from "./diagrams/bautzen.json" with { type: "json" };
+import grossBeeren from "./diagrams/gross-beeren.json" with { type: "json" };
+import katzbach from "./diagrams/katzbach.json" with { type: "json" };
+import dresden from "./diagrams/dresden.json" with { type: "json" };
+import dennewitz from "./diagrams/dennewitz.json" with { type: "json" };
+import leipzig from "./diagrams/leipzig.json" with { type: "json" };
+import hanau from "./diagrams/hanau.json" with { type: "json" };
+import laRothiere from "./diagrams/la-rothiere.json" with { type: "json" };
+import sixDaysCampaign from "./diagrams/six-days-campaign.json" with { type: "json" };
+import laon from "./diagrams/laon.json" with { type: "json" };
+import arcisSurAube from "./diagrams/arcis-sur-aube.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -111,4 +123,16 @@ export const diagrams = [
   salamanca1812,
   burgos1812,
   vitoria1813,
+  lutzen1813,
+  bautzen,
+  grossBeeren,
+  katzbach,
+  dresden,
+  dennewitz,
+  leipzig,
+  hanau,
+  laRothiere,
+  sixDaysCampaign,
+  laon,
+  arcisSurAube,
 ];

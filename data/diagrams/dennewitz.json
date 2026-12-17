@@ -1,0 +1,453 @@
+{
+  "slug": "dennewitz",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Dennewitz\" (p. 184), with his account of Ney's march and the battle (pp. 182–185)",
+  "scaleNote": "Laid out after Dodge's plan: the brook through Dennewitz and Rohrbeck running east to Jüterbog in the upper right, the roads from Wittenberg, Seyda and Schweinitz coming up from the west and south-west, and Öhna on the Schweinitz road in the south. The plan carries a scale of three miles but no north point, so none is drawn. Wittenberg, Zahna and Torgau lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the columns: plan \"Battle of Dennewitz\" (p. 184); Ney's orders, Zahna and the battle (pp. 182–185)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "points": [
+        [466, 136],
+        [494, 218],
+        [630, 252],
+        [834, 258]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [140, 211],
+        [494, 224],
+        [738, 150],
+        [820, 143]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [249, 462],
+        [466, 231]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [303, 544],
+        [507, 435],
+        [657, 245],
+        [820, 143]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jüterbog",
+      "points": [[820, 143]],
+      "labelAt": [806, 95],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 183"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dennewitz",
+      "points": [[505, 204]],
+      "labelAt": [534, 177],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        },
+        {
+          "source": 0,
+          "locator": "p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rohrbeck",
+      "points": [[657, 238]],
+      "labelAt": [711, 224],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Öhna",
+      "points": [[507, 435]],
+      "labelAt": [562, 456],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Ney takes command",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tauenzien",
+          "kind": "infantry",
+          "points": [
+            [494, 106],
+            [657, 120]
+          ],
+          "labelAt": [575, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Russians and Swedes",
+          "kind": "infantry",
+          "points": [
+            [262, 279],
+            [317, 265]
+          ],
+          "labelAt": [222, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Ney from Wittenberg",
+          "points": [
+            [140, 218],
+            [303, 224]
+          ],
+          "labelAt": [188, 184],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After Oudinot's defeat Napoleon sends Ney to take his place, with orders that are practically absolute to march on Berlin: Ney is to be at Baruth on September 6, where the emperor will have a corps at Luckau to connect with him, and the Cossacks and landwehr in his way, Napoleon tells him, will retire as he approaches. Ney reaches Wittenberg on September 3 with fifty thousand men and sets out by Jüterbog toward the rendezvous. Dodge holds Napoleon clearly responsible for what follows (Dodge pp. 182–185)."
+    },
+    {
+      "title": "Zahna",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tauenzien",
+          "kind": "infantry",
+          "points": [
+            [494, 106],
+            [657, 120]
+          ],
+          "labelAt": [575, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Tauenzien falls back",
+          "points": [
+            [140, 136],
+            [344, 106]
+          ],
+          "labelAt": [222, 163],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On September 5 Ney beats Tauenzien, on Bernadotte's left, at Zahna and reaches Seyda. On the 6th he moves on Jüterbog in one long column, Bertrand leading, Reynier and Oudinot behind, although Bernadotte has stood for two weeks astride the road from Wittenberg to Berlin and the march exposes the French left flank to him; Ney does nothing to guard against an attack (Dodge pp. 183–184)."
+    },
+    {
+      "title": "Dennewitz",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tauenzien",
+          "kind": "infantry",
+          "points": [
+            [494, 106],
+            [657, 120]
+          ],
+          "labelAt": [575, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [507, 326],
+            [616, 347],
+            [711, 313]
+          ],
+          "labelAt": [725, 354],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Russians and Swedes",
+          "kind": "infantry",
+          "points": [
+            [262, 279],
+            [317, 265]
+          ],
+          "labelAt": [222, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bertrand",
+          "kind": "infantry",
+          "points": [
+            [480, 261],
+            [562, 279]
+          ],
+          "labelAt": [439, 299],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Reynier",
+          "kind": "infantry",
+          "points": [
+            [256, 456],
+            [330, 394]
+          ],
+          "labelAt": [208, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [398, 503],
+            [480, 456]
+          ],
+          "labelAt": [371, 537],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [494, 272],
+            [602, 184]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [562, 333],
+            [514, 288]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Toward noon Bertrand strikes Tauenzien near Dennewitz and takes the heights beyond, until Bülow appears on his left. With fifteen thousand men against forty thousand he holds on until Reynier comes up and forms a crotchet to face Bülow; the Russians and Swedes come in to support Bülow, and Oudinot to support Reynier. For a while it looks like a French victory, but Bertrand is overwhelmed by Tauenzien and Bülow while still clinging to Dennewitz (Dodge p. 184)."
+    },
+    {
+      "title": "Collapse",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Retreat on Torgau",
+          "points": [
+            [466, 435],
+            [385, 490],
+            [303, 544]
+          ],
+          "labelAt": [222, 503],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 184"
+            },
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "To hold Dennewitz Ney tries to shift part of Reynier's and Oudinot's corps to the right; in the movement the Saxons lose their heads, and they and the Bavarians are completely routed. Bernadotte comes up in the afternoon but does not engage; Bülow is the hero of the day. Cut off from Wittenberg, Ney retreats in disorder on Torgau with the loss of fifteen thousand men, half of them prisoners. The defeat ends the projects on Berlin and opens the lower Elbe to Bernadotte (Dodge pp. 184–185)."
+    }
+  ]
+}

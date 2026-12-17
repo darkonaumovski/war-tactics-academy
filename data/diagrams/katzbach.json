@@ -1,0 +1,608 @@
+{
+  "slug": "katzbach",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of the Katzbach\" (p. 140), with his account of the end of the armistice campaign in Silesia and the battle (pp. 130–141)",
+  "scaleNote": "Laid out after Dodge's plan: the Katzbach running from Goldberg in the west past Krain to Liegnitz in the north-east, the Raging Neisse coming down from Jauer to join it near Krain, the Weinberg and the plateau of Janowitz between the two streams, and Hennersdorf and Schönau to the south. The plan carries a scale of four miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The streams, the plateau and the columns: plan \"Battle of the Katzbach\" (p. 140); Macdonald's advance and defeat (pp. 137–141)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Weinberg",
+      "points": [
+        [525, 187],
+        [613, 154],
+        [701, 187],
+        [701, 297],
+        [635, 352],
+        [547, 330],
+        [536, 253]
+      ],
+      "labelAt": [618, 270],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Katzbach",
+      "points": [
+        [162, 325],
+        [327, 297],
+        [459, 281],
+        [514, 286],
+        [569, 209],
+        [657, 143],
+        [756, 55]
+      ],
+      "labelAt": [569, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Raging Neisse",
+      "points": [
+        [794, 517],
+        [756, 468],
+        [679, 429],
+        [613, 402],
+        [547, 352],
+        [523, 297]
+      ],
+      "labelAt": [701, 402],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [162, 321],
+        [481, 143],
+        [756, 50]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [162, 321],
+        [525, 407],
+        [794, 512]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Liegnitz",
+      "points": [[750, 50]],
+      "labelAt": [800, 28],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Goldberg",
+      "points": [[162, 321]],
+      "labelAt": [129, 347],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Krain",
+      "points": [[520, 289]],
+      "labelAt": [552, 317],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Janowitz",
+      "points": [[602, 234]],
+      "labelAt": [657, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 139"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hennersdorf",
+      "points": [[536, 449]],
+      "labelAt": [514, 479],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jauer",
+      "points": [[794, 512]],
+      "labelAt": [811, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Schönau",
+      "points": [[195, 561]],
+      "labelAt": [250, 567],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 140"
+        },
+        {
+          "source": 0,
+          "locator": "p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Napoleon leaves",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gérard",
+          "kind": "infantry",
+          "points": [
+            [360, 264],
+            [437, 288]
+          ],
+          "labelAt": [398, 317],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lauriston",
+          "kind": "infantry",
+          "points": [
+            [360, 385],
+            [409, 374]
+          ],
+          "labelAt": [360, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Napoleon to Dresden",
+          "points": [
+            [162, 321],
+            [8, 308]
+          ],
+          "labelAt": [74, 286],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "When the armistice ends Blücher advances from Silesia and throws Macdonald back, but as soon as Napoleon comes out against him he retires behind the Katzbach, as the allied plan prescribes. With Schwarzenberg approaching Dresden, Napoleon hurries back there, leaving Macdonald to push Blücher beyond Jauer and then wait for him in one concentrated body. A misunderstood order sends Souham's corps off toward Dresden, and Macdonald loses August 24 and 25 waiting for it to return, while Blücher, guessing from captured dispatches that Napoleon has gone, resolves to attack (Dodge pp. 137–138)."
+    },
+    {
+      "title": "The advance",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Puthod and Ledru",
+          "points": [
+            [217, 429],
+            [184, 523]
+          ],
+          "labelAt": [129, 484],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lauriston",
+          "points": [
+            [382, 380],
+            [514, 435]
+          ],
+          "labelAt": [360, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gérard by Krain",
+          "points": [
+            [415, 281],
+            [519, 289],
+            [558, 273]
+          ],
+          "labelAt": [393, 242],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Souham",
+          "points": [
+            [712, 61],
+            [624, 132],
+            [541, 231]
+          ],
+          "labelAt": [701, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 138–139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On August 26 Macdonald advances blindly, in heavy rain, in five columns over sixteen miles of front, the very reverse of his orders: Puthod and Ledru by Schönau, Lauriston against Langeron at Hennersdorf, Gérard from Goldberg across both streams to climb the Weinberg by Krain, Souham round by Liegnitz to fall on the allied right, and Sébastiani up the Raging Neisse to keep them in touch. Finding too much water at Liegnitz, Souham crosses higher up, on Sébastiani's road. Blücher halts his own advance and draws Yorck back to let the French come up onto the plateau (Dodge p. 138)."
+    },
+    {
+      "title": "The plateau",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gérard",
+          "kind": "infantry",
+          "points": [
+            [360, 264],
+            [437, 288]
+          ],
+          "labelAt": [398, 317],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yorck",
+          "kind": "infantry",
+          "points": [
+            [613, 352],
+            [657, 319]
+          ],
+          "labelAt": [657, 358],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sacken",
+          "kind": "infantry",
+          "points": [
+            [679, 319],
+            [723, 286]
+          ],
+          "labelAt": [756, 286],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Langeron",
+          "kind": "infantry",
+          "points": [
+            [558, 435],
+            [613, 418]
+          ],
+          "labelAt": [624, 451],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lauriston",
+          "kind": "infantry",
+          "points": [
+            [360, 385],
+            [409, 374]
+          ],
+          "labelAt": [360, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [624, 336],
+            [552, 297]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [701, 297],
+            [613, 248]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [574, 427],
+            [470, 402]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About three, seeing the two French masses separated, Blücher leaves Langeron to cover Jauer and sends Yorck against Gérard and Sacken against Souham and Sébastiani on the plateau of Janowitz. In a storm that makes the muskets almost useless, Gérard's head is met by Yorck's attack near the top, Sacken shakes the open French left, and a charge of the Prussian centre hurls Gérard back into the ravine, where horse and foot are packed together like sheep in a pen; Souham, coming up, only adds to the crush. At Hennersdorf the Russians beat off Lauriston twice and by five drive him out (Dodge pp. 139–140)."
+    },
+    {
+      "title": "Retreat over the floods",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [514, 297],
+            [327, 297],
+            [151, 325]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Back to Goldberg",
+          "points": [
+            [393, 391],
+            [162, 336]
+          ],
+          "labelAt": [261, 402],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 140"
+            },
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The rain swells every stream and carries away the bridges. Lauriston barely gets back to Goldberg and next day to Löwenberg; Puthod's detached division is cut off. Macdonald retreats in bad order on the one bridge left at Bunzlau, having lost a hundred guns, three hundred wagons and over twenty thousand men. Dodge judges that he had defeated himself by careless conduct; from now on Blücher is a marked feature of the war against Napoleon (Dodge p. 141)."
+    }
+  ]
+}

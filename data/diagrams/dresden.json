@@ -1,0 +1,732 @@
+{
+  "slug": "dresden",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Dresden, August 27\" (p. 156), with his account of the return to Dresden, the two days and Kulm (pp. 143–171)",
+  "scaleNote": "Laid out after Dodge's plan of the second day, which he prints sideways; turned upright, Dresden and the Neustadt stand on the Elbe at the top centre, the Weisseritz comes down the Tharandt defile from Potschappel to the river below the town, the Grosser Garten lies south-east of the walls, and the allied semicircle runs over the slopes from Gorbitz through Plauen, Räcknitz and Leubnitz to Reisch, with the road to Pirna on the right. The plan carries a scale of two miles but no north point, so none is drawn. Königstein, Kulm and the passes of the Erzgebirge lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The city, the works and the two lines: plan \"Battle of Dresden, August 27\" (p. 156); the march back, the two days and the disaster at Kulm (pp. 143–171)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Elbe",
+      "points": [
+        [310, 4],
+        [335, 43],
+        [360, 80],
+        [434, 93],
+        [484, 136],
+        [533, 167],
+        [583, 155],
+        [644, 173],
+        [706, 216],
+        [756, 266],
+        [805, 328],
+        [855, 402],
+        [886, 452]
+      ],
+      "labelAt": [644, 148],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Weisseritz",
+      "points": [
+        [199, 377],
+        [286, 340],
+        [360, 309],
+        [391, 266],
+        [385, 204],
+        [366, 142]
+      ],
+      "labelAt": [249, 396],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 152"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Grosser Garten",
+      "points": [
+        [533, 231],
+        [607, 231],
+        [614, 278],
+        [539, 285]
+      ],
+      "labelAt": [607, 210],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 153"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [131, 235],
+        [317, 223],
+        [434, 204]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [546, 210],
+        [657, 278],
+        [756, 377],
+        [873, 575]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dresden",
+      "points": [[502, 198]],
+      "labelAt": [471, 161],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Plauen",
+      "points": [[440, 288]],
+      "labelAt": [397, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 157"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Räcknitz",
+      "points": [[508, 315]],
+      "labelAt": [508, 297],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 157"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Strehlen",
+      "points": [[607, 309]],
+      "labelAt": [620, 328],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 158"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Leubnitz",
+      "points": [[614, 375]],
+      "labelAt": [644, 417],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 156"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gorbitz",
+      "points": [[317, 223]],
+      "labelAt": [366, 231],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 157"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Potschappel",
+      "points": [[218, 346]],
+      "labelAt": [168, 367],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 157"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pirna",
+      "points": [[873, 575]],
+      "labelAt": [830, 581],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 156"
+        },
+        {
+          "source": 0,
+          "locator": "p. 159"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Back to Dresden",
+      "units": [
+        {
+          "side": 0,
+          "label": "St. Cyr",
+          "kind": "infantry",
+          "points": [
+            [459, 231],
+            [558, 239]
+          ],
+          "labelAt": [434, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 144"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Guard from Stolpen",
+          "points": [
+            [805, 118],
+            [632, 142],
+            [546, 177]
+          ],
+          "labelAt": [793, 93],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 145–146"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [434, 600],
+            [459, 377]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [644, 600],
+            [644, 402]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "While Napoleon is in Silesia the Army of the Sovereigns, some two hundred thousand men, crosses the Erzgebirge and closes on Dresden, held by St. Cyr with twenty-five thousand. At Stolpen on August 25 Napoleon gives up his plan to fall on their rear through Königstein, leaves that errand to Vandamme, and marches straight for the city; the Guard covers eighty-seven miles in seventy-two hours. The allies, waiting for their Austrians, put off their attack until the afternoon of the 26th, and the delay saves the French (Dodge pp. 143–150)."
+    },
+    {
+      "title": "The Allied assault",
+      "units": [
+        {
+          "side": 0,
+          "label": "St. Cyr",
+          "kind": "infantry",
+          "points": [
+            [459, 231],
+            [558, 239]
+          ],
+          "labelAt": [434, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Barclay",
+          "points": [
+            [682, 278],
+            [583, 214]
+          ],
+          "labelAt": [756, 241],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kleist",
+          "points": [
+            [607, 315],
+            [558, 241]
+          ],
+          "labelAt": [644, 359],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Colloredo, Liechtenstein",
+          "points": [
+            [459, 328],
+            [471, 260]
+          ],
+          "labelAt": [372, 377],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About four on August 26 the allies attack all along the line in five columns. Barclay advances with his right on the Elbe and is stopped by the cross fire of a redoubt and a battery over the river; Kleist's Prussians take the Grosser Garten but are twice thrown back from the next redoubt; Colloredo and Liechtenstein take one of the lunettes but cannot pass the town wall; Giulay and Metzko push in west of the Weisseritz. Every assault breaks on the artillery and musketry from the walls (Dodge pp. 153–154)."
+    },
+    {
+      "title": "The counterattack",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Mortier",
+          "points": [
+            [570, 210],
+            [657, 231]
+          ],
+          "labelAt": [713, 244],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "points": [
+            [471, 231],
+            [447, 278]
+          ],
+          "labelAt": [409, 229],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat",
+          "points": [
+            [397, 179],
+            [329, 216]
+          ],
+          "labelAt": [335, 161],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About six the French reserves go out. Mortier with two divisions of the Young Guard surprises the Russians and drives them back on Striesen; Ney with two more retakes the Feldschlösschen and the lost lunette, and the Austrians fall back to the line Plauen–Räcknitz; a division of St. Cyr's pushes the Prussians back to Strehlen; and Murat with Latour-Maubourg's cavalry regains all that Giulay and Metzko had taken. With seventy thousand men Napoleon has held off and beaten a hundred and fifty thousand (Dodge pp. 154–155)."
+    },
+    {
+      "title": "The wings",
+      "units": [
+        {
+          "side": 1,
+          "label": "Giulay, Metzko",
+          "kind": "infantry",
+          "points": [
+            [236, 278],
+            [298, 306]
+          ],
+          "labelAt": [177, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Austrians",
+          "kind": "infantry",
+          "points": [
+            [434, 306],
+            [508, 328]
+          ],
+          "labelAt": [447, 359],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kleist",
+          "kind": "infantry",
+          "points": [
+            [570, 334],
+            [626, 367]
+          ],
+          "labelAt": [533, 396],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wittgenstein",
+          "kind": "infantry",
+          "points": [
+            [669, 334],
+            [706, 383]
+          ],
+          "labelAt": [756, 359],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Murat, Victor",
+          "kind": "infantry",
+          "points": [
+            [317, 235],
+            [350, 276]
+          ],
+          "labelAt": [286, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marmont, St. Cyr",
+          "kind": "infantry",
+          "points": [
+            [471, 268],
+            [533, 278],
+            [595, 278]
+          ],
+          "labelAt": [558, 254],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney, Mortier",
+          "kind": "infantry",
+          "points": [
+            [644, 260],
+            [682, 303]
+          ],
+          "labelAt": [731, 278],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [329, 266],
+            [261, 322],
+            [224, 350]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [669, 297],
+            [682, 353],
+            [688, 383]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The 27th opens in heavy rain. The allied centre is strongly posted but their left is in the air beyond the Tharandt defile, and Napoleon contains the centre and attacks both flanks. Murat and Victor take Gorbitz, Wölfnitz and Nauslitz, drive Giulay into the defile and capture Metzko's isolated division, ten thousand men; Ney with Mortier and the Young Guard pushes the Russians from Seidnitz and Dobritz to Reisch and off the Pirna road. Moreau is killed in the cannonade. Hearing that Vandamme has taken Pirna, Schwarzenberg orders the retreat (Dodge pp. 156–160)."
+    },
+    {
+      "title": "Kulm",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Retreat into Bohemia",
+          "points": [
+            [471, 353],
+            [447, 600]
+          ],
+          "labelAt": [372, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 156"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 159–160"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Vandamme toward Kulm",
+          "points": [
+            [867, 563],
+            [805, 600]
+          ],
+          "labelAt": [644, 600],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 163–168"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The allies fall back over the mountains, but Napoleon, uncertain of his victory and then over-sure of it, lets the pursuit go by default and rides back to Dresden. Vandamme, sent across the range with some forty thousand men and promised support, pushes into Bohemia toward Kulm; on August 30 Barclay attacks him with seventy thousand, and Kleist, escaping St. Cyr, comes down the Nollendorf road behind him. The corps is destroyed: over fifteen thousand men and fifty guns, Vandamme himself among the prisoners (Dodge pp. 163–170)."
+    }
+  ]
+}

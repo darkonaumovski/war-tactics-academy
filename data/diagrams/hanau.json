@@ -1,0 +1,415 @@
+{
+  "slug": "hanau",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Hanau\" (p. 277), with his account of the retreat from Leipzig and the battle (pp. 272–278)",
+  "scaleNote": "Laid out after Dodge's plan: Hanau where the Kinzig runs into the Main, the Lamboy forest to the north-east through which the high road comes down from Gelnhausen, the Bulau woods to the north-west, and the roads to Frankfurt westward and to Aschaffenburg south-eastward. The plan carries a scale of two miles but no north point, so none is drawn. Erfurt, Frankfurt and Mainz lie off the plan.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The town, the forest and the lines: plan \"Battle of Hanau\" (p. 277); the retreat from Leipzig, the battle and the crossing of the Rhine (pp. 272–278)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Lamboy forest",
+      "points": [
+        [592, 36],
+        [868, 6],
+        [874, 336],
+        [712, 324],
+        [664, 240],
+        [604, 168]
+      ],
+      "labelAt": [796, 240],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        },
+        {
+          "source": 0,
+          "locator": "p. 276"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [124, 24],
+        [352, 12],
+        [364, 144],
+        [268, 336],
+        [124, 348]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Main",
+      "points": [
+        [124, 432],
+        [268, 420],
+        [388, 384],
+        [448, 354],
+        [496, 408],
+        [544, 504],
+        [616, 564],
+        [724, 540],
+        [778, 564]
+      ],
+      "labelAt": [244, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Kinzig",
+      "points": [
+        [868, 150],
+        [760, 204],
+        [652, 252],
+        [592, 240],
+        [520, 186],
+        [472, 198]
+      ],
+      "labelAt": [808, 168],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        },
+        {
+          "source": 0,
+          "locator": "p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [136, 360],
+        [328, 276],
+        [460, 216],
+        [592, 144],
+        [712, 84],
+        [832, 6]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [508, 324],
+        [868, 450]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hanau",
+      "points": [[484, 264]],
+      "labelAt": [562, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Philippsruhe",
+      "points": [[322, 396]],
+      "labelAt": [226, 378],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 277"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Erfurt",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The Grand Army from Erfurt",
+          "points": [
+            [880, 0],
+            [826, 24]
+          ],
+          "labelAt": [712, 0],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 273–276"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Wrede from Aschaffenburg",
+          "points": [
+            [868, 456],
+            [592, 342]
+          ],
+          "labelAt": [760, 426],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 275–276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Bertrand holds the defile of Kösen while the beaten army files over the Unstrut, and on the night of October 22 Napoleon and the Guard reach Erfurt, where the men get a short rest. The allies follow slowly; Murat leaves for Naples. Meanwhile Bavaria has gone over to the coalition, and Wrede with fifty thousand men marches from Braunau by Donauwörth and Würzburg to Aschaffenburg to bar the way to the Rhine. Napoleon sends his train round by Coblenz and marches by Fulda and Schlüchtern on Mainz (Dodge pp. 273–276)."
+    },
+    {
+      "title": "The block",
+      "units": [
+        {
+          "side": 1,
+          "label": "Wrede",
+          "kind": "infantry",
+          "points": [
+            [574, 96],
+            [616, 162],
+            [688, 198],
+            [736, 262]
+          ],
+          "labelAt": [532, 132],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Macdonald's van",
+          "points": [
+            [856, 0],
+            [760, 54]
+          ],
+          "labelAt": [808, 84],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Wrede reaches Hanau on October 27 and stands athwart the main road behind the Lamboy and Bulau forests, his back to the Kinzig. The French columns stretch all the way back to Fulda, and Napoleon has no more than twenty-five thousand men at hand, two thirds of Wrede's strength; but he must force a passage before Blücher, Bubna or the Army of the Sovereigns can come up. Early on the 30th Macdonald throws the Bavarian van back into the forest and is then stopped by the position and its guns (Dodge p. 276)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 1,
+          "label": "Wrede",
+          "kind": "infantry",
+          "points": [
+            [574, 96],
+            [616, 162],
+            [688, 198],
+            [736, 262]
+          ],
+          "labelAt": [532, 132],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Drouot's guns",
+          "kind": "artillery",
+          "points": [
+            [592, 14],
+            [646, 14]
+          ],
+          "labelAt": [562, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [760, 60],
+            [814, 14]
+          ],
+          "labelAt": [844, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [760, 66],
+            [628, 144],
+            [550, 198]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [616, 168],
+            [502, 246]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Drouot proposes a heavy battery that can almost enfilade Wrede's left, and fifty guns are brought up while Macdonald and Victor hold his right and Napoleon gathers the cavalry on the main road. Wrede's cavalry charges the guns at three and again at four, and is beaten off each time by the French horse. At five Napoleon advances on his line: Wrede's left is thrown back into Hanau and his right gets over the Kinzig as best it can, many drowning (Dodge pp. 276–277)."
+    },
+    {
+      "title": "To the Rhine",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Toward Frankfurt and Mainz",
+          "points": [
+            [544, 186],
+            [328, 276],
+            [136, 360]
+          ],
+          "labelAt": [304, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wrede's retreat",
+          "points": [
+            [514, 324],
+            [808, 432]
+          ],
+          "labelAt": [712, 396],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 277"
+            },
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hanau is shelled and Wrede evacuates it toward Aschaffenburg; the French march on by night down the Main. Marmont stays behind on the 31st with three corps to hold Wrede off while the rear of the column comes up, and Bertrand defends Hanau for another day. On November 2 Napoleon reaches Mainz and the army crosses the Rhine, wasted by hunger, exposure and a nervous fever that costs France almost as many lives as Russia had (Dodge pp. 277–278)."
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "slug": "arcis-sur-aube",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Arcis-sur-Aube, March 21\" (p. 448), with his account of the march to the Aube, the two days and the allied decision for Paris (pp. 441–458)",
+  "scaleNote": "Laid out after Dodge's plan of the second day: the Aube running east from Plancy past Arcis, Torcy and Le Chêne, the roads to Châlons and Vitry going north from the Arcis bridge and those to Troyes and Brienne south and east, the Barbuisse brook coming down past Nozay to the river by Villette, and the heights of Mesnil-la-Comtesse on the south-east where the allied army stood. The plan carries a scale of four miles but no north point, so none is drawn. Vitry, Saint-Dizier and Sompuis lie off the plan to the north and east.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The river, the town and the allied army on March 21: plan \"Battle of Arcis-sur-Aube, March 21\" (p. 448); the two days and what followed (pp. 441–458)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Heights of Mesnil",
+      "points": [
+        [568, 294],
+        [677, 262],
+        [862, 294],
+        [862, 480],
+        [677, 491],
+        [590, 425]
+      ],
+      "labelAt": [764, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 449"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Aube",
+      "points": [
+        [143, 131],
+        [328, 147],
+        [481, 158],
+        [552, 196],
+        [655, 209],
+        [764, 223],
+        [862, 240]
+      ],
+      "labelAt": [274, 166],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Barbuisse",
+      "points": [
+        [432, 220],
+        [383, 256],
+        [415, 316],
+        [437, 354],
+        [481, 403],
+        [513, 469]
+      ],
+      "labelAt": [361, 294],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 446"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [562, 0],
+        [552, 199],
+        [513, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [552, 199],
+        [808, 267],
+        [862, 283]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [552, 199],
+        [361, 249],
+        [143, 316]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arcis",
+      "points": [[552, 199]],
+      "labelAt": [513, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Torcy",
+      "points": [[637, 205]],
+      "labelAt": [655, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 445"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mesnil-la-Comtesse",
+      "points": [[699, 351]],
+      "labelAt": [720, 332],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 449"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nozay",
+      "points": [[432, 325]],
+      "labelAt": [470, 316],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 448"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Villette",
+      "points": [[435, 220]],
+      "labelAt": [415, 202],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 451"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Le Chêne",
+      "points": [[644, 153]],
+      "labelAt": [677, 136],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 448"
+        },
+        {
+          "source": 0,
+          "locator": "p. 452"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Toward Schwarzenberg",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sébastiani and Ney from Plancy",
+          "points": [
+            [143, 131],
+            [328, 147],
+            [524, 191]
+          ],
+          "labelAt": [284, 104],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 444"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After Laon Napoleon turns against the Army of the Sovereigns, meaning to march through Brienne toward his Lorraine fortresses, and believes from its movements that Schwarzenberg is falling back before him. In fact Schwarzenberg, spurred by Alexander, is preparing to attack if the French cross the Aube. Without waiting for Macdonald, Napoleon sends Sébastiani with the Guard cavalry and Ney from Plancy along both banks on March 20; by ten their van is in Arcis, repairing the bridge the Bavarians had partly destroyed (Dodge pp. 443–444)."
+    },
+    {
+      "title": "First day",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney at Torcy",
+          "kind": "infantry",
+          "points": [
+            [622, 223],
+            [655, 214]
+          ],
+          "labelAt": [655, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 446"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sébastiani",
+          "kind": "cavalry",
+          "points": [
+            [513, 234],
+            [568, 245]
+          ],
+          "labelAt": [497, 267],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 444"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Wrede on Torcy",
+          "points": [
+            [808, 264],
+            [671, 220]
+          ],
+          "labelAt": [829, 198],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 445"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kaiserov's cavalry",
+          "points": [
+            [513, 327],
+            [546, 220]
+          ],
+          "labelAt": [568, 349],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 445"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Napoleon reaches Arcis at one and will not believe his marshals that the enemy is close. About two Wrede attacks: Kaiserov's cavalry drives in Colbert and throws Exelmans into confusion, and runaways make for the bridge, which the enemy almost seizes; Napoleon himself, sword drawn, stands at its entrance and holds the men until Friant comes over. Ney holds Torcy against assault after assault, and the cavalry fight on the plain goes on into the night. Napoleon has held his ground, but with barely twenty thousand men (Dodge pp. 444–447)."
+    },
+    {
+      "title": "Second day",
+      "units": [
+        {
+          "side": 0,
+          "label": "French line",
+          "kind": "infantry",
+          "points": [
+            [448, 234],
+            [513, 251],
+            [590, 256]
+          ],
+          "labelAt": [481, 273],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 448"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pahlen, Raevsky",
+          "kind": "infantry",
+          "points": [
+            [377, 294],
+            [415, 338]
+          ],
+          "labelAt": [328, 343],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 448–449"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Württemberg",
+          "kind": "infantry",
+          "points": [
+            [677, 414],
+            [764, 376]
+          ],
+          "labelAt": [699, 441],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 449"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wrede",
+          "kind": "infantry",
+          "points": [
+            [764, 382],
+            [840, 338]
+          ],
+          "labelAt": [829, 392],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 449"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Giulay",
+          "kind": "infantry",
+          "points": [
+            [611, 480],
+            [655, 458]
+          ],
+          "labelAt": [611, 507],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 449"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Over the bridge",
+          "points": [
+            [552, 240],
+            [557, 174],
+            [562, 98]
+          ],
+          "labelAt": [622, 87],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 451"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [710, 343],
+            [590, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 450–451"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [421, 316],
+            [513, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "p. 451"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 21st Napoleon reconnoitres carelessly toward Brienne and orders Sébastiani and Ney forward; from the Mesnil heights they see the whole allied army, eighty thousand men, drawn up in the plain. For nearly two hours Schwarzenberg, ready only to receive an attack, does nothing, and Napoleon gets Ney's infantry and the Guard over the bridge while Sébastiani masks the move. At two the allies advance in three columns; Oudinot holds the barricaded town to the last, the bridge is blown up behind him, and the French lose five thousand men to the allies' three hundred (Dodge pp. 448–452)."
+    },
+    {
+      "title": "Sompuis",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Toward Vitry and Saint-Dizier",
+          "points": [
+            [562, 131],
+            [611, 0]
+          ],
+          "labelAt": [710, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 448"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 452–454"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Toward Paris",
+          "points": [
+            [437, 191],
+            [143, 120]
+          ],
+          "labelAt": [219, 76],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 457–458"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Napoleon now marches for the Marne and the allied communications, hoping that a move toward his fortresses will draw the allies after him, and orders Marmont and Mortier to join him, leaving nothing between Blücher and Paris. On March 23 Schwarzenberg meets Blücher at Sompuis; captured couriers have told the allies Napoleon's plan and the mood in Paris, and on the 24th Alexander insists on marching straight on the capital. The two armies set out by Sézanne and Montmirail to unite at Meaux on the 28th (Dodge pp. 452–458)."
+    }
+  ]
+}

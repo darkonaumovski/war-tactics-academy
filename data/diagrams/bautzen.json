@@ -1,0 +1,684 @@
+{
+  "slug": "bautzen",
+  "after": "Dodge, Napoleon, vol. 4 (1904), plan \"Battle of Bautzen, May 21\" (p. 75), with his account of the advance from Dresden and the two days (pp. 54–78)",
+  "scaleNote": "Laid out after Dodge's plan of the second day: Bautzen on the Spree on the left, the river running north past the Kreckwitz heights to Klix, the allied second line from the hills about Kreckwitz and Preititz south past Baschütz to the foothills by Hochkirch, and the roads of retreat east through Wurschen and Hochkirch toward Weissenberg and Löbau. The plan carries a scale of five miles but no north point, so none is drawn. Dresden lies off the plan to the west and Hoyerswerda to the north.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+      "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+      "publisher": "Internet Archive",
+      "supplies": "The field and the two lines on May 21: plan \"Battle of Bautzen, May 21\" (p. 75); the advance from Dresden and both days (pp. 54–78)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Spree",
+      "points": [
+        [288, 578],
+        [315, 461],
+        [331, 366],
+        [373, 302],
+        [426, 239],
+        [469, 186],
+        [490, 143],
+        [516, 80],
+        [511, 5]
+      ],
+      "labelAt": [421, 201],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 62"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [225, 366],
+        [325, 360],
+        [437, 350],
+        [564, 350],
+        [691, 334]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [325, 360],
+        [437, 398],
+        [553, 445],
+        [707, 557]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bautzen",
+      "points": [[325, 360]],
+      "labelAt": [267, 302],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Klix",
+      "points": [[482, 159]],
+      "labelAt": [463, 133],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 65"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Preititz",
+      "points": [[559, 268]],
+      "labelAt": [575, 249],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 72"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kreckwitz",
+      "points": [[463, 307]],
+      "labelAt": [421, 302],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 74"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Klein Bautzen",
+      "points": [[541, 297]],
+      "labelAt": [625, 298],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 73"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wurschen",
+      "points": [[564, 350]],
+      "labelAt": [562, 381],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 76"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hochkirch",
+      "points": [[553, 445]],
+      "labelAt": [596, 461],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        },
+        {
+          "source": 0,
+          "locator": "p. 76"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Weissenberg",
+      "points": [[691, 332]],
+      "labelAt": [700, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Dresden",
+      "units": [
+        {
+          "side": 1,
+          "label": "Allies behind the Spree",
+          "kind": "infantry",
+          "points": [
+            [347, 292],
+            [357, 366],
+            [352, 440]
+          ],
+          "labelAt": [394, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Napoleon from Dresden",
+          "points": [
+            [225, 366],
+            [283, 366]
+          ],
+          "labelAt": [262, 413],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 54–55"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney from Hoyerswerda",
+          "points": [
+            [384, 0],
+            [437, 80],
+            [477, 143]
+          ],
+          "labelAt": [352, 48],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 56–57"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After Lützen the allies cross the Elbe, and Napoleon enters Dresden on May 8. By mid-May he learns that they stand at Bautzen behind the Spree, the town fortified in their first line and an entrenched second line behind it, their left on the Lusatian foothills, their right behind the Malschwitz ponds, with only one way out through Wurschen and Hochkirch. Ney, who had been marching on Berlin, is turned south with Lauriston and Reynier to come down by Hoyerswerda on their right and rear, while Napoleon holds them in front (Dodge pp. 54–63)."
+    },
+    {
+      "title": "The Spree",
+      "units": [
+        {
+          "side": 0,
+          "label": "Ney at Klix",
+          "kind": "infantry",
+          "points": [
+            [490, 159],
+            [527, 173]
+          ],
+          "labelAt": [543, 143],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 65"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [288, 366],
+            [343, 364]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [283, 408],
+            [350, 440]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [341, 292],
+            [392, 292]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 65"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "About noon on May 20 the French attack along the Spree: Macdonald finds the stone bridge at Bautzen intact and crosses, Oudinot crosses at Grubschütz and drives the allied left from its hills, and Marmont and Bertrand put their corps over on boat bridges. By six Compans has the town, and Kleist, after holding the Burk hillocks all afternoon, falls back at nightfall with the rest into the entrenched second line. Ney's head reaches Barclay's outposts at Klix but does not cross (Dodge pp. 63–66)."
+    },
+    {
+      "title": "Ney at Preititz",
+      "units": [
+        {
+          "side": 0,
+          "label": "Soult, Bertrand",
+          "kind": "infantry",
+          "points": [
+            [384, 254],
+            [400, 292]
+          ],
+          "labelAt": [331, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marmont",
+          "kind": "infantry",
+          "points": [
+            [394, 323],
+            [410, 350]
+          ],
+          "labelAt": [343, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Macdonald",
+          "kind": "infantry",
+          "points": [
+            [357, 392],
+            [373, 413]
+          ],
+          "labelAt": [299, 419],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Oudinot",
+          "kind": "infantry",
+          "points": [
+            [352, 451],
+            [368, 482]
+          ],
+          "labelAt": [304, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guard",
+          "kind": "infantry",
+          "points": [
+            [283, 378],
+            [307, 389]
+          ],
+          "labelAt": [257, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 63"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Barclay",
+          "kind": "infantry",
+          "points": [
+            [522, 233],
+            [543, 244]
+          ],
+          "labelAt": [580, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Blücher",
+          "kind": "infantry",
+          "points": [
+            [442, 270],
+            [469, 302]
+          ],
+          "labelAt": [431, 226],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yorck",
+          "kind": "infantry",
+          "points": [
+            [474, 345],
+            [495, 355]
+          ],
+          "labelAt": [490, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 75"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Miloradovich",
+          "kind": "infantry",
+          "points": [
+            [410, 408],
+            [442, 440]
+          ],
+          "labelAt": [421, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ney",
+          "kind": "infantry",
+          "points": [
+            [490, 159],
+            [527, 173]
+          ],
+          "labelAt": [543, 143],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [527, 180],
+            [555, 260]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [400, 281],
+            [447, 292]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Napoleon means to hold the allies in their works with feints until Ney falls on their right and rear, but his pencilled order tells Ney only to be at Preititz at eleven. Ney's divisions reach Preititz and are thrown out by Blücher and Barclay; instead of marching on Wurschen and Hochkirch, he fumbles about Gleina and Klein Bautzen. Hearing his guns, Napoleon sends Marmont forward, and Soult and Bertrand storm the Kreckwitz heights; Blücher, beset on three sides, gives them up (Dodge pp. 67–75)."
+    },
+    {
+      "title": "The Allied retreat",
+      "units": [
+        {
+          "side": 1,
+          "label": "Barclay at Belgern",
+          "kind": "infantry",
+          "points": [
+            [548, 321],
+            [566, 330]
+          ],
+          "labelAt": [471, 347],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Russians by Hochkirch",
+          "points": [
+            [437, 429],
+            [553, 451],
+            [691, 525]
+          ],
+          "labelAt": [649, 493],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Prussians by Wurschen",
+          "points": [
+            [469, 302],
+            [564, 345],
+            [686, 334]
+          ],
+          "labelAt": [797, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 75"
+            },
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Soon after three the allies retire in good order, the Russians through Hochkirch and the Prussians down the Wurschen road, while Barclay at Belgern holds off Lauriston and Reynier until nightfall. Ney, on the Klein Bautzen hills, watches them file away along the road he could have seized two hours before. Without cavalry Napoleon cannot turn the retreat into a rout; Dodge lays the fault less on Ney than on the emperor, who never told him clearly what he was to do (Dodge pp. 76–78)."
+    }
+  ]
+}

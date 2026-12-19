@@ -63,6 +63,11 @@ import laRothiere from "./diagrams/la-rothiere.json" with { type: "json" };
 import sixDaysCampaign from "./diagrams/six-days-campaign.json" with { type: "json" };
 import laon from "./diagrams/laon.json" with { type: "json" };
 import arcisSurAube from "./diagrams/arcis-sur-aube.json" with { type: "json" };
+import fortDonelson from "./diagrams/fort-donelson.json" with { type: "json" };
+import shiloh from "./diagrams/shiloh.json" with { type: "json" };
+import chancellorsville from "./diagrams/chancellorsville.json" with { type: "json" };
+import gettysburg from "./diagrams/gettysburg.json" with { type: "json" };
+import vicksburg from "./diagrams/vicksburg.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -135,4 +140,9 @@ export const diagrams = [
   sixDaysCampaign,
   laon,
   arcisSurAube,
+  fortDonelson,
+  shiloh,
+  chancellorsville,
+  gettysburg,
+  vicksburg,
 ];

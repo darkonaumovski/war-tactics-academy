@@ -1,0 +1,757 @@
+{
+  "slug": "shiloh",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Shiloh (or Pittsburg Landing). April 6 and 7, 1862\" (p. 44), with Grant's account in his Personal Memoirs, chapters XXIV–XXV",
+  "scaleNote": "Laid out after Dodge's map: Pittsburg Landing on the Tennessee in the upper right, Snake and Owl Creeks to the north and Lick Creek to the south closing the field, Shiloh Church on the Corinth road in the south-west, the Union camps of the morning of April 6 between them, and the Union line of the evening drawn back toward the landing. The map carries a scale of one mile but no north point, so none is drawn. Corinth lies off the map to the south-west and Crump's Landing to the north.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The field, the camps and the lines: map \"Shiloh (or Pittsburg Landing). April 6 and 7, 1862\" (p. 44); the battle in outline (pp. 42–46)"
+    },
+    {
+      "title": "Ulysses S. Grant, Personal Memoirs of U. S. Grant (New York: Charles L. Webster, 1885–86)",
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "publisher": "Project Gutenberg",
+      "supplies": "The positions, the first day, the line at the landing and the second day (chapters XXIV–XXV)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Tennessee",
+      "points": [
+        [720, 5],
+        [705, 97],
+        [710, 200],
+        [720, 303],
+        [736, 405],
+        [756, 457]
+      ],
+      "labelAt": [772, 383],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Owl Creek",
+      "points": [
+        [228, 292],
+        [300, 236],
+        [351, 159],
+        [402, 108],
+        [474, 77]
+      ],
+      "labelAt": [346, 113],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXIV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Snake Creek",
+      "points": [
+        [474, 77],
+        [525, 46],
+        [577, 15]
+      ],
+      "labelAt": [628, 31],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXIV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Lick Creek",
+      "points": [
+        [710, 426],
+        [720, 477],
+        [700, 539],
+        [659, 600]
+      ],
+      "labelAt": [751, 539],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXIV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [228, 267],
+        [330, 277],
+        [515, 298],
+        [618, 323]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [238, 585],
+        [371, 457],
+        [474, 354],
+        [556, 303],
+        [679, 200],
+        [695, 182]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [484, 10],
+        [515, 118],
+        [554, 205]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pittsburg Landing",
+      "points": [[695, 185]],
+      "labelAt": [847, 194],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Shiloh Church",
+      "points": [[428, 354]],
+      "labelAt": [371, 377],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 44"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXIV"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The march from Corinth",
+      "units": [
+        {
+          "side": 0,
+          "label": "Sherman",
+          "kind": "infantry",
+          "points": [
+            [330, 328],
+            [371, 333],
+            [387, 349]
+          ],
+          "labelAt": [346, 308],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "kind": "infantry",
+          "points": [
+            [402, 257],
+            [438, 292]
+          ],
+          "labelAt": [377, 239],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Prentiss",
+          "kind": "infantry",
+          "points": [
+            [428, 400],
+            [515, 416]
+          ],
+          "labelAt": [474, 438],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hurlbut",
+          "kind": "infantry",
+          "points": [
+            [556, 267],
+            [577, 303],
+            [597, 313]
+          ],
+          "labelAt": [628, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "W. H. L. Wallace",
+          "kind": "infantry",
+          "points": [
+            [548, 205],
+            [556, 233]
+          ],
+          "labelAt": [527, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Johnston from Corinth",
+          "points": [
+            [238, 585],
+            [356, 472]
+          ],
+          "labelAt": [289, 539],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 0,
+              "locator": "p. 43"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After Donelson Grant brings his army up the Tennessee to Pittsburg Landing, while Buell marches from Nashville with thirty-seven thousand men to join him. A. S. Johnston resolves to strike first: with forty thousand men he marches from Corinth to fall on Grant's forty-five thousand before Buell arrives. The Union divisions lie in camp between Owl and Lick Creeks, Sherman's raw division at Shiloh Church, McClernand, Prentiss and Hurlbut beyond it and Smith's division under W. H. L. Wallace in reserve; Lew Wallace is at Crump's Landing (Dodge pp. 42–44; Grant, chap. XXIV)."
+    },
+    {
+      "title": "The morning attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Sherman",
+          "kind": "infantry",
+          "points": [
+            [330, 328],
+            [371, 333],
+            [387, 349]
+          ],
+          "labelAt": [346, 308],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "kind": "infantry",
+          "points": [
+            [402, 257],
+            [438, 292]
+          ],
+          "labelAt": [377, 239],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Prentiss",
+          "kind": "infantry",
+          "points": [
+            [428, 400],
+            [515, 416]
+          ],
+          "labelAt": [474, 438],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hurlbut",
+          "kind": "infantry",
+          "points": [
+            [556, 267],
+            [577, 303],
+            [597, 313]
+          ],
+          "labelAt": [628, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "W. H. L. Wallace",
+          "kind": "infantry",
+          "points": [
+            [548, 205],
+            [556, 233]
+          ],
+          "labelAt": [527, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [351, 467],
+            [407, 364]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [402, 487],
+            [469, 421]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Early on April 6 the Confederates fall on the camps. The flooded creeks protect both Union flanks, so the enemy must attack in front, and does so with such disregard of loss that the line of tents soon falls into his hands. Sherman struggles to hold Shiloh Church and loses it; attempts to turn his right are beaten off, but the front attack forces the divisions back again and again toward the landing. Three of the five divisions are entirely raw, and some regiments break at the first fire (Grant, chap. XXIV; Dodge p. 45)."
+    },
+    {
+      "title": "The Hornets' Nest",
+      "units": [
+        {
+          "side": 0,
+          "label": "Prentiss",
+          "kind": "infantry",
+          "points": [
+            [428, 400],
+            [515, 416]
+          ],
+          "labelAt": [474, 438],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hurlbut",
+          "kind": "infantry",
+          "points": [
+            [556, 267],
+            [577, 303],
+            [597, 313]
+          ],
+          "labelAt": [628, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "W. H. L. Wallace",
+          "kind": "infantry",
+          "points": [
+            [548, 205],
+            [556, 233]
+          ],
+          "labelAt": [527, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [392, 426],
+            [423, 385],
+            [443, 354]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [556, 457],
+            [536, 426],
+            [520, 410]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In one of the backward moves Prentiss's division does not fall back with the others; its flanks are left open, and late in the afternoon it is surrounded and he is captured with about 2,200 men. Grant insists it had stood firm all day and was not, as reported, taken in its beds. W. H. L. Wallace is mortally wounded and his division loses its organization. Johnston himself is killed, and the Confederate ranks thin with casualties and with stragglers plundering the Union camps (Grant, chap. XXIV; Dodge p. 45)."
+    },
+    {
+      "title": "The last line at the landing",
+      "units": [
+        {
+          "side": 0,
+          "label": "Union line, evening",
+          "kind": "infantry",
+          "points": [
+            [484, 108],
+            [536, 190],
+            [618, 236],
+            [695, 257]
+          ],
+          "labelAt": [561, 272],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Webster's guns",
+          "kind": "artillery",
+          "points": [[679, 231]],
+          "labelAt": [648, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gunboats",
+          "kind": "ships",
+          "points": [
+            [710, 236],
+            [715, 262]
+          ],
+          "labelAt": [782, 251],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Lew Wallace from Crump's",
+          "points": [
+            [484, 10],
+            [500, 87]
+          ],
+          "labelAt": [279, 41],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Buell",
+          "points": [
+            [761, 149],
+            [702, 188]
+          ],
+          "labelAt": [782, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By evening the line runs from Snake Creek to the bluff above the landing, all of a mile behind the morning position, with Hurlbut, McClernand and Sherman intact and twenty or more guns massed by Colonel Webster on the crest over the deep ravine on the left. The enemy's last attempt to turn that flank is checked by the guns and the gunboats Tyler and Lexington. Beauregard, now in command, suspends the battle; after dark Lew Wallace comes up on the right and the head of Buell's army crosses the river (Grant, chap. XXIV; Dodge p. 45)."
+    },
+    {
+      "title": "The second day",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [618, 241],
+            [474, 385]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 0,
+              "locator": "p. 46"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [525, 200],
+            [392, 333]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 0,
+              "locator": "p. 46"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Retreat to Corinth",
+          "points": [
+            [392, 416],
+            [269, 554]
+          ],
+          "labelAt": [238, 477],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 44"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At dawn on April 7 Buell puts some twenty-four thousand fresh men into line beside Grant's army. Beauregard's troops fight hard and for a moment almost turn the Union left again, but a general advance is ordered, Wallace comes up on the right, and the exhausted Confederates are driven from the field toward Corinth. Grant does not have the heart to order a pursuit over the mud by men who have fought for two days. The Union loses some thirteen thousand men, the Confederates two thousand fewer, and A. S. Johnston (Dodge p. 46; Grant, chap. XXV)."
+    }
+  ]
+}

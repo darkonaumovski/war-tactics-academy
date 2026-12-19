@@ -1,0 +1,655 @@
+{
+  "slug": "fort-donelson",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Forts Henry and Donelson\" (p. 27), with Grant's account in his Personal Memoirs, chapters XXI–XXII",
+  "scaleNote": "Laid out after Dodge's map: Fort Henry and Fort Heiman on the Tennessee on the left, the two roads eleven miles across to Fort Donelson and Dover on the Cumberland on the right, the Confederate entrenched line on the high ground west of Dover, and the Union divisions of Smith, Wallace and McClernand facing it from north to south. The map carries no scale or north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The two forts, the roads and the lines: map \"Forts Henry and Donelson\" (p. 27); the campaign in outline (pp. 26–28)"
+    },
+    {
+      "title": "Ulysses S. Grant, Personal Memoirs of U. S. Grant (New York: Charles L. Webster, 1885–86)",
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "publisher": "Project Gutenberg",
+      "supplies": "The fall of Fort Henry, the investment, the gunboat attack, the sortie and the surrender (chapters XXI–XXII)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Tennessee",
+      "points": [
+        [29, 19],
+        [40, 148],
+        [43, 264],
+        [69, 364],
+        [98, 501]
+      ],
+      "labelAt": [122, 408],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Cumberland",
+      "points": [
+        [965, 12],
+        [939, 105],
+        [979, 220],
+        [973, 364],
+        [994, 480],
+        [979, 588]
+      ],
+      "labelAt": [999, 99],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [115, 134],
+        [418, 76],
+        [763, 76],
+        [850, 148]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXII"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [115, 199],
+        [418, 278],
+        [706, 408],
+        [878, 436]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXII"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Fort Henry",
+      "points": [[79, 148]],
+      "labelAt": [144, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXI"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Fort Heiman",
+      "points": [[29, 134]],
+      "labelAt": [50, 69],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXI"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Fort Donelson",
+      "points": [[933, 206]],
+      "labelAt": [850, 163],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXII"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dover",
+      "points": [[914, 393]],
+      "labelAt": [965, 364],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 27"
+        },
+        {
+          "source": 1,
+          "locator": "chap. XXII"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Fort Henry falls",
+      "units": [
+        {
+          "side": 0,
+          "label": "Foote's gunboats",
+          "kind": "ships",
+          "points": [
+            [50, 199],
+            [58, 242]
+          ],
+          "labelAt": [158, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXI"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "The garrison to Donelson",
+          "points": [
+            [115, 170],
+            [418, 184],
+            [792, 184]
+          ],
+          "labelAt": [418, 148],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXI"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Grant persuades Halleck to let him move up the Tennessee, and on February 2, 1862, starts from Cairo with seventeen thousand men and Foote's gunboats. On the 6th, while the troops are still struggling through the flooded woods, the gunboats engage Fort Henry at close quarters. Tilghman has already sent his garrison off to Fort Donelson, eleven miles away on the Cumberland, and surrenders the fort with his staff and some ninety men (Grant, chap. XXI; Dodge pp. 26–27)."
+    },
+    {
+      "title": "Investment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Floyd, Pillow, Buckner",
+          "kind": "infantry",
+          "points": [
+            [857, 134],
+            [821, 220],
+            [850, 292],
+            [864, 364],
+            [893, 429]
+          ],
+          "labelAt": [554, 27],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "C. F. Smith",
+          "kind": "infantry",
+          "points": [
+            [713, 127],
+            [734, 271]
+          ],
+          "labelAt": [641, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "kind": "infantry",
+          "points": [
+            [835, 429],
+            [922, 480]
+          ],
+          "labelAt": [806, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [115, 148],
+            [418, 91],
+            [706, 134]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Grant from Fort Henry",
+          "points": [
+            [115, 199],
+            [418, 278],
+            [792, 408]
+          ],
+          "labelAt": [418, 336],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Grant marches across on February 12 with fifteen thousand men and invests Fort Donelson, which stands on high ground above the Cumberland with an entrenched line two miles long on the ridges west of Dover, covered by felled trees. Smith holds the left toward Hickman creek and McClernand the right toward the back-water south of Dover. For two days fifteen thousand Union troops without entrenchments face twenty-one thousand entrenched, in rain, snow and frost, many of the men having thrown away their blankets and overcoats on the march (Grant, chap. XXII)."
+    },
+    {
+      "title": "The gunboats repulsed",
+      "units": [
+        {
+          "side": 1,
+          "label": "Floyd, Pillow, Buckner",
+          "kind": "infantry",
+          "points": [
+            [857, 134],
+            [821, 220],
+            [850, 292],
+            [864, 364],
+            [893, 429]
+          ],
+          "labelAt": [554, 27],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "C. F. Smith",
+          "kind": "infantry",
+          "points": [
+            [713, 127],
+            [734, 271]
+          ],
+          "labelAt": [641, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wallace",
+          "kind": "infantry",
+          "points": [
+            [763, 350],
+            [806, 393]
+          ],
+          "labelAt": [706, 364],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "kind": "infantry",
+          "points": [
+            [835, 429],
+            [922, 480]
+          ],
+          "labelAt": [806, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Foote's gunboats",
+          "kind": "ships",
+          "points": [
+            [958, 55],
+            [972, 120]
+          ],
+          "labelAt": [994, 27],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [965, 19],
+            [971, 134]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 14th Foote arrives with three ironclads and two wooden gunboats, Thayer's brigade lands and Lew Wallace's new division takes the centre. At three that afternoon the fleet closes on the water batteries to within about two hundred yards, but one boat after another drops down the river disabled; Foote's flagship is hit some sixty times and he is wounded. That night, with the army freezing and the gunboats out of action, Grant thinks he may have to settle down to a siege (Grant, chap. XXII)."
+    },
+    {
+      "title": "Breakout and counter-attack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Floyd, Pillow, Buckner",
+          "kind": "infantry",
+          "points": [
+            [857, 134],
+            [821, 220],
+            [850, 292],
+            [864, 364],
+            [893, 429]
+          ],
+          "labelAt": [554, 27],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "C. F. Smith",
+          "kind": "infantry",
+          "points": [
+            [713, 127],
+            [734, 271]
+          ],
+          "labelAt": [641, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wallace",
+          "kind": "infantry",
+          "points": [
+            [763, 350],
+            [806, 393]
+          ],
+          "labelAt": [706, 364],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "kind": "infantry",
+          "points": [
+            [835, 429],
+            [922, 480]
+          ],
+          "labelAt": [806, 523],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "The sortie",
+          "points": [
+            [886, 429],
+            [835, 487]
+          ],
+          "labelAt": [792, 477],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Smith's assault",
+          "points": [
+            [734, 213],
+            [842, 228]
+          ],
+          "labelAt": [662, 278],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Early on the 15th, while Grant is aboard Foote's flagship, the Confederates come out in full force against McClernand on the right to cut their way out; his men fight until their cartridges run out and the division gives way, until Thayer's brigade from Wallace's division steps in and the attackers fall back into their works. Reasoning that the enemy has stripped the rest of his line, Grant orders Smith to assault on the left; Smith's division gets through the abatis and bivouacs inside the outer rifle-pits (Grant, chap. XXII)."
+    },
+    {
+      "title": "Unconditional surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Floyd, Pillow, Buckner",
+          "kind": "infantry",
+          "points": [
+            [857, 134],
+            [821, 220],
+            [850, 292],
+            [864, 364],
+            [893, 429]
+          ],
+          "labelAt": [554, 27],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Forrest's escape",
+          "points": [
+            [907, 451],
+            [893, 588]
+          ],
+          "labelAt": [662, 552],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 27"
+            },
+            {
+              "source": 1,
+              "locator": "chap. XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "That night Floyd hands the command to Pillow, who passes it to Buckner; Floyd and Pillow escape up the river by steamer with some three thousand men, and Forrest leads his cavalry out across the back-water south of Dover. Before daylight Buckner asks for terms. Grant replies that no terms except an unconditional and immediate surrender can be accepted, and Buckner gives up the fort and its garrison on February 16. Dodge counts nearly fifteen thousand prisoners (Grant, chap. XXII; Dodge p. 28)."
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "slug": "vicksburg",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Campaign against Vicksburg in 1863\" (p. 146), with his account of the campaign and the siege (pp. 147–161)",
+  "scaleNote": "Laid out after Dodge's map, which he prints sideways; turned upright, the Mississippi winds down the left past Milliken's Bend, Vicksburg, Warrenton and Grand Gulf to Bruinsburg, the Yazoo comes in above the city by Haines' Bluff, the Big Black runs from the north-east to Grand Gulf, and the railroad runs east from Vicksburg through Edwards Station, Bolton and Clinton to Jackson on the Pearl, with Raymond and Port Gibson to the south. The map carries a scale of ten miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The country between the Mississippi and Jackson and the route of the campaign: map \"Campaign against Vicksburg in 1863\" (p. 146); the crossing, the inland campaign, the assaults, the siege and the surrender (pp. 147–161)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Mississippi",
+      "points": [
+        [88, 7],
+        [141, 33],
+        [207, 46],
+        [168, 99],
+        [220, 139],
+        [313, 178],
+        [247, 257],
+        [181, 310],
+        [128, 363],
+        [88, 416],
+        [141, 482],
+        [88, 548],
+        [62, 600]
+      ],
+      "labelAt": [82, 323],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Yazoo",
+      "points": [
+        [405, 7],
+        [366, 99],
+        [319, 165]
+      ],
+      "labelAt": [405, 86],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Big Black",
+      "points": [
+        [537, 99],
+        [445, 218],
+        [379, 310],
+        [273, 416],
+        [207, 469],
+        [154, 488]
+      ],
+      "labelAt": [405, 337],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 150"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Pearl",
+      "points": [
+        [920, 244],
+        [867, 376],
+        [854, 535]
+      ],
+      "labelAt": [920, 429],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [326, 185],
+        [564, 198],
+        [801, 191],
+        [920, 220]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vicksburg",
+      "points": [[326, 185]],
+      "labelAt": [385, 165],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jackson",
+      "points": [[920, 224]],
+      "labelAt": [907, 191],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 152"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Grand Gulf",
+      "points": [[154, 488]],
+      "labelAt": [207, 475],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 147"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bruinsburg",
+      "points": [[108, 568]],
+      "labelAt": [88, 582],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 148"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Port Gibson",
+      "points": [[227, 541]],
+      "labelAt": [240, 515],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 149"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Raymond",
+      "points": [[702, 264]],
+      "labelAt": [748, 238],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 152"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Champion Hill",
+      "points": [[603, 185]],
+      "labelAt": [610, 158],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        },
+        {
+          "source": 0,
+          "locator": "p. 153"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Milliken's Bend",
+      "points": [[128, 99]],
+      "labelAt": [115, 73],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Crossing at Bruinsburg",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pemberton",
+          "kind": "infantry",
+          "points": [
+            [302, 165],
+            [333, 207]
+          ],
+          "labelAt": [267, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Porter's fleet",
+          "kind": "ships",
+          "points": [
+            [135, 469],
+            [141, 502]
+          ],
+          "labelAt": [49, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Grant",
+          "points": [
+            [128, 106],
+            [88, 244],
+            [128, 337],
+            [88, 455],
+            [102, 561]
+          ],
+          "labelAt": [152, 228],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McClernand",
+          "points": [
+            [115, 568],
+            [220, 545]
+          ],
+          "labelAt": [293, 577],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With no substantial success to show for a year, Grant marches his army down the west bank while Porter's fleet runs past the batteries, and Grierson's cavalry raid sweeps through Mississippi to distract Pemberton. Porter's gunboats cannot silence Grand Gulf, so Grant drops a few miles further to Bruinsburg and crosses. McClernand, with McPherson coming up, beats the Confederates before Port Gibson on May 1, and Grand Gulf, taken in reverse, is evacuated; Sherman's noisy demonstration at Haines' Bluff keeps Pemberton from sending help (Dodge pp. 147–150)."
+    },
+    {
+      "title": "Inland campaign",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pemberton at Edwards Station",
+          "kind": "infantry",
+          "points": [
+            [544, 198],
+            [577, 215]
+          ],
+          "labelAt": [465, 244],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 152"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "McPherson to Raymond",
+          "points": [
+            [227, 541],
+            [405, 416],
+            [696, 271]
+          ],
+          "labelAt": [524, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 152"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Jackson, May 14",
+          "points": [
+            [709, 260],
+            [913, 228]
+          ],
+          "labelAt": [854, 297],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 152"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Champion Hill, May 16",
+          "points": [
+            [907, 215],
+            [616, 189]
+          ],
+          "labelAt": [801, 119],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [590, 191],
+            [445, 198],
+            [339, 189]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 154"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Cutting loose from his base with five days' rations, Grant thrusts between Pemberton at Vicksburg and the troops gathering at Jackson. McPherson takes Raymond on May 12; Sherman and McPherson take Jackson on the 14th before Joseph Johnston can hold it. Grant then turns west and on May 16 drives Pemberton from Champion Hill, the key of his position, though McClernand wastes the day in skirmishing. Pemberton falls back over the Big Black into Vicksburg; in two weeks he has lost over five thousand men and Loring's division has been cut off (Dodge pp. 150–156)."
+    },
+    {
+      "title": "Assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pemberton",
+          "kind": "infantry",
+          "points": [
+            [302, 165],
+            [333, 207]
+          ],
+          "labelAt": [267, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman, McPherson, McClernand",
+          "kind": "infantry",
+          "points": [
+            [315, 136],
+            [363, 158],
+            [368, 207],
+            [326, 242]
+          ],
+          "labelAt": [352, 284],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [372, 158],
+            [337, 176]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [379, 211],
+            [339, 198]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Sherman reaches the Yazoo bluffs north of the city on May 19 and the investment is formed, Sherman on the right resting on the river, McPherson in the centre, McClernand on the left. Grant assaults at once, but the works are too strong; a second, larger assault follows, and individual soldiers plant colours on the parapet, but it fails too, and a misleading report from McClernand of a lodgment leads Grant to send the men in again to no effect. The first attempt costs nearly a thousand men, the second over three thousand to the enemy's barely five hundred (Dodge pp. 156–158)."
+    },
+    {
+      "title": "Siege",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pemberton",
+          "kind": "infantry",
+          "points": [
+            [302, 165],
+            [333, 207]
+          ],
+          "labelAt": [267, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman, McPherson, McClernand",
+          "kind": "infantry",
+          "points": [
+            [315, 136],
+            [363, 158],
+            [368, 207],
+            [326, 242]
+          ],
+          "labelAt": [352, 284],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman facing Johnston",
+          "kind": "infantry",
+          "points": [
+            [531, 165],
+            [557, 231]
+          ],
+          "labelAt": [630, 304],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 159"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Grant settles down to regular siege. Some twelve miles of trenches and nearly a hundred batteries are dug, the city is shelled continuously from the lines and the fleet, and the garrison is cut to half and quarter rations. Reinforcements raise Grant's army to seventy thousand men and two hundred and fifty guns, enough to complete the investment and to hold the Big Black against Johnston, who gathers thirty-one thousand men near Jackson but makes no real attempt to raise the siege (Dodge pp. 158–160)."
+    },
+    {
+      "title": "Surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pemberton",
+          "kind": "infantry",
+          "points": [
+            [302, 165],
+            [333, 207]
+          ],
+          "labelAt": [267, 139],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 156"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sherman against Johnston",
+          "points": [
+            [564, 205],
+            [907, 224]
+          ],
+          "labelAt": [801, 112],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 146"
+            },
+            {
+              "source": 0,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By the end of June the garrison is starving and a petition for surrender circulates among the men. All Pemberton's officers advise capitulation, Johnston tells him he can give no relief, and after an exchange of letters with Grant he surrenders on July 4 with thirty-seven thousand prisoners. Sherman then marches on Johnston, who falls back into Jackson and slips away east. The Confederate loss in the whole campaign exceeds fifty thousand, the Union some eight thousand from Port Gibson on (Dodge pp. 160–161)."
+    }
+  ]
+}

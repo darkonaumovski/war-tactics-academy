@@ -1,0 +1,919 @@
+{
+  "slug": "gettysburg",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), maps \"Gettysburg. July 1, 1863\" (p. 136) and \"Gettysburg. July 2, 3, 4, 1863\" (p. 138), with his account of the battle (pp. 135–141)",
+  "scaleNote": "Laid out after Dodge's map of July 2–4, which he prints with the town at the top; it is turned on its side here, so the town lies at the left and Round Top at the right. The fish-hook of Culp's Hill, Cemetery Hill and the ridge running to Little Round Top and Round Top faces Seminary Ridge, about a mile off at the bottom, with the Emmitsburg road between them and Rock Creek behind the Union line. The first day's fighting beyond the town comes from his separate map of July 1, drawn at another scale; it is shrunk into the strip at the left and is only schematic there. The maps carry scales but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The field and the lines: maps \"Gettysburg. July 1, 1863\" (p. 136) and \"Gettysburg. July 2, 3, 4, 1863\" (p. 138); the approach, the three days and the retreat (pp. 134–141)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Rock Creek",
+      "points": [
+        [164, 98],
+        [321, 75],
+        [471, 60],
+        [591, 45],
+        [771, 0]
+      ],
+      "labelAt": [722, 52],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Emmitsburg road",
+      "points": [
+        [246, 233],
+        [426, 360],
+        [591, 480],
+        [726, 570]
+      ],
+      "labelAt": [592, 584],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [246, 210],
+        [786, 263],
+        [981, 278]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Baltimore pike",
+      "points": [
+        [239, 225],
+        [351, 180],
+        [554, 105],
+        [651, 15]
+      ],
+      "labelAt": [702, 94],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [201, 360],
+        [276, 480],
+        [357, 585]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Culp's Hill",
+      "points": [
+        [366, 143],
+        [384, 93],
+        [483, 84],
+        [494, 113],
+        [419, 150]
+      ],
+      "labelAt": [285, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "p. 137"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Cemetery Hill",
+      "points": [
+        [354, 248],
+        [354, 180],
+        [396, 195],
+        [404, 240]
+      ],
+      "labelAt": [502, 194],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "p. 137"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Seminary Ridge",
+      "points": [
+        [591, 533],
+        [471, 495],
+        [321, 435],
+        [239, 398],
+        [246, 383],
+        [336, 420],
+        [489, 477],
+        [599, 515]
+      ],
+      "labelAt": [465, 548],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "p. 139"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Little Round Top",
+      "points": [
+        [711, 345],
+        [711, 308],
+        [771, 293],
+        [779, 330]
+      ],
+      "labelAt": [768, 238],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "p. 137"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Round Top",
+      "points": [
+        [794, 390],
+        [789, 315],
+        [936, 303],
+        [936, 383]
+      ],
+      "labelAt": [862, 422],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "p. 137"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gettysburg",
+      "points": [[186, 278]],
+      "labelAt": [235, 314],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 138"
+        },
+        {
+          "source": 0,
+          "locator": "map p. 136"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Meeting engagement",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Corps",
+          "kind": "infantry",
+          "points": [
+            [51, 353],
+            [132, 372],
+            [186, 399]
+          ],
+          "labelAt": [260, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Eleventh Corps",
+          "kind": "infantry",
+          "points": [
+            [89, 315],
+            [68, 291],
+            [48, 231]
+          ],
+          "labelAt": [190, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [38, 405],
+            [72, 440],
+            [159, 456],
+            [216, 459]
+          ],
+          "labelAt": [110, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [11, 359],
+            [5, 278],
+            [18, 210],
+            [54, 186]
+          ],
+          "labelAt": [110, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [96, 450],
+            [108, 390]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [66, 183],
+            [96, 230]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 136"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Back through the town",
+          "points": [
+            [126, 308],
+            [194, 267],
+            [344, 225]
+          ],
+          "labelAt": [455, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Meade chooses the line of Pipe Creek for his defence and throws his left wing forward to Gettysburg as a mask, while Lee also aims for the town, which commands the roads toward the Potomac. On July 1 the First and Eleventh Corps meet A. P. Hill's van north of the town; Reynolds is killed, and when Ewell comes on the field the Federals are driven back through the town with heavy loss, but unpursued. They rally on the fish-hook of hills to the south, and at Hancock's suggestion Meade brings the army forward to hold it (Dodge pp. 135–137)."
+    },
+    {
+      "title": "Attacks on both flanks",
+      "units": [
+        {
+          "side": 0,
+          "label": "Twelfth Corps",
+          "kind": "infantry",
+          "points": [
+            [402, 158],
+            [419, 102],
+            [489, 99]
+          ],
+          "labelAt": [620, 142],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First, Eleventh Corps",
+          "kind": "infantry",
+          "points": [
+            [366, 165],
+            [366, 225],
+            [411, 248]
+          ],
+          "labelAt": [222, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Corps",
+          "kind": "infantry",
+          "points": [
+            [456, 255],
+            [591, 270]
+          ],
+          "labelAt": [530, 234],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sickles",
+          "kind": "infantry",
+          "points": [
+            [516, 360],
+            [606, 435],
+            [651, 450],
+            [696, 413],
+            [741, 360]
+          ],
+          "labelAt": [630, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [224, 173],
+            [261, 150],
+            [314, 128],
+            [366, 98],
+            [419, 68],
+            [486, 30],
+            [531, 33]
+          ],
+          "labelAt": [185, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [246, 390],
+            [366, 435],
+            [516, 495]
+          ],
+          "labelAt": [275, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Longstreet",
+          "kind": "infantry",
+          "points": [
+            [591, 518],
+            [651, 533],
+            [801, 525],
+            [876, 492]
+          ],
+          "labelAt": [745, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [666, 518],
+            [659, 468]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [809, 503],
+            [764, 375]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [426, 60],
+            [444, 93]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Lee resolves to give battle, though Longstreet would rather move round the Union left to the Emmitsburg road. His army lies along Seminary Ridge in concave order, Longstreet, Hill, Ewell, facing Meade's convex line. On July 2 Longstreet strikes the weak salient Sickles has pushed out toward the Emmitsburg road; Warren's foresight secures Round Top after a desperate struggle, and Longstreet wins the salient at a cost out of all proportion. On the Union right Ewell gains a foothold on Culp's Hill, and Meade's council of corps commanders resolves to stay (Dodge pp. 137–139)."
+    },
+    {
+      "title": "Assault on the centre",
+      "units": [
+        {
+          "side": 0,
+          "label": "Twelfth Corps",
+          "kind": "infantry",
+          "points": [
+            [402, 158],
+            [419, 102],
+            [489, 99]
+          ],
+          "labelAt": [620, 142],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First, Eleventh Corps",
+          "kind": "infantry",
+          "points": [
+            [366, 165],
+            [366, 225],
+            [411, 248]
+          ],
+          "labelAt": [222, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Corps",
+          "kind": "infantry",
+          "points": [
+            [456, 255],
+            [591, 270]
+          ],
+          "labelAt": [530, 234],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fifth and Sixth Corps",
+          "kind": "infantry",
+          "points": [
+            [606, 293],
+            [771, 323]
+          ],
+          "labelAt": [640, 366],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's guns",
+          "kind": "artillery",
+          "points": [
+            [321, 420],
+            [486, 473]
+          ],
+          "labelAt": [325, 472],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pickett",
+          "kind": "infantry",
+          "points": [
+            [434, 398],
+            [546, 447]
+          ],
+          "labelAt": [602, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [224, 173],
+            [261, 150],
+            [314, 128],
+            [366, 98],
+            [419, 68],
+            [486, 30],
+            [531, 33]
+          ],
+          "labelAt": [185, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Longstreet",
+          "kind": "infantry",
+          "points": [
+            [591, 518],
+            [651, 533],
+            [801, 525],
+            [876, 492]
+          ],
+          "labelAt": [745, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [494, 413],
+            [524, 276]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [471, 135],
+            [464, 68]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At daylight on July 3 Meade attacks Ewell and wrenches back the ground at Culp's Hill, so Lee has no lodgment on either flank and must break the centre. He masses nearly a hundred and fifty guns on Seminary Ridge and opens fire at one o'clock; barely eighty Union guns can answer. After two hours he launches Pickett with a column of thirteen thousand men. Pettigrew's division cannot hold its own, and though Pickett's Virginians rupture Hancock's line and a few men get fifty yards beyond it, fire from front and flank rolls them back with fearful loss (Dodge p. 140)."
+    },
+    {
+      "title": "Retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Twelfth Corps",
+          "kind": "infantry",
+          "points": [
+            [402, 158],
+            [419, 102],
+            [489, 99]
+          ],
+          "labelAt": [620, 142],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First, Eleventh Corps",
+          "kind": "infantry",
+          "points": [
+            [366, 165],
+            [366, 225],
+            [411, 248]
+          ],
+          "labelAt": [222, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Corps",
+          "kind": "infantry",
+          "points": [
+            [456, 255],
+            [591, 270]
+          ],
+          "labelAt": [530, 234],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [246, 390],
+            [366, 435],
+            [516, 495]
+          ],
+          "labelAt": [275, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Toward Williamsport",
+          "points": [
+            [396, 480],
+            [351, 578]
+          ],
+          "labelAt": [205, 562],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 138"
+            },
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Meade holds what he has won rather than risk an advance on the broken enemy. Lee spends July 4 preparing to retreat, still in a mood to invite attack, then withdraws by way of Williamsport, disturbed only at a distance, and some days later Meade follows him across the Potomac. The Union loses twenty-three thousand of ninety-three thousand engaged, the Confederates twenty-two and a half thousand of eighty thousand besides fifty-four hundred prisoners (Dodge pp. 140–141)."
+    }
+  ]
+}

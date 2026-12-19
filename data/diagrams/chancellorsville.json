@@ -1,0 +1,722 @@
+{
+  "slug": "chancellorsville",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), maps \"Chancellorsville. May 2, 1863\" (p. 129) and \"Chancellorsville. May 3, 4, 5, 1863\" (p. 130), with his account of the campaign (pp. 128–131)",
+  "scaleNote": "Laid out after Dodge's map of May 3–5, which shows the whole field: the Rapidan and Rappahannock along the top with United States Ford and Banks' Ford, Falmouth and Fredericksburg with Marye's Heights on the right, the Chancellor house in the Wilderness on the left, and the turnpike between. Jackson's march and the Eleventh Corps' line are carried over from his more detailed map of May 2. The maps carry scales of three and two miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The field and the positions: maps \"Chancellorsville. May 2, 1863\" (p. 129) and \"Chancellorsville. May 3, 4, 5, 1863\" (p. 130); the campaign from the opening march to the retreat (pp. 128–131)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Rapidan",
+      "points": [
+        [80, 32],
+        [176, 59],
+        [272, 53]
+      ],
+      "labelAt": [168, 24],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Rappahannock",
+      "points": [
+        [272, 53],
+        [384, 101],
+        [544, 112],
+        [752, 144],
+        [848, 216],
+        [904, 320]
+      ],
+      "labelAt": [592, 96],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [32, 336],
+        [256, 347],
+        [416, 368],
+        [688, 360],
+        [784, 312]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Marye's Heights",
+      "points": [
+        [755, 216],
+        [781, 213],
+        [811, 360],
+        [787, 366]
+      ],
+      "labelAt": [776, 403],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        },
+        {
+          "source": 0,
+          "locator": "p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chancellor house",
+      "points": [[256, 347]],
+      "labelAt": [424, 334],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        },
+        {
+          "source": 0,
+          "locator": "map p. 129"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fredericksburg",
+      "points": [[811, 219]],
+      "labelAt": [880, 200],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Falmouth",
+      "points": [[792, 144]],
+      "labelAt": [800, 117],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "United States Ford",
+      "points": [[336, 72]],
+      "labelAt": [384, 48],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        },
+        {
+          "source": 0,
+          "locator": "p. 129"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Banks' Ford",
+      "points": [[528, 117]],
+      "labelAt": [435, 136],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 130"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Hooker turns Lee's flank",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee at Fredericksburg",
+          "kind": "infantry",
+          "points": [
+            [760, 240],
+            [781, 304],
+            [803, 360]
+          ],
+          "labelAt": [605, 288],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick",
+          "kind": "infantry",
+          "points": [
+            [856, 320],
+            [880, 384]
+          ],
+          "labelAt": [920, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hooker by the upper Rappahannock",
+          "points": [
+            [768, 120],
+            [496, 80],
+            [208, 24],
+            [112, 120],
+            [192, 312]
+          ],
+          "labelAt": [360, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "With the Army of the Potomac rested in its camps about Falmouth and Lee watching it from the heights behind Fredericksburg, Hooker opens the campaign with a cavalry raid on Lee's communications, which blundering robs of any effect. Sedgwick makes a feint below Fredericksburg while Hooker steals a march by the upper Rappahannock, and within four days, by April 30, he has massed forty thousand men on Lee's left flank at Chancellorsville before Lee has divined his purpose (Dodge p. 128)."
+    },
+    {
+      "title": "Hooker halts",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hooker",
+          "kind": "infantry",
+          "points": [
+            [91, 320],
+            [176, 336],
+            [256, 347],
+            [336, 360]
+          ],
+          "labelAt": [160, 293],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick",
+          "kind": "infantry",
+          "points": [
+            [856, 320],
+            [880, 384]
+          ],
+          "labelAt": [920, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Advance, then back",
+          "points": [
+            [304, 336],
+            [432, 360],
+            [336, 347]
+          ],
+          "labelAt": [448, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Lee",
+          "points": [
+            [768, 304],
+            [576, 368],
+            [400, 384]
+          ],
+          "labelAt": [592, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Here Hooker pauses; indecision seizes him and he fritters away a precious day. When he finally advances, Lee has recovered and is ready for him, and after barely feeling his adversary Hooker retires into the Wilderness to invite attack, a vast entanglement of second-growth timber and chaparral wholly unfitted for the manoeuvres of an army. Lee, with half the force, follows him sharply (Dodge pp. 128–129)."
+    },
+    {
+      "title": "Jackson's flank attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Howard (Eleventh Corps)",
+          "kind": "infantry",
+          "points": [
+            [91, 320],
+            [146, 339]
+          ],
+          "labelAt": [128, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sickles",
+          "kind": "infantry",
+          "points": [
+            [166, 394],
+            [224, 414]
+          ],
+          "labelAt": [176, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hooker",
+          "kind": "infantry",
+          "points": [
+            [192, 272],
+            [256, 347],
+            [336, 360]
+          ],
+          "labelAt": [376, 288],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Anderson and McLaws",
+          "kind": "infantry",
+          "points": [
+            [259, 382],
+            [304, 408],
+            [354, 426]
+          ],
+          "labelAt": [360, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Jackson's route",
+          "points": [
+            [229, 472],
+            [134, 494],
+            [64, 458],
+            [29, 394],
+            [32, 307]
+          ],
+          "labelAt": [104, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [40, 296],
+            [96, 325],
+            [176, 336]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 129"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On May 2 Lee divides his army and sends Jackson round Hooker's right to take him in reverse and cut him off from United States Ford, while Lee's own feints on the centre cover the march. Hooker weakens his right with blind demonstrations to his front, and Jackson completes the manoeuvre, crushes at a blow the Eleventh Corps that holds the flank and throws the army into confusion. In the moment of his greatest triumph Jackson is shot down by his own men (Dodge p. 129)."
+    },
+    {
+      "title": "Lee closes in",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hooker, May 3–4",
+          "kind": "infantry",
+          "points": [
+            [176, 184],
+            [256, 232],
+            [336, 264],
+            [384, 312]
+          ],
+          "labelAt": [424, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Jackson's corps",
+          "kind": "infantry",
+          "points": [
+            [144, 272],
+            [152, 360]
+          ],
+          "labelAt": [24, 256],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Anderson and McLaws",
+          "kind": "infantry",
+          "points": [
+            [128, 408],
+            [256, 464],
+            [384, 408]
+          ],
+          "labelAt": [256, 512],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Early",
+          "kind": "infantry",
+          "points": [
+            [760, 248],
+            [784, 360]
+          ],
+          "labelAt": [696, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [160, 320],
+            [240, 320]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [256, 448],
+            [272, 376]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick takes Marye's Heights",
+          "points": [
+            [880, 376],
+            [800, 304],
+            [656, 264]
+          ],
+          "labelAt": [832, 456],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On May 3, with \"Jackson\" for a watchword, Lee drives in Hooker's lines by massed blows, though only one man in three of Hooker's eighty thousand is put under fire, and drives the army into a corner. Hooker, disabled that day but unwilling to hand the command to Couch, calls for help to Sedgwick's single corps fifteen miles away. Under impossible orders Sedgwick carries Marye's Heights, where Burnside had lost thirteen thousand men, and advances toward his chief (Dodge pp. 129–131)."
+    },
+    {
+      "title": "Retreat across the river",
+      "units": [
+        {
+          "side": 0,
+          "label": "Sedgwick, May 4",
+          "kind": "infantry",
+          "points": [
+            [512, 192],
+            [560, 256],
+            [624, 264],
+            [664, 224]
+          ],
+          "labelAt": [632, 168],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Anderson, McLaws and Early",
+          "kind": "infantry",
+          "points": [
+            [480, 184],
+            [496, 264],
+            [576, 304],
+            [656, 296],
+            [696, 232]
+          ],
+          "labelAt": [664, 363],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hooker",
+          "kind": "infantry",
+          "points": [
+            [176, 184],
+            [256, 232],
+            [336, 264],
+            [384, 312]
+          ],
+          "labelAt": [424, 224],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [544, 208],
+            [528, 128]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hooker recrosses",
+          "points": [
+            [288, 232],
+            [336, 88]
+          ],
+          "labelAt": [208, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 130"
+            },
+            {
+              "source": 0,
+              "locator": "p. 130"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Trusting Hooker's panic to keep him bottled up, Lee turns on Sedgwick, and on May 4 drives him back across the river after a day's fight; on the 5th he confronts Hooker again, who retreats to his old camps. Lee has outnumbered Hooker wherever he struck him, while much of the Union army was held uselessly in the leash. The Union loses seventeen thousand of a hundred and five thousand engaged, the Confederates thirteen thousand of sixty-one thousand (Dodge pp. 130–131)."
+    }
+  ]
+}

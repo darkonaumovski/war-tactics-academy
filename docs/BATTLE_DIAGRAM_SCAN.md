@@ -200,3 +200,13 @@ The tests' example of a battle without a diagram is now Lützen (the second part
 - **Arcis-sur-Aube** on his plan of March 21 (p. 448).
 
 With D7 done, every Napoleonic study has a diagram. The tests' example of a battle without a diagram is now Hastings.
+
+**D8, first part, done.** D8 has nine battles, so it is delivered in two parts: the five of 1862–63 here, and the four of 1864–65 next (the Wilderness, Spotsylvania, the Atlanta campaign and Petersburg). In these studies the United States is the first faction, side 0. The plans are the small maps in Dodge's _A Bird's-Eye View of Our Civil War_ (1897, Internet Archive); the Official Records Atlas, named in the plan above, was not used.
+
+- **Fort Donelson** on his map of Forts Henry and Donelson (p. 27), with Grant's _Personal Memoirs_, chapters XXI–XXII.
+- **Shiloh** on his map of April 6 and 7 (p. 44), with Grant's chapters XXIV–XXV. The attacks on Prentiss are marked as inferred.
+- **Chancellorsville** on his map of May 3–5 (p. 130); Jackson's march and the Eleventh Corps come from the map of May 2 (p. 129), carried over through the Chancellor house.
+- **Gettysburg** on his map of July 2–4 (p. 138), turned on its side so the town lies at the left. The first day comes from his map of July 1 (p. 136), shrunk into the strip beyond the town and marked as inferred.
+- **Vicksburg** on his campaign map (p. 146), printed sideways.
+
+Dodge is a secondary account by a Union veteran, and three of the five diagrams rest on him alone. Hastings remains the tests' example of a battle without a diagram.

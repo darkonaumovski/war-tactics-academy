@@ -43,7 +43,7 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D7 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D8 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -62,6 +62,7 @@ it("draws the battles of batches D0 to D7 and leaves the others to the schematic
     "bussaco-torres-vedras-1810",
     "cannae",
     "castiglione",
+    "chancellorsville",
     "corunna-1809",
     "cynoscephalae",
     "dennewitz",
@@ -69,9 +70,11 @@ it("draws the battles of batches D0 to D7 and leaves the others to the schematic
     "dyrrhachium",
     "eckmuhl",
     "eylau",
+    "fort-donelson",
     "friedland",
     "gaugamela",
     "gergovia",
+    "gettysburg",
     "granicus",
     "gross-beeren",
     "hanau",
@@ -100,6 +103,7 @@ it("draws the battles of batches D0 to D7 and leaves the others to the schematic
     "rivoli",
     "sabis",
     "salamanca-1812",
+    "shiloh",
     "six-days-campaign",
     "smolensk-1812",
     "talavera-1809",
@@ -107,6 +111,7 @@ it("draws the battles of batches D0 to D7 and leaves the others to the schematic
     "trebia",
     "ulm",
     "vendemiaire",
+    "vicksburg",
     "vitoria-1813",
     "wagram",
     "waterloo",

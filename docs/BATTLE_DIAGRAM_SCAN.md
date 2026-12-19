@@ -245,3 +245,21 @@ Buchan wrote for the general reader soon after the war, and his sympathies are w
 - **The Meuse–Argonne** on his map of the American campaign (facing p. 374). It labels a line October 31 that his own text does not reach until November 1. The diagram follows the text, and the note under it says so.
 
 As in the first part, each study rests on Buchan alone, and the same check against the official histories would be worth making.
+
+**D10, first part, done.** Midway was a pilot in D0, which leaves twenty-nine Second World War studies. They are delivered in four parts:
+
+1. Six land battles in the US official histories (here): Normandy, Market Garden, the Bulge, Guadalcanal, Iwo Jima and Okinawa.
+2. Sea, air and desert: Pearl Harbor, the Coral Sea, Leyte Gulf, the Atlantic, the Battle of Britain, El Alamein and Gallabat.
+3. Burma and Malaya, after Kirby's _The War Against Japan_: eight studies.
+4. Poland, France and the Eastern Front: eight studies.
+
+The maps and the texts of the first part were read on HyperWar (ibiblio), which carries the volumes whole. In all six the Allies are the first faction and so side 0.
+
+- **Normandy** on two maps, joined where both show St. Lô and Caen: Harrison's _Cross-Channel Attack_ (map XXV) for the coast, and Blumenson's _Breakout and Pursuit_ (map 15) for the country to the south. The fit is approximate, and the note under the diagram says so.
+- **Market Garden** on map V of MacDonald's _The Siegfried Line Campaign_, turned on its side.
+- **The Bulge** on map I of Cole's _The Ardennes_. The lines inside the bulge come from his more detailed maps. Cole stops on January 2, so the last phase follows MacDonald's _The Last Offensive_.
+- **Guadalcanal** on map IV of Miller's _Guadalcanal: The First Offensive_. The perimeter is small at this scale, and the ship tracks are inferred from the text.
+- **Iwo Jima** on map XX of Bartley's _Iwo Jima: Amphibious Epic_, turned so that the long axis of the island lies across the frame.
+- **Okinawa** on map 5 of Appleman and others, _Okinawa: The Last Battle_, turned on its side. It shows the south of the island only.
+
+These are American official histories, so the German and Japanese positions are drawn as their authors understood them.

@@ -1,0 +1,733 @@
+{
+  "slug": "normandy",
+  "after": "Harrison, Cross-Channel Attack (1951), map XXV, and Blumenson, Breakout and Pursuit (1961), maps V, VII, 15, 17 and XI, with their accounts",
+  "scaleNote": "Laid out after two maps of the American official history, joined where both show St. Lô and Caen: \"The Advance Inland\" for the beaches and the Cotentin, and \"Normandy Front, 7–11 August\" for the country to the south. The fit is approximate, and so are the lines of July 24 and of the pocket, which are carried over from other maps in the same volumes. Both maps carry a scale of miles; no north point is given, so none is drawn.",
+  "sources": [
+    {
+      "title": "Gordon A. Harrison, Cross-Channel Attack (Washington: Office of the Chief of Military History, 1951)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The coast, the beachheads of June 6 and the front of July 1: map XXV; D Day, the Cotentin and the fighting before Caen (pp. 278–450)"
+    },
+    {
+      "title": "Martin Blumenson, Breakout and Pursuit (Washington: Office of the Chief of Military History, 1961)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Breakout/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The front of July 24 and the exploitation: maps V and VII; the front of August 6 and the pocket: maps 15, 17 and XI; Caen, COBRA, Mortain and Falaise (pp. 122–557, 615)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "English Channel",
+      "points": [
+        [143, 365],
+        [126, 271],
+        [111, 210],
+        [95, 196],
+        [78, 176],
+        [46, 101],
+        [38, 37],
+        [15, 0],
+        [49, 15],
+        [124, 34],
+        [178, 4],
+        [226, 0],
+        [247, 17],
+        [258, 56],
+        [235, 79],
+        [246, 115],
+        [276, 144],
+        [299, 161],
+        [301, 194],
+        [330, 165],
+        [373, 168],
+        [423, 183],
+        [472, 189],
+        [528, 190],
+        [578, 202],
+        [600, 211],
+        [640, 209],
+        [666, 198]
+      ],
+      "labelAt": [547, 93],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XXV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "points": [
+        [146, 358],
+        [150, 413],
+        [124, 452],
+        [131, 506],
+        [173, 537],
+        [203, 547]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map VII"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vire",
+      "points": [
+        [313, 306],
+        [306, 363],
+        [376, 453]
+      ],
+      "labelAt": [263, 391],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Orne",
+      "points": [
+        [574, 219],
+        [567, 268],
+        [549, 327],
+        [518, 390],
+        [581, 480],
+        [680, 511]
+      ],
+      "labelAt": [508, 443],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cherbourg",
+      "points": [[124, 37]],
+      "labelAt": [191, 55],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XXV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Carentan",
+      "points": [[258, 210]],
+      "labelAt": [215, 194],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XXV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bayeux",
+      "points": [[447, 219]],
+      "labelAt": [455, 248],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XXV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Caen",
+      "points": [[567, 268]],
+      "labelAt": [599, 247],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Lô",
+      "points": [[313, 306]],
+      "labelAt": [350, 328],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Avranches",
+      "points": [[203, 540]],
+      "labelAt": [115, 544],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mortain",
+      "points": [[351, 556]],
+      "labelAt": [398, 573],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Falaise",
+      "points": [[621, 430]],
+      "labelAt": [671, 436],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Argentan",
+      "points": [[680, 511]],
+      "labelAt": [743, 520],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chambois",
+      "points": [[747, 466]],
+      "labelAt": [806, 463],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 15"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Landings",
+      "units": [
+        {
+          "side": 0,
+          "label": "Utah",
+          "kind": "infantry",
+          "points": [
+            [263, 132],
+            [223, 157],
+            [226, 172],
+            [244, 175],
+            [259, 200],
+            [271, 193]
+          ],
+          "labelAt": [201, 146],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Omaha",
+          "kind": "infantry",
+          "points": [
+            [373, 169],
+            [386, 183],
+            [399, 190],
+            [426, 181]
+          ],
+          "labelAt": [379, 199],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second British Army",
+          "kind": "infantry",
+          "points": [
+            [472, 187],
+            [446, 203],
+            [456, 218],
+            [487, 225],
+            [518, 223],
+            [542, 218],
+            [559, 194],
+            [573, 225],
+            [601, 227],
+            [617, 232],
+            [615, 256]
+          ],
+          "labelAt": [604, 122],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 332"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "21st Panzer",
+          "kind": "cavalry",
+          "points": [
+            [572, 296],
+            [608, 288]
+          ],
+          "labelAt": [623, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 332"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [333, 122],
+            [279, 149]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [414, 141],
+            [401, 174]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [525, 152],
+            [515, 186]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Before dawn on June 6 over 13,000 American paratroopers drop behind Utah Beach and a British airborne division takes the bridges over the Orne. Cloud and flak scatter the Americans, but at Utah the 4th Division gets ashore with fewer than two hundred casualties. At Omaha the bombers have missed the defences, and by night the hold is nowhere more than a mile and a half deep. The British and Canadians have the widest beachhead. Two panzer divisions in reserve wait until four in the afternoon for Hitler's leave to move (Harrison pp. 279–333)."
+    },
+    {
+      "title": "Battle for the lodgement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, July 1",
+          "kind": "infantry",
+          "points": [
+            [105, 198],
+            [141, 187],
+            [178, 187],
+            [242, 226],
+            [291, 229],
+            [317, 246],
+            [316, 286],
+            [362, 286],
+            [395, 314],
+            [428, 312],
+            [454, 276],
+            [484, 274],
+            [529, 299],
+            [520, 263],
+            [537, 243],
+            [574, 241],
+            [618, 256],
+            [617, 214]
+          ],
+          "labelAt": [393, 371],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Panzer Group West",
+          "kind": "infantry",
+          "points": [
+            [457, 328],
+            [518, 324],
+            [575, 296],
+            [635, 280]
+          ],
+          "labelAt": [623, 338],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [228, 162],
+            [115, 176]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 401–412, map XXII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [194, 156],
+            [134, 49]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 433–441, map XXIV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [548, 224],
+            [560, 263]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 122"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "GOODWOOD",
+          "points": [
+            [611, 247],
+            [610, 312]
+          ],
+          "labelAt": [739, 213],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 188–194"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Americans cut across the Cotentin by June 18 and turn north, and the last defenders of the arsenal at Cherbourg give up on the 27th. In the east an early British attempt to get round Caen by Villers-Bocage is thrown back, and most of the German armour gathers on that side. Troops enter Caen on July 9, but only as far as the river. On July 18 three British armoured divisions attack east of the city and gain nearly six miles without breaking through (Harrison pp. 374–441; Blumenson pp. 122, 188–194)."
+    },
+    {
+      "title": "Breakout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, July 24",
+          "kind": "infantry",
+          "points": [
+            [159, 255],
+            [204, 265],
+            [258, 283],
+            [314, 313],
+            [363, 298],
+            [415, 318],
+            [473, 290],
+            [529, 299],
+            [572, 296],
+            [619, 274],
+            [617, 214]
+          ],
+          "labelAt": [249, 234],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map V"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Front, August 6",
+          "kind": "infantry",
+          "points": [
+            [617, 219],
+            [617, 304],
+            [567, 313],
+            [518, 340],
+            [504, 363],
+            [459, 390],
+            [432, 408],
+            [383, 444],
+            [320, 484],
+            [320, 511],
+            [351, 559]
+          ],
+          "labelAt": [623, 381],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 15"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "COBRA",
+          "points": [
+            [257, 298],
+            [225, 381],
+            [200, 529]
+          ],
+          "labelAt": [167, 405],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 233–239, 317, maps V, VII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [207, 552],
+            [270, 579],
+            [306, 588]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 318–321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "August 7",
+          "points": [
+            [432, 520],
+            [360, 529],
+            [270, 534]
+          ],
+          "labelAt": [470, 528],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 457–463"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On July 25 heavy bombers open a hole west of St. Lô. Some of their bombs kill 111 Americans, but the German front gives way and the armour goes through. It is in Avranches on the evening of the 30th, and by August 1 the bridges beyond are in American hands and the way to Brittany and the south is open. Hitler orders a blow at the narrow corridor. It comes on August 7 through Mortain, where an American battalion cut off on a hill directs the guns that stop it (Blumenson pp. 233–239, 317–321, 457–463)."
+    },
+    {
+      "title": "Falaise Pocket",
+      "units": [
+        {
+          "side": 0,
+          "label": "Canadians, British",
+          "kind": "infantry",
+          "points": [
+            [675, 358],
+            [639, 417],
+            [612, 439],
+            [558, 444],
+            [509, 457],
+            [482, 498]
+          ],
+          "labelAt": [508, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 17, pp. 510–512"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Americans",
+          "kind": "infantry",
+          "points": [
+            [482, 543],
+            [558, 534],
+            [621, 529],
+            [680, 523],
+            [729, 511]
+          ],
+          "labelAt": [575, 559],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 17, pp. 501–506"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Seventh Army",
+          "kind": "infantry",
+          "points": [
+            [536, 498],
+            [594, 487],
+            [653, 475]
+          ],
+          "labelAt": [417, 506],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 17, pp. 537–538"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [675, 390],
+            [716, 430],
+            [742, 457]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map XI, p. 541"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [734, 507],
+            [745, 478]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map XI, p. 541"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [689, 466],
+            [783, 444],
+            [855, 408]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 538–555"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "While the Germans still push west, an American corps swings round behind them through Le Mans. On August 13 Bradley halts it near Argentan, with the Canadians still short of Falaise and less than twenty-five miles between them. The Canadians enter Falaise on the 16th, and on the 19th Poles and Americans meet in Chambois. Some of the Germans fight their way out over the Dives, but about 50,000 are captured and 10,000 lie dead in the pocket. Allied troops are in Paris on August 25 (Blumenson pp. 437, 505–557, 615)."
+    }
+  ]
+}

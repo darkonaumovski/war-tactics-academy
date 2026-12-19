@@ -1,0 +1,687 @@
+{
+  "slug": "guadalcanal",
+  "after": "Miller, Guadalcanal: The First Offensive (1949), map IV, with maps V–VII and XXI and his account",
+  "scaleNote": "Laid out after the north-western part of the map of Guadalcanal and Florida Islands in the American official history. The marine perimeter around the airfield was only a few miles across, so it is drawn small here; its shape comes from the larger maps V to VII. Ship tracks are drawn from the text alone and are approximate. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Miller, jr., Guadalcanal: The First Offensive (Washington: Historical Division, Department of the Army, 1949)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The islands: map IV; the landing, Bloody Ridge, the October attacks and the evacuation: maps V, VI, VII and XXI; the campaign (pp. 59–349)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "points": [
+        [0, 264],
+        [32, 224],
+        [64, 213],
+        [96, 240],
+        [128, 296],
+        [184, 352],
+        [256, 400],
+        [320, 451],
+        [389, 456],
+        [408, 448],
+        [464, 443],
+        [488, 421],
+        [517, 440],
+        [552, 453],
+        [608, 448],
+        [648, 424],
+        [712, 427],
+        [792, 440],
+        [872, 448],
+        [928, 432],
+        [968, 443],
+        [998, 488]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Savo",
+      "points": [
+        [155, 43],
+        [192, 21],
+        [224, 43],
+        [221, 80],
+        [192, 101],
+        [160, 80]
+      ],
+      "labelAt": [200, 125],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Florida",
+      "points": [
+        [560, 5],
+        [584, 18],
+        [648, 34],
+        [728, 18],
+        [776, 72],
+        [856, 104],
+        [936, 88],
+        [984, 56],
+        [984, 2],
+        [560, 2]
+      ],
+      "labelAt": [840, 45],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tulagi",
+      "points": [[619, 27]],
+      "labelAt": [675, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 61"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cape Esperance",
+      "points": [[64, 213]],
+      "labelAt": [25, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 146"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tassafaronga",
+      "points": [[256, 400]],
+      "labelAt": [180, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kokumbona",
+      "points": [[320, 451]],
+      "labelAt": [275, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Henderson Field",
+      "points": [[517, 462]],
+      "labelAt": [640, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 112"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Taivu Point",
+      "points": [[928, 432]],
+      "labelAt": [925, 465],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 95"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Mount Austen",
+      "points": [
+        [400, 504],
+        [432, 496],
+        [443, 523],
+        [408, 536]
+      ],
+      "labelAt": [360, 570],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 154"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Landing and Savo Island",
+      "units": [
+        {
+          "side": 0,
+          "label": "1st Marine Division",
+          "kind": "infantry",
+          "points": [
+            [560, 459],
+            [608, 456]
+          ],
+          "labelAt": [730, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V, pp. 67–75"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Southern group",
+          "kind": "ships",
+          "points": [
+            [208, 136],
+            [240, 149]
+          ],
+          "labelAt": [385, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 80"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Northern group",
+          "kind": "ships",
+          "points": [
+            [288, 56],
+            [304, 85]
+          ],
+          "labelAt": [405, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 80"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [584, 328],
+            [581, 432]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V, p. 67"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [584, 120],
+            [610, 43]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 61"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Japanese cruisers",
+          "points": [
+            [2, 128],
+            [120, 139],
+            [224, 112],
+            [264, 32]
+          ],
+          "labelAt": [20, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 78–80"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On August 7 marines land on Tulagi, where the Japanese fight to the end, and on Guadalcanal, where they have fled. Next day the marines hold the nearly finished airfield. Then a Japanese cruiser force comes down at night, surprises the two Allied groups on either side of Savo and sinks four cruisers. Miller calls it one of the worst defeats the American navy has suffered. The transports leave with less than half the supplies ashore, and the 1st Marine Division is left alone, almost a besieged garrison (Miller pp. 59–81)."
+    },
+    {
+      "title": "Holding the perimeter",
+      "units": [
+        {
+          "side": 0,
+          "label": "Marine perimeter",
+          "kind": "infantry",
+          "points": [
+            [467, 440],
+            [459, 469],
+            [491, 490],
+            [539, 490],
+            [562, 469],
+            [555, 450]
+          ],
+          "labelAt": [500, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ichiki",
+          "points": [
+            [920, 459],
+            [744, 464],
+            [578, 466]
+          ],
+          "labelAt": [690, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 95–97"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kawaguchi",
+          "points": [
+            [912, 480],
+            [680, 528],
+            [544, 520],
+            [523, 496]
+          ],
+          "labelAt": [770, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI, pp. 112–119"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tokyo Express",
+          "points": [
+            [8, 136],
+            [328, 264],
+            [680, 344],
+            [904, 408]
+          ],
+          "labelAt": [560, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 95, 112–114"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Japanese destroyers run men in at night, and the Americans call them the Tokyo Express. Ichiki lands about a thousand and throws them at the marine line before dawn on August 21; almost 800 die. In September Kawaguchi brings some 6,000 and takes his main body through the jungle to strike from the south. For two nights his men attack the ridge above the airfield. Edson's battalion is forced back to the last knoll and holds there, and about 600 Japanese are killed on the slope (Miller pp. 95–97, 112–119)."
+    },
+    {
+      "title": "October crisis",
+      "units": [
+        {
+          "side": 0,
+          "label": "Marine perimeter",
+          "kind": "infantry",
+          "points": [
+            [467, 440],
+            [459, 469],
+            [491, 490],
+            [539, 490],
+            [562, 469],
+            [555, 450]
+          ],
+          "labelAt": [700, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Battleships",
+          "points": [
+            [8, 144],
+            [280, 280],
+            [504, 384]
+          ],
+          "labelAt": [420, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Scott",
+          "points": [
+            [16, 192],
+            [88, 160],
+            [136, 128]
+          ],
+          "labelAt": [25, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 146–147"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Sumiyoshi",
+          "points": [
+            [336, 469],
+            [416, 466]
+          ],
+          "labelAt": [345, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VII, p. 153"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Maruyama",
+          "points": [
+            [325, 480],
+            [384, 555],
+            [496, 568],
+            [528, 501]
+          ],
+          "labelAt": [560, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VII, pp. 153–165"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Scott's cruisers beat a Japanese force off Cape Esperance on the night of October 11, but two nights later battleships shell the airfield for eighty minutes and leave it in ruins. Maruyama leads 5,600 men along a trail cut round Mount Austen to attack from the south, while Sumiyoshi presses from the west. The march is slow, the date is put off twice, and the attack on the coast goes in alone on the 23rd. Maruyama's own attacks are beaten off by the morning of the 26th. The same day the carrier Hornet is lost off the Santa Cruz Islands (Miller pp. 146–168)."
+    },
+    {
+      "title": "Naval Battle of Guadalcanal",
+      "units": [
+        {
+          "side": 0,
+          "label": "American perimeter",
+          "kind": "infantry",
+          "points": [
+            [467, 440],
+            [459, 469],
+            [491, 490],
+            [539, 490],
+            [562, 469],
+            [555, 450]
+          ],
+          "labelAt": [700, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 183–189"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hiei, Kirishima",
+          "points": [
+            [8, 64],
+            [136, 168],
+            [296, 240]
+          ],
+          "labelAt": [25, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 183–185"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Callaghan",
+          "points": [
+            [600, 360],
+            [440, 288],
+            [320, 248]
+          ],
+          "labelAt": [560, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 183–184"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [512, 448],
+            [408, 328],
+            [248, 200]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 185–186"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Transports",
+          "points": [
+            [16, 208],
+            [144, 288],
+            [251, 384]
+          ],
+          "labelAt": [240, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 186–188"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In November the Japanese send battleships to smash the airfield and a convoy with 10,000 men behind them. On the night of the 12th Callaghan meets the Hiei and Kirishima with nothing bigger than cruisers. He and Admiral Scott are killed, but the airfield is not shelled, and next day aircraft cripple the Hiei for good. On the 14th they tear the convoy apart; four transports reach Tassafaronga and about 4,000 men land, almost without supplies. That night two American battleships finish the Kirishima (Miller pp. 183–189)."
+    },
+    {
+      "title": "Evacuation",
+      "units": [
+        {
+          "side": 0,
+          "label": "XIV Corps",
+          "kind": "infantry",
+          "points": [
+            [288, 424],
+            [264, 453]
+          ],
+          "labelAt": [390, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXI, pp. 340–348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "17th Army",
+          "kind": "infantry",
+          "points": [
+            [56, 240],
+            [104, 283],
+            [152, 352]
+          ],
+          "labelAt": [20, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXI, p. 349"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [256, 416],
+            [184, 373],
+            [112, 288]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXI, pp. 345–348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [2, 283],
+            [27, 248],
+            [53, 226]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXI, pp. 345–348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Evacuation",
+          "points": [
+            [59, 203],
+            [8, 104]
+          ],
+          "labelAt": [25, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XXI, p. 349"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The army relieves the marines, and from January 10 Patch's corps drives west along the coast. The Japanese have already decided to go. On three nights, February 1–2, 4–5 and 7–8, destroyers take about 13,000 men off from Cape Esperance, while the Americans think reinforcements may be landing. A battalion put ashore on the west coast meets the main column near the cape on February 9, and Patch reports the total defeat of the Japanese on Guadalcanal (Miller pp. 210, 338–349)."
+    }
+  ]
+}

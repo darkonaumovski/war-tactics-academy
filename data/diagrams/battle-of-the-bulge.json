@@ -1,0 +1,684 @@
+{
+  "slug": "battle-of-the-bulge",
+  "after": "Cole, The Ardennes: Battle of the Bulge (1965), map I, with maps II–X and his account, and MacDonald, The Last Offensive (1973), for January",
+  "scaleNote": "Laid out after the southern half of the map of the German plan in the American official history, which shows the whole country from the Meuse to the Rhine and the front of December 15. The lines inside the bulge are placed from the more detailed maps in the same volume and from the text, and are approximate at this scale. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Hugh M. Cole, The Ardennes: Battle of the Bulge (Washington: Office of the Chief of Military History, 1965)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The country and the front of December 15: map I; the fighting by sector: maps II–X; the plan, the attack and the defence to January 2 (pp. 17–674)"
+    },
+    {
+      "title": "Charles B. MacDonald, The Last Offensive (Washington: Office of the Chief of Military History, 1973)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Last/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The Allied counter-attack of January 1945 (pp. 22–53)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Meuse",
+      "points": [
+        [230, 36],
+        [144, 68],
+        [59, 77],
+        [72, 158],
+        [72, 228],
+        [32, 315]
+      ],
+      "labelAt": [130, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Our",
+      "points": [
+        [693, 257],
+        [659, 324],
+        [659, 383],
+        [693, 473],
+        [720, 522]
+      ],
+      "labelAt": [735, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Salm",
+      "points": [
+        [529, 149],
+        [545, 185],
+        [549, 239]
+      ],
+      "labelAt": [515, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ourthe",
+      "points": [
+        [405, 59],
+        [378, 140],
+        [329, 203],
+        [392, 284],
+        [468, 306]
+      ],
+      "labelAt": [365, 175],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dinant",
+      "points": [[72, 228]],
+      "labelAt": [125, 250],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        },
+        {
+          "source": 0,
+          "locator": "p. 561"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Marche",
+      "points": [[281, 255]],
+      "labelAt": [325, 245],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Houffalize",
+      "points": [[488, 333]],
+      "labelAt": [430, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "p. 612"
+        },
+        {
+          "source": 1,
+          "locator": "p. 43"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "town",
+      "label": "Bastogne",
+      "points": [[457, 421]],
+      "labelAt": [385, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Vith",
+      "points": [[650, 216]],
+      "labelAt": [690, 250],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Malmédy",
+      "points": [[603, 110]],
+      "labelAt": [600, 92],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monschau",
+      "points": [[705, 14]],
+      "labelAt": [635, 22],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Echternach",
+      "points": [[792, 564]],
+      "labelAt": [860, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Neufchâteau",
+      "points": [[324, 540]],
+      "labelAt": [325, 570],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Surprise attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "American front, December 15",
+          "kind": "infantry",
+          "points": [
+            [707, 3],
+            [716, 50],
+            [765, 68],
+            [779, 131],
+            [754, 168],
+            [781, 194],
+            [756, 248],
+            [702, 302],
+            [653, 338],
+            [648, 383],
+            [675, 455],
+            [716, 513],
+            [774, 545],
+            [833, 590]
+          ],
+          "labelAt": [400, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map I"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sixth Panzer Army",
+          "kind": "cavalry",
+          "points": [
+            [815, 41],
+            [828, 167]
+          ],
+          "labelAt": [975, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map I"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fifth Panzer Army",
+          "kind": "cavalry",
+          "points": [
+            [806, 230],
+            [756, 293],
+            [711, 374]
+          ],
+          "labelAt": [985, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map I"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Seventh Army",
+          "kind": "infantry",
+          "points": [
+            [756, 482],
+            [824, 531]
+          ],
+          "labelAt": [985, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map I"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Peiper",
+          "points": [
+            [774, 168],
+            [666, 144],
+            [567, 135],
+            [536, 144]
+          ],
+          "labelAt": [690, 148],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 260–262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [702, 329],
+            [630, 365],
+            [558, 410]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At half past five on the morning of December 16 the guns open along the quiet Ardennes front. More than 200,000 men have gathered unseen. Hitler wants the Meuse first, then Antwerp. On the northern shoulder the Americans hold, but Peiper's tanks break through, and his men murder at least eighty-six prisoners near Malmédy. On the Schnee Eifel, east of St. Vith, two regiments are cut off and perhaps eight or nine thousand men are lost, the worst American reverse of the campaign (Cole pp. 17–19, 71, 170, 260–262, 650)."
+    },
+    {
+      "title": "St Vith and Bastogne",
+      "units": [
+        {
+          "side": 0,
+          "label": "St. Vith defence",
+          "kind": "infantry",
+          "points": [
+            [603, 153],
+            [664, 171],
+            [673, 230],
+            [617, 261],
+            [567, 257]
+          ],
+          "labelAt": [765, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VII, pp. 407–413"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "101st Airborne",
+          "kind": "infantry",
+          "points": [
+            [423, 401],
+            [459, 387],
+            [493, 410],
+            [486, 444],
+            [441, 450],
+            [419, 426],
+            [423, 401]
+          ],
+          "labelAt": [330, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI, p. 459"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Northern shoulder",
+          "kind": "infantry",
+          "points": [
+            [707, 9],
+            [707, 81],
+            [666, 122],
+            [603, 123],
+            [545, 144]
+          ],
+          "labelAt": [800, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 130–134, 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "2nd Panzer",
+          "points": [
+            [612, 356],
+            [513, 360],
+            [405, 329],
+            [279, 293],
+            [131, 243]
+          ],
+          "labelAt": [240, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 449–456, 563"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [612, 437],
+            [509, 429]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 456"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The defenders of St. Vith hold a shrinking horseshoe and keep the main roads blocked until they are pulled back over the Salm on December 23. Bastogne, the other road centre, is surrounded on the 21st. Asked to surrender, its commander answers \"Nuts!\" The 2nd Panzer Division has gone round the town with orders to forget Bastogne and head for the Meuse. On the 23rd its point is nine kilometres from the river, but the corridor behind it is long and narrow (Cole pp. 407–415, 449–468, 563)."
+    },
+    {
+      "title": "Relief of Bastogne",
+      "units": [
+        {
+          "side": 0,
+          "label": "101st Airborne",
+          "kind": "infantry",
+          "points": [
+            [423, 401],
+            [459, 387],
+            [493, 410],
+            [486, 444],
+            [441, 450],
+            [419, 426],
+            [423, 401]
+          ],
+          "labelAt": [330, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map X"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Northern front",
+          "kind": "infantry",
+          "points": [
+            [545, 144],
+            [540, 216],
+            [468, 230],
+            [378, 230],
+            [293, 243],
+            [212, 225]
+          ],
+          "labelAt": [470, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "2nd Panzer",
+          "kind": "cavalry",
+          "points": [
+            [117, 230],
+            [140, 252]
+          ],
+          "labelAt": [85, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 565–568"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "4th Armored",
+          "points": [
+            [437, 590],
+            [441, 509],
+            [455, 456]
+          ],
+          "labelAt": [530, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 515, 555"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "points": [
+            [630, 590],
+            [612, 500]
+          ],
+          "labelAt": [575, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 510–515"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "2nd Armored",
+          "points": [
+            [203, 180],
+            [149, 230]
+          ],
+          "labelAt": [215, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VIII, p. 568"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Patton turns part of his Third Army north, and it attacks on December 22 over ground it has not scouted. At ten to five on the 26th a few tanks of the 4th Armored Division meet engineers of the Bastogne garrison. The biggest airdrop of the siege comes the same day. In the west the 2nd Armored Division strikes on Christmas morning and traps the German spearhead around Celles, short of the Meuse. That is as far as the offensive gets (Cole pp. 468, 510–515, 555, 563–568)."
+    },
+    {
+      "title": "Counter-offensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "Line regained, January 28",
+          "kind": "infantry",
+          "points": [
+            [707, 3],
+            [716, 50],
+            [765, 68],
+            [779, 131],
+            [754, 168],
+            [781, 194],
+            [756, 248],
+            [702, 302],
+            [653, 338],
+            [648, 383],
+            [675, 455],
+            [716, 513],
+            [774, 545],
+            [833, 590]
+          ],
+          "labelAt": [500, 530],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "points": [
+            [396, 212],
+            [441, 275],
+            [482, 321]
+          ],
+          "labelAt": [500, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 612"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 31–43"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "XVIII Airborne Corps",
+          "points": [
+            [576, 113],
+            [603, 158],
+            [644, 204]
+          ],
+          "labelAt": [620, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 612"
+            },
+            {
+              "source": 1,
+              "locator": "p. 51"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "points": [
+            [432, 473],
+            [468, 401],
+            [486, 345]
+          ],
+          "labelAt": [370, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 612–617"
+            },
+            {
+              "source": 1,
+              "locator": "p. 43"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [405, 347],
+            [540, 365],
+            [644, 347]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 31"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Third Army attacks out of Bastogne from December 30 and the First Army from the north on January 3, both toward Houffalize. Snow and a stubborn enemy make it slow. On the 8th Hitler lets his troops leave the tip of the bulge. When patrols of the two armies meet near Houffalize in mid-January, most of the Germans have already got away. St. Vith is retaken on the 23rd, and by the 28th the front is back where it began. American losses are 41,315 in the first phase and 39,672 in the second (Cole pp. 612–617, 674; MacDonald pp. 31–53)."
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "slug": "iwo-jima",
+  "after": "Bartley, Iwo Jima: Amphibious Epic (1954), map XX, \"Progress of the Attack\", with his account (pp. 8–210)",
+  "scaleNote": "Laid out after the Marine Corps historical monograph's map of the attack, turned so that the long axis of the island lies across the frame: Mount Suribachi is at the left and the northern tip at the right, and the north point shows the turn. The map dates the front lines from the first day to March 24. Ships and the lines of attack are approximate. The map carries a scale of yards.",
+  "north": 50,
+  "sources": [
+    {
+      "title": "Whitman S. Bartley, Iwo Jima: Amphibious Epic (Washington: Historical Branch, U.S. Marine Corps, 1954)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The island and the dated front lines: map XX; the bombardment, the landing, the drive north and the last pockets (pp. 8–210)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "points": [
+        [20, 301],
+        [49, 262],
+        [98, 221],
+        [149, 241],
+        [212, 209],
+        [314, 165],
+        [405, 109],
+        [450, 71],
+        [508, 50],
+        [550, 50],
+        [623, 71],
+        [704, 52],
+        [756, 57],
+        [839, 98],
+        [884, 102],
+        [904, 85],
+        [948, 145],
+        [945, 175],
+        [919, 210],
+        [910, 315],
+        [881, 395],
+        [850, 441],
+        [797, 493],
+        [763, 535],
+        [688, 528],
+        [599, 513],
+        [507, 404],
+        [403, 387],
+        [296, 366],
+        [132, 311],
+        [101, 323],
+        [37, 314]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Mount Suribachi",
+      "points": [
+        [53, 266],
+        [77, 287],
+        [49, 315],
+        [25, 299]
+      ],
+      "labelAt": [20, 220],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 69–76"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Airfield 1",
+      "points": [[346, 269]],
+      "labelAt": [420, 262],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 57–61"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Airfield 2",
+      "points": [[575, 278]],
+      "labelAt": [565, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        },
+        {
+          "source": 0,
+          "locator": "p. 95"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Airfield 3",
+      "points": [[749, 263]],
+      "labelAt": [800, 220],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hill 382",
+      "points": [[644, 344]],
+      "labelAt": [700, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        },
+        {
+          "source": 0,
+          "locator": "p. 149"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kitano Point",
+      "points": [[925, 115]],
+      "labelAt": [885, 75],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map XX"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 181–185"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Bombardment",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fire support ships",
+          "kind": "ships",
+          "points": [
+            [184, 439],
+            [324, 474],
+            [434, 506]
+          ],
+          "labelAt": [420, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 43–46"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Kuribayashi",
+          "kind": "infantry",
+          "points": [
+            [555, 156],
+            [663, 218],
+            [728, 329],
+            [712, 425]
+          ],
+          "labelAt": [655, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 8–9"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [222, 435],
+            [196, 305]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 43–46"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [369, 478],
+            [404, 338]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 43–46"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The marines ask for ten days of bombardment and are given three. On the first, February 16, low cloud hides the island, and at the end of the day the damage looks slight. Next day hidden shore guns open on the boats examining the beaches and so give themselves away, and the battleships turn on them. Kuribayashi has divided the island into five defence sectors, and his men are dug in deep (Bartley pp. 8–9, 40–46)."
+    },
+    {
+      "title": "Landing and Suribachi",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, night of February 19",
+          "kind": "infantry",
+          "points": [
+            [136, 303],
+            [150, 250],
+            [204, 215],
+            [264, 213],
+            [309, 300],
+            [353, 323],
+            [380, 310],
+            [443, 319],
+            [521, 371],
+            [508, 400]
+          ],
+          "labelAt": [400, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 52–69"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "28th Marines",
+          "points": [
+            [168, 370],
+            [193, 301],
+            [113, 289]
+          ],
+          "labelAt": [140, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 54–76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [281, 414],
+            [274, 316],
+            [266, 232]
+          ],
+          "labelAt": [280, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 54–58"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "4th Division",
+          "points": [
+            [438, 462],
+            [448, 349]
+          ],
+          "labelAt": [530, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 58–62"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The first wave touches down at two minutes past nine on February 19, under a bank of loose sand up to fifteen feet high. Within two hours a few men have crossed the narrow neck to the western shore, and Suribachi is cut off. Some 30,000 land on the first day, and about eight in a hundred become casualties. The 28th Marines fight for the volcano from pillbox to pillbox and raise a flag on its top at 10.20 on the 23rd (Bartley pp. 52–76)."
+    },
+    {
+      "title": "The airfields and the Meat Grinder",
+      "units": [
+        {
+          "side": 0,
+          "label": "February 24",
+          "kind": "infantry",
+          "points": [
+            [411, 107],
+            [462, 110],
+            [527, 138],
+            [542, 173],
+            [488, 240],
+            [523, 266],
+            [558, 250],
+            [573, 293],
+            [598, 355],
+            [609, 401],
+            [558, 448]
+          ],
+          "labelAt": [420, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "March 1",
+          "kind": "infantry",
+          "points": [
+            [625, 77],
+            [626, 124],
+            [659, 180],
+            [728, 232],
+            [731, 299],
+            [728, 329],
+            [689, 348],
+            [629, 343],
+            [629, 384],
+            [621, 432],
+            [578, 480]
+          ],
+          "labelAt": [560, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [477, 145],
+            [584, 132]
+          ],
+          "labelAt": [330, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "p. 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "3rd Division",
+          "points": [
+            [543, 256],
+            [656, 251]
+          ],
+          "labelAt": [670, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 95, 107–108"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "4th Division",
+          "points": [
+            [566, 382],
+            [647, 397]
+          ],
+          "labelAt": [500, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 149–150"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With three divisions side by side the marines turn north, against a web of caves and pillboxes. The second airfield is taken in close fighting. On the right, Hill 382, Turkey Knob and a hollow called the Amphitheater support one another so well that the men name the place the Meat Grinder. In the centre one hill covers the next, and a regiment can go forward only when the ground on its flank has fallen too. Progress is counted in yards (Bartley pp. 88–108, 149–150)."
+    },
+    {
+      "title": "Last pockets",
+      "units": [
+        {
+          "side": 0,
+          "label": "March 10",
+          "kind": "infantry",
+          "points": [
+            [831, 101],
+            [820, 141],
+            [834, 199],
+            [857, 235],
+            [848, 290],
+            [879, 337],
+            [812, 362],
+            [751, 331],
+            [730, 348],
+            [753, 391],
+            [761, 467],
+            [713, 501],
+            [662, 447],
+            [600, 506]
+          ],
+          "labelAt": [985, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "The gorge",
+          "kind": "infantry",
+          "points": [
+            [856, 118],
+            [843, 156]
+          ],
+          "labelAt": [725, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Cushman's Pocket",
+          "kind": "infantry",
+          "points": [
+            [758, 352],
+            [773, 382]
+          ],
+          "labelAt": [700, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 178–182"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [873, 229],
+            [918, 142]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map XX"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 181–182"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "March 26",
+          "points": [
+            [820, 100],
+            [622, 86],
+            [443, 105],
+            [332, 170]
+          ],
+          "labelAt": [400, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 192"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On March 16 the pocket in the centre falls, the 3rd Division reaches the sea near Kitano Point, and at six in the evening the island is declared secure. About 500 men still hold a gorge in the north-west for nine days more. Before dawn on March 26 a last party of 200 to 300 comes quietly down the west side and falls on sleeping troops near the beaches. Only 216 Japanese have been taken prisoner by that day. American dead number 6,821 (Bartley pp. 181–193, 210)."
+    }
+  ]
+}

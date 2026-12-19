@@ -1,0 +1,897 @@
+{
+  "slug": "market-garden",
+  "after": "MacDonald, The Siegfried Line Campaign (1963), map V, \"Invasion from the Sky, Operation MARKET-GARDEN\", with his account (pp. 130–199)",
+  "scaleNote": "Laid out after the map of the operation in the American official history, turned a quarter left so that the long road fits: north is at the left, east is at the top, and the ground column moves from right to left. The map marks the landing zones, the axes of advance and the German counter-attacks with their dates. The canals and the road are simplified. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Charles B. MacDonald, The Siegfried Line Campaign (Washington: Office of the Chief of Military History, 1963)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground, the landing zones and the dated movements: map V; the plan, the landings, the corridor, Arnhem and the withdrawal (pp. 130–199)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Neder Rijn",
+      "points": [
+        [108, 15],
+        [143, 73],
+        [143, 130],
+        [137, 187],
+        [166, 221],
+        [151, 301],
+        [177, 359],
+        [188, 404],
+        [148, 479],
+        [126, 564],
+        [134, 597]
+      ],
+      "labelAt": [20, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Waal",
+      "points": [
+        [286, 15],
+        [286, 50],
+        [326, 84],
+        [286, 136],
+        [320, 164],
+        [309, 198],
+        [268, 256],
+        [251, 364],
+        [263, 507],
+        [303, 564],
+        [343, 597]
+      ],
+      "labelAt": [305, 445],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Maas",
+      "points": [
+        [549, 50],
+        [497, 153],
+        [457, 164],
+        [463, 267],
+        [434, 301],
+        [389, 370],
+        [354, 416],
+        [360, 484],
+        [366, 564],
+        [377, 597]
+      ],
+      "labelAt": [410, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Willems Canal",
+      "points": [
+        [598, 558],
+        [623, 518],
+        [683, 472],
+        [746, 421],
+        [804, 375],
+        [866, 358],
+        [975, 284]
+      ],
+      "labelAt": [760, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [835, 597],
+        [826, 507],
+        [811, 372]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [926, 532],
+        [824, 516],
+        [746, 547],
+        [667, 470],
+        [604, 404],
+        [495, 359],
+        [459, 289],
+        [391, 215],
+        [338, 174],
+        [221, 190],
+        [132, 132]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 143"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arnhem",
+      "points": [[126, 130]],
+      "labelAt": [125, 95],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Oosterbeek",
+      "points": [[123, 197]],
+      "labelAt": [145, 220],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 172"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Driel",
+      "points": [[158, 218]],
+      "labelAt": [175, 255],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 186"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nijmegen",
+      "points": [[337, 176]],
+      "labelAt": [345, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 174"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Groesbeek",
+      "points": [[427, 113]],
+      "labelAt": [480, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 155"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Grave",
+      "points": [[459, 289]],
+      "labelAt": [485, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 174"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Uden",
+      "points": [[603, 404]],
+      "labelAt": [615, 380],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 189"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Veghel",
+      "points": [[666, 470]],
+      "labelAt": [690, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zon",
+      "points": [[824, 515]],
+      "labelAt": [785, 492],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 144"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Eindhoven",
+      "points": [[926, 533]],
+      "labelAt": [955, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map V"
+        },
+        {
+          "source": 0,
+          "locator": "p. 150"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Landings",
+      "units": [
+        {
+          "side": 0,
+          "label": "1st Airborne",
+          "kind": "infantry",
+          "points": [
+            [60, 293],
+            [114, 267]
+          ],
+          "labelAt": [25, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 170–171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "82nd Airborne",
+          "kind": "infantry",
+          "points": [
+            [426, 273],
+            [426, 207]
+          ],
+          "labelAt": [560, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 158–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "82nd",
+          "kind": "infantry",
+          "points": [
+            [394, 113],
+            [457, 118]
+          ],
+          "labelAt": [420, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 158"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "101st Airborne",
+          "kind": "infantry",
+          "points": [
+            [769, 555],
+            [801, 541]
+          ],
+          "labelAt": [715, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 143–146"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "II SS Panzer Corps",
+          "kind": "cavalry",
+          "points": [
+            [74, 78],
+            [148, 50]
+          ],
+          "labelAt": [245, 25],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 170"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Frost",
+          "points": [
+            [114, 250],
+            [134, 201],
+            [132, 136]
+          ],
+          "labelAt": [215, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [812, 533],
+            [855, 516],
+            [895, 527]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "30 Corps",
+          "points": [
+            [993, 527],
+            [952, 530]
+          ],
+          "labelAt": [930, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 133, 148"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 17 about 20,000 American and British troops come down behind the German lines in eighty minutes. Their task is to hold the bridges on one road while the British 30 Corps drives up it to the Rhine. The 101st takes the southern stretch, the 82nd the middle and the British 1st Airborne the bridge at Arnhem. Frost's battalion slips along the river and holds the north end. But the landing grounds are miles from the bridge, and an SS panzer corps happens to be resting close by (MacDonald pp. 131–148, 170–171)."
+    },
+    {
+      "title": "The corridor",
+      "units": [
+        {
+          "side": 0,
+          "label": "Frost",
+          "kind": "infantry",
+          "points": [
+            [127, 137],
+            [135, 128]
+          ],
+          "labelAt": [215, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Group Walther",
+          "kind": "infantry",
+          "points": [
+            [643, 352],
+            [706, 367]
+          ],
+          "labelAt": [690, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 188–189"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guards Armoured",
+          "points": [
+            [913, 512],
+            [824, 501],
+            [746, 528],
+            [675, 457],
+            [611, 391],
+            [502, 344],
+            [469, 278],
+            [391, 198]
+          ],
+          "labelAt": [470, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 150, 174"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "504th Infantry",
+          "points": [
+            [329, 201],
+            [297, 196],
+            [311, 173]
+          ],
+          "labelAt": [255, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 179–181"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [661, 372],
+            [629, 418]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 188–189"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [706, 381],
+            [686, 430]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [683, 581],
+            [703, 527]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–195"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The bridge at Zon is blown, and British engineers replace it in a night. The Guards cross it at 6.45 on the 19th and are at Grave by 8.20. At Nijmegen the Germans still hold the great bridge, so on the 20th American paratroopers row across the Waal in canvas boats, in daylight and under fire, and it falls intact. But there is only the one road behind. It is cut beyond Veghel on the 22nd and again near Koevering on the 24th, and is not clear until the 26th (MacDonald pp. 150, 174–181, 188–195)."
+    },
+    {
+      "title": "Arnhem and Oosterbeek",
+      "units": [
+        {
+          "side": 0,
+          "label": "1st Airborne",
+          "kind": "infantry",
+          "points": [
+            [146, 214],
+            [108, 214],
+            [108, 181],
+            [140, 184]
+          ],
+          "labelAt": [25, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 172, 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Poles",
+          "kind": "infantry",
+          "points": [
+            [171, 213],
+            [170, 193]
+          ],
+          "labelAt": [290, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "SS screen",
+          "kind": "infantry",
+          "points": [
+            [248, 196],
+            [248, 144]
+          ],
+          "labelAt": [310, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [91, 301],
+            [117, 227]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 171–172"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "9th SS",
+          "points": [
+            [91, 107],
+            [117, 164]
+          ],
+          "labelAt": [130, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [188, 113],
+            [146, 129]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 179, 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guards",
+          "points": [
+            [306, 178],
+            [260, 176]
+          ],
+          "labelAt": [345, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "43rd Division",
+          "points": [
+            [274, 238],
+            [194, 250],
+            [166, 227]
+          ],
+          "labelAt": [250, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 195–196"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "SS troops come between the landing grounds and the bridge, and every attempt to reach Frost fails. His force, never more than about five hundred men, is driven off on the afternoon of the 20th. The rest of the division holds a shrinking ring at Oosterbeek. Next day the Guards are stopped at Ressen, less than three miles beyond Nijmegen, and bad weather lets only some 750 men of the Polish brigade drop at Driel. They find that the ferry they were meant to cross by is gone (MacDonald pp. 171–172, 185–186)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied line, September 26",
+          "kind": "infantry",
+          "points": [
+            [197, 401],
+            [171, 353],
+            [163, 301],
+            [174, 227],
+            [174, 184],
+            [206, 178],
+            [246, 138],
+            [280, 138]
+          ],
+          "labelAt": [330, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Groesbeek line",
+          "kind": "infantry",
+          "points": [
+            [331, 84],
+            [349, 104],
+            [394, 93],
+            [434, 70],
+            [480, 124]
+          ],
+          "labelAt": [500, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German line",
+          "kind": "infantry",
+          "points": [
+            [134, 301],
+            [103, 221],
+            [160, 136],
+            [240, 107]
+          ],
+          "labelAt": [235, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "September 25–26",
+          "points": [
+            [117, 200],
+            [166, 200]
+          ],
+          "labelAt": [20, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map V"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 197–198"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "One more crossing on the night of the 24th puts only a few men over the river. On the 25th the generals agree to bring the division back, and that night, in heavy rain, the survivors make for the boats. The 1st Airborne brings out 1,741 of its own men. British airborne losses are 7,212. The Allies keep a long corridor with crossings over five major water obstacles, but not the one that mattered, and the official historian calls the operation a failure (MacDonald pp. 196–199)."
+    }
+  ]
+}

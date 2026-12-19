@@ -1,0 +1,600 @@
+{
+  "slug": "okinawa",
+  "after": "Appleman, Burns, Gugeler and Stevens, Okinawa: The Last Battle (1948), map 5, with maps 8, 33, 40 and 54 and their account",
+  "scaleNote": "Laid out after the map of southern Okinawa in the American official history, turned a quarter left so that it fits: north is at the left, east is at the top, and the landing beaches are along the bottom on the left. The northern two thirds of the island and the Kerama group to the west lie outside the frame. Front lines are carried over from the larger-scale maps and simplified. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Roy E. Appleman, James M. Burns, Russell A. Gugeler and John Stevens, Okinawa: The Last Battle (Washington: Historical Division, Department of the Army, 1948)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Okinawa/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground: map 5; the dated front lines: maps 8, 9, 33, 40 and 54; the campaign (pp. 51–473)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "points": [
+        [2, 250],
+        [65, 260],
+        [50, 330],
+        [98, 390],
+        [55, 458],
+        [130, 440],
+        [240, 395],
+        [310, 380],
+        [370, 355],
+        [420, 360],
+        [460, 415],
+        [465, 470],
+        [550, 515],
+        [590, 520],
+        [615, 555],
+        [602, 585],
+        [640, 600],
+        [710, 585],
+        [780, 550],
+        [820, 555],
+        [930, 580],
+        [950, 535],
+        [890, 410],
+        [820, 360],
+        [790, 300],
+        [700, 200],
+        [670, 220],
+        [680, 285],
+        [710, 300],
+        [680, 335],
+        [630, 355],
+        [580, 310],
+        [470, 260],
+        [430, 235],
+        [390, 240],
+        [340, 200],
+        [360, 160],
+        [310, 190],
+        [285, 125],
+        [330, 80],
+        [405, 10],
+        [385, 2],
+        [250, 110],
+        [210, 100],
+        [100, 200],
+        [30, 180],
+        [2, 120]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Yontan airfield",
+      "points": [[175, 395]],
+      "labelAt": [165, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        },
+        {
+          "source": 0,
+          "locator": "p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kadena airfield",
+      "points": [[260, 340]],
+      "labelAt": [270, 310],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        },
+        {
+          "source": 0,
+          "locator": "p. 74"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Naha",
+      "points": [[610, 530]],
+      "labelAt": [600, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Shuri",
+      "points": [[595, 440]],
+      "labelAt": [630, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        },
+        {
+          "source": 0,
+          "locator": "p. 93"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Yonabaru",
+      "points": [[630, 362]],
+      "labelAt": [690, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        },
+        {
+          "source": 0,
+          "locator": "p. 93"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Yaeju-Dake",
+      "points": [
+        [820, 490],
+        [805, 465],
+        [810, 425],
+        [832, 420],
+        [838, 475]
+      ],
+      "labelAt": [985, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 5"
+        },
+        {
+          "source": 0,
+          "locator": "p. 434"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mabuni",
+      "points": [[896, 427]],
+      "labelAt": [925, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 54, p. 394"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preliminaries",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bombardment ships",
+          "kind": "ships",
+          "points": [
+            [180, 490],
+            [290, 455],
+            [370, 430]
+          ],
+          "labelAt": [215, 535],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 69"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Shuri line",
+          "kind": "infantry",
+          "points": [
+            [520, 510],
+            [505, 465],
+            [495, 418],
+            [510, 380],
+            [525, 335],
+            [555, 308]
+          ],
+          "labelAt": [585, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "maps 9, 33, pp. 93–94"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "32nd Army",
+          "kind": "infantry",
+          "points": [
+            [630, 490],
+            [650, 430],
+            [680, 380]
+          ],
+          "labelAt": [760, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 91–94"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To the Kerama Islands",
+          "points": [
+            [290, 540],
+            [390, 590]
+          ],
+          "labelAt": [420, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7, pp. 51–57"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On March 26 a division lands in the Kerama Islands, fifteen miles west of Okinawa, to give the fleet an anchorage and a base for seaplanes. Heavy guns go ashore on the islets of Keise. Ushijima has more than 100,000 men, counting Okinawan draftees. He decides not to fight on the beaches in the north or to fire on the ships. The Americans will have to come to him, against positions dug into the hills around Shuri (Appleman and others pp. 51–57, 91–94)."
+    },
+    {
+      "title": "Landing and Yamato",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, April 3",
+          "kind": "infantry",
+          "points": [
+            [68, 265],
+            [130, 290],
+            [165, 240],
+            [220, 180],
+            [240, 110]
+          ],
+          "labelAt": [345, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 8"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Southern front",
+          "kind": "infantry",
+          "points": [
+            [422, 350],
+            [415, 290],
+            [430, 242]
+          ],
+          "labelAt": [470, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 8, p. 76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shuri line",
+          "kind": "infantry",
+          "points": [
+            [520, 510],
+            [505, 465],
+            [495, 418],
+            [510, 380],
+            [525, 335],
+            [555, 308]
+          ],
+          "labelAt": [585, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "maps 9, 33, pp. 93–94"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "III Amphibious Corps",
+          "points": [
+            [140, 490],
+            [165, 410],
+            [155, 300]
+          ],
+          "labelAt": [20, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 8, pp. 74–76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "XXIV Corps",
+          "points": [
+            [285, 465],
+            [290, 350],
+            [385, 295]
+          ],
+          "labelAt": [330, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 8, pp. 74–76"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "6th Marine Division",
+          "points": [
+            [90, 240],
+            [20, 210]
+          ],
+          "labelAt": [25, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 138–146"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Feint",
+          "points": [
+            [890, 240],
+            [830, 320]
+          ],
+          "labelAt": [880, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The landing on April 1 is almost unopposed. Both airfields are in American hands before noon and more than 60,000 men are ashore by night, while another division pretends to land in the south-east. By the 3rd the island is cut in two. One corps turns south; the 6th Marine Division goes north and takes the heights of the Motobu Peninsula in mid-April. Suicide planes attack the fleet in waves, and on April 7 carrier aircraft sink the battleship Yamato on her way to the beaches (Appleman and others pp. 69–76, 99–102, 138–146)."
+    },
+    {
+      "title": "The Shuri line",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, April 19",
+          "kind": "infantry",
+          "points": [
+            [470, 472],
+            [485, 430],
+            [488, 385],
+            [495, 335],
+            [535, 292]
+          ],
+          "labelAt": [440, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 33"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Front, May 21",
+          "kind": "infantry",
+          "points": [
+            [580, 522],
+            [590, 485],
+            [575, 445],
+            [580, 400],
+            [608, 380],
+            [624, 366]
+          ],
+          "labelAt": [470, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 40, p. 313"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "32nd Army",
+          "kind": "infantry",
+          "points": [
+            [615, 495],
+            [615, 445],
+            [635, 395]
+          ],
+          "labelAt": [745, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "May 4",
+          "points": [
+            [580, 380],
+            [525, 355]
+          ],
+          "labelAt": [640, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "maps 37, 38, pp. 283–302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [630, 445],
+            [710, 455],
+            [780, 465]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 388–394"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Three divisions attack side by side on April 19, and it takes them until the 24th to get through the outer positions. On May 4 Ushijima lets himself be talked into a counter-offensive that costs him about 5,000 men. Then come ten days of fighting from Sugar Loaf in the west to Conical Hill in the east, and the rains turn everything to mud. With his eastern flank turned, Ushijima slips away to the south. Marines walk into Shuri Castle on May 29 (Appleman and others pp. 184, 283–302, 313, 360, 388–396)."
+    },
+    {
+      "title": "The southern tip",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, June 17",
+          "kind": "infantry",
+          "points": [
+            [824, 545],
+            [826, 525],
+            [822, 498],
+            [816, 467],
+            [835, 449],
+            [849, 431],
+            [863, 427],
+            [860, 412],
+            [876, 388]
+          ],
+          "labelAt": [870, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 54"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "32nd Army",
+          "kind": "infantry",
+          "points": [
+            [855, 496],
+            [869, 474],
+            [855, 463]
+          ],
+          "labelAt": [740, 580],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 54, pp. 463–468"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [630, 445],
+            [710, 485],
+            [790, 495]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "maps 51–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [655, 360],
+            [730, 390],
+            [805, 400]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "maps 51–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [873, 396],
+            [890, 418]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 54, pp. 465–468"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The last line runs along a coral cliff four miles long, the Yaeju-Dake and Yuza-Dake. It is breached by June 17. Buckner, the American commander, is killed by a shell on June 18, close behind the front. Organised resistance ends on the 21st and 22nd, after eighty-three days, and Ushijima kills himself in his cave near Mabuni. American battle casualties are 49,151, with 12,520 killed or missing. About 110,000 Japanese die and some 7,400 are taken prisoner (Appleman and others pp. 434, 461–473)."
+    }
+  ]
+}

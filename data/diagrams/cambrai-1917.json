@@ -1,0 +1,835 @@
+{
+  "slug": "cambrai-1917",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"Cambrai\" (facing p. 100), with his account (pp. 87–102)",
+  "scaleNote": "Laid out after Buchan's map of Cambrai, turned a quarter left so that the whole front fits: north is at the left, east is at the top, and the British attack up the page. The map marks the British line on November 19 and 21 and on December 7, and the German trench systems. The single divisions and lines of attack are placed from his text and are approximate. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the German lines and the dated British lines: map \"Cambrai\" (facing p. 100); the plan, the attack, the fight for Bourlon and the German counter-stroke (pp. 87–102)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Havrincourt Wood",
+      "points": [
+        [460, 595],
+        [439, 503],
+        [482, 498],
+        [546, 546],
+        [578, 546],
+        [567, 595]
+      ],
+      "labelAt": [570, 530],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 90"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Bourlon Wood",
+      "points": [
+        [102, 433],
+        [96, 364],
+        [150, 364],
+        [155, 417]
+      ],
+      "labelAt": [60, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 88"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Scheldt Canal",
+      "points": [
+        [150, 225],
+        [257, 235],
+        [348, 268],
+        [380, 203],
+        [385, 118],
+        [417, 43],
+        [482, 75],
+        [567, 150],
+        [642, 187],
+        [749, 187],
+        [835, 171],
+        [867, 128]
+      ],
+      "labelAt": [880, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Canal du Nord",
+      "points": [
+        [21, 583],
+        [139, 567],
+        [257, 546],
+        [353, 556],
+        [396, 594]
+      ],
+      "labelAt": [215, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cambrai",
+      "points": [[102, 86]],
+      "labelAt": [160, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fontaine",
+      "points": [[144, 308]],
+      "labelAt": [85, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 95"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Flesquières",
+      "points": [[342, 433]],
+      "labelAt": [378, 478],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 93"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Marcoing",
+      "points": [[353, 268]],
+      "labelAt": [375, 295],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Masnières",
+      "points": [[385, 155]],
+      "labelAt": [470, 135],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 93"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bonavis",
+      "points": [[567, 171]],
+      "labelAt": [590, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "La Vacquerie",
+      "points": [[572, 294]],
+      "labelAt": [575, 320],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 98–101"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gonnelieu",
+      "points": [[647, 326]],
+      "labelAt": [725, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 98–101"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gouzeaucourt",
+      "points": [[669, 423]],
+      "labelAt": [745, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vendhuile",
+      "points": [[867, 155]],
+      "labelAt": [910, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 100"
+        },
+        {
+          "source": 0,
+          "locator": "p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Byng's Third Army",
+          "kind": "infantry",
+          "points": [
+            [332, 597],
+            [407, 589],
+            [471, 546],
+            [487, 482],
+            [519, 353],
+            [589, 321],
+            [647, 278],
+            [701, 225],
+            [760, 235],
+            [835, 219],
+            [872, 203],
+            [910, 246],
+            [936, 225]
+          ],
+          "labelAt": [640, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 88–90"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Siegfried Line",
+          "kind": "infantry",
+          "points": [
+            [166, 594],
+            [246, 556],
+            [353, 562],
+            [428, 546],
+            [460, 460],
+            [494, 353],
+            [572, 302],
+            [642, 268],
+            [647, 182],
+            [690, 96],
+            [728, 73]
+          ],
+          "labelAt": [560, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Siegfried Reserve",
+          "kind": "infantry",
+          "points": [
+            [150, 501],
+            [310, 492],
+            [358, 428],
+            [391, 332],
+            [503, 310],
+            [535, 268],
+            [567, 161]
+          ],
+          "labelAt": [160, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 89, 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Masnières line",
+          "kind": "infantry",
+          "points": [
+            [5, 230],
+            [171, 225],
+            [300, 182],
+            [364, 118],
+            [423, 32],
+            [460, 2]
+          ],
+          "labelAt": [330, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "South-west of Cambrai the ground is dry and open, and behind Havrincourt Wood there is cover. Byng and Elles of the Tank Corps propose a surprise: tanks to crush the wire and no bombardment to give the attack away. Haig agrees on October 20. Cambrai itself is not the aim. The first object is the dominating ridge at Bourlon, and Haig sets a limit of forty-eight hours. Six divisions take the front on six miles, with the 29th behind them, and the tanks are hidden wherever there is cover (Buchan pp. 87–92)."
+    },
+    {
+      "title": "Break-in",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, November 21",
+          "kind": "infantry",
+          "points": [
+            [184, 594],
+            [214, 540],
+            [169, 482],
+            [158, 439],
+            [182, 375],
+            [198, 321],
+            [219, 278],
+            [300, 235],
+            [345, 161],
+            [380, 83],
+            [439, 75],
+            [503, 107],
+            [572, 171],
+            [626, 225],
+            [669, 262]
+          ],
+          "labelAt": [460, 62],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 93–95"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Siegfried Reserve",
+          "kind": "infantry",
+          "points": [
+            [150, 501],
+            [310, 492],
+            [358, 428],
+            [391, 332],
+            [503, 310],
+            [535, 268],
+            [567, 161]
+          ],
+          "labelAt": [160, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 89, 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "62nd",
+          "points": [
+            [439, 535],
+            [278, 482],
+            [214, 415]
+          ],
+          "labelAt": [290, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "51st",
+          "points": [
+            [476, 471],
+            [358, 437]
+          ],
+          "labelAt": [490, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 93"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "29th",
+          "points": [
+            [514, 353],
+            [391, 268],
+            [391, 166]
+          ],
+          "labelAt": [455, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 93"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "12th",
+          "points": [
+            [653, 278],
+            [580, 182]
+          ],
+          "labelAt": [655, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 93"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At 6.20 on the morning of November 20 the tanks roll forward behind a sudden barrage, and by half past ten both the main Siegfried Line and the reserve line are broken. The 62nd Division goes four and a half miles to Anneux. Two things go wrong. The 51st is stopped in front of Flesquières village, and the bridge at Masnières is too damaged for the cavalry to cross in force. Flesquières falls next morning, and that evening the Highlanders are in Fontaine, on the road to Cambrai (Buchan pp. 92–95)."
+    },
+    {
+      "title": "Bourlon Ridge",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, November 21",
+          "kind": "infantry",
+          "points": [
+            [184, 594],
+            [214, 540],
+            [169, 482],
+            [158, 439],
+            [182, 375],
+            [198, 321],
+            [219, 278],
+            [300, 235],
+            [345, 161],
+            [380, 83],
+            [439, 75],
+            [503, 107],
+            [572, 171],
+            [626, 225],
+            [669, 262]
+          ],
+          "labelAt": [460, 62],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 95"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Germans",
+          "kind": "infantry",
+          "points": [
+            [59, 492],
+            [64, 385],
+            [91, 300],
+            [144, 251]
+          ],
+          "labelAt": [25, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 96–97"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "40th",
+          "points": [
+            [257, 444],
+            [155, 404]
+          ],
+          "labelAt": [240, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 96"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [246, 321],
+            [166, 310]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 96–97"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [16, 391],
+            [86, 391]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 97"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [75, 219],
+            [134, 289]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 97"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The forty-eight hours are up and the ridge is not taken. Haig must go on or fall back, and he goes on. On November 23 the 40th Division takes the whole of Bourlon Wood, but the village and Fontaine pass from hand to hand and fresh German divisions keep arriving. By the 27th the wood is the tip of an awkward salient. In a week the British have taken over 10,500 prisoners and 142 guns, and still have no firm hold on the one piece of ground that would make the rest secure (Buchan pp. 95–97)."
+    },
+    {
+      "title": "German counter-stroke",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, November 29",
+          "kind": "infantry",
+          "points": [
+            [173, 594],
+            [166, 492],
+            [112, 439],
+            [118, 353],
+            [184, 316],
+            [225, 278],
+            [300, 235],
+            [345, 161],
+            [380, 107],
+            [439, 102],
+            [508, 128],
+            [572, 171],
+            [626, 225],
+            [674, 246],
+            [701, 225],
+            [760, 235],
+            [835, 219],
+            [910, 246]
+          ],
+          "labelAt": [455, 62],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 97"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Front, December 7",
+          "kind": "infantry",
+          "points": [
+            [276, 594],
+            [273, 503],
+            [321, 476],
+            [345, 396],
+            [342, 310],
+            [396, 302],
+            [460, 251],
+            [524, 268],
+            [567, 284],
+            [642, 332],
+            [717, 355],
+            [781, 391],
+            [851, 342],
+            [856, 289],
+            [910, 246]
+          ],
+          "labelAt": [530, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 101"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [653, 118],
+            [658, 246],
+            [669, 396]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 98–99"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [813, 118],
+            [776, 268],
+            [760, 332]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 98–99"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [16, 407],
+            [91, 407]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 99–100"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guards",
+          "points": [
+            [701, 535],
+            [676, 439]
+          ],
+          "labelAt": [775, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 100"
+            },
+            {
+              "source": 0,
+              "locator": "p. 99"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On November 30 the Germans strike back at both sides of the salient. In the north waves of infantry are beaten off beside Bourlon. In the south, after a storm of gas shells, small parties filter through the mist, and by nine they are in Gouzeaucourt, behind the British front. The 29th Division holds Masnières and the Guards win Gouzeaucourt back. But the Bonavis ridge is lost, and by December 7 Haig has given up Bourlon and drawn in to the Flesquières ridge. Buchan finds the losses much the same on both sides and sees no real effect on the fortunes of either (pp. 98–102)."
+    }
+  ]
+}

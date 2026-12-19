@@ -1,0 +1,917 @@
+{
+  "slug": "caporetto",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"The Italian Retreat to the Piave\" (facing p. 64), with his account (pp. 45–66)",
+  "scaleNote": "Laid out after Buchan's map of the retreat, which shows the country from the Isonzo to the Piave and dates the Austro-German lines from October 24 to November 12. The map covers all of northern Italy, so the lines on the Isonzo are small and the positions of single armies are approximate. It carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country, the rivers and the dated lines: map \"The Italian Retreat to the Piave\" (facing p. 64); the plan, the break, the retreat and the defence of the Piave (pp. 45–66)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Adriatic",
+      "points": [
+        [466, 583],
+        [522, 542],
+        [553, 500],
+        [627, 500],
+        [688, 438],
+        [755, 455],
+        [816, 413],
+        [855, 444],
+        [910, 483],
+        [932, 522]
+      ],
+      "labelAt": [640, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Isonzo",
+      "points": [
+        [788, 44],
+        [810, 117],
+        [877, 155],
+        [844, 216],
+        [833, 278],
+        [855, 311],
+        [810, 355],
+        [816, 405]
+      ],
+      "labelAt": [935, 430],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Tagliamento",
+      "points": [
+        [544, 33],
+        [638, 28],
+        [622, 111],
+        [566, 167],
+        [538, 211],
+        [538, 278],
+        [577, 366],
+        [605, 455],
+        [616, 497]
+      ],
+      "labelAt": [500, 90],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Livenza",
+      "points": [
+        [377, 333],
+        [433, 422],
+        [477, 488],
+        [538, 519]
+      ],
+      "labelAt": [430, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Piave",
+      "points": [
+        [294, 33],
+        [261, 133],
+        [194, 216],
+        [117, 289],
+        [111, 344],
+        [155, 383],
+        [222, 389],
+        [266, 422],
+        [333, 461],
+        [400, 527],
+        [466, 579]
+      ],
+      "labelAt": [215, 110],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Monte Grappa",
+      "points": [
+        [28, 383],
+        [83, 385],
+        [91, 416],
+        [39, 424]
+      ],
+      "labelAt": [20, 460],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 61"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Montello",
+      "points": [
+        [194, 408],
+        [250, 405],
+        [258, 433],
+        [202, 438]
+      ],
+      "labelAt": [190, 485],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 61"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Plezzo",
+      "points": [[777, 61]],
+      "labelAt": [700, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 49"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Caporetto",
+      "points": [[816, 124]],
+      "labelAt": [745, 112],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 52"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tolmino",
+      "points": [[877, 150]],
+      "labelAt": [935, 168],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 49"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cividale",
+      "points": [[727, 216]],
+      "labelAt": [735, 198],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 53"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Udine",
+      "points": [[688, 239]],
+      "labelAt": [655, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 57"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gorizia",
+      "points": [[857, 309]],
+      "labelAt": [920, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 56"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pinzano",
+      "points": [[541, 186]],
+      "labelAt": [470, 178],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Codroipo",
+      "points": [[575, 302]],
+      "labelAt": [640, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 57"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Latisana",
+      "points": [[588, 422]],
+      "labelAt": [665, 428],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 57"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Belluno",
+      "points": [[189, 222]],
+      "labelAt": [250, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        },
+        {
+          "source": 0,
+          "locator": "p. 59"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Treviso",
+      "points": [[261, 511]],
+      "labelAt": [235, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 64"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Below",
+          "kind": "infantry",
+          "points": [
+            [810, 17],
+            [882, 72],
+            [932, 144]
+          ],
+          "labelAt": [955, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 45–49, 52"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boroevitch",
+          "kind": "infantry",
+          "points": [
+            [932, 189],
+            [949, 300],
+            [921, 389]
+          ],
+          "labelAt": [998, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 49"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [779, 50],
+            [838, 100],
+            [879, 161],
+            [875, 233],
+            [866, 289]
+          ],
+          "labelAt": [690, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 50"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [879, 322],
+            [886, 366],
+            [838, 400]
+          ],
+          "labelAt": [760, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [905, 124],
+            [816, 167],
+            [744, 211],
+            [699, 235]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 49"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Ludendorff looks for a place where Cadorna will not expect him and finds it in the hills between Tolmino and Plezzo. A new army under Otto von Below, German and Austrian divisions trained in the new assault tactics, moves in quietly beside Boroevitch. If it can come down the Natisone to Cividale and Udine, it will cut off most of the Italian Second Army and all of the Third. The arrow marks that aim. On the twenty-seven miles in its path the Second Army has only two weak corps (Buchan pp. 45–50)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 0,
+          "label": "Below, October 25",
+          "kind": "infantry",
+          "points": [
+            [766, 17],
+            [749, 100],
+            [783, 172],
+            [871, 239]
+          ],
+          "labelAt": [650, 25],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 52–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boroevitch",
+          "kind": "infantry",
+          "points": [
+            [932, 189],
+            [949, 300],
+            [921, 389]
+          ],
+          "labelAt": [998, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 49"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [688, 28],
+            [672, 100],
+            [672, 167]
+          ],
+          "labelAt": [560, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 52–53"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [879, 322],
+            [886, 366],
+            [838, 400]
+          ],
+          "labelAt": [760, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [794, 33],
+            [794, 83],
+            [814, 113]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 52"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [905, 155],
+            [860, 131],
+            [827, 124]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 52"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [810, 139],
+            [771, 178],
+            [733, 211]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the night of October 23 the guns open with gas, and the assault comes next day through mist, rain and snow. The ends of the line hold. In the centre the thrust up the valley from Tolmino joins the one coming down from Saga, below Plezzo, and the corps at Caporetto is taken from behind. Monte Matajur, the gate to the Natisone, falls at seven next morning. The Bainsizza plateau, which had cost the Italians twenty days of hard fighting, is lost in twelve hours, and the only hope now is a river far in the rear (Buchan pp. 52–53)."
+    },
+    {
+      "title": "Retreat",
+      "units": [
+        {
+          "side": 1,
+          "label": "Third Army, November 1",
+          "kind": "infantry",
+          "points": [
+            [522, 300],
+            [561, 377],
+            [594, 472]
+          ],
+          "labelAt": [400, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 57"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [516, 200],
+            [514, 272]
+          ],
+          "labelAt": [420, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 57"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Below",
+          "points": [
+            [766, 178],
+            [699, 228],
+            [622, 216],
+            [555, 186]
+          ],
+          "labelAt": [690, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 56–57, 60"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boroevitch",
+          "points": [
+            [921, 300],
+            [860, 300],
+            [755, 322],
+            [666, 355]
+          ],
+          "labelAt": [960, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 56–57"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [727, 261],
+            [649, 283],
+            [586, 302]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 57"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [838, 394],
+            [733, 389],
+            [602, 422]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 57"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Below is in Cividale by the 27th and the Germans are in Udine on the 29th. The Second Army has become a crowd of fugitives, so everything turns on whether the Third can get off the Carso in time. It uses the bridge at Latisana while remnants of the Second cross at Codroipo, and on November 1 the Duke of Aosta stands on the west bank with the river in flood behind him. The enemy claims 200,000 prisoners and 1,800 guns. Boroevitch's slow pursuit has helped the escape. On November 3 Below forces the Tagliamento at Pinzano (Buchan pp. 53–60)."
+    },
+    {
+      "title": "The Piave",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [22, 375],
+            [72, 366],
+            [117, 375],
+            [183, 408]
+          ],
+          "labelAt": [20, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [250, 438],
+            [322, 494],
+            [394, 549],
+            [455, 584]
+          ],
+          "labelAt": [290, 580],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Krobatin",
+          "kind": "infantry",
+          "points": [
+            [22, 311],
+            [72, 313],
+            [109, 327]
+          ],
+          "labelAt": [25, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Below",
+          "kind": "infantry",
+          "points": [
+            [133, 350],
+            [183, 374],
+            [261, 400]
+          ],
+          "labelAt": [270, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Boroevitch",
+          "kind": "infantry",
+          "points": [
+            [289, 416],
+            [366, 477],
+            [455, 549]
+          ],
+          "labelAt": [450, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [139, 278],
+            [111, 333]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 63"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [383, 457],
+            [335, 488]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 64"
+            },
+            {
+              "source": 0,
+              "locator": "p. 63"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By November 10 Cadorna's troops are everywhere behind the Piave, and Diaz takes over the command. The river is a strong line only near the sea. The danger is in the north, where a break past Monte Grappa would turn the whole position. The Austrians cross at the Zenson bend on the 12th and win Quero on the 18th, but they cannot break through, and snow lies deep on the hill roads. French and British troops are on their way, yet the Italians hold alone until the Allies take over the Montello on December 4 (Buchan pp. 59–66)."
+    }
+  ]
+}

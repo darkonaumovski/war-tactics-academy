@@ -1,0 +1,926 @@
+{
+  "slug": "operation-michael",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"The Somme Retreat\" (facing p. 212), with his account (pp. 180–214)",
+  "scaleNote": "Laid out after Buchan's map of the Somme retreat, which shows the front on the morning and evening of March 21 and on the evenings of March 24, March 27 and April 5. The map ends just east of St. Quentin, so the German armies are set beside its right edge in the order the text gives them, and the area of the Oise is only partly shown. It carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the dated lines: map \"The Somme Retreat\" (facing p. 212); the German plan, the attack, the retreat and the end of the battle (pp. 180–214)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Somme",
+      "points": [
+        [709, 416],
+        [669, 451],
+        [653, 483],
+        [640, 506],
+        [583, 499],
+        [554, 493],
+        [525, 458],
+        [503, 429],
+        [506, 368],
+        [512, 336],
+        [474, 320],
+        [400, 339],
+        [381, 355],
+        [362, 342],
+        [349, 365],
+        [304, 346],
+        [262, 368],
+        [218, 378],
+        [170, 378],
+        [147, 368],
+        [93, 339]
+      ],
+      "labelAt": [560, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Crozat Canal",
+      "points": [
+        [640, 506],
+        [669, 531],
+        [707, 563],
+        [731, 589]
+      ],
+      "labelAt": [640, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Avre",
+      "points": [
+        [170, 384],
+        [208, 426],
+        [237, 451],
+        [259, 493],
+        [282, 534],
+        [301, 586]
+      ],
+      "labelAt": [170, 445],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ancre",
+      "points": [
+        [240, 362],
+        [272, 336],
+        [320, 306],
+        [346, 275],
+        [355, 214],
+        [397, 195]
+      ],
+      "labelAt": [225, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arras",
+      "points": [[418, 18]],
+      "labelAt": [365, 28],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cambrai",
+      "points": [[677, 118]],
+      "labelAt": [735, 122],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bapaume",
+      "points": [[461, 187]],
+      "labelAt": [525, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 202"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Albert",
+      "points": [[346, 275]],
+      "labelAt": [395, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 207"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Péronne",
+      "points": [[512, 336]],
+      "labelAt": [565, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 200"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Amiens",
+      "points": [[147, 373]],
+      "labelAt": [105, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 208"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Villers-Bretonneux",
+      "points": [[275, 397]],
+      "labelAt": [370, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Quentin",
+      "points": [[709, 416]],
+      "labelAt": [785, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ham",
+      "points": [[586, 506]],
+      "labelAt": [580, 530],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 197"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Roye",
+      "points": [[428, 546]],
+      "labelAt": [430, 570],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 206"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montdidier",
+      "points": [[302, 590]],
+      "labelAt": [220, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 212"
+        },
+        {
+          "source": 0,
+          "locator": "p. 207"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Below",
+          "kind": "infantry",
+          "points": [
+            [526, 96],
+            [557, 115],
+            [598, 131],
+            [643, 157]
+          ],
+          "labelAt": [640, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marwitz",
+          "kind": "infantry",
+          "points": [
+            [666, 195],
+            [685, 272],
+            [698, 336],
+            [717, 378]
+          ],
+          "labelAt": [780, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hutier",
+          "kind": "infantry",
+          "points": [
+            [739, 406],
+            [752, 464],
+            [754, 534],
+            [749, 586]
+          ],
+          "labelAt": [830, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Byng",
+          "kind": "infantry",
+          "points": [
+            [484, 45],
+            [496, 96],
+            [522, 118],
+            [532, 138],
+            [570, 157],
+            [612, 162],
+            [637, 186],
+            [634, 214]
+          ],
+          "labelAt": [530, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 186–187"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gough",
+          "kind": "infantry",
+          "points": [
+            [621, 240],
+            [624, 269],
+            [647, 278],
+            [653, 307],
+            [663, 352],
+            [688, 394],
+            [688, 429],
+            [724, 445],
+            [731, 470],
+            [733, 534],
+            [730, 586]
+          ],
+          "labelAt": [590, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 186–187"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "With Russia out of the war, Ludendorff can bring half a million men west. He means to split the Allies by breaking the British right centre. Three armies stand between Croisilles and the Oise on more than fifty miles: Below, Marwitz and Hutier, with thirty-seven divisions in the first wave. Byng has a little over 40,000 yards to hold. Gough, next to the French, has 72,000 yards and only eleven divisions in line. Haig sees the blow coming, but he has no reserves to spare and the rear defences are not finished (Buchan pp. 180–189)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 0,
+          "label": "March 21, evening",
+          "kind": "infantry",
+          "points": [
+            [468, 115],
+            [490, 141],
+            [525, 166],
+            [554, 170],
+            [574, 160],
+            [612, 163],
+            [635, 195],
+            [618, 237],
+            [610, 259],
+            [621, 291],
+            [628, 330],
+            [647, 362],
+            [644, 381],
+            [658, 397],
+            [648, 432],
+            [672, 461],
+            [688, 486],
+            [720, 509],
+            [727, 541],
+            [717, 560],
+            [722, 582]
+          ],
+          "labelAt": [800, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 191–193"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "March 24, evening",
+          "kind": "infantry",
+          "points": [
+            [471, 10],
+            [452, 70],
+            [445, 109],
+            [453, 150],
+            [423, 240],
+            [439, 278],
+            [455, 315],
+            [477, 330],
+            [506, 352],
+            [498, 390],
+            [488, 451],
+            [512, 496],
+            [544, 557],
+            [596, 597]
+          ],
+          "labelAt": [290, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 199–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [579, 195],
+            [528, 214],
+            [480, 234]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 197–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [611, 336],
+            [566, 333],
+            [528, 330]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [669, 490],
+            [608, 515],
+            [554, 515]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 194–200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "French",
+          "points": [
+            [490, 592],
+            [554, 582]
+          ],
+          "labelAt": [460, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 195–199"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The guns open at a quarter to five on March 21 in fog so thick that no gunner can see fifty yards. The outposts are cut off before they can send a warning, and by night the outer zone is gone, though the main zone still holds in most places. Next day a gap opens near the Omignon and the last British reserves are used up. On the 23rd the Germans are over the Somme at Ham. By the evening of the 24th Péronne and Bapaume are lost, and a wedge has been driven between Gough and Byng (Buchan pp. 190–202)."
+    },
+    {
+      "title": "Toward Amiens",
+      "units": [
+        {
+          "side": 0,
+          "label": "March 27, evening",
+          "kind": "infantry",
+          "points": [
+            [464, 10],
+            [432, 67],
+            [411, 109],
+            [381, 154],
+            [346, 166],
+            [333, 182],
+            [346, 234],
+            [342, 266],
+            [320, 304],
+            [307, 365],
+            [326, 381],
+            [358, 384],
+            [366, 416],
+            [379, 432],
+            [371, 458],
+            [358, 496],
+            [314, 525],
+            [278, 587]
+          ],
+          "labelAt": [600, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 207–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Byng",
+          "kind": "infantry",
+          "points": [
+            [394, 106],
+            [358, 144],
+            [317, 170],
+            [315, 195],
+            [328, 240],
+            [325, 269],
+            [301, 307]
+          ],
+          "labelAt": [260, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 205–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gough",
+          "kind": "infantry",
+          "points": [
+            [294, 368],
+            [310, 394],
+            [342, 403],
+            [355, 438],
+            [346, 477]
+          ],
+          "labelAt": [285, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 205–207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [304, 509],
+            [272, 541],
+            [253, 582]
+          ],
+          "labelAt": [145, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 206–207"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [451, 240],
+            [403, 256],
+            [358, 272]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 202–207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [493, 397],
+            [438, 397],
+            [378, 397]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 203–207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hutier",
+          "points": [
+            [496, 496],
+            [419, 531],
+            [330, 566]
+          ],
+          "labelAt": [530, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 206–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Somme crossings are gone and the road to Amiens is nearly open. On the 26th the Allied leaders meet at Doullens and give Foch the task of co-ordinating their armies. North of the river Byng's front settles along the Ancre, though Albert is lost. South of it Gough fills the gap with stragglers, engineers and a machine-gun school. Hutier has made the most ground, so Ludendorff changes his plan to follow him. Montdidier falls on the 27th, but Hutier now has a long open flank on the side of the French (Buchan pp. 203–209)."
+    },
+    {
+      "title": "Exhaustion",
+      "units": [
+        {
+          "side": 0,
+          "label": "April 5, evening",
+          "kind": "infantry",
+          "points": [
+            [462, 10],
+            [429, 67],
+            [408, 109],
+            [378, 152],
+            [342, 163],
+            [325, 182],
+            [336, 234],
+            [333, 269],
+            [317, 310],
+            [315, 330],
+            [288, 352],
+            [280, 394],
+            [267, 416],
+            [266, 435],
+            [221, 461],
+            [219, 480],
+            [234, 534],
+            [253, 582],
+            [278, 597]
+          ],
+          "labelAt": [395, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 211–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Byng",
+          "kind": "infantry",
+          "points": [
+            [390, 99],
+            [358, 138],
+            [320, 155],
+            [306, 182],
+            [315, 234],
+            [312, 269],
+            [294, 310]
+          ],
+          "labelAt": [240, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rawlinson",
+          "kind": "infantry",
+          "points": [
+            [267, 352],
+            [259, 390],
+            [248, 413],
+            [243, 435]
+          ],
+          "labelAt": [60, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 209–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [203, 461],
+            [200, 483],
+            [214, 538],
+            [234, 586]
+          ],
+          "labelAt": [95, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 210–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "March 28",
+          "points": [
+            [528, 19],
+            [480, 32]
+          ],
+          "labelAt": [500, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 210–211"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [355, 400],
+            [298, 400]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [317, 502],
+            [237, 490]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 212"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On March 28 Below throws his weight against Arras. This time there is no fog to hide him, and the attack fails completely. The fighting shifts south, where French reserves are arriving at last and Rawlinson takes over the British line. On April 4 Hutier makes a last attempt with fifteen divisions against the French and gets within two miles of the Paris railway. A final push next day gains almost nothing. The Germans hold a long new bulge, with thirty-five more miles of front to guard, and the armies have not been split (Buchan pp. 209–213)."
+    }
+  ]
+}

@@ -81,6 +81,13 @@ import verdun from "./diagrams/verdun.json" with { type: "json" };
 import jutland from "./diagrams/jutland.json" with { type: "json" };
 import somme from "./diagrams/somme.json" with { type: "json" };
 import brusilovOffensive from "./diagrams/brusilov-offensive.json" with { type: "json" };
+import caporetto from "./diagrams/caporetto.json" with { type: "json" };
+import passchendaele from "./diagrams/passchendaele.json" with { type: "json" };
+import cambrai1917 from "./diagrams/cambrai-1917.json" with { type: "json" };
+import operationMichael from "./diagrams/operation-michael.json" with { type: "json" };
+import amiens1918 from "./diagrams/amiens-1918.json" with { type: "json" };
+import megiddo1918 from "./diagrams/megiddo-1918.json" with { type: "json" };
+import meuseArgonne from "./diagrams/meuse-argonne.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -171,4 +178,11 @@ export const diagrams = [
   jutland,
   somme,
   brusilovOffensive,
+  caporetto,
+  passchendaele,
+  cambrai1917,
+  operationMichael,
+  amiens1918,
+  megiddo1918,
+  meuseArgonne,
 ];

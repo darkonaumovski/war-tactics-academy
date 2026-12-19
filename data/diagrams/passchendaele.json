@@ -1,0 +1,929 @@
+{
+  "slug": "passchendaele",
+  "after": "Buchan, A History of the Great War, vol. III (1922), map \"The Third Battle of Ypres\" (facing p. 596), with his account (pp. 573–601)",
+  "scaleNote": "Laid out after Buchan's map of the battle, turned a quarter left so that the long north-to-south front fits: north is at the left, east is at the top, and the Allies attack up the page toward the ridge. The map dates the Allied line from June to December; the names of armies and the lines of attack between those dates come from his text and are approximate. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa03buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the dated Allied lines: map \"The Third Battle of Ypres\" (facing p. 596); Messines (pp. 573–581) and the stages of the main battle (pp. 582–601)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "The main ridge",
+      "points": [
+        [9, 81],
+        [103, 40],
+        [190, 28],
+        [283, 62],
+        [358, 37],
+        [432, 112],
+        [501, 162],
+        [463, 274],
+        [395, 305],
+        [373, 224],
+        [358, 128],
+        [252, 131],
+        [171, 112],
+        [90, 96]
+      ],
+      "labelAt": [340, 42],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 583–591"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Messines ridge",
+      "points": [
+        [597, 442],
+        [669, 386],
+        [793, 386],
+        [846, 417],
+        [846, 501],
+        [762, 522],
+        [687, 494],
+        [616, 473]
+      ],
+      "labelAt": [730, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 573"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Yser Canal",
+      "points": [
+        [84, 591],
+        [193, 557],
+        [230, 507],
+        [308, 498],
+        [373, 463]
+      ],
+      "labelAt": [245, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [482, 398],
+        [526, 348],
+        [606, 299],
+        [700, 224],
+        [781, 137]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Lys",
+      "points": [
+        [787, 131],
+        [880, 224],
+        [886, 286],
+        [955, 311],
+        [992, 320]
+      ],
+      "labelAt": [930, 250],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ypres",
+      "points": [[414, 460]],
+      "labelAt": [415, 492],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Passchendaele",
+      "points": [[177, 59]],
+      "labelAt": [215, 85],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 598–601"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Poelcappelle",
+      "points": [[93, 243]],
+      "labelAt": [130, 218],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 598"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Langemarck",
+      "points": [[121, 356]],
+      "labelAt": [125, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 591"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Julien",
+      "points": [[233, 308]],
+      "labelAt": [235, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 587"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zonnebeke",
+      "points": [[314, 159]],
+      "labelAt": [318, 188],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gheluvelt",
+      "points": [[485, 134]],
+      "labelAt": [560, 122],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Polygon Wood",
+      "points": [
+        [376, 180],
+        [370, 134],
+        [420, 143],
+        [420, 180]
+      ],
+      "labelAt": [480, 218],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wytschaete",
+      "points": [[713, 473]],
+      "labelAt": [690, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 578"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Messines",
+      "points": [[813, 420]],
+      "labelAt": [815, 448],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 596"
+        },
+        {
+          "source": 0,
+          "locator": "p. 577"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Messines and preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Plumer, June 6",
+          "kind": "infantry",
+          "points": [
+            [490, 286],
+            [527, 323],
+            [577, 373],
+            [601, 442],
+            [639, 491],
+            [682, 522],
+            [745, 529],
+            [825, 504],
+            [838, 454],
+            [884, 420],
+            [906, 386],
+            [956, 376],
+            [992, 361]
+          ],
+          "labelAt": [500, 550],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 573–575"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Front, June 15",
+          "kind": "infantry",
+          "points": [
+            [594, 311],
+            [633, 327],
+            [713, 331],
+            [794, 305],
+            [906, 314],
+            [989, 335]
+          ],
+          "labelAt": [770, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 578–580"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German last line",
+          "kind": "infantry",
+          "points": [
+            [613, 249],
+            [731, 258],
+            [855, 252]
+          ],
+          "labelAt": [730, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 573"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [606, 435],
+            [619, 342]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 575–578"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [731, 519],
+            [718, 361]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 577–578"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [838, 473],
+            [818, 342]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 577"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Before anything can be done at Ypres, the ridge south of it must go. Plumer's Second Army has been tunnelling for more than a year. On June 7 nineteen mines go up at once and the infantry goes in over what is left of the German front line. Messines is cleared by seven in the morning, Wytschaete follows, and in the afternoon the Oosttaverne line beyond the ridge is broken, which is all that was asked. Then comes a long pause: the main attack is not ready until the end of July (Buchan pp. 573–582)."
+    },
+    {
+      "title": "Opening attacks",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, July 30",
+          "kind": "infantry",
+          "points": [
+            [22, 600],
+            [84, 588],
+            [177, 547],
+            [199, 526],
+            [236, 454],
+            [258, 386],
+            [295, 348],
+            [351, 311],
+            [414, 286],
+            [445, 271],
+            [482, 274],
+            [532, 302]
+          ],
+          "labelAt": [330, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 584–586"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Front, July 31",
+          "kind": "infantry",
+          "points": [
+            [3, 600],
+            [22, 535],
+            [65, 473],
+            [100, 445],
+            [112, 386],
+            [162, 345],
+            [202, 311],
+            [246, 308],
+            [277, 267],
+            [333, 236],
+            [389, 231],
+            [457, 230],
+            [513, 236],
+            [563, 283]
+          ],
+          "labelAt": [25, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 587–588"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Armin",
+          "kind": "infantry",
+          "points": [
+            [34, 261],
+            [171, 196],
+            [283, 162],
+            [383, 124],
+            [482, 131],
+            [563, 174]
+          ],
+          "labelAt": [250, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 587–592"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Anthoine",
+          "points": [
+            [103, 566],
+            [78, 479]
+          ],
+          "labelAt": [15, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 584–587"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gough",
+          "points": [
+            [246, 411],
+            [224, 320]
+          ],
+          "labelAt": [300, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 587"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Plumer",
+          "points": [
+            [544, 299],
+            [547, 249]
+          ],
+          "labelAt": [590, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 587"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At 3.50 a.m. on July 31 the Allies attack on a front of fifteen miles, with Gough's Fifth Army in the middle, the French on his left and Plumer on his right. The left and centre do well and take over 6,000 prisoners. On the right, along the Menin road, the woods hold. Then it rains for four days. On August 16 the left takes Langemarck, but the centre is thrown back by concrete pill-boxes and counter-attacks, and the rest of the month is one long downpour. Buchan calls this second stage a serious British check (pp. 587–592)."
+    },
+    {
+      "title": "Bite and hold",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, September 20",
+          "kind": "infantry",
+          "points": [
+            [3, 600],
+            [22, 504],
+            [65, 411],
+            [65, 317],
+            [115, 261],
+            [165, 235],
+            [215, 246],
+            [283, 211],
+            [345, 193],
+            [383, 168],
+            [457, 171],
+            [501, 211],
+            [532, 230],
+            [563, 274]
+          ],
+          "labelAt": [300, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 593–595"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German ridge positions",
+          "kind": "infantry",
+          "points": [
+            [59, 162],
+            [171, 131],
+            [258, 112],
+            [358, 106],
+            [432, 87],
+            [494, 112]
+          ],
+          "labelAt": [620, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 595–597"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Gough",
+          "points": [
+            [171, 302],
+            [152, 243]
+          ],
+          "labelAt": [100, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 593"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Plumer",
+          "points": [
+            [414, 243],
+            [407, 174]
+          ],
+          "labelAt": [430, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 593–596"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [302, 202],
+            [283, 124]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 596–597"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Haig gives the Menin road sector to Plumer, who spends most of a month on the problem while the ground dries. On September 20 the new method works: short advances, and a barrage laid to deal with each pill-box. The Germans counter-attack eleven times that day, mostly without success. On the 26th the British take Zonnebeke and the rest of Polygon Wood. On October 4 they reach the ridge at Broodseinde and take over 5,000 prisoners, their barrage catching a German attack as it forms up (Buchan pp. 592–597)."
+    },
+    {
+      "title": "Into the mud",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front after October 4",
+          "kind": "infantry",
+          "points": [
+            [3, 255],
+            [53, 229],
+            [118, 221],
+            [177, 168],
+            [227, 124],
+            [264, 100],
+            [333, 90],
+            [383, 65],
+            [429, 118],
+            [470, 131],
+            [501, 180],
+            [532, 211]
+          ],
+          "labelAt": [300, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 597"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German front",
+          "kind": "infantry",
+          "points": [
+            [22, 162],
+            [96, 112],
+            [146, 68],
+            [233, 37],
+            [333, 34],
+            [395, 31]
+          ],
+          "labelAt": [640, 42],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 598"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [53, 286],
+            [22, 261]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 598"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [109, 224],
+            [65, 180]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 598"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [190, 162],
+            [171, 112]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 598–600"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The weather has broken for good, but Haig goes on with smaller attacks. One reason is that the French are about to attack on the Aisne and want the enemy kept busy in the north. On October 9 the rest of Poelcappelle falls and the line reaches the edge of Houthulst Forest. On the 12th another attack goes in through the rain and has to be called off after it has begun. From the 22nd the British creep forward again, and on the 26th the Canadians win the Bellevue spur, below Passchendaele (Buchan pp. 598–600)."
+    },
+    {
+      "title": "Passchendaele ridge",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, December",
+          "kind": "infantry",
+          "points": [
+            [3, 255],
+            [47, 221],
+            [87, 210],
+            [103, 168],
+            [116, 128],
+            [104, 87],
+            [115, 47],
+            [143, 35],
+            [196, 59],
+            [255, 96],
+            [308, 81],
+            [364, 56],
+            [411, 62],
+            [429, 118],
+            [470, 124],
+            [490, 168],
+            [526, 199],
+            [554, 255]
+          ],
+          "labelAt": [320, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German front",
+          "kind": "infantry",
+          "points": [
+            [53, 100],
+            [90, 16],
+            [171, 9],
+            [252, 31],
+            [333, 22],
+            [407, 19]
+          ],
+          "labelAt": [640, 42],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Canadian Corps",
+          "points": [
+            [221, 131],
+            [196, 100],
+            [179, 67]
+          ],
+          "labelAt": [130, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 600–601"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On October 30 the Canadians take Crest Farm at the edge of the village, and on November 6 they carry Passchendaele itself. Four days later they have most of what is left of the main ridge, and the battle ends. The Allies have taken 24,065 prisoners and hold the ground that has overlooked the Salient for three years. But the larger hope, to clear the Belgian coast, had gone by early October. Strategically, Buchan judges, the battle was a British failure (pp. 597, 600–601)."
+    }
+  ]
+}

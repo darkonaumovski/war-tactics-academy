@@ -1,0 +1,932 @@
+{
+  "slug": "megiddo-1918",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"Allenby's Advance to Damascus\" (facing p. 358), with his account (pp. 350–358)",
+  "scaleNote": "Laid out after Buchan's map of Allenby's advance, turned a quarter left so that the country from Jerusalem to Damascus fits: north is at the left, east is at the top, and the sea is along the bottom. The map dates the front of September 18 and the rides of the cavalry and the Arabs. It is small, so the positions of single corps and armies come from his text and are approximate. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country, the front of September 18 and the dated rides: map \"Allenby's Advance to Damascus\" (facing p. 358); the plan, the break, the encirclement and the pursuit (pp. 350–358)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Mediterranean",
+      "points": [
+        [0, 361],
+        [95, 389],
+        [154, 424],
+        [231, 445],
+        [322, 479],
+        [389, 488],
+        [427, 507],
+        [434, 532],
+        [504, 532],
+        [567, 553],
+        [630, 565],
+        [700, 578],
+        [769, 595],
+        [798, 599]
+      ],
+      "labelAt": [230, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Jordan",
+      "points": [
+        [477, 301],
+        [504, 313],
+        [567, 319],
+        [644, 313],
+        [742, 305],
+        [805, 298],
+        [882, 301]
+      ],
+      "labelAt": [660, 340],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Galilee",
+      "points": [
+        [389, 287],
+        [396, 319],
+        [427, 322],
+        [469, 301],
+        [458, 284]
+      ],
+      "labelAt": [420, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Dead Sea",
+      "points": [
+        [889, 340],
+        [882, 298],
+        [994, 291],
+        [994, 354]
+      ],
+      "labelAt": [940, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Damascus",
+      "points": [[112, 39]],
+      "labelAt": [185, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Deraa",
+      "points": [[507, 95]],
+      "labelAt": [500, 122],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 357–358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Amman",
+      "points": [[812, 147]],
+      "labelAt": [870, 135],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 357"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Es Salt",
+      "points": [[774, 237]],
+      "labelAt": [770, 262],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 357"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Haifa",
+      "points": [[436, 518]],
+      "labelAt": [395, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 357"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nazareth",
+      "points": [[472, 400]],
+      "labelAt": [415, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 356"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "El Afule",
+      "points": [[524, 397]],
+      "labelAt": [520, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 354"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Beisan",
+      "points": [[553, 326]],
+      "labelAt": [560, 302],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 356"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nablus",
+      "points": [[700, 417]],
+      "labelAt": [680, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 356"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tul Keram",
+      "points": [[646, 493]],
+      "labelAt": [590, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jaffa",
+      "points": [[769, 592]],
+      "labelAt": [800, 588],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jerusalem",
+      "points": [[895, 420]],
+      "labelAt": [900, 448],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 358"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Deception and concentration",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bulfin",
+          "kind": "infantry",
+          "points": [
+            [697, 568],
+            [732, 543],
+            [755, 515],
+            [777, 476]
+          ],
+          "labelAt": [800, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chauvel",
+          "kind": "cavalry",
+          "points": [
+            [739, 578],
+            [757, 557]
+          ],
+          "labelAt": [690, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chetwode",
+          "kind": "infantry",
+          "points": [
+            [783, 455],
+            [816, 375],
+            [802, 333]
+          ],
+          "labelAt": [955, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chaytor",
+          "kind": "cavalry",
+          "points": [
+            [819, 294],
+            [879, 287]
+          ],
+          "labelAt": [935, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Eighth Army",
+          "kind": "infantry",
+          "points": [
+            [669, 557],
+            [707, 507],
+            [739, 458]
+          ],
+          "labelAt": [590, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 353"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Seventh Army",
+          "kind": "infantry",
+          "points": [
+            [753, 438],
+            [774, 375],
+            [760, 333]
+          ],
+          "labelAt": [640, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 353"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [784, 214],
+            [854, 221]
+          ],
+          "labelAt": [800, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 353–354"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Two raids across the Jordan in the spring have failed, but they have convinced the Turks that Allenby will come that way, and a third of their force stands east of the river. He means the opposite. Bulfin's corps and most of the cavalry, under Chauvel, are brought to the coast, four-fifths of the army on a fifth of the front. Chaytor makes a show of preparing to attack eastward, and British aircraft keep Turkish ones from seeing anything. If the coast front breaks, the cavalry can ride behind two Turkish armies before they can get away (Buchan pp. 350–355)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, September 18",
+          "kind": "infantry",
+          "points": [
+            [678, 574],
+            [718, 546],
+            [743, 518],
+            [768, 472],
+            [785, 417],
+            [803, 375],
+            [789, 333],
+            [799, 298],
+            [840, 294],
+            [881, 291]
+          ],
+          "labelAt": [990, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Seventh Army",
+          "kind": "infantry",
+          "points": [
+            [749, 438],
+            [770, 375],
+            [756, 333]
+          ],
+          "labelAt": [670, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [784, 214],
+            [854, 221]
+          ],
+          "labelAt": [800, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Chauvel",
+          "points": [
+            [700, 574],
+            [630, 553],
+            [560, 507],
+            [529, 431]
+          ],
+          "labelAt": [510, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bulfin",
+          "points": [
+            [704, 557],
+            [672, 529],
+            [651, 499]
+          ],
+          "labelAt": [760, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [707, 483],
+            [686, 451],
+            [679, 420]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At 4.45 on the morning of September 19 Bulfin attacks in the Plain of Sharon. The Turkish lines near the sea give way at once, and the infantry wheels right toward Tul Keram to leave the coast road free. By noon the leading cavalry is eighteen miles behind the old front and turning toward the Plain of Esdraelon. The Eighth Army pours back along the roads to Nablus under attack from the air. That night Chetwode begins to push north against the Seventh Army, which still fights well (Buchan pp. 355–356)."
+    },
+    {
+      "title": "Encirclement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bulfin, Chetwode",
+          "kind": "infantry",
+          "points": [
+            [637, 497],
+            [658, 458],
+            [679, 417],
+            [693, 368]
+          ],
+          "labelAt": [730, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Seventh, Eighth Armies",
+          "kind": "infantry",
+          "points": [
+            [634, 396],
+            [651, 361],
+            [679, 340]
+          ],
+          "labelAt": [690, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [784, 214],
+            [854, 221]
+          ],
+          "labelAt": [800, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Nazareth",
+          "points": [
+            [560, 507],
+            [522, 438],
+            [482, 404]
+          ],
+          "labelAt": [395, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "To Beisan",
+          "points": [
+            [574, 507],
+            [536, 417],
+            [552, 333]
+          ],
+          "labelAt": [545, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chaytor",
+          "points": [
+            [875, 284],
+            [805, 291],
+            [749, 301]
+          ],
+          "labelAt": [935, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A brigade that has ridden fifty miles in under a day is in Nazareth at 5.30 on the morning of the 20th, and Liman von Sanders barely escapes. That night the cavalry holds Beisan and Jenin, and the last way out to the north is shut. The infantry closes in from the south. Only the tracks to the Jordan crossing at Jisr ed Damieh are left, choked with men and wagons and bombed from the air, and on the 22nd Chaytor's men take that crossing too. By the 24th most of the two armies are prisoners (Buchan pp. 356–357)."
+    },
+    {
+      "title": "East of the Jordan",
+      "units": [
+        {
+          "side": 0,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [483, 400],
+            [525, 368],
+            [564, 329]
+          ],
+          "labelAt": [650, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 356–357"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "points": [
+            [798, 245],
+            [805, 172],
+            [763, 109],
+            [651, 77],
+            [532, 95]
+          ],
+          "labelAt": [660, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chaytor",
+          "points": [
+            [854, 298],
+            [805, 255],
+            [819, 200],
+            [826, 158]
+          ],
+          "labelAt": [890, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Feisul",
+          "points": [
+            [665, 18],
+            [581, 53],
+            [522, 77]
+          ],
+          "labelAt": [610, 22],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 357–358"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Until the third day the Turkish Fourth Army, east of the Jordan, gives no sign of moving. It starts its retreat on September 23, and Chaytor is close behind. His New Zealanders enter Es Salt that night, and Amman falls two days later. He stays there and catches the corps coming up from the Hejaz. The rest flee north along the railway, with Feisul's Arabs beside them and Lawrence's camel corps wrecking the line ahead, so that they cannot reach Damascus in time to organise a defence (Buchan p. 357)."
+    },
+    {
+      "title": "Pursuit to Damascus",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Australians",
+          "points": [
+            [434, 322],
+            [375, 298],
+            [315, 277],
+            [207, 158],
+            [112, 112],
+            [63, 67]
+          ],
+          "labelAt": [240, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 357–358"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "4th Cavalry Division",
+          "points": [
+            [550, 326],
+            [507, 298],
+            [532, 189],
+            [504, 102],
+            [399, 49],
+            [294, 28],
+            [210, 40],
+            [130, 49]
+          ],
+          "labelAt": [590, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 357–358"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Arabs",
+          "points": [
+            [574, 67],
+            [507, 77],
+            [392, 25],
+            [266, 7],
+            [154, 18]
+          ],
+          "labelAt": [420, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 357–358"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [105, 95],
+            [7, 137]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 358"
+            },
+            {
+              "source": 0,
+              "locator": "p. 358"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Chauvel's cavalry rides for Damascus in two columns, one round the north end of the Sea of Galilee, the other past its south end and through Deraa, where it joins the Arabs. The 4th Cavalry Division has 120 miles to go. On September 30 the Australians close the northern and north-western exits, and on October 1 Allied and Arab troops enter the city, on the twelfth day from the opening of the battle. Three Turkish armies have gone, with over 60,000 prisoners. A mob of 17,000 is left, fleeing north (Buchan pp. 357–358)."
+    }
+  ]
+}

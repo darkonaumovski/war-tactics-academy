@@ -233,3 +233,15 @@ With D8 done, every Civil War study has a diagram.
 - **The Brusilov offensive** on his map (vol. III, facing p. 84), turned on its side, with the Russian front on June 4, June 23 and in August.
 
 Buchan wrote for the general reader soon after the war, and his sympathies are with the Allies. Each of the nine rests on him alone, so a check against the official histories would be worth making later.
+
+**D9, second part, done.** The seven studies of 1917–18 follow Buchan's folding maps as well, the third Ypres from volume III and the other six from volume IV. That completes D9: all sixteen studies in the batch now have a diagram.
+
+- **Caporetto** on his map of the retreat to the Piave (facing p. 64), which dates the Austro-German lines from October 24 to November 12.
+- **Passchendaele** on his map of the third Ypres (vol. III, facing p. 596), turned on its side, with the Allied fronts from June to December, Messines included.
+- **Cambrai** on his map (facing p. 100), turned on its side, with the British lines of November 19 and 21 and December 7 and the German trench systems. The front just before the counter-stroke of November 30 is inferred from the text.
+- **Operation Michael** on his map of the Somme retreat (facing p. 212), with the front on five dates from March 21 to April 5. The map ends just east of St. Quentin, so the German armies stand beside its edge in the order the text gives.
+- **Amiens** on the south-west corner of his map of the British advance (facing p. 334). The lines of August 8 and 9 run through the villages his text names.
+- **Megiddo** on his map of the advance to Damascus (facing p. 358), turned on its side.
+- **The Meuse–Argonne** on his map of the American campaign (facing p. 374). It labels a line October 31 that his own text does not reach until November 1. The diagram follows the text, and the note under it says so.
+
+As in the first part, each study rests on Buchan alone, and the same check against the official histories would be worth making.

@@ -1,0 +1,717 @@
+{
+  "slug": "meuse-argonne",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"The American Campaign on the Meuse\" (facing p. 374), with his account (pp. 333–335, 362–375, 386–389, 401–411)",
+  "scaleNote": "Laid out after Buchan's map of the American campaign, which dates the German line on September 25, 26 and 27 and on October 23 and 31. Verdun lies just below the bottom edge, Grand-Pré and Buzancy just outside the top left. The line the map calls October 31 is drawn here as the ground reached on November 1, because his text still places the front south of Landres at the end of October. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the dated German lines: map \"The American Campaign on the Meuse\" (facing p. 374); St. Mihiel and the move west (pp. 333–335, 362–364), the three phases of the battle (pp. 364–375, 386–389, 404–411)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Argonne",
+      "points": [
+        [4, 344],
+        [92, 336],
+        [128, 368],
+        [168, 432],
+        [224, 480],
+        [252, 544],
+        [252, 596],
+        [4, 596]
+      ],
+      "labelAt": [80, 505],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Meuse",
+      "points": [
+        [488, 2],
+        [484, 48],
+        [504, 112],
+        [500, 192],
+        [560, 216],
+        [624, 208],
+        [632, 272],
+        [672, 328],
+        [696, 360],
+        [744, 400],
+        [760, 424],
+        [704, 448],
+        [688, 472],
+        [776, 504],
+        [800, 528],
+        [776, 592]
+      ],
+      "labelAt": [775, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Aire",
+      "points": [
+        [8, 208],
+        [96, 216],
+        [136, 296],
+        [184, 376],
+        [240, 432],
+        [256, 496],
+        [272, 576]
+      ],
+      "labelAt": [185, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Varennes",
+      "points": [[250, 478]],
+      "labelAt": [335, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "p. 365"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montfaucon",
+      "points": [[430, 356]],
+      "labelAt": [500, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "p. 365"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Romagne",
+      "points": [[334, 212]],
+      "labelAt": [395, 250],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Landres",
+      "points": [[210, 152]],
+      "labelAt": [165, 135],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 388, 404"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brieulles",
+      "points": [[496, 196]],
+      "labelAt": [585, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 368, 373"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dun",
+      "points": [[504, 68]],
+      "labelAt": [560, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "p. 404"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sivry",
+      "points": [[646, 224]],
+      "labelAt": [690, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "p. 373"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Forges",
+      "points": [[680, 396]],
+      "labelAt": [620, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 374"
+        },
+        {
+          "source": 0,
+          "locator": "p. 365"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Redeployment",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [176, 592],
+            [272, 550],
+            [388, 534],
+            [444, 534],
+            [472, 486],
+            [516, 454],
+            [580, 438],
+            [668, 418]
+          ],
+          "labelAt": [480, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gouraud",
+          "kind": "infantry",
+          "points": [
+            [8, 592],
+            [84, 597]
+          ],
+          "labelAt": [20, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "German line, September 25",
+          "kind": "infantry",
+          "points": [
+            [8, 578],
+            [92, 576],
+            [176, 564],
+            [264, 522],
+            [384, 506],
+            [432, 510],
+            [456, 462],
+            [504, 426],
+            [576, 410],
+            [680, 386],
+            [736, 358],
+            [776, 354],
+            [824, 390],
+            [888, 438],
+            [952, 504]
+          ],
+          "labelAt": [880, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From St. Mihiel",
+          "points": [
+            [832, 596],
+            [704, 568],
+            [592, 504]
+          ],
+          "labelAt": [730, 535],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 333–335, 364"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Pershing's new First Army has just cut off the St. Mihiel salient, south of Verdun, and the Germans expect it to go on toward Metz. Foch sends it the other way. The main American strength moves across to the left bank of the Meuse, where it is to drive north for Mézières with Gouraud's French army on its left. If the two get through, the enemy will be forced back toward the Ardennes. The ground is desperate: the Argonne woods on one side, the river heights on the other, and the Kriemhilde position across the middle (Buchan pp. 333–335, 362–364)."
+    },
+    {
+      "title": "Opening assault",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, September 27",
+          "kind": "infantry",
+          "points": [
+            [96, 476],
+            [160, 448],
+            [232, 392],
+            [320, 376],
+            [400, 336],
+            [424, 288],
+            [472, 256],
+            [552, 248],
+            [600, 272],
+            [632, 312],
+            [664, 344]
+          ],
+          "labelAt": [650, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 365"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kriemhilde position",
+          "kind": "infantry",
+          "points": [
+            [32, 192],
+            [128, 180],
+            [210, 166],
+            [288, 180],
+            [344, 192],
+            [416, 176],
+            [484, 180]
+          ],
+          "labelAt": [260, 178],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 363–364, 386–388"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Liggett",
+          "points": [
+            [200, 584],
+            [208, 512],
+            [200, 448]
+          ],
+          "labelAt": [170, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cameron",
+          "points": [
+            [384, 528],
+            [400, 448],
+            [424, 372]
+          ],
+          "labelAt": [370, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bullard",
+          "points": [
+            [568, 432],
+            [584, 352],
+            [584, 288]
+          ],
+          "labelAt": [600, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 26, in a cold wet fog and after three hours of violent bombardment, nine American divisions go over in three corps, from left to right Liggett, Cameron and Bullard. By night they have put some six miles behind them and taken Varennes. Montfaucon, the hill from which the Germans watched the whole district, holds out until the 79th Division carries it next day. The Germans see that this is the main blow and borrow divisions from wherever they can to stop it (Buchan pp. 364–365)."
+    },
+    {
+      "title": "Attrition",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, October 23",
+          "kind": "infantry",
+          "points": [
+            [92, 196],
+            [168, 196],
+            [240, 210],
+            [360, 190],
+            [432, 186],
+            [496, 194],
+            [560, 224],
+            [640, 240],
+            [744, 280],
+            [840, 328],
+            [944, 408]
+          ],
+          "labelAt": [850, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 373, 386–388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German front",
+          "kind": "infantry",
+          "points": [
+            [32, 156],
+            [128, 140],
+            [240, 162],
+            [360, 140],
+            [432, 140],
+            [472, 144]
+          ],
+          "labelAt": [360, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 386–388"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [128, 432],
+            [120, 328],
+            [92, 232]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 386"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [320, 368],
+            [320, 296],
+            [336, 232]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 373, 386"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [440, 288],
+            [464, 216]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 386"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [652, 344],
+            [712, 312],
+            [728, 284]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 373"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By September 28 the Americans are seven miles deep. The next two miles take eleven days. Three bad roads must feed the whole army, and the divisions are new to the work. From October 4 comes some of the fiercest fighting of the war, yard by yard up to the Kriemhilde line. On the 8th Pershing extends the attack across the Meuse to clear the heights on his right. An assault on the 14th fails to break the line. The 77th Division gets through the Argonne to Grand-Pré on the 15th, but the town is not secure until the 25th (Buchan pp. 368, 373–375, 386–387)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, October 31",
+          "kind": "infantry",
+          "points": [
+            [92, 196],
+            [168, 196],
+            [240, 210],
+            [360, 190],
+            [432, 186],
+            [496, 194],
+            [560, 224],
+            [640, 240],
+            [744, 280],
+            [840, 328],
+            [944, 408]
+          ],
+          "labelAt": [850, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reached, November 1",
+          "kind": "infantry",
+          "points": [
+            [92, 104],
+            [144, 96],
+            [208, 64],
+            [320, 40],
+            [424, 44],
+            [480, 80],
+            [496, 128]
+          ],
+          "labelAt": [420, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [168, 184],
+            [168, 104],
+            [160, 16]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [272, 184],
+            [272, 112],
+            [272, 64]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [456, 96],
+            [508, 72],
+            [552, 60]
+          ],
+          "labelAt": [690, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 374"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On November 1, behind new roads and with shells enough at last, the whole line swings forward. The 2nd Division takes Landres in an hour and goes five miles before dark. Buzancy falls on the 2nd, and next day the 5th Division is over the Meuse at Dun. In three days the army advances twelve miles and has the railway at Montmédy under its guns. Gouraud keeps pace on the left. From the 5th the enemy is in flight, not in retreat, and within a week the armistice ends the war (Buchan pp. 404–411)."
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "slug": "amiens-1918",
+  "after": "Buchan, A History of the Great War, vol. IV (1922), map \"The British Advance on the Hindenburg (Siegfried) Line\" (facing p. 334), with his account (pp. 319–324)",
+  "scaleNote": "Laid out after the south-west corner of Buchan's map of the British advance, which marks the front on August 8 and the line reached by the middle of the month. The line on the night of August 8 and the one of August 9 are drawn through the villages his text names. The German positions are approximate, since the map does not show them. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa04buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the fronts of August 8 and mid-August: map \"The British Advance on the Hindenburg (Siegfried) Line\" (facing p. 334); the preparation, the attack and its end (pp. 319–324)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Somme",
+      "points": [
+        [60, 75],
+        [104, 82],
+        [145, 112],
+        [194, 142],
+        [253, 134],
+        [320, 119],
+        [380, 97],
+        [432, 78],
+        [462, 71],
+        [522, 89],
+        [551, 119],
+        [574, 67],
+        [607, 78],
+        [633, 63],
+        [671, 52],
+        [730, 30],
+        [775, 15],
+        [834, 22],
+        [868, 41],
+        [875, 104]
+      ],
+      "labelAt": [280, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Avre",
+      "points": [
+        [183, 149],
+        [238, 209],
+        [276, 246],
+        [320, 287],
+        [358, 343],
+        [395, 402],
+        [417, 469],
+        [432, 544],
+        [454, 570]
+      ],
+      "labelAt": [385, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Luce",
+      "points": [
+        [328, 276],
+        [395, 246],
+        [462, 238],
+        [514, 257]
+      ],
+      "labelAt": [405, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To St. Quentin",
+      "points": [
+        [171, 145],
+        [395, 160],
+        [581, 156],
+        [827, 155]
+      ],
+      "labelAt": [800, 135],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 320"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Roye",
+      "points": [
+        [171, 145],
+        [358, 257],
+        [536, 373],
+        [715, 477]
+      ],
+      "labelAt": [615, 435],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 320"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Amiens",
+      "points": [[145, 127]],
+      "labelAt": [125, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Villers-Bretonneux",
+      "points": [[395, 164]],
+      "labelAt": [330, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Moreuil",
+      "points": [[354, 339]],
+      "labelAt": [300, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 321"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chipilly",
+      "points": [[559, 86]],
+      "labelAt": [600, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 321"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Morlancourt",
+      "points": [[525, 22]],
+      "labelAt": [605, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 321–322"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lihons",
+      "points": [[685, 242]],
+      "labelAt": [665, 228],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 322"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chaulnes",
+      "points": [[741, 257]],
+      "labelAt": [800, 262],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 320"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Roye",
+      "points": [[715, 477]],
+      "labelAt": [755, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 322"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montdidier",
+      "points": [[458, 574]],
+      "labelAt": [385, 588],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        },
+        {
+          "source": 0,
+          "locator": "p. 322"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Péronne",
+      "points": [[872, 41]],
+      "labelAt": [915, 40],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 334"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Secret concentration",
+      "units": [
+        {
+          "side": 0,
+          "label": "Rawlinson",
+          "kind": "infantry",
+          "points": [
+            [514, 7],
+            [505, 60],
+            [469, 115],
+            [423, 175],
+            [402, 212],
+            [399, 246],
+            [358, 274]
+          ],
+          "labelAt": [240, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 319–320"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Debeney",
+          "kind": "infantry",
+          "points": [
+            [317, 309],
+            [346, 358],
+            [384, 410],
+            [404, 473]
+          ],
+          "labelAt": [240, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 319"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Marwitz",
+          "kind": "infantry",
+          "points": [
+            [555, 15],
+            [536, 104],
+            [507, 179],
+            [484, 246]
+          ],
+          "labelAt": [575, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 320"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hutier",
+          "kind": "infantry",
+          "points": [
+            [417, 291],
+            [417, 365],
+            [454, 469]
+          ],
+          "labelAt": [500, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 320"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Canadian Corps",
+          "points": [
+            [194, 231],
+            [276, 235],
+            [358, 246]
+          ],
+          "labelAt": [150, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 319–320"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Haig chooses a front of fourteen miles on both sides of the Somme, to free Amiens and the Paris railway. Rawlinson's Fourth Army attacks with the Canadians on the right, the Australians in the centre and the 3rd Corps north of the river, and Debeney's French prolong the line across the Avre. Signs of an attack in Flanders are staged for the Germans to see. The Canadians come down from the north in secret and go into line just before the battle. At least four hundred tanks are ready. Opposite stand seven German divisions with little behind them (Buchan pp. 319–320)."
+    },
+    {
+      "title": "Break-in",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, night of August 8",
+          "kind": "infantry",
+          "points": [
+            [518, 11],
+            [536, 78],
+            [574, 130],
+            [612, 171],
+            [574, 224],
+            [544, 257],
+            [484, 298],
+            [447, 380],
+            [425, 432]
+          ],
+          "labelAt": [700, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Marwitz",
+          "kind": "infantry",
+          "points": [
+            [663, 67],
+            [678, 149],
+            [656, 216]
+          ],
+          "labelAt": [745, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 320–321"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hutier",
+          "kind": "infantry",
+          "points": [
+            [581, 335],
+            [544, 425],
+            [522, 514]
+          ],
+          "labelAt": [640, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 320–321"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [495, 45],
+            [533, 67]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Australians",
+          "points": [
+            [432, 142],
+            [507, 153],
+            [600, 164]
+          ],
+          "labelAt": [460, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Canadians",
+          "points": [
+            [395, 231],
+            [469, 261],
+            [540, 268]
+          ],
+          "labelAt": [400, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Debeney",
+          "points": [
+            [335, 343],
+            [380, 350],
+            [436, 376]
+          ],
+          "labelAt": [250, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "August 8 dawns in heavy mist. The guns fire for four minutes, then the tanks and infantry go forward together. The Canadians and Australians follow the two straight Roman roads, catch a German regimental mess at breakfast, and are past the Albert–Montdidier highway long before noon. The cavalry goes through and captures a train near Chaulnes. Only the wings are slow: the 3rd Corps loses Chipilly again by evening, and the French must fight hard for Moreuil. Ludendorff later calls it the black day of the German army in the war (Buchan p. 321)."
+    },
+    {
+      "title": "Exploitation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, August 9",
+          "kind": "infantry",
+          "points": [
+            [574, 11],
+            [592, 63],
+            [611, 127],
+            [652, 291],
+            [615, 346],
+            [544, 395],
+            [432, 434],
+            [417, 469]
+          ],
+          "labelAt": [480, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 322"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Marwitz",
+          "kind": "infantry",
+          "points": [
+            [678, 82],
+            [708, 164],
+            [730, 231]
+          ],
+          "labelAt": [745, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 323"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hutier",
+          "kind": "infantry",
+          "points": [
+            [730, 305],
+            [715, 395],
+            [678, 484]
+          ],
+          "labelAt": [790, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 322–323"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [633, 283],
+            [678, 252]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 322"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Debeney",
+          "points": [
+            [447, 454],
+            [536, 492],
+            [611, 507]
+          ],
+          "labelAt": [560, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 322"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Humbert",
+          "points": [
+            [522, 589],
+            [611, 574]
+          ],
+          "labelAt": [590, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 322"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On August 9 the 3rd Corps, with an American regiment, clears the bend at Chipilly, and the centre comes within reach of Lihons. The German line now bulges around Montdidier with its northern side open. On the 10th Humbert's French army, with no extra troops, strikes the southern side. Debeney and Humbert push on through the night and cut the road to Roye, and the garrison of Montdidier surrenders. The great railway from Amiens to Paris is free, and Chaulnes is under observation at less than 3,000 yards (Buchan pp. 322–323)."
+    },
+    {
+      "title": "Closing down",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, mid-August",
+          "kind": "infantry",
+          "points": [
+            [630, 7],
+            [639, 104],
+            [648, 179],
+            [689, 246],
+            [700, 291],
+            [693, 365],
+            [711, 440],
+            [715, 473]
+          ],
+          "labelAt": [530, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 323–324"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German reinforcements",
+          "kind": "infantry",
+          "points": [
+            [715, 60],
+            [734, 164],
+            [771, 253],
+            [756, 350],
+            [764, 454]
+          ],
+          "labelAt": [830, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 323"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [767, 216],
+            [702, 237]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 323"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [536, 142],
+            [615, 134]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 334"
+            },
+            {
+              "source": 0,
+              "locator": "p. 323"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The German divisions on this front grow from seven to sixteen. On the 11th they retake a hill near Lihons and are driven off it, and next day Rawlinson clears the village. Ahead lies the old Somme battlefield, a wilderness made for defence, and Foch concludes that this attack has gone far enough. Since the 8th the Allies have taken over 30,000 prisoners. Instead of pushing on, they turn to a new blow elsewhere: Mangin strikes on the 17th, and Byng north of the Ancre on the 21st (Buchan pp. 323–326)."
+    }
+  ]
+}

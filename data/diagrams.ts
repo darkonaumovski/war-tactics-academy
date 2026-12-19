@@ -72,6 +72,15 @@ import wilderness from "./diagrams/wilderness.json" with { type: "json" };
 import spotsylvania from "./diagrams/spotsylvania.json" with { type: "json" };
 import atlantaCampaign from "./diagrams/atlanta-campaign.json" with { type: "json" };
 import petersburg from "./diagrams/petersburg.json" with { type: "json" };
+import tannenberg from "./diagrams/tannenberg.json" with { type: "json" };
+import marne1914 from "./diagrams/marne-1914.json" with { type: "json" };
+import firstYpres from "./diagrams/first-ypres.json" with { type: "json" };
+import secondYpres from "./diagrams/second-ypres.json" with { type: "json" };
+import gallipoli from "./diagrams/gallipoli.json" with { type: "json" };
+import verdun from "./diagrams/verdun.json" with { type: "json" };
+import jutland from "./diagrams/jutland.json" with { type: "json" };
+import somme from "./diagrams/somme.json" with { type: "json" };
+import brusilovOffensive from "./diagrams/brusilov-offensive.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -153,4 +162,13 @@ export const diagrams = [
   spotsylvania,
   atlantaCampaign,
   petersburg,
+  tannenberg,
+  marne1914,
+  firstYpres,
+  secondYpres,
+  gallipoli,
+  verdun,
+  jutland,
+  somme,
+  brusilovOffensive,
 ];

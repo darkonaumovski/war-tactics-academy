@@ -1,0 +1,433 @@
+{
+  "slug": "jutland",
+  "after": "Buchan, A History of the Great War, vol. III (1922), charts \"Operations of Battle Cruiser Fleet … and Deployment of British Battle Fleet\" (facing p. 38) and \"Diagram Showing Tactics of the Battle Fleet\" (facing p. 46), with his account (pp. 32–47)",
+  "scaleNote": "Drawn after the two track charts Buchan prints, which follow the ships from two in the afternoon to nine at night. The charts are at different scales, so the second is reduced and joined to the first where the Iron Duke stands at 6.21 p.m. North is at the top, as on both charts. They carry scales of sea miles; the Horn Reef and the German bases lie off the chart to the south-east. The tracks of the night are drawn from the text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa03buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The tracks: charts of the battle cruisers and the deployment (facing p. 38) and of the battle fleet's tactics (facing p. 46); the sweep, the battle and the night (pp. 32–47)"
+    }
+  ],
+  "terrain": [],
+  "phases": [
+    {
+      "title": "Sortie and warning",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hipper",
+          "kind": "ships",
+          "points": [
+            [559, 202],
+            [576, 189]
+          ],
+          "labelAt": [570, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scheer",
+          "kind": "ships",
+          "points": [
+            [774, 562],
+            [792, 574]
+          ],
+          "labelAt": [780, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Beatty",
+          "points": [
+            [176, 373],
+            [250, 366],
+            [245, 288],
+            [288, 345],
+            [324, 363],
+            [372, 351],
+            [405, 297],
+            [418, 276],
+            [490, 254]
+          ],
+          "labelAt": [270, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Jellicoe",
+          "points": [
+            [446, 11],
+            [540, 36]
+          ],
+          "labelAt": [440, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39–40"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [783, 567],
+            [734, 538]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Admiralty learns that a large German movement is planned, and on May 30, 1916, the Grand Fleet puts to sea first, Jellicoe with the main body in the north and Beatty with the battle cruisers further south. Scheer comes out next morning with Hipper ahead, hoping to catch a part of the British fleet alone. At 2.20 in the afternoon, as Beatty turns north to rejoin, the cruiser Galatea sights enemy ships to the east. He turns to get between them and their base, and soon after half past three Hipper is in sight (Buchan pp. 33–35)."
+    },
+    {
+      "title": "Battlecruiser action",
+      "units": [
+        {
+          "side": 1,
+          "label": "Scheer",
+          "kind": "ships",
+          "points": [
+            [774, 562],
+            [792, 574]
+          ],
+          "labelAt": [780, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 38"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Beatty south",
+          "points": [
+            [490, 254],
+            [533, 257],
+            [549, 270],
+            [567, 304],
+            [580, 373],
+            [617, 400],
+            [648, 434],
+            [662, 487]
+          ],
+          "labelAt": [430, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 36–38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Beatty north",
+          "points": [
+            [673, 504],
+            [648, 486],
+            [628, 402],
+            [567, 320],
+            [534, 274],
+            [541, 223],
+            [539, 194],
+            [543, 162],
+            [552, 139]
+          ],
+          "labelAt": [430, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 38–39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hipper",
+          "points": [
+            [559, 202],
+            [569, 187],
+            [603, 194],
+            [625, 277],
+            [675, 367],
+            [733, 454]
+          ],
+          "labelAt": [720, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 36–38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [783, 567],
+            [733, 454],
+            [698, 392],
+            [652, 320],
+            [630, 256],
+            [616, 205],
+            [633, 169]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "p. 38"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Both sides open fire at 3.48, racing south. Beatty has six battle cruisers to Hipper's five, but the Indefatigable is hit in a magazine and gone in two minutes, and the Queen Mary is hit and blows up after her. At 4.38 Goodenough's cruisers report the German battle fleet ahead. Beatty turns about, and now the pursued becomes the guide: for over an hour he runs north with Evan-Thomas's battleships behind him, drawing Scheer and Hipper, who know nothing of Jellicoe, toward the Grand Fleet (Buchan pp. 36–39)."
+    },
+    {
+      "title": "Battle fleets",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Jellicoe",
+          "points": [
+            [641, 76],
+            [660, 53],
+            [729, 76],
+            [790, 103],
+            [803, 163],
+            [813, 224],
+            [831, 289],
+            [792, 346]
+          ],
+          "labelAt": [990, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 41–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Beatty",
+          "points": [
+            [552, 139],
+            [561, 112],
+            [598, 100],
+            [641, 107],
+            [680, 79],
+            [749, 80],
+            [829, 139],
+            [843, 164],
+            [817, 207],
+            [797, 247],
+            [791, 274],
+            [725, 375]
+          ],
+          "labelAt": [480, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 38"
+            },
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39–43"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scheer and Hipper",
+          "points": [
+            [644, 182],
+            [676, 140],
+            [706, 140],
+            [733, 168],
+            [731, 202],
+            [670, 289],
+            [628, 346],
+            [560, 433]
+          ],
+          "labelAt": [480, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 41–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The two British fleets meet in haze and smoke, twelve miles out in their reckoning. At 6.16 Jellicoe orders his six columns into line on the port wing, away from the enemy, a movement that takes twenty minutes and heads the Germans off from the east. Hood's Invincible is sunk at the head of the line. Scheer bends away to the south. At 7.15 his destroyers attack; Jellicoe turns away from the torpedoes, Scheer uses the minutes to turn the other way, and contact between the battle fleets is lost (Buchan pp. 40–45)."
+    },
+    {
+      "title": "Night escape",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Jellicoe",
+          "points": [
+            [708, 363],
+            [677, 374],
+            [625, 448],
+            [611, 470],
+            [619, 514],
+            [623, 562]
+          ],
+          "labelAt": [825, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 45–46"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Beatty",
+          "points": [
+            [725, 375],
+            [625, 448],
+            [592, 468],
+            [544, 545],
+            [546, 559]
+          ],
+          "labelAt": [400, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "p. 45"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scheer",
+          "points": [
+            [560, 433],
+            [531, 453],
+            [513, 478],
+            [527, 493],
+            [576, 509],
+            [641, 516],
+            [742, 554]
+          ],
+          "labelAt": [350, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart facing p. 46"
+            },
+            {
+              "source": 0,
+              "locator": "p. 46"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "By nine the Germans have vanished and the whole British fleet lies between them and their ports. Jellicoe will not fight in the dark, where they are better equipped, and steers south in four columns with his destroyers five miles astern, meaning to renew the battle at dawn. Scheer's ships slip past behind him, fighting through the flotillas, which sink the old battleship Pommern. At first light the British turn back near the Horn Reef and search, but the enemy is already on his way home (Buchan pp. 45–47)."
+    }
+  ]
+}

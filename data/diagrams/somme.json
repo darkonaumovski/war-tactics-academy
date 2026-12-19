@@ -1,0 +1,713 @@
+{
+  "slug": "somme",
+  "after": "Buchan, A History of the Great War, vol. III (1922), map \"The Battle of the Somme\" (facing p. 214), with his account (pp. 155–214)",
+  "scaleNote": "Laid out after the centre of Buchan's large map, from Gommecourt to Péronne, with the Ancre running past Albert on the left, the Somme along the bottom and the Albert–Bapaume road across the middle. He draws the Allied front at several dates; the lines of mid-July and November are simplified from them. The map carries a scale of miles but no north point, so none is drawn. The French front south of the river runs on below the frame.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa03buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the Allied front at successive dates: map \"The Battle of the Somme\" (facing p. 214); the bombardment, July 1, the second position, the tanks and the Ancre (pp. 155–214)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Somme",
+      "points": [
+        [768, 584],
+        [732, 572],
+        [696, 540],
+        [652, 548],
+        [596, 548],
+        [548, 528],
+        [512, 504],
+        [508, 532],
+        [536, 568],
+        [444, 568],
+        [424, 596]
+      ],
+      "labelAt": [420, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ancre",
+      "points": [
+        [388, 148],
+        [340, 180],
+        [292, 208],
+        [264, 272],
+        [260, 336],
+        [244, 400],
+        [196, 472],
+        [124, 512]
+      ],
+      "labelAt": [120, 495],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Albert–Bapaume road",
+      "points": [
+        [244, 396],
+        [316, 344],
+        [392, 304],
+        [444, 244],
+        [516, 192],
+        [608, 116]
+      ],
+      "labelAt": [700, 75],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Albert",
+      "points": [[244, 396]],
+      "labelAt": [190, 410],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bapaume",
+      "points": [[608, 118]],
+      "labelAt": [655, 128],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Péronne",
+      "points": [[776, 584]],
+      "labelAt": [830, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gommecourt",
+      "points": [[244, 14]],
+      "labelAt": [330, 22],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 159"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Thiepval",
+      "points": [[300, 262]],
+      "labelAt": [370, 262],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 163"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Beaumont Hamel",
+      "points": [[262, 158]],
+      "labelAt": [375, 165],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 163"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Montauban",
+      "points": [[520, 404]],
+      "labelAt": [560, 418],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 163"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Longueval",
+      "points": [[548, 332]],
+      "labelAt": [625, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 174"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Flers",
+      "points": [[556, 266]],
+      "labelAt": [595, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 214"
+        },
+        {
+          "source": 0,
+          "locator": "p. 192"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Bombardment",
+      "units": [
+        {
+          "side": 0,
+          "label": "July 1 front",
+          "kind": "infantry",
+          "points": [
+            [232, 12],
+            [264, 84],
+            [252, 152],
+            [280, 216],
+            [296, 296],
+            [312, 360],
+            [340, 400],
+            [356, 436],
+            [436, 432],
+            [516, 452],
+            [532, 504],
+            [544, 568],
+            [538, 596]
+          ],
+          "labelAt": [12, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 162–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rawlinson",
+          "kind": "artillery",
+          "points": [
+            [232, 216],
+            [248, 288],
+            [272, 432]
+          ],
+          "labelAt": [90, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 159–161"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fayolle",
+          "kind": "artillery",
+          "points": [
+            [476, 484],
+            [496, 560]
+          ],
+          "labelAt": [420, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 159"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "German first position",
+          "kind": "infantry",
+          "points": [
+            [252, 16],
+            [288, 80],
+            [278, 152],
+            [302, 212],
+            [318, 292],
+            [334, 352],
+            [362, 390],
+            [376, 416],
+            [440, 412],
+            [528, 432],
+            [554, 504],
+            [566, 568]
+          ],
+          "labelAt": [540, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 157, 163"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Verdun has taken most of the divisions the French had meant for the Somme, so Fayolle brings sixteen to the river while Rawlinson's Fourth Army carries the front to the north of it. The bombardment grows intense on June 24, and in a week uses more light and medium shell than Britain had made in the first eleven months of the war. But the fortified villages from Gommecourt to Thiepval stand on deep cellars and tunnels where whole battalions can take refuge (Buchan pp. 155–163)."
+    },
+    {
+      "title": "First day",
+      "units": [
+        {
+          "side": 0,
+          "label": "July 1 front",
+          "kind": "infantry",
+          "points": [
+            [232, 12],
+            [264, 84],
+            [252, 152],
+            [280, 216],
+            [296, 296],
+            [312, 360],
+            [340, 400],
+            [356, 436],
+            [436, 432],
+            [516, 452],
+            [532, 504],
+            [544, 568],
+            [538, 596]
+          ],
+          "labelAt": [12, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 162–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German first position",
+          "kind": "infantry",
+          "points": [
+            [252, 16],
+            [288, 80],
+            [278, 152],
+            [302, 212],
+            [318, 292],
+            [334, 352]
+          ],
+          "labelAt": [400, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [220, 20],
+            [246, 26]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [244, 168],
+            [273, 162]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [272, 252],
+            [302, 244]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [412, 452],
+            [414, 404]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 163, 171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [504, 464],
+            [516, 400]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 163, 171"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "points": [
+            [524, 552],
+            [612, 576]
+          ],
+          "labelAt": [650, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 173"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At half past seven on July 1 the infantry crosses its parapets. From Gommecourt to Thiepval the attack is checked everywhere: German guns have already smashed the British front trenches, and machine guns come up from the shelters untouched. An Ulster division breaks through the trenches above Thiepval, but few of its men return. By evening what is left of these troops is back in its old line. Further south the British get on toward Mametz and Montauban, and the French, whose attack is a complete surprise, go forward swiftly (Buchan pp. 162–173)."
+    },
+    {
+      "title": "Attrition",
+      "units": [
+        {
+          "side": 0,
+          "label": "Mid-July front",
+          "kind": "infantry",
+          "points": [
+            [232, 12],
+            [264, 84],
+            [252, 152],
+            [280, 216],
+            [296, 296],
+            [332, 324],
+            [396, 326],
+            [476, 316],
+            [540, 314],
+            [552, 368],
+            [572, 448],
+            [612, 524],
+            [660, 572],
+            [688, 596]
+          ],
+          "labelAt": [12, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 173–176"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German second position",
+          "kind": "infantry",
+          "points": [
+            [364, 272],
+            [400, 300],
+            [476, 298],
+            [560, 304],
+            [580, 368]
+          ],
+          "labelAt": [560, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 174, 177"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [460, 352],
+            [492, 292]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 175–176"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [532, 352],
+            [564, 312]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 176–178"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The next step is the German second position, which runs from Pozières through the Bazentins to Longueval. Haig risks a night attack with an army mostly raised since the war began, and by the evening of July 14 more than three miles of it are taken. High Wood beyond is entered and given up again. Then the fighting closes in on single woods and villages. Delville Wood beside Longueval forms an awkward salient swept by German guns, and the South Africans who enter it are met by one counter-attack after another (Buchan pp. 174–178)."
+    },
+    {
+      "title": "Renewed offensive and the mud",
+      "units": [
+        {
+          "side": 0,
+          "label": "November front",
+          "kind": "infantry",
+          "points": [
+            [232, 12],
+            [264, 84],
+            [284, 140],
+            [332, 162],
+            [364, 196],
+            [484, 202],
+            [548, 224],
+            [612, 244],
+            [660, 280],
+            [724, 312],
+            [740, 424],
+            [712, 504],
+            [696, 572],
+            [716, 596]
+          ],
+          "labelAt": [12, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 199–214"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Tanks, September 15",
+          "points": [
+            [516, 312],
+            [550, 268]
+          ],
+          "labelAt": [400, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 192–195"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [312, 280],
+            [320, 236]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "p. 199"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "November 13",
+          "points": [
+            [256, 184],
+            [304, 172]
+          ],
+          "labelAt": [180, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 214"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 211–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 15 the British attack the third line with a new and still experimental weapon. One of the tanks leads cheering troops up the main street of Flers, and Courcelette and Martinpuich fall the same day. Thiepval, the pivot of the German defence, is taken on the 26th. Then the October rain turns the ground to bog, with mud in the hollows as deep as a man's thighs. In thick fog on November 13 the Fifth Army attacks the old front on the Ancre, still unbroken since July, and Beaucourt falls next day (Buchan pp. 192–213)."
+    }
+  ]
+}

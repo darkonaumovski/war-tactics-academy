@@ -219,3 +219,17 @@ Dodge is a secondary account by a Union veteran, and three of the five diagrams 
 - **Petersburg** on his map (p. 249), printed sideways, with Grant's chapter LVI for the crossing of the James, which lies off the map.
 
 With D8 done, every Civil War study has a diagram.
+
+**D9, first part, done.** D9 has sixteen studies, so it is delivered in two parts: the nine of 1914–16 here, and the seven of 1917–18 next (Caporetto, Passchendaele, Cambrai, Operation Michael, Amiens, Megiddo and the Meuse–Argonne). Edmonds and Bean, named in the plan above, cover neither the Eastern Front nor Verdun nor Jutland. One work covers all nine: John Buchan, _A History of the Great War_ (Boston, 1922, Internet Archive), whose folding maps draw the front lines with their dates. The first faction in each study is side 0: the Germans at Tannenberg, the Allies elsewhere.
+
+- **Tannenberg** on his map of East Prussia (vol. I, facing p. 188). It shows the whole province, so the positions in the battle itself are marked as inferred. Buchan makes the blow on the Russian left a preliminary and the attack on the right the decisive one; the text says this is his reading.
+- **The First Marne** on the western two thirds of his map (vol. I, facing p. 232).
+- **First Ypres** on his map of West Flanders (vol. I, facing p. 352), turned on its side, with the line of November 1 from his map of the salient (facing p. 366).
+- **Second Ypres** on his map (vol. II, facing p. 56), which draws the fronts of April 22, April 23 and May 12.
+- **Gallipoli** on his map of the peninsula (vol. II, facing p. 32), turned on its side.
+- **Verdun** on his map of the second stage (vol. III, facing p. 98), with the fronts of April and June 30; the fronts of February and December are inferred from the text.
+- **Jutland** on his two track charts (vol. III, facing pp. 38 and 46), joined where the Iron Duke stands at 6.21 p.m. The tracks of the night are partly inferred.
+- **The Somme** on his map (vol. III, facing p. 214), with the fronts of July 1, mid-July and November.
+- **The Brusilov offensive** on his map (vol. III, facing p. 84), turned on its side, with the Russian front on June 4, June 23 and in August.
+
+Buchan wrote for the general reader soon after the war, and his sympathies are with the Allies. Each of the nine rests on him alone, so a check against the official histories would be worth making later.

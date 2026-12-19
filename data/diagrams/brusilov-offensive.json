@@ -1,0 +1,841 @@
+{
+  "slug": "brusilov-offensive",
+  "after": "Buchan, A History of the Great War, vol. III (1922), map \"Brussilov's Advance in Galicia\" (facing p. 84), with his account (pp. 66–86 and 234–236)",
+  "scaleNote": "Laid out after the middle of Buchan's map, from the Pripet marshes to the Carpathians. The map is tall, so it is turned on its side here: the marshes lie at the left, the Romanian frontier at the right, and the Russians attack from the top of the picture toward the bottom. He draws the Russian front on June 4, at the end of June and in August 1916. The map carries a scale of miles but no north point, so none is drawn. The place names are his: Lemberg, Stanislau and Czernovitz.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa03buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country and the Russian front at three dates: map \"Brussilov's Advance in Galicia\" (facing p. 84); the plan, Lutsk, the Bukovina, the German counter-strokes and the end of the offensive (pp. 66–86, 234–236)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Styr",
+      "points": [
+        [84, 270],
+        [159, 257],
+        [186, 286],
+        [219, 356],
+        [273, 356],
+        [327, 340],
+        [375, 378],
+        [435, 416]
+      ],
+      "labelAt": [225, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Stokhod",
+      "points": [
+        [8, 313],
+        [73, 356],
+        [132, 370],
+        [192, 362],
+        [240, 416],
+        [273, 432]
+      ],
+      "labelAt": [60, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 79"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Strypa",
+      "points": [
+        [602, 316],
+        [689, 302],
+        [721, 297],
+        [764, 281]
+      ],
+      "labelAt": [660, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Dniester",
+      "points": [
+        [651, 524],
+        [672, 486],
+        [705, 416],
+        [743, 346],
+        [780, 313],
+        [780, 270],
+        [810, 238],
+        [810, 178],
+        [834, 124],
+        [824, 54],
+        [807, 5]
+      ],
+      "labelAt": [820, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kovel",
+      "points": [[181, 466]],
+      "labelAt": [180, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 69"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lutsk",
+      "points": [[293, 346]],
+      "labelAt": [325, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 71"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rovno",
+      "points": [[316, 212]],
+      "labelAt": [315, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brody",
+      "points": [[463, 363]],
+      "labelAt": [465, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 82"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lemberg",
+      "points": [[540, 544]],
+      "labelAt": [540, 570],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 69"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tarnopol",
+      "points": [[589, 275]],
+      "labelAt": [590, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 75"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Stanislau",
+      "points": [[756, 409]],
+      "labelAt": [755, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 84"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Czernovitz",
+      "points": [[905, 194]],
+      "labelAt": [990, 230],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 84"
+        },
+        {
+          "source": 0,
+          "locator": "p. 76"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Russian front, June 4",
+          "kind": "infantry",
+          "points": [
+            [14, 257],
+            [51, 275],
+            [105, 278],
+            [143, 248],
+            [181, 248],
+            [262, 262],
+            [338, 270],
+            [392, 275],
+            [473, 286],
+            [527, 297],
+            [605, 292],
+            [651, 289],
+            [705, 278],
+            [780, 270],
+            [802, 238],
+            [794, 184],
+            [845, 167],
+            [915, 135]
+          ],
+          "labelAt": [440, 332],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 67"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kaledin",
+          "kind": "infantry",
+          "points": [
+            [149, 216],
+            [284, 221]
+          ],
+          "labelAt": [210, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sakharov",
+          "kind": "infantry",
+          "points": [
+            [359, 227],
+            [489, 243]
+          ],
+          "labelAt": [430, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tcherbachev",
+          "kind": "infantry",
+          "points": [
+            [613, 243],
+            [759, 232]
+          ],
+          "labelAt": [690, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lechitski",
+          "kind": "infantry",
+          "points": [
+            [780, 157],
+            [829, 135]
+          ],
+          "labelAt": [780, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 68, 70"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Linsingen",
+          "kind": "infantry",
+          "points": [
+            [57, 300],
+            [132, 286]
+          ],
+          "labelAt": [105, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 70"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Austrian Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [192, 275],
+            [338, 292]
+          ],
+          "labelAt": [290, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 70"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Bothmer",
+          "kind": "infantry",
+          "points": [
+            [608, 324],
+            [743, 311]
+          ],
+          "labelAt": [690, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 70, 75"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pflanzer-Baltin",
+          "kind": "infantry",
+          "points": [
+            [813, 270],
+            [829, 216],
+            [888, 184]
+          ],
+          "labelAt": [1000, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 70, 76"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Italy is hard pressed, so Russia decides on a preliminary attack against the Austrians ahead of the main offensive further north. Brusilov has four armies on a front of nearly three hundred miles. He does not pick one point. His business is to test the whole line, like a man beating at a wall to find which parts are stone and which are lath and plaster, but every blow is to be struck with full force. The Austrian trenches are good, but too many of their batteries have gone to the Trentino (Buchan pp. 66–70)."
+    },
+    {
+      "title": "Breakthrough",
+      "units": [
+        {
+          "side": 0,
+          "label": "Russian front, June 23",
+          "kind": "infantry",
+          "points": [
+            [14, 257],
+            [51, 275],
+            [105, 278],
+            [143, 248],
+            [181, 281],
+            [211, 356],
+            [240, 410],
+            [289, 427],
+            [327, 416],
+            [354, 367],
+            [424, 335],
+            [483, 292],
+            [527, 297],
+            [605, 292],
+            [651, 302],
+            [721, 324],
+            [780, 335],
+            [845, 362],
+            [888, 346],
+            [921, 292],
+            [969, 248]
+          ],
+          "labelAt": [500, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 71–77"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [289, 248],
+            [293, 329]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 70–71"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [381, 248],
+            [383, 275]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 71"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [721, 265],
+            [721, 308]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 75"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [802, 162],
+            [894, 189]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 76–77"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The guns open on June 4, aimed chiefly at the wire, and next morning the infantry goes over along the whole front. The results come at two places. Kaledin is in Lutsk on the evening of the 6th, among stores and wounded the Austrians had no time to move, and Dubno follows on the 9th. In the south Lechitski breaks Pflanzer-Baltin and overruns the Bukovina. In three weeks the Russians take nearly two hundred thousand prisoners. Between the two Bothmer is pushed back on his right but holds in the centre (Buchan pp. 69–77)."
+    },
+    {
+      "title": "German reinforcement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Russian front, June 4",
+          "kind": "infantry",
+          "points": [
+            [14, 257],
+            [51, 275],
+            [105, 278],
+            [143, 248],
+            [181, 248],
+            [262, 262],
+            [338, 270],
+            [392, 275],
+            [473, 286],
+            [527, 297],
+            [605, 292],
+            [651, 289],
+            [705, 278],
+            [780, 270],
+            [802, 238],
+            [794, 184],
+            [845, 167],
+            [915, 135]
+          ],
+          "labelAt": [440, 332],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 67"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kaledin",
+          "kind": "infantry",
+          "points": [
+            [181, 281],
+            [211, 356],
+            [240, 408],
+            [294, 416],
+            [348, 389]
+          ],
+          "labelAt": [325, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Linsingen",
+          "kind": "infantry",
+          "points": [
+            [189, 389],
+            [235, 443],
+            [294, 451],
+            [359, 421]
+          ],
+          "labelAt": [425, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 72–74"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [230, 502],
+            [246, 454]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 72–74"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [338, 491],
+            [327, 443]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 74"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Divisions by rail",
+          "points": [
+            [68, 535],
+            [170, 473]
+          ],
+          "labelAt": [60, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 72"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Kovel is the danger point: if it goes, the main railway between the German and Austrian armies is cut. Ludendorff is sent to straighten out the tangle. Divisions come from the northern front, from the Balkans, from Tyrol and from France, one corps moving from Verdun to Kovel in six days. Linsingen counter-attacks in mid-June, and Kaledin draws back some five miles on his left centre. The road to Kovel is blocked, but it is not the crushing stroke Hindenburg had hoped for, and it delays the next Russian blow by only a fortnight (Buchan pp. 72–74)."
+    },
+    {
+      "title": "Exhaustion",
+      "units": [
+        {
+          "side": 0,
+          "label": "Russian front, August",
+          "kind": "infantry",
+          "points": [
+            [24, 292],
+            [62, 340],
+            [105, 373],
+            [154, 365],
+            [213, 394],
+            [257, 432],
+            [305, 446],
+            [370, 432],
+            [435, 394],
+            [473, 373],
+            [510, 362],
+            [559, 348],
+            [602, 386],
+            [667, 394],
+            [716, 383],
+            [770, 427],
+            [845, 432],
+            [894, 405],
+            [953, 362]
+          ],
+          "labelAt": [480, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 80–86"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Linsingen",
+          "kind": "infantry",
+          "points": [
+            [111, 386],
+            [159, 386],
+            [213, 421]
+          ],
+          "labelAt": [25, 442],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 80, 83"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [143, 313],
+            [146, 365]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 79–80, 83"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [451, 324],
+            [462, 361]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 81–82"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [764, 340],
+            [758, 405]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 84"
+            },
+            {
+              "source": 0,
+              "locator": "p. 85"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A second wave in July carries the right wing twenty-five miles to the Stokhod, and Brody falls on the 28th. Lechitski enters Stanislau on August 10, and Bothmer, outflanked, has to give up the Strypa at last. But Kovel and Lemberg are still out of reach. The line behind the Stokhod proves too strong to break, and Russia is near the end of her reserves and munitions. As Romania prepares to enter the war, one army is turned toward the Carpathians, and the offensive no longer has a single aim (Buchan pp. 78–86, 234–236)."
+    }
+  ]
+}

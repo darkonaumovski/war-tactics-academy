@@ -1,0 +1,615 @@
+{
+  "slug": "tannenberg",
+  "after": "Buchan, A History of the Great War, vol. I (1922), map \"Operations in East Prussia (Aug.–Sept. 1914)\" (facing p. 188), with his account (pp. 183–188)",
+  "scaleNote": "Laid out after Buchan's map of East Prussia: the Baltic coast and Königsberg at the top, the Russian armies coming from the Niemen on the right and the Narev below, and Allenstein, Osterode and Tannenberg in the middle. The battle filled only a small part of this country, so the positions around Tannenberg are drawn from the text and are approximate. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa01buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The country and the two Russian advances: map \"Operations in East Prussia\" (facing p. 188); Gumbinnen, the German transfer and the battle (pp. 183–188)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Baltic",
+      "points": [
+        [13, 163],
+        [103, 231],
+        [163, 269],
+        [215, 269],
+        [275, 213],
+        [293, 150],
+        [295, 71],
+        [373, 65],
+        [400, 38],
+        [438, 1]
+      ],
+      "labelAt": [120, 110],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vistula",
+      "points": [
+        [104, 234],
+        [129, 296],
+        [125, 394],
+        [69, 463],
+        [13, 546],
+        [103, 573],
+        [150, 596]
+      ],
+      "labelAt": [55, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Narev",
+      "points": [
+        [813, 513],
+        [638, 513],
+        [556, 544],
+        [500, 596]
+      ],
+      "labelAt": [690, 535],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lakes",
+      "points": [
+        [544, 338],
+        [594, 344],
+        [594, 375],
+        [550, 375]
+      ],
+      "labelAt": [575, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Königsberg",
+      "points": [[380, 131]],
+      "labelAt": [365, 115],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Insterburg",
+      "points": [[571, 139]],
+      "labelAt": [530, 166],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gumbinnen",
+      "points": [[650, 154]],
+      "labelAt": [690, 182],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Allenstein",
+      "points": [[384, 369]],
+      "labelAt": [318, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tannenberg",
+      "points": [[325, 444]],
+      "labelAt": [235, 448],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 186"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Osterode",
+      "points": [[298, 400]],
+      "labelAt": [225, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 186"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Soldau",
+      "points": [[344, 508]],
+      "labelAt": [285, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 184"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ortelsburg",
+      "points": [[463, 419]],
+      "labelAt": [540, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 188"
+        },
+        {
+          "source": 0,
+          "locator": "p. 187"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Invasion and Gumbinnen",
+      "units": [
+        {
+          "side": 0,
+          "label": "Eighth Army",
+          "kind": "infantry",
+          "points": [
+            [620, 113],
+            [625, 194]
+          ],
+          "labelAt": [545, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Rennenkampf",
+          "points": [
+            [794, 144],
+            [675, 131],
+            [525, 135]
+          ],
+          "labelAt": [740, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Samsonov",
+          "points": [
+            [409, 571],
+            [373, 506],
+            [385, 381]
+          ],
+          "labelAt": [470, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 184"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "To relieve the pressure on France, Russia invades East Prussia before she is ready. Rennenkampf's First Army comes from the Niemen, Samsonov's Second from the Narev, against four German corps under Prittwitz. The plan needs close touch between the two armies, in blind and difficult country. Rennenkampf wins at Gumbinnen on August 19 and 20 and Prittwitz falls back, while Samsonov pushes past Soldau. By the 25th the invasion is at its height and refugees are streaming over the Vistula (Buchan pp. 183–185)."
+    },
+    {
+      "title": "German redeployment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Rennenkampf",
+          "kind": "infantry",
+          "points": [
+            [463, 96],
+            [465, 166]
+          ],
+          "labelAt": [560, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Twentieth Corps",
+          "kind": "infantry",
+          "points": [
+            [320, 429],
+            [333, 471]
+          ],
+          "labelAt": [140, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "First Corps",
+          "points": [
+            [425, 159],
+            [294, 250],
+            [275, 356],
+            [315, 463]
+          ],
+          "labelAt": [190, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Seventeenth, First Reserve",
+          "points": [
+            [513, 175],
+            [475, 269],
+            [431, 346]
+          ],
+          "labelAt": [610, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Samsonov",
+          "points": [
+            [409, 571],
+            [378, 494],
+            [383, 429]
+          ],
+          "labelAt": [470, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hindenburg takes over, with Ludendorff as his chief of staff. To Ludendorff a retreat behind the Vistula is unthinkable, and he gambles on the gap between the two Russian armies. Three corps slip away from Rennenkampf's front, helped by railways that can move troops quickly from north to south, until on the 27th only two cavalry brigades still face him. He sits before Königsberg and notices nothing. Samsonov marches on toward Osterode on a broad front, his columns far apart, into a pocket (Buchan pp. 185–187)."
+    },
+    {
+      "title": "Breaking the Russian left",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Corps",
+          "kind": "infantry",
+          "points": [
+            [323, 476],
+            [335, 513]
+          ],
+          "labelAt": [165, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Seventeenth, First Reserve",
+          "kind": "infantry",
+          "points": [
+            [419, 341],
+            [456, 363]
+          ],
+          "labelAt": [500, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 186"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Samsonov",
+          "kind": "infantry",
+          "points": [
+            [373, 516],
+            [375, 463],
+            [400, 400]
+          ],
+          "labelAt": [470, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [338, 494],
+            [368, 504]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [438, 363],
+            [415, 400]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "For two days the Russians believe their own attack is succeeding. They think their left is the flank in danger, since the right seems covered by Rennenkampf. On the morning of August 28 Hindenburg drives in that left. Buchan treats this as a preliminary to the deadlier blow at the other end, where the two corps brought down from Rennenkampf's front strike the Russian right east of Allenstein and force their way between the two armies (Buchan p. 187)."
+    },
+    {
+      "title": "Encirclement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hindenburg",
+          "kind": "infantry",
+          "points": [
+            [353, 521],
+            [333, 481],
+            [333, 431],
+            [363, 388],
+            [413, 363],
+            [456, 381]
+          ],
+          "labelAt": [225, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Samsonov",
+          "kind": "infantry",
+          "points": [
+            [380, 475],
+            [388, 438],
+            [413, 421]
+          ],
+          "labelAt": [440, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [456, 381],
+            [470, 444]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [415, 444],
+            [463, 431],
+            [525, 463]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 188"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The German line is now a great crescent, and Samsonov's centre is driven back into forest, swamp and lake where the guns sink to their axles. His army can no longer act together, and only a spit of solid ground toward Ortelsburg is left as a way out. Little more than one whole corps and part of another get through. Samsonov dies, no one knows how, and the Germans count between eighty and ninety thousand prisoners. Hindenburg then turns on Rennenkampf, who retreats toward the Niemen (Buchan pp. 187–188)."
+    }
+  ]
+}

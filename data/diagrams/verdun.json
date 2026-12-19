@@ -1,0 +1,619 @@
+{
+  "slug": "verdun",
+  "after": "Buchan, A History of the Great War, vol. III (1922), map \"The Battle of Verdun—Second Stage\" (facing p. 98), with his accounts in vol. II (pp. 541–563) and vol. III (pp. 87–100 and 298–306)",
+  "scaleNote": "Laid out after the middle of Buchan's map: the Meuse winding down to Verdun, Mort Homme and Hill 304 on the left bank, and the plateau of Douaumont and Vaux on the right. The map draws the French front in April and on June 30, 1916. The front of February 21, before the battle, and the line won back in December are drawn from the text. The map carries a scale of five miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa03buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the fronts of April and June 30: map \"The Battle of Verdun—Second Stage\" (facing p. 98); Mort Homme, Vaux, Fleury and the French recovery (pp. 87–100, 298–306)"
+    },
+    {
+      "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa02buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The first stage: the opening bombardment, Douaumont and the attacks on both banks (pp. 541–563)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Meuse",
+      "points": [
+        [350, 0],
+        [400, 41],
+        [436, 82],
+        [495, 136],
+        [495, 177],
+        [427, 200],
+        [423, 259],
+        [482, 273],
+        [554, 264],
+        [591, 300],
+        [559, 400],
+        [618, 445],
+        [636, 509],
+        [627, 554],
+        [682, 595]
+      ],
+      "labelAt": [495, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Mort Homme",
+      "points": [
+        [264, 182],
+        [336, 182],
+        [345, 214],
+        [273, 218]
+      ],
+      "labelAt": [300, 170],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 1,
+          "locator": "p. 560"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Hill 304",
+      "points": [
+        [164, 232],
+        [232, 238],
+        [227, 273],
+        [168, 271]
+      ],
+      "labelAt": [190, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 0,
+          "locator": "p. 89"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Verdun",
+      "points": [[634, 500]],
+      "labelAt": [700, 510],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Douaumont",
+      "points": [[768, 289]],
+      "labelAt": [760, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 1,
+          "locator": "pp. 552–553"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vaux",
+      "points": [[841, 309]],
+      "labelAt": [930, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 0,
+          "locator": "p. 96"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fleury",
+      "points": [[745, 365]],
+      "labelAt": [690, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 0,
+          "locator": "p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Souville",
+      "points": [[732, 391]],
+      "labelAt": [670, 415],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 0,
+          "locator": "p. 98"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Beaumont",
+      "points": [[714, 125]],
+      "labelAt": [655, 115],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 1,
+          "locator": "p. 546"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cumières",
+      "points": [[386, 227]],
+      "labelAt": [440, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 98"
+        },
+        {
+          "source": 1,
+          "locator": "p. 560"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Opening bombardment",
+      "units": [
+        {
+          "side": 0,
+          "label": "French front, February 21",
+          "kind": "infantry",
+          "points": [
+            [400, 55],
+            [464, 77],
+            [554, 82],
+            [677, 77],
+            [800, 86],
+            [850, 136],
+            [918, 150],
+            [991, 159]
+          ],
+          "labelAt": [870, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "p. 546"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Crown Prince",
+          "kind": "infantry",
+          "points": [
+            [436, 23],
+            [554, 41],
+            [677, 36],
+            [800, 41],
+            [873, 95]
+          ],
+          "labelAt": [560, 22],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 541–542"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [618, 91],
+            [636, 236]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 549–553"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [809, 105],
+            [777, 264]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 549–554"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On February 21, 1916, German guns fire for twelve and a half hours on six miles of front, and the infantry goes forward at dusk over trenches that have been blotted out. The French wings hold for a time, but the centre goes wood by wood, and the reserve lines have been neglected. By the 25th the Germans are on the last plateau before the city and break into the fort of Douaumont, which Berlin announces as the key of Verdun. That day Castelnau decides to hold the right bank, and Pétain is sent to command (Buchan vol. II, pp. 547–554)."
+    },
+    {
+      "title": "Both banks",
+      "units": [
+        {
+          "side": 0,
+          "label": "French front, April",
+          "kind": "infantry",
+          "points": [
+            [0, 300],
+            [64, 264],
+            [118, 223],
+            [191, 202],
+            [273, 195],
+            [364, 218],
+            [391, 238],
+            [427, 282],
+            [582, 289],
+            [682, 264],
+            [754, 277],
+            [818, 305],
+            [873, 336],
+            [886, 427],
+            [918, 536]
+          ],
+          "labelAt": [470, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [300, 91],
+            [305, 177]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 560–562"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [100, 155],
+            [164, 218]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [873, 227],
+            [859, 300]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 562–563"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 96–98"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In March the Germans turn to the left bank, where French guns have been dominating their advance. The fight for Mort Homme and its neighbour Hill 304 lasts until late May, when both summits are lost at a heavy price for half a mile gained. A French attack gets back into Fort Douaumont for a time and is thrown out. On the right bank the fort of Vaux is cut off at the start of June. Major Raynal and his garrison hold its cellars for five days, tormented by thirst, and it falls on the 7th (Buchan vol. II, pp. 556–563; vol. III, pp. 89–98)."
+    },
+    {
+      "title": "Last German push",
+      "units": [
+        {
+          "side": 0,
+          "label": "French front, June 30",
+          "kind": "infantry",
+          "points": [
+            [0, 318],
+            [82, 286],
+            [182, 275],
+            [273, 286],
+            [355, 273],
+            [409, 295],
+            [518, 314],
+            [600, 286],
+            [673, 291],
+            [727, 345],
+            [764, 382],
+            [818, 400],
+            [854, 423],
+            [886, 432],
+            [918, 536]
+          ],
+          "labelAt": [330, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 95, 98"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [704, 245],
+            [718, 327]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "p. 98"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [782, 300],
+            [753, 356]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "p. 98"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [864, 336],
+            [809, 386]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "p. 98"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "With Vaux gone Souville is the chief outwork left, and the easiest way to it runs through Fleury. The Emperor has ordered that Verdun shall fall by the middle of June. On the 23rd nineteen regiments are thrown in: the fort of Thiaumont is taken and the centre reaches the outskirts of Fleury, where a well-timed counter-attack drives it back. The Germans are within four miles of the city. Buchan ends the battle proper with June, as the main struggle passes from the Meuse to the Somme (Buchan vol. III, pp. 89, 96–100)."
+    },
+    {
+      "title": "French recovery",
+      "units": [
+        {
+          "side": 0,
+          "label": "French front, December",
+          "kind": "infantry",
+          "points": [
+            [0, 318],
+            [82, 286],
+            [182, 275],
+            [273, 286],
+            [355, 273],
+            [409, 295],
+            [518, 282],
+            [582, 241],
+            [668, 195],
+            [773, 195],
+            [850, 218],
+            [886, 300],
+            [886, 432],
+            [918, 536]
+          ],
+          "labelAt": [330, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 303–306"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "October 24",
+          "points": [
+            [718, 364],
+            [764, 305]
+          ],
+          "labelAt": [640, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 298–300"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [823, 382],
+            [841, 323]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 300–302"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "December 15",
+          "points": [
+            [636, 291],
+            [645, 214]
+          ],
+          "labelAt": [560, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–306"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [800, 291],
+            [832, 227]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 98"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 305–306"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Mangin rehearses the counter-stroke on an exact copy of Fort Douaumont. On October 24 three divisions go forward through the fog and take every objective, the fort included, before dark. Vaux is abandoned by its garrison and reoccupied on November 2, and in ten days the French win back what had taken the Germans eight months. On December 15 four divisions strike again for the high ground between the Meuse and Bezonvaux. It is the last fight of Nivelle's Verdun command before he takes over in the West (Buchan vol. III, pp. 298–306)."
+    }
+  ]
+}

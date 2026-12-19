@@ -1,0 +1,796 @@
+{
+  "slug": "first-ypres",
+  "after": "Buchan, A History of the Great War, vol. I (1922), maps \"The Battle-Ground of West Flanders (Oct.–Nov. 1914)\" (facing p. 352) and \"The First Battle of Ypres\" (facing p. 366), with his account (pp. 326–365)",
+  "scaleNote": "Laid out after the upper half of Buchan's map of West Flanders, from the coast to Armentières. The map is tall, so it is turned on its side here: the sea lies at the lower left, Bruges at the upper left and the Lys at the right. The Allied line of November 1 comes from his larger map of the Ypres salient and is reduced to fit. The maps carry scales but no north point, so none is drawn. Antwerp lies off the map at the upper left.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa01buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the lines: maps \"The Battle-Ground of West Flanders\" (facing p. 352) and \"The First Battle of Ypres\" (facing p. 366); the race north, the Yser and the battle for Ypres (pp. 326–365)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "North Sea",
+      "points": [
+        [3, 77],
+        [25, 399],
+        [98, 518],
+        [161, 595],
+        [171, 599]
+      ],
+      "labelAt": [35, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Yser and canal",
+      "points": [
+        [175, 595],
+        [241, 546],
+        [301, 490],
+        [389, 476],
+        [476, 535],
+        [605, 493],
+        [661, 473],
+        [714, 451]
+      ],
+      "labelAt": [235, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 338"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Lys",
+      "points": [
+        [770, 11],
+        [847, 175],
+        [889, 322],
+        [945, 392],
+        [994, 420]
+      ],
+      "labelAt": [985, 375],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Menin road",
+      "points": [
+        [722, 445],
+        [742, 378],
+        [766, 305],
+        [798, 238],
+        [837, 175]
+      ],
+      "labelAt": [930, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 362"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bruges",
+      "points": [[70, 56]],
+      "labelAt": [125, 45],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nieuport",
+      "points": [[199, 591]],
+      "labelAt": [290, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 338"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dixmude",
+      "points": [[389, 476]],
+      "labelAt": [405, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 338"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ypres",
+      "points": [[722, 448]],
+      "labelAt": [725, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Langemarck",
+      "points": [[619, 361]],
+      "labelAt": [545, 388],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 355"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gheluvelt",
+      "points": [[766, 305]],
+      "labelAt": [830, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 361"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Messines",
+      "points": [[879, 420]],
+      "labelAt": [950, 435],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 360"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Menin",
+      "points": [[840, 175]],
+      "labelAt": [880, 155],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 352"
+        },
+        {
+          "source": 0,
+          "locator": "p. 329"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Race to the sea",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Belgians",
+          "points": [
+            [35, 84],
+            [98, 322],
+            [203, 560]
+          ],
+          "labelAt": [215, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 328, 338"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Rawlinson",
+          "points": [
+            [112, 77],
+            [322, 186],
+            [518, 182],
+            [658, 266]
+          ],
+          "labelAt": [420, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 328"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Haig",
+          "points": [
+            [714, 591],
+            [718, 465]
+          ],
+          "labelAt": [655, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 328–330"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allenby, Pulteney",
+          "points": [
+            [861, 591],
+            [871, 434]
+          ],
+          "labelAt": [985, 562],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Each side tries to lap round the other's open flank, and the armies race north. When Antwerp is clearly lost the Allies plan to hold the Yser with the Belgians, covered by Rawlinson's British force, while the rest of the British army swings round against the German right, using Menin on the Lys as a pivot. But the Germans move faster than Joffre hoped. Falkenhayn has given four new corps to the same purpose, to turn an Allied left he believes is still in the air (Buchan pp. 326–343)."
+    },
+    {
+      "title": "Meeting engagement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Belgians",
+          "kind": "infantry",
+          "points": [
+            [171, 591],
+            [266, 560],
+            [371, 490]
+          ],
+          "labelAt": [115, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338, 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [413, 490],
+            [479, 532],
+            [595, 493]
+          ],
+          "labelAt": [470, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344, 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allied line, October 20",
+          "kind": "infantry",
+          "points": [
+            [560, 469],
+            [578, 378],
+            [630, 336],
+            [700, 319],
+            [728, 284],
+            [777, 305],
+            [808, 336],
+            [840, 399],
+            [910, 406],
+            [977, 399]
+          ],
+          "labelAt": [900, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 355–356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Duke of Württemberg",
+          "kind": "infantry",
+          "points": [
+            [406, 378],
+            [490, 287],
+            [630, 224]
+          ],
+          "labelAt": [600, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 342, 355"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [546, 273],
+            [602, 336]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 355–357"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [700, 196],
+            [721, 266]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [602, 378],
+            [574, 322]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 355"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On October 21 Haig advances beyond Ypres while the main German attack falls on the British beside him. News of trouble on both flanks makes him halt in the afternoon, on a line through Langemarck and Zonnebeke that marks the limit of the last British offensive. Sir John French sees that the most he can do is hold the salient until Joffre sends help. On the 22nd the Germans break part of the line north of Pilkem, but their new corps spend their first impetus and fail. French troops begin to take over part of the front (Buchan pp. 355–358)."
+    },
+    {
+      "title": "Yser and Gheluvelt",
+      "units": [
+        {
+          "side": 0,
+          "label": "Belgians",
+          "kind": "infantry",
+          "points": [
+            [171, 591],
+            [266, 560],
+            [371, 490]
+          ],
+          "labelAt": [115, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338, 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [413, 490],
+            [479, 532],
+            [595, 493]
+          ],
+          "labelAt": [470, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344, 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allied line, November 1",
+          "kind": "infantry",
+          "points": [
+            [599, 487],
+            [602, 403],
+            [630, 360],
+            [662, 330],
+            [707, 329],
+            [749, 343],
+            [771, 371],
+            [784, 389],
+            [790, 419],
+            [812, 451],
+            [841, 462],
+            [883, 458]
+          ],
+          "labelAt": [930, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "p. 363"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fabeck",
+          "kind": "infantry",
+          "points": [
+            [770, 245],
+            [840, 283],
+            [889, 343]
+          ],
+          "labelAt": [960, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 357, 359–360"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [241, 462],
+            [249, 557]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 348"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [777, 255],
+            [759, 315]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 361–362"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [871, 336],
+            [861, 434]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 360–363"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the coast the Belgians open the sluices at the end of October, and the water rises between them and the Germans and closes the shortest road to Calais. Fabeck's new army group attacks on the 30th and takes the Zandvoorde ridge. Next day Gheluvelt falls and the British line on the Menin road is broken, with almost no reserves left. FitzClarence sends in a single battalion, the 2nd Worcesters, and their charge stops the German advance. Messines and most of its ridge are lost (Buchan pp. 348, 357–363)."
+    },
+    {
+      "title": "Prussian Guard",
+      "units": [
+        {
+          "side": 0,
+          "label": "Belgians",
+          "kind": "infantry",
+          "points": [
+            [171, 591],
+            [266, 560],
+            [371, 490]
+          ],
+          "labelAt": [115, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338, 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [413, 490],
+            [479, 532],
+            [595, 493]
+          ],
+          "labelAt": [470, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344, 355"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Allied line, November 1",
+          "kind": "infantry",
+          "points": [
+            [599, 487],
+            [602, 403],
+            [630, 360],
+            [662, 330],
+            [707, 329],
+            [749, 343],
+            [771, 371],
+            [784, 389],
+            [790, 419],
+            [812, 451],
+            [841, 462],
+            [883, 458]
+          ],
+          "labelAt": [930, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "p. 363"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Linsingen",
+          "kind": "infantry",
+          "points": [
+            [753, 266],
+            [809, 301]
+          ],
+          "labelAt": [905, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 364"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Prussian Guard",
+          "points": [
+            [781, 238],
+            [756, 347]
+          ],
+          "labelAt": [780, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "map facing p. 366"
+            },
+            {
+              "source": 0,
+              "locator": "p. 365"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [381, 399],
+            [388, 465]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 352"
+            },
+            {
+              "source": 0,
+              "locator": "p. 349"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Dixmude falls on November 10, when it no longer matters. On the 11th the Emperor uses his Guard for a last stroke on both sides of the Menin road. The Guard comes on at first in parade step, breaks the line at several points and wins the woods to the west, but its first regiment is checked and routed beyond the Nonne Bosch wood by a light infantry battalion, and strong-points built by Haig's engineers mark the furthest the attack reaches. FitzClarence is killed. By the 15th the vigour has gone out of the assault (Buchan pp. 349, 364–365)."
+    }
+  ]
+}

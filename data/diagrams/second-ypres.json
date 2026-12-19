@@ -1,0 +1,640 @@
+{
+  "slug": "second-ypres",
+  "after": "Buchan, A History of the Great War, vol. II (1922), map \"The Second Battle of Ypres\" (facing p. 56), with his account (pp. 44–56)",
+  "scaleNote": "Laid out after Buchan's map of the Ypres salient, which draws the Allied front on April 22, April 23 and May 12, 1915. Ypres and the canal lie at the left, with Langemarck, Zonnebeke and the Menin road on the curve of the salient. The lower part of the map, toward Messines, is left out because the front did not move there. The map carries a scale of three miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa02buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The salient and the three dated fronts: map \"The Second Battle of Ypres\" (facing p. 56); Hill 60, the gas attacks, the defence of the flank and the shortened line (pp. 44–56)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Yser canal",
+      "points": [
+        [248, 11],
+        [297, 114],
+        [320, 187],
+        [357, 256],
+        [387, 351],
+        [400, 377]
+      ],
+      "labelAt": [275, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Menin road",
+      "points": [
+        [421, 402],
+        [533, 415],
+        [662, 445],
+        [703, 476],
+        [765, 497]
+      ],
+      "labelAt": [765, 537],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ypres",
+      "points": [[400, 407]],
+      "labelAt": [360, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Langemarck",
+      "points": [[503, 120]],
+      "labelAt": [430, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pilkem",
+      "points": [[406, 181]],
+      "labelAt": [455, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 46"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St. Julien",
+      "points": [[546, 226]],
+      "labelAt": [600, 232],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 47"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zonnebeke",
+      "points": [[690, 304]],
+      "labelAt": [650, 318],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 44"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hill 60",
+      "points": [[533, 520]],
+      "labelAt": [590, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 45"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [492, 209],
+        [507, 212],
+        [509, 230],
+        [495, 232]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 56"
+        },
+        {
+          "source": 0,
+          "locator": "p. 47"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Warning",
+      "units": [
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [249, 11],
+            [280, 76],
+            [370, 76],
+            [426, 80],
+            [488, 106]
+          ],
+          "labelAt": [370, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 44"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Canadians",
+          "kind": "infantry",
+          "points": [
+            [499, 113],
+            [559, 140],
+            [593, 181],
+            [667, 198]
+          ],
+          "labelAt": [690, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 44"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British",
+          "kind": "infantry",
+          "points": [
+            [675, 205],
+            [731, 273],
+            [729, 342],
+            [705, 411],
+            [662, 458],
+            [550, 501]
+          ],
+          "labelAt": [790, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 44–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [503, 501],
+            [528, 518]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The salient round Ypres is held by a French colonial division on the left, the Canadians next to it and British divisions on the right, and everything they need passes through the town. On April 17 the British blow mines under Hill 60 and hold it through four days of counter-attacks. On the 20th the great howitzers begin to shell Ypres itself, which the command reads as a sign that an attack is coming between the canal and the Menin road. The men in the trenches have no idea what form it will take (Buchan pp. 44–46, 49)."
+    },
+    {
+      "title": "Gas cloud",
+      "units": [
+        {
+          "side": 0,
+          "label": "Canadians",
+          "kind": "infantry",
+          "points": [
+            [499, 113],
+            [559, 140],
+            [593, 181],
+            [667, 198]
+          ],
+          "labelAt": [690, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 44"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British",
+          "kind": "infantry",
+          "points": [
+            [675, 205],
+            [731, 273],
+            [729, 342],
+            [705, 411],
+            [662, 458],
+            [550, 501]
+          ],
+          "labelAt": [790, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 44–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Canadian left, bent back",
+          "kind": "infantry",
+          "points": [
+            [499, 265],
+            [546, 235],
+            [593, 181]
+          ],
+          "labelAt": [470, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 47"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [310, 33],
+            [288, 101],
+            [262, 136]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 47–49"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gas and infantry",
+          "points": [
+            [400, 33],
+            [387, 144],
+            [391, 222]
+          ],
+          "labelAt": [480, 25],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 46–47"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [460, 46],
+            [456, 144],
+            [464, 239]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 47"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [512, 269],
+            [501, 230]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 47"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the evening of April 22 a green vapour drifts over the French trenches. Men who have never met gas break and fall back over the canal, and a gap four miles wide opens in the line. The Canadian left bends back almost at a right angle to meet it. At midnight two Canadian battalions charge through a wood near St. Julien and reach its far edge. The way to Ypres is open, but the Germans, as in the autumn, break the line and can do little in the breach (Buchan pp. 46–48)."
+    },
+    {
+      "title": "Holding the flank",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied line, April 23",
+          "kind": "infantry",
+          "points": [
+            [249, 24],
+            [243, 110],
+            [267, 157],
+            [340, 196],
+            [413, 248],
+            [447, 269],
+            [516, 275],
+            [593, 263],
+            [619, 230],
+            [667, 203]
+          ],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 48–50"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British",
+          "kind": "infantry",
+          "points": [
+            [675, 205],
+            [731, 273],
+            [729, 342],
+            [705, 411],
+            [662, 458],
+            [550, 501]
+          ],
+          "labelAt": [790, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 44–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Second gas attack",
+          "points": [
+            [606, 119],
+            [581, 222]
+          ],
+          "labelAt": [660, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 49"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [249, 76],
+            [232, 144]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 49"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [529, 295],
+            [544, 243]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 50–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Battalions from wherever they can be found dig a ragged line from St. Julien to the canal. Before dawn on April 24 a second gas cloud rolls over the Canadians, who have at best wet handkerchiefs to breathe through. St. Julien is lost, but a Canadian battalion on the ridge to its east never moves and saves the whole eastern side. Counter-attacks on the village by British and Indian troops over the next days fail with heavy loss, though the French win back ground beyond the canal (Buchan pp. 48–53)."
+    },
+    {
+      "title": "Attrition",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied line, May 12",
+          "kind": "infantry",
+          "points": [
+            [284, 77],
+            [310, 123],
+            [340, 196],
+            [374, 256],
+            [439, 291],
+            [507, 292],
+            [550, 312],
+            [585, 368],
+            [589, 411],
+            [581, 463],
+            [546, 501],
+            [516, 527],
+            [495, 574],
+            [417, 599]
+          ],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 55–56"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [697, 316],
+            [598, 338]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 55"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [688, 402],
+            [598, 398]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 56"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [576, 536],
+            [542, 523]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 56"
+            },
+            {
+              "source": 0,
+              "locator": "p. 55"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With its northern side broken the old salient is open to attack from three sides. On the night of May 3 the British withdraw to a shorter curve without losing a man, though in places the Germans are ten yards away. Hill 60 falls to a gas attack on the 5th. Attacks on the 8th and 9th push the centre back over the Frezenberg ridge, and on the 13th a bombardment drives in part of a line held by dismounted cavalry; their counter-charge wins the ground but cannot hold it (Buchan pp. 54–56)."
+    }
+  ]
+}

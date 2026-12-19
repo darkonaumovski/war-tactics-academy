@@ -43,7 +43,7 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D8 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D9 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -59,6 +59,7 @@ it("draws the battles of batches D0 to D8 and leaves the others to the schematic
     "berezina",
     "bibracte",
     "borodino",
+    "brusilov-offensive",
     "burgos-1812",
     "bussaco-torres-vedras-1810",
     "cannae",
@@ -71,8 +72,10 @@ it("draws the battles of batches D0 to D8 and leaves the others to the schematic
     "dyrrhachium",
     "eckmuhl",
     "eylau",
+    "first-ypres",
     "fort-donelson",
     "friedland",
+    "gallipoli",
     "gaugamela",
     "gergovia",
     "gettysburg",
@@ -84,6 +87,7 @@ it("draws the battles of batches D0 to D8 and leaves the others to the schematic
     "ilipa",
     "issus",
     "jena-auerstedt",
+    "jutland",
     "katzbach",
     "la-rothiere",
     "lake-trasimene",
@@ -94,6 +98,7 @@ it("draws the battles of batches D0 to D8 and leaves the others to the schematic
     "lutzen-1813",
     "maloyaroslavets",
     "marengo",
+    "marne-1914",
     "metaurus",
     "midway",
     "montenotte",
@@ -105,15 +110,19 @@ it("draws the battles of batches D0 to D8 and leaves the others to the schematic
     "rivoli",
     "sabis",
     "salamanca-1812",
+    "second-ypres",
     "shiloh",
     "six-days-campaign",
     "smolensk-1812",
+    "somme",
     "spotsylvania",
     "talavera-1809",
+    "tannenberg",
     "toulon",
     "trebia",
     "ulm",
     "vendemiaire",
+    "verdun",
     "vicksburg",
     "vitoria-1813",
     "wagram",

@@ -1,0 +1,988 @@
+{
+  "slug": "marne-1914",
+  "after": "Buchan, A History of the Great War, vol. I (1922), map \"The First Battle of the Marne\" (facing p. 232), with his account (pp. 203–229)",
+  "scaleNote": "Laid out after the western two thirds of Buchan's map, from Paris to Verdun, with the Marne running through the middle and the Aisne above it. The armies are drawn where he puts them when the battle opens. Nancy and the fighting in Lorraine lie off the map to the right, and Mons and the Sambre off the top. The map carries a scale of miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa01buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The rivers and the line of battle: map \"The First Battle of the Marne\" (facing p. 232); the armies, the Ourcq, the gap, Foch's defence and the German retreat (pp. 203–229)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Marne",
+      "points": [
+        [868, 553],
+        [812, 455],
+        [707, 406],
+        [630, 287],
+        [518, 252],
+        [392, 245],
+        [339, 245],
+        [252, 294],
+        [210, 301],
+        [81, 325]
+      ],
+      "labelAt": [560, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Seine",
+      "points": [
+        [546, 487],
+        [434, 476],
+        [252, 476],
+        [154, 483],
+        [81, 437],
+        [70, 336],
+        [35, 315]
+      ],
+      "labelAt": [170, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Aisne",
+      "points": [
+        [812, 217],
+        [770, 98],
+        [546, 87],
+        [333, 98],
+        [196, 91],
+        [91, 147]
+      ],
+      "labelAt": [460, 65],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ourcq",
+      "points": [
+        [381, 182],
+        [273, 175],
+        [241, 245],
+        [231, 291]
+      ],
+      "labelAt": [330, 165],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Grand Morin",
+      "points": [
+        [434, 378],
+        [364, 353],
+        [273, 339],
+        [231, 301]
+      ],
+      "labelAt": [192, 368],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paris",
+      "points": [[35, 322]],
+      "labelAt": [42, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Château-Thierry",
+      "points": [[354, 245]],
+      "labelAt": [400, 230],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        },
+        {
+          "source": 0,
+          "locator": "p. 223"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Reims",
+      "points": [[536, 168]],
+      "labelAt": [540, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Soissons",
+      "points": [[333, 98]],
+      "labelAt": [290, 85],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        },
+        {
+          "source": 0,
+          "locator": "p. 224"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vitry",
+      "points": [[700, 399]],
+      "labelAt": [735, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        },
+        {
+          "source": 0,
+          "locator": "p. 212"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Verdun",
+      "points": [[935, 196]],
+      "labelAt": [1000, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 232"
+        },
+        {
+          "source": 0,
+          "locator": "p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Retreat to the Marne",
+      "units": [
+        {
+          "side": 0,
+          "label": "Maunoury",
+          "kind": "infantry",
+          "points": [
+            [123, 235],
+            [132, 286]
+          ],
+          "labelAt": [85, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208, 217"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kluck",
+          "points": [
+            [203, 21],
+            [217, 182],
+            [287, 329]
+          ],
+          "labelAt": [150, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208, 218"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "points": [
+            [420, 21],
+            [392, 182],
+            [399, 315]
+          ],
+          "labelAt": [420, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212–213"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "British",
+          "points": [
+            [287, 126],
+            [259, 238],
+            [238, 357]
+          ],
+          "labelAt": [330, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208, 217"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fifth Army",
+          "points": [
+            [483, 98],
+            [455, 252],
+            [441, 420]
+          ],
+          "labelAt": [500, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208, 212"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After the battles on the frontier Joffre withdraws his armies far enough to use the reserves he is collecting: Maunoury's new Sixth Army by Paris and Foch's Ninth in the centre. The Germans still mean to envelop the French south of the Marne. Kluck turns inward east of Paris and crosses the river, trusting a rearguard to hold off Maunoury. On the evening of September 4 the German command at last sees the danger and orders its two right-hand armies to halt and face the city (Buchan pp. 203–208)."
+    },
+    {
+      "title": "Strike on the Ourcq",
+      "units": [
+        {
+          "side": 0,
+          "label": "Foch",
+          "kind": "infantry",
+          "points": [
+            [487, 403],
+            [591, 426]
+          ],
+          "labelAt": [500, 462],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212, 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Langle",
+          "kind": "infantry",
+          "points": [
+            [605, 426],
+            [728, 423],
+            [801, 402]
+          ],
+          "labelAt": [690, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sarrail",
+          "kind": "infantry",
+          "points": [
+            [837, 353],
+            [885, 283],
+            [918, 207]
+          ],
+          "labelAt": [985, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hausen",
+          "kind": "infantry",
+          "points": [
+            [511, 386],
+            [588, 395],
+            [679, 385]
+          ],
+          "labelAt": [640, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Württemberg",
+          "kind": "infantry",
+          "points": [
+            [700, 378],
+            [801, 340]
+          ],
+          "labelAt": [740, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Crown Prince",
+          "kind": "infantry",
+          "points": [
+            [826, 319],
+            [868, 252],
+            [882, 176],
+            [952, 154]
+          ],
+          "labelAt": [775, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [392, 291],
+            [434, 333],
+            [501, 364]
+          ],
+          "labelAt": [440, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212, 219"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British",
+          "kind": "infantry",
+          "points": [
+            [259, 353],
+            [315, 367]
+          ],
+          "labelAt": [275, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212, 219"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Franchet d'Espèrey",
+          "kind": "infantry",
+          "points": [
+            [357, 378],
+            [445, 403]
+          ],
+          "labelAt": [395, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212, 219"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Maunoury",
+          "points": [
+            [129, 252],
+            [189, 235]
+          ],
+          "labelAt": [85, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 216–218"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kluck",
+          "points": [
+            [297, 329],
+            [273, 252],
+            [224, 210]
+          ],
+          "labelAt": [300, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 218–220"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Galliéni sends Maunoury toward the Ourcq on September 5, and Kluck's flank guard detects him the same day. The surprise is lost, but the danger makes Kluck act: over the next days he brings corps after corps back across the Marne to crush Maunoury. The general battle opens on the 6th. Half a division rides from Paris to the front in taxi-cabs, yet Maunoury is close to defeat. Between Kluck and Bülow, pulling in opposite directions, a gap begins to open (Buchan pp. 216–221)."
+    },
+    {
+      "title": "Into the gap",
+      "units": [
+        {
+          "side": 0,
+          "label": "Foch",
+          "kind": "infantry",
+          "points": [
+            [487, 403],
+            [591, 426]
+          ],
+          "labelAt": [500, 462],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212, 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Langle",
+          "kind": "infantry",
+          "points": [
+            [605, 426],
+            [728, 423],
+            [801, 402]
+          ],
+          "labelAt": [690, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sarrail",
+          "kind": "infantry",
+          "points": [
+            [837, 353],
+            [885, 283],
+            [918, 207]
+          ],
+          "labelAt": [985, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hausen",
+          "kind": "infantry",
+          "points": [
+            [511, 386],
+            [588, 395],
+            [679, 385]
+          ],
+          "labelAt": [640, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 226"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Württemberg",
+          "kind": "infantry",
+          "points": [
+            [700, 378],
+            [801, 340]
+          ],
+          "labelAt": [740, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Crown Prince",
+          "kind": "infantry",
+          "points": [
+            [826, 319],
+            [868, 252],
+            [882, 176],
+            [952, 154]
+          ],
+          "labelAt": [775, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Maunoury",
+          "kind": "infantry",
+          "points": [
+            [161, 196],
+            [179, 266]
+          ],
+          "labelAt": [85, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kluck",
+          "kind": "infantry",
+          "points": [
+            [207, 179],
+            [213, 252]
+          ],
+          "labelAt": [215, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "kind": "infantry",
+          "points": [
+            [417, 277],
+            [455, 333],
+            [501, 364]
+          ],
+          "labelAt": [500, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 222–223"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "British",
+          "points": [
+            [273, 361],
+            [294, 308],
+            [308, 227]
+          ],
+          "labelAt": [205, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 222–224"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Franchet d'Espèrey",
+          "points": [
+            [392, 385],
+            [378, 322],
+            [357, 259]
+          ],
+          "labelAt": [395, 418],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 222–223"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By the evening of September 8 thirty miles lie open between the two German armies, held only by cavalry, and the British and the Fifth Army march into them. Foch, whose part is simply to hold, has his right broken and loses ground for three days south of the Saint-Gond marshes, but Mondement, the pivot of his left, is retaken on the evening of the 9th. That morning a British corps is already across the Marne and four miles to the north, behind Kluck's left (Buchan pp. 222–228)."
+    },
+    {
+      "title": "German retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "Langle",
+          "kind": "infantry",
+          "points": [
+            [605, 426],
+            [728, 423],
+            [801, 402]
+          ],
+          "labelAt": [690, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sarrail",
+          "kind": "infantry",
+          "points": [
+            [837, 353],
+            [885, 283],
+            [918, 207]
+          ],
+          "labelAt": [985, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Crown Prince",
+          "kind": "infantry",
+          "points": [
+            [826, 319],
+            [868, 252],
+            [882, 176],
+            [952, 154]
+          ],
+          "labelAt": [775, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kluck",
+          "points": [
+            [231, 210],
+            [273, 154],
+            [315, 105]
+          ],
+          "labelAt": [235, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 224"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bülow",
+          "points": [
+            [441, 308],
+            [462, 196],
+            [490, 105]
+          ],
+          "labelAt": [520, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 224, 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hausen",
+          "points": [
+            [588, 385],
+            [602, 280],
+            [609, 182]
+          ],
+          "labelAt": [665, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 228"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [301, 322],
+            [322, 182]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 224"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [392, 364],
+            [399, 224]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 232"
+            },
+            {
+              "source": 0,
+              "locator": "p. 223"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On September 9 the Fifth Army's blows convince Bülow that he must go back, and the British advance has the same effect on Kluck. Colonel Hentsch of the German high command arrives to say that all the armies must retire. Kluck gives the order at two in the afternoon, though Buchan thinks he had decided by eleven. He still has Maunoury almost beaten. The German right falls back toward the Aisne, and the attack on Foch, so near success, is called off with the rest (Buchan pp. 222–228)."
+    }
+  ]
+}

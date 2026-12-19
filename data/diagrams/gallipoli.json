@@ -1,0 +1,718 @@
+{
+  "slug": "gallipoli",
+  "after": "Buchan, A History of the Great War, vol. II (1922), map \"The Gallipoli Peninsula\" (facing p. 32), with his account (pp. 22–40, 205–210, 238–250 and 381–392)",
+  "scaleNote": "Laid out after Buchan's map of the peninsula. The map is tall, so it is turned on its side here: Suvla lies at the left, Cape Helles at the right, the Aegean along the bottom and the Dardanelles with the Narrows along the top. The front lines are drawn from the text and only show roughly how little ground was held. The map carries a scale of six miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa02buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The peninsula, the beaches and the forts: map \"The Gallipoli Peninsula\" (facing p. 32); the naval attack, the landings, the August offensive and the evacuation (pp. 22–40, 205–210, 238–250, 381–392)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "points": [
+        [5, 216],
+        [67, 281],
+        [119, 363],
+        [166, 404],
+        [181, 466],
+        [215, 415],
+        [254, 392],
+        [307, 359],
+        [342, 353],
+        [400, 359],
+        [453, 377],
+        [505, 392],
+        [576, 427],
+        [658, 456],
+        [751, 515],
+        [810, 556],
+        [845, 579],
+        [868, 571],
+        [862, 532],
+        [839, 503],
+        [827, 450],
+        [792, 374],
+        [716, 293],
+        [646, 234],
+        [605, 170],
+        [587, 166],
+        [529, 193],
+        [505, 205],
+        [447, 199],
+        [429, 140],
+        [394, 59],
+        [342, 1]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "points": [
+        [470, 1],
+        [470, 105],
+        [517, 111],
+        [593, 123],
+        [658, 105],
+        [710, 181],
+        [751, 193],
+        [845, 211],
+        [932, 293],
+        [973, 410]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Sari Bair",
+      "points": [
+        [302, 337],
+        [285, 269],
+        [312, 240],
+        [342, 304]
+      ],
+      "labelAt": [375, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 238"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Achi Baba",
+      "points": [
+        [716, 404],
+        [710, 363],
+        [739, 333],
+        [763, 369]
+      ],
+      "labelAt": [760, 310],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 33"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Kilid Bahr plateau",
+      "points": [
+        [558, 281],
+        [541, 199],
+        [597, 187],
+        [617, 257]
+      ],
+      "labelAt": [552, 302],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 33"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Suvla Bay",
+      "points": [[211, 442]],
+      "labelAt": [130, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Krithia",
+      "points": [[734, 466]],
+      "labelAt": [700, 478],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 33"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maidos",
+      "points": [[508, 211]],
+      "labelAt": [455, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 33"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chanak",
+      "points": [[597, 117]],
+      "labelAt": [640, 110],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 24"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sedd-el-Bahr",
+      "points": [[859, 536]],
+      "labelAt": [935, 510],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map facing p. 32"
+        },
+        {
+          "source": 0,
+          "locator": "p. 35"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Naval attack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Forts of the Narrows",
+          "kind": "artillery",
+          "points": [
+            [608, 178],
+            [585, 164]
+          ],
+          "labelAt": [500, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 24–26"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Chanak forts",
+          "kind": "artillery",
+          "points": [
+            [587, 111],
+            [628, 105]
+          ],
+          "labelAt": [700, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 24–26"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Allied fleet",
+          "points": [
+            [921, 445],
+            [856, 328],
+            [763, 240],
+            [681, 187]
+          ],
+          "labelAt": [990, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 26"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Through February and March the fleet shells the outer forts, and trawlers sweep the entrance for mines. On March 18 de Robeck makes the great effort to force the Narrows. Ten British and French battleships engage and the forts fall silent, but when six more come up to relieve the French every battery opens again. The Bouvet is hit by shells, strikes a mine and sinks in three minutes with most of her crew. None of the forts proves to be seriously damaged (Buchan pp. 22–26)."
+    },
+    {
+      "title": "Landings",
+      "units": [
+        {
+          "side": 0,
+          "label": "Anzac",
+          "kind": "infantry",
+          "points": [
+            [332, 342],
+            [365, 332],
+            [402, 344]
+          ],
+          "labelAt": [350, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39, 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Helles",
+          "kind": "infantry",
+          "points": [
+            [765, 517],
+            [789, 486],
+            [824, 447]
+          ],
+          "labelAt": [800, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 40, 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Krithia lines",
+          "kind": "infantry",
+          "points": [
+            [730, 491],
+            [763, 450],
+            [800, 410]
+          ],
+          "labelAt": [600, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Turks at Sari Bair",
+          "kind": "infantry",
+          "points": [
+            [328, 310],
+            [367, 302],
+            [414, 318]
+          ],
+          "labelAt": [270, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39, 208–210"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [383, 421],
+            [367, 351]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [800, 594],
+            [775, 521]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [894, 591],
+            [847, 544]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On April 25 the Anzacs land north of Gaba Tepe and scale the cliffs, and the 29th Division lands on the beaches round Cape Helles. At the worst of them men pour from the River Clyde into a storm of fire and lie behind a sand bank for thirty-two hours. The footing is won, but the attacks on Krithia on April 28 and May 6 to 8 never reach the main Turkish position. On the night of May 18 Liman von Sanders throws fresh troops at the Anzac trenches, and their attacks crumble before the rifles (Buchan pp. 34–40, 207–210)."
+    },
+    {
+      "title": "August offensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "Anzac",
+          "kind": "infantry",
+          "points": [
+            [332, 342],
+            [365, 332],
+            [402, 344]
+          ],
+          "labelAt": [350, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 39, 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Helles",
+          "kind": "infantry",
+          "points": [
+            [765, 517],
+            [789, 486],
+            [824, 447]
+          ],
+          "labelAt": [800, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 40, 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Krithia lines",
+          "kind": "infantry",
+          "points": [
+            [730, 491],
+            [763, 450],
+            [800, 410]
+          ],
+          "labelAt": [600, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Suvla",
+          "kind": "infantry",
+          "points": [
+            [178, 357],
+            [219, 372],
+            [262, 363]
+          ],
+          "labelAt": [145, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 249–250"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Turks at Sari Bair",
+          "kind": "infantry",
+          "points": [
+            [295, 302],
+            [342, 293],
+            [406, 310]
+          ],
+          "labelAt": [270, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 244–248"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [215, 462],
+            [207, 380]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 249"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [328, 372],
+            [312, 322]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 244–247"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hamilton tries to win the central ridge by surprise on August 6. Attacks at Helles and Lone Pine are meant to draw the Turkish reserves, while columns climb by night through the gullies toward Chunuk Bair and two new divisions land at Suvla. On the 9th men on the crest look down on the Dardanelles, then they are driven off, and next day a Turkish counter-attack nearly breaks the line. At Suvla the landing goes well, but thirst, weariness and confusion among raw troops let the hours of surprise slip away (Buchan pp. 239–250)."
+    },
+    {
+      "title": "Evacuation",
+      "units": [
+        {
+          "side": 1,
+          "label": "Krithia lines",
+          "kind": "infantry",
+          "points": [
+            [730, 491],
+            [763, 450],
+            [800, 410]
+          ],
+          "labelAt": [600, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Turks at Sari Bair",
+          "kind": "infantry",
+          "points": [
+            [328, 310],
+            [367, 302],
+            [414, 318]
+          ],
+          "labelAt": [270, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "p. 383"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Suvla, December",
+          "points": [
+            [219, 380],
+            [236, 480]
+          ],
+          "labelAt": [130, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 385–389"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Anzac, December",
+          "points": [
+            [367, 351],
+            [394, 433]
+          ],
+          "labelAt": [385, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 385–389"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Helles, January",
+          "points": [
+            [827, 532],
+            [880, 591]
+          ],
+          "labelAt": [770, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map facing p. 32"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 390–392"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Monro replaces Hamilton in October and at the end of the month advises leaving. Kitchener comes to see for himself and agrees. Hamilton puts the certain loss at half the force. Suvla and Anzac are emptied by night in December, with boxes piled on the beaches as if reinforcements were landing. Helles follows on January 7 and 8, the last men leaving in a rising gale before four in the morning, and the Turks give no sign until the abandoned stores go up in flames (Buchan pp. 381–390)."
+    }
+  ]
+}

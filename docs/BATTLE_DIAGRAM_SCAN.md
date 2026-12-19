@@ -210,3 +210,12 @@ With D7 done, every Napoleonic study has a diagram. The tests' example of a batt
 - **Vicksburg** on his campaign map (p. 146), printed sideways.
 
 Dodge is a secondary account by a Union veteran, and three of the five diagrams rest on him alone. Hastings remains the tests' example of a battle without a diagram.
+
+**D8, second part, done.** Four diagrams for 1864–65, again mostly after the maps in Dodge's _Bird's-Eye View_, with the United States as side 0:
+
+- **The Wilderness** on his map (p. 201), turned on its side so the Rapidan lies at the left, with Grant's _Personal Memoirs_, chapters L–LI.
+- **Spotsylvania** on his map (p. 204), which dates each corps' positions, with Grant's chapters LI–LIV. Warren's march round to the left and Ewell's attack of May 19 are marked as inferred.
+- **The Atlanta campaign** on the map "From Chattanooga to Atlanta" in Jacob D. Cox's _Atlanta_ (1882, p. 20, Internet Archive), because Dodge has no map of the whole campaign; also turned on its side. The positions at Marietta and Atlanta come from Dodge's maps (pp. 237 and 257), and Jonesboro from Cox (pp. 199–208). Cox commanded a Union division in the campaign.
+- **Petersburg** on his map (p. 249), printed sideways, with Grant's chapter LVI for the crossing of the James, which lies off the map.
+
+With D8 done, every Civil War study has a diagram.

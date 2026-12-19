@@ -1,0 +1,875 @@
+{
+  "slug": "wilderness",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Wilderness. May 5–6, 1864\" (p. 201), with his account (pp. 200–205) and Grant's in his Personal Memoirs, chapters L–LI",
+  "scaleNote": "Laid out after Dodge's map, which he prints with the Rapidan at the top; it is turned on its side here, so the river and its fords lie at the left and the Orange Plank Road at the right. The Orange Turnpike and the Plank Road come in from the bottom, from Orange, and the Brock road runs along the top past Wilderness Tavern. The map carries a scale of two miles but no north point, so none is drawn. Chancellorsville and Todd's Tavern lie just off the top and Spotsylvania off the right.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The field and the lines: map \"Wilderness. May 5–6, 1864\" (p. 201); the crossing, the two days and the move south (pp. 200–205)"
+    },
+    {
+      "title": "Ulysses S. Grant, Personal Memoirs of U. S. Grant (New York: Charles L. Webster, 1885–86)",
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "publisher": "Project Gutenberg",
+      "supplies": "The crossing, the fighting on the Plank Road, the fire in the woods and the decision to move south (chapters L–LI)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Rapidan",
+      "points": [
+        [205, 592],
+        [228, 551],
+        [222, 510],
+        [198, 517],
+        [143, 588],
+        [106, 547],
+        [62, 476],
+        [99, 425],
+        [116, 360],
+        [171, 377],
+        [169, 269],
+        [211, 214],
+        [245, 112],
+        [284, 51],
+        [283, 3]
+      ],
+      "labelAt": [195, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Germanna Plank Road",
+      "points": [
+        [133, 571],
+        [256, 452],
+        [371, 371],
+        [470, 275],
+        [539, 216]
+      ],
+      "labelAt": [368, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [290, 44],
+        [344, 75],
+        [446, 51],
+        [585, 7]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Orange Turnpike",
+      "points": [
+        [655, 592],
+        [607, 466],
+        [582, 364],
+        [539, 216],
+        [546, 71],
+        [585, 7]
+      ],
+      "labelAt": [530, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Orange Plank Road",
+      "points": [
+        [927, 592],
+        [895, 391],
+        [817, 248],
+        [738, 139],
+        [720, 78],
+        [721, 3]
+      ],
+      "labelAt": [765, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Brock road",
+      "points": [
+        [548, 129],
+        [609, 111],
+        [670, 131],
+        [759, 122],
+        [793, 102],
+        [813, 65],
+        [864, 3]
+      ],
+      "labelAt": [800, 42],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wilderness Tavern",
+      "points": [[539, 216]],
+      "labelAt": [430, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        },
+        {
+          "source": 0,
+          "locator": "p. 200"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Germanna Ford",
+      "points": [[133, 571]],
+      "labelAt": [185, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        },
+        {
+          "source": 0,
+          "locator": "p. 200"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ely's Ford",
+      "points": [[286, 41]],
+      "labelAt": [370, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 201"
+        },
+        {
+          "source": 0,
+          "locator": "p. 200"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Crossing the Rapidan",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Warren, Sedgwick",
+          "points": [
+            [92, 598],
+            [133, 571],
+            [371, 371],
+            [521, 235]
+          ],
+          "labelAt": [430, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "points": [
+            [228, 31],
+            [286, 41],
+            [385, 71],
+            [575, 17]
+          ],
+          "labelAt": [480, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "points": [
+            [657, 592],
+            [626, 513]
+          ],
+          "labelAt": [690, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "points": [
+            [927, 592],
+            [912, 479]
+          ],
+          "labelAt": [975, 462],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 200"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Grant means to turn Lee's right. In a single day he puts a hundred thousand men across the Rapidan, Warren leading with Sedgwick behind him at Germanna Ford and Hancock crossing further east at Ely's. The route runs due south through the Wilderness, where Hooker had been nearly wrecked a year before. Lee does not dispute the crossing: two parallel roads from Orange, the Turnpike and the Plank Road, cut Grant's line of march at right angles, and he means to strike along them while the army is in the woods (Dodge p. 200)."
+    },
+    {
+      "title": "The first day",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [500, 445],
+            [551, 422],
+            [616, 432],
+            [650, 405]
+          ],
+          "labelAt": [560, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 200–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "kind": "infantry",
+          "points": [
+            [558, 364],
+            [582, 364],
+            [636, 343],
+            [681, 313]
+          ],
+          "labelAt": [625, 318],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick",
+          "kind": "infantry",
+          "points": [
+            [473, 425],
+            [507, 415],
+            [534, 391],
+            [562, 379]
+          ],
+          "labelAt": [470, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 201–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [793, 275],
+            [830, 235]
+          ],
+          "labelAt": [850, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hancock",
+          "points": [
+            [862, 5],
+            [766, 119]
+          ],
+          "labelAt": [885, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [742, 143],
+            [786, 214]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On May 5 Warren, moving by the flank through the wood roads, meets Ewell on the Turnpike. Grant and Meade at Wilderness Tavern take it for a rear guard, and before Sedgwick can come up on the right the Fifth Corps has lost three thousand men, though Warren clings to ground in advance of the tavern. Hancock is hurried back up the Brock road and attacks Hill down the Plank Road. The two fights have no connection with each other, and night closes both without a decision (Dodge pp. 200–202)."
+    },
+    {
+      "title": "Hancock's attack and Longstreet's arrival",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [500, 445],
+            [551, 422],
+            [616, 432],
+            [650, 405]
+          ],
+          "labelAt": [560, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 200–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "kind": "infantry",
+          "points": [
+            [558, 364],
+            [582, 364],
+            [636, 343],
+            [681, 313]
+          ],
+          "labelAt": [625, 318],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick",
+          "kind": "infantry",
+          "points": [
+            [473, 425],
+            [507, 415],
+            [534, 391],
+            [562, 379]
+          ],
+          "labelAt": [470, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 201–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [840, 364],
+            [881, 323]
+          ],
+          "labelAt": [845, 405],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hancock",
+          "points": [
+            [745, 146],
+            [835, 282]
+          ],
+          "labelAt": [730, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            },
+            {
+              "source": 1,
+              "locator": "chap. L"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Longstreet",
+          "points": [
+            [912, 445],
+            [864, 326]
+          ],
+          "labelAt": [985, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 203"
+            },
+            {
+              "source": 1,
+              "locator": "chap. L"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Both commanders order attacks for the morning of May 6. At five o'clock Hancock falls on Hill and drives him more than a mile down the Plank Road, but the lines are thrown into confusion by the woods and he stops to re-form. Part of his corps has been held back to watch the Brock road, by which Longstreet was expected. While Hancock pauses, Longstreet comes on the field and, hidden by the density of the forest, gets within a few hundred yards before he is seen (Dodge pp. 202–203; Grant, chap. L)."
+    },
+    {
+      "title": "The flank attack and the burning woods",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [500, 445],
+            [551, 422],
+            [616, 432],
+            [650, 405]
+          ],
+          "labelAt": [560, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 200–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [691, 367],
+            [752, 374],
+            [786, 381],
+            [840, 316]
+          ],
+          "labelAt": [745, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "kind": "infantry",
+          "points": [
+            [558, 364],
+            [582, 364],
+            [636, 343],
+            [681, 313]
+          ],
+          "labelAt": [625, 318],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick",
+          "kind": "infantry",
+          "points": [
+            [473, 425],
+            [507, 415],
+            [534, 391],
+            [562, 379]
+          ],
+          "labelAt": [470, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 201–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Burnside",
+          "kind": "infantry",
+          "points": [
+            [684, 289],
+            [725, 275],
+            [755, 252],
+            [745, 207],
+            [691, 170]
+          ],
+          "labelAt": [655, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [647, 133],
+            [687, 141],
+            [752, 129],
+            [810, 107],
+            [857, 37]
+          ],
+          "labelAt": [660, 98],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 202–203"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Longstreet",
+          "kind": "infantry",
+          "points": [
+            [847, 309],
+            [820, 272],
+            [823, 218],
+            [795, 182],
+            [815, 139],
+            [847, 121]
+          ],
+          "labelAt": [985, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 203"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [786, 180],
+            [742, 145]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 203"
+            },
+            {
+              "source": 1,
+              "locator": "chap. L"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Longstreet's sudden assault drives Hancock back to his old lines on the Brock road, where he rallies; Longstreet is seriously wounded and the attack loses its force. At a quarter past four Lee attacks Hancock again. The woods, set alight by bursting shells, burn down to the log breastworks, and the Confederates plant their flags on a part of them before a counter-charge drives them out. Many of the wounded between the lines die in the fire. Nothing has been decided, and Grant has lost eighteen thousand men (Grant, chap. L; Dodge p. 203)."
+    },
+    {
+      "title": "The turn south",
+      "units": [
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [647, 133],
+            [687, 141],
+            [752, 129],
+            [810, 107],
+            [857, 37]
+          ],
+          "labelAt": [660, 98],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 202–203"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Warren",
+          "points": [
+            [539, 216],
+            [596, 126],
+            [670, 131],
+            [786, 112],
+            [862, 5]
+          ],
+          "labelAt": [640, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LI"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sedgwick, Burnside",
+          "points": [
+            [531, 207],
+            [538, 71],
+            [579, 8]
+          ],
+          "labelAt": [430, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LI"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "points": [
+            [854, 207],
+            [908, 85]
+          ],
+          "labelAt": [845, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 201"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LI"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Having found that Lee can check any direct advance, Grant resorts to manoeuvre. On the night of May 7 he heads the army for Spotsylvania, Warren by the Brock road behind Hancock's lines and the others by Chancellorsville, with the trains. Hancock's men cheer as he rides by, because the movement is south. Lee takes the moving trains for a retreat toward Fredericksburg, but he orders Longstreet's corps, now under Anderson, to Spotsylvania, and it marches that same night because the burning woods give it nowhere to camp (Grant, chap. LI; Dodge pp. 204–205)."
+    }
+  ]
+}

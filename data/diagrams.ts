@@ -68,6 +68,10 @@ import shiloh from "./diagrams/shiloh.json" with { type: "json" };
 import chancellorsville from "./diagrams/chancellorsville.json" with { type: "json" };
 import gettysburg from "./diagrams/gettysburg.json" with { type: "json" };
 import vicksburg from "./diagrams/vicksburg.json" with { type: "json" };
+import wilderness from "./diagrams/wilderness.json" with { type: "json" };
+import spotsylvania from "./diagrams/spotsylvania.json" with { type: "json" };
+import atlantaCampaign from "./diagrams/atlanta-campaign.json" with { type: "json" };
+import petersburg from "./diagrams/petersburg.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -145,4 +149,8 @@ export const diagrams = [
   chancellorsville,
   gettysburg,
   vicksburg,
+  wilderness,
+  spotsylvania,
+  atlantaCampaign,
+  petersburg,
 ];

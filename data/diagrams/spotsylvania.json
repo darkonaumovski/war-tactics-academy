@@ -1,0 +1,977 @@
+{
+  "slug": "spotsylvania",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Spotsylvania. May 8–21, 1864\" (p. 204), with his account (pp. 204–208) and Grant's in his Personal Memoirs, chapters LI–LIV",
+  "scaleNote": "Laid out after Dodge's map: Spotsylvania Court House between the Po on the left and the Ny on the right, the Brock road coming in from the upper left, the road to Fredericksburg leaving at the upper right, and Lee's line bent round the court house with the salient at its top. Dodge marks each Union corps with the dates it held a position. The map carries a scale of one mile and an arrow along the Fredericksburg road but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The field, Lee's line and the dated positions of the Union corps: map \"Spotsylvania. May 8–21, 1864\" (p. 204); the race, the assaults and the losses (pp. 204–208)"
+    },
+    {
+      "title": "Ulysses S. Grant, Personal Memoirs of U. S. Grant (New York: Charles L. Webster, 1885–86)",
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "publisher": "Project Gutenberg",
+      "supplies": "The race for the court house, Upton's attack, the salient, Ewell's attack and the move south (chapters LI–LIV)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Po",
+      "points": [
+        [87, 172],
+        [139, 206],
+        [270, 231],
+        [282, 252],
+        [276, 307],
+        [228, 315],
+        [244, 386],
+        [265, 479],
+        [307, 498],
+        [370, 506],
+        [400, 542],
+        [517, 563],
+        [631, 592]
+      ],
+      "labelAt": [215, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ny",
+      "points": [
+        [627, 13],
+        [673, 130],
+        [702, 185],
+        [769, 256],
+        [837, 277],
+        [853, 319],
+        [912, 328]
+      ],
+      "labelAt": [725, 120],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Brock road",
+      "points": [
+        [244, 4],
+        [417, 134],
+        [412, 193],
+        [459, 227],
+        [555, 302],
+        [606, 353],
+        [618, 428],
+        [568, 487],
+        [517, 563]
+      ],
+      "labelAt": [330, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Fredericksburg road",
+      "points": [
+        [606, 353],
+        [769, 256],
+        [790, 193],
+        [919, 44]
+      ],
+      "labelAt": [990, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [459, 227],
+        [404, 370],
+        [307, 538]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [81, 304],
+        [123, 292],
+        [236, 315],
+        [265, 349],
+        [404, 370],
+        [467, 374],
+        [555, 304]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Spotsylvania Court House",
+      "points": [[606, 354]],
+      "labelAt": [425, 378],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 204"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The race for the courthouse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "kind": "infantry",
+          "points": [
+            [286, 290],
+            [316, 267],
+            [408, 259],
+            [450, 231]
+          ],
+          "labelAt": [395, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Warren",
+          "points": [
+            [249, 10],
+            [412, 133],
+            [415, 189]
+          ],
+          "labelAt": [375, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LI"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [81, 304],
+            [236, 315],
+            [404, 368],
+            [449, 256]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LI"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Warren leads down the Brock road but is held up by the blocked roads and the enemy's cavalry. Longstreet's corps, under Anderson, has started early and reaches the ground first. Wilson's Union cavalry seizes the town but cannot hold it. Warren attacks on May 8, is repulsed, and gains only a position in front of Anderson's works; Sedgwick comes up near nightfall, and a last assault fails. By a chain of accidents Lee has planted himself across Grant's path (Dodge p. 205; Grant, chap. LI)."
+    },
+    {
+      "title": "Upton's attack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "kind": "infantry",
+          "points": [
+            [286, 290],
+            [316, 267],
+            [408, 259],
+            [450, 231]
+          ],
+          "labelAt": [395, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [463, 218],
+            [501, 185],
+            [547, 166],
+            [583, 176],
+            [589, 218],
+            [606, 269],
+            [627, 307]
+          ],
+          "labelAt": [480, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [628, 315],
+            [631, 370],
+            [652, 416],
+            [635, 466],
+            [601, 485],
+            [570, 487]
+          ],
+          "labelAt": [590, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [96, 210],
+            [123, 235],
+            [181, 256],
+            [253, 259],
+            [272, 244]
+          ],
+          "labelAt": [130, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 205–206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "kind": "infantry",
+          "points": [
+            [198, 143],
+            [228, 178],
+            [270, 203]
+          ],
+          "labelAt": [265, 145],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wright",
+          "kind": "infantry",
+          "points": [
+            [333, 225],
+            [417, 212],
+            [450, 181],
+            [471, 101]
+          ],
+          "labelAt": [410, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Burnside",
+          "kind": "infantry",
+          "points": [
+            [673, 298],
+            [687, 361]
+          ],
+          "labelAt": [745, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LII"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [276, 212],
+            [328, 259]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Upton",
+          "points": [
+            [457, 164],
+            [513, 197]
+          ],
+          "labelAt": [550, 118],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The army files into line before Lee's works, and Sedgwick is killed by sharpshooters; Wright takes over his corps. Hancock crosses the Po against Lee's left and is drawn back. On the afternoon of May 10 the assaults in Warren's front fail with heavy loss, but further left Colonel Emory Upton, with a storming party of twelve regiments, crosses the enemy's intrenchments and takes guns and several hundred prisoners. Mott's division, sent to help him, fails, and at night Upton has to withdraw. Grant makes him a brigadier-general on the spot (Grant, chap. LII; Dodge pp. 205–206)."
+    },
+    {
+      "title": "The Mule Shoe",
+      "units": [
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "kind": "infantry",
+          "points": [
+            [286, 290],
+            [316, 267],
+            [408, 259],
+            [450, 231]
+          ],
+          "labelAt": [395, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [463, 218],
+            [501, 185],
+            [547, 166],
+            [583, 176],
+            [589, 218],
+            [606, 269],
+            [627, 307]
+          ],
+          "labelAt": [480, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [628, 315],
+            [631, 370],
+            [652, 416],
+            [635, 466],
+            [601, 485],
+            [570, 487]
+          ],
+          "labelAt": [590, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [509, 76],
+            [538, 113],
+            [589, 151],
+            [635, 164]
+          ],
+          "labelAt": [630, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Burnside",
+          "kind": "infantry",
+          "points": [
+            [635, 189],
+            [637, 252],
+            [660, 286]
+          ],
+          "labelAt": [728, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wright",
+          "kind": "infantry",
+          "points": [
+            [417, 212],
+            [450, 181],
+            [471, 101]
+          ],
+          "labelAt": [400, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [559, 126],
+            [553, 192]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [633, 218],
+            [597, 223]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [543, 281],
+            [544, 212]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Grant orders an attack in force on the salient. After a night march in the rain Hancock assaults out of the fog on the morning of May 12, and his men pour over the intrenchments, taking four thousand prisoners and many guns. Pushing on in disorder, they break against the second line and are hurled back to the works they have captured, which they turn round and hold with Wright's help. Attacks by Warren and Burnside fail. Lee assaults the salient five times; for twenty hours it is taken and retaken, at a cost to the Union that day of eighty-five hundred men (Dodge pp. 206–207; Grant, chap. LIII)."
+    },
+    {
+      "title": "Shifting east",
+      "units": [
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "kind": "infantry",
+          "points": [
+            [286, 290],
+            [316, 267],
+            [408, 259],
+            [450, 231]
+          ],
+          "labelAt": [395, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [463, 218],
+            [501, 185],
+            [547, 166],
+            [583, 176],
+            [589, 218],
+            [606, 269],
+            [627, 307]
+          ],
+          "labelAt": [480, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [628, 315],
+            [631, 370],
+            [652, 416],
+            [635, 466],
+            [601, 485],
+            [570, 487]
+          ],
+          "labelAt": [590, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [509, 76],
+            [538, 113],
+            [589, 151],
+            [635, 164]
+          ],
+          "labelAt": [630, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "kind": "infantry",
+          "points": [
+            [673, 298],
+            [685, 361]
+          ],
+          "labelAt": [765, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wright",
+          "kind": "infantry",
+          "points": [
+            [702, 370],
+            [690, 445],
+            [681, 487]
+          ],
+          "labelAt": [760, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [228, 151],
+            [341, 63],
+            [459, 38],
+            [593, 55],
+            [656, 155],
+            [681, 286]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Ewell, May 19",
+          "points": [
+            [492, 181],
+            [568, 42]
+          ],
+          "labelAt": [430, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIII"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "For a week Grant shifts divisions from place to place along the line, looking for a weak point, and Lee meets every attack. Warren and Wright move round from the right to the left of the army, east and south-east of the court house. Days of rain stop all movement, and an assault by Hancock and Wright on May 18 finds the old line held. On the 19th Lee, seeing the Union right abandoned, sends Ewell against it; raw troops under Tyler hold until Hancock reinforces them, and Ewell is driven back with loss (Dodge p. 207; Grant, chap. LIII)."
+    },
+    {
+      "title": "Departure",
+      "units": [
+        {
+          "side": 1,
+          "label": "Longstreet's corps",
+          "kind": "infantry",
+          "points": [
+            [286, 290],
+            [316, 267],
+            [408, 259],
+            [450, 231]
+          ],
+          "labelAt": [395, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ewell",
+          "kind": "infantry",
+          "points": [
+            [463, 218],
+            [501, 185],
+            [547, 166],
+            [583, 176],
+            [589, 218],
+            [606, 269],
+            [627, 307]
+          ],
+          "labelAt": [480, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 0,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "kind": "infantry",
+          "points": [
+            [628, 315],
+            [631, 370],
+            [652, 416],
+            [635, 466],
+            [601, 485],
+            [570, 487]
+          ],
+          "labelAt": [590, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wright",
+          "kind": "infantry",
+          "points": [
+            [702, 370],
+            [690, 445],
+            [681, 487]
+          ],
+          "labelAt": [760, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Burnside",
+          "kind": "infantry",
+          "points": [
+            [652, 529],
+            [694, 556],
+            [761, 554],
+            [845, 521]
+          ],
+          "labelAt": [790, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hancock, Warren",
+          "points": [
+            [727, 298],
+            [904, 281]
+          ],
+          "labelAt": [985, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 204"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LIV"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Failing to make any impression by hard blows, Grant again moves by the left. Hancock leads off after dark on May 20, east to Guiney's Station and then south, and Warren follows on the morning of the 21st. Burnside and Wright stay behind to keep up the appearance of an assault and hold Lee in place. Lee attacks neither part of the divided army. In little more than two weeks, from the Rapidan on, Grant has lost thirty-six thousand men (Grant, chap. LIV; Dodge pp. 207–208)."
+    }
+  ]
+}

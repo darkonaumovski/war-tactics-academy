@@ -1,0 +1,1081 @@
+{
+  "slug": "petersburg",
+  "after": "Dodge, A Bird's-Eye View of Our Civil War (1897), map \"Operations about Petersburg. June, 1864, to April, 1865\" (p. 249), with his account (pp. 244–251, 263–267 and 310–316) and Grant's in his Personal Memoirs, chapter LVI",
+  "scaleNote": "Laid out after Dodge's map, which he prints sideways: Petersburg on the Appomattox at the upper right, the first lines just east of the city, the Jerusalem plank road and the Weldon Railroad running south, and the South Side Railroad and the Boydton plank road running west, with Dinwiddie Court House and Five Forks at the lower left. The map carries a scale of five miles but no north point, so none is drawn. The James, Bermuda Hundred and Richmond lie off the upper right.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The lines, the roads and the railroads: map \"Operations about Petersburg. June, 1864, to April, 1865\" (p. 249); the crossing of the James, the assaults, the mine, the movements by the left and the last attacks (pp. 244–251, 263–267, 310–316)"
+    },
+    {
+      "title": "Ulysses S. Grant, Personal Memoirs of U. S. Grant (New York: Charles L. Webster, 1885–86)",
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "publisher": "Project Gutenberg",
+      "supplies": "The march from Cold Harbor and the crossing of the James (chapter LVI)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Appomattox",
+      "points": [
+        [274, 2],
+        [296, 36],
+        [332, 48],
+        [340, 76],
+        [400, 68],
+        [448, 102],
+        [496, 76],
+        [584, 66],
+        [656, 80],
+        [744, 44],
+        [828, 24],
+        [848, 2]
+      ],
+      "labelAt": [424, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "South Side Railroad",
+      "points": [
+        [728, 68],
+        [596, 84],
+        [460, 174],
+        [320, 164],
+        [256, 142],
+        [88, 248]
+      ],
+      "labelAt": [190, 125],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Weldon Railroad",
+      "points": [
+        [748, 92],
+        [716, 172],
+        [736, 284],
+        [720, 388],
+        [716, 500],
+        [736, 556],
+        [784, 596]
+      ],
+      "labelAt": [625, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Jerusalem plank road",
+      "points": [
+        [852, 172],
+        [864, 204],
+        [892, 276],
+        [884, 356],
+        [904, 444],
+        [884, 500],
+        [898, 592]
+      ],
+      "labelAt": [1000, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Boydton plank road",
+      "points": [
+        [744, 96],
+        [664, 160],
+        [584, 168],
+        [496, 236],
+        [452, 316],
+        [424, 372],
+        [368, 412],
+        [336, 468],
+        [272, 548]
+      ],
+      "labelAt": [470, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "White Oak road",
+      "points": [
+        [456, 320],
+        [368, 312],
+        [272, 324],
+        [168, 352],
+        [84, 364]
+      ],
+      "labelAt": [330, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Petersburg",
+      "points": [[756, 72]],
+      "labelAt": [690, 20],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Five Forks",
+      "points": [[168, 352]],
+      "labelAt": [55, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        },
+        {
+          "source": 0,
+          "locator": "p. 313"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dinwiddie Court House",
+      "points": [[272, 548]],
+      "labelAt": [290, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        },
+        {
+          "source": 0,
+          "locator": "p. 313"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Reams' Station",
+      "points": [[718, 512]],
+      "labelAt": [600, 515],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 249"
+        },
+        {
+          "source": 0,
+          "locator": "p. 264"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the James",
+      "units": [
+        {
+          "side": 1,
+          "label": "First line",
+          "kind": "infantry",
+          "points": [
+            [900, 12],
+            [902, 76],
+            [878, 136]
+          ],
+          "labelAt": [800, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Smith",
+          "points": [
+            [980, 20],
+            [914, 48]
+          ],
+          "labelAt": [1000, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 244"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LVI"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "points": [
+            [980, 204],
+            [904, 136]
+          ],
+          "labelAt": [945, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 244–245"
+            },
+            {
+              "source": 1,
+              "locator": "chap. LVI"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From Cold Harbor Grant slips away by the left. Warren crosses the Chickahominy first and shows himself on the roads to Richmond to mislead Lee, while the rest of the army marches to the James and, from the evening of June 14, crosses by boats and a pontoon bridge. Smith's corps goes round by water to Bermuda Hundred and is sent on to seize Petersburg, the advanced fortress that covers Richmond's communications with the interior. Lee follows on parallel roads and crosses the James a day later (Dodge pp. 244–245; Grant, chap. LVI)."
+    },
+    {
+      "title": "The first assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee's works",
+          "kind": "infantry",
+          "points": [
+            [846, 12],
+            [842, 84],
+            [836, 142],
+            [768, 158],
+            [664, 162]
+          ],
+          "labelAt": [765, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line",
+          "kind": "infantry",
+          "points": [
+            [861, 12],
+            [858, 84],
+            [852, 172],
+            [866, 204]
+          ],
+          "labelAt": [1000, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [892, 48],
+            [864, 52]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [892, 116],
+            [861, 116]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second and Sixth Corps",
+          "points": [
+            [880, 228],
+            [856, 292],
+            [792, 304]
+          ],
+          "labelAt": [790, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 245–246"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "points": [
+            [744, 204],
+            [796, 276]
+          ],
+          "labelAt": [700, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 246"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On June 15 Smith takes the outer works, held only by militia, but does not follow up. Neither Hancock nor Meade seems to know that Grant wants the town at once, and before Hancock can act Lee has thrown veterans into it. Hancock and Burnside assault twice and gain some ground, a third attempt fails, and Lee retires to his interior lines; four days cost the Union eleven thousand four hundred men. When the Second and Sixth Corps then reach left toward the Weldon Railroad, Hill thrusts into the gap between them and takes some seventeen hundred prisoners (Dodge pp. 245–246)."
+    },
+    {
+      "title": "The crater",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee's works",
+          "kind": "infantry",
+          "points": [
+            [846, 12],
+            [842, 84],
+            [836, 142],
+            [768, 158],
+            [664, 162]
+          ],
+          "labelAt": [765, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line",
+          "kind": "infantry",
+          "points": [
+            [861, 12],
+            [858, 84],
+            [852, 172],
+            [866, 204]
+          ],
+          "labelAt": [1000, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The mine",
+          "points": [
+            [892, 80],
+            [845, 78]
+          ],
+          "labelAt": [1000, 84],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 249–250"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Petersburg is observed rather than besieged, and its lines of supply stay open. Burnside has a mine run under a fort in his front, and it is fired early on July 30, after a move by Hancock north of the James has drawn off a large force. But the storming troops are chosen by lot and given no proper instructions. Instead of rushing for the crest beyond, they shelter in the crater; more are pushed in after them, and the enemy recovers and pours artillery fire into the mass. It costs four thousand men for nothing (Dodge pp. 248–251)."
+    },
+    {
+      "title": "The railroads",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee's works",
+          "kind": "infantry",
+          "points": [
+            [846, 12],
+            [842, 84],
+            [836, 142],
+            [768, 158],
+            [664, 162]
+          ],
+          "labelAt": [765, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's extended line",
+          "kind": "infantry",
+          "points": [
+            [660, 164],
+            [576, 208],
+            [536, 268],
+            [504, 324],
+            [492, 340]
+          ],
+          "labelAt": [430, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line",
+          "kind": "infantry",
+          "points": [
+            [861, 12],
+            [858, 84],
+            [852, 172],
+            [866, 204]
+          ],
+          "labelAt": [1000, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line, south",
+          "kind": "infantry",
+          "points": [
+            [864, 206],
+            [792, 246],
+            [696, 274],
+            [620, 250]
+          ],
+          "labelAt": [790, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hancock",
+          "kind": "infantry",
+          "points": [
+            [732, 484],
+            [732, 532]
+          ],
+          "labelAt": [790, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Warren, August",
+          "points": [
+            [840, 308],
+            [748, 312]
+          ],
+          "labelAt": [815, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hill",
+          "points": [
+            [656, 388],
+            [708, 496]
+          ],
+          "labelAt": [625, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Hatcher's Run",
+          "points": [
+            [616, 292],
+            [576, 372],
+            [504, 356]
+          ],
+          "labelAt": [470, 398],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 265–267"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "For months Grant reaches out by the left against the roads that feed Lee. In August Warren plants himself on the Weldon Railroad and holds it, at a cost of forty-three hundred men; a few days later Hill drives Hancock from Reams' Station. In the autumn the Union line is carried on beyond Peebles' farm, but an attempt on the South Side Railroad at Hatcher's Run fails in October, and another in February gains ground only as far as the run. Each time Lee moves troops along his interior lines and meets the blow (Dodge pp. 263–267)."
+    },
+    {
+      "title": "Fort Stedman and Five Forks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee's works",
+          "kind": "infantry",
+          "points": [
+            [846, 12],
+            [842, 84],
+            [836, 142],
+            [768, 158],
+            [664, 162]
+          ],
+          "labelAt": [765, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's extended line",
+          "kind": "infantry",
+          "points": [
+            [660, 164],
+            [576, 208],
+            [536, 268],
+            [504, 324],
+            [492, 340]
+          ],
+          "labelAt": [430, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line",
+          "kind": "infantry",
+          "points": [
+            [861, 12],
+            [858, 84],
+            [852, 172],
+            [866, 204]
+          ],
+          "labelAt": [1000, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line, south",
+          "kind": "infantry",
+          "points": [
+            [864, 206],
+            [792, 246],
+            [696, 274],
+            [620, 250]
+          ],
+          "labelAt": [790, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line, west",
+          "kind": "infantry",
+          "points": [
+            [616, 282],
+            [588, 348],
+            [552, 410]
+          ],
+          "labelAt": [720, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's right",
+          "kind": "infantry",
+          "points": [
+            [116, 354],
+            [152, 359],
+            [204, 343]
+          ],
+          "labelAt": [40, 388],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Fort Stedman",
+          "points": [
+            [843, 66],
+            [872, 70]
+          ],
+          "labelAt": [745, 108],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 312"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sheridan",
+          "points": [
+            [264, 524],
+            [240, 420],
+            [184, 376]
+          ],
+          "labelAt": [160, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 313–314"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warren",
+          "points": [
+            [288, 396],
+            [278, 312],
+            [240, 272],
+            [184, 292]
+          ],
+          "labelAt": [215, 248],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 314–315"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "To cover a retreat by the south side of the Appomattox, Lee attacks the Union centre on March 25. Fort Stedman is taken by a coup de main, but the assault is not supported and collapses under the concentric fire of the other batteries, at a cost of some forty-five hundred men. Grant answers with one more move by the left, this time solid and strong. On April 1 Sheridan holds the enemy at Five Forks with his cavalry while Warren's corps falls on the left flank and rear. The line is broken and five thousand men are captured (Dodge pp. 312–315)."
+    },
+    {
+      "title": "The breakthrough",
+      "units": [
+        {
+          "side": 1,
+          "label": "Lee's works",
+          "kind": "infantry",
+          "points": [
+            [846, 12],
+            [842, 84],
+            [836, 142],
+            [768, 158],
+            [664, 162]
+          ],
+          "labelAt": [765, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's extended line",
+          "kind": "infantry",
+          "points": [
+            [660, 164],
+            [576, 208],
+            [536, 268],
+            [504, 324],
+            [492, 340]
+          ],
+          "labelAt": [430, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line",
+          "kind": "infantry",
+          "points": [
+            [861, 12],
+            [858, 84],
+            [852, 172],
+            [866, 204]
+          ],
+          "labelAt": [1000, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line, south",
+          "kind": "infantry",
+          "points": [
+            [864, 206],
+            [792, 246],
+            [696, 274],
+            [620, 250]
+          ],
+          "labelAt": [790, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Union line, west",
+          "kind": "infantry",
+          "points": [
+            [616, 282],
+            [588, 348],
+            [552, 410]
+          ],
+          "labelAt": [720, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Parke",
+          "points": [
+            [892, 132],
+            [848, 128]
+          ],
+          "labelAt": [1000, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wright",
+          "points": [
+            [604, 280],
+            [568, 220],
+            [640, 182]
+          ],
+          "labelAt": [690, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lee's retreat",
+          "points": [
+            [584, 40],
+            [472, 52],
+            [368, 36]
+          ],
+          "labelAt": [480, 22],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 316"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After Five Forks Grant opens a heavy fire and attacks all along the line. Parke, on the right, carries the outer defences but is stopped at the inner works; Wright carries everything in his front and turns down the Boydton plank road toward Petersburg. At Fort Gregg some two hundred and fifty Confederates put five hundred Union men out of action. A. P. Hill is killed. During the night Lee leaves both Petersburg and Richmond and marches west along the north side of the Appomattox with twenty-five thousand men, and in the morning the Union army enters both cities (Dodge pp. 315–316)."
+    }
+  ]
+}

@@ -1,0 +1,879 @@
+{
+  "slug": "atlanta-campaign",
+  "after": "Cox, Atlanta (1882), map \"From Chattanooga to Atlanta\" (p. 20), with the positions from Dodge's maps in A Bird's-Eye View of Our Civil War (1897), \"Operations about Marietta\" (p. 237) and \"Operations about Atlanta\" (p. 257), and his account (pp. 227–262)",
+  "scaleNote": "Laid out after Cox's map, which runs down the page from Chattanooga to Atlanta; it is turned on its side here, so Dalton lies at the left and Atlanta and Jonesboro at the right. The Western and Atlantic Railroad, on which both armies lived, runs through the middle. The stretch shown is about ninety miles long, so the lines around Kennesaw and Atlanta, taken from Dodge's larger maps, only show which side of a place each army stood on. The map carries a scale of twenty miles but no north point, so none is drawn.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, A Bird's-Eye View of Our Civil War (Boston: Houghton Mifflin, 1897)",
+      "url": "https://archive.org/details/cu31924030913580",
+      "publisher": "Internet Archive (Cornell University Library copy)",
+      "supplies": "The positions at Marietta and Atlanta: maps \"Operations about Marietta\" (p. 237) and \"Operations about Atlanta\" (p. 257); the campaign from Dalton to the fall of the city (pp. 227–243, 255–262)"
+    },
+    {
+      "title": "Jacob D. Cox, Atlanta (Campaigns of the Civil War, vol. IX; New York: Charles Scribner's Sons, 1882)",
+      "url": "https://archive.org/details/atlanta00coxj",
+      "publisher": "Internet Archive",
+      "supplies": "The country, the railroads and the rivers: map \"From Chattanooga to Atlanta\" (p. 20); Jonesboro and the fall of Atlanta (pp. 199–208)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Oostanaula",
+      "points": [
+        [110, 279],
+        [135, 369],
+        [193, 396],
+        [189, 477],
+        [216, 495],
+        [270, 513],
+        [306, 567],
+        [351, 598]
+      ],
+      "labelAt": [230, 350],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Etowah",
+      "points": [
+        [423, 594],
+        [432, 513],
+        [477, 441],
+        [499, 387],
+        [491, 324],
+        [490, 270],
+        [441, 261],
+        [378, 135]
+      ],
+      "labelAt": [420, 190],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Chattahoochee",
+      "points": [
+        [578, 4],
+        [594, 81],
+        [585, 144],
+        [639, 167],
+        [711, 180],
+        [738, 207],
+        [819, 288],
+        [846, 351],
+        [927, 387]
+      ],
+      "labelAt": [850, 345],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Railroad",
+      "points": [
+        [4, 477],
+        [162, 477],
+        [243, 468],
+        [351, 464],
+        [405, 466],
+        [437, 414],
+        [473, 360],
+        [491, 347],
+        [540, 297],
+        [594, 257],
+        [625, 225],
+        [702, 184],
+        [765, 142]
+      ],
+      "labelAt": [330, 442],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [765, 142],
+        [823, 189],
+        [859, 121],
+        [927, 117],
+        [990, 103]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Rocky Face",
+      "points": [
+        [5, 517],
+        [5, 502],
+        [99, 491],
+        [99, 506]
+      ],
+      "labelAt": [205, 548],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Kennesaw",
+      "points": [
+        [589, 272],
+        [592, 248],
+        [614, 252],
+        [610, 272]
+      ],
+      "labelAt": [525, 222],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 239"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dalton",
+      "points": [[49, 477]],
+      "labelAt": [70, 450],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Resaca",
+      "points": [[157, 481]],
+      "labelAt": [180, 510],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 227"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cassville",
+      "points": [[416, 416]],
+      "labelAt": [440, 385],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 228"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Allatoona",
+      "points": [[504, 337]],
+      "labelAt": [470, 320],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 231"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dallas",
+      "points": [[635, 418]],
+      "labelAt": [692, 428],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 231"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Marietta",
+      "points": [[617, 230]],
+      "labelAt": [675, 222],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 231"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Decatur",
+      "points": [[729, 31]],
+      "labelAt": [690, 25],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 243"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Atlanta",
+      "points": [[765, 142]],
+      "labelAt": [836, 149],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 0,
+          "locator": "p. 255"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Jonesboro",
+      "points": [[927, 139]],
+      "labelAt": [990, 95],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map p. 20"
+        },
+        {
+          "source": 1,
+          "locator": "pp. 199–206"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Dalton to Resaca",
+      "units": [
+        {
+          "side": 1,
+          "label": "Johnston",
+          "kind": "infantry",
+          "points": [
+            [18, 490],
+            [90, 490]
+          ],
+          "labelAt": [90, 412],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 227"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman",
+          "kind": "infantry",
+          "points": [
+            [13, 535],
+            [81, 531]
+          ],
+          "labelAt": [15, 575],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 227"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "McPherson",
+          "points": [
+            [90, 549],
+            [131, 527],
+            [155, 495]
+          ],
+          "labelAt": [195, 594],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 227"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [63, 463],
+            [180, 459],
+            [279, 448]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 227–228"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In May 1864 Sherman finds Johnston's works at Dalton too strong to assault. He presses him in front of Rocky Face Ridge while McPherson marches for Resaca, on the railroad in the enemy's rear. McPherson fails to seize the town, though he has an excellent chance, and Johnston falls back to a new line there. Sherman taps at it along Camp Creek and prepares to cross the Oostanaula below, and Johnston, his position untenable, evacuates Resaca and crosses the river on May 15 (Dodge pp. 227–228)."
+    },
+    {
+      "title": "Cassville to Dallas",
+      "units": [
+        {
+          "side": 1,
+          "label": "Johnston",
+          "kind": "infantry",
+          "points": [
+            [617, 383],
+            [661, 369]
+          ],
+          "labelAt": [645, 345],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 231–233"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman",
+          "kind": "infantry",
+          "points": [
+            [599, 409],
+            [675, 394]
+          ],
+          "labelAt": [735, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 231–233"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [351, 461],
+            [405, 419],
+            [513, 347],
+            [603, 362]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 228–229"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wide of the railroad",
+          "points": [
+            [351, 488],
+            [477, 486],
+            [585, 441]
+          ],
+          "labelAt": [470, 515],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 231"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Johnston gives up Adairsville and gathers his army at Cassville, where he orders a general engagement, then changes his mind after disagreements with his lieutenants and retires across the Etowah on May 20. Sherman knows Allatoona Pass is too strong to force. He leaves the railroad and marches for Dallas, but Johnston shifts to meet him, and in three days' fighting Hooker at New Hope Church and Howard at Pickett's Mills fail to break the lines. Sherman works back toward his left and regains the railroad at Ackworth early in June (Dodge pp. 228–234)."
+    },
+    {
+      "title": "Kennesaw Mountain",
+      "units": [
+        {
+          "side": 1,
+          "label": "Johnston",
+          "kind": "infantry",
+          "points": [
+            [574, 247],
+            [599, 261],
+            [632, 266],
+            [671, 257]
+          ],
+          "labelAt": [715, 278],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "map p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sherman",
+          "kind": "infantry",
+          "points": [
+            [560, 275],
+            [596, 292],
+            [635, 297],
+            [682, 288]
+          ],
+          "labelAt": [560, 345],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "map p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [607, 308],
+            [601, 274]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 239–240"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McPherson, July",
+          "points": [
+            [675, 308],
+            [738, 279],
+            [743, 225]
+          ],
+          "labelAt": [680, 385],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 241"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In weeks of rain Johnston is pressed back from Lost and Pine Mountains to Kennesaw, covering Marietta. With the roads too deep for a wide flank march, Sherman tries an assault on June 27. Schofield demonstrates on the right while columns from the armies of McPherson and Thomas attack the mountain; they are stopped within a few hundred feet of the works, losing about three thousand men to barely five hundred. When the roads harden Sherman moves McPherson round to the right, and Johnston evacuates Marietta at once (Dodge pp. 234–241)."
+    },
+    {
+      "title": "Hood's counter-attacks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hood",
+          "kind": "infantry",
+          "points": [
+            [754, 167],
+            [742, 149],
+            [751, 121],
+            [772, 113]
+          ],
+          "labelAt": [845, 183],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "map p. 257"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Thomas",
+          "kind": "infantry",
+          "points": [
+            [711, 189],
+            [711, 126]
+          ],
+          "labelAt": [655, 160],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 256–258"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "McPherson",
+          "kind": "infantry",
+          "points": [
+            [738, 74],
+            [787, 70]
+          ],
+          "labelAt": [880, 30],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 258"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Howard",
+          "kind": "infantry",
+          "points": [
+            [751, 203],
+            [790, 207]
+          ],
+          "labelAt": [828, 246],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 260"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "July 20",
+          "points": [
+            [738, 144],
+            [716, 149]
+          ],
+          "labelAt": [680, 112],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 257"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "July 22",
+          "points": [
+            [787, 117],
+            [801, 85],
+            [769, 76]
+          ],
+          "labelAt": [880, 60],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 258–259"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "July 28",
+          "points": [
+            [772, 167],
+            [769, 196]
+          ],
+          "labelAt": [892, 212],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 260"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Sherman crosses the Chattahoochee and swings round Atlanta from the north. Richmond, tired of retreat, replaces Johnston with Hood, who attacks. On July 20 he strikes Thomas at Peach Tree Creek and loses perhaps double the Union two thousand. On the 22nd Hardee marches round the exposed flank east of the city; McPherson is killed, but his men fight from both sides of their breastworks and hold. On the 28th Hood hits Howard, McPherson's successor, at Ezra Church on the west, and is repulsed again (Dodge pp. 255–260)."
+    },
+    {
+      "title": "Jonesboro and the fall",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hardee",
+          "kind": "infantry",
+          "points": [
+            [900, 149],
+            [923, 149]
+          ],
+          "labelAt": [1000, 133],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 200–205"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Howard",
+          "kind": "infantry",
+          "points": [
+            [909, 175],
+            [954, 175]
+          ],
+          "labelAt": [955, 206],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 200–202"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sherman, west of the city",
+          "points": [
+            [761, 207],
+            [819, 225],
+            [882, 207],
+            [913, 185]
+          ],
+          "labelAt": [790, 285],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 0,
+              "locator": "p. 260"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 199–200"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [846, 198],
+            [869, 131]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 1,
+              "locator": "p. 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hood",
+          "points": [
+            [769, 121],
+            [828, 54],
+            [981, 54]
+          ],
+          "labelAt": [890, 32],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map p. 20"
+            },
+            {
+              "source": 1,
+              "locator": "p. 207"
+            },
+            {
+              "source": 0,
+              "locator": "p. 261"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Sherman swings almost the whole army west and south of Atlanta to cut the Macon railroad. On August 31 Hardee attacks Howard, dug in between the Flint River and Jonesboro, and is repulsed, while Schofield and Stanley reach the tracks further north and tear them up. Hood, believing the city itself is about to be attacked, calls back one of Hardee's two corps. On September 1 the Fourteenth Corps breaks the angle of Hardee's line and captures Govan's brigade. That night Hood blows up his stores and leaves, and on the 2nd the mayor surrenders Atlanta (Cox pp. 199–208; Dodge pp. 260–261)."
+    }
+  ]
+}

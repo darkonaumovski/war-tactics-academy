@@ -43,7 +43,7 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D10 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D10 and E1 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -93,11 +93,13 @@ it("draws the battles of batches D0 to D10 and leaves the others to the schemati
     "gallabat",
     "gallipoli",
     "gaugamela",
+    "gaza-332-bce",
     "gergovia",
     "gettysburg",
     "granicus",
     "gross-beeren",
     "guadalcanal",
+    "halicarnassus-334-bce",
     "hanau",
     "hydaspes",
     "ilerda",
@@ -105,6 +107,7 @@ it("draws the battles of batches D0 to D10 and leaves the others to the schemati
     "imphal-kohima",
     "issus",
     "iwo-jima",
+    "jaxartes",
     "jena-auerstedt",
     "jutland",
     "katzbach",
@@ -117,6 +120,7 @@ it("draws the battles of batches D0 to D10 and leaves the others to the schemati
     "ligny",
     "lodi",
     "lutzen-1813",
+    "malli-town-325-bce",
     "maloyaroslavets",
     "marengo",
     "market-garden",
@@ -135,6 +139,7 @@ it("draws the battles of batches D0 to D10 and leaves the others to the schemati
     "operation-thursday",
     "passchendaele",
     "pearl-harbor",
+    "persian-gate",
     "petersburg",
     "pharsalus",
     "poland-1939",
@@ -149,13 +154,16 @@ it("draws the battles of batches D0 to D10 and leaves the others to the schemati
     "singapore-1942",
     "six-days-campaign",
     "smolensk-1812",
+    "sogdian-rock",
     "somme",
     "spotsylvania",
     "stalingrad",
     "talavera-1809",
     "tannenberg",
+    "thebes-335-bce",
     "toulon",
     "trebia",
+    "tyre",
     "ulm",
     "vendemiaire",
     "verdun",

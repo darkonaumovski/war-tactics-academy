@@ -1,0 +1,390 @@
+{
+  "slug": "sogdian-rock",
+  "after": "Dodge, Alexander (1890), vol. 2: the plan \"Sogdian Rock, or Rock of Arimazes\" (p. 501), with his account after Arrian and Curtius (pp. 499–502)",
+  "scaleNote": "Laid out after Dodge's plan, which has no scale and no north point. The rock has never been found. Dodge drew it from the descriptions: he thought that it probably stuck out from the side of a mountain, because the climbers reached a cliff that hung over the fortress. Everything here is therefore his interpretation and not a map of a real place.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The rock, the mountain above it, the road and the Macedonian line: plan \"Sogdian Rock, or Rock of Arimazes\" (p. 501); the winter and the siege (pp. 499–502)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Mountain",
+      "points": [
+        [293, 10],
+        [303, 98],
+        [325, 148],
+        [355, 198],
+        [315, 228],
+        [293, 278],
+        [298, 318],
+        [325, 368],
+        [345, 453],
+        [405, 498],
+        [515, 533],
+        [625, 518],
+        [715, 468],
+        [750, 363],
+        [735, 278],
+        [715, 223],
+        [725, 203],
+        [785, 163],
+        [858, 90],
+        [760, 23],
+        [725, 10],
+        [293, 10]
+      ],
+      "labelAt": [755, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 501"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "land",
+      "label": "Sogdian Rock",
+      "points": [
+        [474, 204],
+        [525, 210],
+        [572, 213],
+        [603, 243],
+        [618, 283],
+        [616, 355],
+        [605, 380],
+        [572, 412],
+        [510, 408],
+        [445, 395],
+        [425, 390],
+        [420, 328],
+        [414, 263],
+        [439, 232],
+        [474, 204]
+      ],
+      "labelAt": [555, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 501"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [165, 438],
+        [230, 418],
+        [253, 383],
+        [260, 323],
+        [273, 309],
+        [290, 368],
+        [315, 433],
+        [338, 457],
+        [344, 438],
+        [325, 388],
+        [298, 328],
+        [310, 300],
+        [330, 318],
+        [350, 393],
+        [393, 444],
+        [399, 423],
+        [370, 363],
+        [343, 298],
+        [353, 272],
+        [370, 303],
+        [390, 373],
+        [426, 418]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 501"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Winter at Nautaca",
+      "units": [
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [425, 278],
+            [431, 343],
+            [445, 383]
+          ],
+          "labelAt": [505, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 500"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The march from Nautaca",
+          "points": [
+            [5, 548],
+            [65, 478],
+            [125, 423],
+            [160, 388]
+          ],
+          "labelAt": [12, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 499–500"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The army winters at Nautaca. Sogdiana is quiet except for a few strongholds in the mountains. The Bactrian Oxyartes has sent his family to one of them, the Rock of Arimazes, which is stocked for a long siege, with snow to give it water. Alexander starts early in the year, through bitter storms, with snow still on the ground (Dodge pp. 499–500). Neither Nautaca nor the direction of the march is on the plan."
+    },
+    {
+      "title": "Taunt and reward",
+      "units": [
+        {
+          "side": 0,
+          "label": "Macedonians",
+          "kind": "infantry",
+          "points": [
+            [177, 228],
+            [177, 293],
+            [186, 365],
+            [199, 423],
+            [218, 480],
+            [233, 500],
+            [283, 543],
+            [355, 580]
+          ],
+          "labelAt": [30, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 501"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [425, 278],
+            [431, 343],
+            [445, 383]
+          ],
+          "labelAt": [505, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 500"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The herald",
+          "points": [
+            [205, 413],
+            [265, 368],
+            [335, 348],
+            [410, 348]
+          ],
+          "labelAt": [60, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 500–501"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The sides of the rock are almost sheer, and a dozen men could hold the one road up. Alexander offers the garrison a safe way home. They laugh and answer that they fear only soldiers with wings. That makes him more determined. He has a herald offer prizes in the camp, twelve talents to the first man who reaches the cliff above the fortress, and smaller sums down to three hundred darics. Three hundred men who learned climbing in sieges and mountain wars step forward (Dodge pp. 500–501)."
+    },
+    {
+      "title": "Night climb",
+      "units": [
+        {
+          "side": 0,
+          "label": "Macedonians",
+          "kind": "infantry",
+          "points": [
+            [177, 228],
+            [177, 293],
+            [186, 365],
+            [199, 423],
+            [218, 480],
+            [233, 500],
+            [283, 543],
+            [355, 580]
+          ],
+          "labelAt": [30, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 501"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [425, 278],
+            [431, 343],
+            [445, 383]
+          ],
+          "labelAt": [505, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 500"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Three hundred climbers",
+          "points": [
+            [185, 218],
+            [240, 148],
+            [300, 93],
+            [365, 63],
+            [445, 63]
+          ],
+          "labelAt": [160, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 501"
+            },
+            {
+              "source": 0,
+              "locator": "p. 502"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "They take ropes and iron tent pegs, choose the most dangerous face because it is the least watched, and start at midnight. They drive the pegs into cracks in the rock, into ice and into frozen earth. Thirty of them fall and are killed, in places so steep that the bodies cannot be brought in for burial. By dawn the rest are on top (Dodge p. 502). Dodge marks the cliff they climbed on the left of his plan and their position above the fortress. The line between the two is drawn through those marks."
+    },
+    {
+      "title": "Surrender",
+      "units": [
+        {
+          "side": 0,
+          "label": "Macedonians",
+          "kind": "infantry",
+          "points": [
+            [177, 228],
+            [177, 293],
+            [186, 365],
+            [199, 423],
+            [218, 480],
+            [233, 500],
+            [283, 543],
+            [355, 580]
+          ],
+          "labelAt": [30, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 501"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "The “winged soldiers”",
+          "kind": "infantry",
+          "points": [
+            [435, 93],
+            [475, 125],
+            [525, 148],
+            [575, 115],
+            [620, 78]
+          ],
+          "labelAt": [525, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 501"
+            },
+            {
+              "source": 0,
+              "locator": "p. 502"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [425, 278],
+            [431, 343],
+            [445, 383]
+          ],
+          "labelAt": [505, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 500"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The herald",
+          "points": [
+            [205, 413],
+            [265, 368],
+            [335, 348],
+            [410, 348]
+          ],
+          "labelAt": [60, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 502"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At first light the climbers wave white cloths from the height. Alexander points out his winged soldiers to the garrison and calls on it again to give up. The defenders think that there are many more of them than there are, all fully armed, and surrender. Among the captives is Roxana, the daughter of Oxyartes. Alexander marries her soon afterwards, and takes her father into favour (Dodge p. 502). Dodge himself doubts that the men on the cliff could have done much harm. The surprise decided the matter."
+    }
+  ]
+}

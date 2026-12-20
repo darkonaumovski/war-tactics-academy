@@ -1,0 +1,667 @@
+{
+  "slug": "thebes-335-bce",
+  "after": "Dodge, Alexander (1890), vol. 1: the plan \"Thebes\" (p. 213), with his account after Arrian (pp. 209–216)",
+  "scaleNote": "Laid out after Dodge's plan and turned a quarter, so that the top of his plan is at the left. The plan shows the rivers, the citadel, the temples, the market and the roads, but no troops, no scale and no north point. Every camp, line and arrow is placed from his text. The first camp, north of the city, is therefore at the left, and the road to Attica leaves at the right. Dodge does not mark the temple of Hercules, so the fight there is not drawn at a known spot.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground: plan \"Thebes\" (p. 213); the revolt, the march, the assault and the end of the city (pp. 209–216)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Thebes",
+      "points": [
+        [141, 364],
+        [206, 377],
+        [295, 403],
+        [451, 403],
+        [482, 394],
+        [581, 426],
+        [622, 471],
+        [669, 437],
+        [695, 401],
+        [704, 359],
+        [704, 307],
+        [664, 265],
+        [633, 234],
+        [586, 252],
+        [492, 265],
+        [347, 268],
+        [243, 286],
+        [172, 330],
+        [141, 364]
+      ],
+      "labelAt": [235, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Dirce",
+      "points": [
+        [89, 367],
+        [141, 364],
+        [206, 377],
+        [295, 403],
+        [451, 403],
+        [482, 394],
+        [581, 426],
+        [622, 471],
+        [640, 494],
+        [672, 559]
+      ],
+      "labelAt": [250, 445],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ismenus",
+      "points": [
+        [141, 364],
+        [172, 330],
+        [243, 286],
+        [347, 268],
+        [492, 265],
+        [586, 252],
+        [633, 234],
+        [690, 216],
+        [737, 182],
+        [789, 135],
+        [854, 107]
+      ],
+      "labelAt": [420, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Cadmea",
+      "points": [
+        [555, 377],
+        [552, 351],
+        [591, 333],
+        [648, 315],
+        [682, 317],
+        [691, 343],
+        [674, 367],
+        [617, 374],
+        [555, 377]
+      ],
+      "labelAt": [610, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Attica",
+      "points": [
+        [704, 309],
+        [861, 310],
+        [971, 260]
+      ],
+      "labelAt": [985, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [692, 400],
+        [820, 494],
+        [846, 564]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [664, 265],
+        [817, 192],
+        [812, 21]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Market",
+      "points": [[432, 361]],
+      "labelAt": [430, 393],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Temple of Amphion",
+      "points": [[497, 294]],
+      "labelAt": [480, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Revolt",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [586, 358],
+            [659, 343]
+          ],
+          "labelAt": [655, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 213"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Theban siege lines",
+          "kind": "infantry",
+          "points": [
+            [724, 390],
+            [734, 354],
+            [729, 302]
+          ],
+          "labelAt": [850, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Exiles, by night",
+          "points": [
+            [960, 265],
+            [861, 303],
+            [705, 301],
+            [601, 299]
+          ],
+          "labelAt": [850, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 210"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "While Alexander is fighting in Illyria, a rumour spreads that he is dead. Some Theban exiles come back from Athens, are let into the city by night, kill two Macedonian officers who have come down from the citadel and persuade the people to revolt. The Macedonian garrison is shut up in the Cadmea, and the Thebans build stockades to keep help from reaching it (Dodge pp. 209–213). The road the exiles took and the line of the stockades are this diagram's inference."
+    },
+    {
+      "title": "Forced march",
+      "units": [
+        {
+          "side": 0,
+          "label": "First camp",
+          "kind": "infantry",
+          "points": [
+            [81, 380],
+            [81, 322]
+          ],
+          "labelAt": [80, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Camp at the Attica gate",
+          "kind": "infantry",
+          "points": [
+            [815, 348],
+            [815, 260]
+          ],
+          "labelAt": [800, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [586, 358],
+            [659, 343]
+          ],
+          "labelAt": [655, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 213"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Onchestus",
+          "points": [
+            [45, 567],
+            [61, 504],
+            [76, 400]
+          ],
+          "labelAt": [80, 565],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Theban sally",
+          "points": [
+            [253, 354],
+            [170, 348],
+            [102, 351]
+          ],
+          "labelAt": [225, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Round the city",
+          "points": [
+            [102, 390],
+            [206, 504],
+            [503, 536],
+            [737, 525],
+            [815, 380]
+          ],
+          "labelAt": [480, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander comes over three hundred miles of mountain road in a fortnight. The Thebans do not know that he has passed Thermopylae until he is at Onchestus, less than six miles to the north-west. He camps north of the city and waits for envoys. Instead the Theban cavalry and light troops attack his outposts and are driven off near his camp. He then moves round to the gate on the road to Attica, close to the Cadmea, and asks only for two ringleaders. The Thebans refuse (Dodge pp. 212–214). Dodge does not say which way round the city he went."
+    },
+    {
+      "title": "The stockade",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [586, 358],
+            [659, 343]
+          ],
+          "labelAt": [610, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 213"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Theban stockades",
+          "kind": "infantry",
+          "points": [
+            [724, 390],
+            [734, 354],
+            [729, 302]
+          ],
+          "labelAt": [655, 510],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 213–214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Perdiccas",
+          "kind": "infantry",
+          "points": [
+            [783, 338],
+            [783, 291]
+          ],
+          "labelAt": [800, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Amyntas",
+          "kind": "infantry",
+          "points": [
+            [783, 393],
+            [783, 348]
+          ],
+          "labelAt": [790, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx in reserve",
+          "kind": "infantry",
+          "points": [
+            [887, 380],
+            [887, 281]
+          ],
+          "labelAt": [985, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [776, 315],
+            [705, 317],
+            [633, 315]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [776, 371],
+            [711, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Thebans rally",
+          "points": [
+            [617, 281],
+            [711, 276],
+            [804, 278]
+          ],
+          "labelAt": [900, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 214"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Garrison sallies",
+          "points": [
+            [586, 338],
+            [534, 307]
+          ],
+          "labelAt": [600, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Perdiccas sees a chance and attacks without clear orders. He breaks the outer stockade, and Amyntas follows him in. Alexander sends the archers and Agrianians after them so that the two brigades are not cut off. Perdiccas is badly wounded at the second stockade. His men push on to the temple of Hercules, where the Thebans turn and throw them back in disorder. Alexander meets the pursuers with the phalanx in good order and drives them back into the gates. The garrison comes out of the Cadmea toward the temple of Amphion (Dodge pp. 214–215). Dodge follows Arrian here; Diodorus has Alexander plan the assault himself."
+    },
+    {
+      "title": "Sack and sentence",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [586, 358],
+            [659, 343]
+          ],
+          "labelAt": [655, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 213"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Last stand",
+          "kind": "infantry",
+          "points": [
+            [495, 315],
+            [495, 273]
+          ],
+          "labelAt": [600, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Last stand",
+          "kind": "infantry",
+          "points": [
+            [432, 382],
+            [432, 341]
+          ],
+          "labelAt": [440, 432],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "points": [
+            [877, 328],
+            [705, 317],
+            [607, 294],
+            [518, 291]
+          ],
+          "labelAt": [800, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [705, 317],
+            [627, 390],
+            [529, 390],
+            [456, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Cavalry flees",
+          "points": [
+            [399, 338],
+            [243, 343],
+            [81, 328]
+          ],
+          "labelAt": [170, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Infantry scatters",
+          "points": [
+            [409, 380],
+            [347, 442],
+            [326, 536]
+          ],
+          "labelAt": [330, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 215"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Macedonians enter with the fugitives and sweep along the walls. The Thebans stand for a while in the market-place and opposite the temple of Amphion. Then the cavalry rides out of the city, and the infantry is cut down in small groups as it tries to escape. Dodge says the Boeotians, Phocians and Plataeans killed more people than the Macedonians did, women and children among them. He gives six thousand dead and thirty thousand sold into slavery. Alexander leaves the sentence to his allies, and the city is razed except for the house of Pindar (Dodge pp. 215–216). Dodge does not say by which side the Thebans got away."
+    }
+  ]
+}

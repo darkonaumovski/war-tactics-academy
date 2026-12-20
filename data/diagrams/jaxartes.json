@@ -1,0 +1,551 @@
+{
+  "slug": "jaxartes",
+  "after": "Dodge, Alexander (1890), vol. 2: the plan \"Battle against the Scythians\" (p. 475), with his account after Arrian and Curtius (pp. 471–477)",
+  "scaleNote": "Laid out after Dodge's plan and turned a quarter, so that the far bank of the river is at the right. The plan is a scheme of the action without a scale or a north point, and the exact place of the crossing is not known. It shows several moments at once. Here they are divided among the phases. The place of the new city, Alexandria Eschate, is not on the plan and is inferred.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The river, the crossing, the advance guard, the circling horsemen and Alexander's attack: plan \"Battle against the Scythians\" (p. 475); the campaign (pp. 471–477)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Jaxartes",
+      "points": [
+        [206, 0],
+        [187, 105],
+        [192, 138],
+        [217, 175],
+        [224, 267],
+        [203, 305],
+        [166, 354],
+        [130, 478],
+        [141, 521],
+        [171, 553],
+        [174, 600],
+        [306, 600],
+        [266, 521],
+        [268, 435],
+        [284, 381],
+        [325, 327],
+        [344, 294],
+        [351, 246],
+        [338, 192],
+        [319, 110],
+        [338, 0]
+      ],
+      "labelAt": [262, 35],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 475"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Alexandria Eschate",
+      "points": [[60, 500]],
+      "labelAt": [12, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "p. 473"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Frontier city",
+      "units": [
+        {
+          "side": 0,
+          "label": "Main army",
+          "kind": "infantry",
+          "points": [
+            [114, 81],
+            [112, 437]
+          ],
+          "labelAt": [20, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scythian horsemen",
+          "kind": "cavalry",
+          "points": [
+            [403, 154],
+            [409, 424]
+          ],
+          "labelAt": [545, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 471–473"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "More riders gather",
+          "points": [
+            [857, 289],
+            [695, 292],
+            [479, 292]
+          ],
+          "labelAt": [640, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 472"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander builds and walls a city on the river in three weeks and settles Greek soldiers, worn-out Macedonians and local people in it. Behind him Sogdiana has risen, and Spitamenes is besieging the garrison at Maracanda. Across the water horsemen gather, shout insults and try to disturb the work. Alexander sends a small force to Maracanda. He decides that he cannot turn his back on the river until he has beaten the riders on the far side (Dodge pp. 471–474)."
+    },
+    {
+      "title": "Engines and crossing",
+      "units": [
+        {
+          "side": 0,
+          "label": "Main army",
+          "kind": "infantry",
+          "points": [
+            [114, 81],
+            [112, 437]
+          ],
+          "labelAt": [20, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Engines",
+          "kind": "artillery",
+          "points": [
+            [183, 196],
+            [183, 265]
+          ],
+          "labelAt": [130, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 474"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers and slingers",
+          "kind": "infantry",
+          "points": [
+            [372, 181],
+            [375, 402]
+          ],
+          "labelAt": [410, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "On rafts and skins",
+          "points": [
+            [214, 235],
+            [279, 238],
+            [347, 240]
+          ],
+          "labelAt": [250, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 474–475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Riders draw back",
+          "points": [
+            [409, 294],
+            [533, 292],
+            [668, 289]
+          ],
+          "labelAt": [560, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 474–475"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The soothsayer finds the omens bad, but Alexander will not wait any longer. He brings his engines down to the bank. Their bolts carry right across the river, one of them kills a rider through shield and breastplate, and the rest draw back from the water in surprise. The army then crosses on rafts and on skins stuffed as floats, with the horses swimming behind. Alexander is on the first raft. Archers and slingers land first and keep the enemy off while the phalanx and the cavalry come over (Dodge pp. 473–475). Dodge calls this the first recorded use of artillery to cover a river crossing."
+    },
+    {
+      "title": "Bait and envelopment",
+      "units": [
+        {
+          "side": 0,
+          "label": "Infantry",
+          "kind": "infantry",
+          "points": [
+            [372, 181],
+            [375, 402]
+          ],
+          "labelAt": [390, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Advance guard",
+          "kind": "cavalry",
+          "points": [
+            [645, 194],
+            [653, 262],
+            [662, 340],
+            [669, 397]
+          ],
+          "labelAt": [640, 427],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 475–476"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers",
+          "kind": "infantry",
+          "points": [
+            [518, 197],
+            [541, 243]
+          ],
+          "labelAt": [510, 178],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Archers on the right",
+          "kind": "light",
+          "points": [
+            [537, 358],
+            [525, 408]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's cavalry",
+          "kind": "cavalry",
+          "points": [
+            [541, 299],
+            [514, 306],
+            [491, 311],
+            [468, 315]
+          ],
+          "labelAt": [512, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Scythians",
+          "kind": "cavalry",
+          "points": [
+            [868, 186],
+            [879, 397]
+          ],
+          "labelAt": [900, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [819, 219],
+            [795, 138],
+            [738, 86],
+            [679, 77],
+            [622, 97],
+            [581, 151]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Riding in circles",
+          "points": [
+            [827, 365],
+            [800, 462],
+            [754, 532],
+            [695, 555],
+            [635, 532],
+            [588, 446]
+          ],
+          "labelAt": [740, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [784, 300],
+            [795, 246],
+            [779, 197],
+            [733, 177]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [773, 329],
+            [776, 375],
+            [749, 402],
+            [716, 408]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [552, 299],
+            [592, 300],
+            [635, 301]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Alexander sends ahead about twelve hundred horse, Greek mercenaries and lancers. The Scythians fall for it. They ride round the small force in circles, shooting as they go, and never come to close quarters. Then Alexander moves up with the archers, the Agrianians and the light troops mixed among his cavalry. That pins the riders against the men they were circling. He sends part of the light horse round their flank and charges in column with three squadrons of Companions and the lancers (Dodge pp. 475–476). Dodge does not call the first attack a bait. He only says that Alexander opened the fight with it."
+    },
+    {
+      "title": "Pursuit and terms",
+      "units": [
+        {
+          "side": 0,
+          "label": "Infantry",
+          "kind": "infantry",
+          "points": [
+            [372, 181],
+            [375, 402]
+          ],
+          "labelAt": [390, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 475"
+            },
+            {
+              "source": 0,
+              "locator": "p. 475"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Scythians flee",
+          "points": [
+            [695, 208],
+            [830, 181],
+            [981, 159]
+          ],
+          "labelAt": [850, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [695, 386],
+            [830, 419],
+            [981, 440]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [652, 300],
+            [776, 297],
+            [911, 294]
+          ],
+          "labelAt": [770, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander carried back",
+          "points": [
+            [911, 327],
+            [695, 348],
+            [452, 354],
+            [379, 321]
+          ],
+          "labelAt": [660, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 476"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The riders cannot use their way of fighting any more, break up and flee. Dodge gives a thousand dead and a hundred and fifty prisoners, against a hundred and sixty Macedonians killed and a thousand wounded. The chase goes on in great heat. Alexander drinks foul water, falls seriously ill and has to be carried back to camp, and the pursuit stops. Soon envoys come from the Scythian king to say that raiders had acted without him. Alexander accepts this and sends the prisoners back without ransom (Dodge pp. 476–477). The directions of the flight and the pursuit are this diagram's inference."
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "slug": "malli-town-325-bce",
+  "after": "Dodge, Alexander (1890), vol. 2: the map \"Mallian Campaign\" (p. 596) and the plan \"The City of the Malli\" (p. 602), with his account after Arrian (pp. 594–607)",
+  "scaleNote": "Three drawings are placed side by side. On the left is the country, about a hundred miles from top to bottom. At the bottom right is the fight at the Hydraotes, about four times larger. At the top right is the last town, taken from the same plan and enlarged again about five times. Dodge follows Cunningham, who took the town for Multan, and his rivers run in their supposed ancient beds. He admits himself that the name Multan is hard to accept. None of his maps shows the assault, so the arrows in the town are inferred.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The country and the marches: map \"Mallian Campaign\" (p. 596); the fight at the river, the town and the citadel: plan \"The City of the Malli\" (p. 602); the campaign (pp. 594–607)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "points": [
+        [590, 324],
+        [992, 324],
+        [992, 510],
+        [590, 510]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [620, 6],
+        [992, 6],
+        [992, 308],
+        [620, 308]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Acesines",
+      "points": [
+        [401, 11],
+        [350, 62],
+        [311, 94],
+        [286, 149],
+        [244, 186],
+        [230, 214],
+        [189, 255],
+        [171, 278],
+        [143, 329],
+        [115, 361],
+        [102, 407],
+        [88, 453],
+        [42, 476],
+        [19, 508]
+      ],
+      "labelAt": [12, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Hydraotes",
+      "points": [
+        [571, 195],
+        [562, 228],
+        [529, 239],
+        [497, 262],
+        [493, 283],
+        [465, 297],
+        [437, 324],
+        [442, 347],
+        [419, 354],
+        [391, 352],
+        [396, 329],
+        [378, 324],
+        [318, 331],
+        [263, 322],
+        [249, 333],
+        [233, 356],
+        [221, 393],
+        [205, 425],
+        [207, 435],
+        [189, 458],
+        [157, 467],
+        [129, 462],
+        [102, 460],
+        [74, 485],
+        [33, 488]
+      ],
+      "labelAt": [165, 390],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Agallassa",
+      "points": [[455, 225]],
+      "labelAt": [505, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tulambo",
+      "points": [[344, 356]],
+      "labelAt": [410, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Atari",
+      "points": [[270, 402]],
+      "labelAt": [330, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Multan",
+      "points": [[120, 462]],
+      "labelAt": [130, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map p. 596"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [958, 365],
+        [938, 388],
+        [913, 413],
+        [898, 440],
+        [878, 451],
+        [863, 455],
+        [848, 465],
+        [833, 468],
+        [818, 456],
+        [788, 459],
+        [723, 458],
+        [673, 453],
+        [662, 453],
+        [643, 468],
+        [623, 488],
+        [611, 500]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Town",
+      "points": [[646, 475]],
+      "labelAt": [700, 496],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [658, 261],
+        [706, 203],
+        [760, 135],
+        [844, 75],
+        [910, 31],
+        [970, 45]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [676, 291],
+        [748, 263],
+        [844, 249],
+        [926, 207],
+        [942, 117],
+        [970, 71]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [706, 237],
+        [796, 203],
+        [850, 141],
+        [866, 69],
+        [886, 45]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Town",
+      "points": [
+        [886, 71],
+        [910, 87],
+        [918, 153],
+        [892, 207],
+        [820, 241],
+        [748, 247],
+        [802, 219],
+        [862, 165],
+        [886, 71]
+      ],
+      "labelAt": [905, 196],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Citadel",
+      "points": [
+        [726, 203],
+        [746, 165],
+        [826, 105],
+        [839, 117],
+        [815, 159],
+        [760, 196],
+        [726, 203]
+      ],
+      "labelAt": [690, 91],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 602"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the desert",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mallians",
+          "kind": "infantry",
+          "points": [
+            [447, 246],
+            [474, 232]
+          ],
+          "labelAt": [395, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 597"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander's night march",
+          "points": [
+            [318, 69],
+            [341, 101],
+            [359, 136],
+            [387, 159],
+            [426, 191],
+            [451, 219]
+          ],
+          "labelAt": [410, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 594–597"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hephaestion",
+          "points": [
+            [325, 99],
+            [309, 140],
+            [258, 205],
+            [189, 274],
+            [150, 324],
+            [134, 356]
+          ],
+          "labelAt": [270, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 594"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Perdiccas",
+          "points": [
+            [458, 230],
+            [493, 264],
+            [511, 278]
+          ],
+          "labelAt": [525, 302],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 597–598"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Alexander wants to surprise the Mallians from the side they think is safe. He sends Hephaestion down the river ahead of him and has Ptolemy follow three marches behind, to catch anyone who flees either way. He himself fills every vessel at the last water and marches about forty-five miles across the desert in a day and a night. Most of the Mallians are outside their town, unarmed. The cavalry rings it until the infantry arrives, and the citadel is stormed. Perdiccas goes on to a second town and finds it empty (Dodge pp. 594–598). Dodge takes the first town for Agallassa, modern Kot Kamalia."
+    },
+    {
+      "title": "The Hydraotes",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mallians",
+          "kind": "infantry",
+          "points": [
+            [896, 400],
+            [881, 428]
+          ],
+          "labelAt": [985, 378],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 601–602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mallians turn to fight",
+          "kind": "light",
+          "points": [
+            [796, 374],
+            [782, 420]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "p. 602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phalanx",
+          "kind": "infantry",
+          "points": [
+            [956, 422],
+            [987, 421]
+          ],
+          "labelAt": [985, 457],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander",
+          "points": [
+            [451, 229],
+            [410, 251],
+            [396, 270],
+            [378, 297],
+            [357, 324],
+            [309, 375],
+            [274, 400]
+          ],
+          "labelAt": [350, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 598–600"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [274, 405],
+            [309, 419],
+            [350, 412],
+            [373, 453],
+            [368, 476],
+            [318, 471],
+            [274, 528],
+            [261, 508],
+            [258, 462],
+            [189, 455],
+            [129, 447]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map p. 596"
+            },
+            {
+              "source": 0,
+              "locator": "p. 601"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander",
+          "points": [
+            [951, 424],
+            [933, 421],
+            [911, 415]
+          ],
+          "labelAt": [985, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "p. 602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [869, 406],
+            [861, 390],
+            [851, 371],
+            [831, 363],
+            [813, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "p. 602"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight to the town",
+          "points": [
+            [781, 398],
+            [723, 403],
+            [673, 418],
+            [646, 440],
+            [639, 463]
+          ],
+          "labelAt": [706, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 602"
+            },
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Alexander chases the fugitives over the Hydraotes, takes town after town and marches on the largest. The Mallians have left it to hold the far bank of the river. He rides into the water with the cavalry alone, and they give way. Then they see how few he has and turn on him, fifty thousand against four or five thousand by the ancient figures. He keeps his horsemen moving round them, striking where he can, until the light troops and the phalanx come into sight. The Mallians flee to the town, and the army closes round it for the night (Dodge pp. 598–603). The second Mallian line marks where they turned to fight."
+    },
+    {
+      "title": "The ladder",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mallians",
+          "kind": "infantry",
+          "points": [
+            [754, 181],
+            [818, 131]
+          ],
+          "labelAt": [690, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander",
+          "kind": "infantry",
+          "points": [
+            [940, 57],
+            [964, 105]
+          ],
+          "labelAt": [985, 41],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Perdiccas",
+          "kind": "infantry",
+          "points": [
+            [952, 225],
+            [892, 267]
+          ],
+          "labelAt": [985, 281],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [946, 87],
+            [892, 123],
+            [838, 141],
+            [808, 147]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [918, 237],
+            [886, 189],
+            [862, 177]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 603"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Next morning two columns attack, one under Alexander and one under Perdiccas. The defenders leave the town wall and crowd into the citadel, which is more than a mile round. Alexander forces a gate. Perdiccas is held up because he has no ladders. At the citadel Alexander finds the work too slow, takes one of the first two ladders and climbs up under his shield. Peucestas follows with the shield from Troy, then Leonnatus, and Abreas on the other ladder. The guards press after the king, and both ladders break (Dodge pp. 603–604). Dodge follows Cunningham in putting a branch of the river between the town and the citadel; he says that the ancient writers do not mention it."
+    },
+    {
+      "title": "The wound",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mallians",
+          "kind": "infantry",
+          "points": [
+            [738, 191],
+            [772, 171]
+          ],
+          "labelAt": [690, 206],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 604"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander",
+          "kind": "infantry",
+          "points": [[810, 135]],
+          "labelAt": [770, 61],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 604"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Over the wall",
+          "points": [
+            [898, 141],
+            [856, 131],
+            [826, 131]
+          ],
+          "labelAt": [985, 97],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 604–605"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "By a gate",
+          "points": [
+            [862, 225],
+            [820, 199],
+            [796, 171]
+          ],
+          "labelAt": [900, 266],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 605"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander stands alone on the wall as a target for everyone, and jumps down inside. With his back to the wall he kills several men, the leader among them. Abreas falls with an arrow in the forehead. Another arrow goes through Alexander's armour into his lung, and he faints. Peucestas and Leonnatus stand over him, both wounded. His men come over the wall on each other's backs and on pegs driven between the bricks, and others break a gate. They believe that the king is dead, and kill everyone in the place, women and children too. Alexander is carried back to the camp and lives (Dodge pp. 604–605). Arrian says that some writers told this story of another people, the Oxydracians."
+    }
+  ]
+}

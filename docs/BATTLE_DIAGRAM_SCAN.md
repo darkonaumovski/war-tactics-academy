@@ -297,3 +297,14 @@ These are American official histories, so the German and Japanese positions are 
 These are American and British official histories written largely from German records, so the Soviet, Polish and French sides are drawn less closely.
 
 **D11, source check, done.** The 68 studies still without a diagram were checked one by one; the results are in `docs/DIAGRAM_SOURCE_CHECK.md`. A plan good enough to draw exists for 32 of them, only a part of one for 10, and none for 26. The check proposes four drawing batches of eight studies each (E1–E4) and leaves the ten partial studies for a decision. No diagram was added in this batch.
+
+**E1, done.** The eight Alexander studies that were left. With them every study in the Alexander collection has a diagram. The plans were read on the Internet Archive, and the Macedonians are side 0 throughout. Six of the eight rest on Dodge alone, a writer of 1890 who worked from Arrian and Curtius.
+
+- **Thebes** on Dodge's plan (vol. 1, p. 213), turned on its side. The plan shows the ground only, so every camp and arrow is placed from his text. He does not mark the temple of Hercules, and the diagram says so.
+- **Halicarnassus** on Dodge's siege plan (p. 265), with a dispute switch. Dodge puts the triple gate in the north wall. W. Judeich's map in the atlas of Kromayer and Veith puts it on the Myndus road in the west, and treats Dodge's north-eastern loop as an older city wall. Judeich's three corps are fitted onto Dodge's ground by the gates and the harbour, so their places are approximate.
+- **Tyre** on Judeich's reconstruction in the same atlas (Griechische Abteilung Blatt 7, Karte 2), which marks both fleets and the breach. The course of the siege follows Dodge.
+- **Gaza** on Dodge's plan (p. 344). His three separate mounds are his own reading: the sources speak of a mound all round the city.
+- **The Persian Gate** on Dodge's plan (vol. 2, p. 402). He placed the battle at Kal-eh-Sefid and later scholars look elsewhere, so the note under the diagram says that this is not a map of a known valley.
+- **The Jaxartes** on Dodge's scheme (p. 475), turned on its side. It shows several moments at once, and they are divided among the phases.
+- **The Sogdian Rock** on Dodge's plan (p. 501). The rock has never been found, so all the ground is marked as inferred.
+- **The Mallian town** on Dodge's campaign map (p. 596) and his plan of the fight at the river (p. 602), with the town from that plan enlarged a second time. The assault on the citadel is on none of his maps and is inferred from the text.

@@ -2,6 +2,8 @@
 
 Source check of 20 December 2026 for `docs/BATTLE_DIAGRAM_SCAN.md`. After batches D0–D10, 121 of the 189 studies have a sourced battle diagram. This check looks for a plan for each of the other 68. Nothing on the site changes.
 
+**Progress:** batch E1 (Alexander, eight studies) is drawn. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
+
 ## What was checked
 
 Every plan named below was opened and looked at, page by page, on the Internet Archive. A page given as "n30" is the image number in the scan, for plates without a printed page number. The round's rule still holds: a diagram needs a plan, and the studies' texts alone are not enough.

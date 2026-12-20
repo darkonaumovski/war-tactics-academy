@@ -1,0 +1,1007 @@
+{
+  "slug": "halicarnassus-334-bce",
+  "after": "Dodge, Alexander (1890), vol. 1: the plan \"Siege of Halicarnassus\" (p. 265), with Kromayer and Veith, Schlachten-Atlas, Griechische Abteilung Blatt 6, Karte 4, \"Belagerung von Halikarnassos\"",
+  "scaleNote": "Laid out after Dodge's plan, with north at the top, the sea to the south and a mile equal to about a third of the frame. The second reading puts the three Macedonian corps of the atlas map, drawn by W. Judeich, on the same ground. They were fitted by the gates, the harbour and the northern corner of the wall, so their places are approximate. Myndus lies off the plan to the west.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The walls, the citadels, the siege towers, the new wall and the Macedonian posts: plans pp. 263 and 265; the siege (pp. 262–268)"
+    },
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The second reading: Griechische Abteilung Blatt 6, Karte 4, \"Belagerung von Halikarnassos\", by W. Judeich, 1:50,000"
+    }
+  ],
+  "dispute": {
+    "question": "Where were the triple gate and the eastern wall?",
+    "options": [
+      {
+        "id": "dodge",
+        "label": "Dodge: gate on the north side",
+        "note": "Dodge marks the triple gate in the long north wall, and the city wall runs far out round the hills in the north-east. He draws Macedonian posts all round that corner, with the siege towers against its western face.",
+        "refs": [
+          {
+            "source": 0,
+            "locator": "plan p. 265"
+          },
+          {
+            "source": 0,
+            "locator": "pp. 265–267"
+          }
+        ]
+      },
+      {
+        "id": "kromayer",
+        "label": "Judeich: gate on the Myndus road",
+        "note": "In the atlas of Kromayer and Veith, Judeich marks the Tripylon, the triple gate, at the western end, where the road to Myndus leaves. Ptolemy stands before it, Perdiccas at the northern corner and Philotas at the gate toward Mylasa. The loop in the north-east is marked as an older city wall.",
+        "refs": [
+          {
+            "source": 1,
+            "locator": "Griech. Abt. Blatt 6, Karte 4"
+          }
+        ]
+      }
+    ]
+  },
+  "terrain": [
+    {
+      "kind": "sea",
+      "points": [
+        [115, 568],
+        [170, 565],
+        [225, 585],
+        [278, 570],
+        [263, 600],
+        [115, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "points": [
+        [330, 600],
+        [345, 568],
+        [375, 558],
+        [420, 583],
+        [458, 548],
+        [443, 523],
+        [455, 500],
+        [490, 488],
+        [508, 515],
+        [530, 505],
+        [578, 503],
+        [535, 485],
+        [535, 458],
+        [555, 430],
+        [620, 430],
+        [640, 438],
+        [630, 465],
+        [645, 450],
+        [665, 473],
+        [630, 508],
+        [670, 508],
+        [695, 493],
+        [715, 508],
+        [750, 510],
+        [783, 540],
+        [760, 570],
+        [805, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [430, 555],
+        [400, 538],
+        [378, 528],
+        [365, 535],
+        [318, 520],
+        [318, 500],
+        [339, 495],
+        [338, 478],
+        [315, 413],
+        [335, 368],
+        [375, 288],
+        [391, 255],
+        [413, 243],
+        [420, 265],
+        [455, 273],
+        [475, 263],
+        [485, 284],
+        [608, 293],
+        [653, 253],
+        [659, 230],
+        [685, 233],
+        [693, 213],
+        [688, 193],
+        [710, 180],
+        [720, 140],
+        [738, 135],
+        [738, 80],
+        [755, 70],
+        [756, 40],
+        [784, 40],
+        [788, 85],
+        [800, 88],
+        [800, 105],
+        [813, 105],
+        [820, 140],
+        [838, 153],
+        [835, 173],
+        [823, 178],
+        [820, 213],
+        [808, 263],
+        [818, 338],
+        [825, 373],
+        [795, 403],
+        [755, 410],
+        [750, 508],
+        [715, 508],
+        [695, 493],
+        [670, 508],
+        [640, 528],
+        [615, 520],
+        [630, 508],
+        [665, 473],
+        [645, 450],
+        [630, 465],
+        [640, 438],
+        [620, 430],
+        [555, 430],
+        [535, 458],
+        [535, 485],
+        [578, 503],
+        [530, 505],
+        [508, 515],
+        [490, 488],
+        [455, 500],
+        [443, 523],
+        [458, 548],
+        [430, 555]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "dodge"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [430, 555],
+        [400, 538],
+        [378, 528],
+        [365, 535],
+        [318, 520],
+        [318, 500],
+        [339, 495],
+        [338, 478],
+        [315, 413],
+        [335, 368],
+        [375, 288],
+        [391, 255],
+        [413, 243],
+        [420, 265],
+        [455, 273],
+        [475, 263],
+        [485, 284],
+        [608, 293],
+        [653, 253],
+        [659, 230],
+        [685, 233],
+        [693, 213],
+        [688, 193],
+        [710, 180],
+        [720, 140],
+        [738, 135],
+        [738, 80],
+        [755, 70],
+        [756, 40],
+        [784, 40],
+        [788, 85],
+        [765, 138],
+        [715, 183],
+        [703, 313],
+        [717, 315],
+        [710, 343],
+        [715, 383],
+        [705, 393],
+        [723, 408],
+        [748, 433],
+        [738, 505],
+        [715, 508],
+        [695, 493],
+        [670, 508],
+        [640, 528],
+        [615, 520],
+        [630, 508],
+        [665, 473],
+        [645, 450],
+        [630, 465],
+        [640, 438],
+        [620, 430],
+        [555, 430],
+        [535, 458],
+        [535, 485],
+        [578, 503],
+        [530, 505],
+        [508, 515],
+        [490, 488],
+        [455, 500],
+        [443, 523],
+        [458, 548],
+        [430, 555]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "Griech. Abt. Blatt 6, Karte 4"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "kromayer"
+    },
+    {
+      "kind": "coast",
+      "points": [
+        [715, 183],
+        [703, 313],
+        [717, 315],
+        [710, 343],
+        [715, 383],
+        [705, 393],
+        [723, 408],
+        [748, 433],
+        [738, 505]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "dodge"
+    },
+    {
+      "kind": "road",
+      "label": "Older wall",
+      "points": [
+        [788, 85],
+        [800, 88],
+        [800, 105],
+        [813, 105],
+        [820, 140],
+        [838, 153],
+        [835, 173],
+        [823, 178],
+        [820, 213],
+        [808, 263],
+        [818, 338],
+        [825, 373],
+        [795, 403],
+        [755, 410],
+        [750, 508]
+      ],
+      "labelAt": [925, 235],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "Griech. Abt. Blatt 6, Karte 4"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "kromayer"
+    },
+    {
+      "kind": "road",
+      "label": "To Myndus",
+      "points": [
+        [115, 337],
+        [220, 350],
+        [334, 374]
+      ],
+      "labelAt": [125, 378],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Mylasa",
+      "points": [
+        [723, 407],
+        [745, 390],
+        [795, 382],
+        [820, 353],
+        [835, 283],
+        [870, 243]
+      ],
+      "labelAt": [985, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Salmakis",
+      "points": [[418, 535]],
+      "labelAt": [345, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Royal citadel",
+      "points": [[629, 518]],
+      "labelAt": [640, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Acropolis",
+      "points": [
+        [391, 258],
+        [413, 245],
+        [420, 265],
+        [455, 274],
+        [475, 265],
+        [485, 285],
+        [508, 290],
+        [485, 313],
+        [450, 318],
+        [405, 303],
+        [378, 289],
+        [391, 258]
+      ],
+      "labelAt": [440, 240],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Triple gate",
+      "points": [[555, 289]],
+      "labelAt": [530, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 265"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "dodge"
+    },
+    {
+      "kind": "town",
+      "label": "Triple gate",
+      "points": [[334, 372]],
+      "labelAt": [300, 415],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "Griech. Abt. Blatt 6, Karte 4"
+        }
+      ],
+      "confidence": "reconstructed",
+      "variant": "kromayer"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Investment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Memnon and the garrison",
+          "kind": "infantry",
+          "points": [
+            [495, 363],
+            [575, 363]
+          ],
+          "labelAt": [520, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 262–263"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's camp",
+          "kind": "infantry",
+          "points": [
+            [848, 62],
+            [869, 148]
+          ],
+          "labelAt": [985, 178],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 264–265"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "dodge"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's camp",
+          "kind": "infantry",
+          "points": [
+            [890, 413],
+            [890, 473]
+          ],
+          "labelAt": [985, 402],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Sortie",
+          "points": [
+            [740, 395],
+            [795, 380],
+            [820, 343],
+            [835, 273]
+          ],
+          "labelAt": [770, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Attempt on Myndus",
+          "points": [
+            [795, 13],
+            [670, 43],
+            [470, 143],
+            [295, 253],
+            [115, 313]
+          ],
+          "labelAt": [430, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Help by sea",
+          "points": [
+            [588, 473],
+            [583, 533],
+            [525, 568],
+            [475, 598]
+          ],
+          "labelAt": [600, 592],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 264"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Memnon has filled the last great Persian base on the Aegean with troops and stores, dug a wide ditch on the landward sides and kept warships in the harbour. As Alexander comes up to the gate toward Mylasa the garrison sallies out and is driven back. He then leads a strong force round by the north to Myndus, which has offered to open its gates. It does not, and help comes there from Halicarnassus by sea. Alexander returns to the north-east side (Dodge pp. 262–265). The plan does not show these routes, which are this diagram's inference."
+    },
+    {
+      "title": "The ditch and the breach",
+      "units": [
+        {
+          "side": 0,
+          "label": "Alexander's lines",
+          "kind": "infantry",
+          "points": [
+            [600, 213],
+            [644, 179],
+            [678, 118],
+            [710, 40],
+            [773, 17],
+            [848, 62],
+            [869, 148],
+            [872, 215]
+          ],
+          "labelAt": [590, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "dodge"
+        },
+        {
+          "side": 0,
+          "label": "Philotas",
+          "kind": "infantry",
+          "points": [
+            [745, 288],
+            [745, 373]
+          ],
+          "labelAt": [825, 345],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Perdiccas",
+          "kind": "infantry",
+          "points": [
+            [655, 118],
+            [695, 48]
+          ],
+          "labelAt": [590, 90],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Ptolemy",
+          "kind": "infantry",
+          "points": [
+            [295, 323],
+            [295, 383]
+          ],
+          "labelAt": [240, 325],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Siege towers",
+          "kind": "artillery",
+          "points": [
+            [726, 77],
+            [718, 107],
+            [711, 134]
+          ],
+          "labelAt": [555, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 265–266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "New wall",
+          "kind": "infantry",
+          "points": [
+            [758, 70],
+            [769, 93],
+            [764, 120],
+            [748, 142],
+            [728, 138]
+          ],
+          "labelAt": [820, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "City tower",
+          "kind": "artillery",
+          "points": [[723, 180]],
+          "labelAt": [785, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Night sortie",
+          "points": [
+            [745, 158],
+            [708, 158],
+            [685, 128]
+          ],
+          "labelAt": [560, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 265"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Under cover of sheds the Macedonians fill the ditch, forty-five feet wide, and roll up towers and rams. The garrison builds a tower a hundred and fifty feet high and sallies by night to burn the engines, without success. Two soldiers of the phalanx attack the wall on their own for a wager of courage and start a general fight. Two towers and the wall between them have fallen by then, and the defenders close the gap with a new curved wall behind it. From the old wall on both sides they can shoot into the backs of anyone who attacks it (Dodge pp. 265–266)."
+    },
+    {
+      "title": "The great sortie",
+      "units": [
+        {
+          "side": 0,
+          "label": "Alexander's lines",
+          "kind": "infantry",
+          "points": [
+            [600, 213],
+            [644, 179],
+            [678, 118],
+            [710, 40],
+            [773, 17],
+            [848, 62],
+            [869, 148],
+            [872, 215]
+          ],
+          "labelAt": [590, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "dodge"
+        },
+        {
+          "side": 0,
+          "label": "Philotas",
+          "kind": "infantry",
+          "points": [
+            [745, 288],
+            [745, 373]
+          ],
+          "labelAt": [825, 345],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Perdiccas",
+          "kind": "infantry",
+          "points": [
+            [655, 118],
+            [695, 48]
+          ],
+          "labelAt": [590, 90],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Ptolemy",
+          "kind": "infantry",
+          "points": [
+            [295, 323],
+            [295, 383]
+          ],
+          "labelAt": [240, 325],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Siege towers",
+          "kind": "artillery",
+          "points": [
+            [726, 77],
+            [718, 107],
+            [711, 134]
+          ],
+          "labelAt": [555, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 265–266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "New wall",
+          "kind": "infantry",
+          "points": [
+            [758, 70],
+            [769, 93],
+            [764, 120],
+            [748, 142],
+            [728, 138]
+          ],
+          "labelAt": [820, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ephialtes",
+          "points": [
+            [760, 108],
+            [728, 109],
+            [690, 115]
+          ],
+          "labelAt": [575, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "From the triple gate",
+          "points": [
+            [555, 303],
+            [558, 273],
+            [580, 233]
+          ],
+          "labelAt": [440, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 265"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "dodge"
+        },
+        {
+          "side": 1,
+          "label": "From the triple gate",
+          "points": [
+            [355, 375],
+            [325, 365],
+            [300, 353]
+          ],
+          "labelAt": [300, 447],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 6, Karte 4"
+            },
+            {
+              "source": 0,
+              "locator": "p. 267"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        }
+      ],
+      "text": "The defenders make one last effort to burn the siege works, from two places at once. At the breach Ephialtes drives in the young soldiers on guard, until the veterans of Philip close up around the king and Ephialtes is killed. The other party comes out by the triple gate, where a Ptolemy, not the son of Lagus, is posted. It too is beaten, a bridge over the ditch breaks under the fugitives, and the gates are shut on many of their own men. Alexander sounds the recall, hoping that the city will surrender (Dodge p. 267). Where the triple gate stood is disputed, and the two readings can be switched."
+    },
+    {
+      "title": "Fire and withdrawal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison in Salmakis",
+          "kind": "infantry",
+          "points": [
+            [390, 525],
+            [420, 523]
+          ],
+          "labelAt": [300, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Garrison in the citadel",
+          "kind": "infantry",
+          "points": [
+            [620, 510],
+            [643, 510]
+          ],
+          "labelAt": [770, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [525, 373],
+            [475, 443],
+            [425, 510]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [625, 343],
+            [650, 418],
+            [638, 498]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Macedonians enter",
+          "points": [
+            [700, 108],
+            [740, 113],
+            [685, 253],
+            [595, 323]
+          ],
+          "labelAt": [560, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 268"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "That night Orontobates and Memnon set fire to their great tower and to the houses near the wall, and withdraw to Salmakis and to the royal citadel on the island. The Macedonians come in and try to put the fire out. Alexander has no time to besiege the two strongholds. He razes what is left of the city, leaves another Ptolemy with three thousand foot and two hundred horse to watch them, and gives Caria to Ada (Dodge p. 268). Diodorus says that Memnon shipped most of his force to Cos. The routes of the withdrawal are this diagram's inference."
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "slug": "tyre",
+  "after": "Kromayer and Veith, Schlachten-Atlas, Griechische Abteilung Blatt 7, Karte 2, \"Tyros, Rekonstruktion\", with Dodge, Alexander (1890), vol. 1 (pp. 327–341)",
+  "scaleNote": "Laid out after the atlas's reconstruction by W. Judeich, with north at the top and the mole nearly a kilometre long. The coast has changed a great deal since: sand has gathered against Alexander's mole and joined the island to the land. Dodge's own plan (p. 329) has the same two harbours and the mole but a different shore line. The fleets and the breach stand where the atlas marks them. The other movements come from Dodge's text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The island, the harbours, the mole, the two fleets and the breach: Griechische Abteilung Blatt 7, Karte 2, \"Tyros, Rekonstruktion\", by W. Judeich, 1:25,000"
+    },
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The course of the siege (pp. 327–341); plan \"Tyre\" (p. 329) as a check on the harbours and the mole"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "points": [
+        [0, 0],
+        [1000, 0],
+        [1000, 600],
+        [0, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Griech. Abt. Blatt 7, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Mainland",
+      "points": [
+        [858, 0],
+        [843, 48],
+        [812, 111],
+        [775, 175],
+        [751, 223],
+        [749, 281],
+        [746, 307],
+        [770, 371],
+        [799, 413],
+        [807, 477],
+        [820, 530],
+        [836, 600],
+        [1000, 600],
+        [1000, 0]
+      ],
+      "labelAt": [985, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Griech. Abt. Blatt 7, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Tyre",
+      "points": [
+        [206, 133],
+        [235, 103],
+        [283, 66],
+        [312, 74],
+        [336, 73],
+        [346, 87],
+        [362, 101],
+        [389, 119],
+        [386, 127],
+        [362, 111],
+        [349, 112],
+        [352, 143],
+        [359, 172],
+        [383, 193],
+        [404, 180],
+        [412, 159],
+        [410, 138],
+        [415, 128],
+        [420, 148],
+        [423, 175],
+        [463, 207],
+        [473, 228],
+        [483, 265],
+        [481, 286],
+        [497, 334],
+        [497, 358],
+        [490, 355],
+        [481, 313],
+        [468, 281],
+        [447, 294],
+        [457, 345],
+        [420, 360],
+        [378, 368],
+        [346, 384],
+        [343, 400],
+        [362, 429],
+        [333, 498],
+        [349, 551],
+        [350, 580],
+        [312, 591],
+        [301, 551],
+        [269, 514],
+        [276, 493],
+        [275, 466],
+        [237, 443],
+        [261, 403],
+        [261, 382],
+        [244, 371],
+        [235, 339],
+        [256, 302],
+        [248, 281],
+        [211, 252],
+        [222, 201],
+        [214, 175],
+        [206, 133]
+      ],
+      "labelAt": [290, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Griech. Abt. Blatt 7, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Agenor's temple",
+      "points": [[314, 220]],
+      "labelAt": [300, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Griech. Abt. Blatt 7, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Palace",
+      "points": [[283, 343]],
+      "labelAt": [255, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Griech. Abt. Blatt 7, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Refusal and the mole",
+      "units": [
+        {
+          "side": 0,
+          "label": "Alexander's army",
+          "kind": "infantry",
+          "points": [
+            [797, 191],
+            [797, 270]
+          ],
+          "labelAt": [985, 300],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 328–330"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Tyrians",
+          "kind": "infantry",
+          "points": [
+            [447, 196],
+            [464, 212],
+            [474, 236],
+            [482, 268]
+          ],
+          "labelAt": [400, 310],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 330–331"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The mole",
+          "points": [
+            [750, 231],
+            [664, 231],
+            [579, 231]
+          ],
+          "labelAt": [675, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 329–330"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tyrian ships",
+          "points": [
+            [404, 122],
+            [479, 138],
+            [558, 191]
+          ],
+          "labelAt": [560, 130],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 330"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [473, 355],
+            [521, 323],
+            [569, 265]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 330"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The people of Tyre have left the old town on the coast for the walled island, half a mile out, and will not let Alexander in. He has no ships, so he decides to build a mole across the strait, about two hundred feet wide. The stones come from the old town and the piles from Lebanon. Near the shore the work goes quickly. In the deeper water near the city the workers come under fire from the walls and are attacked by Tyrian ships, and Alexander has two towers built at the end of the mole to protect them (Dodge pp. 328–330)."
+    },
+    {
+      "title": "Fireship",
+      "units": [
+        {
+          "side": 1,
+          "label": "Tyrians",
+          "kind": "infantry",
+          "points": [
+            [447, 196],
+            [464, 212],
+            [474, 236],
+            [482, 268]
+          ],
+          "labelAt": [400, 310],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 330–331"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Two towers",
+          "kind": "artillery",
+          "points": [
+            [579, 223],
+            [579, 241]
+          ],
+          "labelAt": [590, 285],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 330–331"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The mole",
+          "points": [
+            [750, 231],
+            [664, 231],
+            [587, 231]
+          ],
+          "labelAt": [690, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 330"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fireship, towed by triremes",
+          "points": [
+            [404, 122],
+            [447, 117],
+            [510, 159],
+            [569, 217]
+          ],
+          "labelAt": [570, 100],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 331"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "To Sidon for ships",
+          "points": [
+            [781, 196],
+            [818, 127],
+            [842, 58],
+            [850, 8]
+          ],
+          "labelAt": [985, 235],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 332"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Tyrians fill an old horse transport with pitch, dry wood and sulphur and weight its stern so that the bow will ride up on the mole. On a day of strong north-west wind two triremes tow it in and let it go. The towers and the engines burn, while shots from the ships and the walls keep the Macedonians from putting out the fire. Alexander starts a wider mole, and goes to Sidon to collect a fleet, because he sees that he cannot take the city while Tyre holds the sea (Dodge pp. 331–332). The atlas draws only one line for the mole."
+    },
+    {
+      "title": "Command of the sea",
+      "units": [
+        {
+          "side": 0,
+          "label": "The mole",
+          "kind": "infantry",
+          "points": [
+            [750, 222],
+            [497, 222],
+            [497, 240],
+            [750, 240],
+            [750, 222]
+          ],
+          "labelAt": [620, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 337"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cypriot fleet",
+          "kind": "ships",
+          "points": [
+            [463, 13],
+            [487, 40],
+            [505, 74]
+          ],
+          "labelAt": [600, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 334"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phoenician fleet",
+          "kind": "ships",
+          "points": [
+            [487, 498],
+            [558, 451]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 334"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Midday sortie",
+          "points": [
+            [404, 122],
+            [447, 101],
+            [479, 77]
+          ],
+          "labelAt": [590, 110],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 336"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander rows round the island",
+          "points": [
+            [479, 506],
+            [383, 591],
+            [267, 588],
+            [177, 440],
+            [177, 148],
+            [261, 37],
+            [373, 58]
+          ],
+          "labelAt": [610, 580],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 336–337"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Phoenician cities and Cyprus send Alexander more than two hundred ships, about three times as many as Tyre has. The Tyrians decline battle and block their harbours. The Cypriots lie off the northern harbour and the Phoenicians off the southern one, with Alexander's tent on that side of the mole. One midday, behind a screen of sails, thirteen Tyrian ships come out and sink or damage many of the Cypriot ships, whose crews are ashore. Alexander mans what he can in the south, rows round the whole island and catches them from behind (Dodge pp. 332–337). The diagram draws his course only in outline."
+    },
+    {
+      "title": "Assault from the sea",
+      "units": [
+        {
+          "side": 0,
+          "label": "The mole",
+          "kind": "infantry",
+          "points": [
+            [750, 222],
+            [497, 222],
+            [497, 240],
+            [750, 240],
+            [750, 222]
+          ],
+          "labelAt": [620, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 337"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cypriot fleet",
+          "kind": "ships",
+          "points": [
+            [463, 13],
+            [487, 40],
+            [505, 74]
+          ],
+          "labelAt": [600, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "p. 334"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "The breach",
+          "kind": "ships",
+          "points": [
+            [365, 400],
+            [410, 376]
+          ],
+          "labelAt": [325, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 338–339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Last stand",
+          "kind": "infantry",
+          "points": [
+            [288, 239],
+            [341, 239]
+          ],
+          "labelAt": [395, 285],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [521, 472],
+            [495, 456],
+            [404, 402]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Griech. Abt. Blatt 7, Karte 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Phoenicians force the harbour",
+          "points": [
+            [542, 456],
+            [510, 403],
+            [473, 329]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [473, 48],
+            [426, 95],
+            [378, 154]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [375, 374],
+            [293, 352],
+            [304, 260]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 339"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The wall by the mole is too strong for the engines. Rams on ships find a weaker place on the side toward Egypt and the open sea. A first assault is thrown back. Three days later, in calm weather, the breach is widened, and the shield-bearing guards and the brigade of Coenus cross on bridges from two ships. Admetus is the first to be killed. Meanwhile the fleets break into both harbours. The Tyrians make a last stand near the temple of Agenor. Dodge counts eight thousand killed, two thousand hanged on the shore and some thirty thousand sold as slaves (Dodge pp. 337–340)."
+    }
+  ]
+}

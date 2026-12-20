@@ -117,6 +117,14 @@ import bagration from "./diagrams/bagration.json" with { type: "json" };
 import berlin1945 from "./diagrams/berlin-1945.json" with { type: "json" };
 import poland1939 from "./diagrams/poland-1939.json" with { type: "json" };
 import france1940 from "./diagrams/france-1940.json" with { type: "json" };
+import thebes335Bce from "./diagrams/thebes-335-bce.json" with { type: "json" };
+import halicarnassus334Bce from "./diagrams/halicarnassus-334-bce.json" with { type: "json" };
+import tyre from "./diagrams/tyre.json" with { type: "json" };
+import gaza332Bce from "./diagrams/gaza-332-bce.json" with { type: "json" };
+import persianGate from "./diagrams/persian-gate.json" with { type: "json" };
+import jaxartes from "./diagrams/jaxartes.json" with { type: "json" };
+import sogdianRock from "./diagrams/sogdian-rock.json" with { type: "json" };
+import malliTown325Bce from "./diagrams/malli-town-325-bce.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -243,4 +251,12 @@ export const diagrams = [
   berlin1945,
   poland1939,
   france1940,
+  thebes335Bce,
+  halicarnassus334Bce,
+  tyre,
+  gaza332Bce,
+  persianGate,
+  jaxartes,
+  sogdianRock,
+  malliTown325Bce,
 ];

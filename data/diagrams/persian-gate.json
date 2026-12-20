@@ -1,0 +1,988 @@
+{
+  "slug": "persian-gate",
+  "after": "Dodge, Alexander (1890), vol. 2: the plan \"Operations at Persian Gates\" (p. 402), with his account after Arrian and Curtius (pp. 400–408)",
+  "scaleNote": "Laid out after Dodge's plan, which has no scale and no north point. The site of the battle is disputed. Dodge put it at Kal-eh-Sefid, east of Falhiyan. Later scholars look elsewhere: Stein at the Tang-e Khas and Livius in the Tang-e Meyran. So the hills and the defile here show how Dodge understood the action. They are not a map of a known valley. The hills are drawn only as general shapes.",
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 2",
+      "url": "https://archive.org/details/alexanderhistory02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The defile, the wall, both camps, the routes and the positions at dawn: plan \"Operations at Persian Gates\" (p. 402); the course of the action (pp. 400–408)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "points": [
+        [247, 92],
+        [265, 70],
+        [291, 64],
+        [313, 78],
+        [320, 97],
+        [298, 116],
+        [265, 113],
+        [247, 92]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [226, 220],
+        [248, 193],
+        [280, 186],
+        [308, 203],
+        [317, 226],
+        [290, 250],
+        [248, 246],
+        [226, 220]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [338, 226],
+        [361, 199],
+        [393, 192],
+        [421, 209],
+        [430, 232],
+        [402, 256],
+        [361, 253],
+        [338, 226]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [451, 268],
+        [477, 239],
+        [513, 232],
+        [545, 250],
+        [555, 276],
+        [524, 301],
+        [477, 298],
+        [451, 268]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [543, 82],
+        [563, 60],
+        [590, 55],
+        [614, 69],
+        [622, 88],
+        [598, 107],
+        [563, 104],
+        [543, 82]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [649, 235],
+        [674, 206],
+        [708, 198],
+        [737, 217],
+        [747, 242],
+        [718, 268],
+        [674, 264],
+        [649, 235]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [808, 198],
+        [831, 171],
+        [863, 165],
+        [890, 181],
+        [900, 205],
+        [872, 228],
+        [831, 225],
+        [808, 198]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [851, 332],
+        [874, 306],
+        [906, 299],
+        [933, 316],
+        [942, 339],
+        [915, 363],
+        [874, 359],
+        [851, 332]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [634, 381],
+        [654, 359],
+        [682, 354],
+        [706, 368],
+        [714, 387],
+        [690, 406],
+        [654, 403],
+        [634, 381]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [524, 522],
+        [540, 504],
+        [561, 500],
+        [579, 511],
+        [585, 526],
+        [567, 541],
+        [540, 539],
+        [524, 522]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [674, 540],
+        [698, 515],
+        [732, 509],
+        [762, 525],
+        [771, 546],
+        [742, 567],
+        [698, 564],
+        [674, 540]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [201, 467],
+        [229, 442],
+        [267, 436],
+        [300, 451],
+        [311, 473],
+        [278, 494],
+        [229, 491],
+        [201, 467]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [305, 479],
+        [329, 454],
+        [363, 448],
+        [393, 464],
+        [402, 485],
+        [373, 506],
+        [329, 503],
+        [305, 479]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "The defile",
+      "points": [
+        [24, 291],
+        [61, 314],
+        [91, 305],
+        [131, 336],
+        [174, 334],
+        [180, 387],
+        [201, 400],
+        [226, 384],
+        [274, 351],
+        [280, 378],
+        [299, 354],
+        [311, 381],
+        [332, 357],
+        [338, 387],
+        [360, 375],
+        [384, 390],
+        [409, 384],
+        [433, 412],
+        [476, 424],
+        [512, 418],
+        [561, 439],
+        [634, 456],
+        [680, 441],
+        [704, 473],
+        [726, 450],
+        [735, 476],
+        [753, 453],
+        [765, 482],
+        [790, 459],
+        [790, 509],
+        [808, 522],
+        [829, 509],
+        [820, 549],
+        [872, 549],
+        [890, 573]
+      ],
+      "labelAt": [40, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 402"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Into the Zagros",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persians at the wall",
+          "kind": "infantry",
+          "points": [
+            [488, 392],
+            [463, 450]
+          ],
+          "labelAt": [470, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [549, 382],
+            [564, 406],
+            [564, 439],
+            [543, 476],
+            [512, 485],
+            [500, 461],
+            [506, 424],
+            [524, 393],
+            [549, 382]
+          ],
+          "labelAt": [600, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander",
+          "points": [
+            [24, 278],
+            [64, 299],
+            [104, 323],
+            [158, 320]
+          ],
+          "labelAt": [80, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 400–401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Parmenio, by the longer road",
+          "points": [
+            [24, 586],
+            [378, 592],
+            [744, 592],
+            [976, 592]
+          ],
+          "labelAt": [480, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 400–401"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander divides the army. Parmenio takes the baggage, the siege train and the heavier troops by the road along the foothills to the south. The king marches through the mountains with the Companions, the lighter part of the infantry, the archers and the Agrianians. On the fifth day he comes to the pass. The satrap Ariobarzanes has built a wall across it. Dodge repeats the ancient figure of forty thousand foot and seven hundred horse, which has been questioned since (Dodge pp. 400–401). Parmenio's road is off the plan, and its line at the foot of the frame is only a reminder."
+    },
+    {
+      "title": "Ambush in the defile",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persians at the wall",
+          "kind": "infantry",
+          "points": [
+            [488, 392],
+            [463, 450]
+          ],
+          "labelAt": [590, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [549, 382],
+            [564, 406],
+            [564, 439],
+            [543, 476],
+            [512, 485],
+            [500, 461],
+            [506, 424],
+            [524, 393],
+            [549, 382]
+          ],
+          "labelAt": [620, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persians on the heights",
+          "kind": "infantry",
+          "points": [
+            [329, 332],
+            [402, 354]
+          ],
+          "labelAt": [370, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 402–403"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Persians on the southern side",
+          "kind": "light",
+          "points": [
+            [341, 430],
+            [415, 445]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 402–403"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Camp",
+          "kind": "infantry",
+          "points": [
+            [128, 291],
+            [141, 305],
+            [137, 332],
+            [113, 363],
+            [91, 363],
+            [85, 345],
+            [97, 314],
+            [113, 296],
+            [128, 291]
+          ],
+          "labelAt": [112, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Up the defile",
+          "points": [
+            [182, 351],
+            [198, 390],
+            [226, 376],
+            [274, 345],
+            [354, 369],
+            [430, 404]
+          ],
+          "labelAt": [300, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 402–403"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [421, 425],
+            [354, 397],
+            [274, 387],
+            [213, 415],
+            [158, 387]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 403"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Persians let the column come on until it is in the narrowest part, where hardly three men can walk side by side. Then stones, arrows and great boulders come down from both sides, from an enemy the Macedonians cannot see or reach. They try to climb the rock walls and fail. Alexander has the retreat sounded and goes back to his camp, some four miles from the wall, leaving his dead behind (Dodge pp. 402–405). The plan marks no troops on the heights, and their places are this diagram's inference."
+    },
+    {
+      "title": "Night march",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persians at the wall",
+          "kind": "infantry",
+          "points": [
+            [488, 392],
+            [463, 450]
+          ],
+          "labelAt": [470, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [549, 382],
+            [564, 406],
+            [564, 439],
+            [543, 476],
+            [512, 485],
+            [500, 461],
+            [506, 424],
+            [524, 393],
+            [549, 382]
+          ],
+          "labelAt": [600, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Craterus",
+          "kind": "infantry",
+          "points": [
+            [128, 291],
+            [141, 305],
+            [137, 332],
+            [113, 363],
+            [91, 363],
+            [85, 345],
+            [97, 314],
+            [113, 296],
+            [128, 291]
+          ],
+          "labelAt": [112, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Alexander's route",
+          "points": [
+            [172, 332],
+            [195, 284],
+            [221, 262],
+            [189, 201],
+            [216, 156],
+            [274, 134],
+            [323, 76],
+            [332, 46],
+            [354, 64],
+            [396, 61],
+            [415, 88],
+            [445, 55],
+            [476, 67],
+            [524, 70],
+            [537, 34],
+            [567, 18],
+            [622, 24],
+            [656, 58],
+            [649, 88],
+            [671, 101],
+            [689, 79],
+            [726, 113],
+            [765, 118],
+            [784, 143],
+            [765, 174],
+            [790, 192],
+            [762, 229],
+            [805, 253],
+            [778, 296],
+            [793, 317],
+            [768, 332]
+          ],
+          "labelAt": [330, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 404–406"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "To the bridge",
+          "points": [
+            [768, 118],
+            [860, 116],
+            [915, 76],
+            [973, 37]
+          ],
+          "labelAt": [960, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 406"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A Lycian who has herded flocks in these mountains for years offers to show a way round. Craterus stays in the camp with two brigades, lights many fires and waits for the sound of Alexander's trumpets. Alexander sets out by night with his best troops and three days' food, along goat tracks in deep snow. A ravine holds him up until daylight. From the far side of the range he sends Philotas, Amyntas and Coenus ahead to bridge the Araxes, waits for the second night and turns back toward the Persian rear (Dodge pp. 403–406). The story of the guide has been doubted, because it is so like the one told of Thermopylae."
+    },
+    {
+      "title": "Attack from two sides",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persians at the wall",
+          "kind": "infantry",
+          "points": [
+            [488, 392],
+            [463, 450]
+          ],
+          "labelAt": [360, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [549, 382],
+            [564, 406],
+            [564, 439],
+            [543, 476],
+            [512, 485],
+            [500, 461],
+            [506, 424],
+            [524, 393],
+            [549, 382]
+          ],
+          "labelAt": [520, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ariobarzanes",
+          "kind": "infantry",
+          "points": [
+            [607, 421],
+            [576, 485]
+          ],
+          "labelAt": [765, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alexander",
+          "kind": "infantry",
+          "points": [
+            [633, 458],
+            [604, 512]
+          ],
+          "labelAt": [700, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ptolemy",
+          "kind": "infantry",
+          "points": [
+            [587, 308],
+            [584, 354]
+          ],
+          "labelAt": [650, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [517, 534],
+            [535, 549]
+          ],
+          "labelAt": [455, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Camp",
+          "kind": "infantry",
+          "points": [
+            [128, 291],
+            [141, 305],
+            [137, 332],
+            [113, 363],
+            [91, 363],
+            [85, 345],
+            [97, 314],
+            [113, 296],
+            [128, 291]
+          ],
+          "labelAt": [112, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 404"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Craterus",
+          "points": [
+            [174, 351],
+            [195, 372],
+            [268, 332],
+            [378, 363],
+            [460, 412]
+          ],
+          "labelAt": [230, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [582, 357],
+            [564, 387]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [521, 531],
+            [515, 491]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "p. 407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [768, 332],
+            [753, 387],
+            [723, 448],
+            [695, 479],
+            [646, 497]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 402"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 406–407"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Escape",
+          "points": [
+            [601, 491],
+            [671, 528],
+            [799, 564]
+          ],
+          "labelAt": [735, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 408"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander takes the Persian outposts in the dark one after another and reaches the rear of the camp unseen. At dawn the trumpets sound. Ariobarzanes hardly has time to form two lines. Alexander attacks them in front, the cavalry comes round their right, and Ptolemy breaks into the camp with three thousand foot. Craterus climbs the wall on the other side. The Persians are cut down or fall from the cliffs. Ariobarzanes gets through with a few men, finds Persepolis closed to him and, in Dodge's account, dies fighting. Arrian only has him escape into the hills (Dodge pp. 406–408). The line of his escape is inferred."
+    }
+  ]
+}

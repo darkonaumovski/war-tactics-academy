@@ -1,0 +1,599 @@
+{
+  "slug": "gaza-332-bce",
+  "after": "Dodge, Alexander (1890), vol. 1: the plan \"Gaza\" (p. 344), with his account after Arrian (pp. 343–347)",
+  "scaleNote": "Laid out after Dodge's plan, with the sea to the west and the south side, where Alexander camped, at the bottom. The plan is not to scale: Dodge puts the city some two miles from the sea. The sources speak of a mound all round the city. Dodge thinks that this would have been useless labour and draws three separate mounds on the south side, where the engines stood. That is his reading, not the only one.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore Ayrault Dodge, Alexander: A History of the Origin and Growth of the Art of War (Boston: Houghton Mifflin, 1890), vol. 1",
+      "url": "https://archive.org/details/alexanderhistory01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The hill, the wall, the three mounds and the ring of Macedonian posts: plan \"Gaza\" (p. 344); the siege (pp. 343–347)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Sea",
+      "points": [
+        [0, 0],
+        [90, 0],
+        [91, 18],
+        [100, 120],
+        [100, 240],
+        [128, 305],
+        [106, 420],
+        [112, 525],
+        [116, 600],
+        [0, 600]
+      ],
+      "labelAt": [40, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 344"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [673, 75],
+        [763, 93],
+        [835, 150],
+        [874, 234],
+        [871, 330],
+        [847, 402],
+        [775, 468],
+        [691, 498],
+        [625, 486],
+        [553, 435],
+        [493, 378],
+        [463, 294],
+        [469, 204],
+        [529, 126],
+        [595, 84],
+        [673, 75]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 344"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Gaza",
+      "points": [
+        [568, 177],
+        [602, 157],
+        [643, 163],
+        [684, 150],
+        [721, 159],
+        [751, 179],
+        [811, 234],
+        [814, 273],
+        [799, 318],
+        [804, 352],
+        [763, 385],
+        [724, 410],
+        [691, 425],
+        [637, 421],
+        [608, 408],
+        [586, 372],
+        [556, 354],
+        [535, 312],
+        [540, 267],
+        [544, 219],
+        [568, 177]
+      ],
+      "labelAt": [670, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 344"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Majuma",
+      "points": [[136, 63]],
+      "labelAt": [195, 72],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan p. 344"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Refusal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Batis's garrison",
+          "kind": "infantry",
+          "points": [
+            [577, 330],
+            [613, 378],
+            [721, 378],
+            [769, 330]
+          ],
+          "labelAt": [670, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 343–344"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander's camp",
+          "kind": "infantry",
+          "points": [
+            [595, 534],
+            [727, 534]
+          ],
+          "labelAt": [660, 580],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Tyre",
+          "points": [
+            [307, 6],
+            [355, 174],
+            [391, 378],
+            [523, 510]
+          ],
+          "labelAt": [250, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 343"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Gaza guards the road to Egypt from a hill at the edge of the desert. Batis holds it for Darius with Persians and hired Arabs and has laid in food for a long siege. The coast is marshy, and he is sure that the fleet which took Tyre cannot help here. Alexander camps before the southern wall, which looks the weakest. His engineers tell him that the hill is too high for any tower to reach the walls (Dodge pp. 343–344). The line of the march is this diagram's inference."
+    },
+    {
+      "title": "The mound",
+      "units": [
+        {
+          "side": 1,
+          "label": "Batis's garrison",
+          "kind": "infantry",
+          "points": [
+            [577, 330],
+            [613, 378],
+            [721, 378],
+            [769, 330]
+          ],
+          "labelAt": [670, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 343–344"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [631, 427],
+            [694, 427],
+            [696, 567],
+            [631, 567],
+            [631, 427]
+          ],
+          "labelAt": [665, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Camp",
+          "kind": "infantry",
+          "points": [
+            [733, 558],
+            [817, 558]
+          ],
+          "labelAt": [780, 592],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Sortie",
+          "points": [
+            [664, 390],
+            [664, 450],
+            [664, 492]
+          ],
+          "labelAt": [590, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 345"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Alexander",
+          "points": [
+            [775, 549],
+            [733, 510],
+            [700, 474]
+          ],
+          "labelAt": [810, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 345"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Alexander has a mound raised against the southern wall so that his engines can stand level with it. A bird drops a pebble on his head as he sacrifices, and the soothsayer Aristander reads it as a sign that he will take the city but must take care of himself. Then the garrison sallies out and nearly burns the works. Alexander leads the shield-bearing guards to the rescue, and a bolt from a catapult goes through his shield and armour into his shoulder (Dodge pp. 344–345)."
+    },
+    {
+      "title": "Engines and mines",
+      "units": [
+        {
+          "side": 1,
+          "label": "Batis's garrison",
+          "kind": "infantry",
+          "points": [
+            [577, 330],
+            [613, 378],
+            [721, 378],
+            [769, 330]
+          ],
+          "labelAt": [670, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 343–344"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Macedonian lines",
+          "kind": "infantry",
+          "points": [
+            [389, 324],
+            [389, 237],
+            [404, 159],
+            [457, 93],
+            [535, 48],
+            [629, 24],
+            [712, 25],
+            [790, 53],
+            [856, 104],
+            [901, 174],
+            [914, 258],
+            [903, 349]
+          ],
+          "labelAt": [670, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [631, 427],
+            [694, 427],
+            [696, 567],
+            [631, 567],
+            [631, 427]
+          ],
+          "labelAt": [665, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [547, 348],
+            [589, 387],
+            [481, 486],
+            [441, 438],
+            [547, 348]
+          ],
+          "labelAt": [420, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344–346"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [805, 354],
+            [904, 453],
+            [859, 494],
+            [758, 390],
+            [805, 354]
+          ],
+          "labelAt": [900, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344–346"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Engines from Tyre",
+          "points": [
+            [97, 6],
+            [118, 60],
+            [253, 246],
+            [439, 414]
+          ],
+          "labelAt": [215, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 345"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The siege engines used at Tyre come by sea to Majuma, the small harbour near the city, and are brought up to the mounds. Earth has to be carried from far away, because the sand of the plain will not hold. The ancient figures for the mound, twelve hundred feet wide and two hundred and fifty high, seem to Dodge almost beyond belief, and he reads them as true of one part of the wall only. From the mounds the engines batter the wall, and miners dig under it until long stretches come down (Dodge pp. 345–346). The road from the harbour is this diagram's inference."
+    },
+    {
+      "title": "Fourth assault",
+      "units": [
+        {
+          "side": 1,
+          "label": "Batis's garrison",
+          "kind": "infantry",
+          "points": [
+            [595, 282],
+            [643, 318],
+            [703, 318],
+            [745, 282]
+          ],
+          "labelAt": [670, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 343–344"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Macedonian lines",
+          "kind": "infantry",
+          "points": [
+            [389, 324],
+            [389, 237],
+            [404, 159],
+            [457, 93],
+            [535, 48],
+            [629, 24],
+            [712, 25],
+            [790, 53],
+            [856, 104],
+            [901, 174],
+            [914, 258],
+            [903, 349]
+          ],
+          "labelAt": [670, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [631, 427],
+            [694, 427],
+            [696, 567],
+            [631, 567],
+            [631, 427]
+          ],
+          "labelAt": [665, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [547, 348],
+            [589, 387],
+            [481, 486],
+            [441, 438],
+            [547, 348]
+          ],
+          "labelAt": [420, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344–346"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mound",
+          "kind": "infantry",
+          "points": [
+            [805, 354],
+            [904, 453],
+            [859, 494],
+            [758, 390],
+            [805, 354]
+          ],
+          "labelAt": [900, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan p. 344"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 344–346"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [499, 435],
+            [565, 366],
+            [613, 324]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 346"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Neoptolemus",
+          "points": [
+            [664, 504],
+            [664, 414],
+            [667, 342]
+          ],
+          "labelAt": [790, 565],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 346"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [847, 444],
+            [781, 372],
+            [727, 324]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 346"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Three assaults are beaten back. For the fourth the breaches are widened and the attack comes from several sides at once, with every ladder there is. Neoptolemus, one of the Companions, is first over the wall. Picked men open the gates from inside. The garrison fights to the last man, each at his post. The women and children are sold as slaves. Alexander is said to have had Batis dragged round the walls behind a chariot, a story Dodge would like not to believe (Dodge pp. 346–347). The plan does not say where the breaches were, so the arrows simply start from the three mounds."
+    }
+  ]
+}

@@ -43,7 +43,7 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -56,6 +56,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "arcole",
     "arsuf",
     "aspern-essling",
+    "assaye-1803",
     "atlanta-campaign",
     "austerlitz",
     "badajoz-1812",
@@ -81,6 +82,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "cannae",
     "caporetto",
     "castiglione",
+    "cer",
     "chancellorsville",
     "constantinople",
     "coral-sea",
@@ -88,6 +90,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "cynoscephalae",
     "dara",
     "dennewitz",
+    "dobro-pole",
     "dresden",
     "dyrrhachium",
     "eckmuhl",
@@ -114,12 +117,14 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "ilerda",
     "ilipa",
     "imphal-kohima",
+    "invasion-of-serbia-1915",
     "issus",
     "iwo-jima",
     "jaxartes",
     "jena-auerstedt",
     "jutland",
     "katzbach",
+    "kolubara",
     "kursk",
     "la-rothiere",
     "lake-trasimene",
@@ -142,6 +147,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "meuse-argonne",
     "midway",
     "mohi",
+    "monastir-1916",
     "montenotte",
     "moscow-1941",
     "munda",
@@ -163,6 +169,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "rivoli",
     "sabis",
     "salamanca-1812",
+    "saratoga",
     "second-ypres",
     "sekigahara",
     "shiloh",
@@ -179,6 +186,7 @@ it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to
     "ticinus",
     "toulon",
     "trebia",
+    "tsushima",
     "tyre",
     "ulm",
     "vendemiaire",

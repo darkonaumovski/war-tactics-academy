@@ -1,0 +1,796 @@
+{
+  "slug": "invasion-of-serbia-1915",
+  "after": "The Times History of the War, vol. 7, map of the encirclement of Serbia on 21 October 1915, p. 377",
+  "scaleNote": "Laid out after a small-scale map in the Times History, with north at the top. The frame is about 430 miles from side to side. The map gives the arrows of the attack as they stood on 21 October 1915 and no Serbian positions. The Serbian armies and everything after that date are placed here from the text, so treat them as rough areas, not lines. The book was written during the war.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "The Times History of the War, vol. 7 (London: The Times, 1914–21)",
+      "url": "https://archive.org/details/timeshistoryofwa07londuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The frontiers and the directions of attack on 21 October 1915: map p. 377; the invasion and the retreat (pp. 371–381)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [423, 54],
+        [453, 57],
+        [475, 78],
+        [526, 63],
+        [569, 71],
+        [604, 88],
+        [617, 115],
+        [635, 113],
+        [646, 80],
+        [657, 75],
+        [693, 110],
+        [661, 120],
+        [672, 153],
+        [723, 186],
+        [708, 212],
+        [719, 230],
+        [777, 227]
+      ],
+      "labelAt": [598, 57],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [297, 33],
+        [321, 30],
+        [339, 55],
+        [365, 78],
+        [412, 69],
+        [423, 54]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Drina",
+      "points": [
+        [297, 33],
+        [288, 88],
+        [270, 120],
+        [321, 179],
+        [299, 195],
+        [279, 215]
+      ],
+      "labelAt": [224, 113],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Morava",
+      "points": [
+        [500, 84],
+        [505, 153],
+        [526, 201],
+        [537, 234],
+        [573, 285],
+        [588, 332],
+        [613, 383],
+        [589, 438]
+      ],
+      "labelAt": [578, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vardar",
+      "points": [
+        [485, 526],
+        [537, 527],
+        [573, 569],
+        [610, 589]
+      ],
+      "labelAt": [631, 581],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Belgrade",
+      "points": [[424, 58]],
+      "labelAt": [364, 71],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kragujevac",
+      "points": [[477, 185]],
+      "labelAt": [400, 202],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Niš",
+      "points": [[591, 311]],
+      "labelAt": [620, 333],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Priština",
+      "points": [[500, 416]],
+      "labelAt": [561, 433],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Skopje",
+      "points": [[537, 526]],
+      "labelAt": [491, 539],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sofia",
+      "points": [[761, 416]],
+      "labelAt": [795, 427],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prizren",
+      "points": [[449, 487]],
+      "labelAt": [406, 506],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the situation on 21 October 1915, p. 377"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The northern offensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [365, 106],
+            [445, 88]
+          ],
+          "labelAt": [385, 142],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 376–378"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [460, 102],
+            [526, 106]
+          ],
+          "labelAt": [548, 142],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 371–376"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kövess",
+          "points": [
+            [407, 33],
+            [413, 62],
+            [416, 84]
+          ],
+          "labelAt": [350, 48],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 371–372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gallwitz",
+          "points": [
+            [478, 44],
+            [477, 71],
+            [475, 99]
+          ],
+          "labelAt": [500, 62],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 371–372"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Mackensen commands the attack. Two hundred guns and more pound each crossing. The army of Kövess lands at Belgrade, and after street fighting the city falls on 8 or 9 October. Gallwitz crosses the Danube at Smederevo against desperate resistance. The Serbian army could deal with this attack alone, the Times writes, if it did not have to watch the Bulgarian border as well (Times pp. 371–373). The Serbian armies are drawn as rough areas."
+    },
+    {
+      "title": "Bulgaria attacks",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [365, 131],
+            [453, 110]
+          ],
+          "labelAt": [365, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 376–378"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [464, 120],
+            [547, 135]
+          ],
+          "labelAt": [605, 162],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 376"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [608, 223],
+            [624, 288],
+            [661, 361]
+          ],
+          "labelAt": [480, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 374–376"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [341, 44],
+            [347, 80],
+            [351, 117]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [407, 44],
+            [416, 69],
+            [425, 92]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [491, 88],
+            [520, 100],
+            [547, 114]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [650, 78],
+            [647, 110],
+            [644, 137]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [254, 214],
+            [292, 213],
+            [331, 212]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [690, 173],
+            [668, 168],
+            [646, 162]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [675, 201],
+            [646, 207],
+            [617, 214]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "points": [
+            [699, 248],
+            [668, 257],
+            [639, 266]
+          ],
+          "labelAt": [729, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [739, 370],
+            [710, 357],
+            [681, 344]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [675, 429],
+            [637, 433],
+            [599, 436]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [675, 463],
+            [635, 474],
+            [593, 485]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the situation on 21 October 1915, p. 377"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Bulgarian troops cross the border from 11 October at half a dozen points, and war is declared on the 14th. The army in the east holds them for days near Zaječar, Knjaževac and Pirot. Farther south there are too few men. Vranje falls on the 19th and with it the railway to Salonika. The map shows the ring on 21 October: the Danube and the Sava are lost, a column comes from Višegrad, and the Bulgarians stand close to Kumanovo. Another column, below the frame, has reached Veles (Times pp. 373–376). Skopje falls next."
+    },
+    {
+      "title": "The Morava and Niš",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [387, 204],
+            [416, 215],
+            [453, 234]
+          ],
+          "labelAt": [360, 254],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 379–380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [569, 277],
+            [591, 325],
+            [591, 369]
+          ],
+          "labelAt": [491, 352],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [365, 139],
+            [383, 164],
+            [398, 193]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 379"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [474, 113],
+            [482, 150],
+            [484, 183]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [526, 142],
+            [537, 190],
+            [544, 230]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [642, 266],
+            [624, 288],
+            [602, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [679, 343],
+            [646, 336],
+            [610, 321]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [635, 482],
+            [591, 504],
+            [547, 522]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The northern armies get stronger and push on. Kragujevac falls on 31 October. The First Army gives up one line after another, then turns and fights for days round Čačak so that others can get away down the Ibar. In the east Pirot is lost on 26 October, and the Bulgarians also hold Veles and Skopje. Stepanović has to leave Niš, or he will be surrounded. He starts on 4 November, and the enemy enters the town in the next two days (Times pp. 378–380)."
+    },
+    {
+      "title": "Kosovo",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian armies",
+          "kind": "infantry",
+          "points": [
+            [467, 383],
+            [496, 405],
+            [489, 445]
+          ],
+          "labelAt": [369, 403],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 380–381"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [453, 248],
+            [445, 307],
+            [458, 365]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 380–381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [580, 325],
+            [547, 372],
+            [511, 405]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 380"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "To Peć",
+          "points": [
+            [471, 405],
+            [438, 409],
+            [401, 410]
+          ],
+          "labelAt": [338, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [482, 445],
+            [467, 464],
+            [454, 480]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [533, 518],
+            [511, 489],
+            [498, 464]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 380–381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [588, 434],
+            [555, 427],
+            [526, 420]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 380–381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [482, 201],
+            [467, 223],
+            [458, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Soldiers, refugees and ox-carts crowd onto the few roads to Kosovo. The Second Army covers forty-four miles in twenty-six hours to reach Priština. The government goes from Raška to Mitrovica and then to Prizren. The Bulgarians close in from the south and east and enter Priština on 26 November. The way to Salonika is shut, so the armies turn west to Peć and Prizren and the mountains behind them (Times pp. 380–381). The study dates the order for the retreat to the Adriatic to 25 November."
+    }
+  ]
+}

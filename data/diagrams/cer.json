@@ -1,0 +1,795 @@
+{
+  "slug": "cer",
+  "after": "The Times History of the War, vol. 2, two maps of the battle of the Jadar, pp. 296–297",
+  "scaleNote": "Laid out after two maps in the Times History, which calls this the battle of the Jadar. North is at the top, and the frame is about 47 miles from side to side. The book came out during the war and follows Serbian reports, so it gives the Serbian lines in full and the Austro-Hungarian side mostly as arrows. It names few divisions. Those names come from the study.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "The Times History of the War, vol. 2 (London: The Times, 1914–21)",
+      "url": "https://archive.org/details/timeshistoryofwa02londuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the Serbian lines and the Austro-Hungarian movements for each day from 16 to 19 August: maps pp. 296–297; the battle (pp. 295–315)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Cer",
+      "points": [
+        [395, 151],
+        [462, 132],
+        [521, 147],
+        [626, 223],
+        [605, 260],
+        [542, 252],
+        [471, 239],
+        [416, 223]
+      ],
+      "labelAt": [540, 247],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Iverak",
+      "points": [
+        [403, 273],
+        [471, 267],
+        [546, 273],
+        [567, 302],
+        [521, 328],
+        [445, 315]
+      ],
+      "labelAt": [522, 318],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [223, 382],
+        [290, 382],
+        [345, 454],
+        [382, 529],
+        [345, 571],
+        [282, 475]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Drina",
+      "points": [
+        [420, 1],
+        [395, 17],
+        [378, 42],
+        [378, 88],
+        [355, 101],
+        [353, 151],
+        [315, 197],
+        [298, 231],
+        [286, 265],
+        [256, 269],
+        [261, 307],
+        [231, 344],
+        [189, 349],
+        [198, 403],
+        [208, 454],
+        [206, 504],
+        [162, 546],
+        [168, 592]
+      ],
+      "labelAt": [200, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Jadar",
+      "points": [
+        [340, 176],
+        [366, 231],
+        [395, 290],
+        [445, 328],
+        [471, 365],
+        [508, 391],
+        [559, 437],
+        [605, 470],
+        [655, 533],
+        [702, 575]
+      ],
+      "labelAt": [700, 502],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sava",
+      "points": [
+        [788, 1],
+        [802, 17],
+        [853, 22]
+      ],
+      "labelAt": [885, 35],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Šabac",
+      "points": [[790, 11]],
+      "labelAt": [750, 25],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lešnica",
+      "points": [[387, 155]],
+      "labelAt": [345, 138],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Loznica",
+      "points": [[287, 333]],
+      "labelAt": [225, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Krupanj",
+      "points": [[437, 580]],
+      "labelAt": [385, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Zavlaka",
+      "points": [[576, 458]],
+      "labelAt": [640, 465],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Across the Drina",
+      "units": [
+        {
+          "side": 0,
+          "label": "Frontier guards",
+          "kind": "infantry",
+          "points": [
+            [324, 298],
+            [336, 361]
+          ],
+          "labelAt": [235, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 295, 301–302"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [529, 313],
+            [508, 365],
+            [496, 424]
+          ],
+          "labelAt": [595, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [282, 206],
+            [319, 239],
+            [324, 277]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 295"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "8th Corps",
+          "points": [
+            [328, 97],
+            [370, 97],
+            [420, 92]
+          ],
+          "labelAt": [290, 82],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 295"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Into Šabac",
+          "points": [
+            [815, 1],
+            [792, 25],
+            [773, 55]
+          ],
+          "labelAt": [700, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 295, 302"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "points": [
+            [853, 290],
+            [798, 273],
+            [744, 265]
+          ],
+          "labelAt": [830, 328],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 300–302"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On the morning of 12 August Austro-Hungarian troops cross the Drina between Loznica and Lešnica, with islands in the river to help them. Others take Šabac on the Sava. The frontier guards fight for a day on the heights above Loznica and fall back to Jarebice, where the Third Army digs in on a front of ten miles. Putnik sees that the main attack comes from the west, not from Belgrade, and sends the Second Army there by forced marches (Times pp. 295–302). The map begins on 16 August, so these arrows are inferred."
+    },
+    {
+      "title": "Tekeriš",
+      "units": [
+        {
+          "side": 0,
+          "label": "Combined Division",
+          "kind": "infantry",
+          "points": [
+            [628, 305],
+            [664, 294],
+            [704, 284]
+          ],
+          "labelAt": [775, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "1st Morava",
+          "kind": "infantry",
+          "points": [
+            [578, 363],
+            [578, 336],
+            [597, 330],
+            [622, 319]
+          ],
+          "labelAt": [665, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [529, 313],
+            [508, 365],
+            [494, 416],
+            [479, 470]
+          ],
+          "labelAt": [400, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [666, 221],
+            [672, 191],
+            [697, 171]
+          ],
+          "labelAt": [735, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "kind": "infantry",
+          "points": [
+            [725, 164],
+            [739, 145],
+            [765, 132]
+          ],
+          "labelAt": [810, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [559, 152],
+            [613, 160],
+            [658, 162]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "21st Division",
+          "points": [
+            [534, 212],
+            [576, 231],
+            [611, 256]
+          ],
+          "labelAt": [520, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [487, 258],
+            [521, 260],
+            [567, 270]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [473, 292],
+            [504, 293],
+            [527, 294]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [403, 378],
+            [441, 384],
+            [475, 397]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Towards midnight on 15 August the centre of the Second Army runs into a strong column coming down from Cer near Tekeriš. The two sides fall on top of each other in the dark. At eight in the morning the Austro-Hungarian guns find the Serbian left, and the division falls back a little and digs in. Farther south the next division has marched fifty-two miles in a day and holds its line against two attacks. The Third Army has to leave Jarebice because it is being turned from Krupanj (Times pp. 303–305)."
+    },
+    {
+      "title": "The ridge",
+      "units": [
+        {
+          "side": 0,
+          "label": "On Cer",
+          "kind": "infantry",
+          "points": [
+            [451, 173],
+            [434, 202],
+            [445, 237]
+          ],
+          "labelAt": [380, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "On Iverak",
+          "kind": "infantry",
+          "points": [
+            [474, 270],
+            [459, 303],
+            [487, 341]
+          ],
+          "labelAt": [538, 352],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [520, 375],
+            [539, 404],
+            [556, 436]
+          ],
+          "labelAt": [610, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [545, 486],
+            [531, 530],
+            [512, 568],
+            [484, 599]
+          ],
+          "labelAt": [600, 548],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Before Šabac",
+          "kind": "infantry",
+          "points": [
+            [720, 104],
+            [741, 66],
+            [778, 50],
+            [829, 55]
+          ],
+          "labelAt": [850, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [626, 256],
+            [584, 223],
+            [529, 206],
+            [454, 200]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 296 (16–17 August)"
+            },
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [786, 19],
+            [773, 36],
+            [765, 46]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 308–310"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [430, 207],
+            [409, 202],
+            [375, 194]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [453, 295],
+            [430, 295],
+            [396, 286]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [543, 461],
+            [476, 429],
+            [367, 331]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map of the Jadar battle, p. 297 (18–19 August)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On 17 August the Serbs storm Trojan, the eastern peak of Cer, and on the 18th Kosaningrad, the highest point. Attacks out of Šabac push back their right wing but cannot break through. On the 19th the troops on Cer and those on Iverak help each other forward along the two ridges, and the Third Army drives the enemy from its heights by evening. The whole front begins to move towards the Drina (Times pp. 306–312). The lines drawn here are those of 19 August, except the one before Šabac, which is of the 18th."
+    },
+    {
+      "title": "Withdrawal and Šabac",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian pursuit",
+          "kind": "infantry",
+          "points": [
+            [395, 109],
+            [378, 172],
+            [328, 290],
+            [328, 374],
+            [378, 466]
+          ],
+          "labelAt": [240, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 312–314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Siege of Šabac",
+          "kind": "infantry",
+          "points": [
+            [737, 29],
+            [752, 61],
+            [786, 71],
+            [832, 53]
+          ],
+          "labelAt": [690, 127],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 314–315"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [374, 193],
+            [336, 189],
+            [303, 176]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 313–314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [307, 332],
+            [248, 323],
+            [198, 302]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 313–314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [353, 470],
+            [269, 496],
+            [181, 496]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 313–314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Over the Sava",
+          "points": [
+            [796, 11],
+            [819, 4],
+            [849, 2]
+          ],
+          "labelAt": [985, 107],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 20 August the retreat turns into a flight. The Serbian cavalry rides down a column north of Cer, and by nightfall there are few enemy troops left in the Mačva. The divisions reach the Drina and line its bank. Only Šabac is still held. From the 21st to the 23rd both sides attack there. On the 24th the Serbs open fire with 98 guns, but the Austro-Hungarians have already left in the night (Times pp. 312–315). The map stops on 19 August, so these lines are inferred."
+    }
+  ]
+}

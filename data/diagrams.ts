@@ -141,6 +141,14 @@ import sekigahara from "./diagrams/sekigahara.json" with { type: "json" };
 import breitenfeld from "./diagrams/breitenfeld.json" with { type: "json" };
 import blenheim from "./diagrams/blenheim.json" with { type: "json" };
 import leuthen from "./diagrams/leuthen.json" with { type: "json" };
+import saratoga from "./diagrams/saratoga.json" with { type: "json" };
+import assaye1803 from "./diagrams/assaye-1803.json" with { type: "json" };
+import tsushima from "./diagrams/tsushima.json" with { type: "json" };
+import cer from "./diagrams/cer.json" with { type: "json" };
+import kolubara from "./diagrams/kolubara.json" with { type: "json" };
+import invasionOfSerbia1915 from "./diagrams/invasion-of-serbia-1915.json" with { type: "json" };
+import monastir1916 from "./diagrams/monastir-1916.json" with { type: "json" };
+import dobroPole from "./diagrams/dobro-pole.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -291,4 +299,12 @@ export const diagrams = [
   breitenfeld,
   blenheim,
   leuthen,
+  saratoga,
+  assaye1803,
+  tsushima,
+  cer,
+  kolubara,
+  invasionOfSerbia1915,
+  monastir1916,
+  dobroPole,
 ];

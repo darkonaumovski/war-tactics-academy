@@ -1,0 +1,662 @@
+{
+  "slug": "assaye-1803",
+  "after": "Fortescue, A History of the British Army, vol. 5 (1910), map \"Assaye, September 23, 1803\"",
+  "scaleNote": "Laid out after the one-inch map in Fortescue, with north at the top. The frame is about ten miles from side to side. The map shows the confederate camp, their two lines after the change of front and the opening of the British attack. The marches before the battle and the later movements are placed here from the text. Fortescue himself calls the course of the battle strangely difficult and obscure (p. 27).",
+  "north": 0,
+  "sources": [
+    {
+      "title": "J. W. Fortescue, A History of the British Army, vol. 5, 1803–1807 (London: Macmillan, 1910)",
+      "url": "https://archive.org/details/historyofbritisharm05fort",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the camp and both armies at the opening of the attack: map of Assaye, 1:63,360; the campaign and the battle (pp. 22–35)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Kaitna",
+      "points": [
+        [59, 100],
+        [53, 165],
+        [100, 186],
+        [139, 221],
+        [177, 189],
+        [230, 224],
+        [239, 271],
+        [283, 283],
+        [295, 319],
+        [322, 342],
+        [348, 316],
+        [386, 357],
+        [454, 342],
+        [478, 295],
+        [504, 339],
+        [531, 301],
+        [590, 298],
+        [649, 301],
+        [696, 292],
+        [738, 322],
+        [767, 298],
+        [797, 322],
+        [808, 354],
+        [844, 369],
+        [891, 357],
+        [944, 375],
+        [997, 367]
+      ],
+      "labelAt": [640, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Juah",
+      "points": [
+        [608, 1],
+        [646, 24],
+        [673, 35],
+        [667, 74],
+        [625, 86],
+        [631, 115],
+        [661, 148],
+        [690, 153],
+        [708, 201],
+        [738, 221],
+        [767, 201],
+        [788, 212],
+        [788, 248],
+        [814, 274],
+        [844, 254],
+        [867, 295],
+        [903, 274],
+        [915, 313],
+        [950, 327],
+        [956, 372]
+      ],
+      "labelAt": [770, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To the Ajanta ghat",
+      "points": [
+        [156, 1],
+        [236, 118],
+        [295, 207],
+        [342, 316],
+        [351, 389],
+        [330, 496],
+        [289, 561],
+        [286, 590]
+      ],
+      "labelAt": [270, 25],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bokerdun",
+      "points": [[42, 124]],
+      "labelAt": [15, 207],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Assaye",
+      "points": [[767, 218]],
+      "labelAt": [835, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Peepulgaon",
+      "points": [[813, 372]],
+      "labelAt": [740, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Assaye, September 23, 1803\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Two divisions converge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [118, 109],
+            [283, 257]
+          ],
+          "labelAt": [155, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Infantry and guns",
+          "kind": "infantry",
+          "points": [
+            [289, 260],
+            [687, 274]
+          ],
+          "labelAt": [450, 248],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Wellesley, from Jalnapore",
+          "points": [
+            [502, 587],
+            [425, 537],
+            [360, 478]
+          ],
+          "labelAt": [640, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 22"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Stevenson, by the western road",
+          "points": [
+            [18, 572],
+            [71, 513],
+            [118, 443]
+          ],
+          "labelAt": [15, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 22"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Wellesley and Stevenson agree to attack the confederate camp together on 24 September. They march by two roads on either side of the hills. Fortescue calls the division of the army a most dangerous manoeuvre, because the enemy could have fallen on either half. Wellesley's reason is that one road would be too slow, and that the enemy must not slip past on the other (Fortescue p. 22). Both marches lie south of this map, and the arrows show direction only."
+    },
+    {
+      "title": "Naulniah",
+      "units": [
+        {
+          "side": 1,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [118, 109],
+            [283, 257]
+          ],
+          "labelAt": [155, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Infantry and guns",
+          "kind": "infantry",
+          "points": [
+            [289, 260],
+            [687, 274]
+          ],
+          "labelAt": [450, 248],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Wellesley, from Naulniah",
+          "points": [
+            [287, 587],
+            [327, 502],
+            [348, 419],
+            [351, 360]
+          ],
+          "labelAt": [470, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the 23rd Wellesley reaches Naulniah and learns that the enemy is only about six miles away and is said to be leaving. He sends word to Stevenson, leaves his baggage under guard and marches on. At about one o'clock he sees the whole army between the two rivers. The cavalry stands on the right near Bokerdun, and the infantry with more than a hundred guns reaches from there to Assaye. He has about 7,000 men against 40,000 to 50,000 (Fortescue pp. 22–24)."
+    },
+    {
+      "title": "The ford at Peepulgaon",
+      "units": [
+        {
+          "side": 1,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [118, 109],
+            [283, 257]
+          ],
+          "labelAt": [155, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Infantry and guns",
+          "kind": "infantry",
+          "points": [
+            [289, 260],
+            [687, 274]
+          ],
+          "labelAt": [450, 248],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wellesley",
+          "kind": "infantry",
+          "points": [
+            [795, 254],
+            [785, 304]
+          ],
+          "labelAt": [872, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 26"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Mysore and Peshwa's horse",
+          "kind": "cavalry",
+          "points": [
+            [460, 395],
+            [566, 372]
+          ],
+          "labelAt": [510, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [357, 413],
+            [502, 454],
+            [679, 437],
+            [805, 384],
+            [817, 342],
+            [802, 307]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 25–26"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Change of front",
+          "points": [
+            [625, 260],
+            [679, 236],
+            [729, 254]
+          ],
+          "labelAt": [680, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 26–27"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "His guides know only one ford, and the enemy's guns cover it. Wellesley sees two villages on opposite banks farther down and concludes that there must be a ford between them. He is right. The division crosses there under fire, with nobody holding the bank, and forms in three lines behind a low ridge. He expects to fall on a flank. Instead the confederates wheel half of their infantry round to face him, in good order, while the other half lines the Juah (Fortescue pp. 25–27)."
+    },
+    {
+      "title": "Assaye",
+      "units": [
+        {
+          "side": 1,
+          "label": "First line",
+          "kind": "infantry",
+          "points": [
+            [732, 307],
+            [755, 229]
+          ],
+          "labelAt": [660, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second line",
+          "kind": "infantry",
+          "points": [
+            [646, 156],
+            [708, 212],
+            [745, 229]
+          ],
+          "labelAt": [590, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [363, 142],
+            [426, 142]
+          ],
+          "labelAt": [395, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pohlmann",
+          "kind": "infantry",
+          "points": [
+            [300, 90],
+            [300, 180]
+          ],
+          "labelAt": [235, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "74th, picquets",
+          "kind": "infantry",
+          "points": [
+            [773, 230],
+            [776, 249]
+          ],
+          "labelAt": [985, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cavalry",
+          "kind": "cavalry",
+          "points": [
+            [774, 255],
+            [767, 283]
+          ],
+          "labelAt": [850, 287],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "78th",
+          "kind": "infantry",
+          "points": [
+            [761, 286],
+            [756, 307]
+          ],
+          "labelAt": [805, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Assaye, September 23, 1803\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [749, 301],
+            [702, 277],
+            [679, 224]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 28–30"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [696, 260],
+            [531, 207],
+            [319, 136]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The guns tear into the line. On the left it breaks the enemy with the bayonet. On the right the picquets lead straight at Assaye, against orders, and the 74th goes with them. They are shot to pieces and then charged by horsemen. Maxwell's cavalry saves what is left and rides on over the Juah. Wellesley turns his left against the second line and drives it over the stream. Gunners who had lain as if dead fire into his rear, and he has to take the guns a second time (Fortescue pp. 28–31)."
+    },
+    {
+      "title": "Pursuit",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wellesley",
+          "kind": "infantry",
+          "points": [
+            [696, 242],
+            [761, 277]
+          ],
+          "labelAt": [740, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 31–32"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Confederate retreat",
+          "points": [
+            [295, 177],
+            [236, 89],
+            [177, 12]
+          ],
+          "labelAt": [330, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 31"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [702, 142],
+            [661, 65],
+            [596, 12]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 31"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Stevenson",
+          "points": [
+            [177, 537],
+            [254, 419],
+            [283, 313],
+            [266, 207]
+          ],
+          "labelAt": [215, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Maxwell is killed in a last charge against Pohlmann's brigade, which then marches off. The confederate horse rides away without fighting. By six o'clock it is over, and the British, who had marched twenty-four miles before the battle, cannot follow (Fortescue pp. 31–32). Stevenson comes up and takes over the pursuit, while Wellesley looks after his wounded and the captured guns. The map ends with the opening of the attack, so the arrows here are inferred."
+    }
+  ]
+}

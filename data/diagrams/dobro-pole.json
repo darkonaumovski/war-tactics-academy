@@ -1,0 +1,651 @@
+{
+  "slug": "dobro-pole",
+  "after": "Falls, Military Operations, Macedonia, vol. 2 (1935), sketches 5 and 7",
+  "scaleNote": "Laid out after sketch 5 of the British official history, the plan of the breakthrough, with north at the top. The frame is about 150 miles from side to side. The Bulgarian positions from 15 to 25 September come from sketch 7, which has a larger scale. They are fitted onto sketch 5 by five towns, so they can be a few miles out. The sketch marks the attacks as they were planned. The order of events follows the text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Cyril Falls, Military Operations, Macedonia, vol. 2, From the Spring of 1917 to the End of the War (London: HMSO, 1935)",
+      "url": "https://archive.org/details/military-operations-macedonia-vol-2",
+      "publisher": "Internet Archive",
+      "supplies": "The Allied front and the planned attacks: sketch 5; the Bulgarian positions from 15 to 25 September 1918: sketch 7; the plan, the battle and the pursuit (pp. 127–254)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Vardar",
+      "points": [
+        [187, 1],
+        [219, 74],
+        [254, 90],
+        [304, 138],
+        [336, 170],
+        [373, 207],
+        [431, 276],
+        [484, 292],
+        [495, 323],
+        [532, 347],
+        [580, 358],
+        [601, 376],
+        [622, 440],
+        [633, 504],
+        [654, 546],
+        [670, 591]
+      ],
+      "labelAt": [710, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Crna",
+      "points": [
+        [187, 408],
+        [235, 435],
+        [251, 477],
+        [283, 514],
+        [299, 546],
+        [336, 551],
+        [352, 506],
+        [362, 445],
+        [399, 424],
+        [426, 387],
+        [436, 350],
+        [431, 281]
+      ],
+      "labelAt": [210, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "points": [
+        [79, 535],
+        [113, 517],
+        [140, 530],
+        [148, 567],
+        [124, 591],
+        [97, 588]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake Dojran",
+      "points": [
+        [686, 435],
+        [696, 421],
+        [715, 432],
+        [709, 448],
+        [693, 451]
+      ],
+      "labelAt": [830, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Skopje",
+      "points": [[254, 89]],
+      "labelAt": [195, 108],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Veles",
+      "points": [[373, 207]],
+      "labelAt": [420, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gradsko",
+      "points": [[433, 280]],
+      "labelAt": [378, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prilep",
+      "points": [[297, 377]],
+      "labelAt": [250, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monastir",
+      "points": [[225, 516]],
+      "labelAt": [170, 592],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Štip",
+      "points": [[483, 207]],
+      "labelAt": [515, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 5"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "French, Italians, Greeks",
+          "kind": "infantry",
+          "points": [
+            [142, 527],
+            [230, 501],
+            [262, 510],
+            [315, 506],
+            [365, 522]
+          ],
+          "labelAt": [392, 596],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serbs and French",
+          "kind": "infantry",
+          "points": [
+            [373, 533],
+            [455, 533]
+          ],
+          "labelAt": [445, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "1st Group",
+          "kind": "infantry",
+          "points": [
+            [460, 522],
+            [537, 506],
+            [603, 505]
+          ],
+          "labelAt": [545, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British and Greeks",
+          "kind": "infantry",
+          "points": [
+            [611, 511],
+            [638, 504],
+            [723, 444],
+            [765, 435],
+            [829, 458]
+          ],
+          "labelAt": [800, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "kind": "infantry",
+          "points": [
+            [137, 509],
+            [227, 480],
+            [315, 488],
+            [378, 506]
+          ],
+          "labelAt": [300, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarian front",
+          "kind": "infantry",
+          "points": [
+            [399, 509],
+            [463, 501],
+            [537, 485],
+            [611, 485],
+            [654, 469],
+            [686, 456]
+          ],
+          "labelAt": [555, 468],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Franchet d'Espèrey takes over in June 1918 and accepts the Serbian plan to break the front on the high ridge of Dobro Pole. The main attack goes to the Serbian Second Army with two French divisions under it. Heavy guns are hauled up mountains of more than 2,000 metres with tractors and tackle. Once the line is broken, everything is to push for Gradsko and Krivolak on the Vardar, where the enemy's supply lines meet. Smaller attacks at Lake Dojran and towards Prilep are to follow (Falls pp. 127–130)."
+    },
+    {
+      "title": "The assault",
+      "units": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [373, 533],
+            [400, 533]
+          ],
+          "labelAt": [330, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Army and French",
+          "kind": "infantry",
+          "points": [
+            [411, 533],
+            [455, 533]
+          ],
+          "labelAt": [480, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians, 17 September",
+          "kind": "infantry",
+          "points": [
+            [348, 496],
+            [379, 495],
+            [411, 486],
+            [434, 495],
+            [456, 488],
+            [483, 487],
+            [503, 511]
+          ],
+          "labelAt": [540, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [426, 525],
+            [428, 504],
+            [431, 480]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 147–153"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [386, 525],
+            [388, 506],
+            [391, 485]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 152–153"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The guns fire all through 14 September. On the morning of the 15th the French 122nd and 17th Colonial Divisions and the Serbian Šumadija Division climb to the attack. Dobro Pole falls early. Other peaks hold until the afternoon, and Sokol until after dark. At six the Serbian pursuit divisions pass through the French and cross their own border. The Serbian First Army gets forward only in the night. By the 17th the gap reaches the second mountain ridge (Falls pp. 147–153)."
+    },
+    {
+      "title": "The breach widens",
+      "units": [
+        {
+          "side": 1,
+          "label": "Line of 20 September",
+          "kind": "infantry",
+          "points": [
+            [411, 420],
+            [423, 387],
+            [442, 364],
+            [467, 381],
+            [478, 396],
+            [482, 421],
+            [505, 421]
+          ],
+          "labelAt": [300, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Line of 22 September",
+          "kind": "infantry",
+          "points": [
+            [460, 265],
+            [477, 276],
+            [500, 318],
+            [516, 338],
+            [529, 351],
+            [547, 353]
+          ],
+          "labelAt": [695, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "British and Greeks",
+          "kind": "infantry",
+          "points": [
+            [611, 511],
+            [638, 504],
+            [723, 444],
+            [765, 435],
+            [829, 458]
+          ],
+          "labelAt": [800, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Second Army",
+          "points": [
+            [434, 493],
+            [479, 419],
+            [511, 366]
+          ],
+          "labelAt": [590, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 198–199"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First Army",
+          "points": [
+            [391, 488],
+            [415, 435],
+            [410, 387]
+          ],
+          "labelAt": [310, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 198–199"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [670, 469],
+            [662, 445],
+            [655, 416]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 159–190"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Serbs march day and night through the mountains and leave the enemy no time to form a new line. On the evening of the 20th they enter Kavadarci, and on the 21st they reach the Vardar. From the 18th the British and Greeks attack at Lake Dojran. They lose heavily and take little, but the Bulgarians cannot move troops away. That same week the German commander orders both armies back, and the gap becomes over seventy miles wide (Falls pp. 159–199)."
+    },
+    {
+      "title": "Armistice",
+      "units": [
+        {
+          "side": 1,
+          "label": "Line of 25 September",
+          "kind": "infantry",
+          "points": [
+            [340, 237],
+            [356, 243],
+            [392, 242],
+            [408, 234],
+            [426, 239],
+            [434, 226],
+            [457, 213],
+            [462, 193]
+          ],
+          "labelAt": [600, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "French cavalry",
+          "points": [
+            [296, 368],
+            [246, 302],
+            [235, 207],
+            [248, 103]
+          ],
+          "labelAt": [155, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 236–246"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [431, 313],
+            [410, 265],
+            [381, 217]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 220–240"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [489, 323],
+            [488, 270],
+            [485, 217]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 5"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 220–240"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [654, 440],
+            [656, 387],
+            [659, 337]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 203–224"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Gradsko falls on 24 September with trains and great stores. French cavalry under Jouinot-Gambetta leaves the roads, crosses the mountains and rides into Skopje on the morning of the 29th. That cuts the way home for the enemy troops in the west. Bulgaria has already asked for terms, and the armistice is signed at Salonika the same day (Falls pp. 220–254). The path of the cavalry is drawn as a direction. Sketches 5 and 7 do not show it."
+    }
+  ]
+}

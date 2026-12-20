@@ -1,0 +1,363 @@
+{
+  "slug": "tsushima",
+  "after": "Klado, The Battle of the Sea of Japan (1906), p. 213, \"Plan of the Tsushima Battle (prepared by an eye-witness)\"",
+  "scaleNote": "Laid out after a plan drawn by a Russian officer who was in the cruiser division. It has a scale and a north arrow, and the frame would be about thirty-three miles from side to side. The tracks were put together in fog and smoke, so they show the shape of the battle and not exact courses. Ballard's small diagram of Tōgō's turn, marked as not to scale, shows the same turn. The plan uses the Russian calendar, where 27 May is 14 May.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "N. L. Klado, The Battle of the Sea of Japan (London: Hodder and Stoughton, 1906)",
+      "url": "https://archive.org/details/battleofseaofjap00klad",
+      "publisher": "Internet Archive",
+      "supplies": "The tracks of both fleets and of the torpedo craft: plan p. 213; the account from the cruiser division (pp. 206–214)"
+    },
+    {
+      "title": "G. A. Ballard, The Influence of the Sea on the Political History of Japan (London: John Murray, 1921)",
+      "url": "https://archive.org/details/influenceofseaon00balluoft",
+      "publisher": "Internet Archive",
+      "supplies": "Tōgō's turn: fig. 9, p. 274; the voyage, the battle and the surrender (pp. 261–281)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Tsushima Strait",
+      "points": [
+        [1, 0],
+        [999, 0],
+        [999, 599],
+        [1, 599]
+      ],
+      "labelAt": [760, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan of the Tsushima Battle\", p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Kotsushima",
+      "points": [
+        [810, 299],
+        [822, 287],
+        [835, 295],
+        [826, 310]
+      ],
+      "labelAt": [865, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan of the Tsushima Battle\", p. 213"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Voyage begins",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Second Pacific Squadron",
+          "points": [
+            [193, 588],
+            [275, 568],
+            [348, 539]
+          ],
+          "labelAt": [300, 530],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 260–265"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In October 1904 the Second Pacific Squadron leaves the Baltic for the Far East. Off the Dogger Bank it fires on British fishing boats in the night. After that the squadron divides, and the parts meet again at Madagascar around the New Year (Ballard pp. 260–265). None of this is near the battlefield. The arrow stands for a voyage of some 18,000 miles and only shows from which side the fleet will enter the strait."
+    },
+    {
+      "title": "Waiting and reinforcement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Tōgō, at Masampo",
+          "kind": "ships",
+          "points": [
+            [213, 43],
+            [270, 27]
+          ],
+          "labelAt": [300, 60],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 268–272"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "From Indochina",
+          "points": [
+            [193, 588],
+            [275, 568],
+            [348, 539]
+          ],
+          "labelAt": [300, 530],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 266–267"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At Madagascar the squadron learns that Port Arthur has fallen. It goes on to Indochina and waits there for a last division under Nebogatov. Tōgō waits too, at Masampo on the Korean coast, with lookout ships spread across the approaches (Ballard pp. 266–272). Masampo lies beyond the top left corner of this plan, so his mark only shows the direction. Before dawn on 27 May a lookout ship finds the Russians."
+    },
+    {
+      "title": "Main fleets engage",
+      "units": [
+        {
+          "side": 1,
+          "label": "Russian line",
+          "kind": "ships",
+          "points": [
+            [547, 273],
+            [537, 297],
+            [521, 334]
+          ],
+          "labelAt": [620, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Cruisers, transports",
+          "kind": "ships",
+          "points": [
+            [531, 346],
+            [514, 375]
+          ],
+          "labelAt": [650, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [455, 476],
+            [480, 416],
+            [506, 355]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tōgō",
+          "points": [
+            [350, 33],
+            [363, 113],
+            [383, 191],
+            [402, 230],
+            [418, 242],
+            [443, 215],
+            [480, 158],
+            [521, 105],
+            [603, 90],
+            [672, 100]
+          ],
+          "labelAt": [300, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 273–274"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [551, 260],
+            [574, 203],
+            [615, 179],
+            [654, 195],
+            [639, 221],
+            [598, 228]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Japanese cruisers",
+          "points": [
+            [672, 394],
+            [705, 359],
+            [738, 322]
+          ],
+          "labelAt": [770, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At noon the Russians steer for Vladivostok. Tōgō crosses ahead of them and then, within range, turns his whole line round in succession to run beside them. The Russian shells do him little harm. Now his ships fire on the leaders. The Oslyabya sinks within an hour, and the flagship Suvorov leaves the line burning, with Rozhestvensky wounded. The Russians turn east, south and north again and again, and each time the faster Japanese are in front of them (Klado pp. 208–213; Ballard pp. 273–277)."
+    },
+    {
+      "title": "Night attacks and surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Nebogatov",
+          "kind": "ships",
+          "points": [
+            [506, 93],
+            [541, 111]
+          ],
+          "labelAt": [570, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 277–279"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tōgō's battleships",
+          "kind": "ships",
+          "points": [
+            [482, 16],
+            [545, 21]
+          ],
+          "labelAt": [660, 42],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Torpedo craft",
+          "kind": "ships",
+          "points": [
+            [398, 59],
+            [357, 105],
+            [359, 178],
+            [393, 236]
+          ],
+          "labelAt": [270, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [406, 68],
+            [447, 80],
+            [488, 90]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 278–279"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [369, 178],
+            [426, 150],
+            [488, 113]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 278–279"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Cruisers escape",
+          "points": [
+            [480, 191],
+            [482, 346],
+            [439, 277],
+            [406, 367],
+            [285, 373],
+            [279, 285],
+            [176, 392]
+          ],
+          "labelAt": [172, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan of the Tsushima Battle\", p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Four of the five strongest Russian ships are gone by dark. Tōgō takes his battleships out of the way to the north, and 58 destroyers and torpedo boats close in. The damaged ships fall behind and are torpedoed. Some of the cruisers turn back and escape to neutral ports. Nebogatov leads the rest on without lights. Next morning he finds the whole Japanese fleet round him and surrenders, well beyond the top of this plan (Klado pp. 213–214; Ballard pp. 277–281)."
+    }
+  ]
+}

@@ -334,3 +334,18 @@ LacusCurtius had an expired security certificate on the day of the work. Polybiu
 - **Leuthen** on plans 12 A and 12 B of the Prussian General Staff. The volume is in Fraktur and its machine text cannot be read, so the captions follow Frederick's own history in Holcroft's translation of 1789. Both are Prussian sources, and the note says so.
 
 Six opening phases happen far from the ground on the plan: the first at Panipat, Sekigahara, Breitenfeld and Blenheim, and the first two at Leuthen. They have arrows for direction only, and their captions say so. The tests used Hastings as their example of a study without a diagram. They now use Adrianople.
+
+**E4, done.** Saratoga, Assaye, Tsushima and five battles of the Serbian Front. The plans and the accounts were read on the Internet Archive. Side 0 is the first faction of each study: the United States, the East India Company, Japan, Serbia, the Entente armies at Monastir, and Serbia and France at Dobro Pole.
+
+- **Saratoga** on two plans by Lieutenant Wilkinson in Burgoyne's _State of the Expedition_. Both print south at the top and are turned round here. The plan of 19 September is fitted onto that of 7 October by the river, the streams and Freeman's Farm. The American positions are as the British engineer saw them.
+- **Assaye** on Fortescue's one-inch map, which shows the camp, the change of front and the opening of the attack. The later movements come from his text.
+- **Tsushima** on the plan in Klado, drawn by an officer of the Russian cruiser division. It has a scale, but the tracks were put together in fog and smoke. Ballard supplies the Japanese side and the surrender.
+- **Cer** on the two maps of the "battle of the Jadar" in the _Times History_, volume II. They give the Serbian lines day by day from 16 to 19 August. The days before and after are inferred.
+- **The Kolubara** on sketch 1 of the British official history, which shows 3 December 1914. The _Times History_ map agrees with it on the direction of the attack and supplies the lines before Belgrade on 10 December. The November positions are approximate.
+- **The invasion of 1915** on a small map in the _Times History_, volume VII. It has arrows for 21 October and no Serbian positions, so the armies are only rough areas. This is the least exact diagram of the batch.
+- **Monastir** on sketch 7 of the official history, volume I. Its dated lines are the Allied front. The enemy line is drawn in front of them only to show who faced whom.
+- **Dobro Pole** on sketches 5 and 7 of volume II. The Bulgarian lines of sketch 7 are fitted onto sketch 5 by five towns and can be a few miles out.
+
+The _Times History_ came out during the war and follows Serbian and Allied reports. Each of the three diagrams that use it says so or names it as the second source. Falls confirms the Kolubara; nothing read here checks the details of Cer or of 1915.
+
+With E4, every study with a complete plan in the source check has a diagram: 153 of 189. Ten have only a partial plan (E5), and 26 have none.

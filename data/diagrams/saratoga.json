@@ -1,0 +1,583 @@
+{
+  "slug": "saratoga",
+  "after": "W. C. Wilkinson's two plans in Burgoyne, A State of the Expedition from Canada (1780)",
+  "scaleNote": "Laid out after two plans by Lieutenant Wilkinson, a British engineer. Both print south at the top; here they are turned round, so that north is up. The frame is about five miles from side to side. The first plan is fitted onto the second by the river, the streams and Freeman's Farm. Both show the British side in detail and the American side as the British saw it.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "John Burgoyne, A State of the Expedition from Canada, as Laid before the House of Commons (London: J. Almon, 1780)",
+      "url": "https://archive.org/details/stateofexpeditio00burg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the British positions and the American columns: plans by W. C. Wilkinson, engraved by William Faden; the advance (narrative, pp. 10–17) and the two actions (appendix, pp. xlvii–lii)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Hudson",
+      "points": [
+        [789, 0],
+        [764, 62],
+        [750, 112],
+        [748, 177],
+        [752, 254],
+        [752, 331],
+        [741, 400],
+        [744, 466],
+        [739, 516],
+        [712, 562],
+        [673, 599],
+        [708, 599],
+        [746, 554],
+        [770, 497],
+        [771, 408],
+        [779, 331],
+        [777, 254],
+        [775, 177],
+        [781, 112],
+        [796, 62],
+        [816, 0]
+      ],
+      "labelAt": [830, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Bemis Heights",
+      "points": [
+        [481, 458],
+        [519, 435],
+        [581, 439],
+        [635, 474],
+        [669, 512],
+        [666, 543],
+        [635, 585],
+        [627, 599],
+        [473, 599],
+        [477, 524]
+      ],
+      "labelAt": [560, 428],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [338, 466],
+        [365, 439],
+        [404, 427],
+        [438, 454],
+        [450, 524],
+        [442, 599],
+        [373, 585],
+        [338, 524]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [750, 133],
+        [712, 133],
+        [673, 112],
+        [631, 58],
+        [558, 21],
+        [508, 19],
+        [442, 31],
+        [377, 48]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [558, 21],
+        [542, 81],
+        [512, 123],
+        [513, 173],
+        [542, 196],
+        [589, 208],
+        [608, 281],
+        [639, 320],
+        [693, 323],
+        [712, 293],
+        [750, 266]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Freeman's Farm",
+      "points": [[379, 125]],
+      "labelAt": [505, 212],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the positions from 20 September to 8 October 1777"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Advance from Canada",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Burgoyne, from Ticonderoga",
+          "points": [
+            [723, 2],
+            [704, 42],
+            [669, 89]
+          ],
+          "labelAt": [320, 82],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "narrative, pp. 10–11"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Burgoyne comes down from Canada in June 1777 and takes Ticonderoga. The Americans retreat faster than he can follow. The country is so rough, and his supplies have so far to travel, that he is at Fort Edward only at the end of July (Burgoyne, narrative pp. 10–11). All of this lies many miles north of these plans. The arrow only shows the side from which he comes."
+    },
+    {
+      "title": "Bennington and the crossing",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gates's camp",
+          "kind": "infantry",
+          "points": [
+            [498, 512],
+            [515, 477],
+            [539, 474],
+            [548, 456],
+            [573, 474],
+            [600, 485],
+            [623, 508],
+            [654, 531]
+          ],
+          "labelAt": [560, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Raid on Bennington",
+          "points": [
+            [804, 8],
+            [850, 19],
+            [904, 54]
+          ],
+          "labelAt": [985, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "narrative, pp. 13–16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Across the Hudson",
+          "points": [
+            [758, 2],
+            [712, 31],
+            [666, 73]
+          ],
+          "labelAt": [400, 82],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "narrative, p. 16"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A detachment goes out for flour and cattle at Bennington and is beaten on 16 August. Burgoyne then has to bring up his food by the slow road from Canada. He cannot count on help from St. Leger, and his own way back is not safe. He still crosses the Hudson on 13 September and cuts himself off from Canada (Burgoyne, narrative pp. 13–16). Bennington and the crossing are outside the plans, and the arrows show direction only. The American camp is drawn where the second plan has it."
+    },
+    {
+      "title": "Freeman's Farm",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gates's camp",
+          "kind": "infantry",
+          "points": [
+            [498, 512],
+            [515, 477],
+            [539, 474],
+            [548, 456],
+            [573, 474],
+            [600, 485],
+            [623, 508],
+            [654, 531]
+          ],
+          "labelAt": [560, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Burgoyne",
+          "kind": "infantry",
+          "points": [
+            [352, 96],
+            [406, 127]
+          ],
+          "labelAt": [420, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fraser",
+          "kind": "infantry",
+          "points": [
+            [220, 79],
+            [224, 128],
+            [261, 131]
+          ],
+          "labelAt": [175, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Americans",
+          "kind": "infantry",
+          "points": [
+            [321, 106],
+            [336, 152],
+            [367, 177]
+          ],
+          "labelAt": [335, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Americans",
+          "kind": "infantry",
+          "points": [
+            [207, 160],
+            [275, 160]
+          ],
+          "labelAt": [200, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Riedesel",
+          "points": [
+            [771, 54],
+            [746, 144],
+            [716, 166],
+            [660, 129],
+            [567, 146],
+            [492, 160],
+            [448, 112]
+          ],
+          "labelAt": [640, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [575, 15],
+            [564, 69],
+            [510, 56],
+            [448, 58]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions on 19 September 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [381, 427],
+            [358, 331],
+            [338, 223],
+            [334, 169]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "appendix, p. xlviii"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 19 September the army moves in three columns. Fraser goes round by the heights on the right, Burgoyne straight on through the ravine, and Riedesel with the guns along the river. The Americans come out of their lines to turn the British right, meet Fraser and swing against Burgoyne instead. The fight at the farm lasts from three until after sunset, and three British regiments carry most of it. Late in the day Riedesel brings up a part of his wing and strikes the American flank (Burgoyne, appendix pp. xlviii–xlix)."
+    },
+    {
+      "title": "Bemis Heights and surrender",
+      "units": [
+        {
+          "side": 0,
+          "label": "Gates's camp",
+          "kind": "infantry",
+          "points": [
+            [498, 512],
+            [515, 477],
+            [539, 474],
+            [548, 456],
+            [573, 474],
+            [600, 485],
+            [623, 508],
+            [654, 531]
+          ],
+          "labelAt": [560, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Main camp",
+          "kind": "infantry",
+          "points": [
+            [529, 133],
+            [581, 130],
+            [631, 131],
+            [658, 158],
+            [685, 194]
+          ],
+          "labelAt": [620, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Balcarres",
+          "kind": "infantry",
+          "points": [
+            [377, 137],
+            [396, 114],
+            [435, 100],
+            [473, 129]
+          ],
+          "labelAt": [425, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Breymann",
+          "kind": "infantry",
+          "points": [
+            [313, 21],
+            [331, 56]
+          ],
+          "labelAt": [250, 28],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Burgoyne's detachment",
+          "kind": "infantry",
+          "points": [
+            [215, 227],
+            [257, 219],
+            [304, 206]
+          ],
+          "labelAt": [160, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [323, 408],
+            [315, 331],
+            [316, 262],
+            [316, 212]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [323, 408],
+            [288, 373],
+            [274, 323],
+            [282, 239]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Round the right",
+          "points": [
+            [323, 408],
+            [246, 348],
+            [204, 293],
+            [189, 239]
+          ],
+          "labelAt": [165, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the positions from 20 September to 8 October 1777"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [288, 185],
+            [284, 119],
+            [306, 58]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "appendix, pp. li–lii"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Retreat to Saratoga",
+          "points": [
+            [712, 146],
+            [727, 81],
+            [750, 8]
+          ],
+          "labelAt": [800, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "appendix, p. lii"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 7 October Burgoyne leads out a detachment towards the American left. Strong columns attack it, first on its left and then along the whole front, while another goes round its right. Fraser is mortally wounded and the troops run back to their camp. Arnold's attack on Balcarres fails, but Breymann's post is taken, and that opens the rear. Burgoyne moves to the heights by the river in the night and retreats to Saratoga on the 8th (Burgoyne, appendix pp. li–lii). He surrenders there on 17 October."
+    }
+  ]
+}

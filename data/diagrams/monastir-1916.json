@@ -1,0 +1,641 @@
+{
+  "slug": "monastir-1916",
+  "after": "Falls, Military Operations, Macedonia, vol. 1 (1933), sketch 7, \"Battle of Monastir, 1916\"",
+  "scaleNote": "Laid out after the sketch in the British official history, with north at the top. The frame is nearly fifty miles from side to side. The sketch calls its lines approximate stages of the Allied advance. It shows no Bulgarian or German lines. Those are drawn a little in front of the Allied ones to show who faced whom.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Cyril Falls, Military Operations, Macedonia, vol. 1, From the Outbreak of War to the Spring of 1917 (London: HMSO, 1933)",
+      "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the Allied front on 20 August, 14, 17 and 20 September, 7 October, 15 and 19 November 1916: sketch 7; the offensive (pp. 185–190 and 234–240)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake Prespa",
+      "points": [
+        [98, 130],
+        [140, 150],
+        [165, 180],
+        [175, 230],
+        [168, 280],
+        [175, 315],
+        [165, 355],
+        [140, 360],
+        [98, 340]
+      ],
+      "labelAt": [8, 280],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "points": [
+        [133, 410],
+        [150, 370],
+        [190, 368],
+        [203, 405],
+        [200, 430],
+        [140, 430]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake Ostrovo",
+      "points": [
+        [895, 395],
+        [920, 405],
+        [920, 495],
+        [860, 550],
+        [875, 575],
+        [840, 598],
+        [815, 585],
+        [855, 535],
+        [870, 440]
+      ],
+      "labelAt": [685, 592],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Kajmakčalan",
+      "points": [
+        [860, 235],
+        [895, 200],
+        [920, 195],
+        [920, 255],
+        [890, 265]
+      ],
+      "labelAt": [942, 304],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Pelister",
+      "points": [
+        [230, 110],
+        [285, 110],
+        [315, 140],
+        [310, 180],
+        [255, 180],
+        [225, 150]
+      ],
+      "labelAt": [245, 143],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [625, 43],
+        [695, 43],
+        [725, 85],
+        [695, 105],
+        [655, 80]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Crna",
+      "points": [
+        [525, 31],
+        [530, 80],
+        [545, 110],
+        [600, 140],
+        [595, 180],
+        [605, 225],
+        [630, 230],
+        [638, 255],
+        [665, 263],
+        [720, 245],
+        [768, 235],
+        [780, 190],
+        [773, 125],
+        [780, 65],
+        [795, 31]
+      ],
+      "labelAt": [812, 73],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [695, 575],
+        [720, 480],
+        [625, 455],
+        [545, 440],
+        [585, 400],
+        [588, 365],
+        [545, 285],
+        [500, 220],
+        [453, 170],
+        [448, 135],
+        [415, 105]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monastir",
+      "points": [[410, 99]],
+      "labelAt": [476, 97],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Florina",
+      "points": [[500, 430]],
+      "labelAt": [442, 439],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brod",
+      "points": [[663, 253]],
+      "labelAt": [649, 230],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kenali",
+      "points": [[540, 256]],
+      "labelAt": [495, 232],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "From Kajmakčalan",
+      "units": [
+        {
+          "side": 0,
+          "label": "French and Russians",
+          "kind": "infantry",
+          "points": [
+            [200, 374],
+            [240, 341],
+            [315, 326],
+            [370, 306],
+            [415, 301],
+            [465, 284],
+            [575, 270]
+          ],
+          "labelAt": [298, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 187–188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serbs",
+          "kind": "infantry",
+          "points": [
+            [660, 271],
+            [720, 264],
+            [765, 249],
+            [835, 254],
+            [885, 226],
+            [915, 166]
+          ],
+          "labelAt": [695, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 187–188"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "kind": "infantry",
+          "points": [
+            [200, 350],
+            [240, 318],
+            [315, 303],
+            [370, 283],
+            [415, 278],
+            [465, 260],
+            [575, 247],
+            [660, 248],
+            [720, 240],
+            [765, 225],
+            [835, 230],
+            [885, 203]
+          ],
+          "labelAt": [337, 246],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 187–188"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [895, 235],
+            [855, 215],
+            [815, 220]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [510, 410],
+            [515, 360],
+            [510, 300]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 187–188"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Serbs storm Kajmakčalan for the second time on 30 September. With the mountain gone and the French pressing north from Florina, the Bulgarians fall back on the night of 2 October. Their new line is strong. It runs along the bend of the Crna and through Kenali to the lakes. Sarrail orders frontal attacks in the plain on the 6th and the 14th, and both fail (Falls pp. 187–188). The Allied front is that of 7 October on the sketch."
+    },
+    {
+      "title": "The Crna valley",
+      "units": [
+        {
+          "side": 0,
+          "label": "French, Russians, Italians",
+          "kind": "infantry",
+          "points": [
+            [200, 374],
+            [240, 341],
+            [315, 326],
+            [370, 306],
+            [415, 301],
+            [465, 284],
+            [575, 270]
+          ],
+          "labelAt": [298, 376],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 234–237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serbs",
+          "kind": "infantry",
+          "points": [
+            [660, 271],
+            [720, 264],
+            [765, 249],
+            [835, 254],
+            [885, 226],
+            [915, 166]
+          ],
+          "labelAt": [695, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 234–237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians and Germans",
+          "kind": "infantry",
+          "points": [
+            [205, 348],
+            [315, 300],
+            [415, 275],
+            [525, 250],
+            [605, 215],
+            [675, 200],
+            [740, 190],
+            [785, 195],
+            [855, 215]
+          ],
+          "labelAt": [330, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 235–237"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [660, 260],
+            [658, 220],
+            [650, 180]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 236–237"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [740, 250],
+            [730, 210],
+            [720, 165]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 236–237"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Sarrail now tries to take the plain from the hills. The Serbs, with some French troops, cross the Crna between Brod and Skočivir and fight their way north inside the bend of the river. On 18 October they take Veljeselo. Germany sends battalion after battalion, even from the Western Front, to hold the Bulgarians together. From 10 November the Serbs attack again, and by the night of the 14th the enemy has gone back eight miles from the southern end of the bend (Falls pp. 234–237)."
+    },
+    {
+      "title": "Monastir",
+      "units": [
+        {
+          "side": 0,
+          "label": "French, Russians, Italians",
+          "kind": "infantry",
+          "points": [
+            [175, 289],
+            [285, 277],
+            [355, 247],
+            [415, 229],
+            [465, 192],
+            [510, 192],
+            [595, 162]
+          ],
+          "labelAt": [337, 318],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serbs",
+          "kind": "infantry",
+          "points": [
+            [650, 122],
+            [720, 109],
+            [775, 122],
+            [855, 157],
+            [920, 147]
+          ],
+          "labelAt": [769, 198],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 237"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians and Germans",
+          "kind": "infantry",
+          "points": [
+            [190, 250],
+            [285, 235],
+            [355, 205],
+            [425, 175],
+            [505, 160],
+            [580, 130],
+            [640, 90],
+            [705, 80]
+          ],
+          "labelAt": [274, 213],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 237"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [700, 105],
+            [690, 80],
+            [680, 53]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 237–238"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [470, 180],
+            [445, 140],
+            [420, 113]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 238"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 14 November a French attack at Kenali is thrown back, but the Bulgarians leave the place that same night and stop behind the Bistrica, three miles south of Monastir. In the hills the Danube Division takes Hill 1378 on the 18th. From there it looks down on the whole area, and the town cannot be held any longer. The enemy goes in the night. French and Serbian cavalry ride in on the morning of 19 November, with French and Russian infantry behind them (Falls pp. 237–238). The front is that of 15 November."
+    },
+    {
+      "title": "The front stalls",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied front",
+          "kind": "infantry",
+          "points": [
+            [165, 187],
+            [225, 154],
+            [275, 112],
+            [345, 63],
+            [425, 55],
+            [525, 50],
+            [625, 49],
+            [675, 48],
+            [720, 64],
+            [755, 99],
+            [810, 130],
+            [920, 140]
+          ],
+          "labelAt": [558, 136],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 238–240"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians and Germans",
+          "kind": "infantry",
+          "points": [
+            [185, 140],
+            [255, 80],
+            [310, 38],
+            [355, 25],
+            [475, 18],
+            [615, 15]
+          ],
+          "labelAt": [790, 34],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 238–240"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "The line stops a few miles north of Monastir, from Dobromir through Kirklina to Lake Prespa. The Allies cannot win enough room to keep the enemy's guns from shelling the town. Winter and exhaustion end the offensive. About 400 square miles of Serbian land are free again, but the larger success that had seemed possible in October is lost, because eighteen German battalions came in time (Falls pp. 238–240). The front hardly moves here until September 1918."
+    }
+  ]
+}

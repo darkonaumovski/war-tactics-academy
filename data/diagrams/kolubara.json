@@ -1,0 +1,873 @@
+{
+  "slug": "kolubara",
+  "after": "Falls, Military Operations, Macedonia, vol. 1 (1933), sketch 1, with the map in The Times History of the War, vol. 3, pp. 380–381",
+  "scaleNote": "Laid out after the sketch in the British official history, with north at the top. The frame is about 145 miles from side to side. The sketch shows both armies on 3 December 1914 and the Serbian counteroffensive. The positions in November and the fighting before Belgrade are placed here from the text. The wartime map in the Times History gives the Serbian lines of 2, 5, 8 and 10 December and agrees with the direction of the attack.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Cyril Falls, Military Operations, Macedonia, vol. 1, From the Outbreak of War to the Spring of 1917 (London: HMSO, 1933)",
+      "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+      "publisher": "Internet Archive",
+      "supplies": "Both armies on 3 December 1914 and the counteroffensive: sketch 1; the campaign (pp. 15–20)"
+    },
+    {
+      "title": "The Times History of the War, vol. 3 (London: The Times, 1914–21)",
+      "url": "https://archive.org/details/timeshistoryofwa03lond",
+      "publisher": "Internet Archive",
+      "supplies": "The Serbian lines of 2, 5, 8 and 10 December and the Austro-Hungarian line of 10 December: map pp. 380–381; the counteroffensive and Belgrade (pp. 383–389)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Suvobor",
+      "points": [
+        [418, 413],
+        [462, 425],
+        [497, 450],
+        [462, 485],
+        [415, 482],
+        [393, 447]
+      ],
+      "labelAt": [420, 480],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map of the third invasion, pp. 380–381"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sava",
+      "points": [
+        [267, 19],
+        [312, 44],
+        [291, 123],
+        [343, 131],
+        [393, 158],
+        [368, 180],
+        [431, 148],
+        [456, 164],
+        [469, 147],
+        [476, 170],
+        [513, 145],
+        [535, 108],
+        [555, 98]
+      ],
+      "labelAt": [335, 195],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [500, 8],
+        [535, 85],
+        [557, 98],
+        [595, 79],
+        [613, 102],
+        [615, 139],
+        [648, 170],
+        [702, 170],
+        [752, 145],
+        [859, 95],
+        [897, 117],
+        [954, 158]
+      ],
+      "labelAt": [830, 115],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Kolubara",
+      "points": [
+        [463, 180],
+        [460, 227],
+        [484, 296],
+        [450, 328],
+        [393, 352],
+        [358, 359]
+      ],
+      "labelAt": [355, 320],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Drina",
+      "points": [
+        [172, 50],
+        [169, 107],
+        [135, 183],
+        [94, 239],
+        [100, 347],
+        [157, 353],
+        [191, 416],
+        [254, 460],
+        [223, 510]
+      ],
+      "labelAt": [130, 370],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Belgrade",
+      "points": [[557, 99]],
+      "labelAt": [590, 80],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Valjevo",
+      "points": [[357, 356]],
+      "labelAt": [290, 368],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Šabac",
+      "points": [[291, 123]],
+      "labelAt": [245, 118],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gornji Milanovac",
+      "points": [[550, 481]],
+      "labelAt": [660, 515],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Čačak",
+      "points": [[505, 550]],
+      "labelAt": [560, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "On the Kolubara",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fifth Army",
+          "kind": "infantry",
+          "points": [
+            [450, 195],
+            [446, 246],
+            [469, 306]
+          ],
+          "labelAt": [370, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 15–16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Sixth Army",
+          "kind": "infantry",
+          "points": [
+            [459, 337],
+            [450, 397],
+            [399, 466]
+          ],
+          "labelAt": [340, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 15–16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [484, 192],
+            [497, 290]
+          ],
+          "labelAt": [575, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 15–16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [497, 315],
+            [484, 378]
+          ],
+          "labelAt": [580, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 15–16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [475, 403],
+            [424, 485]
+          ],
+          "labelAt": [560, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 15–16"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [418, 265],
+            [450, 277],
+            [481, 287]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 16"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [418, 372],
+            [450, 372],
+            [478, 369]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 16"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Early in November Potiorek breaks the Serbian front on the Drina. Putnik gives up Valjevo on the 15th and takes his armies back behind the Kolubara and the Ljig. A terrible fight begins there in snow and rain, with both sides short of clothes and the roads full of sick men. By the 17th the Serbs are over the Ljig, and the next day the Fifth Army gets across the swollen Kolubara (Falls pp. 15–16). No map shows these positions, so the lines are only approximate."
+    },
+    {
+      "title": "Back to Suvobor",
+      "units": [
+        {
+          "side": 0,
+          "label": "Belgrade Detachment",
+          "kind": "infantry",
+          "points": [
+            [695, 189],
+            [693, 239],
+            [664, 272]
+          ],
+          "labelAt": [815, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [623, 279],
+            [582, 293],
+            [549, 312]
+          ],
+          "labelAt": [690, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [542, 340],
+            [538, 428]
+          ],
+          "labelAt": [625, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [532, 449],
+            [497, 485],
+            [472, 509]
+          ],
+          "labelAt": [612, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Užice Army",
+          "kind": "infantry",
+          "points": [
+            [463, 523],
+            [450, 545]
+          ],
+          "labelAt": [385, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fifth Army",
+          "kind": "infantry",
+          "points": [
+            [664, 184],
+            [652, 214],
+            [632, 249],
+            [569, 275],
+            [535, 290]
+          ],
+          "labelAt": [600, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sixth Army",
+          "kind": "infantry",
+          "points": [
+            [509, 312],
+            [513, 397],
+            [505, 450],
+            [469, 482],
+            [406, 526]
+          ],
+          "labelAt": [395, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Into Belgrade",
+          "points": [
+            [519, 38],
+            [535, 66],
+            [550, 88]
+          ],
+          "labelAt": [430, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 18"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [431, 365],
+            [462, 391],
+            [497, 403]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 17"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [368, 454],
+            [406, 485],
+            [443, 491]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 17"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Sixth Army pushes on in the mountains. At the end of November Putnik shortens his front. He draws in his right and centre and gives up Belgrade, and on the left Mišić takes the First Army back about twelve miles on his own responsibility. Potiorek lets the Sixth Army rest until 3 December and sends the Fifth round through Belgrade to get behind the Serbs (Falls pp. 17–18). The lines here are those of the sketch for 3 December."
+    },
+    {
+      "title": "Counteroffensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "Belgrade Detachment",
+          "kind": "infantry",
+          "points": [
+            [695, 189],
+            [693, 239],
+            [664, 272]
+          ],
+          "labelAt": [815, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [623, 279],
+            [582, 293],
+            [549, 312]
+          ],
+          "labelAt": [690, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Third Army",
+          "kind": "infantry",
+          "points": [
+            [542, 340],
+            [538, 428]
+          ],
+          "labelAt": [625, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First Army",
+          "kind": "infantry",
+          "points": [
+            [532, 449],
+            [497, 485],
+            [472, 509]
+          ],
+          "labelAt": [612, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Užice Army",
+          "kind": "infantry",
+          "points": [
+            [463, 523],
+            [450, 545]
+          ],
+          "labelAt": [385, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fifth Army",
+          "kind": "infantry",
+          "points": [
+            [664, 184],
+            [652, 214],
+            [632, 249],
+            [569, 275],
+            [535, 290]
+          ],
+          "labelAt": [600, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sixth Army",
+          "kind": "infantry",
+          "points": [
+            [509, 312],
+            [513, 397],
+            [505, 450],
+            [469, 482],
+            [406, 526]
+          ],
+          "labelAt": [395, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [519, 447],
+            [443, 403],
+            [377, 375]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [500, 469],
+            [399, 438],
+            [363, 403],
+            [358, 372]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [522, 378],
+            [494, 359],
+            [461, 352]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [475, 488],
+            [418, 476],
+            [369, 466]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [544, 296],
+            [532, 274],
+            [535, 258]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [661, 205],
+            [673, 205],
+            [692, 207]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Serbs have received shells and have had a few days to recover. On 3 December, while the Austro-Hungarians march into Belgrade, all the armies attack. Mišić's men catch the enemy on the roads in the valleys. By the 5th they are back on Suvobor, the next day panic breaks out in the Sixth Army, and on the 8th they take Valjevo. In the north the Fifth Army still holds and even attacks the Belgrade Detachment (Falls pp. 18–20; Times pp. 384–386)."
+    },
+    {
+      "title": "Belgrade retaken",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fifth Army",
+          "kind": "infantry",
+          "points": [
+            [497, 214],
+            [544, 205],
+            [595, 192],
+            [639, 180]
+          ],
+          "labelAt": [718, 207],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map of the third invasion, pp. 380–381"
+            },
+            {
+              "source": 1,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Stepanović",
+          "kind": "infantry",
+          "points": [
+            [481, 277],
+            [519, 249],
+            [595, 246],
+            [639, 233]
+          ],
+          "labelAt": [690, 275],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map of the third invasion, pp. 380–381"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 387–388"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [519, 239],
+            [544, 170],
+            [554, 120]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 388–389"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [620, 227],
+            [601, 164],
+            [572, 117]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 388–389"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [469, 265],
+            [469, 214],
+            [469, 180]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Over the Sava",
+          "points": [
+            [550, 91],
+            [519, 82],
+            [475, 76]
+          ],
+          "labelAt": [410, 100],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [355, 340],
+            [324, 265],
+            [292, 205]
+          ],
+          "labelAt": [265, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The beaten corps in the south run for the Drina and the Sava. Putnik puts Stepanović in command of everything in front of Belgrade. The attack starts on 11 December. The Fifth Army fights hard on the hills south of the city and counterattacks several times, but by the evening of the 14th the Serbs hold the last line of heights. On the 15th they enter Belgrade, and the enemy is back over the rivers (Times pp. 387–389). The two lines follow the Times map for 10 December, fitted onto the sketch."
+    }
+  ]
+}

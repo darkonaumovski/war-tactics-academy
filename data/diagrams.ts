@@ -125,6 +125,14 @@ import persianGate from "./diagrams/persian-gate.json" with { type: "json" };
 import jaxartes from "./diagrams/jaxartes.json" with { type: "json" };
 import sogdianRock from "./diagrams/sogdian-rock.json" with { type: "json" };
 import malliTown325Bce from "./diagrams/malli-town-325-bce.json" with { type: "json" };
+import marathon from "./diagrams/marathon.json" with { type: "json" };
+import ticinus from "./diagrams/ticinus.json" with { type: "json" };
+import newCarthage from "./diagrams/new-carthage.json" with { type: "json" };
+import baecula from "./diagrams/baecula.json" with { type: "json" };
+import actium from "./diagrams/actium.json" with { type: "json" };
+import dara from "./diagrams/dara.json" with { type: "json" };
+import arsuf from "./diagrams/arsuf.json" with { type: "json" };
+import mohi from "./diagrams/mohi.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -259,4 +267,12 @@ export const diagrams = [
   jaxartes,
   sogdianRock,
   malliTown325Bce,
+  marathon,
+  ticinus,
+  newCarthage,
+  baecula,
+  actium,
+  dara,
+  arsuf,
+  mohi,
 ];

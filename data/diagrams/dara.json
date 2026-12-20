@@ -1,0 +1,1022 @@
+{
+  "slug": "dara",
+  "after": "Oman, A History of the Art of War (1898), plate I, \"Battle of Daras\", with Procopius, Wars 1.13–14",
+  "scaleNote": "Laid out after Oman's plan and turned, so that the trench runs level and the Persians are at the top. The plan has no scale and no north point. Oman drew it from Procopius, who was there as Belisarius's adviser, and it does not rest on a survey. Procopius puts the left-hand Huns outside the trench at the angle, while Oman draws them just inside. The Persians' second line, which Oman also draws, is left out here.",
+  "sources": [
+    {
+      "title": "Charles Oman, A History of the Art of War: The Middle Ages from the Fourth to the Fourteenth Century (London: Methuen, 1898)",
+      "url": "https://archive.org/details/historyofartofwa00omanuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The trench, the Roman line, the hill and the Persian wings: plate I, \"Battle of Daras\"; the battle (pp. 27–29)"
+    },
+    {
+      "title": "Procopius, History of the Wars, Books I and II, translated by H. B. Dewing (London: Heinemann, 1914)",
+      "url": "https://www.gutenberg.org/ebooks/16764",
+      "publisher": "Project Gutenberg",
+      "supplies": "The trench, the duels, the letters and the battle: 1.13–14"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Trench",
+      "points": [
+        [164, 215],
+        [319, 216],
+        [325, 342],
+        [734, 344],
+        [734, 222],
+        [921, 221]
+      ],
+      "labelAt": [430, 334],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate I, \"Battle of Daras\""
+        },
+        {
+          "source": 1,
+          "locator": "1.13"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Dara",
+      "points": [
+        [330, 600],
+        [339, 557],
+        [422, 494],
+        [501, 490],
+        [585, 511],
+        [676, 554],
+        [789, 588],
+        [800, 600],
+        [330, 600]
+      ],
+      "labelAt": [450, 580],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate I, \"Battle of Daras\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Hill",
+      "points": [
+        [30, 242],
+        [53, 221],
+        [98, 233],
+        [122, 205],
+        [115, 177],
+        [81, 149],
+        [104, 127],
+        [150, 160],
+        [160, 209],
+        [134, 251],
+        [83, 253],
+        [30, 242]
+      ],
+      "labelAt": [35, 110],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate I, \"Battle of Daras\""
+        },
+        {
+          "source": 1,
+          "locator": "1.13"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gate",
+      "points": [[680, 564]],
+      "labelAt": [765, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate I, \"Battle of Daras\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The trench",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bouzes",
+          "kind": "cavalry",
+          "points": [
+            [175, 242],
+            [310, 240]
+          ],
+          "labelAt": [205, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sunicas",
+          "kind": "cavalry",
+          "points": [
+            [327, 322],
+            [356, 317]
+          ],
+          "labelAt": [415, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman infantry",
+          "kind": "infantry",
+          "points": [
+            [341, 372],
+            [723, 381]
+          ],
+          "labelAt": [440, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Simmas",
+          "kind": "cavalry",
+          "points": [
+            [714, 329],
+            [711, 302]
+          ],
+          "labelAt": [640, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "John",
+          "kind": "cavalry",
+          "points": [
+            [751, 245],
+            [904, 244]
+          ],
+          "labelAt": [880, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Belisarius",
+          "kind": "cavalry",
+          "points": [
+            [498, 446],
+            [562, 442]
+          ],
+          "labelAt": [640, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "The Persians at Ammodios",
+          "points": [
+            [540, 15],
+            [540, 70],
+            [540, 130]
+          ],
+          "labelAt": [720, 80],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Belisarius and Hermogenes learn that the Persians are coming for Dara and choose to fight in front of the gate. They dig a trench a stone's throw from the wall, with many gaps in it. Its middle part is set back, and cross trenches join it to two long arms. The cavalry of Bouzes holds the left up to a hill and that of John the right. Six hundred Huns stand at each angle, the infantry lines the middle, and Belisarius waits behind with his own horsemen. The Persians camp two miles away at Ammodios (Procopius 1.13; Oman pp. 27–28)."
+    },
+    {
+      "title": "Skirmish and duels",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bouzes",
+          "kind": "cavalry",
+          "points": [
+            [175, 242],
+            [310, 240]
+          ],
+          "labelAt": [205, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sunicas",
+          "kind": "cavalry",
+          "points": [
+            [327, 322],
+            [356, 317]
+          ],
+          "labelAt": [415, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman infantry",
+          "kind": "infantry",
+          "points": [
+            [341, 372],
+            [723, 381]
+          ],
+          "labelAt": [440, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Simmas",
+          "kind": "cavalry",
+          "points": [
+            [714, 329],
+            [711, 302]
+          ],
+          "labelAt": [640, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "John",
+          "kind": "cavalry",
+          "points": [
+            [751, 245],
+            [904, 244]
+          ],
+          "labelAt": [880, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Belisarius",
+          "kind": "cavalry",
+          "points": [
+            [498, 446],
+            [562, 442]
+          ],
+          "labelAt": [640, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian foot",
+          "kind": "infantry",
+          "points": [
+            [351, 113],
+            [675, 122]
+          ],
+          "labelAt": [560, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian horse",
+          "kind": "cavalry",
+          "points": [
+            [204, 115],
+            [309, 117]
+          ],
+          "labelAt": [290, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian left",
+          "kind": "light",
+          "points": [
+            [718, 126],
+            [823, 129]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Probe",
+          "points": [
+            [257, 126],
+            [261, 174],
+            [260, 219]
+          ],
+          "labelAt": [155, 180],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "For most of the day the Persians only look at the Roman order. Late in the afternoon some horsemen of their right ride at Bouzes and Pharas. The Romans fall back a little, then turn on them suddenly, and the Persians ride off and leave seven dead. After that a young Persian calls for a single combat. Andreas, who runs a wrestling school and is in camp as Bouzes's bath attendant, rides out unasked and kills him, and then a second champion, although Hermogenes has forbidden it. The Persians go back to Ammodios (Procopius 1.13)."
+    },
+    {
+      "title": "Letters",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bouzes",
+          "kind": "cavalry",
+          "points": [
+            [175, 242],
+            [310, 240]
+          ],
+          "labelAt": [205, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sunicas",
+          "kind": "cavalry",
+          "points": [
+            [327, 322],
+            [356, 317]
+          ],
+          "labelAt": [415, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman infantry",
+          "kind": "infantry",
+          "points": [
+            [341, 372],
+            [723, 381]
+          ],
+          "labelAt": [440, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Simmas",
+          "kind": "cavalry",
+          "points": [
+            [714, 329],
+            [711, 302]
+          ],
+          "labelAt": [640, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "John",
+          "kind": "cavalry",
+          "points": [
+            [751, 245],
+            [904, 244]
+          ],
+          "labelAt": [880, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Belisarius",
+          "kind": "cavalry",
+          "points": [
+            [498, 446],
+            [562, 442]
+          ],
+          "labelAt": [640, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ten thousand men from Nisibis",
+          "points": [
+            [900, 20],
+            [760, 55],
+            [620, 90]
+          ],
+          "labelAt": [640, 130],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Letters",
+          "points": [
+            [530, 325],
+            [530, 260],
+            [530, 190]
+          ],
+          "labelAt": [455, 250],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Next day ten thousand more men reach the Persians from Nisibis. Belisarius and Hermogenes write to the Persian commander, whose title is mirranes, that peace is the greatest of blessings, that envoys are already near, and that he should take his army home. He answers that the Romans never keep their word. They write once more, and he tells them to get ready for battle. The Romans fasten the letters to the tops of their banners (Procopius 1.14). Nothing moves on the field that day, and the arrows stand only for the reinforcements and the messages."
+    },
+    {
+      "title": "The Persian right broken",
+      "units": [
+        {
+          "side": 0,
+          "label": "Heruli",
+          "kind": "cavalry",
+          "points": [
+            [80, 263],
+            [99, 253]
+          ],
+          "labelAt": [35, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sunicas",
+          "kind": "cavalry",
+          "points": [
+            [327, 322],
+            [356, 317]
+          ],
+          "labelAt": [415, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman infantry",
+          "kind": "infantry",
+          "points": [
+            [341, 372],
+            [723, 381]
+          ],
+          "labelAt": [440, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "John",
+          "kind": "cavalry",
+          "points": [
+            [751, 245],
+            [904, 244]
+          ],
+          "labelAt": [880, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Belisarius",
+          "kind": "cavalry",
+          "points": [
+            [498, 446],
+            [562, 442]
+          ],
+          "labelAt": [640, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian foot",
+          "kind": "infantry",
+          "points": [
+            [351, 113],
+            [675, 122]
+          ],
+          "labelAt": [620, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Baresmanas",
+          "kind": "cavalry",
+          "points": [
+            [718, 126],
+            [823, 129]
+          ],
+          "labelAt": [880, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pityaxes",
+          "kind": "cavalry",
+          "points": [
+            [195, 230],
+            [295, 229]
+          ],
+          "labelAt": [250, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [86, 228],
+            [120, 180],
+            [191, 177],
+            [236, 210]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [343, 305],
+            [335, 242],
+            [302, 234]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bouzes driven back",
+          "points": [
+            [204, 255],
+            [231, 313],
+            [285, 344]
+          ],
+          "labelAt": [160, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On the third day Pharas asks to hide his three hundred Heruli behind the hill. The mirranes puts half his army in line, so that the two halves can relieve each other, and keeps back the Immortals. He attacks after noon, when he thinks the Romans will be hungry. Both sides shoot until their arrows are gone. Then the Cadiseni under Pityaxes break the Roman left and chase it. Sunicas's Huns charge them in the side, the Heruli come over the hill behind them, and the Persian right runs back with three thousand dead (Procopius 1.14; Oman p. 28)."
+    },
+    {
+      "title": "The Immortals cut off",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bouzes",
+          "kind": "cavalry",
+          "points": [
+            [175, 242],
+            [310, 240]
+          ],
+          "labelAt": [205, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Roman infantry",
+          "kind": "infantry",
+          "points": [
+            [341, 372],
+            [723, 381]
+          ],
+          "labelAt": [440, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 1,
+              "locator": "1.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Persian foot",
+          "kind": "infantry",
+          "points": [
+            [351, 113],
+            [675, 122]
+          ],
+          "labelAt": [480, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate I, \"Battle of Daras\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Huns and Belisarius's men",
+          "kind": "cavalry",
+          "points": [
+            [713, 336],
+            [710, 292]
+          ],
+          "labelAt": [620, 455],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Baresmanas and the Immortals",
+          "kind": "cavalry",
+          "points": [
+            [769, 285],
+            [895, 283]
+          ],
+          "labelAt": [985, 85],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            },
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [764, 121],
+            [793, 187],
+            [823, 262]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [719, 291],
+            [744, 267],
+            [815, 241],
+            [842, 214]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "1.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "John",
+          "points": [
+            [848, 302],
+            [851, 373],
+            [813, 468]
+          ],
+          "labelAt": [930, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 28"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The mirranes quietly sends the Immortals and many others to his left. Belisarius sees it, brings Sunicas across to the right-hand angle and puts his own men behind him. Baresmanas and the Immortals drive John's cavalry back to the gates of Dara. At that moment the Romans at the angle ride into their side and cut them in two. Sunicas kills the standard-bearer and then Baresmanas himself. Five thousand Persians fall, and the infantry throw down their shields and are killed as they run. Belisarius stops the pursuit early (Procopius 1.14; Oman pp. 28–29)."
+    }
+  ]
+}

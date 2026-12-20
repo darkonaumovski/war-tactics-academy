@@ -2,7 +2,7 @@
 
 Source check of 20 December 2026 for `docs/BATTLE_DIAGRAM_SCAN.md`. After batches D0–D10, 121 of the 189 studies have a sourced battle diagram. This check looks for a plan for each of the other 68. Nothing on the site changes.
 
-**Progress:** batch E1 (Alexander, eight studies) is drawn. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
+**Progress:** batches E1 (Alexander) and E2 (ancient and medieval), eight studies each, are drawn. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
 
 ## What was checked
 
@@ -52,7 +52,7 @@ The scan of 12 December expected about 70 studies to rest on texts alone. Nearly
 
 | Study          | Plan                                                                                                                                                                                                         | Note                                                                                                                                        |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Marathon       | Grundy, [_The Great Persian War_](https://archive.org/details/greatpersianwari00grunuoft), n190; Kromayer–Veith, n134, maps 1 and 2                                                                          | The two disagree on the lines, and Kromayer–Veith draws three hypotheses: a case for the dispute switch                                     |
+| Marathon       | Grundy, [_The Great Persian War_](https://archive.org/details/greatpersianwari00grunuoft), n190; Kromayer–Veith, n134, maps 1 and 2                                                                          | The two disagree on the lines, and Kromayer–Veith sets out five more hypotheses: a case for the dispute switch                              |
 | Dara           | Oman, [_A History of the Art of War_](https://archive.org/details/historyofartofwa00omanuoft) (1898), plate I, n48                                                                                           | Trench, both lines and the two flank attacks                                                                                                |
 | Hastings       | George, [_Battles of English History_](https://archive.org/details/battlesofenglish00georuoft), map II, p. 18                                                                                                | The ridge, the English line and the standard                                                                                                |
 | Arsuf          | Oman, plate IX, n346                                                                                                                                                                                         | Full order of both armies between the forest and the sea                                                                                    |

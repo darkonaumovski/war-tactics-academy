@@ -1,0 +1,547 @@
+{
+  "slug": "mohi",
+  "after": "Strakosch-Grassmann, Der Einfall der Mongolen in Mitteleuropa (1893), map IV, \"Schlachtfeld von Mohi\", with his account (pp. 75–90)",
+  "scaleNote": "Laid out after Strakosch-Grassmann's map, with north at the top and about seventeen kilometres from side to side. He drew the battle on the rivers and villages of his own day. Later research, which he could not know, has found the medieval village of the bridge elsewhere and holds that the Sajó and the Hernád met at another point in 1241. The routes are therefore one historian's reading of 1893, based on Thomas of Split, Roger and Persian and Chinese accounts. The map shows only the battlefield. The first two phases and the last happened far away, and their arrows point only in a direction.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Gustav Strakosch-Grassmann, Der Einfall der Mongolen in Mitteleuropa in den Jahren 1241 und 1242 (Innsbruck: Wagner, 1893)",
+      "url": "https://archive.org/details/DerEinfallDerMongolenInMitteleuropa",
+      "publisher": "Internet Archive",
+      "supplies": "The rivers, the bridge, both camps and the two Mongol routes: map IV, \"Schlachtfeld von Mohi\"; the advance, the battle and the flight (pp. 75–90); Kiev (pp. 7, 25)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Sajó",
+      "points": [
+        [183, 1],
+        [217, 35],
+        [224, 84],
+        [234, 119],
+        [252, 147],
+        [298, 147],
+        [301, 196],
+        [329, 231],
+        [364, 238],
+        [329, 280],
+        [336, 301],
+        [368, 315],
+        [392, 364],
+        [427, 399],
+        [431, 455],
+        [455, 532],
+        [490, 557],
+        [539, 553],
+        [564, 599]
+      ],
+      "labelAt": [165, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Hernád",
+      "points": [
+        [578, 1],
+        [574, 49],
+        [518, 67],
+        [469, 63],
+        [462, 119],
+        [483, 137],
+        [434, 147],
+        [448, 182],
+        [413, 196],
+        [434, 224],
+        [420, 266],
+        [434, 294],
+        [431, 350],
+        [399, 371]
+      ],
+      "labelAt": [640, 62],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Tisza",
+      "points": [
+        [1000, 126],
+        [959, 189],
+        [889, 252],
+        [851, 287],
+        [844, 385],
+        [882, 476],
+        [945, 497],
+        [997, 518]
+      ],
+      "labelAt": [960, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bridge",
+      "points": [[237, 120]],
+      "labelAt": [170, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        },
+        {
+          "source": 0,
+          "locator": "p. 78"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ónod",
+      "points": [[322, 323]],
+      "labelAt": [305, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Köröm",
+      "points": [[493, 438]],
+      "labelAt": [570, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map IV"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Western campaign",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Rus', 1237–1240",
+          "points": [
+            [987, 14],
+            [903, 31],
+            [819, 56]
+          ],
+          "labelAt": [985, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 7, 25"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Batu, with the old general Subutai beside him, leads the Mongols against the Volga Bulghars and then against the princes of Rus'. Town after town falls. Kiev, the largest of them, is taken late in 1240, and people flee west with the news. Nothing has yet happened on this ground. The arrow at the edge only shows the side from which the Mongols will come to Hungary (Strakosch-Grassmann pp. 7, 25)."
+    },
+    {
+      "title": "Into Poland and Hungary",
+      "units": [
+        {
+          "side": 0,
+          "label": "Mongol camp",
+          "kind": "cavalry",
+          "points": [
+            [472, 91],
+            [511, 98],
+            [500, 126],
+            [469, 119],
+            [472, 91]
+          ],
+          "labelAt": [597, 128],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hungarian camp",
+          "kind": "infantry",
+          "points": [
+            [257, 438],
+            [277, 410],
+            [316, 441],
+            [294, 470],
+            [257, 438]
+          ],
+          "labelAt": [300, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Béla from Pest",
+          "points": [
+            [7, 588],
+            [98, 532],
+            [189, 490],
+            [245, 462]
+          ],
+          "labelAt": [60, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Mongols draw back",
+          "points": [
+            [357, 119],
+            [406, 98],
+            [462, 98]
+          ],
+          "labelAt": [385, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 76"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In March 1241 Mongol columns cross the Carpathians, and by the 15th their riders are within half a day of Pest. Another army goes through Poland and wins at Liegnitz on April 9. About April 6 King Béla marches out from Pest with the army he has. The Mongols in front of him fall back to the Sajó, where they camp behind two rivers and a wood. The Hungarians camp on the open heath of Mohi, inside a ring of wagons tied together with ropes and chains (Strakosch-Grassmann pp. 76–79). Batu looks at it from a height and says that they are shut in like sheep in a fold (p. 80)."
+    },
+    {
+      "title": "Forcing the Sajó",
+      "units": [
+        {
+          "side": 0,
+          "label": "Mongol camp",
+          "kind": "cavalry",
+          "points": [
+            [472, 91],
+            [511, 98],
+            [500, 126],
+            [469, 119],
+            [472, 91]
+          ],
+          "labelAt": [597, 128],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 77"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hungarian camp",
+          "kind": "infantry",
+          "points": [
+            [257, 438],
+            [277, 410],
+            [316, 441],
+            [294, 470],
+            [257, 438]
+          ],
+          "labelAt": [300, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Batu",
+          "points": [
+            [486, 42],
+            [413, 36],
+            [357, 46],
+            [322, 57],
+            [280, 46],
+            [255, 77],
+            [244, 115]
+          ],
+          "labelAt": [385, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 80–81"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Subutai",
+          "points": [
+            [493, 140],
+            [472, 210],
+            [467, 280],
+            [479, 385],
+            [498, 441],
+            [498, 497],
+            [479, 553]
+          ],
+          "labelAt": [560, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 81–84"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Coloman and Ugrin",
+          "points": [
+            [263, 406],
+            [252, 294],
+            [245, 182],
+            [238, 137]
+          ],
+          "labelAt": [20, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 81"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On the night of April 10 a Rus' deserter warns the king that the Mongols will cross. Prince Coloman and Archbishop Ugrin hurry to the bridge, find some of the enemy already over it at midnight and throw them into the river. They leave a guard and go back to sleep. Batu brings up seven stone-throwers, drives the guard away and has his men across by half past four in the morning. Subutai meanwhile goes round by the south and builds a bridge of beams where the river is deep (Strakosch-Grassmann pp. 80–84). Master Roger, the other chronicler, knows of no fight at the bridge."
+    },
+    {
+      "title": "Destruction of the camp",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hungarian camp",
+          "kind": "infantry",
+          "points": [
+            [257, 438],
+            [277, 410],
+            [316, 441],
+            [294, 470],
+            [257, 438]
+          ],
+          "labelAt": [250, 562],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "p. 78"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Batu",
+          "kind": "cavalry",
+          "points": [
+            [224, 413],
+            [252, 385],
+            [301, 385]
+          ],
+          "labelAt": [215, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 82, 85"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Subutai",
+          "kind": "cavalry",
+          "points": [
+            [343, 420],
+            [343, 479],
+            [308, 504]
+          ],
+          "labelAt": [430, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 84–85"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [241, 133],
+            [252, 182],
+            [259, 280],
+            [263, 371]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [469, 574],
+            [413, 546],
+            [382, 490],
+            [357, 455]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map IV"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 83–84"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Flight to Pest",
+          "points": [
+            [245, 462],
+            [189, 497],
+            [98, 539],
+            [7, 592]
+          ],
+          "labelAt": [50, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 86–87"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "The king",
+          "points": [
+            [322, 420],
+            [385, 336],
+            [455, 245]
+          ],
+          "labelAt": [510, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 86"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Coloman and Ugrin hold the Mongols from the bridge for more than two hours. Then Subutai comes up from the south. By about seven o'clock the whole Hungarian army is pressed into its own ring of wagons, under arrows, stones and fire. Toward noon Coloman and the Templars try to break out and fail. The Mongols open a gap on one side and let people stream through it. Once they are running, the pursuit begins, and the road to Pest is covered with dead. The king escapes to the north-east, the wounded Coloman to Pest (Strakosch-Grassmann pp. 82–87)."
+    },
+    {
+      "title": "Occupation and withdrawal",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Pest",
+          "points": [
+            [287, 448],
+            [189, 497],
+            [98, 539],
+            [7, 592]
+          ],
+          "labelAt": [110, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 89–90"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Mongols find the royal seal on the dead chancellor and have letters written in the king's name, telling people to stay at home. Three days after they reach Pest they storm it and burn it. They divide the country north of the Danube among their commanders (Strakosch-Grassmann pp. 89–90). Béla flees to Austria and then to the Adriatic coast. In the spring of 1242 the Mongols leave again, and why they did so is still argued about. All of this lies beyond the map, and the arrow shows only the road by which they left it."
+    }
+  ]
+}

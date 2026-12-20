@@ -308,3 +308,16 @@ These are American and British official histories written largely from German re
 - **The Jaxartes** on Dodge's scheme (p. 475), turned on its side. It shows several moments at once, and they are divided among the phases.
 - **The Sogdian Rock** on Dodge's plan (p. 501). The rock has never been found, so all the ground is marked as inferred.
 - **The Mallian town** on Dodge's campaign map (p. 596) and his plan of the fight at the river (p. 602), with the town from that plan enlarged a second time. The assault on the citadel is on none of his maps and is inferred from the text.
+
+**E2, done.** Eight ancient and medieval battles. The plans were read on the Internet Archive. Side 0 is the first faction of each study: Athens and Plataea, Carthage at the Ticinus, Rome at New Carthage and Baecula, Octavian, the Eastern Roman Empire, the crusaders and the Mongols.
+
+- **Marathon** on Grundy's map, with a dispute switch. Grundy puts the Persians along the shore with their backs to the sea. Kromayer's plan in the atlas runs the lines across the plain, at a right angle to the coast. His lines are fitted onto Grundy's ground by the mound, the stream and the small marsh. The atlas also sets out five older hypotheses, which the note names.
+- **The Ticinus** on Dodge's plan (_Hannibal_ I, p. 252). Dodge follows Polybius and has the Romans face north with the river on their left, which fixes the direction of the plan. The camps and the retreat lie outside it.
+- **New Carthage** on Oehler and Kromayer's map in the atlas (Römische Abteilung Blatt 3, Karte 2), with Polybius. Polybius turns the compass, and the note explains how.
+- **Baecula** on Veith's map (Blatt 8, Karte 1), with Polybius. The hill south-east of Bailén is Veith's own identification.
+- **Actium** on Kromayer's map (Blatt 24, Karte 9), turned on its side. Plutarch and Dio supply the course of the battle.
+- **Dara** on Oman's plan (plate I), turned so that the trench runs level, with Procopius for the five phases. Oman draws the left-hand Huns inside the trench and Procopius puts them outside, and the note says so.
+- **Arsuf** on Oman's plan (plate IX), turned on its side.
+- **Mohi** on Strakosch-Grassmann's map (1893). Later research has moved the medieval bridge village and the meeting of the rivers, so the routes are one historian's reading. Two of the five phases and the withdrawal happened far from this ground, and their arrows only point in a direction.
+
+LacusCurtius had an expired security certificate on the day of the work. Polybius, Plutarch, Dio and Procopius were therefore read in older translations on Project Gutenberg, and the diagrams cite those.

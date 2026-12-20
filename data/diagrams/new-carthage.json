@@ -1,0 +1,753 @@
+{
+  "slug": "new-carthage",
+  "after": "Kromayer and Veith, Schlachten-Atlas, Römische Abteilung Blatt 3, Karte 2, \"Eroberung von Carthago Nova\", with Polybius 10.9–15",
+  "scaleNote": "Laid out after the atlas map, with true north at the top and about three kilometres from side to side. The old shore, shown there as a probable line, ran closer to the city than today's does. Polybius turns the compass here. The side he calls north, where the camp and the isthmus were, is really the east, and his western lagoon is in the north. The atlas marks his north with an arrow. Dodge's plan (p. 502) follows Polybius's compass but has the same camp, lagoon and fleet.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The old shore line, the city wall, the hills, the camp, the attack and the way round by the lagoon: Römische Abteilung Blatt 3, Karte 2, \"Eroberung von Carthago Nova, 209 v. Chr.\", 1:25,000"
+    },
+    {
+      "title": "Polybius, The Histories, translated by Evelyn S. Shuckburgh (London: Macmillan, 1889), vol. 2",
+      "url": "https://www.gutenberg.org/ebooks/44126",
+      "publisher": "Project Gutenberg",
+      "supplies": "Scipio's plan, the place, the sortie, the escalade, the ebb and the sack: 10.8–15"
+    },
+    {
+      "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (Boston: Houghton Mifflin, 1891), vol. 2",
+      "url": "https://archive.org/details/hannibalhistoryo02dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ships round the city: plan \"Cartagena\" (p. 502)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lagoon",
+      "points": [
+        [56, 0],
+        [105, 63],
+        [140, 112],
+        [168, 158],
+        [217, 175],
+        [266, 217],
+        [420, 241],
+        [434, 221],
+        [504, 182],
+        [532, 165],
+        [616, 158],
+        [686, 158],
+        [714, 168],
+        [749, 161],
+        [791, 112],
+        [837, 35],
+        [847, 0]
+      ],
+      "labelAt": [330, 80],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 3, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Harbour",
+      "points": [
+        [406, 600],
+        [399, 574],
+        [420, 564],
+        [385, 486],
+        [294, 496],
+        [224, 483],
+        [189, 434],
+        [189, 399],
+        [231, 336],
+        [287, 259],
+        [350, 234],
+        [417, 241],
+        [469, 294],
+        [497, 350],
+        [532, 403],
+        [581, 417],
+        [644, 410],
+        [714, 375],
+        [742, 322],
+        [777, 322],
+        [826, 392],
+        [854, 476],
+        [875, 588],
+        [872, 600]
+      ],
+      "labelAt": [330, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 3, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "New Carthage",
+      "points": [
+        [434, 231],
+        [476, 196],
+        [525, 168],
+        [602, 161],
+        [630, 182],
+        [686, 175],
+        [707, 203],
+        [697, 259],
+        [714, 308],
+        [714, 371],
+        [651, 406],
+        [546, 413],
+        [518, 371],
+        [476, 294],
+        [434, 252],
+        [434, 231]
+      ],
+      "labelAt": [595, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 3, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gate",
+      "points": [[698, 259]],
+      "labelAt": [665, 245],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 3, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The march",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio's camp",
+          "kind": "infantry",
+          "points": [
+            [798, 115],
+            [875, 105],
+            [913, 410],
+            [830, 419],
+            [798, 115]
+          ],
+          "labelAt": [985, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.9, 10.11"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mago in the citadel",
+          "kind": "infantry",
+          "points": [
+            [469, 252],
+            [507, 224]
+          ],
+          "labelAt": [420, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Eastern hill",
+          "kind": "infantry",
+          "points": [
+            [571, 347],
+            [616, 347]
+          ],
+          "labelAt": [580, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "By land",
+          "points": [
+            [994, 168],
+            [966, 182],
+            [913, 196]
+          ],
+          "labelAt": [990, 228],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.9"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "The fleet",
+          "points": [
+            [588, 599],
+            [602, 532],
+            [616, 462]
+          ],
+          "labelAt": [500, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.9"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Scipio knows that the three Carthaginian armies in Spain are all at least ten days' march away. He goes for their chief base. Only Laelius, who brings the fleet, is told where they are going. Army and ships arrive together on the seventh day. Scipio camps across the neck of land that joins the city to the country. He fortifies the outer side and leaves the side toward the city open. He promises gold crowns to the first men on the wall and says that the sea god has promised help (Polybius 10.8–11). The line of the march is this diagram's inference."
+    },
+    {
+      "title": "The sortie",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio's camp",
+          "kind": "infantry",
+          "points": [
+            [798, 115],
+            [875, 105],
+            [913, 410],
+            [830, 419],
+            [798, 115]
+          ],
+          "labelAt": [985, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.9, 10.11"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mago in the citadel",
+          "kind": "infantry",
+          "points": [
+            [469, 252],
+            [507, 224]
+          ],
+          "labelAt": [420, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Eastern hill",
+          "kind": "infantry",
+          "points": [
+            [571, 347],
+            [616, 347]
+          ],
+          "labelAt": [580, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Laelius's ships",
+          "kind": "ships",
+          "points": [
+            [532, 465],
+            [651, 448],
+            [746, 392]
+          ],
+          "labelAt": [600, 500],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            },
+            {
+              "source": 2,
+              "locator": "plan p. 502"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Romans",
+          "kind": "infantry",
+          "points": [
+            [788, 224],
+            [791, 315]
+          ],
+          "labelAt": [790, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Armed citizens",
+          "points": [
+            [707, 260],
+            [742, 263],
+            [776, 266]
+          ],
+          "labelAt": [700, 190],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At about the third hour Scipio opens the attack from land and sea. Mago has only a thousand soldiers. He keeps half in the citadel and half on the eastern hill, and sends two thousand armed citizens out through the gate. Scipio has kept his men close to the camp, so that the enemy must come far out and his own reserves have a short way. The citizens fight well, are pushed back by fresh troops, and many are crushed in the gate (Polybius 10.12). The places of the two lines on the isthmus are inferred."
+    },
+    {
+      "title": "The first escalade",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio's camp",
+          "kind": "infantry",
+          "points": [
+            [798, 115],
+            [875, 105],
+            [913, 410],
+            [830, 419],
+            [798, 115]
+          ],
+          "labelAt": [985, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.9, 10.11"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mago in the citadel",
+          "kind": "infantry",
+          "points": [
+            [469, 252],
+            [507, 224]
+          ],
+          "labelAt": [420, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [694, 196],
+            [686, 259],
+            [704, 315]
+          ],
+          "labelAt": [600, 180],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.13"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Laelius's ships",
+          "kind": "ships",
+          "points": [
+            [532, 465],
+            [651, 448],
+            [746, 392]
+          ],
+          "labelAt": [600, 500],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            },
+            {
+              "source": 2,
+              "locator": "plan p. 502"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Assault",
+          "points": [
+            [795, 263],
+            [756, 265],
+            [718, 267]
+          ],
+          "labelAt": [740, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12–13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [644, 448],
+            [637, 424]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Romans follow the fugitives to the gate and put up their ladders. The wall is very high. Some ladders break under the weight, men at the top turn giddy, and the defenders throw down beams that sweep whole rows of climbers away. Scipio goes along the line behind three men with large shields, so that he can see everything and be seen. Late in the day, with the men worn out, he has the recall sounded (Polybius 10.13). The atlas marks the attack on the isthmus side."
+    },
+    {
+      "title": "Through the lagoon",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio's camp",
+          "kind": "infantry",
+          "points": [
+            [798, 115],
+            [875, 105],
+            [913, 410],
+            [830, 419],
+            [798, 115]
+          ],
+          "labelAt": [985, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.9, 10.11"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mago in the citadel",
+          "kind": "infantry",
+          "points": [
+            [469, 252],
+            [507, 224]
+          ],
+          "labelAt": [420, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.12"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [694, 196],
+            [686, 259],
+            [704, 315]
+          ],
+          "labelAt": [600, 180],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.14"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Laelius's ships",
+          "kind": "ships",
+          "points": [
+            [532, 465],
+            [651, 448],
+            [746, 392]
+          ],
+          "labelAt": [600, 500],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.12"
+            },
+            {
+              "source": 2,
+              "locator": "plan p. 502"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Five hundred men",
+          "points": [
+            [802, 140],
+            [742, 151],
+            [658, 137],
+            [581, 140],
+            [536, 161],
+            [511, 189]
+          ],
+          "labelAt": [640, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Assault",
+          "points": [
+            [795, 263],
+            [756, 265],
+            [718, 267]
+          ],
+          "labelAt": [740, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.14"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Fishermen have told Scipio that the lagoon is shallow and goes down toward evening. He starts a second attack on the gate with even more ladders, and five hundred men wait at the edge of the water. When the ebb sets in they wade across behind their guides. The army takes it for the help of the god. Everyone in the city is looking toward the gate, and the wall above the lagoon is empty. The five hundred climb it without a fight (Polybius 10.14). The atlas marks the way round and the stretch of wall."
+    },
+    {
+      "title": "Sack and surrender",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio's camp",
+          "kind": "infantry",
+          "points": [
+            [798, 115],
+            [875, 105],
+            [913, 410],
+            [830, 419],
+            [798, 115]
+          ],
+          "labelAt": [985, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.9, 10.11"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mago in the citadel",
+          "kind": "infantry",
+          "points": [
+            [469, 252],
+            [507, 224]
+          ],
+          "labelAt": [420, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.15"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Along the wall",
+          "points": [
+            [546, 179],
+            [616, 186],
+            [676, 196],
+            [686, 245]
+          ],
+          "labelAt": [640, 130],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.15"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Through the gate",
+          "points": [
+            [770, 266],
+            [686, 280],
+            [616, 333]
+          ],
+          "labelAt": [705, 362],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 3, Karte 2"
+            },
+            {
+              "source": 1,
+              "locator": "10.15"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [672, 266],
+            [588, 245],
+            [522, 234]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.15"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The five hundred go along the top of the wall to the gate and cut the bolts while others hack at it from outside. The troops who come in take the eastern hill. Then Scipio lets most of them loose on the people in the streets, with orders to kill everyone they meet until he gives the signal to plunder. Polybius calls this a Roman custom meant to spread terror. Mago thinks of holding the citadel, sees that the city is lost and gives himself up for a promise of his life (Polybius 10.15). The routes inside the city are inferred."
+    }
+  ]
+}

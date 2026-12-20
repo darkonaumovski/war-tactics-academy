@@ -1,0 +1,823 @@
+{
+  "slug": "marathon",
+  "after": "Grundy, The Great Persian War and Its Preliminaries (1901), map \"Battle of Marathon\", with Kromayer and Veith, Schlachten-Atlas, Griechische Abteilung Blatt 1, Karte 1 and 2",
+  "scaleNote": "Laid out after Grundy's map of the plain, with north a little to the right of the top and about seven miles from side to side. Herodotus gives no positions that can be put on a map. The only fixed point is the Soros, the mound over the Athenian dead. Two modern readings can be switched here, and Kromayer's lines were fitted onto Grundy's ground by the mound, the stream and the small marsh. The atlas sets out five more, by Duncker, Curtius, Delbrück, Macan and Meyer.",
+  "north": 9,
+  "sources": [
+    {
+      "title": "G. B. Grundy, The Great Persian War and Its Preliminaries (London: John Murray, 1901)",
+      "url": "https://archive.org/details/greatpersianwari00grunuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, both camps, the fleet and his lines of battle: map \"Battle of Marathon\"; the campaign and the battle (pp. 163–194)"
+    },
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The second reading: Griechische Abteilung Blatt 1, Karte 2, \"Marathon, Schlachtkarte\", by J. Kromayer, 1:50,000; five further hypotheses: Karte 1"
+    }
+  ],
+  "dispute": {
+    "question": "How did the two armies face each other?",
+    "options": [
+      {
+        "id": "grundy",
+        "label": "Grundy: the Persians with their backs to the sea",
+        "note": "Grundy places the Persian line along the shore with its centre near the mound, and part of the fleet drawn up behind it. The Greeks come out of the valley of Avlona, where he puts the precinct of Herakles and their camp. He thinks that the cavalry and much of the army were already on board for a dash to Athens.",
+        "refs": [
+          {
+            "source": 0,
+            "locator": "map \"Battle of Marathon\""
+          },
+          {
+            "source": 0,
+            "locator": "pp. 183–190"
+          }
+        ]
+      },
+      {
+        "id": "kromayer",
+        "label": "Kromayer: lines across the plain",
+        "note": "Kromayer draws the lines at a right angle to the shore, from the road to the coast, just south of the mound. The Greeks come from a camp on the foot of Mount Agrieliki, beside the road to Athens. His Persians stand on the northern side of the line.",
+        "refs": [
+          {
+            "source": 1,
+            "locator": "Griech. Abt. Blatt 1, Karte 2"
+          }
+        ]
+      }
+    ]
+  },
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Bay of Marathon",
+      "points": [
+        [358, 600],
+        [360, 500],
+        [375, 465],
+        [423, 417],
+        [465, 378],
+        [515, 341],
+        [525, 312],
+        [563, 285],
+        [626, 241],
+        [710, 201],
+        [801, 176],
+        [878, 173],
+        [893, 207],
+        [907, 277],
+        [919, 361],
+        [930, 364],
+        [953, 291],
+        [934, 234],
+        [920, 179],
+        [914, 151],
+        [941, 112],
+        [972, 102],
+        [946, 59],
+        [946, 19],
+        [1000, 0],
+        [1000, 600]
+      ],
+      "labelAt": [760, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Kotroni",
+      "points": [
+        [0, 122],
+        [80, 81],
+        [171, 95],
+        [220, 151],
+        [234, 263],
+        [171, 291],
+        [115, 284],
+        [59, 234],
+        [0, 221]
+      ],
+      "labelAt": [150, 175],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [244, 144],
+        [220, 39],
+        [304, 0],
+        [500, 0],
+        [510, 25],
+        [472, 95],
+        [374, 159],
+        [290, 159]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Agrieliki",
+      "points": [
+        [0, 361],
+        [136, 361],
+        [220, 403],
+        [248, 472],
+        [259, 600],
+        [0, 600]
+      ],
+      "labelAt": [90, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [777, 0],
+        [941, 0],
+        [937, 95],
+        [822, 98],
+        [787, 53]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Great marsh",
+      "points": [
+        [542, 11],
+        [661, 0],
+        [773, 39],
+        [794, 95],
+        [906, 109],
+        [906, 144],
+        [780, 151],
+        [682, 179],
+        [612, 231],
+        [570, 224],
+        [570, 165],
+        [493, 81],
+        [500, 39],
+        [542, 11]
+      ],
+      "labelAt": [690, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Small marsh",
+      "points": [
+        [290, 507],
+        [318, 498],
+        [359, 504],
+        [357, 599],
+        [290, 600],
+        [280, 536],
+        [290, 507]
+      ],
+      "labelAt": [440, 570],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Charadra",
+      "points": [
+        [251, 179],
+        [290, 194],
+        [346, 203],
+        [381, 241],
+        [430, 291],
+        [472, 312],
+        [515, 341]
+      ],
+      "labelAt": [315, 242],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [199, 0],
+        [220, 122],
+        [244, 193],
+        [259, 291],
+        [270, 375],
+        [275, 557],
+        [285, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Soros",
+      "points": [[341, 396]],
+      "labelAt": [405, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battle of Marathon\""
+        },
+        {
+          "source": 1,
+          "locator": "Griech. Abt. Blatt 1, Karte 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Opposing armies",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian fleet",
+          "kind": "ships",
+          "points": [
+            [553, 319],
+            [626, 273],
+            [710, 224],
+            [787, 196],
+            [854, 186]
+          ],
+          "labelAt": [850, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Greek camp",
+          "kind": "infantry",
+          "points": [
+            [14, 122],
+            [66, 130],
+            [86, 158],
+            [59, 201],
+            [24, 193],
+            [14, 122]
+          ],
+          "labelAt": [20, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 179"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [388, 193],
+            [542, 214]
+          ],
+          "labelAt": [480, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 179–180"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 0,
+          "label": "Greek camp",
+          "kind": "infantry",
+          "points": [
+            [136, 403],
+            [206, 438],
+            [248, 493],
+            [270, 548]
+          ],
+          "labelAt": [110, 375],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 2"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 1,
+          "label": "Persian camp",
+          "kind": "infantry",
+          "points": [
+            [654, 224],
+            [731, 189],
+            [843, 163]
+          ],
+          "labelAt": [830, 160],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        }
+      ],
+      "moves": [],
+      "text": "The Persians land at Marathon and camp in the northern part of the plain, where the headland shelters their ships. The Athenians march over the hills and camp at the precinct of Herakles, where a thousand Plataeans join them. For some days nothing happens. The Persians hope for treachery in Athens. The Athenians wait for the Spartans, who will not march before the full moon. Miltiades persuades Kallimachos that they must be ready to attack (Grundy pp. 179–182). Grundy puts the precinct in the valley of Avlona, Kromayer the Greek camp on the slope of Agrieliki."
+    },
+    {
+      "title": "Center under pressure",
+      "units": [
+        {
+          "side": 0,
+          "label": "Greek line",
+          "kind": "infantry",
+          "points": [
+            [357, 348],
+            [298, 441]
+          ],
+          "labelAt": [218, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Persian line",
+          "kind": "infantry",
+          "points": [
+            [403, 358],
+            [332, 472]
+          ],
+          "labelAt": [500, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Ships",
+          "kind": "ships",
+          "points": [
+            [452, 406],
+            [385, 490]
+          ],
+          "labelAt": [480, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Persian line",
+          "kind": "infantry",
+          "points": [
+            [279, 341],
+            [368, 434]
+          ],
+          "labelAt": [450, 325],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 2"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Greek line",
+          "kind": "infantry",
+          "points": [
+            [271, 354],
+            [361, 449]
+          ],
+          "labelAt": [190, 385],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 2"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From the valley",
+          "points": [
+            [101, 319],
+            [192, 340],
+            [290, 375]
+          ],
+          "labelAt": [165, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 187–188"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "points": [
+            [360, 420],
+            [322, 389],
+            [276, 357]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 0,
+          "label": "From the camp",
+          "points": [
+            [223, 472],
+            [283, 431]
+          ],
+          "labelAt": [130, 490],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "Griech. Abt. Blatt 1, Karte 2"
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "kromayer"
+        },
+        {
+          "side": 1,
+          "points": [
+            [346, 364],
+            [325, 385],
+            [308, 404]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "kromayer"
+        }
+      ],
+      "text": "The Greeks stretch their line to the same length as the Persian one. To do that they make the centre only a few ranks deep and keep the wings strong. Kallimachos has the right, and the Plataeans stand on the far left. They cross the last mile at a fast pace. In the centre the best of the enemy, the Persians and the Sakae, break through and drive them inland. Grundy believes that the Greeks had planned to give way there. Herodotus tells it as a defeat (Grundy pp. 187–189). The plans show the lines but not the break in the centre, which is inferred."
+    },
+    {
+      "title": "Wings converge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Persian centre",
+          "kind": "infantry",
+          "points": [
+            [343, 382],
+            [301, 413]
+          ],
+          "labelAt": [470, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Ships",
+          "kind": "ships",
+          "points": [
+            [452, 406],
+            [385, 490]
+          ],
+          "labelAt": [480, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battle of Marathon\""
+            }
+          ],
+          "confidence": "reconstructed",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "Persian centre",
+          "kind": "infantry",
+          "points": [
+            [294, 378],
+            [339, 420]
+          ],
+          "labelAt": [450, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "kromayer"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Left wing",
+          "points": [
+            [367, 347],
+            [399, 368],
+            [353, 399]
+          ],
+          "labelAt": [400, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "points": [
+            [301, 451],
+            [343, 462],
+            [339, 420]
+          ],
+          "labelAt": [215, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 1,
+          "label": "To the ships",
+          "points": [
+            [392, 420],
+            [416, 438],
+            [437, 451]
+          ],
+          "labelAt": [520, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 189–190"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "grundy"
+        },
+        {
+          "side": 0,
+          "label": "Left wing",
+          "points": [
+            [269, 340],
+            [276, 312],
+            [311, 361]
+          ],
+          "labelAt": [250, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "kromayer"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "points": [
+            [367, 458],
+            [388, 438],
+            [353, 406]
+          ],
+          "labelAt": [460, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 189"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "kromayer"
+        },
+        {
+          "side": 1,
+          "label": "To the ships",
+          "points": [
+            [360, 361],
+            [444, 305],
+            [556, 301]
+          ],
+          "labelAt": [620, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 189–190"
+            }
+          ],
+          "confidence": "conjectural",
+          "variant": "kromayer"
+        },
+        {
+          "side": 1,
+          "label": "Into the marsh",
+          "points": [
+            [346, 340],
+            [458, 248],
+            [563, 214]
+          ],
+          "labelAt": [450, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Both Greek wings beat the troops in front of them. They do not chase them far. They turn inward and close on the Persian centre from both sides, and Grundy thinks that most of the killing was done here. Survivors run for the ships, and some are caught in the great marsh. On the beach the Greeks shout for fire and fight for the ships. They take seven. Kallimachos is killed there (Grundy pp. 189–190). Nobody can say where each body of men stood, so every arrow in this phase is inferred."
+    },
+    {
+      "title": "Return to Athens",
+      "units": [
+        {
+          "side": 0,
+          "label": "Athenians",
+          "kind": "infantry",
+          "points": [
+            [262, 361],
+            [276, 420]
+          ],
+          "labelAt": [185, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Athens",
+          "points": [
+            [270, 431],
+            [276, 557],
+            [287, 599]
+          ],
+          "labelAt": [165, 580],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "The fleet sails for Phaleron",
+          "points": [
+            [640, 291],
+            [626, 403],
+            [570, 500],
+            [542, 595]
+          ],
+          "labelAt": [710, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 190–191"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Persian ships put out, pick up their prisoners from Eretria on an island and sail round Cape Sunium for Athens. A shield is said to have been flashed as a signal from the Greek side. The Athenians march home as fast as they can and are there first. The Persians lie off Phaleron for a while and then sail back to Asia. Herodotus puts the signal after the battle. Grundy argues that some of the fleet had already left before the fighting began (Grundy pp. 190–192). Both lines leave the map and show only the direction."
+    }
+  ]
+}

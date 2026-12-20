@@ -1,0 +1,692 @@
+{
+  "slug": "baecula",
+  "after": "Kromayer and Veith, Schlachten-Atlas, Römische Abteilung Blatt 8, Karte 1, \"Schlacht bei Baecula, 208 v. Chr.\", with Polybius 10.38–40",
+  "scaleNote": "Laid out after the atlas map by G. Veith, with north at the top and about eight kilometres from side to side. Veith places the battle on a hill south-east of Bailén, above the river Guadiel. Polybius names the district but not the hill, so the site is Veith's reading. Other places have been proposed since. The light troops and the main bodies are drawn where Veith puts them.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The hill, both camps, the lines and the marches round the flanks: Römische Abteilung Blatt 8, Karte 1, \"Schlacht bei Baecula, 208 v. Chr.\", by G. Veith, 1:50,000"
+    },
+    {
+      "title": "Polybius, The Histories, translated by Evelyn S. Shuckburgh (London: Macmillan, 1889), vol. 2",
+      "url": "https://www.gutenberg.org/ebooks/44126",
+      "publisher": "Project Gutenberg",
+      "supplies": "The allies, the position, the fight and what followed: 10.34–40"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "points": [
+        [355, 43],
+        [454, 36],
+        [525, 92],
+        [561, 163],
+        [568, 234],
+        [525, 320],
+        [454, 376],
+        [398, 447],
+        [341, 511],
+        [302, 469],
+        [298, 362],
+        [320, 263],
+        [334, 128],
+        [355, 43]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 8, Karte 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [682, 440],
+        [753, 412],
+        [838, 462],
+        [895, 547],
+        [866, 596],
+        [738, 596],
+        [675, 525],
+        [682, 440]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 8, Karte 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Guadiel",
+      "points": [
+        [902, 7],
+        [910, 92],
+        [888, 121],
+        [838, 156],
+        [746, 174],
+        [710, 234],
+        [660, 298],
+        [604, 327],
+        [589, 376],
+        [554, 405],
+        [490, 401],
+        [462, 469],
+        [433, 518],
+        [412, 561],
+        [387, 596]
+      ],
+      "labelAt": [850, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 8, Karte 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Matadero",
+      "points": [
+        [227, 7],
+        [241, 92],
+        [277, 163],
+        [266, 234],
+        [256, 305],
+        [277, 376],
+        [266, 469],
+        [305, 547],
+        [387, 596]
+      ],
+      "labelAt": [170, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 8, Karte 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Baecula",
+      "points": [
+        [186, 1],
+        [185, 92],
+        [220, 206],
+        [234, 362],
+        [249, 518],
+        [247, 598]
+      ],
+      "labelAt": [100, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 8, Karte 1"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Allies change sides",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hasdrubal's camp",
+          "kind": "infantry",
+          "points": [
+            [426, 89],
+            [469, 121],
+            [472, 192],
+            [426, 234],
+            [376, 206],
+            [366, 156],
+            [387, 114],
+            [426, 89]
+          ],
+          "labelAt": [350, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Scipio and his allies",
+          "kind": "infantry",
+          "points": [
+            [746, 437],
+            [802, 497],
+            [731, 550],
+            [685, 483],
+            [746, 437]
+          ],
+          "labelAt": [975, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Andobales and others",
+          "points": [
+            [987, 376],
+            [895, 412],
+            [809, 469]
+          ],
+          "labelAt": [975, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.38"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Scipio's good treatment of the Spanish hostages pays off. Edeco, Andobales and Mandonius, some of the strongest chiefs in Spain, leave the Carthaginians and bring their men to him. He marches against Hasdrubal, who is camped near Baecula in the district of Castulo, close to the silver mines. Hasdrubal moves to a stronger place, a flat hilltop with a river behind it and a steep edge in front, and keeps a covering force on the edge (Polybius 10.34–38). Polybius does not say from where the allies came to the camp."
+    },
+    {
+      "title": "The ridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hasdrubal's camp",
+          "kind": "infantry",
+          "points": [
+            [426, 89],
+            [469, 121],
+            [472, 192],
+            [426, 234],
+            [376, 206],
+            [366, 156],
+            [387, 114],
+            [426, 89]
+          ],
+          "labelAt": [350, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Covering force",
+          "kind": "infantry",
+          "points": [
+            [543, 229],
+            [497, 290],
+            [440, 335],
+            [376, 368],
+            [341, 451]
+          ],
+          "labelAt": [250, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "infantry",
+          "points": [
+            [555, 241],
+            [513, 300],
+            [456, 346],
+            [392, 380],
+            [356, 456]
+          ],
+          "labelAt": [600, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Scipio",
+          "kind": "infantry",
+          "points": [
+            [746, 437],
+            [802, 497],
+            [731, 550],
+            [685, 483],
+            [746, 437]
+          ],
+          "labelAt": [975, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [703, 462],
+            [625, 376],
+            [582, 277],
+            [568, 249]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [689, 458],
+            [625, 426],
+            [525, 426],
+            [440, 398]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Army led out",
+          "points": [
+            [426, 238],
+            [415, 277],
+            [419, 316]
+          ],
+          "labelAt": [250, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Scipio waits two days before this position. Then he begins to fear that the other two Carthaginian armies will come up behind him, and he attacks. He holds his main force back in camp and sends the velites and some picked infantry up against the covering force. They climb with great spirit. Hasdrubal has been watching calmly, sure that nobody would try it. Now he sees his men in trouble and starts to lead the army out to the edge of the hill (Polybius 10.38–39)."
+    },
+    {
+      "title": "Round both flanks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Hasdrubal's camp",
+          "kind": "infantry",
+          "points": [
+            [426, 89],
+            [469, 121],
+            [472, 192],
+            [426, 234],
+            [376, 206],
+            [366, 156],
+            [387, 114],
+            [426, 89]
+          ],
+          "labelAt": [350, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.38"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hasdrubal's line",
+          "kind": "infantry",
+          "points": [
+            [387, 339],
+            [444, 302],
+            [497, 257]
+          ],
+          "labelAt": [250, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hasdrubal's left",
+          "kind": "light",
+          "points": [
+            [501, 183],
+            [531, 229]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Light troops",
+          "kind": "infantry",
+          "points": [
+            [555, 241],
+            [513, 300],
+            [456, 346],
+            [392, 380],
+            [356, 456]
+          ],
+          "labelAt": [590, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Scipio",
+          "kind": "infantry",
+          "points": [
+            [520, 165],
+            [555, 220]
+          ],
+          "labelAt": [610, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Laelius",
+          "kind": "infantry",
+          "points": [
+            [310, 354],
+            [355, 387]
+          ],
+          "labelAt": [250, 405],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Camp",
+          "kind": "infantry",
+          "points": [
+            [746, 437],
+            [802, 497],
+            [731, 550],
+            [685, 483],
+            [746, 437]
+          ],
+          "labelAt": [985, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [777, 447],
+            [746, 405],
+            [682, 341],
+            [632, 249],
+            [596, 188],
+            [547, 172]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [703, 524],
+            [611, 483],
+            [554, 504],
+            [497, 543],
+            [426, 567],
+            [355, 554],
+            [291, 518],
+            [284, 447],
+            [305, 376]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "While the light troops hold the front, Scipio takes half the army round the hill against the enemy's left, and Laelius takes the other half round the right. Hasdrubal's men are still coming out of camp and falling in. The ends of the hilltop are empty, so the Romans get up safely and strike the Carthaginians in the side as they form. Some are killed where they stand and the rest turn and run (Polybius 10.39). Veith draws Laelius's march down the valley of the Guadiel and up the Matadero stream."
+    },
+    {
+      "title": "Hasdrubal's withdrawal",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio",
+          "kind": "infantry",
+          "points": [
+            [490, 149],
+            [525, 206]
+          ],
+          "labelAt": [610, 140],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Laelius",
+          "kind": "infantry",
+          "points": [
+            [327, 298],
+            [376, 334]
+          ],
+          "labelAt": [270, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Money, elephants, fugitives",
+          "points": [
+            [419, 149],
+            [383, 85],
+            [341, 36],
+            [305, 4]
+          ],
+          "labelAt": [560, 35],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.39"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [344, 316],
+            [334, 234],
+            [312, 128],
+            [284, 14]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hasdrubal has settled beforehand that he will not risk everything here. As soon as his line gives way he takes his money and his elephants, picks up as many fugitives as he can and marches off toward the Tagus, to go from there over the Pyrenees and join his brother in Italy. Scipio does not chase him, because the other two Carthaginian generals may be near. His men plunder the camp (Polybius 10.39). Polybius gives only the direction of the retreat, and the road on this hill is inferred."
+    },
+    {
+      "title": "A title refused",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scipio in the captured camp",
+          "kind": "infantry",
+          "points": [
+            [426, 89],
+            [469, 121],
+            [472, 192],
+            [426, 234],
+            [376, 206],
+            [366, 156],
+            [387, 114],
+            [426, 89]
+          ],
+          "labelAt": [430, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 8, Karte 1"
+            },
+            {
+              "source": 1,
+              "locator": "10.40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To the Pyrenees passes",
+          "points": [
+            [476, 107],
+            [554, 75],
+            [639, 46]
+          ],
+          "labelAt": [800, 88],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "10.40"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Next day Scipio deals with the prisoners, ten thousand foot and more than two thousand horse in Polybius's count. He sends the Spaniards home without ransom. They call him king. He answers that they may think him kingly in spirit, but he does not want the name, and they should call him general. He moves into the Carthaginian camp, sends some men to watch the passes of the Pyrenees and goes back to Tarraco for the winter (Polybius 10.40). Hasdrubal gets away all the same and reaches Italy."
+    }
+  ]
+}

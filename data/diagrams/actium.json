@@ -1,0 +1,777 @@
+{
+  "slug": "actium",
+  "after": "Kromayer and Veith, Schlachten-Atlas, Römische Abteilung Blatt 24, Karte 9, \"Actium, 31 v. Chr., Schlachtkarte\", with Plutarch's Antony 62–68 and Dio 50.11–35",
+  "scaleNote": "Laid out after the atlas map by J. Kromayer and turned a quarter, so that north is at the left, the open sea at the bottom and the Ambracian Gulf at the top. It is about nineteen kilometres from side to side. Plutarch names the commanders of the wings and centres. The exact lines, and the way they moved, are Kromayer's reconstruction.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Johannes Kromayer and Georg Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (Leipzig: Wagner & Debes, 1922–29)",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "supplies": "The coast, the camps, both positions of the fleets and the way of Cleopatra's squadron: Römische Abteilung Blatt 24, Karte 9, \"Actium, 31 v. Chr., Schlachtkarte\", 1:100,000"
+    },
+    {
+      "title": "Plutarch's Lives, translated by Aubrey Stewart and George Long (London: George Bell), vol. 4: Life of Antony",
+      "url": "https://www.gutenberg.org/ebooks/44315",
+      "publisher": "Project Gutenberg",
+      "supplies": "The defections, the burning of the ships, the order of both fleets, the flight and the surrender: 62–68"
+    },
+    {
+      "title": "Dio's Rome, translated by Herbert Baldwin Foster (Troy, N.Y.: Pafraets, 1905–06), vol. 3",
+      "url": "https://www.gutenberg.org/ebooks/10162",
+      "publisher": "Project Gutenberg",
+      "supplies": "Octavian's camp and walls, Agrippa's captures and the fight with fire: book 50, 11–35"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "points": [
+        [0, 0],
+        [1000, 0],
+        [1000, 600],
+        [0, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 24, Karte 9"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [0, 470],
+        [50, 440],
+        [75, 425],
+        [112, 402],
+        [160, 393],
+        [205, 403],
+        [250, 420],
+        [300, 440],
+        [292, 458],
+        [325, 452],
+        [350, 440],
+        [408, 421],
+        [440, 415],
+        [490, 384],
+        [545, 360],
+        [595, 322],
+        [617, 279],
+        [605, 223],
+        [582, 201],
+        [500, 208],
+        [405, 214],
+        [406, 198],
+        [448, 204],
+        [466, 155],
+        [466, 93],
+        [480, 56],
+        [520, 6],
+        [524, 0],
+        [430, 0],
+        [380, 93],
+        [325, 136],
+        [288, 192],
+        [282, 217],
+        [258, 254],
+        [222, 267],
+        [222, 223],
+        [150, 208],
+        [98, 180],
+        [60, 136],
+        [0, 136]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 24, Karte 9"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [530, 161],
+        [563, 136],
+        [660, 112],
+        [718, 81],
+        [735, 25],
+        [742, 0],
+        [1000, 0],
+        [1000, 130],
+        [950, 137],
+        [905, 174],
+        [843, 205],
+        [770, 229],
+        [718, 242],
+        [700, 217],
+        [675, 189],
+        [590, 167],
+        [530, 161]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 24, Karte 9"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Actium",
+      "points": [[580, 150]],
+      "labelAt": [560, 100],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Röm. Abt. Blatt 24, Karte 9"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Blockade",
+      "units": [
+        {
+          "side": 0,
+          "label": "Octavian's camp",
+          "kind": "infantry",
+          "points": [
+            [71, 322],
+            [71, 262],
+            [133, 262],
+            [133, 322],
+            [71, 322]
+          ],
+          "labelAt": [20, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Octavian's ships",
+          "kind": "ships",
+          "points": [
+            [74, 431],
+            [105, 412],
+            [142, 400]
+          ],
+          "labelAt": [165, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second camp",
+          "kind": "infantry",
+          "points": [
+            [302, 348],
+            [302, 287],
+            [363, 287],
+            [363, 348],
+            [302, 348]
+          ],
+          "labelAt": [440, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.13"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony's camp",
+          "kind": "infantry",
+          "points": [
+            [774, 158],
+            [749, 112],
+            [799, 81],
+            [824, 133],
+            [774, 158]
+          ],
+          "labelAt": [690, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony's ships",
+          "kind": "ships",
+          "points": [
+            [467, 189],
+            [477, 158]
+          ],
+          "labelAt": [365, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Agrippa takes Leucas and Patrae",
+          "points": [
+            [985, 304],
+            [892, 353],
+            [768, 391],
+            [644, 422]
+          ],
+          "labelAt": [780, 520],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "50.13"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Antony's fleet lies inside the gulf, behind a narrow mouth with towers on both sides, and his main camp is on the south side at Actium. Octavian lands in Epirus, takes the hill where Nicopolis will be built and joins it to his harbour by long walls. Antony crosses over, puts a second camp in front of him and offers battle, which Octavian refuses. Meanwhile Agrippa takes Leucas, Patrae and other places on the supply line. Hunger and sickness spread in Antony's army, and Domitius, Amyntas and Deiotarus go over to Octavian (Dio 50.11–13; Plutarch, Antony 62–63)."
+    },
+    {
+      "title": "Preparing the breakout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Octavian's camp",
+          "kind": "infantry",
+          "points": [
+            [71, 322],
+            [71, 262],
+            [133, 262],
+            [133, 322],
+            [71, 322]
+          ],
+          "labelAt": [20, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony's camp",
+          "kind": "infantry",
+          "points": [
+            [774, 158],
+            [749, 112],
+            [799, 81],
+            [824, 133],
+            [774, 158]
+          ],
+          "labelAt": [690, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony and Publicola",
+          "kind": "ships",
+          "points": [
+            [594, 329],
+            [656, 312]
+          ],
+          "labelAt": [460, 347],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Octavius",
+          "kind": "ships",
+          "points": [
+            [666, 310],
+            [725, 280]
+          ],
+          "labelAt": [725, 333],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Caelius",
+          "kind": "ships",
+          "points": [
+            [734, 273],
+            [779, 237]
+          ],
+          "labelAt": [860, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Cleopatra",
+          "kind": "ships",
+          "points": [
+            [656, 290],
+            [712, 259]
+          ],
+          "labelAt": [640, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.33"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Agrippa",
+          "kind": "ships",
+          "points": [
+            [579, 402],
+            [681, 391]
+          ],
+          "labelAt": [600, 434],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Arruntius",
+          "kind": "ships",
+          "points": [
+            [691, 391],
+            [774, 344]
+          ],
+          "labelAt": [790, 408],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Octavian",
+          "kind": "ships",
+          "points": [
+            [785, 337],
+            [864, 259]
+          ],
+          "labelAt": [985, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Canidius wants to send Cleopatra away and fight on land. She wants the fleet to fight, and gets her way. Antony burns all the Egyptian ships but sixty, mans the biggest of the others with twenty thousand soldiers and has the sails taken on board, which is unusual before a battle. After four days of storm the fleets come out. Antony and Publicola have the right, Caelius the left, Marcus Octavius and Insteius the centre, and Cleopatra lies behind them. Agrippa commands Octavian's left (Plutarch, Antony 63–65). Both fleets wait, about a mile apart, until noon."
+    },
+    {
+      "title": "Through the centre",
+      "units": [
+        {
+          "side": 0,
+          "label": "Agrippa",
+          "kind": "ships",
+          "points": [
+            [573, 454],
+            [691, 454]
+          ],
+          "labelAt": [535, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65–66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Arruntius",
+          "kind": "ships",
+          "points": [
+            [722, 458],
+            [825, 430]
+          ],
+          "labelAt": [655, 506],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Octavian",
+          "kind": "ships",
+          "points": [
+            [835, 428],
+            [929, 401]
+          ],
+          "labelAt": [905, 468],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony",
+          "kind": "ships",
+          "points": [
+            [588, 445],
+            [669, 448]
+          ],
+          "labelAt": [540, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65–66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Octavius",
+          "kind": "ships",
+          "points": [
+            [754, 437],
+            [819, 419]
+          ],
+          "labelAt": [765, 398],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Caelius",
+          "kind": "ships",
+          "points": [
+            [827, 417],
+            [895, 396]
+          ],
+          "labelAt": [870, 372],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Cleopatra",
+          "points": [
+            [681, 273],
+            [687, 360],
+            [706, 422],
+            [743, 471],
+            [818, 499],
+            [945, 508]
+          ],
+          "labelAt": [720, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [625, 329],
+            [629, 384],
+            [629, 437]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the afternoon wind Antony's left moves out, and Octavian backs away to draw the heavy ships into open water. Agrippa stretches his line to get round them. Publicola goes out to meet him, and that tears Antony's centre open. The big ships are too slow to ram, so the smaller ones gather round them three or four at a time, as if they were storming a fort. Then Cleopatra's sixty ships hoist sail, go straight through the middle and head south. Antony leaves his flagship for a light galley and follows (Plutarch, Antony 65–66; Dio 50.31–33). Plutarch calls it a flight. Many modern historians see a planned breakout."
+    },
+    {
+      "title": "Surrender",
+      "units": [
+        {
+          "side": 0,
+          "label": "Agrippa",
+          "kind": "ships",
+          "points": [
+            [573, 454],
+            [691, 454]
+          ],
+          "labelAt": [535, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65–66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Arruntius",
+          "kind": "ships",
+          "points": [
+            [722, 458],
+            [825, 430]
+          ],
+          "labelAt": [655, 506],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Octavian",
+          "kind": "ships",
+          "points": [
+            [835, 428],
+            [929, 401]
+          ],
+          "labelAt": [905, 468],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 1,
+              "locator": "65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Antony's remaining ships",
+          "kind": "ships",
+          "points": [
+            [656, 419],
+            [731, 406],
+            [805, 381]
+          ],
+          "labelAt": [700, 365],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "68"
+            },
+            {
+              "source": 2,
+              "locator": "50.33–35"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Canidius's army",
+          "kind": "infantry",
+          "points": [
+            [774, 158],
+            [749, 112],
+            [799, 81],
+            [824, 133],
+            [774, 158]
+          ],
+          "labelAt": [680, 55],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Röm. Abt. Blatt 24, Karte 9"
+            },
+            {
+              "source": 2,
+              "locator": "50.12"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Fire",
+          "points": [
+            [743, 443],
+            [743, 412]
+          ],
+          "labelAt": [748, 492],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "50.34"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Most of Antony's men do not know that he has gone, and fight on. Dio says that Octavian, who has hoped to save the treasure on board, at last sends for fire. Burning arrows, torches and pots of charcoal and pitch set the big ships alight. Plutarch has the fleet hold out until about the tenth hour against a heavy sea and gives five thousand dead and three hundred ships taken. The army on shore refuses to believe that Antony has left it. It waits seven days. When Canidius too slips away by night, it goes over to Octavian (Plutarch, Antony 68; Dio 50.33–35)."
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "slug": "arsuf",
+  "after": "Oman, A History of the Art of War (1898), plate IX, \"Battle of Arsouf\", with his account after the Itinerarium and Baha al-Din (pp. 305–316)",
+  "scaleNote": "Laid out after Oman's plan and turned a quarter, so that north is at the left, the sea at the bottom and the army marches to the right. The plan has no scale. Oman gives six miles from the camp at the river to Arsuf. He placed the divisions from the Itinerarium, which names only some of them, and from the length of the column. Both the order of march and the Muslim line are his reconstruction.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Charles Oman, A History of the Art of War: The Middle Ages from the Fourth to the Fourteenth Century (London: Methuen, 1898)",
+      "url": "https://archive.org/details/historyofartofwa00omanuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The coast, the marsh, the forest, the order of march and Saladin's line: plate IX, \"Battle of Arsouf\"; the march, the battle and its results (pp. 305–316)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "points": [
+        [0, 430],
+        [40, 448],
+        [196, 453],
+        [258, 468],
+        [350, 486],
+        [444, 499],
+        [537, 517],
+        [630, 530],
+        [742, 552],
+        [816, 570],
+        [909, 583],
+        [940, 600],
+        [0, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Wood of Arsuf",
+      "points": [
+        [221, 161],
+        [234, 0],
+        [965, 0],
+        [965, 267],
+        [909, 273],
+        [841, 242],
+        [779, 192],
+        [692, 155],
+        [649, 115],
+        [599, 115],
+        [506, 105],
+        [370, 136],
+        [271, 174]
+      ],
+      "labelAt": [560, 45],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        },
+        {
+          "source": 0,
+          "locator": "p. 309"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Marsh",
+      "points": [
+        [72, 298],
+        [103, 295],
+        [172, 248],
+        [215, 233],
+        [221, 174],
+        [215, 62],
+        [221, 6],
+        [203, 37],
+        [178, 105],
+        [134, 167],
+        [97, 211],
+        [66, 217],
+        [72, 298]
+      ],
+      "labelAt": [130, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [4, 316],
+        [103, 322],
+        [196, 363],
+        [289, 372],
+        [370, 375]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [810, 468],
+        [878, 502],
+        [916, 539]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Arsuf",
+      "points": [[919, 564]],
+      "labelAt": [945, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate IX, \"Battle of Arsouf\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "From Acre",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Richard by the coast road",
+          "points": [
+            [4, 322],
+            [116, 332],
+            [209, 366],
+            [320, 372]
+          ],
+          "labelAt": [250, 402],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 305–306"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Saladin inland",
+          "points": [
+            [4, 50],
+            [134, 56],
+            [258, 68],
+            [382, 68]
+          ],
+          "labelAt": [200, 35],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 306"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After the fall of Acre Richard takes the army south along the coast toward Jaffa, so that the fleet can land stores on the way. He moves in short stages with many days of rest. The infantry marches on the side toward the land, the knights inside it and the baggage by the sea. Saladin goes a shorter way behind Mount Carmel and is ready for him at Caesarea (Oman pp. 305–306). The plan shows only the last stage, so these arrows give the direction of both armies and not their roads."
+    },
+    {
+      "title": "The harassed march",
+      "units": [
+        {
+          "side": 0,
+          "label": "Camp of 6 September",
+          "kind": "infantry",
+          "points": [
+            [32, 397],
+            [32, 347]
+          ],
+          "labelAt": [60, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Horse-archers",
+          "points": [
+            [172, 112],
+            [271, 211],
+            [296, 322]
+          ],
+          "labelAt": [420, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 306"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [283, 347],
+            [308, 260],
+            [283, 149]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 306"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From Caesarea on, Turkish horsemen ride round the column every day. They shoot, gallop off when the knights turn on them and come back at once, like flies that one waves away. Richard forbids his men to chase them. On September 5 the army gets through the first part of the forest without a fight. On the 6th it rests at the mouth of the river, where the great marsh covers the camp on the land side (Oman pp. 305–309). The riders' paths are only a general picture of such attacks."
+    },
+    {
+      "title": "Attack near Arsuf",
+      "units": [
+        {
+          "side": 0,
+          "label": "Baggage and infantry",
+          "kind": "infantry",
+          "points": [
+            [376, 443],
+            [519, 477],
+            [761, 515]
+          ],
+          "labelAt": [480, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Infantry",
+          "kind": "infantry",
+          "points": [
+            [401, 361],
+            [525, 391],
+            [655, 415],
+            [785, 437]
+          ],
+          "labelAt": [645, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hospitallers",
+          "kind": "cavalry",
+          "points": [
+            [386, 383],
+            [429, 392]
+          ],
+          "labelAt": [180, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 310"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "cavalry",
+          "points": [
+            [460, 400],
+            [612, 431]
+          ],
+          "labelAt": [500, 452],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 310"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Van",
+          "kind": "cavalry",
+          "points": [
+            [655, 440],
+            [764, 459]
+          ],
+          "labelAt": [800, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Skirmishers",
+          "kind": "light",
+          "points": [
+            [277, 446],
+            [314, 353],
+            [382, 304],
+            [475, 298],
+            [587, 307],
+            [686, 329],
+            [816, 378]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 310–311"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Saladin's right",
+          "kind": "cavalry",
+          "points": [
+            [305, 279],
+            [451, 243]
+          ],
+          "labelAt": [390, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Centre",
+          "kind": "cavalry",
+          "points": [
+            [488, 241],
+            [638, 242]
+          ],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Left",
+          "kind": "cavalry",
+          "points": [
+            [677, 250],
+            [823, 290]
+          ],
+          "labelAt": [740, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hardest pressure",
+          "points": [
+            [339, 298],
+            [364, 329],
+            [376, 353]
+          ],
+          "labelAt": [235, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 311–312"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On September 7 the army has six miles to go to Arsuf. The Templars lead, then come Bretons and Angevins, Poitevins, and the English and Normans with the standard. Behind them march the French and the Syrian barons, and the Hospitallers close the column. Saladin's men pour out of the wood with drums and trumpets. He hopes to stop the rear while the van goes on, and so to open a gap. The rear infantry have to walk backwards and shoot as they go. The Hospitallers lose horse after horse. Their master asks twice to charge, and Richard tells him to wait for six trumpets (Oman pp. 309–312)."
+    },
+    {
+      "title": "The charge",
+      "units": [
+        {
+          "side": 0,
+          "label": "Baggage and infantry",
+          "kind": "infantry",
+          "points": [
+            [376, 443],
+            [519, 477],
+            [761, 515]
+          ],
+          "labelAt": [480, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Infantry",
+          "kind": "infantry",
+          "points": [
+            [401, 361],
+            [525, 391],
+            [655, 415],
+            [785, 437]
+          ],
+          "labelAt": [625, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Right routed",
+          "kind": "cavalry",
+          "points": [
+            [305, 279],
+            [451, 243]
+          ],
+          "labelAt": [330, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Centre",
+          "kind": "cavalry",
+          "points": [
+            [488, 241],
+            [638, 242]
+          ],
+          "labelAt": [590, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Left",
+          "kind": "cavalry",
+          "points": [
+            [677, 250],
+            [823, 290]
+          ],
+          "labelAt": [790, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate IX, \"Battle of Arsouf\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hospitallers",
+          "points": [
+            [392, 372],
+            [382, 310],
+            [376, 260],
+            [370, 198]
+          ],
+          "labelAt": [270, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 312–313"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "points": [
+            [513, 384],
+            [525, 322],
+            [537, 260]
+          ],
+          "labelAt": [460, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 313"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Van",
+          "points": [
+            [711, 434],
+            [723, 384],
+            [736, 335]
+          ],
+          "labelAt": [780, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 313–314"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The head of the column is already at the gardens of Arsuf when two men of the rear lose patience, the marshal of the Hospitallers and Baldwin de Carron. They ride out with a shout, and the Hospitallers and the French follow. Richard has not yet given the signal. He lets the rest go too, so the charge rolls down the column from rear to van. Baha al-Din sees right, centre and left run. The rear meets the enemy at close quarters and kills most there. The English never catch up with them (Oman pp. 312–314). He thinks the charge came a moment too early."
+    },
+    {
+      "title": "Toward Jaffa",
+      "units": [
+        {
+          "side": 0,
+          "label": "Camp at Arsuf",
+          "kind": "infantry",
+          "points": [
+            [841, 515],
+            [891, 533]
+          ],
+          "labelAt": [870, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 314–315"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Second and third charges",
+          "points": [
+            [519, 248],
+            [531, 186],
+            [537, 118]
+          ],
+          "labelAt": [560, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Into the wood",
+          "points": [
+            [630, 174],
+            [661, 118],
+            [680, 50]
+          ],
+          "labelAt": [760, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 314"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "To Jaffa",
+          "points": [
+            [928, 552],
+            [965, 577],
+            [996, 589]
+          ],
+          "labelAt": [880, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 306, 316"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Richard halts after a mile and lets the squadrons re-form, which earlier crusaders had often failed to do. James of Avesnes is cut off and killed. Two more charges drive the last Muslim horsemen into the wood, and there the king stops. The army rests a day at Arsuf, marches to the river Aujeh on September 9 and reaches Jaffa on the 10th. Saladin goes back to skirmishing and pulls down the fortresses of the south, because his garrisons no longer dare to hold them (Oman pp. 306, 314–316)."
+    }
+  ]
+}

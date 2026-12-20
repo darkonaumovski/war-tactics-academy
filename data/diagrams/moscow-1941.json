@@ -1,0 +1,608 @@
+{
+  "slug": "moscow-1941",
+  "after": "Ziemke and Bauer, Moscow to Stalingrad (1987), map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38), with maps 6 and 7 (pp. 72, 89)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 400 miles wide. The map shows the second German attack; the arrows of October are taken from the text and are general, and those of the Soviet counteroffensive from the two maps that follow it in the book.",
+  "sources": [
+    {
+      "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington: Center of Military History, 1987)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The front of November 15 and the last German attacks: map 3 (p. 38); the Soviet counteroffensive: maps 6 and 7 (pp. 72, 89); the pockets, the mud, the last assault, Hitler's orders and the retreat (pp. 36–124)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Moscow",
+      "points": [[656, 190]],
+      "labelAt": [735, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kalinin",
+      "points": [[499, 34]],
+      "labelAt": [460, 15],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Klin",
+      "points": [[571, 105]],
+      "labelAt": [560, 90],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vyazma",
+      "points": [[366, 291]],
+      "labelAt": [325, 320],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Smolensk",
+      "points": [[168, 354]],
+      "labelAt": [120, 385],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bryansk",
+      "points": [[383, 591]],
+      "labelAt": [300, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kaluga",
+      "points": [[549, 390]],
+      "labelAt": [530, 412],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tula",
+      "points": [[672, 429]],
+      "labelAt": [630, 445],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Typhoon",
+      "units": [
+        {
+          "side": 0,
+          "label": "Six armies ringed",
+          "kind": "infantry",
+          "points": [
+            [300, 246],
+            [339, 254],
+            [347, 300],
+            [308, 316],
+            [288, 281],
+            [300, 246]
+          ],
+          "labelAt": [500, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bryansk Front",
+          "kind": "infantry",
+          "points": [
+            [343, 546],
+            [374, 534]
+          ],
+          "labelAt": [480, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Third Panzer Group",
+          "points": [
+            [202, 222],
+            [272, 207],
+            [343, 230],
+            [365, 277]
+          ],
+          "labelAt": [170, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Panzer Group",
+          "points": [
+            [202, 410],
+            [280, 371],
+            [343, 335],
+            [365, 304]
+          ],
+          "labelAt": [330, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Second Panzer Group",
+          "points": [
+            [444, 597],
+            [499, 573],
+            [584, 577],
+            [639, 511]
+          ],
+          "labelAt": [650, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "To Kalinin",
+          "points": [
+            [374, 261],
+            [421, 144],
+            [492, 44]
+          ],
+          "labelAt": [345, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Germans have stood still in front of Moscow since August, and the Russians have used the time to dig. It does not save them. Three tank groups break through at the start of October and swing in behind six Soviet armies at Vyazma and three round Bryansk. The Germans count 663,000 prisoners at Vyazma alone. Zhukov is called back from Leningrad to make a new line out of survivors, recruits and a few seasoned troops. Parts of two German armies are tied down for weeks in the woods round Bryansk (Ziemke and Bauer pp. 35–37)."
+    },
+    {
+      "title": "Mud",
+      "units": [
+        {
+          "side": 1,
+          "label": "Army Group Center",
+          "kind": "infantry",
+          "points": [
+            [506, 39],
+            [495, 74],
+            [499, 121],
+            [499, 176],
+            [545, 203],
+            [553, 246],
+            [596, 281],
+            [627, 320],
+            [620, 382]
+          ],
+          "labelAt": [340, 220],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 37–40"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zhukov",
+          "kind": "infantry",
+          "points": [
+            [569, 191],
+            [581, 234],
+            [620, 269],
+            [651, 316],
+            [647, 371]
+          ],
+          "labelAt": [755, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 37–40, 49"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [584, 573],
+            [631, 511],
+            [670, 460]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 40"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Reserves",
+          "points": [
+            [795, 179],
+            [733, 183],
+            [678, 190]
+          ],
+          "labelAt": [870, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 37, 59–60"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The first snow falls on the night of October 6, and after that rain and snow by turns. Tanks and lorries churn the roads into deep mud, and crews go ahead on foot with peasants' carts. Kalinin has been lost, there is looting in Moscow, and on the 19th a state of siege is declared. But at the end of the month the German front stands still, thirty-five miles from the city. The Soviet T-34, with its wide tracks, moves better in the mud than the German tanks (Ziemke and Bauer pp. 37–40)."
+    },
+    {
+      "title": "Final assault",
+      "units": [
+        {
+          "side": 0,
+          "label": "Two new armies",
+          "kind": "infantry",
+          "points": [
+            [643, 98],
+            [641, 129],
+            [635, 160]
+          ],
+          "labelAt": [760, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 59–60"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fiftieth Army",
+          "kind": "infantry",
+          "points": [
+            [659, 410],
+            [674, 406],
+            [687, 421]
+          ],
+          "labelAt": [540, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 53"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Third Panzer Group",
+          "points": [
+            [506, 100],
+            [569, 98],
+            [623, 98]
+          ],
+          "labelAt": [370, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 49–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Panzer Group",
+          "points": [
+            [506, 172],
+            [561, 179],
+            [592, 172],
+            [620, 148]
+          ],
+          "labelAt": [370, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 50–53"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second Panzer Army",
+          "points": [
+            [674, 460],
+            [698, 417],
+            [716, 378],
+            [712, 343]
+          ],
+          "labelAt": [840, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 3 \"Army Group Center, 15 November–5 December 1941\" (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 50–53, 62"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [577, 254],
+            [612, 242]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 62"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The ground freezes in mid-November and the tanks can roll again. Klin falls on the 23rd, and four days later Reinhardt's men are at the canal north of Moscow. One division stands twelve miles from the city. Guderian's army makes a great bulge round Tula but cannot take the town. Then the cold stops engines, weapons and men, and by December 5 the attack is dead. Two new Soviet armies have been brought up opposite the German spearheads (Ziemke and Bauer pp. 49–66)."
+    },
+    {
+      "title": "Counteroffensive",
+      "units": [
+        {
+          "side": 1,
+          "label": "Panzer groups",
+          "kind": "infantry",
+          "points": [
+            [492, 101],
+            [492, 137],
+            [506, 176],
+            [516, 193]
+          ],
+          "labelAt": [380, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 88–93"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [538, 289],
+            [561, 308],
+            [549, 363]
+          ],
+          "labelAt": [660, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 100–103"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Kalinin Front",
+          "points": [
+            [514, 55],
+            [467, 78],
+            [419, 101]
+          ],
+          "labelAt": [330, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 88"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First Shock Army",
+          "points": [
+            [639, 101],
+            [600, 105],
+            [545, 98],
+            [499, 115]
+          ],
+          "labelAt": [770, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 6 \"The Moscow Counteroffensive, Phase I\" (p. 72)"
+            },
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 66–70, 88"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tenth Army",
+          "points": [
+            [779, 437],
+            [643, 480],
+            [608, 472],
+            [483, 488]
+          ],
+          "labelAt": [640, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 6 \"The Moscow Counteroffensive, Phase I\" (p. 72)"
+            },
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 67, 97–102"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fiftieth Army",
+          "points": [
+            [631, 406],
+            [584, 398],
+            [557, 392]
+          ],
+          "labelAt": [780, 405],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"The Moscow Counteroffensive, Phase II\" (p. 89)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 97–99"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The blow falls on December 5 and 6 on both sides of Moscow. The Germans stream back on jammed roads and leave tanks and guns in the snow. Klin is free on the 15th and Kalinin on the 16th. Hitler orders the armies to stand fast, and three days later he takes command of the army himself. Stalin now wants to encircle the whole army group. By early January the Russians are past Kaluga and round Sukhinichi, but they cannot close the ring (Ziemke and Bauer pp. 66–103, 120–124)."
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "slug": "poland-1939",
+  "after": "Kennedy, The German Campaign in Poland (1956), map 10 \"German Situation, 17 September 1939\"",
+  "scaleNote": "Laid out after the map in the United States Army study, with north at the top. The frame is about 590 miles wide. The map shows the Germans in the middle of September. The first attacks follow the plan of the opening day, and the Polish armies are placed only roughly, from the text. The Soviet advance is general, because the study had little information on it.",
+  "sources": [
+    {
+      "title": "Robert M. Kennedy, The German Campaign in Poland (1939), Department of the Army Pamphlet 20-255 (Washington: Department of the Army, 1956)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground and the German positions on September 17, with the demarcation lines: map 10; the opening attacks: map 7; the campaign, the siege of Warsaw, the Soviet invasion and the last fighting (pp. 79–125)"
+    },
+    {
+      "title": "Polish Victims",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/polish-victims",
+      "publisher": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+      "supplies": "The shootings of Polish civilians in the weeks after the attack and the aims of the occupation"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Baltic Sea",
+      "points": [
+        [9, 0],
+        [455, 0],
+        [452, 22],
+        [437, 43],
+        [412, 56],
+        [372, 59],
+        [356, 19],
+        [337, 2],
+        [288, 16],
+        [244, 34],
+        [201, 71],
+        [9, 78]
+      ],
+      "labelAt": [20, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vistula",
+      "points": [
+        [370, 61],
+        [382, 81],
+        [381, 155],
+        [339, 205],
+        [375, 222],
+        [403, 254],
+        [430, 276],
+        [486, 288],
+        [536, 283],
+        [556, 306],
+        [576, 332],
+        [598, 360],
+        [632, 384],
+        [640, 434],
+        [644, 474],
+        [620, 493],
+        [573, 533],
+        [536, 561],
+        [496, 567],
+        [443, 570]
+      ],
+      "labelAt": [700, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Danzig",
+      "points": [[370, 58]],
+      "labelAt": [450, 80],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Warsaw",
+      "points": [[556, 306]],
+      "labelAt": [625, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kutno",
+      "points": [[427, 315]],
+      "labelAt": [370, 325],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cracow",
+      "points": [[496, 565]],
+      "labelAt": [480, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brest",
+      "points": [[760, 302]],
+      "labelAt": [820, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lwow",
+      "points": [[830, 567]],
+      "labelAt": [770, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bialystok",
+      "points": [[704, 182]],
+      "labelAt": [780, 170],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"German Situation, 17 September 1939\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Invasion",
+      "units": [
+        {
+          "side": 1,
+          "label": "Modlin Army",
+          "kind": "infantry",
+          "points": [
+            [480, 214],
+            [523, 214]
+          ],
+          "labelAt": [620, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 80–83"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Poznan Army",
+          "kind": "infantry",
+          "points": [
+            [275, 267],
+            [275, 322]
+          ],
+          "labelAt": [180, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 84–87"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Lodz Army",
+          "kind": "infantry",
+          "points": [
+            [381, 372],
+            [399, 422]
+          ],
+          "labelAt": [320, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 84–87"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Cracow Army",
+          "kind": "infantry",
+          "points": [
+            [430, 508],
+            [449, 546]
+          ],
+          "labelAt": [350, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 84–86"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Third Army",
+          "points": [
+            [511, 130],
+            [505, 167],
+            [502, 206]
+          ],
+          "labelAt": [600, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"German Dispositions and Objectives for the First Day\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 79–83"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourth Army",
+          "points": [
+            [257, 143],
+            [313, 167],
+            [378, 183]
+          ],
+          "labelAt": [235, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"German Dispositions and Objectives for the First Day\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 79–83"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eighth Army",
+          "points": [
+            [294, 422],
+            [362, 397],
+            [437, 363]
+          ],
+          "labelAt": [230, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"German Dispositions and Objectives for the First Day\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 83–87"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tenth Army",
+          "points": [
+            [344, 496],
+            [424, 459],
+            [511, 391]
+          ],
+          "labelAt": [550, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"German Dispositions and Objectives for the First Day\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 83–86"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fourteenth Army",
+          "points": [
+            [412, 586],
+            [455, 570],
+            [489, 564]
+          ],
+          "labelAt": [630, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 7 \"German Dispositions and Objectives for the First Day\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 84–86"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 1 five German armies cross the frontier from the north, the west and the south. Mass air attacks in the first hours destroy a large part of the Polish air force on the ground. At Mlawa concrete fortifications stop the German tanks for two days. In the Corridor two Polish divisions are cut off and destroyed. Cracow falls on the 6th. Tank columns drive on through the gaps and leave what still stands to the infantry behind them (Kennedy pp. 79–91)."
+    },
+    {
+      "title": "Warsaw and the Bzura",
+      "units": [
+        {
+          "side": 1,
+          "label": "Poznan Army",
+          "kind": "infantry",
+          "points": [
+            [430, 288],
+            [474, 285],
+            [489, 304],
+            [461, 313],
+            [434, 307],
+            [430, 288]
+          ],
+          "labelAt": [400, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 101–103"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [545, 301],
+            [567, 301],
+            [567, 315],
+            [548, 315],
+            [545, 301]
+          ],
+          "labelAt": [600, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 101, 110"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Tanks, September 8",
+          "points": [
+            [499, 397],
+            [530, 353],
+            [547, 319]
+          ],
+          "labelAt": [630, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 101"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "September 10",
+          "points": [
+            [452, 315],
+            [455, 338],
+            [458, 357]
+          ],
+          "labelAt": [430, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 101–102"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [393, 322],
+            [418, 313]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 102–106"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [520, 332],
+            [508, 313],
+            [494, 301]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 103–106"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guderian",
+          "points": [
+            [623, 198],
+            [691, 242],
+            [756, 295]
+          ],
+          "labelAt": [750, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 95–98"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 8 German tanks reach the suburbs of Warsaw, but they do not take the city. Behind them the Poznan Army, which has hardly been in action, turns on the Germans. On the 10th it hits a division strung out on the march near the Bzura and causes it heavy losses. The Germans bring up every unit within reach, and then the air force. By the 17th twelve Polish divisions have been ringed at Kutno, and 40,000 men are taken as the defense collapses. Some get away toward Modlin (Kennedy pp. 85–87, 101–106)."
+    },
+    {
+      "title": "Soviet invasion",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [545, 301],
+            [567, 301],
+            [567, 315],
+            [548, 315],
+            [545, 301]
+          ],
+          "labelAt": [640, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 110–113"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Modlin",
+          "kind": "infantry",
+          "points": [
+            [530, 278],
+            [542, 279]
+          ],
+          "labelAt": [470, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 113"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "White Russian Front",
+          "points": [
+            [930, 180],
+            [846, 180],
+            [716, 183]
+          ],
+          "labelAt": [960, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 124–125"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [930, 285],
+            [846, 298],
+            [771, 302]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 124–125"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ukrainian Front",
+          "points": [
+            [930, 446],
+            [846, 437],
+            [734, 409]
+          ],
+          "labelAt": [960, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 124–125"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [930, 552],
+            [883, 561],
+            [843, 567]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 118, 125"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [548, 360],
+            [553, 341],
+            [555, 321]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 110–112"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On September 17 the Red Army marches in from the east, as Berlin has been urging since the first days. Moscow says that it is coming to the aid of the Ukrainians and White Russians. The Polish president and commander-in-chief cross into Romania. At Brest the Germans hand the town over with a parade. Warsaw holds out under heavy shelling and bombing until September 27, when 140,000 soldiers lay down their arms. The city is close to starving. Modlin follows (Kennedy pp. 98–99, 108–113, 117, 122–125)."
+    },
+    {
+      "title": "End of resistance",
+      "units": [
+        {
+          "side": 1,
+          "label": "Kock",
+          "kind": "infantry",
+          "points": [
+            [669, 358],
+            [688, 366]
+          ],
+          "labelAt": [720, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 119"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hela",
+          "kind": "infantry",
+          "points": [
+            [372, 24],
+            [380, 32]
+          ],
+          "labelAt": [480, 25],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 115–116"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "The line agreed",
+          "kind": "infantry",
+          "points": [
+            [740, 273],
+            [762, 322],
+            [765, 372],
+            [809, 431],
+            [840, 446]
+          ],
+          "labelAt": [985, 378],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"German Situation, 17 September 1939\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 118–119"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Tenth Army",
+          "points": [
+            [629, 409],
+            [654, 384],
+            [669, 371]
+          ],
+          "labelAt": [545, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 119"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The naval base at Hela gives up on October 1. The last organized stand is made at Kock, between the two invaders, until October 6, when 17,000 men surrender. Germany and the Soviet Union divide the country along the Bug. The Germans count 694,000 prisoners. In these same weeks German SS, police and army units shoot thousands of Polish civilians, many of them nobles, priests and educated people. The aim of the occupation is to destroy the Polish nation and its culture (Kennedy pp. 115–120; Holocaust Encyclopedia)."
+    }
+  ]
+}

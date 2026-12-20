@@ -283,3 +283,15 @@ These are American official histories, so the German and Japanese positions are 
 - **Imphal and Kohima** on map 10 of the same book, turned on its side.
 - **Operation Thursday** on the same map 10, north at the top. White City and Blackpool are not on it and are placed from the text.
 - **Meiktila and Mandalay** and **Rangoon 1945** on map 12 of _Time Runs Out in CBI_. It gives the axis of each British division, and the Japanese positions are general ones taken from the text. The Rangoon diagram is turned on its side.
+
+**D10, fourth part, done. D10 is complete.** Eight studies: Poland, France and the Eastern Front. All maps were read on HyperWar. Germany is side 0 in Poland, France and Barbarossa, and the Soviet Union is side 0 in the other five. In Poland the Soviet Union joins side 0 from September 17, as in the study.
+
+- **Poland 1939** on map 10 of Kennedy's _The German Campaign in Poland_. The map shows the German side only, so the Polish armies are placed from the text. Kennedy deals with the military campaign, and the shootings of civilians are taken from the Holocaust Encyclopedia.
+- **France 1940** on the general map of Ellis's _The War in France and Flanders_. Ellis follows the British army, so the arrows for the last weeks inland are general.
+- **Barbarossa** and **Moscow 1941** on maps 2 and 3 of Ziemke and Bauer's _Moscow to Stalingrad_, with maps 6 and 7 for the Soviet counteroffensive. Blau's pamphlet supplies the fighting at Yelnya.
+- **Stalingrad** on two maps side by side: map 42 of the same book for the Don and the Volga, and the city inset of map 3 in Ziemke's _Stalingrad to Berlin_, about seven times larger.
+- **Kursk** on maps 13 and 14 of _Stalingrad to Berlin_, turned on its side. Prokhorovka is not marked on the map and is placed at the tip of the German advance.
+- **Bagration** on map 27 of the same book, with Warsaw and the Vistula added from map 28.
+- **Berlin 1945** on map 42. The fighting inside the city is far smaller than the scale can show.
+
+These are American and British official histories written largely from German records, so the Soviet, Polish and French sides are drawn less closely.

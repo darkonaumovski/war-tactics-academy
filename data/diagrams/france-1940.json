@@ -1,0 +1,655 @@
+{
+  "slug": "france-1940",
+  "after": "Ellis, The War in France and Flanders, 1939–1940 (1953), general map I, with the sketch maps of the German dispositions and advance",
+  "scaleNote": "Laid out after the general map in the British official history, with north at the top. The frame is about 490 miles wide. Coasts and rivers are simplified. Ellis follows the British army most closely; the arrows for the French, Belgian and Dutch fronts and for the last weeks inland are taken from his short account of them and are general.",
+  "sources": [
+    {
+      "title": "L. F. Ellis, The War in France and Flanders, 1939–1940 (London: HMSO, 1953)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground: general map I; the German army groups on May 10, the advance to the sea and the situation of May 24: sketch maps; the advance to the Dyle, the Meuse, Arras, the halt, Dunkirk, the Somme and the evacuations from the west (pp. 35–305)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "English Channel",
+      "points": [
+        [667, 1],
+        [677, 89],
+        [635, 158],
+        [604, 179],
+        [562, 205],
+        [515, 229],
+        [472, 242],
+        [450, 260],
+        [448, 347],
+        [404, 383],
+        [369, 392],
+        [320, 436],
+        [289, 465],
+        [226, 462],
+        [181, 446],
+        [163, 415],
+        [139, 410],
+        [157, 494],
+        [168, 551],
+        [126, 551],
+        [16, 557],
+        [16, 305],
+        [110, 268],
+        [178, 249],
+        [215, 263],
+        [310, 257],
+        [383, 231],
+        [425, 216],
+        [420, 184],
+        [352, 168],
+        [394, 142],
+        [421, 107],
+        [462, 53],
+        [436, 1]
+      ],
+      "labelAt": [270, 340],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Meuse",
+      "points": [
+        [798, 116],
+        [829, 210],
+        [803, 251],
+        [795, 278],
+        [732, 306],
+        [730, 353],
+        [745, 411],
+        [777, 462],
+        [798, 515]
+      ],
+      "labelAt": [880, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Somme",
+      "points": [
+        [446, 352],
+        [471, 357],
+        [510, 391],
+        [567, 401],
+        [593, 420]
+      ],
+      "labelAt": [650, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rotterdam",
+      "points": [[693, 106]],
+      "labelAt": [600, 85],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brussels",
+      "points": [[686, 255]],
+      "labelAt": [610, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sedan",
+      "points": [[745, 411]],
+      "labelAt": [790, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dunkirk",
+      "points": [[515, 232]],
+      "labelAt": [575, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Abbeville",
+      "points": [[471, 357]],
+      "labelAt": [385, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paris",
+      "points": [[512, 536]],
+      "labelAt": [455, 560],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "general map I"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Invasion of the Low Countries",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maginot Line",
+          "kind": "infantry",
+          "points": [
+            [787, 439],
+            [845, 443],
+            [903, 464]
+          ],
+          "labelAt": [960, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "The Dyle line",
+          "kind": "infantry",
+          "points": [
+            [692, 215],
+            [706, 257],
+            [709, 284],
+            [732, 306]
+          ],
+          "labelAt": [770, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Army Group B",
+          "points": [
+            [887, 121],
+            [803, 116],
+            [714, 110]
+          ],
+          "labelAt": [940, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map \"German Dispositions on 10th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 37–50"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [887, 252],
+            [814, 250],
+            [730, 254]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map \"German Dispositions on 10th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 40–41"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Army Group A",
+          "points": [
+            [908, 341],
+            [824, 368],
+            [756, 389]
+          ],
+          "labelAt": [970, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map \"German Dispositions on 10th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 37–41"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "British and French",
+          "points": [
+            [567, 305],
+            [625, 284],
+            [693, 275]
+          ],
+          "labelAt": [470, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–40"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [572, 247],
+            [646, 200],
+            [688, 168]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 38, 49"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On May 10 the Germans invade the Netherlands, Belgium and Luxembourg. Airborne troops seize key points in Holland and land on top of Eben Emael, the fort that guards the Belgian canal line, and put it out of action. Five days later Rotterdam has been bombed and the Dutch have stopped fighting. The British and the strongest French armies march into Belgium as planned and take up the Dyle line. The French think the Ardennes impracticable for tanks. Seven armored divisions are in the army group that is coming that way (Ellis pp. 35–41, 49–50)."
+    },
+    {
+      "title": "Meuse breakthrough",
+      "units": [
+        {
+          "side": 1,
+          "label": "Northern armies",
+          "kind": "infantry",
+          "points": [
+            [682, 200],
+            [672, 257],
+            [677, 305],
+            [646, 336]
+          ],
+          "labelAt": [770, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 59–77"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Kleist",
+          "points": [
+            [798, 404],
+            [745, 412],
+            [667, 399],
+            [593, 378],
+            [510, 385],
+            [473, 359]
+          ],
+          "labelAt": [560, 462],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            },
+            {
+              "source": 0,
+              "locator": "map 2 \"German Advance to the Sea, 20th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 41–44, 61–80"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hoth",
+          "points": [
+            [798, 336],
+            [732, 333],
+            [656, 352],
+            [593, 349],
+            [556, 338]
+          ],
+          "labelAt": [800, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            },
+            {
+              "source": 0,
+              "locator": "map 2 \"German Advance to the Sea, 20th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 41–44, 78–79"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By May 13 German troops have crossed the Meuse in rubber boats near Sedan and Dinant, and the tanks follow. The French Ninth Army is hardly in position and comes apart before it can counterattack. From then on there is little in the way. Rundstedt worries about his open flank and holds the tanks back for a while. On the 20th they take Amiens and Abbeville and reach the sea. The Belgians, the British and the best of the French are cut off in the north (Ellis pp. 41–46, 59–63, 76–85)."
+    },
+    {
+      "title": "Dunkirk",
+      "units": [
+        {
+          "side": 0,
+          "label": "Tanks halt",
+          "kind": "infantry",
+          "points": [
+            [495, 250],
+            [504, 268],
+            [522, 284],
+            [549, 302]
+          ],
+          "labelAt": [370, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"German Situation Map, 24th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 138–139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bridgehead",
+          "kind": "infantry",
+          "points": [
+            [504, 238],
+            [522, 250],
+            [546, 233]
+          ],
+          "labelAt": [650, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 205–225"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Arras, May 21",
+          "points": [
+            [549, 317],
+            [543, 334],
+            [541, 349]
+          ],
+          "labelAt": [660, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 87–96"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "To England",
+          "points": [
+            [511, 226],
+            [478, 218],
+            [436, 216]
+          ],
+          "labelAt": [395, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 219–248"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [604, 305],
+            [572, 278],
+            [535, 250]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 201–211"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Army Group B",
+          "points": [
+            [714, 210],
+            [646, 226],
+            [583, 233]
+          ],
+          "labelAt": [840, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"German Situation Map, 24th May, 1940\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 201–211"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [469, 341],
+            [453, 305],
+            [459, 268],
+            [483, 248]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"German Situation Map, 24th May, 1940\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "A small British attack at Arras on May 21 makes Rommel think that five divisions are on him, and it slows the Germans down. On the 24th the tanks stop on the canals, short of Dunkirk. Ellis shows from the war diaries that Rundstedt decided this first and that Hitler agreed. The Belgians surrender on the 28th. Behind a shrinking line the armies are taken off by sea, from the harbor and from the open beaches, under bombs and shells. By June 4, 338,226 men have got away, about 140,000 of them French and other Allies (Ellis pp. 87–96, 138–139, 201–248)."
+    },
+    {
+      "title": "Fall of France",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maginot Line",
+          "kind": "infantry",
+          "points": [
+            [787, 439],
+            [845, 443],
+            [903, 464]
+          ],
+          "labelAt": [960, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "general map I"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "51st Division",
+          "kind": "infantry",
+          "points": [
+            [364, 397],
+            [383, 401]
+          ],
+          "labelAt": [310, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 290–293"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "June 5",
+          "points": [
+            [483, 365],
+            [446, 410],
+            [409, 443]
+          ],
+          "labelAt": [530, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 268–283"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [541, 404],
+            [535, 473],
+            [516, 527]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 295–298"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [677, 420],
+            [672, 494],
+            [709, 588]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 295"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Evacuation",
+          "points": [
+            [352, 494],
+            [257, 483],
+            [168, 422]
+          ],
+          "labelAt": [290, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 300–305"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On June 5 the Germans turn south. Weygand has only a long, thin line on the Somme and the Aisne, and he told his government in May that an armistice might have to be discussed. German tanks enter Rouen on the 9th. The 51st Highland Division is caught against the sea at St Valery and has to surrender on the 12th. The Germans enter Paris on the 14th, and by the 17th France has asked for an armistice. From the ports south of the Somme another 190,000 Allied soldiers are brought away by sea (Ellis pp. 268–305)."
+    }
+  ]
+}

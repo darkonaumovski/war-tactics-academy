@@ -1,0 +1,677 @@
+{
+  "slug": "barbarossa",
+  "after": "Ziemke and Bauer, Moscow to Stalingrad (1987), map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 1,350 miles wide. The map gives the German front of June 21, July 10 and November 12 and names the armies; the arrows between these lines follow the text and are general. The Black Sea coast and the Romanian front lie below the frame.",
+  "sources": [
+    {
+      "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington: Center of Military History, 1987)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The front lines, the towns and the armies: map 2 (p. 26); the frontier battles, Smolensk, Kiev, Leningrad and the drive on Moscow, with the numbers of prisoners (pp. 25–40, 49–68)"
+    },
+    {
+      "title": "George E. Blau, The German Campaign in Russia: Planning and Operations (1940–1942), Department of the Army Pamphlet 20-261a (Washington: Department of the Army, 1955)",
+      "url": "https://archive.org/details/PAM20-261A",
+      "publisher": "Internet Archive",
+      "supplies": "The Soviet attacks near Yelnya in early August"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Baltic Sea",
+      "points": [
+        [3, 0],
+        [500, 0],
+        [490, 27],
+        [437, 32],
+        [381, 37],
+        [350, 48],
+        [322, 62],
+        [297, 76],
+        [315, 107],
+        [339, 111],
+        [336, 139],
+        [322, 170],
+        [297, 163],
+        [290, 135],
+        [259, 135],
+        [241, 174],
+        [238, 223],
+        [220, 265],
+        [185, 279],
+        [3, 265]
+      ],
+      "labelAt": [20, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Dnepr",
+      "points": [
+        [563, 279],
+        [500, 301],
+        [497, 384],
+        [499, 461],
+        [504, 509],
+        [535, 541],
+        [603, 575],
+        [654, 596]
+      ],
+      "labelAt": [735, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Leningrad",
+      "points": [[495, 23]],
+      "labelAt": [610, 20],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Moscow",
+      "points": [[704, 226]],
+      "labelAt": [780, 222],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Minsk",
+      "points": [[414, 332]],
+      "labelAt": [465, 352],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Smolensk",
+      "points": [[546, 289]],
+      "labelAt": [625, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kiev",
+      "points": [[504, 509]],
+      "labelAt": [440, 552],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Riga",
+      "points": [[324, 169]],
+      "labelAt": [370, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Warsaw",
+      "points": [[213, 398]],
+      "labelAt": [145, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Frontier battles",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bialystok",
+          "kind": "infantry",
+          "points": [
+            [297, 349],
+            [322, 373]
+          ],
+          "labelAt": [345, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 27"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pocket",
+          "kind": "infantry",
+          "points": [
+            [388, 321],
+            [413, 314]
+          ],
+          "labelAt": [480, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 27"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Army Group North",
+          "points": [
+            [245, 247],
+            [283, 230],
+            [329, 174],
+            [437, 139]
+          ],
+          "labelAt": [440, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 27–28"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Army Group Center",
+          "points": [
+            [297, 314],
+            [353, 293],
+            [406, 317]
+          ],
+          "labelAt": [155, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 27"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [287, 419],
+            [343, 384],
+            [406, 345]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 27"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Army Group South",
+          "points": [
+            [304, 492],
+            [367, 494],
+            [469, 513]
+          ],
+          "labelAt": [190, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 27–28"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The attack on June 22, 1941, finds the Soviet armies unready. Orders from Moscow to strike back only make things worse. Tanks go round the troops at the frontier, and by June 29 two rings have closed, near Bialystok and near Minsk, with more than 300,000 men inside. In about two weeks the center comes 285 miles. Yet the Soviet Union has called up its reserves at once. By July 1 it has mobilized 5.3 million men (Ziemke and Bauer pp. 25–28)."
+    },
+    {
+      "title": "Smolensk and Yelnya",
+      "units": [
+        {
+          "side": 1,
+          "label": "West Front",
+          "kind": "infantry",
+          "points": [
+            [574, 251],
+            [588, 286],
+            [591, 321]
+          ],
+          "labelAt": [690, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 29–32"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pocket",
+          "kind": "infantry",
+          "points": [
+            [528, 275],
+            [553, 275]
+          ],
+          "labelAt": [515, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 30–32"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Hoth",
+          "points": [
+            [451, 265],
+            [507, 247],
+            [563, 268]
+          ],
+          "labelAt": [460, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 30"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guderian",
+          "points": [
+            [458, 335],
+            [500, 314],
+            [542, 294]
+          ],
+          "labelAt": [540, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 30"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yelnya",
+          "points": [
+            [619, 314],
+            [577, 307]
+          ],
+          "labelAt": [680, 375],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "the fighting near Yelnya to August 8"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [441, 153],
+            [472, 100],
+            [483, 83]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 32"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [472, 517],
+            [490, 559],
+            [507, 594]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 32"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The tanks start again on July 10, and in six days one corps is in Smolensk. Another ring closes. By August 5 the Germans count 300,000 more prisoners, although Soviet accounts say that the two armies inside got away. The resistance is harder now, and at Yelnya the Germans have to hold off strong attacks. Meanwhile Hitler and his generals argue. They want Moscow. He wants Leningrad and the Ukraine first, and by August 23 he has had his way (Ziemke and Bauer pp. 30–33; Blau)."
+    },
+    {
+      "title": "Kiev and Leningrad",
+      "units": [
+        {
+          "side": 1,
+          "label": "Southwest Front",
+          "kind": "infantry",
+          "points": [
+            [528, 475],
+            [563, 492],
+            [549, 531]
+          ],
+          "labelAt": [715, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 33–34"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Leningrad Front",
+          "kind": "infantry",
+          "points": [
+            [479, 37],
+            [500, 41],
+            [513, 34]
+          ],
+          "labelAt": [670, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 35–36"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guderian",
+          "points": [
+            [563, 307],
+            [577, 391],
+            [595, 464],
+            [593, 499]
+          ],
+          "labelAt": [660, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kleist",
+          "points": [
+            [603, 577],
+            [609, 545],
+            [597, 517]
+          ],
+          "labelAt": [670, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Army Group North",
+          "points": [
+            [479, 97],
+            [493, 62],
+            [514, 39]
+          ],
+          "labelAt": [610, 115],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Guderian's tanks turn south, away from Moscow. Zhukov has proposed to give Kiev up and has lost his post as chief of staff. When Budenny asks to pull back, Stalin replaces him too. On September 16 the German points meet far to the east of the city. The Germans count 665,000 prisoners. In the north they reach Lake Ladoga and cut Leningrad off by land. Hitler does not want to storm it. The city is to be surrounded and starved (Ziemke and Bauer pp. 33–37)."
+    },
+    {
+      "title": "Typhoon",
+      "units": [
+        {
+          "side": 1,
+          "label": "West Front",
+          "kind": "infantry",
+          "points": [
+            [661, 188],
+            [672, 219],
+            [686, 251],
+            [700, 279],
+            [707, 300]
+          ],
+          "labelAt": [830, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 37–40"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pocket",
+          "kind": "infantry",
+          "points": [
+            [577, 258],
+            [602, 265],
+            [595, 279]
+          ],
+          "labelAt": [500, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Third Panzer Group",
+          "points": [
+            [553, 240],
+            [591, 233],
+            [626, 202],
+            [648, 179]
+          ],
+          "labelAt": [590, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Second Panzer Group",
+          "points": [
+            [584, 433],
+            [647, 391],
+            [672, 370],
+            [686, 352],
+            [709, 310]
+          ],
+          "labelAt": [790, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [563, 321],
+            [591, 307],
+            [612, 273]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 2 \"The German Advance, 22 June–12 November 1941\" (p. 26)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 37"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "December",
+          "points": [
+            [738, 212],
+            [710, 198],
+            [675, 195]
+          ],
+          "labelAt": [880, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 66–68"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On October 2 the center attacks again. Within a week six Soviet armies are ringed at Vyazma and most of three more near Bryansk. The Germans count some 760,000 prisoners. In the middle of the month there is panic and looting in Moscow. Then the roads turn to mud, and the advance dies in it. When the ground freezes the tanks go on, but the cold and the losses wear the units out. On December 5 they stop, and the Soviet armies, with fresh reserves, strike back (Ziemke and Bauer pp. 36–40, 49–68)."
+    }
+  ]
+}

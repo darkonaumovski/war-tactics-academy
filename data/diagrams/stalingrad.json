@@ -1,0 +1,725 @@
+{
+  "slug": "stalingrad",
+  "after": "Ziemke and Bauer, Moscow to Stalingrad (1987), map 42 \"Operation URANUS\" (p. 469), and Ziemke, Stalingrad to Berlin (1968), inset of map 3 (p. 38)",
+  "scaleNote": "Two maps are placed side by side. On the left is the country between the Don and the Volga, about 165 miles across. On the right is the city at a scale about seven times larger, with the Volga running from top to bottom. North is at the top in both. The small mark for Stalingrad on the left is the same place as the whole map on the right.",
+  "sources": [
+    {
+      "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington: Center of Military History, 1987)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The Don, the Volga and the two Soviet thrusts of November: map 42 (p. 469); the pocket: map 44 (p. 498); the advance, the street fighting, the relief attempt and the surrender (pp. 384–501)"
+    },
+    {
+      "title": "Earl F. Ziemke, Stalingrad to Berlin: The German Defeat in the East (Washington: Office of the Chief of Military History, 1968)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The city, its factories and the fronts of September 8, October 13 and November 18: inset of map 3 (p. 38)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Don",
+      "points": [
+        [6, 80],
+        [87, 80],
+        [126, 81],
+        [151, 87],
+        [162, 114],
+        [193, 129],
+        [195, 147],
+        [222, 141],
+        [246, 108],
+        [273, 108],
+        [291, 153],
+        [324, 171],
+        [331, 189],
+        [321, 207],
+        [300, 225],
+        [264, 231],
+        [255, 267],
+        [258, 285],
+        [237, 327],
+        [207, 339],
+        [186, 381],
+        [177, 453],
+        [138, 477],
+        [72, 495],
+        [9, 510]
+      ],
+      "labelAt": [125, 460],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Volga",
+      "points": [
+        [519, 33],
+        [507, 87],
+        [483, 123],
+        [465, 165],
+        [462, 183],
+        [438, 207],
+        [423, 255],
+        [396, 279],
+        [393, 309],
+        [420, 321],
+        [474, 333],
+        [522, 333]
+      ],
+      "labelAt": [475, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kalach",
+      "points": [[257, 276]],
+      "labelAt": [235, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Stalingrad",
+      "points": [[405, 272]],
+      "labelAt": [470, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kotelnikovo",
+      "points": [[200, 510]],
+      "labelAt": [290, 530],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Volga",
+      "points": [
+        [961, 11],
+        [942, 87],
+        [925, 152],
+        [915, 191],
+        [896, 244],
+        [863, 290],
+        [824, 342],
+        [794, 394],
+        [745, 440],
+        [712, 486],
+        [689, 532],
+        [689, 578]
+      ],
+      "labelAt": [790, 520],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tractor factory",
+      "points": [[856, 241]],
+      "labelAt": [985, 205],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mamai Hill",
+      "points": [[735, 316]],
+      "labelAt": [650, 325],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Station",
+      "points": [[775, 385]],
+      "labelAt": [710, 395],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Advance to the Volga",
+      "units": [
+        {
+          "side": 0,
+          "label": "62nd Army",
+          "kind": "infantry",
+          "points": [
+            [568, 539],
+            [634, 496],
+            [680, 437],
+            [689, 414],
+            [663, 362],
+            [696, 336],
+            [742, 329],
+            [742, 290],
+            [755, 244],
+            [748, 198],
+            [719, 168],
+            [742, 136],
+            [791, 146],
+            [820, 172],
+            [850, 198]
+          ],
+          "labelAt": [890, 420],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Sixth Army",
+          "points": [
+            [252, 249],
+            [321, 216],
+            [372, 225],
+            [425, 234]
+          ],
+          "labelAt": [350, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 33 \"The Advance to Stalingrad\" (p. 383)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 385–386"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Panzer Army",
+          "points": [
+            [200, 501],
+            [276, 459],
+            [354, 408],
+            [378, 351],
+            [387, 303]
+          ],
+          "labelAt": [400, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 33 \"The Advance to Stalingrad\" (p. 383)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 385–388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [575, 90],
+            [732, 93],
+            [922, 116]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 386"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [568, 447],
+            [621, 430],
+            [673, 421]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "After hard fighting in the bend of the Don, Paulus gets his tanks across the river. On August 23, behind a curtain of bombs, they cover 36 miles in a day and reach the Volga north of the city. Hoth comes up from the south more slowly. By September 3 the two armies have joined hands, and the last Soviet troops are in the suburbs. The long German flank on the Don is left to Romanian, Italian and Hungarian armies (Ziemke and Bauer pp. 384–388; Ziemke map 3)."
+    },
+    {
+      "title": "Urban battle",
+      "units": [
+        {
+          "side": 0,
+          "label": "62nd Army",
+          "kind": "infantry",
+          "points": [
+            [856, 212],
+            [838, 234],
+            [830, 277],
+            [798, 309],
+            [791, 349]
+          ],
+          "labelAt": [985, 425],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Romanian army",
+          "kind": "infantry",
+          "points": [
+            [30, 81],
+            [87, 124],
+            [150, 110],
+            [186, 141]
+          ],
+          "labelAt": [130, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "September",
+          "points": [
+            [634, 296],
+            [686, 316],
+            [729, 319],
+            [765, 362],
+            [784, 388]
+          ],
+          "labelAt": [640, 270],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 393–394"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "October",
+          "points": [
+            [765, 211],
+            [811, 224],
+            [856, 234],
+            [889, 231]
+          ],
+          "labelAt": [690, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 460"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [634, 453],
+            [686, 427],
+            [732, 404]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 393–394"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rodimtsev",
+          "points": [
+            [889, 401],
+            [830, 388],
+            [788, 372]
+          ],
+          "labelAt": [955, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 394"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On September 13 the Germans drive into the city, and Chuikov has sworn to hold it or die. The railway station changes hands again and again. Men fight for single houses and single floors. Fresh troops come over the Volga at night. On October 14 tanks go through the tractor factory to the river and cut what is left of the 62nd Army in two. By the end of the month it holds two strips about half a mile deep. The German infantry is nearly used up (Ziemke and Bauer pp. 393–394, 460–464)."
+    },
+    {
+      "title": "Operation Uranus",
+      "units": [
+        {
+          "side": 0,
+          "label": "62nd Army",
+          "kind": "infantry",
+          "points": [
+            [820, 309],
+            [843, 277]
+          ],
+          "labelAt": [900, 370],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bridgehead",
+          "kind": "infantry",
+          "points": [
+            [875, 212],
+            [889, 198],
+            [904, 188]
+          ],
+          "labelAt": [975, 165],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map 3 \"The Advance to Stalingrad\", inset of the city (p. 38)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sixth Army",
+          "kind": "infantry",
+          "points": [
+            [318, 204],
+            [354, 236],
+            [420, 231],
+            [405, 267],
+            [378, 303]
+          ],
+          "labelAt": [430, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Southwest Front",
+          "points": [
+            [123, 106],
+            [144, 165],
+            [204, 225],
+            [285, 284]
+          ],
+          "labelAt": [130, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 468–472"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [186, 162],
+            [191, 194]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Stalingrad Front",
+          "points": [
+            [417, 408],
+            [360, 399],
+            [330, 369],
+            [294, 298]
+          ],
+          "labelAt": [430, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Operation URANUS, 19–23 November 1942\" (p. 469)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 470–472"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [402, 435],
+            [324, 465],
+            [234, 501]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 472"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In snow and fog on November 19, 3,500 guns open fire on the Third Romanian Army. It has hardly anything that will stop a tank, and by midday its line is broken. Next day a second thrust goes through the Romanians south of the city. The two arms close near Kalach on the 23rd, with the whole Sixth Army and part of the Fourth Panzer Army inside. Hitler orders Paulus to stay where he is. Göring has promised to supply him by air (Ziemke and Bauer pp. 468–476; map 42)."
+    },
+    {
+      "title": "Final surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "January 10",
+          "kind": "infantry",
+          "points": [
+            [318, 279],
+            [336, 249],
+            [378, 234],
+            [418, 234],
+            [405, 267],
+            [384, 312],
+            [354, 303],
+            [318, 279]
+          ],
+          "labelAt": [420, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 44 \"Operation KOLTSO\" (p. 498)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 496"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "South pocket",
+          "kind": "infantry",
+          "points": [
+            [752, 375],
+            [778, 375],
+            [784, 398],
+            [758, 404],
+            [752, 375]
+          ],
+          "labelAt": [690, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 499–501"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "North pocket",
+          "kind": "infantry",
+          "points": [
+            [843, 224],
+            [870, 224],
+            [866, 257],
+            [840, 257],
+            [843, 224]
+          ],
+          "labelAt": [655, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 499–501"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Relief attempt",
+          "points": [
+            [204, 501],
+            [264, 453],
+            [312, 408],
+            [339, 381]
+          ],
+          "labelAt": [420, 478],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 480–483"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Don Front",
+          "points": [
+            [303, 255],
+            [330, 270],
+            [372, 279]
+          ],
+          "labelAt": [220, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 44 \"Operation KOLTSO\" (p. 498)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 496–499"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [575, 309],
+            [653, 322],
+            [732, 326]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 44 \"Operation KOLTSO\" (p. 498)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 499"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [824, 336],
+            [791, 332],
+            [748, 326]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 499"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In December a relief column gets as far as the Myshkova river and no farther. The aircraft never bring in what was promised. On January 10 Rokossovsky attacks with seven armies, and in a week two thirds of the pocket are gone. On the 26th his tanks meet the 62nd Army at Mamai Hill and split it in two. Paulus gives himself up on January 31, and the northern pocket follows on February 2. By the Soviet count 91,000 men go into captivity (Ziemke and Bauer pp. 478–483, 496–501)."
+    }
+  ]
+}

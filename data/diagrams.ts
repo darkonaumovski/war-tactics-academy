@@ -109,6 +109,14 @@ import imphalKohima from "./diagrams/imphal-kohima.json" with { type: "json" };
 import operationThursday from "./diagrams/operation-thursday.json" with { type: "json" };
 import meiktilaMandalay from "./diagrams/meiktila-mandalay.json" with { type: "json" };
 import rangoon1945 from "./diagrams/rangoon-1945.json" with { type: "json" };
+import stalingrad from "./diagrams/stalingrad.json" with { type: "json" };
+import kursk from "./diagrams/kursk.json" with { type: "json" };
+import barbarossa from "./diagrams/barbarossa.json" with { type: "json" };
+import moscow1941 from "./diagrams/moscow-1941.json" with { type: "json" };
+import bagration from "./diagrams/bagration.json" with { type: "json" };
+import berlin1945 from "./diagrams/berlin-1945.json" with { type: "json" };
+import poland1939 from "./diagrams/poland-1939.json" with { type: "json" };
+import france1940 from "./diagrams/france-1940.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -227,4 +235,12 @@ export const diagrams = [
   operationThursday,
   meiktilaMandalay,
   rangoon1945,
+  stalingrad,
+  kursk,
+  barbarossa,
+  moscow1941,
+  bagration,
+  berlin1945,
+  poland1939,
+  france1940,
 ];

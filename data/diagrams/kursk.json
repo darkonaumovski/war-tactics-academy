@@ -1,0 +1,597 @@
+{
+  "slug": "kursk",
+  "after": "Ziemke, Stalingrad to Berlin (1968), map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position, 5 July–18 August 1943\" (p. 134), with map 14 (p. 150)",
+  "scaleNote": "Laid out after two maps in the United States Army history and turned a quarter to the left, so that north is on the left and east at the top. The frame is about 275 miles long. Prokhorovka is not marked on the map and is placed at the tip of the German advance. The moves around Kharkov are taken from the second map and fitted to the first.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Earl F. Ziemke, Stalingrad to Berlin: The German Defeat in the East (Washington: Office of the Chief of Military History, 1968)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The front of July 4, the farthest German advance, the attack on the Orel salient and the HAGEN line: map 13 (p. 134); the attack on Kharkov: map 14 (p. 150); the plans, the battle, Hitler's order to stop and the Soviet offensives (pp. 133–157)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Orel",
+      "points": [[231, 305]],
+      "labelAt": [280, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kursk",
+      "points": [[539, 286]],
+      "labelAt": [540, 255],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Oboyan",
+      "points": [[668, 273]],
+      "labelAt": [610, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Belgorod",
+      "points": [[821, 217]],
+      "labelAt": [840, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kharkov",
+      "points": [[973, 269]],
+      "labelAt": [985, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bryansk",
+      "points": [[166, 562]],
+      "labelAt": [165, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prokhorovka",
+      "points": [[709, 205]],
+      "labelAt": [635, 165],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+        }
+      ],
+      "confidence": "conjectural"
+    }
+  ],
+  "phases": [
+    {
+      "title": "German pincers",
+      "units": [
+        {
+          "side": 0,
+          "label": "Central Front",
+          "kind": "infantry",
+          "points": [
+            [315, 205],
+            [373, 242],
+            [386, 294],
+            [378, 326],
+            [363, 389],
+            [381, 462],
+            [402, 504],
+            [462, 536],
+            [546, 512]
+          ],
+          "labelAt": [480, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 133"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Voronezh Front",
+          "kind": "infantry",
+          "points": [
+            [620, 502],
+            [709, 496],
+            [741, 475],
+            [784, 421],
+            [802, 378],
+            [798, 320],
+            [779, 257],
+            [819, 205],
+            [874, 179]
+          ],
+          "labelAt": [690, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 133"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ninth Army",
+          "points": [
+            [320, 299],
+            [368, 292],
+            [415, 278]
+          ],
+          "labelAt": [325, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 135–136"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Panzer Army",
+          "points": [
+            [866, 273],
+            [788, 265],
+            [719, 244]
+          ],
+          "labelAt": [870, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 135–137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kempf",
+          "points": [
+            [882, 189],
+            [819, 168],
+            [751, 168]
+          ],
+          "labelAt": [900, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 135–137"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The plan could hardly be more obvious: cut off the great bulge round Kursk from both sides. The Russians have had months to dig. Trenches, guns and mines lie in belts, one behind another, and two thirds of the tanks stand where the blow must fall. It falls on July 5. Model's army is stopped within days before a ridge near Olkhovatka. In the south the SS tanks get farther, but Kempf's group on their right lags behind, and the flank stays open (Ziemke pp. 133–137)."
+    },
+    {
+      "title": "Prokhorovka",
+      "units": [
+        {
+          "side": 1,
+          "label": "SS tanks",
+          "kind": "infantry",
+          "points": [
+            [698, 254],
+            [704, 221],
+            [730, 208]
+          ],
+          "labelAt": [680, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kempf",
+          "kind": "infantry",
+          "points": [
+            [746, 191],
+            [748, 166]
+          ],
+          "labelAt": [870, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Fifth Guards Tank Army",
+          "points": [
+            [625, 110],
+            [667, 147],
+            [704, 191]
+          ],
+          "labelAt": [600, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fifth Guards Army",
+          "points": [
+            [625, 221],
+            [662, 229],
+            [691, 235]
+          ],
+          "labelAt": [480, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [368, 278],
+            [410, 275]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On July 11 the SS tanks have a bridgehead over the last river before Kursk, and Manstein still has fresh divisions behind him. Next day Vatutin throws two armies from the reserve into a counterattack, one of them a tank army. The Germans are not driven back. But on the 13th Hitler tells his generals that it is over. The Allies have landed in Sicily, and the Orel salient is under attack. Manstein protests that he is close to winning. Kluge says that his own side of the pincers is finished (Ziemke pp. 137–138)."
+    },
+    {
+      "title": "Counterstroke in the north",
+      "units": [
+        {
+          "side": 1,
+          "label": "Model",
+          "kind": "infantry",
+          "points": [
+            [105, 378],
+            [126, 273],
+            [210, 236],
+            [305, 242]
+          ],
+          "labelAt": [395, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 138–139"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "The HAGEN line",
+          "kind": "infantry",
+          "points": [
+            [11, 530],
+            [63, 533],
+            [158, 509],
+            [221, 515],
+            [284, 488],
+            [336, 467],
+            [391, 496]
+          ],
+          "labelAt": [400, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 139–141"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Guards",
+          "points": [
+            [13, 404],
+            [74, 415],
+            [168, 473]
+          ],
+          "labelAt": [20, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 136–139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bryansk Front",
+          "points": [
+            [215, 158],
+            [226, 242],
+            [245, 362]
+          ],
+          "labelAt": [215, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 136–139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [89, 257],
+            [142, 320],
+            [176, 373]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Central Front",
+          "points": [
+            [420, 252],
+            [368, 263],
+            [326, 273]
+          ],
+          "labelAt": [430, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 13 \"Operation ZITADELLE and the Withdrawal to the HAGEN Position\" (p. 134)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Russians have waited until the German reserves are tied down. On July 12 they attack the salient round Orel from three sides and break in deep on the first day. Model now commands both German armies there and is allowed to bend. When Mussolini falls on the 25th, Hitler wants troops for Italy and gives the salient up. Through the first half of August the armies go back to a half-built line and herd a quarter of a million civilians along with them. Orel is free on August 5 (Ziemke pp. 136–141, 151)."
+    },
+    {
+      "title": "Belgorod–Kharkov",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fourth Panzer Army",
+          "kind": "infantry",
+          "points": [
+            [845, 499],
+            [898, 488]
+          ],
+          "labelAt": [720, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 152–154"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kempf",
+          "kind": "infantry",
+          "points": [
+            [937, 368],
+            [947, 305],
+            [961, 236]
+          ],
+          "labelAt": [990, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 152–156"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Voronezh Front",
+          "points": [
+            [772, 219],
+            [851, 305],
+            [958, 460]
+          ],
+          "labelAt": [735, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 151–154"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [781, 324],
+            [867, 402],
+            [911, 467]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Steppe Front",
+          "points": [
+            [824, 168],
+            [877, 231],
+            [919, 284]
+          ],
+          "labelAt": [880, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 151–156"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [987, 116],
+            [992, 168],
+            [989, 215]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 14 \"The Fourth Battle of Kharkov\" (p. 150)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Manstein thinks that the Russians in the south need weeks to recover. They attack on August 3. Belgorod falls on the 5th, the same day as Orel, and Moscow fires its first victory salute of the war. A gap of many miles opens between the two German armies. Hitler orders Kharkov to be held at all costs. Kempf says that this will make another Stalingrad and is relieved. His successor soon asks to leave too. His gunners have fired their last rounds, and in the fourth week of August he gives the city up (Ziemke pp. 149–156)."
+    }
+  ]
+}

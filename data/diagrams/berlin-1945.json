@@ -1,0 +1,584 @@
+{
+  "slug": "berlin-1945",
+  "after": "Ziemke, Stalingrad to Berlin (1968), map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 190 miles wide. Rivers are simplified. The fighting inside the city is far too small for this scale: the Reichstag, the bunker and the last defenders all lie within the ring in the middle of Berlin.",
+  "sources": [
+    {
+      "title": "Earl F. Ziemke, Stalingrad to Berlin: The German Defeat in the East (Washington: Office of the Chief of Military History, 1968)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The front on the Oder and Neisse, the two arms of the encirclement and their meeting on April 25: map 42 (p. 468); the attack on the Seelow Heights, the relief attempts, the fall of the city and the surrender (pp. 470–496)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "town",
+      "label": "Berlin",
+      "points": [[364, 222]],
+      "labelAt": [385, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Oder",
+      "points": [
+        [559, 2],
+        [540, 72],
+        [571, 95],
+        [609, 133],
+        [628, 186],
+        [609, 258],
+        [647, 315],
+        [647, 376]
+      ],
+      "labelAt": [735, 310],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Neisse",
+      "points": [
+        [647, 376],
+        [643, 445],
+        [656, 513],
+        [656, 559],
+        [685, 597]
+      ],
+      "labelAt": [725, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Elbe",
+      "points": [
+        [141, 452],
+        [202, 452],
+        [240, 483],
+        [280, 559],
+        [320, 597]
+      ],
+      "labelAt": [165, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Seelow",
+      "points": [[571, 217]],
+      "labelAt": [520, 230],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Potsdam",
+      "points": [[290, 258]],
+      "labelAt": [225, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Torgau",
+      "points": [[280, 559]],
+      "labelAt": [210, 572],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Muskau",
+      "points": [[651, 557]],
+      "labelAt": [705, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Seelow Heights",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ninth Army",
+          "kind": "infantry",
+          "points": [
+            [521, 137],
+            [548, 175],
+            [565, 224],
+            [582, 277],
+            [616, 331]
+          ],
+          "labelAt": [510, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 471–475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fourth Panzer Army",
+          "kind": "infantry",
+          "points": [
+            [616, 445],
+            [628, 521]
+          ],
+          "labelAt": [480, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 474–475"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Zhukov",
+          "points": [
+            [685, 186],
+            [632, 198],
+            [578, 211]
+          ],
+          "labelAt": [750, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 470–475"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [651, 125],
+            [601, 144],
+            [550, 157]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 474"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Konev",
+          "points": [
+            [700, 513],
+            [647, 502],
+            [578, 513],
+            [510, 475]
+          ],
+          "labelAt": [760, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 471–476"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Two fronts attack before dawn on April 16, on the Oder and on the Neisse. In front of the Seelow Heights searchlights are to blind the Germans, but in smoke and mud the waves of men pile up on each other. The tanks, sent in too early, make the jam worse. It is the fourth day before the line breaks. Konev has the easier ground. He is across the Neisse on the first day, and his tanks are soon ordered toward Berlin. The Germans have hardly anything left to send against him (Ziemke pp. 470–476)."
+    },
+    {
+      "title": "Toward the city",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ninth Army",
+          "kind": "infantry",
+          "points": [
+            [480, 315],
+            [525, 300],
+            [571, 323],
+            [556, 376],
+            [495, 384],
+            [480, 315]
+          ],
+          "labelAt": [530, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 478–482"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Zhukov",
+          "points": [
+            [533, 141],
+            [434, 125],
+            [328, 148],
+            [267, 217]
+          ],
+          "labelAt": [360, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 476–482"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [533, 160],
+            [449, 160],
+            [400, 190]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 476–481"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Konev",
+          "points": [
+            [571, 521],
+            [434, 467],
+            [335, 384],
+            [271, 300],
+            [264, 238]
+          ],
+          "labelAt": [265, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 476–482"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [388, 422],
+            [350, 353],
+            [350, 281]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 478–481"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "To the Elbe",
+          "points": [
+            [571, 551],
+            [426, 521],
+            [293, 555]
+          ],
+          "labelAt": [470, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 482"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Zhukov's tanks go round the north of the city, and Konev's come up from the south. On April 22 Hitler breaks down at his conference. An attack he has been waiting for all morning has not been made, because the troops for it are not there. The Ninth Army is ordered to hold the Oder until it is cut off. On the 25th the two Soviet arms meet beyond Potsdam. The same day Soviet and American troops make contact at Torgau on the Elbe (Ziemke pp. 476–482)."
+    },
+    {
+      "title": "Street fighting",
+      "units": [
+        {
+          "side": 1,
+          "label": "The garrison",
+          "kind": "infantry",
+          "points": [
+            [347, 213],
+            [366, 205],
+            [381, 223],
+            [366, 238],
+            [347, 232],
+            [347, 213]
+          ],
+          "labelAt": [270, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 42 \"Berlin, 16 April–7 May 1945\" (p. 468)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 481, 488"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ninth Army",
+          "kind": "infantry",
+          "points": [
+            [464, 361],
+            [510, 353],
+            [518, 391],
+            [472, 395],
+            [464, 361]
+          ],
+          "labelAt": [590, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 484–488"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Eight Soviet armies",
+          "points": [
+            [366, 125],
+            [364, 167],
+            [363, 198]
+          ],
+          "labelAt": [385, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 488"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [449, 224],
+            [411, 223],
+            [387, 223]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 488"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [358, 323],
+            [362, 281],
+            [363, 247]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 488"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Wenck",
+          "points": [
+            [191, 391],
+            [229, 338],
+            [267, 300]
+          ],
+          "labelAt": [165, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 491"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [461, 376],
+            [411, 376],
+            [358, 357]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 484, 496"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the ring are one worn-out corps, home guards, SS men and boys of the Hitler Youth. Eight Soviet armies fight their way in from all sides and race each other for the Reichstag. On the 29th Wenck's divisions, made up of officer cadets, get near the lakes at Potsdam. They bring out its garrison but can go no farther. On the afternoon of April 30 Hitler and his wife kill themselves in the bunker. A quarter of a mile away the Russians are storming the Reichstag (Ziemke pp. 481, 488–492)."
+    },
+    {
+      "title": "Surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Weidling",
+          "kind": "infantry",
+          "points": [
+            [354, 217],
+            [373, 224]
+          ],
+          "labelAt": [465, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 494"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Over the Elbe",
+          "points": [
+            [312, 338],
+            [252, 361],
+            [191, 407],
+            [153, 445]
+          ],
+          "labelAt": [285, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 496"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [261, 186],
+            [206, 194],
+            [145, 201]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 495"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the night General Krebs goes over to Chuikov, who held Stalingrad, to tell him that Hitler is dead and to ask for a truce. The Russians want surrender and nothing else. Goebbels and his wife kill their children and then themselves. At five in the morning on May 2 General Weidling crosses the lines and gives up the city. About 30,000 men of the Ninth Army have got through to Wenck, and most of his force finds refuge with the Americans over the Elbe (Ziemke pp. 493–496)."
+    }
+  ]
+}

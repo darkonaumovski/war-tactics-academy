@@ -1,0 +1,693 @@
+{
+  "slug": "bagration",
+  "after": "Ziemke, Stalingrad to Berlin (1968), map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317), with map 28 (p. 331)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 570 miles wide. The western edge with Warsaw and the Vistula is added from the next map in the book and fitted to the first. The maps show the front lines and the armies; the arrows follow the text.",
+  "sources": [
+    {
+      "title": "Earl F. Ziemke, Stalingrad to Berlin: The German Defeat in the East (Washington: Office of the Chief of Military History, 1968)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The fronts of June 22 and July 18, the towns and the armies: map 27 (p. 317); the Vistula and the advance from the south: map 28 (p. 331); the deception, the breakthroughs, Minsk and the halt before Warsaw (pp. 313–345)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Berezina",
+      "points": [
+        [679, 229],
+        [690, 281],
+        [722, 329],
+        [728, 375],
+        [744, 414],
+        [773, 473],
+        [806, 510]
+      ],
+      "labelAt": [860, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vistula",
+      "points": [
+        [68, 495],
+        [101, 491],
+        [127, 518],
+        [134, 557],
+        [165, 589]
+      ],
+      "labelAt": [15, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 28 \"Army Group North Ukraine and the Ninth Army\" (p. 331)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vitebsk",
+      "points": [[803, 160]],
+      "labelAt": [870, 125],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Orsha",
+      "points": [[821, 245]],
+      "labelAt": [810, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mogilev",
+      "points": [[821, 320]],
+      "labelAt": [770, 350],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bobruisk",
+      "points": [[744, 414]],
+      "labelAt": [670, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Minsk",
+      "points": [[620, 324]],
+      "labelAt": [600, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vilnius",
+      "points": [[461, 230]],
+      "labelAt": [440, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brest",
+      "points": [[328, 537]],
+      "labelAt": [385, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Warsaw",
+      "points": [[127, 518]],
+      "labelAt": [75, 495],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 28 \"Army Group North Ukraine and the Ninth Army\" (p. 331)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Deception and partisans",
+      "units": [
+        {
+          "side": 1,
+          "label": "Army Group Center",
+          "kind": "infantry",
+          "points": [
+            [739, 4],
+            [719, 60],
+            [716, 105],
+            [780, 154],
+            [812, 150],
+            [810, 176],
+            [840, 210],
+            [870, 248],
+            [874, 330],
+            [825, 375],
+            [799, 401],
+            [806, 443],
+            [765, 465],
+            [713, 529],
+            [668, 536],
+            [585, 551],
+            [551, 578],
+            [525, 555],
+            [439, 563]
+          ],
+          "labelAt": [560, 515],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Partisans",
+          "kind": "infantry",
+          "points": [
+            [668, 270],
+            [690, 315],
+            [668, 368]
+          ],
+          "labelAt": [570, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Bagramyan",
+          "points": [
+            [818, 68],
+            [791, 105],
+            [769, 139]
+          ],
+          "labelAt": [850, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 318"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chernyakovsky",
+          "points": [
+            [900, 203],
+            [859, 203],
+            [833, 191]
+          ],
+          "labelAt": [985, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 318"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zakharov",
+          "points": [
+            [915, 300],
+            [885, 304],
+            [876, 300]
+          ],
+          "labelAt": [985, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 318"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rokossovsky",
+          "points": [
+            [863, 458],
+            [833, 443],
+            [810, 431]
+          ],
+          "labelAt": [960, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 318"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Germans are sure that the summer attack will come in the south, where the tank armies were last seen. The Russians help them to think so and move four army groups, 1.2 million men, up against the center in secret. Field Marshal Busch has about 700,000 and has given away most of his tanks. He asks no questions, because Hitler has ordered the front to be held exactly where it is. On the night of June 19 partisans lay more than 5,000 mines on the roads and railways behind him (Ziemke pp. 313–316)."
+    },
+    {
+      "title": "Breakthroughs",
+      "units": [
+        {
+          "side": 1,
+          "label": "Five divisions",
+          "kind": "infantry",
+          "points": [
+            [784, 150],
+            [806, 150],
+            [804, 173],
+            [784, 173],
+            [784, 150]
+          ],
+          "labelAt": [650, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 320–321"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Ninth Army",
+          "kind": "infantry",
+          "points": [
+            [746, 398],
+            [776, 401],
+            [773, 428],
+            [746, 431],
+            [746, 398]
+          ],
+          "labelAt": [610, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 321–322"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [765, 113],
+            [746, 150],
+            [769, 180]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 320–321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chernyakovsky",
+          "points": [
+            [885, 188],
+            [833, 199],
+            [773, 210],
+            [698, 278]
+          ],
+          "labelAt": [960, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 318–321"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [900, 315],
+            [848, 319],
+            [799, 315]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 320–323"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rokossovsky",
+          "points": [
+            [848, 420],
+            [803, 401],
+            [754, 386]
+          ],
+          "labelAt": [960, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 320–322"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [758, 510],
+            [728, 473],
+            [731, 428]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 321–322"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "From June 22 the front is torn open in one place after another. Five divisions are shut in at Vitebsk and get leave to break out too late. The Ninth Army asks to go back while it still can and is told to hold every foot of ground. On the 27th two corps, 70,000 men, are trapped in and around Bobruisk. Busch goes on passing down Hitler's orders. On the 28th Hitler replaces him with Model. By then one of his three armies is smashed and the others are breaking up (Ziemke pp. 320–324)."
+    },
+    {
+      "title": "Minsk",
+      "units": [
+        {
+          "side": 1,
+          "label": "Fourth Army",
+          "kind": "infantry",
+          "points": [
+            [649, 315],
+            [705, 308],
+            [709, 345],
+            [656, 349],
+            [649, 315]
+          ],
+          "labelAt": [760, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 323–325"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Fifth Guards Tank Army",
+          "points": [
+            [803, 218],
+            [728, 259],
+            [683, 274],
+            [630, 315]
+          ],
+          "labelAt": [740, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 318, 325"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rokossovsky",
+          "points": [
+            [735, 409],
+            [690, 379],
+            [626, 336]
+          ],
+          "labelAt": [580, 385],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 322–325"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [720, 443],
+            [623, 429],
+            [570, 398]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [818, 330],
+            [773, 326],
+            [716, 330]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 323–326"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Fourth Army has one road home, through forty miles of swamp and forest, and one bridge over the Berezina. A drive of thirty miles takes its staff nine hours. Soviet tanks pass it on both sides. Minsk is full of fleeing men, and the Russians take the city on July 3 with the army still to the east of it. In twelve days Army Group Center has lost 25 divisions. The Fourth Army alone has lost 130,000 of its 165,000 men. Two weeks later 57,000 prisoners are marched through Moscow (Ziemke pp. 322–325, 329)."
+    },
+    {
+      "title": "Pursuit to the Vistula",
+      "units": [
+        {
+          "side": 1,
+          "label": "Panzer divisions",
+          "kind": "infantry",
+          "points": [
+            [135, 501],
+            [146, 514]
+          ],
+          "labelAt": [20, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 28 \"Army Group North Ukraine and the Ninth Army\" (p. 331)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 340–341"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bridgehead",
+          "kind": "infantry",
+          "points": [
+            [152, 576],
+            [164, 581]
+          ],
+          "labelAt": [255, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 28 \"Army Group North Ukraine and the Ninth Army\" (p. 331)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 339–341"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Third Belorussian Front",
+          "points": [
+            [593, 270],
+            [465, 240],
+            [371, 210],
+            [315, 195]
+          ],
+          "labelAt": [340, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 326, 338–343"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [578, 315],
+            [473, 338],
+            [353, 349],
+            [300, 405]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 326–328"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "First Belorussian Front",
+          "points": [
+            [623, 431],
+            [510, 424],
+            [420, 480],
+            [334, 534]
+          ],
+          "labelAt": [560, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 27 \"The Battle for Belorussia, 22 June–18 July 1944\" (p. 317)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 326, 336–337"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tank army",
+          "points": [
+            [248, 596],
+            [203, 563],
+            [146, 529]
+          ],
+          "labelAt": [265, 535],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 28 \"Army Group North Ukraine and the Ninth Army\" (p. 331)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 333–340"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With nothing solid in front of them the armies do not stop at Minsk. Vilnius is surrounded by July 8. By the end of the month tanks are seven miles from Warsaw, and there is a bridgehead over the Vistula to the south. On August 1 the Polish Home Army rises in the city. The tanks, apparently short of fuel, have already slowed, and German panzer divisions throw them back. Ziemke writes that Stalin was not interested in helping the rising. Far to the north the Russians reach the border of East Prussia (Ziemke pp. 326–328, 336–343)."
+    }
+  ]
+}

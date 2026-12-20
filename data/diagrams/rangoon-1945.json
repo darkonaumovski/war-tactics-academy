@@ -1,0 +1,753 @@
+{
+  "slug": "rangoon-1945",
+  "after": "Romanus and Sunderland, Time Runs Out in CBI (1959), map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)",
+  "scaleNote": "Laid out after the lower half of the map in the United States Army history and turned a quarter to the left, so that north is on the left and the sea on the right. The frame is about 360 miles long, from Meiktila to the mouth of the Rangoon River. The delta and the coast are simplified. The Japanese columns are placed from the text of Kirby.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Time Runs Out in CBI (Washington: Office of the Chief of Military History, 1959)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Time/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground, the axis of each division with dates and the landing at Rangoon: map 12 (p. 217)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. IV: The Reconquest of Burma (London: HMSO, 1965)",
+      "url": "https://archive.org/details/war-against-japan-vol-4",
+      "publisher": "Internet Archive",
+      "supplies": "The decision for a landing, Pyawbwe, the advance on Toungoo and Pegu, Elephant Point and the meeting at Hlegu (pp. 324–398)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Gulf of Martaban",
+      "points": [
+        [748, 4],
+        [773, 34],
+        [823, 66],
+        [888, 119],
+        [916, 175],
+        [941, 209],
+        [970, 244],
+        [995, 294],
+        [995, 4]
+      ],
+      "labelAt": [985, 18],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Pegu Yomas",
+      "points": [
+        [360, 294],
+        [354, 244],
+        [460, 216],
+        [635, 181],
+        [710, 244],
+        [660, 288],
+        [510, 325]
+      ],
+      "labelAt": [545, 270],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Irrawaddy",
+      "points": [
+        [10, 463],
+        [160, 459],
+        [248, 438],
+        [323, 396],
+        [435, 389],
+        [485, 404],
+        [585, 344],
+        [673, 306],
+        [823, 319],
+        [879, 256]
+      ],
+      "labelAt": [640, 380],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sittang",
+      "points": [
+        [273, 179],
+        [385, 144],
+        [510, 94],
+        [610, 63],
+        [723, 54],
+        [773, 38]
+      ],
+      "labelAt": [620, 78],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Meiktila",
+      "points": [[23, 279]],
+      "labelAt": [50, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pyinmana",
+      "points": [[248, 199]],
+      "labelAt": [235, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Toungoo",
+      "points": [[404, 156]],
+      "labelAt": [405, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prome",
+      "points": [[443, 391]],
+      "labelAt": [460, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pegu",
+      "points": [[719, 135]],
+      "labelAt": [735, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rangoon",
+      "points": [[845, 199]],
+      "labelAt": [900, 165],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Planning the race",
+      "units": [
+        {
+          "side": 0,
+          "label": "IV Corps",
+          "kind": "infantry",
+          "points": [
+            [38, 294],
+            [38, 256]
+          ],
+          "labelAt": [75, 355],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 324, 356"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Army",
+          "kind": "infantry",
+          "points": [
+            [70, 256],
+            [70, 213]
+          ],
+          "labelAt": [110, 185],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "28th Army",
+          "kind": "infantry",
+          "points": [
+            [91, 456],
+            [148, 444]
+          ],
+          "labelAt": [175, 490],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "IV Corps by road",
+          "points": [
+            [123, 229],
+            [260, 194],
+            [410, 149],
+            [560, 113],
+            [698, 131],
+            [829, 188]
+          ],
+          "labelAt": [560, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 324"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "XXXIII Corps by the river",
+          "points": [
+            [185, 431],
+            [316, 394],
+            [435, 384],
+            [573, 319],
+            [735, 244],
+            [823, 209]
+          ],
+          "labelAt": [445, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 324, 366–367"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "26th Division from the sea",
+          "points": [
+            [995, 369],
+            [993, 256],
+            [923, 209],
+            [863, 201]
+          ],
+          "labelAt": [880, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 327–329"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The road from Meiktila to Rangoon is more than 300 miles long, and by mid-May the rains will make it useless. If the army sticks on the way it can no longer be fed, because it lives on supplies flown in. So on March 19 Slim asks for a landing at Rangoon in early May as insurance. Leese and Mountbatten look for the ships, and on April 2 the order is given. One division will go in by sea with a parachute battalion ahead of it. Slim still means to get there first (Kirby IV pp. 324–329)."
+    },
+    {
+      "title": "Pyawbwe",
+      "units": [
+        {
+          "side": 1,
+          "label": "33rd Army, Pyawbwe",
+          "kind": "infantry",
+          "points": [
+            [73, 246],
+            [73, 224]
+          ],
+          "labelAt": [170, 140],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 357–361"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "28th Army",
+          "kind": "infantry",
+          "points": [
+            [91, 456],
+            [148, 444]
+          ],
+          "labelAt": [175, 490],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 357"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "points": [
+            [29, 271],
+            [45, 250],
+            [60, 239]
+          ],
+          "labelAt": [15, 190],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 358–360"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tank column",
+          "points": [
+            [35, 284],
+            [73, 288],
+            [104, 269],
+            [95, 241]
+          ],
+          "labelAt": [200, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 358–360"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [16, 256],
+            [29, 206],
+            [60, 204],
+            [70, 221]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 358–360"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Honda is ordered to hold an open line with three divisions that together are weaker than one. The 17th Division comes at Pyawbwe from four sides. A column of tanks goes round to the west and cuts the road in the south. On the way it shoots up the headquarters of the Japanese army without knowing what it has found, and Honda gets away on foot. On April 10 the town is taken, and 1,110 dead are counted in it. It is the one big battle on the road to Rangoon (Kirby IV pp. 357–361)."
+    },
+    {
+      "title": "Down the railway",
+      "units": [
+        {
+          "side": 1,
+          "label": "28th Army",
+          "kind": "infantry",
+          "points": [
+            [373, 406],
+            [416, 396]
+          ],
+          "labelAt": [390, 455],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 370, 378"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "19th Division",
+          "kind": "infantry",
+          "points": [
+            [391, 144],
+            [416, 131]
+          ],
+          "labelAt": [460, 105],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 387–389"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [104, 229],
+            [248, 196],
+            [391, 159],
+            [491, 138]
+          ],
+          "labelAt": [270, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 381–387"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [123, 313],
+            [198, 406],
+            [298, 406],
+            [335, 396]
+          ],
+          "labelAt": [240, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 366–375"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15th Army in the hills",
+          "points": [
+            [110, 75],
+            [260, 63],
+            [385, 75]
+          ],
+          "labelAt": [290, 35],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 387–388"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [398, 119],
+            [510, 75],
+            [635, 41]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 388"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After Pyawbwe the race really starts. The 5th Division goes past the 17th and drives for Toungoo and its airfields. It shares the road with Japanese who are trying to get to the same place. The tanks enter Toungoo on April 22, three days early, and a Japanese policeman waves them on at a crossing a few miles farther on. Karen Levies in the hills do what they can to hold up the Japanese 15th Army. On the other road the 20th Division takes Magwe, and then Allanmyo on the 28th (Kirby IV pp. 372–388)."
+    },
+    {
+      "title": "Pegu and the rain",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pegu garrison",
+          "kind": "infantry",
+          "points": [
+            [708, 146],
+            [708, 116]
+          ],
+          "labelAt": [670, 195],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 390–392"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "9th Brigade",
+          "kind": "infantry",
+          "points": [
+            [610, 91],
+            [648, 75]
+          ],
+          "labelAt": [590, 35],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 389–390"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "points": [
+            [498, 138],
+            [573, 113],
+            [648, 119],
+            [695, 129]
+          ],
+          "labelAt": [520, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 389–393"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Army",
+          "points": [
+            [398, 113],
+            [510, 63],
+            [648, 34]
+          ],
+          "labelAt": [450, 45],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 388–390"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [348, 394],
+            [391, 386],
+            [430, 389]
+          ],
+          "labelAt": [370, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 374–375"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Invasion convoys",
+          "points": [
+            [995, 481],
+            [990, 394],
+            [988, 313]
+          ],
+          "labelAt": [900, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 393–395"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The 17th Division takes the lead again and reaches Pegu, about fifty miles from Rangoon, on April 29. A scratch force of trainees, gunners and naval guards holds it. They have laid mines and blown the bridges, and on the night of the 30th they pull out. The engineers have a bridge up on the afternoon of May 2. That night the rain comes down in earnest. The river rises and floods the approaches, and the bridge is useless. The race is lost. Kirby thinks that the army would have needed about another week to get in (Kirby IV pp. 389–393, 400)."
+    },
+    {
+      "title": "DRACULA",
+      "units": [
+        {
+          "side": 0,
+          "label": "Elephant Point",
+          "kind": "air",
+          "points": [
+            [938, 229],
+            [938, 216]
+          ],
+          "labelAt": [905, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 394"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "26th Division",
+          "points": [
+            [995, 369],
+            [993, 256],
+            [929, 209],
+            [863, 200]
+          ],
+          "labelAt": [880, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 395–397"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "17th Division",
+          "points": [
+            [725, 131],
+            [760, 144],
+            [779, 159]
+          ],
+          "labelAt": [600, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 397–398"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [835, 194],
+            [813, 184],
+            [790, 166]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 397–398"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "28th Army cut off",
+          "points": [
+            [460, 406],
+            [460, 344],
+            [460, 275]
+          ],
+          "labelAt": [460, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 378–380"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A Gurkha parachute battalion takes Elephant Point at the mouth of the river on May 1. That day a pilot reads the words \"Japs gone\" on the roof of the Rangoon gaol. Next day a wing commander lands his Mosquito at the airfield, finds the prisoners in charge of their own gaol and goes down the river in a sampan to tell the fleet. The 26th Division enters the city on the 3rd without a fight. On May 6, in the rain at Hlegu, its men meet the Gurkhas who have come all the way from Meiktila (Kirby IV pp. 394–398)."
+    }
+  ]
+}

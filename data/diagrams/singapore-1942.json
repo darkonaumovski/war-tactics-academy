@@ -1,0 +1,726 @@
+{
+  "slug": "singapore-1942",
+  "after": "Richards and Saunders, Royal Air Force 1939–1945, vol. II (1954), map \"Campaign in Malaya, 7 December 1941–15 February 1942\" (p. 40), and Bhargava and Sastri, Campaigns in South-East Asia 1941–42 (1960), map \"Singapore Island\" (facing p. 307)",
+  "scaleNote": "Two maps are placed side by side. On the left is the Malay peninsula, after the map in the Royal Air Force history. On the lower right is Singapore Island at a scale about sixteen times larger, after the map in the Indian official history. North is at the top in both. The small island at the foot of the peninsula and the large one on the right are the same place.",
+  "sources": [
+    {
+      "title": "Denis Richards and Hilary St. George Saunders, Royal Air Force 1939–1945, vol. II: The Fight Avails (London: HMSO, 1954)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The peninsula, the Japanese landings and advances with their dates, and the track of Force Z: map \"Campaign in Malaya\" (p. 40)"
+    },
+    {
+      "title": "K. D. Bhargava and K. N. V. Sastri, Campaigns in South-East Asia 1941–42 (Official History of the Indian Armed Forces in the Second World War, 1960)",
+      "url": "https://archive.org/details/campaigns-in-south-east-asia-1941-42",
+      "publisher": "Internet Archive",
+      "supplies": "Singapore Island and the positions of its garrison: map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. I: The Loss of Singapore (London: HMSO, 1957)",
+      "url": "https://archive.org/details/war-against-japan-vol-1",
+      "publisher": "Internet Archive",
+      "supplies": "The landings, the loss of Force Z, the retreat, the Japanese plan for the island, the battle and the surrender (pp. 178–415)"
+    },
+    {
+      "title": "Battle of Singapore (Stephanie Ho)",
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1afe9a7e-f0bd-4b11-9fe3-bb3aab31c3e8",
+      "publisher": "National Library Board, Singapore Infopedia",
+      "supplies": "Pasir Panjang and the massacre at the Alexandra hospital"
+    },
+    {
+      "title": "Operation Sook Ching (Stephanie Ho)",
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cc4da337-3bcd-4f96-bdc6-5210646bdd90",
+      "publisher": "National Library Board, Singapore Infopedia",
+      "supplies": "The screening of the Chinese men of Singapore, the places of execution and the trial of 1947"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Malaya",
+      "points": [
+        [0, 0],
+        [11, 61],
+        [29, 112],
+        [47, 151],
+        [49, 191],
+        [58, 234],
+        [65, 252],
+        [83, 277],
+        [79, 306],
+        [72, 349],
+        [90, 371],
+        [112, 389],
+        [126, 407],
+        [126, 428],
+        [137, 443],
+        [155, 472],
+        [194, 490],
+        [234, 511],
+        [248, 526],
+        [270, 540],
+        [310, 551],
+        [331, 574],
+        [349, 564],
+        [371, 569],
+        [387, 562],
+        [382, 522],
+        [360, 486],
+        [331, 457],
+        [317, 428],
+        [302, 378],
+        [313, 335],
+        [310, 292],
+        [295, 248],
+        [266, 212],
+        [238, 184],
+        [209, 158],
+        [180, 122],
+        [137, 97],
+        [94, 97],
+        [72, 72],
+        [61, 47],
+        [43, 0]
+      ],
+      "labelAt": [225, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Campaign in Malaya\" (p. 40)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Singapore Island",
+      "points": [
+        [476, 435],
+        [490, 403],
+        [513, 377],
+        [528, 354],
+        [548, 343],
+        [577, 340],
+        [605, 348],
+        [620, 348],
+        [640, 343],
+        [654, 331],
+        [666, 322],
+        [692, 311],
+        [726, 304],
+        [749, 311],
+        [772, 334],
+        [781, 351],
+        [807, 357],
+        [835, 351],
+        [853, 366],
+        [881, 371],
+        [904, 389],
+        [933, 387],
+        [959, 394],
+        [965, 420],
+        [948, 449],
+        [922, 472],
+        [884, 489],
+        [847, 495],
+        [807, 501],
+        [778, 512],
+        [761, 535],
+        [749, 550],
+        [726, 552],
+        [697, 544],
+        [674, 535],
+        [651, 512],
+        [628, 512],
+        [605, 489],
+        [588, 498],
+        [554, 498],
+        [519, 509],
+        [490, 506],
+        [479, 483],
+        [470, 460]
+      ],
+      "labelAt": [800, 262],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Singora",
+      "points": [[72, 73]],
+      "labelAt": [125, 55],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Campaign in Malaya\" (p. 40)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kota Bharu",
+      "points": [[210, 162]],
+      "labelAt": [315, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Campaign in Malaya\" (p. 40)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kuala Lumpur",
+      "points": [[171, 421]],
+      "labelAt": [265, 442],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Campaign in Malaya\" (p. 40)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Causeway",
+      "points": [[666, 321]],
+      "labelAt": [690, 305],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bukit Timah",
+      "points": [[663, 466]],
+      "labelAt": [735, 452],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Singapore",
+      "points": [[743, 532]],
+      "labelAt": [745, 566],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tengah",
+      "points": [[567, 416]],
+      "labelAt": [570, 432],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Invasion and Force Z",
+      "units": [
+        {
+          "side": 1,
+          "label": "11th Division",
+          "kind": "infantry",
+          "points": [
+            [42, 153],
+            [65, 153]
+          ],
+          "labelAt": [60, 182],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 203–204"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Force Z",
+          "kind": "ships",
+          "points": [
+            [390, 365],
+            [407, 382]
+          ],
+          "labelAt": [440, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 194–198"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Convoys from Indochina",
+          "points": [
+            [428, 2],
+            [252, 7],
+            [173, 14],
+            [85, 70]
+          ],
+          "labelAt": [480, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 178–183"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [151, 22],
+            [130, 54],
+            [127, 94]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [158, 83],
+            [194, 122],
+            [209, 153]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 182"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [418, 306],
+            [389, 320],
+            [351, 333],
+            [338, 361],
+            [382, 362]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 196"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bombers and torpedo aircraft",
+          "points": [
+            [448, 90],
+            [449, 198],
+            [425, 306],
+            [407, 362]
+          ],
+          "labelAt": [610, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 196"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Just after midnight on December 8 Japanese troops come ashore at Kota Bharu. The main force lands at Singora and Patani in Thailand, and bombs fall on Singapore the same night. The British have a plan to get to Singora first, but they have waited too long to use it. Admiral Phillips takes the Prince of Wales and the Repulse north without fighter cover. On December 10, off Kuantan, 85 aircraft from Indochina find the two ships. Both are sunk before half past one (Kirby I pp. 178–198)."
+    },
+    {
+      "title": "Retreat down the peninsula",
+      "units": [
+        {
+          "side": 1,
+          "label": "Slim River",
+          "kind": "infantry",
+          "points": [
+            [137, 346],
+            [158, 346]
+          ],
+          "labelAt": [12, 350],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 274–281"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Muar",
+          "kind": "infantry",
+          "points": [
+            [234, 502],
+            [252, 499]
+          ],
+          "labelAt": [185, 520],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 306–316"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [65, 83],
+            [54, 151],
+            [71, 234],
+            [104, 299],
+            [145, 342],
+            [169, 414],
+            [245, 486],
+            [302, 522],
+            [349, 557]
+          ],
+          "labelAt": [80, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 203, 273, 289"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [37, 256],
+            [50, 320],
+            [86, 364]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 273"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "East coast",
+          "points": [
+            [210, 162],
+            [266, 220],
+            [304, 277],
+            [302, 364],
+            [331, 456],
+            [351, 483]
+          ],
+          "labelAt": [390, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Campaign in Malaya\" (p. 40)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Over the Causeway",
+          "points": [
+            [274, 479],
+            [324, 533],
+            [351, 567]
+          ],
+          "labelAt": [480, 500],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 340–341"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "An advance guard of about two battalions with tanks throws the 11th Division out of Jitra in a day and a half. From then on the pattern repeats. The Japanese come down the trunk road with tanks, go round through the jungle and the plantations, and land from the sea behind the next position. They make full use of bicycles. At Slim River tanks break right through in one morning, and one brigade almost ceases to exist. Kuala Lumpur falls on the 11th. On the morning of January 31 the last men cross to Singapore and the Causeway is blown (Kirby I pp. 210, 273–289, 341, 465)."
+    },
+    {
+      "title": "Battle for the island",
+      "units": [
+        {
+          "side": 1,
+          "label": "22nd Australian",
+          "kind": "infantry",
+          "points": [
+            [499, 403],
+            [528, 366],
+            [555, 354]
+          ],
+          "labelAt": [500, 500],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 374–377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "27th Australian",
+          "kind": "infantry",
+          "points": [
+            [626, 354],
+            [662, 335]
+          ],
+          "labelAt": [560, 262],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Singapore Island, Dispositions of Troops, 8 February 1942\" (facing p. 307)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 382"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Last perimeter",
+          "kind": "infantry",
+          "points": [
+            [815, 489],
+            [795, 463],
+            [755, 460],
+            [718, 469],
+            [689, 481],
+            [669, 498],
+            [651, 511]
+          ],
+          "labelAt": [860, 512],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 399"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [534, 328],
+            [548, 360],
+            [571, 409],
+            [617, 443],
+            [656, 462]
+          ],
+          "labelAt": [535, 302],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 372, 380, 391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "18th Division",
+          "points": [
+            [472, 391],
+            [511, 409],
+            [542, 443],
+            [605, 472],
+            [657, 506],
+            [703, 524]
+          ],
+          "labelAt": [470, 370],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 372, 380, 411"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Guards",
+          "points": [
+            [649, 305],
+            [654, 340],
+            [666, 386],
+            [703, 414]
+          ],
+          "labelAt": [735, 372],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 372, 382"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Percival looks for the attack east of the Causeway, and dummy camps help him to think so. On the night of February 8 two divisions attack the north-west shore, where three Australian battalions are strung out among creeks and mangroves. The Guards follow near the Causeway the next night. Orders for a last perimeter are taken as orders to go at once, and the Jurong Line is lost. Bukit Timah falls on the night of the 10th. At the Alexandra hospital Japanese troops murder patients and staff. With the water running out, Percival surrenders on February 15 (Kirby I pp. 372–391, 411–414; Infopedia)."
+    },
+    {
+      "title": "Sook Ching",
+      "units": [
+        {
+          "side": 0,
+          "label": "Screening centres",
+          "kind": "infantry",
+          "points": [
+            [726, 524],
+            [755, 515]
+          ],
+          "labelAt": [590, 590],
+          "refs": [
+            {
+              "source": 4,
+              "locator": "\"How the operation was carried out\""
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Changi",
+          "points": [
+            [761, 512],
+            [841, 466],
+            [939, 409]
+          ],
+          "labelAt": [945, 435],
+          "refs": [
+            {
+              "source": 4,
+              "locator": "\"How the operation was carried out\""
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Punggol",
+          "points": [
+            [749, 509],
+            [795, 432],
+            [833, 360]
+          ],
+          "labelAt": [820, 330],
+          "refs": [
+            {
+              "source": 4,
+              "locator": "\"How the operation was carried out\""
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Bedok",
+          "points": [
+            [764, 519],
+            [830, 489],
+            [890, 481]
+          ],
+          "labelAt": [905, 490],
+          "refs": [
+            {
+              "source": 4,
+              "locator": "\"How the operation was carried out\""
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "This is not a battle but a crime. From February 21 to March 4 Chinese men between 18 and 50 are ordered to report to screening centres on Yamashita's directive. The military police and the Guards decide who is anti-Japanese, often on a whim, sometimes on the nod of a hooded informer. Those picked out are taken by lorry to beaches and lonely places such as Changi, Punggol and Bedok and machine-gunned. The Japanese figure is 5,000 dead. The real number is not known and is thought to be much higher. The lines show only where men were taken, not the roads (Infopedia, \"Operation Sook Ching\")."
+    }
+  ]
+}

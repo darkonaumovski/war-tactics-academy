@@ -273,3 +273,13 @@ These are American official histories, so the German and Japanese positions are 
 - **The Battle of Britain** on the RAF history's map of August 15, 1940, with Collier's _The Defence of the United Kingdom_. The raids of the other phases are typical lines of attack and are marked as inferred where no map gives them.
 - **El Alamein** on the RAF history's map of October 23, turned on its side. The official history of the campaign (Playfair, vol. IV) is not on HyperWar, and the New Zealand one blocks automated reading, so the course of the battle follows Montgomery's own book of 1948. The note under the diagram says that this is his view of it.
 - **Gallabat** on the sketch map in the Indian official history, kept as printed, with north to the lower left. The map shows the ground but no troops, so most of the movements are inferred from the text.
+
+**D10, third part, done.** Eight studies from Malaya and Burma. The course of every action follows Kirby's _The War Against Japan_ (vols. I–IV, read on the Internet Archive). His large maps are folded shut in those scans, so the ground comes from other official histories. Japan is side 0 at Singapore, and the British Empire is side 0 in the seven Burma studies.
+
+- **Malaya and Singapore** on two maps side by side: the RAF history's map of the peninsula and, about sixteen times larger, the Indian official history's map of Singapore Island. The last phase shows Operation Sook Ching, a massacre of civilians. Its lines show where men were taken, not a battle.
+- **Burma 1942** on map 4 of Romanus and Sunderland's _Stilwell's Mission to China_, turned on its side.
+- **First Arakan** on the three maps of Japanese dispositions in Madan's _The Arakan Operations_. They mark only the Japanese, so the British positions come from the text.
+- **The Admin Box** on map 9 of _Stilwell's Command Problems_, with Madan's larger map for the routes of the columns.
+- **Imphal and Kohima** on map 10 of the same book, turned on its side.
+- **Operation Thursday** on the same map 10, north at the top. White City and Blackpool are not on it and are placed from the text.
+- **Meiktila and Mandalay** and **Rangoon 1945** on map 12 of _Time Runs Out in CBI_. It gives the axis of each British division, and the Japanese positions are general ones taken from the text. The Rangoon diagram is turned on its side.

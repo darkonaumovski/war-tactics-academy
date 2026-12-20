@@ -101,6 +101,14 @@ import battleOfTheAtlantic from "./diagrams/battle-of-the-atlantic.json" with { 
 import battleOfBritain from "./diagrams/battle-of-britain.json" with { type: "json" };
 import elAlamein from "./diagrams/el-alamein.json" with { type: "json" };
 import gallabat from "./diagrams/gallabat.json" with { type: "json" };
+import singapore1942 from "./diagrams/singapore-1942.json" with { type: "json" };
+import burma1942 from "./diagrams/burma-1942.json" with { type: "json" };
+import firstArakan from "./diagrams/first-arakan.json" with { type: "json" };
+import adminBox from "./diagrams/admin-box.json" with { type: "json" };
+import imphalKohima from "./diagrams/imphal-kohima.json" with { type: "json" };
+import operationThursday from "./diagrams/operation-thursday.json" with { type: "json" };
+import meiktilaMandalay from "./diagrams/meiktila-mandalay.json" with { type: "json" };
+import rangoon1945 from "./diagrams/rangoon-1945.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -211,4 +219,12 @@ export const diagrams = [
   battleOfBritain,
   elAlamein,
   gallabat,
+  singapore1942,
+  burma1942,
+  firstArakan,
+  adminBox,
+  imphalKohima,
+  operationThursday,
+  meiktilaMandalay,
+  rangoon1945,
 ];

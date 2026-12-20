@@ -1,0 +1,773 @@
+{
+  "slug": "imphal-kohima",
+  "after": "Romanus and Sunderland, Stilwell's Command Problems (1956), map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)",
+  "scaleNote": "Laid out after the map in the United States Army history and turned a quarter to the left, so that north is on the left and Burma at the top. The frame is about 220 miles long. The map shows the whole front in March and April 1944; later positions are added from Kirby. Kohima and its ridge are far smaller than the symbols there.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Stilwell's Command Problems (Washington: Office of the Chief of Military History, 1956)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The roads, the divisions, the Japanese routes and the line round Imphal at the end of April: map 10 (p. 173)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. III: The Decisive Battles (London: HMSO, 1961)",
+      "url": "https://archive.org/details/war-against-japan-vol-3",
+      "publisher": "Internet Archive",
+      "supplies": "The Japanese plan, the withdrawal from Tiddim, the siege of Kohima, the battles round the plain, the meeting on June 22 and the losses (pp. 187–372)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Chindwin",
+      "points": [
+        [88, 6],
+        [150, 37],
+        [221, 68],
+        [365, 105],
+        [422, 133],
+        [549, 160],
+        [601, 195],
+        [693, 242],
+        [795, 293],
+        [881, 324],
+        [980, 314]
+      ],
+      "labelAt": [590, 85],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [57, 461],
+        [115, 412],
+        [131, 369],
+        [211, 355],
+        [303, 383],
+        [365, 400],
+        [402, 416],
+        [467, 437],
+        [539, 494],
+        [611, 519],
+        [693, 533],
+        [775, 494],
+        [867, 474],
+        [881, 324]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [426, 412],
+        [488, 385],
+        [576, 344],
+        [693, 359],
+        [877, 365]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dimapur",
+      "points": [[57, 461]],
+      "labelAt": [60, 505],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kohima",
+      "points": [[131, 369]],
+      "labelAt": [170, 415],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Imphal",
+      "points": [[402, 416]],
+      "labelAt": [470, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ukhrul",
+      "points": [[299, 293]],
+      "labelAt": [300, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tamu",
+      "points": [[576, 344]],
+      "labelAt": [600, 375],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kalewa",
+      "points": [[886, 324]],
+      "labelAt": [920, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "U-Go",
+      "units": [
+        {
+          "side": 0,
+          "label": "Parachute brigade",
+          "kind": "infantry",
+          "points": [
+            [334, 324],
+            [348, 289]
+          ],
+          "labelAt": [290, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 197, 236–238"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "kind": "infantry",
+          "points": [
+            [611, 334],
+            [642, 283]
+          ],
+          "labelAt": [720, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 193, 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "31st Division",
+          "points": [
+            [365, 64],
+            [252, 170],
+            [170, 273],
+            [139, 348]
+          ],
+          "labelAt": [160, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 190"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15th Division",
+          "points": [
+            [560, 78],
+            [447, 191],
+            [375, 293],
+            [334, 383]
+          ],
+          "labelAt": [465, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 190–191"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Division",
+          "points": [
+            [929, 365],
+            [877, 437],
+            [775, 539],
+            [611, 549],
+            [467, 519]
+          ],
+          "labelAt": [760, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [877, 338],
+            [734, 324],
+            [652, 330]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 191"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "17th Division",
+          "points": [
+            [826, 486],
+            [693, 519],
+            [549, 502],
+            [457, 447]
+          ],
+          "labelAt": [720, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 195–202, 240"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division by air",
+          "points": [
+            [611, 590],
+            [488, 529],
+            [410, 447]
+          ],
+          "labelAt": [505, 575],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 198–201"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Mutaguchi sends three divisions over the Chindwin with food for about three weeks. Slim and Scoones have chosen to fight on the plain at Imphal, but the order for the 17th Division to fall back comes late. It has to fight its way through several road blocks to get home. The 5th Division is flown up from Arakan in aircraft taken from the China run. A parachute brigade holds up the Japanese at Sangshak for some days and loses 600 men (Kirby III pp. 190–201, 236–240)."
+    },
+    {
+      "title": "Siege of Kohima",
+      "units": [
+        {
+          "side": 0,
+          "label": "Kohima garrison",
+          "kind": "infantry",
+          "points": [
+            [123, 383],
+            [139, 359]
+          ],
+          "labelAt": [140, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 299–305"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "161st Brigade, Jotsoma",
+          "kind": "infantry",
+          "points": [
+            [94, 412],
+            [111, 400]
+          ],
+          "labelAt": [125, 545],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 299"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "IV Corps",
+          "kind": "infantry",
+          "points": [
+            [365, 355],
+            [467, 334],
+            [560, 375],
+            [560, 467],
+            [467, 494],
+            [365, 467]
+          ],
+          "labelAt": [470, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15th Division",
+          "kind": "infantry",
+          "points": [
+            [320, 359],
+            [396, 297]
+          ],
+          "labelAt": [350, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 307–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Division",
+          "kind": "infantry",
+          "points": [
+            [580, 508],
+            [611, 467]
+          ],
+          "labelAt": [680, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 242"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "31st Division",
+          "points": [
+            [170, 252],
+            [139, 310],
+            [119, 351]
+          ],
+          "labelAt": [150, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 299–304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [242, 318],
+            [170, 351]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 299"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [88, 334],
+            [68, 396],
+            [78, 428]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 299, 304"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [61, 447],
+            [86, 420],
+            [115, 392]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 304–305"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Sato's division reaches Kohima on April 4. One battalion, the Royal West Kents, gets in next day to join a mixed garrison. The rest of its brigade digs in at Jotsoma, about two miles back, and from there its guns break up attack after attack. The ring on the ridge shrinks to one hill. The fighting reaches the tennis court in front of the club. Water is so short that there is barely enough to drink. On the morning of April 18 tanks and infantry of the 161st Brigade come up the road and break through (Kirby III pp. 299–305)."
+    },
+    {
+      "title": "Kohima and Imphal",
+      "units": [
+        {
+          "side": 0,
+          "label": "IV Corps",
+          "kind": "infantry",
+          "points": [
+            [365, 355],
+            [467, 334],
+            [560, 375],
+            [560, 467],
+            [467, 494],
+            [365, 467]
+          ],
+          "labelAt": [470, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 307–309, 347–350"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "31st Division",
+          "kind": "infantry",
+          "points": [
+            [123, 359],
+            [139, 334],
+            [170, 351]
+          ],
+          "labelAt": [215, 240],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 346, 353–354"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Yamamoto, Shenam Pass",
+          "kind": "infantry",
+          "points": [
+            [549, 334],
+            [580, 314]
+          ],
+          "labelAt": [690, 290],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 353, 357"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "2nd Division",
+          "points": [
+            [70, 457],
+            [102, 412],
+            [127, 375]
+          ],
+          "labelAt": [85, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 305, 346"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15th Division",
+          "points": [
+            [396, 262],
+            [410, 310],
+            [416, 346]
+          ],
+          "labelAt": [430, 250],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 307–308, 353"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Division",
+          "points": [
+            [672, 529],
+            [580, 515],
+            [519, 482]
+          ],
+          "labelAt": [620, 540],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 347–350, 353"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [361, 396],
+            [320, 385]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 350"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Now the 2nd Division has to win back the ridge at Kohima, and it takes until May 13, trench by trench, in the rain. At Imphal the Japanese try every road. They get onto Nungshigum hill, six miles from an airfield, and infantry and tanks climb up and drive them off. Near Bishenpur in May each side is at one point cut off by the other. But no food comes up from Burma. On May 31 Sato orders his starving division to leave Kohima, against orders from above (Kirby III pp. 307–308, 346–354)."
+    },
+    {
+      "title": "Relief and retreat",
+      "units": [
+        {
+          "side": 0,
+          "label": "IV Corps",
+          "kind": "infantry",
+          "points": [
+            [426, 334],
+            [519, 338],
+            [560, 375],
+            [560, 467],
+            [467, 494]
+          ],
+          "labelAt": [500, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 357–359, 366–369"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "2nd Division",
+          "points": [
+            [144, 363],
+            [211, 355],
+            [287, 375]
+          ],
+          "labelAt": [160, 305],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 359"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [381, 408],
+            [344, 396],
+            [303, 379]
+          ],
+          "labelAt": [320, 440],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 359"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "31st and 15th Divisions",
+          "points": [
+            [180, 324],
+            [303, 283],
+            [385, 201],
+            [426, 129]
+          ],
+          "labelAt": [270, 120],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 354, 359, 364"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "33rd Division",
+          "points": [
+            [611, 508],
+            [713, 529],
+            [836, 482],
+            [908, 355]
+          ],
+          "labelAt": [770, 525],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 367–369"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [586, 324],
+            [672, 297],
+            [744, 273]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 369–370"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On June 22, at half past ten in the morning, tanks and infantry from Kohima meet men of the 5th Division on the road, and Imphal is open again. Mutaguchi still orders new attacks with divisions that hardly exist. On July 4 Terauchi at Southern Army at last agrees to stop. The tracks back to the Chindwin are lined with men dead of hunger and disease. Of about 84,000 men in the Japanese army 53,505 are lost. British losses are just under 16,700, about a quarter of them at Kohima (Kirby III pp. 359–372)."
+    }
+  ]
+}

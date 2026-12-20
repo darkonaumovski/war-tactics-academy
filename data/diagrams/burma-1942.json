@@ -1,0 +1,738 @@
+{
+  "slug": "burma-1942",
+  "after": "Romanus and Sunderland, Stilwell's Mission to China (1953), map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)",
+  "scaleNote": "Laid out after the map in the United States Army history and turned a quarter to the left, so that north is on the left and the road to India runs from right to left. The frame covers about 420 miles from the country below Prome to the Indian frontier. Single actions, such as those at Yenangyaung and Shwegyin, are far smaller than the symbols that mark them.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Stilwell's Mission to China (Washington: Office of the Chief of Military History, 1953)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground, the rivers, the Japanese divisions and the line of the retreat: map 4 (p. 122)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. II: India's Most Dangerous Hour (London: HMSO, 1958)",
+      "url": "https://archive.org/details/war-against-japan-vol-2",
+      "publisher": "Internet Archive",
+      "supplies": "The actions at Prome, Yenangyaung, the Ava bridge, Monywa and Shwegyin and the march to Tamu, with dates and losses (pp. 157–210)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Irrawaddy",
+      "points": [
+        [66, 204],
+        [183, 244],
+        [285, 256],
+        [416, 244],
+        [431, 270],
+        [438, 329],
+        [489, 361],
+        [511, 380],
+        [562, 423],
+        [613, 445],
+        [679, 416],
+        [737, 409],
+        [781, 384],
+        [869, 375],
+        [949, 383],
+        [997, 384]
+      ],
+      "labelAt": [985, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Chindwin",
+      "points": [
+        [3, 438],
+        [51, 448],
+        [110, 467],
+        [175, 486],
+        [204, 496],
+        [263, 475],
+        [282, 438],
+        [329, 413],
+        [387, 380],
+        [445, 369],
+        [501, 369]
+      ],
+      "labelAt": [225, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tamu",
+      "points": [[44, 492]],
+      "labelAt": [42, 535],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kalewa",
+      "points": [[201, 504]],
+      "labelAt": [190, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monywa",
+      "points": [[387, 378]],
+      "labelAt": [400, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mandalay",
+      "points": [[409, 238]],
+      "labelAt": [410, 185],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Meiktila",
+      "points": [[606, 266]],
+      "labelAt": [590, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Yenangyaung",
+      "points": [[676, 413]],
+      "labelAt": [650, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Toungoo",
+      "points": [[927, 190]],
+      "labelAt": [925, 150],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prome",
+      "points": [[949, 364]],
+      "labelAt": [960, 320],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Prome",
+      "units": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "kind": "infantry",
+          "points": [
+            [930, 375],
+            [936, 331]
+          ],
+          "labelAt": [740, 335],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 157–159"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "1st Burma Division",
+          "kind": "infantry",
+          "points": [
+            [876, 390],
+            [876, 350]
+          ],
+          "labelAt": [845, 475],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 157–159"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Chinese 200th Division",
+          "kind": "infantry",
+          "points": [
+            [910, 212],
+            [910, 168]
+          ],
+          "labelAt": [780, 95],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "33rd Division",
+          "points": [
+            [997, 307],
+            [974, 336],
+            [956, 352]
+          ],
+          "labelAt": [930, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 158–159"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [997, 416],
+            [964, 409],
+            [945, 387]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 158–159"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "55th Division",
+          "points": [
+            [997, 156],
+            [964, 171],
+            [939, 183]
+          ],
+          "labelAt": [900, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [920, 364],
+            [840, 380],
+            [781, 402]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 160–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Slim takes over a corps of two worn divisions on the Irrawaddy. On the other road the Chinese 200th Division holds Toungoo for nearly two weeks and then has to cut its way out. To help it, a British column strikes south of Prome, finds the Japanese behind it at Shwedaung and has to fight its way back. On the night of April 1 the Japanese break into Prome by moonlight. The corps pulls back toward the oilfields, with no air force left to cover it (Kirby II pp. 157–161)."
+    },
+    {
+      "title": "Yenangyaung",
+      "units": [
+        {
+          "side": 0,
+          "label": "1st Burma Division",
+          "kind": "infantry",
+          "points": [
+            [701, 423],
+            [705, 394]
+          ],
+          "labelAt": [650, 492],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 168–172"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "17th Division",
+          "kind": "infantry",
+          "points": [
+            [745, 336],
+            [755, 307]
+          ],
+          "labelAt": [690, 250],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 166"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Road blocks",
+          "kind": "infantry",
+          "points": [
+            [658, 428],
+            [654, 399]
+          ],
+          "labelAt": [590, 530],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 168–171"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "213th Regiment",
+          "points": [
+            [920, 369],
+            [854, 380],
+            [767, 399],
+            [723, 407]
+          ],
+          "labelAt": [935, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "214th Regiment",
+          "points": [
+            [913, 350],
+            [810, 336],
+            [723, 361],
+            [664, 393]
+          ],
+          "labelAt": [850, 295],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 165–168"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "38th Chinese Division",
+          "points": [
+            [577, 361],
+            [621, 387],
+            [647, 407]
+          ],
+          "labelAt": [545, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 170–172"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On April 15 Slim has the oilfields blown up, and a huge cloud of smoke hangs over them. General Bruce Scott gives his tired men one more day on the river line below. In that day a Japanese regiment marches round his flank, takes the ford north of the town and blocks the road. The division fights for two days in great heat with no water. Sun Li-jen's Chinese division attacks from the north to let it out. Most of the men get away by a track to the east, without their lorries and guns (Kirby II pp. 166–173)."
+    },
+    {
+      "title": "Across the Irrawaddy",
+      "units": [
+        {
+          "side": 0,
+          "label": "63rd Brigade",
+          "kind": "infantry",
+          "points": [
+            [448, 238],
+            [442, 212]
+          ],
+          "labelAt": [530, 165],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 183–185"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "1st Burma Division",
+          "kind": "infantry",
+          "points": [
+            [413, 343],
+            [431, 321]
+          ],
+          "labelAt": [570, 335],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 184, 200–202"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Burma Corps",
+          "points": [
+            [599, 270],
+            [504, 256],
+            [435, 253],
+            [394, 292],
+            [329, 329],
+            [292, 339]
+          ],
+          "labelAt": [300, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 182–185, 202"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "18th and 55th Divisions",
+          "points": [
+            [869, 197],
+            [723, 219],
+            [577, 238],
+            [467, 238]
+          ],
+          "labelAt": [760, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "33rd Division by river",
+          "points": [
+            [664, 419],
+            [606, 448],
+            [548, 416],
+            [496, 387],
+            [402, 390]
+          ],
+          "labelAt": [560, 480],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 200–201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "56th Division to Lashio",
+          "points": [
+            [810, 58],
+            [635, 44],
+            [475, 15]
+          ],
+          "labelAt": [600, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 197"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "With the Chinese front broken to the east, Alexander gives up Mandalay and sends the army back to India. The corps files over the great Ava bridge while its tanks hold off the pursuit, and at midnight on April 30 two of the spans go into the river. The same evening Japanese guns open fire on Monywa, behind Slim's left. Next day a battalion crosses and takes the town. The attack to win it back is stopped by an order nobody admits to giving, which may have been a Japanese trick (Kirby II pp. 182–185, 200–202)."
+    },
+    {
+      "title": "Shwegyin",
+      "units": [
+        {
+          "side": 0,
+          "label": "48th Brigade",
+          "kind": "infantry",
+          "points": [
+            [223, 482],
+            [229, 457]
+          ],
+          "labelAt": [335, 525],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 207–209"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Over the river",
+          "kind": "infantry",
+          "points": [
+            [185, 518],
+            [177, 504]
+          ],
+          "labelAt": [100, 588],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Yeu to Shwegyin",
+          "points": [
+            [285, 339],
+            [273, 380],
+            [258, 423],
+            [229, 475]
+          ],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 202–207"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [220, 486],
+            [212, 499],
+            [203, 504]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 206–209"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "213th Regiment",
+          "points": [
+            [372, 387],
+            [321, 419],
+            [282, 448],
+            [263, 477],
+            [238, 486]
+          ],
+          "labelAt": [500, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 207–209"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "It is a race to one small ferry before the Japanese, and before the rain. Six river steamers can take the men but hardly any of the lorries. The sick and wounded, some 2,300 of them, come out too, along with thousands of refugees. On May 10 a Japanese regiment that has come up the river attacks the basin above the jetty. The rearguard holds it all day. The gunners fire off their shells, and then tanks, guns and lorries are destroyed and the last men climb out over the hills (Kirby II pp. 205–210)."
+    },
+    {
+      "title": "Into India",
+      "units": [
+        {
+          "side": 0,
+          "label": "IV Corps",
+          "kind": "infantry",
+          "points": [
+            [19, 507],
+            [19, 477]
+          ],
+          "labelAt": [15, 580],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 196, 210"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "points": [
+            [190, 507],
+            [131, 515],
+            [66, 504]
+          ],
+          "labelAt": [300, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 210"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "48th Brigade by steamer",
+          "points": [
+            [194, 498],
+            [146, 482],
+            [88, 460],
+            [51, 482]
+          ],
+          "labelAt": [30, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 210"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Chinese 38th Division",
+          "points": [
+            [226, 277],
+            [139, 329],
+            [95, 358],
+            [51, 445]
+          ],
+          "labelAt": [30, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 4 \"Japanese Conquest of Central Burma, April 1942\" (p. 122)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The monsoon breaks on May 12. The troops march up the Kabaw valley, notorious for malaria, in heavy rain. The rearguard reaches Tamu on the 19th, and next day the IV Corps takes them over. They have come nearly a thousand miles in three and a half months, the longest retreat a British army has made. The campaign has cost 13,463 casualties, many of them men missing from the Burmese units. Japanese losses are 4,597 killed and wounded (Kirby II p. 210)."
+    }
+  ]
+}

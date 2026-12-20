@@ -1,0 +1,752 @@
+{
+  "slug": "meiktila-mandalay",
+  "after": "Romanus and Sunderland, Time Runs Out in CBI (1959), map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 350 miles wide. Rivers are simplified. The map gives the axis of each British division. The Japanese positions are placed from the text of Kirby and are only general.",
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Time Runs Out in CBI (Washington: Office of the Chief of Military History, 1959)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Time/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground and the axis of each division with dates: map 12 (p. 217)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. IV: The Reconquest of Burma (London: HMSO, 1965)",
+      "url": "https://archive.org/details/war-against-japan-vol-4",
+      "publisher": "Internet Archive",
+      "supplies": "The change of plan, the deception, the crossings, the capture and defence of Meiktila and the fall of Mandalay (pp. 164–313)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Chindwin",
+      "points": [
+        [273, 2],
+        [248, 26],
+        [270, 79],
+        [330, 92],
+        [347, 134],
+        [391, 200],
+        [416, 259],
+        [440, 343],
+        [431, 398]
+      ],
+      "labelAt": [250, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Irrawaddy",
+      "points": [
+        [592, 2],
+        [587, 123],
+        [591, 189],
+        [592, 286],
+        [550, 303],
+        [517, 299],
+        [479, 354],
+        [435, 400],
+        [391, 426],
+        [343, 484],
+        [336, 530],
+        [363, 592]
+      ],
+      "labelAt": [660, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kalewa",
+      "points": [[248, 26]],
+      "labelAt": [330, 20],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Shwebo",
+      "points": [[523, 165]],
+      "labelAt": [480, 140],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monywa",
+      "points": [[416, 259]],
+      "labelAt": [365, 245],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mandalay",
+      "points": [[603, 288]],
+      "labelAt": [670, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kyaukse",
+      "points": [[607, 370]],
+      "labelAt": [680, 355],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Nyaungu",
+      "points": [[377, 455]],
+      "labelAt": [300, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Meiktila",
+      "points": [[552, 512]],
+      "labelAt": [510, 555],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Thazi",
+      "points": [[594, 514]],
+      "labelAt": [650, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The change of plan",
+      "units": [
+        {
+          "side": 1,
+          "label": "15th Army goes back",
+          "kind": "infantry",
+          "points": [
+            [618, 156],
+            [618, 233],
+            [594, 316],
+            [517, 327]
+          ],
+          "labelAt": [760, 210],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 164, 179"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "2nd Division",
+          "points": [
+            [281, 30],
+            [385, 74],
+            [468, 118]
+          ],
+          "labelAt": [420, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 168–175"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [275, 44],
+            [358, 123],
+            [398, 233]
+          ],
+          "labelAt": [230, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 174–175"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "19th Division",
+          "points": [
+            [519, 2],
+            [504, 68],
+            [519, 147]
+          ],
+          "labelAt": [570, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 168–175"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "IV Corps, in secret",
+          "points": [
+            [215, 8],
+            [215, 255],
+            [253, 354],
+            [336, 420]
+          ],
+          "labelAt": [130, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 164–174"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Slim expects to meet the Japanese on the plain near Shwebo. In the middle of December he sees that they are going back behind the Irrawaddy. On the 17th he sends his superior a new plan. One corps will go on toward Mandalay, where the Japanese look for it. The other will slip south down a side valley, cross the river near Pakokku and take Meiktila, the supply and railway centre of the whole Japanese front. A dummy headquarters stays behind and goes on sending messages as if nothing had changed (Kirby IV pp. 164–174)."
+    },
+    {
+      "title": "Crossings",
+      "units": [
+        {
+          "side": 1,
+          "label": "15th Division",
+          "kind": "infantry",
+          "points": [
+            [618, 167],
+            [622, 222]
+          ],
+          "labelAt": [750, 165],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 179, 258"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "31st and 33rd Divisions",
+          "kind": "infantry",
+          "points": [
+            [512, 332],
+            [561, 332]
+          ],
+          "labelAt": [470, 388],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 179, 261–262"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "19th Division",
+          "points": [
+            [534, 156],
+            [578, 145],
+            [605, 140]
+          ],
+          "labelAt": [640, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 178–179"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [440, 239],
+            [490, 277],
+            [519, 319]
+          ],
+          "labelAt": [380, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 260–262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "2nd Division",
+          "points": [
+            [534, 189],
+            [556, 255],
+            [550, 319]
+          ],
+          "labelAt": [590, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "7th Division",
+          "points": [
+            [292, 398],
+            [358, 433],
+            [398, 459]
+          ],
+          "labelAt": [205, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 256, 264–266"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The 19th Division gets over the river north of Mandalay in January, and the Japanese wear themselves out trying to push it back. The 20th Division crosses to the west of the city on the night of February 12, with as much noise as possible. A day and a half later the 7th Division begins to cross at Nyaungu, far to the south, where the river is more than 2,000 yards wide. The first boats are badly shot up, but few Japanese are there. Their attention, as Slim intended, is fixed on Mandalay (Kirby IV pp. 178–179, 255–266)."
+    },
+    {
+      "title": "The dash to Meiktila",
+      "units": [
+        {
+          "side": 0,
+          "label": "7th Division",
+          "kind": "infantry",
+          "points": [
+            [365, 470],
+            [391, 477],
+            [409, 459]
+          ],
+          "labelAt": [230, 510],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 266–270"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Meiktila garrison",
+          "kind": "infantry",
+          "points": [
+            [541, 503],
+            [563, 503]
+          ],
+          "labelAt": [730, 545],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "17th Division and tanks",
+          "points": [
+            [391, 453],
+            [440, 455],
+            [479, 433],
+            [523, 470],
+            [548, 497]
+          ],
+          "labelAt": [560, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 267–271"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [330, 415],
+            [354, 433],
+            [377, 451]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [607, 299],
+            [605, 398],
+            [578, 492]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 271"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On February 21 the 17th Division and a tank brigade break out of the bridgehead and drive east. Nobody tries to keep the road open behind them, and they live on what is dropped from the air. When the column is about 45 miles away, Japanese staff officers are meeting in Meiktila itself to discuss an offensive farther north. The attack on the town begins on March 1. The garrison is mostly airfield and supply troops, with a regiment that happens to be passing. By the evening of the 3rd it is taken, and the Japanese front has lost its base (Kirby IV pp. 267–273)."
+    },
+    {
+      "title": "Meiktila besieged; Mandalay taken",
+      "units": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "kind": "infantry",
+          "points": [
+            [539, 499],
+            [567, 503],
+            [563, 525],
+            [539, 521],
+            [539, 499]
+          ],
+          "labelAt": [450, 590],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 286, 306–309"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fort Dufferin",
+          "kind": "infantry",
+          "points": [
+            [594, 277],
+            [612, 277]
+          ],
+          "labelAt": [740, 240],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 290–300"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "18th Division",
+          "points": [
+            [594, 431],
+            [578, 464],
+            [563, 492]
+          ],
+          "labelAt": [670, 440],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 296, 298, 307"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "49th Division",
+          "points": [
+            [625, 591],
+            [600, 552],
+            [570, 526]
+          ],
+          "labelAt": [720, 580],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 296, 307"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "19th Division",
+          "points": [
+            [596, 156],
+            [603, 211],
+            [605, 268]
+          ],
+          "labelAt": [740, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 288–290"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "2nd Division",
+          "points": [
+            [552, 316],
+            [578, 310],
+            [596, 299]
+          ],
+          "labelAt": [460, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 292, 300"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [523, 327],
+            [561, 360],
+            [596, 370]
+          ],
+          "labelAt": [450, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 292, 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Japanese drop everything to get Meiktila back. From the middle of March the airfield is fought over night after night, and from the 18th no aircraft can land on it. Supplies have to be dropped. At Mandalay the 19th Division takes the great hill and then stands before Fort Dufferin, a square mile behind a moat and a wall thirty feet thick. Bombs and heavy guns do not settle it. On the night of March 19 the garrison slips out, and the next day Burmese come out with a white flag (Kirby IV pp. 288–300, 306–309)."
+    },
+    {
+      "title": "Japanese defeat",
+      "units": [
+        {
+          "side": 0,
+          "label": "17th Division",
+          "kind": "infantry",
+          "points": [
+            [539, 499],
+            [567, 503],
+            [563, 525],
+            [539, 521],
+            [539, 499]
+          ],
+          "labelAt": [450, 590],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 309–311"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "33rd Army",
+          "points": [
+            [578, 486],
+            [605, 519],
+            [625, 587]
+          ],
+          "labelAt": [740, 570],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 311–313"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "15th Army to the hills",
+          "points": [
+            [616, 343],
+            [660, 409],
+            [710, 497]
+          ],
+          "labelAt": [780, 405],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 302, 311"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "20th Division",
+          "points": [
+            [594, 374],
+            [596, 431],
+            [592, 481]
+          ],
+          "labelAt": [500, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 12 \"Offensive of British Fourteenth Army, 12 December 1944–3 May 1945\" (p. 217)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 292, 304"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [405, 448],
+            [473, 433],
+            [534, 492]
+          ],
+          "labelAt": [475, 475],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 309–310"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By the last week of March Honda's 18th Division has lost half its guns. On the 28th the attack on Meiktila is given up. All he can do now is hold a line to the south of it, so that what is left of the 15th Army can escape to the hills in the east. Kyaukse falls on the 30th. The troops from Mandalay join hands with those from Meiktila at Wundwin. Rangoon is still more than 300 miles away, and the monsoon is about six weeks off (Kirby IV pp. 302–313)."
+    }
+  ]
+}

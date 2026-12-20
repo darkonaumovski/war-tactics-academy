@@ -1,0 +1,735 @@
+{
+  "slug": "admin-box",
+  "after": "Romanus and Sunderland, Stilwell's Command Problems (1956), map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166), with Madan, The Arakan Operations (1954), map facing p. 119",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 26 miles wide. Units and columns that this map leaves out are placed from the larger map in the Indian official history. The Admin Box at Sinzweya was a small place and is drawn larger than it was.",
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Stilwell's Command Problems (Washington: Office of the Chief of Military History, 1956)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground, the two Indian divisions and the main Japanese lines of attack: map 9 (p. 166)"
+    },
+    {
+      "title": "N. N. Madan, The Arakan Operations, 1942–45 (Official History of the Indian Armed Forces in the Second World War, 1954)",
+      "url": "https://archive.org/details/arakanoperations1942",
+      "publisher": "Internet Archive",
+      "supplies": "The routes of the Japanese columns and the positions of the brigades: map facing p. 119; the sketch of the box (p. 127)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. III: The Decisive Battles (London: HMSO, 1961)",
+      "url": "https://archive.org/details/war-against-japan-vol-3",
+      "publisher": "Internet Archive",
+      "supplies": "The plan, the loss of the divisional headquarters, the siege, the air supply, the relief and the losses (pp. 135–152)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Mayu Range",
+      "points": [
+        [391, 5],
+        [562, 2],
+        [605, 21],
+        [581, 91],
+        [589, 193],
+        [605, 278],
+        [621, 375],
+        [669, 417],
+        [663, 492],
+        [701, 594],
+        [658, 594],
+        [615, 535],
+        [562, 449],
+        [519, 364],
+        [524, 278],
+        [444, 235],
+        [407, 107]
+      ],
+      "labelAt": [520, 75],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Naf River",
+      "points": [
+        [112, 21],
+        [161, 150],
+        [230, 278],
+        [284, 428],
+        [348, 524],
+        [358, 594]
+      ],
+      "labelAt": [110, 200],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Kalapanzin",
+      "points": [
+        [770, 5],
+        [744, 86],
+        [749, 150],
+        [803, 214],
+        [789, 310],
+        [810, 364],
+        [804, 417],
+        [851, 503],
+        [867, 594]
+      ],
+      "labelAt": [775, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [348, 21],
+        [391, 150],
+        [421, 230],
+        [455, 300],
+        [455, 385],
+        [482, 514],
+        [519, 594]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [367, 530],
+        [476, 516],
+        [562, 508],
+        [605, 433],
+        [669, 417],
+        [797, 393],
+        [915, 433],
+        [942, 556]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [455, 300],
+        [514, 248],
+        [572, 241],
+        [613, 225]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maungdaw",
+      "points": [[367, 530]],
+      "labelAt": [300, 530],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Taung Bazar",
+      "points": [[728, 54]],
+      "labelAt": [830, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Buthidaung",
+      "points": [[797, 393]],
+      "labelAt": [880, 420],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Ha-Go",
+      "units": [
+        {
+          "side": 0,
+          "label": "5th Division",
+          "kind": "infantry",
+          "points": [
+            [423, 476],
+            [498, 417],
+            [583, 353]
+          ],
+          "labelAt": [395, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "7th Division",
+          "kind": "infantry",
+          "points": [
+            [669, 348],
+            [733, 332],
+            [829, 278]
+          ],
+          "labelAt": [890, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Headquarters",
+          "kind": "infantry",
+          "points": [
+            [610, 190],
+            [635, 190]
+          ],
+          "labelAt": [500, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 135"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Sakurai's column",
+          "points": [
+            [910, 385],
+            [910, 257],
+            [861, 128],
+            [742, 59]
+          ],
+          "labelAt": [960, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 136–137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [712, 64],
+            [658, 107],
+            [631, 177]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 139–140"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kubo's raiders",
+          "points": [
+            [701, 54],
+            [551, 80],
+            [401, 169]
+          ],
+          "labelAt": [400, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 137, 140"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Doi's column",
+          "points": [
+            [685, 398],
+            [658, 348],
+            [635, 300]
+          ],
+          "labelAt": [655, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 9 \"Japanese Attack on Arakan Front, 4–7 February 1944\" (p. 166)"
+            },
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 139"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Two Indian divisions are about to attack, one on each side of a steep range. Hanaya strikes first. On the night of February 3 about 5,000 men slip past the 7th Division in the dark and turn west at Taung Bazar, behind it. A few hundred go on over the hills to the coast road. At dawn on the 6th the headquarters of the 7th Division is overrun. General Messervy gets away through the jungle with some of his staff and reaches the supply area at Sinzweya in the afternoon (Kirby III pp. 136–141)."
+    },
+    {
+      "title": "The boxes",
+      "units": [
+        {
+          "side": 0,
+          "label": "Admin Box",
+          "kind": "infantry",
+          "points": [
+            [596, 244],
+            [617, 223],
+            [641, 246],
+            [617, 265],
+            [596, 244]
+          ],
+          "labelAt": [640, 190],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 1,
+              "locator": "sketch, p. 127"
+            },
+            {
+              "source": 2,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "33rd Brigade",
+          "kind": "infantry",
+          "points": [
+            [669, 351],
+            [738, 351]
+          ],
+          "labelAt": [760, 335],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 140, 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "114th Brigade",
+          "kind": "infantry",
+          "points": [
+            [824, 262],
+            [845, 321]
+          ],
+          "labelAt": [930, 290],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "The pass blocked",
+          "kind": "infantry",
+          "points": [
+            [538, 235],
+            [562, 251]
+          ],
+          "labelAt": [480, 260],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 142–145"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [575, 182],
+            [592, 219]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 142"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [674, 203],
+            [647, 230]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 142, 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [626, 150],
+            [621, 203]
+          ],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 142–147"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Supply by air",
+          "points": [
+            [519, 2],
+            [562, 107],
+            [610, 212]
+          ],
+          "labelAt": [590, 40],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 143–144"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The order is to stay put and be fed from the air. At Sinzweya clerks, mule drivers and a few infantry hold a ring of small posts, with the tanks of the 25th Dragoons in the middle. On the first night the Japanese take the dressing station and murder wounded men there. The first supply flight on the 8th has to turn back half done. From the 9th supplies come every day. In five weeks the aircraft deliver nearly 2,300 tons, with cigarettes and newspapers among them (Kirby III pp. 141–144)."
+    },
+    {
+      "title": "The besieger besieged",
+      "units": [
+        {
+          "side": 0,
+          "label": "Admin Box",
+          "kind": "infantry",
+          "points": [
+            [596, 244],
+            [617, 223],
+            [641, 246],
+            [617, 265],
+            [596, 244]
+          ],
+          "labelAt": [590, 360],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 1,
+              "locator": "sketch, p. 127"
+            },
+            {
+              "source": 2,
+              "locator": "p. 148"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Point 315",
+          "kind": "infantry",
+          "points": [
+            [658, 219],
+            [671, 251]
+          ],
+          "labelAt": [760, 215],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 147–149"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "114th Brigade",
+          "kind": "infantry",
+          "points": [
+            [824, 262],
+            [845, 321]
+          ],
+          "labelAt": [930, 290],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"Japanese Counter Offensive, February 1944\" (facing p. 119)"
+            },
+            {
+              "source": 2,
+              "locator": "p. 148"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "26th Division",
+          "points": [
+            [701, 2],
+            [706, 86],
+            [674, 193]
+          ],
+          "labelAt": [770, 100],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 147–149"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "5th Division",
+          "points": [
+            [444, 310],
+            [498, 262],
+            [551, 246]
+          ],
+          "labelAt": [400, 330],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 147–149"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [656, 235],
+            [639, 240]
+          ],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 147–149"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The night of February 14 is the high point. The Japanese call for an all-out attack, and it comes in uneven pieces and fails. Now they are the ones cut off. The 26th Division comes down from the north, the 5th works its way up the pass from the west, and the country between is held against them. Sakurai's men are hungry and short of ammunition, and little gets through to them. Point 315, next to the box, still throws back attack after attack. On the 21st the hill above the road block falls (Kirby III pp. 147–149)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [
+        {
+          "side": 0,
+          "label": "The pass open",
+          "kind": "infantry",
+          "points": [
+            [519, 251],
+            [572, 242],
+            [615, 230]
+          ],
+          "labelAt": [480, 190],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Sakurai's men go back",
+          "points": [
+            [658, 214],
+            [663, 300],
+            [685, 364],
+            [722, 428]
+          ],
+          "labelAt": [870, 330],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 150"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [407, 182],
+            [519, 128],
+            [647, 150]
+          ],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 150"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [433, 310],
+            [487, 268],
+            [546, 244]
+          ],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On February 23 troops from both sides meet on the pass, and next day 500 wounded are taken out by road. Colonel Tanahashi has already decided to go. Without waiting for leave from Sakurai he takes his regiment south that night through the foothills. On the 24th Hanaya calls the whole offensive off. The battle has cost the British corps 3,506 casualties. It is the first time that the Japanese way of getting round an enemy and cutting him off has failed against well-trained British and Indian troops (Kirby III pp. 149–152)."
+    }
+  ]
+}

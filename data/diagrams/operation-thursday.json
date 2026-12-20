@@ -1,0 +1,690 @@
+{
+  "slug": "operation-thursday",
+  "after": "Romanus and Sunderland, Stilwell's Command Problems (1956), map 10 (p. 173), with map 2 \"The Battleground\" (p. 37)",
+  "scaleNote": "Laid out after the map in the United States Army history, with north at the top. The frame is about 400 miles wide. Rivers are simplified. White City and Blackpool are not on the map and are placed from the text, near Mawlu and near Hopin. The routes of columns in the jungle are shown only in general.",
+  "sources": [
+    {
+      "title": "Charles F. Romanus and Riley Sunderland, Stilwell's Command Problems (Washington: Office of the Chief of Military History, 1956)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The landing grounds with their dates, the flights, the march of the 16th Brigade and the front in the north: map 10 (p. 173); the ground (map 2, p. 37)"
+    },
+    {
+      "title": "S. Woodburn Kirby, The War Against Japan, vol. III: The Decisive Battles (London: HMSO, 1961)",
+      "url": "https://archive.org/details/war-against-japan-vol-3",
+      "publisher": "Internet Archive",
+      "supplies": "The fly-in, White City, the death of Wingate, the change of plan, Blackpool and the capture of Mogaung (pp. 178–213, 279–291, 397–412)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Chindwin",
+      "points": [
+        [610, 103],
+        [581, 178],
+        [535, 213],
+        [494, 265],
+        [460, 305],
+        [439, 385],
+        [423, 417],
+        [408, 489],
+        [362, 569]
+      ],
+      "labelAt": [405, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Irrawaddy",
+      "points": [
+        [814, 224],
+        [811, 302],
+        [803, 385],
+        [784, 494],
+        [725, 486],
+        [681, 489],
+        [646, 514],
+        [642, 592]
+      ],
+      "labelAt": [900, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [808, 302],
+        [736, 325],
+        [667, 383],
+        [638, 425],
+        [616, 460],
+        [610, 506],
+        [564, 569]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        },
+        {
+          "source": 0,
+          "locator": "map 2 \"The Battleground\" (p. 37)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Imphal",
+      "points": [[265, 406]],
+      "labelAt": [225, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lalaghat",
+      "points": [[57, 439]],
+      "labelAt": [75, 485],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Indaw",
+      "points": [[610, 506]],
+      "labelAt": [560, 535],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mogaung",
+      "points": [[736, 325]],
+      "labelAt": [805, 360],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Myitkyina",
+      "points": [[808, 302]],
+      "labelAt": [890, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The fly-in",
+      "units": [
+        {
+          "side": 1,
+          "label": "18th Division",
+          "kind": "infantry",
+          "points": [
+            [661, 213],
+            [713, 213]
+          ],
+          "labelAt": [780, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "77th Brigade to Broadway",
+          "points": [
+            [63, 434],
+            [368, 424],
+            [692, 416]
+          ],
+          "labelAt": [380, 405],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 179–181"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "111th Brigade to Chowringhee",
+          "points": [
+            [63, 448],
+            [368, 500],
+            [644, 552]
+          ],
+          "labelAt": [300, 535],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 181–182"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "16th Brigade on foot",
+          "points": [
+            [546, 3],
+            [558, 63],
+            [520, 167],
+            [564, 224],
+            [593, 293],
+            [592, 385],
+            [584, 443]
+          ],
+          "labelAt": [420, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 178, 206–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The plan is to land two brigades by glider behind the Japanese who face Stilwell. Half an hour before take-off on March 5 a photograph shows tree trunks all over one of the fields, Piccadilly. Slim decides to go on, and everyone goes to Broadway. Many gliders break loose or crash, and some thirty men die on the strip. By the next evening Dakotas can land there. A second strip, Chowringhee, is used for a few nights. A third brigade has been walking in from Ledo since early February (Kirby III pp. 178–182)."
+    },
+    {
+      "title": "White City",
+      "units": [
+        {
+          "side": 0,
+          "label": "White City",
+          "kind": "infantry",
+          "points": [
+            [610, 457],
+            [626, 457]
+          ],
+          "labelAt": [680, 480],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 206; sketch 11, p. 285"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Aberdeen",
+          "kind": "infantry",
+          "points": [
+            [575, 446],
+            [591, 446]
+          ],
+          "labelAt": [510, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 206–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "77th Brigade",
+          "points": [
+            [702, 420],
+            [661, 443],
+            [630, 454]
+          ],
+          "labelAt": [760, 415],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 206"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Japanese attacks",
+          "points": [
+            [592, 569],
+            [605, 518],
+            [614, 468]
+          ],
+          "labelAt": [690, 590],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 206, 283–284"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [75, 429],
+            [345, 437],
+            [564, 445]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 208, 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [584, 454],
+            [592, 477],
+            [604, 498]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 208, 280"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Calvert marches from Broadway and in the middle of March sets his men down across the railway near Mawlu. White parachutes hang in all the trees, and the place gets its name. The main supply line of the Japanese in the north is cut. In April four battalions attack with tanks, guns and aircraft. They break in once, are thrown out, and lose about 700 men in a week. The attempt of the 16th Brigade on Indaw and its airfields, made with tired men, fails (Kirby III pp. 206–208, 280–284)."
+    },
+    {
+      "title": "Wingate's death",
+      "units": [
+        {
+          "side": 0,
+          "label": "White City",
+          "kind": "infantry",
+          "points": [
+            [610, 457],
+            [626, 457]
+          ],
+          "labelAt": [680, 480],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Broadway",
+          "kind": "infantry",
+          "points": [
+            [696, 415],
+            [719, 415]
+          ],
+          "labelAt": [800, 415],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "111th Brigade",
+          "kind": "infantry",
+          "points": [
+            [573, 569],
+            [596, 562]
+          ],
+          "labelAt": [680, 570],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 206, 212"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Wingate's last flight",
+          "points": [
+            [702, 411],
+            [483, 394],
+            [276, 402],
+            [190, 411]
+          ],
+          "labelAt": [430, 385],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "14th Brigade",
+          "points": [
+            [75, 443],
+            [345, 454],
+            [569, 450]
+          ],
+          "labelAt": [300, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 208, 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On March 24 Wingate flies round his brigades at Broadway, White City and Aberdeen, and then on to Imphal. That evening his bomber crashes in the hills west of the plain, and no one lives. Where exactly he meant to send his next brigade is still argued over, since his last orders did not match what Slim had agreed. Slim picks Lentaigne, the most experienced of the brigadiers, to take over. He is in the jungle with his own brigade when the news reaches him (Kirby III pp. 208–213)."
+    },
+    {
+      "title": "North to Stilwell",
+      "units": [
+        {
+          "side": 0,
+          "label": "Blackpool",
+          "kind": "infantry",
+          "points": [
+            [669, 368],
+            [685, 362]
+          ],
+          "labelAt": [585, 335],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 287–291"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "18th Division",
+          "kind": "infantry",
+          "points": [
+            [684, 265],
+            [719, 265]
+          ],
+          "labelAt": [765, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 397, 400"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "111th Brigade",
+          "points": [
+            [592, 523],
+            [581, 443],
+            [621, 374],
+            [662, 367]
+          ],
+          "labelAt": [495, 440],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 281–288"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [621, 454],
+            [644, 420],
+            [702, 374]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 286–287"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "53rd Division",
+          "points": [
+            [604, 581],
+            [623, 489],
+            [656, 402],
+            [674, 376]
+          ],
+          "labelAt": [735, 520],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 289–291"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Stilwell",
+          "points": [
+            [702, 63],
+            [696, 132],
+            [692, 201]
+          ],
+          "labelAt": [770, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map 10 \"Japanese Offensive on Imphal Front, March–April 1944\" (p. 173)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 289, 397"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marauders to Myitkyina",
+          "points": [
+            [736, 126],
+            [784, 213],
+            [803, 288]
+          ],
+          "labelAt": [880, 170],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 294–295, 397"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "With every reserve going to Imphal, nobody can be flown in to hold Indaw through the rains. On April 9 it is settled that the Chindits will go north and help Stilwell. White City and Broadway are given up. A new block, Blackpool, is laid down near Hopin on the night of May 7, where the enemy can bring up his guns. Stilwell takes command of the force on the night of May 16. Blackpool is out of food and shells when the Japanese break in on the 25th, and the brigade carries 100 wounded away through the mud (Kirby III pp. 281–291)."
+    },
+    {
+      "title": "Mogaung",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mogaung garrison",
+          "kind": "infantry",
+          "points": [
+            [725, 322],
+            [747, 330]
+          ],
+          "labelAt": [640, 270],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 408–409"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Two brigades",
+          "kind": "infantry",
+          "points": [
+            [646, 362],
+            [656, 385]
+          ],
+          "labelAt": [510, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 405–407"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "77th Brigade",
+          "points": [
+            [776, 374],
+            [761, 348],
+            [745, 332]
+          ],
+          "labelAt": [850, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 408–409; sketch 16, p. 411"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "114th Chinese Regiment",
+          "points": [
+            [759, 247],
+            [757, 282],
+            [743, 314]
+          ],
+          "labelAt": [880, 225],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 409"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [729, 332],
+            [702, 353],
+            [676, 381]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 409–410"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Calvert's brigade comes over the hills toward Mogaung at the start of June. It has been behind the enemy for fourteen weeks, and three battalions together can find about 550 men fit to attack. They fight their way in from the east, village by village, and then wait for the Chinese. On June 23 they attack with flame-throwers, and on the morning of the 26th they walk into the town. Calvert is told that his brigade is to be flown out. Stilwell wants it to stay, and the quarrel goes up to Mountbatten (Kirby III pp. 408–412)."
+    }
+  ]
+}

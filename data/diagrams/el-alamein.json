@@ -1,0 +1,576 @@
+{
+  "slug": "el-alamein",
+  "after": "Richards and Saunders, Royal Air Force 1939–1945, vol. II (1954), map \"The Position at El Alamein, 23 October 1942\" (p. 234), with Montgomery, El Alamein to the River Sangro (1948)",
+  "scaleNote": "Laid out after the map in the official history of the Royal Air Force, turned a quarter left so that the whole front fits: north and the sea are at the left, east is at the top, and the Eighth Army attacks down the page. The map shows the positions before the battle. What follows is drawn from Montgomery's own account, so it gives his view of it, and the later lines are approximate. The map carries a scale of miles.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Denis Richards and Hilary St. George Saunders, Royal Air Force 1939–1945, vol. II: The Fight Avails (London: HMSO, 1954)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground and the positions of October 23: map (p. 234); the course of the battle and the part of the air force (pp. 232–240)"
+    },
+    {
+      "title": "Bernard Montgomery, El Alamein to the River Sangro (London, 1948)",
+      "url": "https://archive.org/details/dli.ernet.14895",
+      "publisher": "Internet Archive",
+      "supplies": "The plan, the break-in, the dog-fight, Supercharge and the pursuit, from the army commander (ch. 4, pp. 12–26)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Mediterranean",
+      "points": [
+        [75, 595],
+        [112, 522],
+        [148, 428],
+        [162, 363],
+        [235, 319],
+        [307, 247],
+        [329, 131],
+        [351, 3]
+      ],
+      "labelAt": [125, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [141, 595],
+        [174, 438],
+        [261, 334],
+        [363, 178],
+        [412, 3]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Miteiriya ridge",
+      "points": [
+        [348, 360],
+        [339, 345],
+        [406, 287],
+        [418, 302]
+      ],
+      "labelAt": [515, 345],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "pp. 17–19"
+        }
+      ],
+      "confidence": "conjectural"
+    },
+    {
+      "kind": "height",
+      "label": "Qattara escarpment",
+      "points": [
+        [909, 522],
+        [943, 377],
+        [977, 261],
+        [967, 116],
+        [998, 116],
+        [977, 377],
+        [945, 522]
+      ],
+      "labelAt": [960, 555],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "El Alamein",
+      "points": [[358, 178]],
+      "labelAt": [445, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sidi Abd el Rahman",
+      "points": [[170, 438]],
+      "labelAt": [20, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kidney Ridge",
+      "points": [[329, 428]],
+      "labelAt": [430, 450],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Lightfoot",
+      "units": [
+        {
+          "side": 0,
+          "label": "30 Corps",
+          "kind": "infantry",
+          "points": [
+            [261, 293],
+            [329, 276],
+            [373, 242],
+            [423, 229],
+            [496, 232]
+          ],
+          "labelAt": [555, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "13 Corps",
+          "kind": "infantry",
+          "points": [
+            [568, 283],
+            [641, 232],
+            [728, 167],
+            [873, 152],
+            [931, 123]
+          ],
+          "labelAt": [800, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "German and Italian infantry",
+          "kind": "infantry",
+          "points": [
+            [213, 363],
+            [278, 384],
+            [358, 399],
+            [416, 370],
+            [496, 334],
+            [626, 355],
+            [684, 348],
+            [800, 290],
+            [866, 341],
+            [931, 283]
+          ],
+          "labelAt": [690, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15th Panzer, Littorio",
+          "kind": "cavalry",
+          "points": [
+            [271, 563],
+            [348, 580]
+          ],
+          "labelAt": [400, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 12"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "21st Panzer, Ariete",
+          "kind": "cavalry",
+          "points": [
+            [653, 486],
+            [716, 500]
+          ],
+          "labelAt": [650, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            },
+            {
+              "source": 1,
+              "locator": "p. 12"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "10 Corps",
+          "points": [
+            [423, 6],
+            [392, 116],
+            [358, 225]
+          ],
+          "labelAt": [510, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Position at El Alamein, 23 October 1942\" (p. 234)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 13–17"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [315, 302],
+            [307, 377]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 17"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [409, 273],
+            [421, 341]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 17"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [800, 162],
+            [815, 254]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 14, 18"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On October 23 there is no open flank, only the sea on one side and a great depression on the other, and deep minefields between. Dummy lorries and a dummy pipeline have made the enemy look for the blow in the south. At 9.40 in the evening over a thousand guns open under a full moon. In the north four infantry divisions drive two lanes through the mines. The armour behind them falls behind its timetable and cannot get out beyond them by morning (Montgomery pp. 12–18)."
+    },
+    {
+      "title": "Crumbling",
+      "units": [
+        {
+          "side": 0,
+          "label": "Front, October 26",
+          "kind": "infantry",
+          "points": [
+            [213, 312],
+            [271, 377],
+            [325, 409],
+            [380, 377],
+            [438, 312]
+          ],
+          "labelAt": [430, 300],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 18–20"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "15th Panzer",
+          "kind": "cavalry",
+          "points": [
+            [300, 537],
+            [344, 515]
+          ],
+          "labelAt": [400, 525],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 18–20"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "9th Australian",
+          "points": [
+            [242, 351],
+            [180, 377]
+          ],
+          "labelAt": [110, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 19–22"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "21st Panzer",
+          "points": [
+            [653, 490],
+            [481, 522],
+            [365, 471]
+          ],
+          "labelAt": [610, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 20–21"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "90th Light",
+          "points": [
+            [126, 595],
+            [180, 471]
+          ],
+          "labelAt": [60, 555],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 22"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Montgomery calls the next days the dog-fight. Instead of chasing the tanks he wears down the infantry who hold the line, switching the weight of it to the Australians near the coast. The German armour counter-attacks at Kidney Ridge and is beaten off with heavy losses. On the 26th the attack is losing its force, and he begins to pull divisions out to make a new reserve. Rommel sends his German divisions, one after another, up to the coast (Montgomery pp. 18–22; Richards and Saunders pp. 236–237)."
+    },
+    {
+      "title": "Supercharge",
+      "units": [
+        {
+          "side": 1,
+          "label": "Anti-tank screen",
+          "kind": "artillery",
+          "points": [
+            [220, 471],
+            [300, 505],
+            [368, 490]
+          ],
+          "labelAt": [375, 540],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 23–24"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "German divisions",
+          "kind": "cavalry",
+          "points": [
+            [148, 486],
+            [191, 529]
+          ],
+          "labelAt": [80, 555],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 22"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Supercharge",
+          "points": [
+            [300, 312],
+            [300, 392],
+            [296, 481]
+          ],
+          "labelAt": [400, 265],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Night of November 3",
+          "points": [
+            [380, 377],
+            [392, 450],
+            [397, 515]
+          ],
+          "labelAt": [555, 420],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Seeing the Germans gathered by the road, Montgomery moves his last blow farther south, against the Italians. At one in the morning of November 2 two British brigades under New Zealand command go in behind a creeping barrage. The armoured brigade that follows them loses three quarters of its strength against a screen of guns but hangs on. On the night of the 3rd a hasty attack goes round the southern end of the screen, and by the morning of November 4 the way is open (Montgomery pp. 22–24)."
+    },
+    {
+      "title": "Pursuit",
+      "units": [
+        {
+          "side": 1,
+          "label": "Italian divisions left behind",
+          "kind": "infantry",
+          "points": [
+            [626, 355],
+            [684, 348],
+            [800, 290],
+            [866, 319]
+          ],
+          "labelAt": [770, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 238"
+            },
+            {
+              "source": 1,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Rommel",
+          "points": [
+            [180, 476],
+            [155, 537],
+            [136, 592]
+          ],
+          "labelAt": [60, 520],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 24–25"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "10 Corps, New Zealanders",
+          "points": [
+            [358, 392],
+            [339, 500],
+            [267, 592]
+          ],
+          "labelAt": [440, 575],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "13 Corps",
+          "points": [
+            [699, 203],
+            [655, 377],
+            [684, 551]
+          ],
+          "labelAt": [760, 490],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 24"
+            },
+            {
+              "source": 0,
+              "locator": "p. 238"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The Axis army is in full retreat along the coast road, and the Germans have taken most of the transport. Four Italian divisions in the south are left with little food or water and are rounded up. Montgomery means to cut the road at Fuka and Matruh, but on November 6 heavy rain turns the desert to mud, and a day is lost. Rommel gets part of his force away. Some 30,000 prisoners are taken. Montgomery writes that only the rain saved the enemy from complete destruction (pp. 24–25; Richards and Saunders p. 238)."
+    }
+  ]
+}

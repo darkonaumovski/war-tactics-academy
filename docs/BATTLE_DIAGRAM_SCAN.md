@@ -263,3 +263,13 @@ The maps and the texts of the first part were read on HyperWar (ibiblio), which 
 - **Okinawa** on map 5 of Appleman and others, _Okinawa: The Last Battle_, turned on its side. It shows the south of the island only.
 
 These are American official histories, so the German and Japanese positions are drawn as their authors understood them.
+
+**D10, second part, done.** Seven studies at sea, in the air and in the desert. All seven base maps were read on HyperWar. As everywhere, side 0 is the first faction, so Japan is side 0 at Pearl Harbor and the Allies are side 0 in the other six.
+
+- **Pearl Harbor** on the chart of the aircraft approach in Wallin's _Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal_. It is a sketch without a scale.
+- **The Coral Sea** on plate 14 of the _Reports of General MacArthur_, which has the tracks of both fleets. The wartime Combat Narrative gives the American side but did not yet know the Japanese one.
+- **Leyte Gulf** on plate 60 of the same work, turned on its side.
+- **The Atlantic** on the last of the five Atlantic maps in the official history of the Royal Air Force, with Roskill's _The War at Sea_. The battle filled an ocean for years, so the diagram shows where each stage was fought, not one action.
+- **The Battle of Britain** on the RAF history's map of August 15, 1940, with Collier's _The Defence of the United Kingdom_. The raids of the other phases are typical lines of attack and are marked as inferred where no map gives them.
+- **El Alamein** on the RAF history's map of October 23, turned on its side. The official history of the campaign (Playfair, vol. IV) is not on HyperWar, and the New Zealand one blocks automated reading, so the course of the battle follows Montgomery's own book of 1948. The note under the diagram says that this is his view of it.
+- **Gallabat** on the sketch map in the Indian official history, kept as printed, with north to the lower left. The map shows the ground but no troops, so most of the movements are inferred from the text.

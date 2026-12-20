@@ -1,0 +1,671 @@
+{
+  "slug": "leyte-gulf",
+  "after": "Reports of General MacArthur, vol. I (1966), plate 60, \"Battle for Leyte Gulf\", with plates 59, 61 and 62 and its account (pp. 203–223)",
+  "scaleNote": "Laid out after the plate of the whole battle in MacArthur's Reports, turned a quarter left so that the Philippines fit: north is at the left and east at the top. The distances are very great, some 500 nautical miles from Ozawa's carriers to Surigao Strait, so single ships and formations are symbols only. The tracks are simplified from the plate, which gives their times.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "Reports of General MacArthur, vol. I: The Campaigns of MacArthur in the Pacific (Washington: Department of the Army, 1966)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The islands and the tracks of every force with their times: plates 59, 60, 61 and 62; the approach, the Sibuyan Sea, Surigao Strait, Samar and the carriers in the north (pp. 203–223)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Luzon",
+      "points": [
+        [165, 574],
+        [146, 531],
+        [152, 457],
+        [183, 439],
+        [252, 448],
+        [305, 431],
+        [357, 470],
+        [400, 492],
+        [444, 470],
+        [479, 413],
+        [487, 313],
+        [505, 296],
+        [583, 313],
+        [566, 357],
+        [539, 426],
+        [496, 487],
+        [522, 513],
+        [487, 548],
+        [435, 566],
+        [357, 583],
+        [287, 561]
+      ],
+      "labelAt": [280, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Samar",
+      "points": [
+        [579, 283],
+        [574, 235],
+        [635, 218],
+        [683, 204],
+        [696, 244],
+        [644, 265]
+      ],
+      "labelAt": [625, 262],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Leyte",
+      "points": [
+        [670, 283],
+        [679, 252],
+        [740, 231],
+        [766, 239],
+        [740, 265]
+      ],
+      "labelAt": [720, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Mindanao",
+      "points": [
+        [927, 444],
+        [879, 383],
+        [883, 313],
+        [853, 235],
+        [783, 209],
+        [827, 183],
+        [905, 148],
+        [927, 148]
+      ],
+      "labelAt": [905, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [518, 574],
+        [522, 513],
+        [574, 492],
+        [609, 518],
+        [557, 557]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [635, 465],
+        [635, 426],
+        [670, 383],
+        [718, 435],
+        [713, 452]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [766, 422],
+        [705, 392],
+        [713, 348],
+        [827, 374],
+        [827, 405]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 60"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Landing and approach",
+      "units": [
+        {
+          "side": 0,
+          "label": "Third Fleet",
+          "kind": "ships",
+          "points": [
+            [431, 370],
+            [539, 252],
+            [672, 109]
+          ],
+          "labelAt": [430, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Seventh Fleet",
+          "kind": "ships",
+          "points": [
+            [709, 219],
+            [720, 191]
+          ],
+          "labelAt": [790, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 211"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ozawa",
+          "kind": "ships",
+          "points": [
+            [96, 218],
+            [104, 161]
+          ],
+          "labelAt": [130, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 207"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kurita",
+          "points": [
+            [554, 599],
+            [626, 526]
+          ],
+          "labelAt": [560, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 207–208"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nishimura",
+          "points": [
+            [905, 596],
+            [877, 487]
+          ],
+          "labelAt": [905, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 208–209"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shima",
+          "points": [
+            [648, 583],
+            [731, 570]
+          ],
+          "labelAt": [770, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 206, 209"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Landing, October 20",
+          "points": [
+            [740, 113],
+            [726, 209],
+            [715, 239]
+          ],
+          "labelAt": [780, 65],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 203–207"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "American troops land on Leyte on October 20. The Japanese high command decides to risk the whole fleet, because without the Philippines it would be cut off from its oil. Kurita is to come through San Bernardino Strait, Nishimura and Shima through Surigao Strait, and together they are to destroy the shipping in the gulf. On the 23rd two American submarines in Palawan Passage sink two of Kurita's heavy cruisers and give the alarm (MacArthur pp. 203–211)."
+    },
+    {
+      "title": "Sibuyan Sea",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ozawa",
+          "kind": "ships",
+          "points": [
+            [150, 218],
+            [157, 161]
+          ],
+          "labelAt": [190, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 213–216"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kurita",
+          "points": [
+            [626, 526],
+            [609, 487],
+            [557, 457],
+            [574, 387],
+            [552, 413],
+            [579, 365]
+          ],
+          "labelAt": [640, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 211–212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Air attacks",
+          "points": [
+            [544, 257],
+            [559, 313],
+            [566, 372]
+          ],
+          "labelAt": [640, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [435, 372],
+            [496, 396],
+            [544, 418]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Halsey",
+          "points": [
+            [670, 109],
+            [522, 152],
+            [167, 161]
+          ],
+          "labelAt": [310, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 213–216"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [538, 252],
+            [505, 191],
+            [174, 187]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 213–216"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "All day on October 24 Halsey's aircraft hit Kurita in the Sibuyan Sea. The giant battleship Musashi is sunk, and Kurita turns back for a time. The American pilots think him beaten. Late in the afternoon carriers are sighted far to the north. They are Ozawa's, with hardly any aircraft, sent there to be seen. Halsey takes the bait and goes after them with all the ships he has at hand. Nobody is left to watch San Bernardino Strait, and Kurita has already turned toward it again (MacArthur pp. 211–217)."
+    },
+    {
+      "title": "Surigao Strait",
+      "units": [
+        {
+          "side": 0,
+          "label": "Oldendorf",
+          "kind": "ships",
+          "points": [
+            [720, 239],
+            [720, 195]
+          ],
+          "labelAt": [690, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 212, plate 61"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Nishimura",
+          "points": [
+            [877, 487],
+            [840, 374],
+            [825, 305],
+            [783, 226],
+            [735, 219]
+          ],
+          "labelAt": [905, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 212–213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shima",
+          "points": [
+            [718, 561],
+            [809, 496],
+            [840, 444],
+            [846, 383],
+            [799, 244]
+          ],
+          "labelAt": [710, 570],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 213"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kurita",
+          "points": [
+            [583, 372],
+            [590, 309],
+            [564, 296]
+          ],
+          "labelAt": [560, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 216"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Oldendorf lays a trap at the southern entrance. Torpedo boats wait at the mouth of the strait, destroyers along its sides and six old battleships across the top. Nishimura steams into it in the early hours of October 25. Three destroyer attacks cripple his force, and the battleships finish it in minutes. He goes down with his flagship, and one destroyer gets away. Shima arrives behind him, sees the burning wrecks and turns back (MacArthur pp. 212–213)."
+    },
+    {
+      "title": "Samar and Cape Engaño",
+      "units": [
+        {
+          "side": 0,
+          "label": "Escort carriers",
+          "kind": "ships",
+          "points": [
+            [651, 183],
+            [670, 155]
+          ],
+          "labelAt": [790, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 216–218"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ozawa",
+          "kind": "ships",
+          "points": [
+            [150, 218],
+            [157, 161]
+          ],
+          "labelAt": [190, 265],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Kurita",
+          "points": [
+            [566, 296],
+            [564, 226],
+            [600, 191],
+            [639, 172]
+          ],
+          "labelAt": [530, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 216–221"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [670, 184],
+            [592, 204],
+            [570, 257]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 221–222"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mitscher",
+          "points": [
+            [270, 160],
+            [172, 167]
+          ],
+          "labelAt": [300, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Halsey turns back",
+          "points": [
+            [200, 190],
+            [418, 191],
+            [535, 239]
+          ],
+          "labelAt": [400, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 60"
+            },
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At dawn Kurita comes down the coast of Samar and surprises a group of six small escort carriers. Their destroyers attack with torpedoes, aircraft strike with whatever they have, and one carrier and three escorts are lost. Then, after two and a half hours, Kurita breaks off. He does not know how near he is to success. In the north the carriers sink all four of Ozawa's. Halsey has turned back with his battleships, too late to catch anyone. Suicide aircraft attack in strength (MacArthur pp. 216–223)."
+    }
+  ]
+}

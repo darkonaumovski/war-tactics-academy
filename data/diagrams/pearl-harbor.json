@@ -1,0 +1,460 @@
+{
+  "slug": "pearl-harbor",
+  "after": "Wallin, Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal (1968), chart \"Aircraft Approach to Oahu\" (p. 93), with the Army history by Conn, Engelman and Fairchild",
+  "scaleNote": "Laid out after the chart of the Japanese approach to Oahu in Vice Admiral Wallin's book, with north at the top. The chart is a sketch without a scale, and its tracks show the general line of each group, not single flights. The carriers were about 200 miles north of the island and lie far outside the frame. The way back to them is drawn from the text.",
+  "sources": [
+    {
+      "title": "Homer N. Wallin, Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal (Washington: Naval History Division, 1968)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/Wallin/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The approach and the targets: chart \"Aircraft Approach to Oahu\" (p. 93) and the ship chart; the plan, the two waves, the Nevada, the losses and the salvage (pp. 78–283)"
+    },
+    {
+      "title": "Stetson Conn, Rose C. Engelman and Byron Fairchild, Guarding the United States and Its Outposts (Washington: Office of the Chief of Military History, 1964)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-WH-Guard/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The warnings in Hawaii and the radar sighting (pp. 180–187)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Oahu",
+      "points": [
+        [456, 131],
+        [422, 170],
+        [393, 218],
+        [349, 276],
+        [286, 281],
+        [199, 291],
+        [242, 335],
+        [245, 383],
+        [296, 437],
+        [349, 534],
+        [383, 561],
+        [441, 538],
+        [485, 524],
+        [519, 529],
+        [553, 514],
+        [587, 543],
+        [655, 572],
+        [703, 553],
+        [737, 563],
+        [776, 514],
+        [732, 485],
+        [698, 407],
+        [703, 369],
+        [655, 378],
+        [664, 412],
+        [635, 398],
+        [592, 369],
+        [582, 281],
+        [558, 276],
+        [529, 223],
+        [490, 155]
+      ],
+      "labelAt": [460, 235],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wheeler",
+      "points": [[417, 313]],
+      "labelAt": [485, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kaneohe",
+      "points": [[664, 378]],
+      "labelAt": [755, 372],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Pearl Harbor",
+      "points": [[490, 480]],
+      "labelAt": [600, 468],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ewa",
+      "points": [[395, 512]],
+      "labelAt": [355, 530],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hickam",
+      "points": [[524, 504]],
+      "labelAt": [600, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Approach",
+      "units": [
+        {
+          "side": 0,
+          "label": "Carriers, 200 miles north",
+          "kind": "ships",
+          "points": [
+            [461, 8],
+            [567, 8]
+          ],
+          "labelAt": [735, 18],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 88, chart \"Task Force Track Chart\" (p. 89)"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Pacific Fleet",
+          "kind": "ships",
+          "points": [
+            [472, 473],
+            [507, 477]
+          ],
+          "labelAt": [640, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Ship locations, 7 December 1941\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "First wave",
+          "points": [
+            [511, 19],
+            [510, 78]
+          ],
+          "labelAt": [610, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 88"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Nagumo's carriers leave a bay in the far north of Japan on November 26 and cross the empty North Pacific without being seen. Washington has sent a war warning, but in Hawaii the army is mostly on guard against sabotage. At six in the morning of December 7 the first wave takes off, about 200 miles north of Oahu. An army radar station on the north shore picks it up at 130 miles. The officer who takes the call thinks the aircraft are American (Wallin pp. 78, 85–88; Conn and others pp. 180–187)."
+    },
+    {
+      "title": "First wave",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pacific Fleet",
+          "kind": "ships",
+          "points": [
+            [472, 473],
+            [507, 477]
+          ],
+          "labelAt": [640, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Ship locations, 7 December 1941\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Torpedo aircraft",
+          "points": [
+            [495, 92],
+            [354, 179],
+            [310, 262],
+            [315, 407],
+            [378, 475],
+            [468, 477]
+          ],
+          "labelAt": [130, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "High-level bombers",
+          "points": [
+            [328, 250],
+            [262, 369],
+            [267, 485],
+            [335, 567],
+            [422, 577],
+            [485, 529]
+          ],
+          "labelAt": [100, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dive bombers",
+          "points": [
+            [495, 97],
+            [368, 194],
+            [366, 281],
+            [412, 341],
+            [540, 383],
+            [519, 456]
+          ],
+          "labelAt": [560, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 91–92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [368, 267],
+            [451, 276],
+            [443, 315]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [543, 385],
+            [637, 396]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "p. 101"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The first wave, 189 aircraft, divides off the north shore. Bombs fall on Wheeler and Ford Island at 7.55, so that few American fighters can get up, and two minutes later the torpedo aircraft reach the battleships. The Oklahoma takes five to seven torpedoes and turns over. The magazines of the Arizona blow up. What the attackers most want to find, the American aircraft carriers, is not in harbour (Wallin pp. 88–92, 101, 114, 253)."
+    },
+    {
+      "title": "Second wave",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pacific Fleet",
+          "kind": "ships",
+          "points": [
+            [472, 473],
+            [507, 477]
+          ],
+          "labelAt": [640, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Ship locations, 7 December 1941\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Dive bombers",
+          "points": [
+            [643, 116],
+            [666, 223],
+            [657, 325],
+            [616, 398],
+            [529, 470]
+          ],
+          "labelAt": [560, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 88–92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "High-level bombers",
+          "points": [
+            [647, 116],
+            [723, 315],
+            [724, 446],
+            [664, 567],
+            [596, 577],
+            [524, 516]
+          ],
+          "labelAt": [835, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Aircraft Approach to Oahu\" (p. 93)"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 88–92"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nevada",
+          "points": [
+            [501, 473],
+            [488, 500]
+          ],
+          "labelAt": [405, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 149–151"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The second wave, 171 aircraft, comes round the eastern side of the island at about ten to nine. The Nevada has been hit by a torpedo but gets under way and heads for the sea. Dive bombers crowd in on her off the dry docks. Fearing that she will sink and block the channel, an admiral whose own flagship is going down orders her aside, and she is beached. In the floating dock a magazine of the destroyer Shaw explodes (Wallin pp. 88–92, 149–151, 163)."
+    },
+    {
+      "title": "Aftermath",
+      "units": [
+        {
+          "side": 1,
+          "label": "Pacific Fleet",
+          "kind": "ships",
+          "points": [
+            [472, 473],
+            [507, 477]
+          ],
+          "labelAt": [640, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "chart \"Ship locations, 7 December 1941\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Return to the carriers",
+          "points": [
+            [383, 407],
+            [247, 223],
+            [204, 116],
+            [247, 19]
+          ],
+          "labelAt": [110, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 95"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The aircraft gather north-west of the island and fly back. Nagumo is satisfied and sends no further attack. By Wallin's figures 2,251 Americans have been killed or fatally wounded. Next day the President asks Congress to declare war. The Japanese think that many more ships are lost for good than really are. Of nineteen ships sunk or damaged, all but the Arizona, the Oklahoma and the old target ship Utah are repaired and fight against Japan (Wallin pp. 95–96, 108, 114, 283)."
+    }
+  ]
+}

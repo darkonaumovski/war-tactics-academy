@@ -94,6 +94,13 @@ import battleOfTheBulge from "./diagrams/battle-of-the-bulge.json" with { type: 
 import guadalcanal from "./diagrams/guadalcanal.json" with { type: "json" };
 import iwoJima from "./diagrams/iwo-jima.json" with { type: "json" };
 import okinawa from "./diagrams/okinawa.json" with { type: "json" };
+import pearlHarbor from "./diagrams/pearl-harbor.json" with { type: "json" };
+import coralSea from "./diagrams/coral-sea.json" with { type: "json" };
+import leyteGulf from "./diagrams/leyte-gulf.json" with { type: "json" };
+import battleOfTheAtlantic from "./diagrams/battle-of-the-atlantic.json" with { type: "json" };
+import battleOfBritain from "./diagrams/battle-of-britain.json" with { type: "json" };
+import elAlamein from "./diagrams/el-alamein.json" with { type: "json" };
+import gallabat from "./diagrams/gallabat.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -197,4 +204,11 @@ export const diagrams = [
   guadalcanal,
   iwoJima,
   okinawa,
+  pearlHarbor,
+  coralSea,
+  leyteGulf,
+  battleOfTheAtlantic,
+  battleOfBritain,
+  elAlamein,
+  gallabat,
 ];

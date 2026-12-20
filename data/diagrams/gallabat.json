@@ -1,0 +1,471 @@
+{
+  "slug": "gallabat",
+  "after": "Prasad (ed.), East African Campaign, 1940–41 (1963), map \"Gallabat–Metemma Area\" (p. 31), with its account (pp. 31–36, 48) and Playfair, The Mediterranean and Middle East, vol. I",
+  "scaleNote": "Laid out after the map in the Indian official history, kept the way it is printed, with north pointing to the lower left as the north point shows. The map marks the ground but no troops, so the units and movements are placed from the text. The Italian airfields are far outside the frame, and the arrows for the air raids do not show a known direction. The map carries a scale of yards.",
+  "north": 221,
+  "sources": [
+    {
+      "title": "Bisheshwar Prasad (ed.), East African Campaign, 1940–41 (Official History of the Indian Armed Forces in the Second World War, 1963)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/India/EAfrica/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ground: map \"Gallabat–Metemma Area\" (p. 31); the forces, the plan, the attack and the withdrawal (pp. 31–36); the Italian retreat (p. 48)"
+    },
+    {
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. I: The Early Successes against Italy (London: HMSO, 1954)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The tanks, the air fighting and the decision to withdraw (pp. 398–401)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Boundary Khor",
+      "points": [
+        [80, 443],
+        [140, 368],
+        [260, 313],
+        [350, 283],
+        [440, 318],
+        [500, 340],
+        [550, 333],
+        [600, 358],
+        [750, 343],
+        [830, 383],
+        [880, 288],
+        [926, 263]
+      ],
+      "labelAt": [165, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Gondar",
+      "points": [
+        [658, 4],
+        [605, 78],
+        [500, 168],
+        [500, 208],
+        [550, 298],
+        [557, 368]
+      ],
+      "labelAt": [710, 40],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Gedaref",
+      "points": [
+        [557, 368],
+        [605, 518],
+        [650, 598]
+      ],
+      "labelAt": [525, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Metemma",
+      "points": [
+        [480, 100],
+        [560, 138],
+        [580, 228],
+        [580, 298],
+        [520, 308],
+        [445, 286],
+        [410, 198],
+        [435, 118]
+      ],
+      "labelAt": [495, 250],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gallabat Fort",
+      "points": [[615, 423]],
+      "labelAt": [735, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [308, 78],
+        [360, 68],
+        [366, 118],
+        [322, 110]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Gallabat–Metemma Area\" (p. 31)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparation",
+      "units": [
+        {
+          "side": 0,
+          "label": "10th Indian Brigade",
+          "kind": "infantry",
+          "points": [
+            [620, 568],
+            [710, 558]
+          ],
+          "labelAt": [760, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 32–33"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "27th Colonial Battalion",
+          "kind": "infantry",
+          "points": [
+            [595, 398],
+            [635, 408]
+          ],
+          "labelAt": [770, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 32"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "25th, 77th Battalions",
+          "kind": "infantry",
+          "points": [
+            [390, 168],
+            [410, 103]
+          ],
+          "labelAt": [200, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 32"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Reinforcements",
+          "points": [
+            [658, 4],
+            [615, 68],
+            [540, 128]
+          ],
+          "labelAt": [720, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 32–33"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At a meeting in Khartoum at the end of October 1940 it is agreed to take back the frontier fort of Gallabat and then the Italian post of Metemma, beyond the dry river bed that marks the border. The job goes to Slim's 10th Indian Brigade with a squadron of twelve tanks. One Italian colonial battalion holds the fort and two more are at Metemma. When reports say that reinforcements are on the way from Gondar, the attack is brought forward from November 8 to the 6th (Prasad pp. 31–33; Playfair p. 398)."
+    },
+    {
+      "title": "The fort taken",
+      "units": [
+        {
+          "side": 1,
+          "label": "Metemma defences",
+          "kind": "infantry",
+          "points": [
+            [445, 296],
+            [520, 318],
+            [582, 306]
+          ],
+          "labelAt": [300, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 34"
+            },
+            {
+              "source": 1,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Garhwalis and tanks",
+          "points": [
+            [645, 568],
+            [640, 498],
+            [620, 443]
+          ],
+          "labelAt": [780, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 33–34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [600, 568],
+            [530, 498],
+            [500, 453],
+            [530, 378]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [560, 283],
+            [548, 353]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 34"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Bombers and guns open at half past five, and at 6.15 the Garhwalis go in with the tanks. The tanks cannot break the stockade. Two riflemen cut the wire under fire, and two companies pour through the gap. By 7.30 the fort is taken. Two more companies reach the edge of the river bed and throw back a counter-attack. But mines, boulders and breakdowns have stopped nearly all the tanks, and without them Slim will not send his men against the wire at Metemma (Prasad pp. 33–34; Playfair p. 398)."
+    },
+    {
+      "title": "Command of the air lost",
+      "units": [
+        {
+          "side": 0,
+          "label": "Brigade in and around the fort",
+          "kind": "infantry",
+          "points": [
+            [580, 388],
+            [650, 408],
+            [645, 473],
+            [590, 478]
+          ],
+          "labelAt": [745, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 34–35"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Italian aircraft",
+          "points": [
+            [700, 8],
+            [650, 198],
+            [625, 378]
+          ],
+          "labelAt": [750, 180],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 34–35"
+            },
+            {
+              "source": 1,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [760, 58],
+            [690, 218],
+            [650, 388]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 34–35"
+            },
+            {
+              "source": 1,
+              "locator": "p. 398"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From a quarter past nine Italian bombers come over four times. Italian fighters quickly shoot down five of the British Gladiators and force down a sixth, and after that nothing stands in the bombers' way. The ground in the fort is too hard to dig, and there are no anti-aircraft guns. Casualties mount, and in the afternoon some units behind the front start back without orders before they are stopped. The lorry with the spare parts for the tanks is destroyed (Prasad pp. 34–35; Playfair p. 398)."
+    },
+    {
+      "title": "Withdrawal",
+      "units": [
+        {
+          "side": 1,
+          "label": "Metemma defences",
+          "kind": "infantry",
+          "points": [
+            [445, 296],
+            [520, 318],
+            [582, 306]
+          ],
+          "labelAt": [300, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Slim withdraws",
+          "points": [
+            [625, 438],
+            [720, 518],
+            [820, 593]
+          ],
+          "labelAt": [800, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 35"
+            },
+            {
+              "source": 1,
+              "locator": "p. 399"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [605, 148],
+            [610, 278],
+            [618, 388]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 35"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The bombing starts again next morning. There is no hope of getting the tanks going, and that afternoon Slim decides to leave the fort for less exposed ground about three miles to the west, still within range of Metemma for his guns. Before he goes his artillery sets about the stores at Metemma. The move is made that evening without interference. By the Indian history's figures 33 of his men have been killed and 154 wounded; Playfair gives slightly different ones (Prasad p. 35; Playfair p. 399)."
+    },
+    {
+      "title": "Italian withdrawal",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "To Gondar, January 31",
+          "points": [
+            [510, 198],
+            [540, 140],
+            [605, 78],
+            [656, 6]
+          ],
+          "labelAt": [750, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 48"
+            },
+            {
+              "source": 1,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Mobile column",
+          "points": [
+            [645, 578],
+            [605, 508],
+            [560, 378],
+            [540, 288]
+          ],
+          "labelAt": [420, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 48"
+            },
+            {
+              "source": 1,
+              "locator": "p. 401"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Patrols keep the Italians busy through the winter, now from the 9th Indian Brigade. When the Italian front farther north gives way, the garrison has no reason to stay. On the night of January 31, 1941, it slips away toward Gondar and leaves the road behind it thick with mines. A small mobile column follows. Second Lieutenant Bhagat of the Indian engineers earns the Victoria Cross for clearing the minefields in its path (Prasad p. 48; Playfair p. 401)."
+    }
+  ]
+}

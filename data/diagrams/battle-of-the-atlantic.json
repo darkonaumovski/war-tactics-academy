@@ -1,0 +1,664 @@
+{
+  "slug": "battle-of-the-atlantic",
+  "after": "Richards and Saunders, Royal Air Force 1939–1945, vol. II (1954), map \"The Battle of the Atlantic (V)\" (p. 112), with Roskill, The War at Sea, vol. II (1956), maps 38 and 40",
+  "scaleNote": "Laid out after the North Atlantic part of a map in the official history of the Royal Air Force. The battle lasted years and covered an ocean, so this is a picture of where each stage was fought, not of one action. Convoy routes and U-boat tracks show the general direction only. The limits of air cover are those of August 1942 to May 1943. No scale or north point is given on the map.",
+  "sources": [
+    {
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. I: The Fight at Odds (London: HMSO, 1953)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The losses of 1940 and the bases in France and Iceland (pp. 218–223); map \"The Battle of the Atlantic (II)\" (p. 220)"
+    },
+    {
+      "title": "Denis Richards and Hilary St. George Saunders, Royal Air Force 1939–1945, vol. II: The Fight Avails (London: HMSO, 1954)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The ocean, the convoy routes and the limits of air cover: maps \"The Battle of the Atlantic (IV)\" and \"(V)\" (pp. 100, 112)"
+    },
+    {
+      "title": "S. W. Roskill, The War at Sea, vol. II: The Period of Balance (London: HMSO, 1956)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/index.html",
+      "publisher": "HyperWar",
+      "supplies": "American waters (pp. 91–108), the air gap (pp. 205–207), the convoys of March 1943 and the victory of May (pp. 360–377); maps 38 and 40"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "North America",
+      "points": [
+        [2, 387],
+        [2, 123],
+        [152, 113],
+        [225, 103],
+        [284, 142],
+        [333, 240],
+        [382, 309],
+        [314, 338],
+        [265, 348],
+        [333, 368],
+        [353, 392],
+        [284, 426],
+        [235, 446],
+        [181, 495],
+        [181, 544],
+        [132, 588],
+        [2, 588]
+      ],
+      "labelAt": [120, 345],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [353, 338],
+        [387, 309],
+        [419, 372],
+        [372, 368]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Greenland",
+      "points": [
+        [412, 7],
+        [421, 64],
+        [470, 123],
+        [505, 152],
+        [529, 93],
+        [578, 7]
+      ],
+      "labelAt": [490, 40],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Iceland",
+      "points": [
+        [715, 17],
+        [755, 7],
+        [809, 15],
+        [813, 44],
+        [755, 74],
+        [720, 54]
+      ],
+      "labelAt": [760, 95],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [848, 270],
+        [872, 240],
+        [892, 270],
+        [882, 304],
+        [853, 309]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Britain",
+      "points": [
+        [897, 186],
+        [921, 181],
+        [931, 230],
+        [965, 289],
+        [960, 317],
+        [907, 319],
+        [921, 289],
+        [907, 250]
+      ],
+      "labelAt": [975, 175],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [998, 289],
+        [931, 348],
+        [941, 372],
+        [941, 426],
+        [867, 426],
+        [867, 515],
+        [907, 529],
+        [998, 505]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [907, 539],
+        [998, 524],
+        [998, 588],
+        [858, 588]
+      ],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Early battle",
+      "units": [
+        {
+          "side": 1,
+          "label": "Western Approaches",
+          "kind": "ships",
+          "points": [
+            [755, 191],
+            [794, 230],
+            [809, 279]
+          ],
+          "labelAt": [700, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 221, map \"The Battle of the Atlantic (II)\" (p. 220)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Air cover, 1940",
+          "kind": "air",
+          "points": [
+            [882, 167],
+            [828, 206],
+            [813, 260],
+            [838, 333]
+          ],
+          "labelAt": [760, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Battle of the Atlantic (II)\" (p. 220)"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Convoys",
+          "points": [
+            [421, 392],
+            [529, 270],
+            [686, 206],
+            [848, 203]
+          ],
+          "labelAt": [500, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Battle of the Atlantic (II)\" (p. 220)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "From France",
+          "points": [
+            [926, 377],
+            [853, 368],
+            [794, 299]
+          ],
+          "labelAt": [730, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 219"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "When France falls, U-boats and long-range aircraft can use bases on the Atlantic coast, and the waters west of Ireland become a killing ground. From June to the end of 1940 over three million tons of shipping are sunk, more than half of it by U-boats. Britain has too few escorts and her aircraft cannot reach far enough. The move to Iceland gives her a base farther out, and in the spring of 1941 aircraft begin to work from there in earnest (Richards pp. 218–223)."
+    },
+    {
+      "title": "American waters",
+      "units": [
+        {
+          "side": 1,
+          "label": "U-boats off America",
+          "kind": "ships",
+          "points": [
+            [333, 436],
+            [235, 483],
+            [198, 534],
+            [162, 578]
+          ],
+          "labelAt": [420, 520],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (IV)\" (p. 100)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 94–105"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [926, 382],
+            [686, 417],
+            [392, 441]
+          ],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 94–96"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Coastal convoys, May",
+          "points": [
+            [142, 581],
+            [176, 519],
+            [235, 461]
+          ],
+          "labelAt": [245, 400],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 105–106"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The day after Germany declares war on the United States, Dönitz decides to send U-boats to the American coast. There are never more than about a dozen there at once, but the ships sail alone past lighted towns, and losses are terrible. In March 1942 twenty-eight ships are sunk off the eastern coast alone. Roskill quotes the American historian's phrase, a merry massacre. Only in the middle of May do regular convoys start along that coast, and then the U-boats move on to easier waters (Roskill pp. 94–106)."
+    },
+    {
+      "title": "Climax",
+      "units": [
+        {
+          "side": 0,
+          "label": "Limit of air cover",
+          "kind": "air",
+          "points": [
+            [328, 230],
+            [392, 219],
+            [470, 230],
+            [519, 279],
+            [541, 348],
+            [529, 407],
+            [480, 466],
+            [392, 503],
+            [410, 588]
+          ],
+          "labelAt": [570, 480],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Limit of air cover, east",
+          "kind": "air",
+          "points": [
+            [521, 108],
+            [549, 181],
+            [608, 240],
+            [706, 271],
+            [745, 368],
+            [794, 441],
+            [764, 524],
+            [701, 588]
+          ],
+          "labelAt": [705, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wolf packs",
+          "kind": "ships",
+          "points": [
+            [568, 245],
+            [593, 304],
+            [642, 363]
+          ],
+          "labelAt": [585, 235],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 364–366, map 38"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "SC 122, HX 229",
+          "points": [
+            [270, 470],
+            [412, 392],
+            [539, 353],
+            [637, 304],
+            [725, 265],
+            [858, 225]
+          ],
+          "labelAt": [350, 485],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 364–366, map 38"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Between the two limits of air cover lies a gap in mid-ocean, and there the U-boats wait in long patrol lines. In March 1943 about forty of them fall on two convoys from New York. Convoy HX 229 loses twelve ships in three days, and as the two convoys draw together the attack goes on. Later that year the Admiralty wrote that the Germans never came so near to cutting the link between the New World and the Old as in the first twenty days of that month (Roskill pp. 205–207, 364–367)."
+    },
+    {
+      "title": "Black May",
+      "units": [
+        {
+          "side": 0,
+          "label": "Limit of air cover",
+          "kind": "air",
+          "points": [
+            [328, 230],
+            [392, 219],
+            [470, 230],
+            [519, 279],
+            [541, 348],
+            [529, 407],
+            [480, 466],
+            [392, 503],
+            [410, 588]
+          ],
+          "labelAt": [420, 590],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Limit of air cover, east",
+          "kind": "air",
+          "points": [
+            [521, 108],
+            [549, 181],
+            [608, 240],
+            [706, 271],
+            [745, 368],
+            [794, 441],
+            [764, 524],
+            [701, 588]
+          ],
+          "labelAt": [705, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "U-boat groups, May 1",
+          "kind": "ships",
+          "points": [
+            [441, 241],
+            [512, 329]
+          ],
+          "labelAt": [345, 275],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "map 40"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "15 boats",
+          "kind": "ships",
+          "points": [
+            [523, 344],
+            [526, 401]
+          ],
+          "labelAt": [575, 435],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "map 40"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "13 boats",
+          "kind": "ships",
+          "points": [
+            [540, 177],
+            [573, 233]
+          ],
+          "labelAt": [655, 185],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "map 40"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "13 more",
+          "kind": "ships",
+          "points": [
+            [760, 423],
+            [814, 423]
+          ],
+          "labelAt": [800, 460],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "map 40"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Convoy ONS 5",
+          "points": [
+            [848, 206],
+            [686, 167],
+            [539, 260],
+            [475, 338]
+          ],
+          "labelAt": [740, 135],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "pp. 372–375"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Support groups",
+          "points": [
+            [848, 240],
+            [715, 289],
+            [617, 309]
+          ],
+          "labelAt": [850, 330],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 366"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On May 1 about sixty U-boats lie in four groups across the convoy routes. But the defence has changed. Support groups can hurry to a convoy in danger, small carriers bring aircraft into the gap, and ten-centimetre radar finds U-boats that do not know they have been seen. The escorts of Convoy ONS 5 beat off a very strong pack with heavy losses to the attackers. Forty-one U-boats are lost in the month, and Dönitz calls the rest away from the North Atlantic (Roskill pp. 366, 372–377, map 40)."
+    },
+    {
+      "title": "Allied control",
+      "units": [
+        {
+          "side": 0,
+          "label": "Escort carriers",
+          "kind": "ships",
+          "points": [
+            [568, 353],
+            [671, 338]
+          ],
+          "labelAt": [700, 410],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            },
+            {
+              "source": 2,
+              "locator": "pp. 366–377"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Convoys",
+          "points": [
+            [274, 456],
+            [431, 377],
+            [627, 270],
+            [853, 211]
+          ],
+          "labelAt": [480, 300],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [853, 225],
+            [637, 289],
+            [441, 397]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "map \"The Battle of the Atlantic (V)\" (p. 112)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Withdrawal",
+          "points": [
+            [568, 417],
+            [725, 436],
+            [853, 392]
+          ],
+          "labelAt": [760, 490],
+          "refs": [
+            {
+              "source": 2,
+              "locator": "p. 377"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Dönitz says the withdrawal is only for a time, until his boats have better weapons, and that the decisive battle in the North Atlantic will be taken up again. Six months later he does try. But the fight is never again as intense as in the spring of 1943, and the result never again hangs in the balance. The gap in mid-ocean has been closed, and the convoys go through (Roskill pp. 370–377)."
+    }
+  ]
+}

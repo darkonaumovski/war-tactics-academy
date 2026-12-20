@@ -1,0 +1,569 @@
+{
+  "slug": "coral-sea",
+  "after": "Reports of General MacArthur, vol. I (1966), plate 14, \"Battle of the Coral Sea\", with the Office of Naval Intelligence's Combat Narrative (1943)",
+  "scaleNote": "Laid out after the plate in MacArthur's Reports, with north at the top. The plate shows the tracks of both fleets with their times from May 3 to 9; they are simplified here. The wartime Combat Narrative was written before Japanese records were open, so the Japanese side rests on the later plate. The plate carries a scale of miles.",
+  "sources": [
+    {
+      "title": "Reports of General MacArthur, vol. I: The Campaigns of MacArthur in the Pacific (Washington: Department of the Army, 1966)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The tracks of both fleets with their times: plate 14; the Japanese plan and the battle (pp. 46–49)"
+    },
+    {
+      "title": "Office of Naval Intelligence, The Battle of the Coral Sea (Combat Narrative, 1943)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Coral/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The American side: Tulagi, the fuelling and the search, the attacks of May 7 and 8, the loss of the Lexington (pp. 2–45)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "New Guinea",
+      "points": [
+        [26, 81],
+        [77, 86],
+        [111, 128],
+        [158, 175],
+        [145, 190],
+        [77, 175],
+        [26, 162]
+      ],
+      "labelAt": [25, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Guadalcanal",
+      "points": [
+        [735, 98],
+        [770, 94],
+        [812, 115],
+        [799, 137],
+        [752, 128]
+      ],
+      "labelAt": [765, 178],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [799, 34],
+        [825, 51],
+        [857, 111],
+        [846, 124],
+        [817, 77]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [838, 154],
+        [881, 162],
+        [906, 192],
+        [885, 197],
+        [851, 175]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [586, 4],
+        [616, 9],
+        [658, 43],
+        [646, 51],
+        [607, 30]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Louisiades",
+      "points": [
+        [312, 218],
+        [333, 221],
+        [372, 244],
+        [342, 244]
+      ],
+      "labelAt": [300, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tulagi",
+      "points": [[768, 81]],
+      "labelAt": [770, 40],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate 14"
+        },
+        {
+          "source": 1,
+          "locator": "p. 3"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Tulagi",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Tulagi force",
+          "points": [
+            [436, 4],
+            [487, 90],
+            [641, 147],
+            [737, 86]
+          ],
+          "labelAt": [400, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 0,
+              "locator": "p. 46"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Zuikaku, Shokaku",
+          "points": [
+            [868, 9],
+            [937, 154],
+            [939, 209]
+          ],
+          "labelAt": [985, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 46–47"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Yorktown",
+          "points": [
+            [899, 556],
+            [770, 551],
+            [697, 504],
+            [720, 462],
+            [714, 205]
+          ],
+          "labelAt": [620, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 3–5"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Strikes, May 4",
+          "points": [
+            [722, 192],
+            [763, 101]
+          ],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 5–8"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On May 3 the Japanese land unopposed at Tulagi, the first move in a plan to take Port Moresby by sea. Fletcher hears of it that evening. He does not wait for the rest of his force but runs north with the Yorktown, and on the 4th her aircraft strike the shipping in the harbour three times. The damage is much less than the pilots think. Meanwhile two large Japanese carriers are coming round the far side of the Solomons to cover the invasion (MacArthur pp. 46–47; Combat Narrative pp. 3–8)."
+    },
+    {
+      "title": "Search",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Invasion force",
+          "points": [
+            [308, 4],
+            [368, 51],
+            [363, 94],
+            [269, 161]
+          ],
+          "labelAt": [470, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 46–47"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Zuikaku, Shokaku",
+          "points": [
+            [939, 214],
+            [906, 239],
+            [710, 158],
+            [616, 113],
+            [599, 214],
+            [600, 325]
+          ],
+          "labelAt": [760, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Fletcher",
+          "points": [
+            [838, 316],
+            [765, 423],
+            [710, 453],
+            [616, 410],
+            [492, 366]
+          ],
+          "labelAt": [690, 475],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 9–11"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Off the Solomons Fletcher meets the Lexington and a squadron of cruisers, some of them Australian, and puts them under one command. The landing force for Port Moresby is already at sea from Rabaul, and the Japanese carriers round San Cristobal into the Coral Sea. Both sides are looking, and neither finds the other's carriers. When reports show that the enemy will come through the Louisiades, Fletcher breaks off fuelling and heads north-west to be in reach (Combat Narrative pp. 9–11; MacArthur pp. 46–47)."
+    },
+    {
+      "title": "First strikes",
+      "units": [
+        {
+          "side": 0,
+          "label": "Lexington, Yorktown",
+          "kind": "ships",
+          "points": [
+            [402, 286],
+            [428, 312]
+          ],
+          "labelAt": [400, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shoho",
+          "kind": "ships",
+          "points": [
+            [301, 164],
+            [333, 164]
+          ],
+          "labelAt": [195, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "p. 16"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Zuikaku, Shokaku",
+          "kind": "ships",
+          "points": [
+            [634, 369],
+            [680, 371]
+          ],
+          "labelAt": [680, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sims, Neosho",
+          "kind": "ships",
+          "points": [
+            [594, 547],
+            [622, 547]
+          ],
+          "labelAt": [600, 585],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [398, 278],
+            [323, 178]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 13–16"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [643, 380],
+            [609, 534]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cruisers",
+          "points": [
+            [393, 338],
+            [351, 282],
+            [239, 241]
+          ],
+          "labelAt": [235, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On May 7 both sides send their full strength against the wrong target. Over ninety American aircraft, sent after a report of two carriers, find the light carrier Shoho with the invasion force and sink her. The Japanese carriers' aircraft find a destroyer and a tanker far to the south. The Sims is sunk and the Neosho left a wreck. The landing force turns back north to wait until the carriers have fought it out (Combat Narrative pp. 13–21; MacArthur plate 14)."
+    },
+    {
+      "title": "Carrier battle",
+      "units": [
+        {
+          "side": 1,
+          "label": "Zuikaku, Shokaku",
+          "kind": "ships",
+          "points": [
+            [509, 201],
+            [539, 244]
+          ],
+          "labelAt": [690, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "p. 21"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lexington sinks",
+          "kind": "ships",
+          "points": [
+            [434, 457],
+            [466, 457]
+          ],
+          "labelAt": [570, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 39–45"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [389, 395],
+            [457, 321],
+            [511, 263]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 21–25"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [515, 214],
+            [470, 359],
+            [453, 440]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 27–29"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Yorktown",
+          "points": [
+            [436, 479],
+            [402, 547],
+            [380, 597]
+          ],
+          "labelAt": [310, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Invasion force",
+          "points": [
+            [282, 154],
+            [327, 77],
+            [310, 7]
+          ],
+          "labelAt": [440, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plate 14"
+            },
+            {
+              "source": 1,
+              "locator": "p. 21"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Early on May 8 the two carrier forces sight each other within a few minutes, about 170 miles apart, and their strikes cross. The Shokaku is badly damaged. The Lexington is hit by torpedoes and bombs and seems to have come through, until petrol vapour explodes below decks. Her crew is taken off, and one of her own destroyers sinks her that evening. It is the first battle between carriers, and no ship has fired at another. The Japanese do not take Port Moresby by sea (Combat Narrative pp. 21–45; MacArthur p. 49)."
+    }
+  ]
+}

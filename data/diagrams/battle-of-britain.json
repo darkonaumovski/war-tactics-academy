@@ -1,0 +1,534 @@
+{
+  "slug": "battle-of-britain",
+  "after": "Richards, Royal Air Force 1939–1945, vol. I (1953), map \"The Main German Attacks, 15 August 1940\" (p. 168), with Collier, The Defence of the United Kingdom (1957)",
+  "scaleNote": "Laid out after the southern part of a map in the official history of the Royal Air Force, with north at the top. The raids of August 15 are taken from the map. The other phases show typical lines of attack, drawn from Collier's text, because the fighting went on almost every day over the same ground. The raids on that day from Norway against the north-east coast lie outside the frame.",
+  "sources": [
+    {
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. I: The Fight at Odds (London: HMSO, 1953)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The coasts and the raids of August 15: map \"The Main German Attacks, 15 August 1940\" (p. 168); the fighter groups and their sectors: map \"The Air Defences of England and Wales\" (p. 164)"
+    },
+    {
+      "title": "Basil Collier, The Defence of the United Kingdom (London: HMSO, 1957)",
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/index.html",
+      "publisher": "HyperWar",
+      "supplies": "The phases of the battle, the losses, the attack on London and the fate of Sea Lion (pp. 155–245)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "England",
+      "points": [
+        [105, 5],
+        [565, 5],
+        [565, 80],
+        [500, 130],
+        [485, 170],
+        [530, 200],
+        [540, 230],
+        [500, 255],
+        [470, 285],
+        [350, 300],
+        [290, 290],
+        [250, 315],
+        [160, 320],
+        [105, 295]
+      ],
+      "labelAt": [190, 90],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [645, 245],
+        [740, 190],
+        [790, 115],
+        [850, 5],
+        [998, 5],
+        [998, 590],
+        [260, 590],
+        [240, 580],
+        [205, 460],
+        [250, 455],
+        [285, 500],
+        [380, 515],
+        [445, 495],
+        [405, 485],
+        [420, 460],
+        [520, 420],
+        [565, 380],
+        [550, 340],
+        [555, 275]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "London",
+      "points": [[390, 180]],
+      "labelAt": [380, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Dover",
+      "points": [[525, 235]],
+      "labelAt": [590, 215],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Portsmouth",
+      "points": [[290, 275]],
+      "labelAt": [225, 270],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Portland",
+      "points": [[160, 320]],
+      "labelAt": [95, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Calais",
+      "points": [[578, 268]],
+      "labelAt": [640, 275],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cherbourg",
+      "points": [[240, 468]],
+      "labelAt": [185, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paris",
+      "points": [[622, 580]],
+      "labelAt": [670, 565],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The Channel",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fighter Command, 11 Group",
+          "kind": "air",
+          "points": [
+            [315, 255],
+            [390, 225],
+            [475, 215]
+          ],
+          "labelAt": [235, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Air Defences of England and Wales\" (p. 164)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Channel convoys",
+          "kind": "ships",
+          "points": [
+            [210, 335],
+            [330, 322],
+            [440, 308]
+          ],
+          "labelAt": [320, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Luftflotte 2",
+          "kind": "air",
+          "points": [
+            [660, 310],
+            [740, 270],
+            [820, 220]
+          ],
+          "labelAt": [820, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 160–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Luftflotte 3",
+          "kind": "air",
+          "points": [
+            [305, 550],
+            [430, 545],
+            [520, 510]
+          ],
+          "labelAt": [420, 575],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 160–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [570, 320],
+            [470, 305]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [290, 480],
+            [240, 350]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In July the Luftwaffe feels its way. Kesselring's air fleet works from the Low Countries and northern France, Sperrle's from farther west. They bomb the Channel ports and the coastal convoys and try to draw the British fighters out over the sea. Dowding warns the Air Ministry that when the attacks move inland he will not be able to protect the convoys as well. The British later counted the battle from July 10 (Collier pp. 160–165)."
+    },
+    {
+      "title": "Eagle Attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fighter Command, 11 Group",
+          "kind": "air",
+          "points": [
+            [315, 255],
+            [390, 225],
+            [475, 215]
+          ],
+          "labelAt": [235, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Air Defences of England and Wales\" (p. 164)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Toward Harwich",
+          "points": [
+            [645, 225],
+            [590, 145],
+            [512, 90]
+          ],
+          "labelAt": [700, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [600, 240],
+            [540, 235]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [530, 302],
+            [485, 235],
+            [448, 202]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Toward Croydon",
+          "points": [
+            [540, 290],
+            [435, 240],
+            [378, 212]
+          ],
+          "labelAt": [640, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "200–300 aircraft",
+          "points": [
+            [310, 480],
+            [285, 360],
+            [262, 252]
+          ],
+          "labelAt": [395, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Main German Attacks, 15 August 1940\" (p. 168)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The main attack opens on August 13, which the Germans call Eagle Day. Two days later the Luftwaffe flies 1,786 sorties, its greatest effort so far, and raids come from Norway as well, at a heavy cost. From August 24 the blows fall on the fighter airfields around London. In the first week of September Fighter Command loses 161 aircraft to 189, and for Dowding and Park it is the most critical week of the battle (Collier pp. 183–215)."
+    },
+    {
+      "title": "London",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fighter Command, 11 Group",
+          "kind": "air",
+          "points": [
+            [315, 255],
+            [390, 225],
+            [475, 215]
+          ],
+          "labelAt": [235, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Air Defences of England and Wales\" (p. 164)"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "September 7 and 15",
+          "points": [
+            [570, 290],
+            [490, 235],
+            [405, 187]
+          ],
+          "labelAt": [650, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 235–245"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [600, 240],
+            [520, 190],
+            [412, 175]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 235–236"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On September 7 more than three hundred bombers with some six hundred fighters go for London and the docks along the Thames. About a thousand people die that day and night. The fires burn for days, but the fighter airfields are spared. On the 15th the Germans come again in daylight and lose sixty aircraft, far fewer than the British believed at the time, yet enough to show the German command that Fighter Command is not broken (Collier pp. 235–245)."
+    },
+    {
+      "title": "Postponement",
+      "units": [
+        {
+          "side": 0,
+          "label": "Fighter Command, 11 Group",
+          "kind": "air",
+          "points": [
+            [315, 255],
+            [390, 225],
+            [475, 215]
+          ],
+          "labelAt": [235, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"The Air Defences of England and Wales\" (p. 164)"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Invasion shipping",
+          "kind": "ships",
+          "points": [
+            [780, 130],
+            [700, 212],
+            [580, 275],
+            [548, 330],
+            [555, 380],
+            [420, 465]
+          ],
+          "labelAt": [700, 300],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 221–227, map 13"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Night raids",
+          "points": [
+            [530, 410],
+            [460, 300],
+            [400, 195]
+          ],
+          "labelAt": [350, 385],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 245"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "British bombers",
+          "points": [
+            [540, 125],
+            [620, 170],
+            [675, 215]
+          ],
+          "labelAt": [650, 120],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 221–227"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Hitler puts off his decision on the invasion again and again, then orders the shipping to be partly dispersed, because more than a tenth of it has already been lost or damaged under British attack. On October 12 he gives up the landing for that year. The Luftwaffe goes over to bombing by night, while the German command turns its mind to the east. The daylight battle dies down as the autumn weather closes in (Collier pp. 221–227, 245)."
+    }
+  ]
+}

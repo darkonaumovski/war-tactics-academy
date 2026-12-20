@@ -43,12 +43,13 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D10 and E1 to E3 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
     "actium",
     "admin-box",
+    "agincourt",
     "alesia",
     "amiens-1918",
     "arcis-sur-aube",
@@ -69,7 +70,9 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "berezina",
     "berlin-1945",
     "bibracte",
+    "blenheim",
     "borodino",
+    "breitenfeld",
     "brusilov-offensive",
     "burgos-1812",
     "burma-1942",
@@ -79,6 +82,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "caporetto",
     "castiglione",
     "chancellorsville",
+    "constantinople",
     "coral-sea",
     "corunna-1809",
     "cynoscephalae",
@@ -105,6 +109,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "guadalcanal",
     "halicarnassus-334-bce",
     "hanau",
+    "hastings",
     "hydaspes",
     "ilerda",
     "ilipa",
@@ -120,6 +125,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "lake-trasimene",
     "laon",
     "leipzig",
+    "leuthen",
     "leyte-gulf",
     "ligny",
     "lodi",
@@ -144,6 +150,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "okinawa",
     "operation-michael",
     "operation-thursday",
+    "panipat",
     "passchendaele",
     "pearl-harbor",
     "persian-gate",
@@ -157,6 +164,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "sabis",
     "salamanca-1812",
     "second-ypres",
+    "sekigahara",
     "shiloh",
     "singapore-1942",
     "six-days-campaign",
@@ -183,7 +191,7 @@ it("draws the battles of batches D0 to D10, E1 and E2 and leaves the others to t
     "zama",
     "zurich-1799",
   ]);
-  expect(diagramFor("hastings")).toBeUndefined();
+  expect(diagramFor("adrianople")).toBeUndefined();
 });
 
 it("draws a north arrow only where the diagram knows its orientation", () => {

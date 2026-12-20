@@ -1,0 +1,744 @@
+{
+  "slug": "blenheim",
+  "after": "Taylor, The Wars of Marlborough, vol. 1 (1921), map \"Blenheim, August 13, 1704\"",
+  "scaleNote": "Laid out after the 1:50,000 map in Taylor, with north a little to the right of the top. The frame is about ten kilometres from side to side. The map shows both armies before the fighting starts on 13 August. The later positions and all the movements are placed here from Taylor's text. Blenheim is the English name of Blindheim.",
+  "north": 15,
+  "sources": [
+    {
+      "title": "Frank Taylor, The Wars of Marlborough, 1702–1709, vol. 1 (Oxford: Basil Blackwell, 1921)",
+      "url": "https://archive.org/details/warsofmarlboroug01tayl",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and both armies: map \"Blenheim, August 13, 1704\", 1:50,000; the approach and the battle (pp. 198–229)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "points": [
+        [0, 31],
+        [125, 56],
+        [169, 122],
+        [144, 194],
+        [75, 250],
+        [0, 250]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [466, 0],
+        [600, 0],
+        [594, 56],
+        [544, 81],
+        [481, 50]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [750, 63],
+        [813, 94],
+        [925, 113],
+        [900, 175],
+        [781, 169],
+        [725, 113]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Nebel",
+      "points": [
+        [350, 0],
+        [369, 25],
+        [372, 88],
+        [400, 181],
+        [413, 216],
+        [450, 225],
+        [500, 244],
+        [550, 281],
+        [594, 325],
+        [625, 356],
+        [628, 413],
+        [656, 450],
+        [694, 469],
+        [700, 491]
+      ],
+      "labelAt": [325, 32],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [1000, 463],
+        [975, 419],
+        [931, 419],
+        [913, 469],
+        [938, 513],
+        [894, 556],
+        [844, 550],
+        [806, 578],
+        [744, 538],
+        [700, 494],
+        [672, 525],
+        [631, 575],
+        [619, 599]
+      ],
+      "labelAt": [695, 592],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [341, 599],
+        [388, 563],
+        [438, 578],
+        [466, 563],
+        [475, 538],
+        [519, 525],
+        [553, 556],
+        [556, 599]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Maulweyer",
+      "points": [
+        [250, 238],
+        [300, 294],
+        [375, 344],
+        [450, 400],
+        [538, 422],
+        [588, 459],
+        [631, 500],
+        [663, 516]
+      ],
+      "labelAt": [240, 392],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [244, 509],
+        [375, 459],
+        [563, 388],
+        [650, 359],
+        [750, 325],
+        [831, 288],
+        [1000, 216]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lutzingen",
+      "points": [[164, 174]],
+      "labelAt": [90, 220],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Oberglauheim",
+      "points": [[397, 244]],
+      "labelAt": [300, 298],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Unterglauheim",
+      "points": [[600, 281]],
+      "labelAt": [757, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Blindheim",
+      "points": [[644, 499]],
+      "labelAt": [735, 525],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Höchstädt",
+      "points": [[222, 591]],
+      "labelAt": [150, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Blenheim, August 13, 1704\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "March to the Danube",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Marlborough and Eugene",
+          "points": [
+            [994, 188],
+            [919, 225],
+            [844, 263]
+          ],
+          "labelAt": [875, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 198–199"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Elector and Marshals",
+          "points": [
+            [13, 547],
+            [94, 531],
+            [181, 513]
+          ],
+          "labelAt": [15, 505],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 199"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the summer of 1704 Marlborough marches from the Low Countries to the Danube, because the French and the Bavarians threaten Vienna. Tallard brings a French army to join Marsin and the elector. By 11 August they are at Höchstädt, and Eugene stands alone with a small army on the Kessel. Marlborough crosses the Lech, the Danube and the Wörnitz to reach him, and by ten that night the two are together (Taylor pp. 198–199). The march lies outside this map. The arrows only show the side from which each army comes."
+    },
+    {
+      "title": "Allies join",
+      "units": [
+        {
+          "side": 1,
+          "label": "Franco-Bavarian camp",
+          "kind": "infantry",
+          "points": [
+            [178, 138],
+            [322, 219],
+            [438, 306],
+            [600, 463]
+          ],
+          "labelAt": [300, 350],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 206–208"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Eugene",
+          "points": [
+            [738, 200],
+            [600, 119],
+            [469, 94]
+          ],
+          "labelAt": [600, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 206–208"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Marlborough",
+          "points": [
+            [994, 216],
+            [919, 250],
+            [856, 276]
+          ],
+          "labelAt": [905, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 199–206"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 12 August Marlborough and Eugene ride forward and study the enemy camp from a church tower. It lies on the gentle slope behind the Nebel, between the Danube and the wooded hills. They decide to attack the next day. The French expect no battle and think that the allies will retreat. They set out at two in the morning of the 13th, Marlborough on the left and Eugene on the right, and the French see them at six. Eugene has the longer way, over broken ground, to the far right (Taylor pp. 199–211). The way he takes is drawn here as a direction."
+    },
+    {
+      "title": "Attacks on the flanks",
+      "units": [
+        {
+          "side": 1,
+          "label": "Elector",
+          "kind": "cavalry",
+          "points": [
+            [125, 125],
+            [178, 116],
+            [266, 163]
+          ],
+          "labelAt": [190, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Marsin",
+          "kind": "cavalry",
+          "points": [
+            [272, 172],
+            [322, 203],
+            [438, 288]
+          ],
+          "labelAt": [255, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tallard",
+          "kind": "cavalry",
+          "points": [
+            [444, 297],
+            [534, 372],
+            [628, 450]
+          ],
+          "labelAt": [470, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [616, 484],
+            [669, 506]
+          ],
+          "labelAt": [565, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Danes, Prussians",
+          "kind": "infantry",
+          "points": [
+            [391, 6],
+            [409, 122]
+          ],
+          "labelAt": [470, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Eugene's horse",
+          "kind": "cavalry",
+          "points": [
+            [416, 138],
+            [463, 184]
+          ],
+          "labelAt": [500, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Marlborough's centre",
+          "kind": "infantry",
+          "points": [
+            [497, 200],
+            [563, 244],
+            [656, 300]
+          ],
+          "labelAt": [735, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cutts",
+          "kind": "infantry",
+          "points": [
+            [684, 397],
+            [725, 456]
+          ],
+          "labelAt": [760, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [681, 434],
+            [659, 466]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 212–216"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [381, 69],
+            [313, 94],
+            [238, 109]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 219–220"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [419, 169],
+            [369, 188],
+            [331, 191]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 219–220"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The guns fire from the morning, and Marlborough waits until Eugene is in place. At about a quarter to one Cutts attacks Blindheim. Four assaults fail, but so many French battalions crowd into the village that they are missing elsewhere. On the other wing the Danes and the Prussians storm the battery before Lutzingen and are thrown back. Eugene's horsemen cross the Nebel twice and twice have to return (Taylor pp. 206–220). The armies are drawn as on the map, before they move."
+    },
+    {
+      "title": "Breakthrough in the centre",
+      "units": [
+        {
+          "side": 1,
+          "label": "Elector",
+          "kind": "cavalry",
+          "points": [
+            [125, 125],
+            [178, 116],
+            [266, 163]
+          ],
+          "labelAt": [190, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Marsin",
+          "kind": "cavalry",
+          "points": [
+            [272, 172],
+            [322, 203],
+            [438, 288]
+          ],
+          "labelAt": [255, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [
+            [616, 484],
+            [669, 506]
+          ],
+          "labelAt": [565, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Blenheim, August 13, 1704\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nine battalions",
+          "kind": "infantry",
+          "points": [
+            [466, 331],
+            [500, 363]
+          ],
+          "labelAt": [350, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 222–223"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Danes, Prussians",
+          "kind": "infantry",
+          "points": [
+            [275, 88],
+            [313, 138]
+          ],
+          "labelAt": [345, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 224"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Marlborough's horse",
+          "kind": "cavalry",
+          "points": [
+            [475, 281],
+            [544, 338],
+            [619, 400]
+          ],
+          "labelAt": [770, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 221–223"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Foot",
+          "kind": "infantry",
+          "points": [
+            [500, 259],
+            [569, 313],
+            [641, 375]
+          ],
+          "labelAt": [560, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 222"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [519, 325],
+            [463, 381],
+            [400, 438]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 223–225"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [494, 431],
+            [463, 481],
+            [400, 506],
+            [300, 513]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 225–226"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [625, 413],
+            [581, 475],
+            [600, 531]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 227–228"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Retreat",
+          "points": [
+            [206, 181],
+            [144, 275],
+            [81, 350]
+          ],
+          "labelAt": [60, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 226"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "By four o'clock Marlborough's whole army is across the Nebel between the two villages. A French counterattack from Oberglauheim has been beaten with the help of Eugene's cuirassiers. Half an hour later the line goes forward. Nine young battalions stop it for a moment and are destroyed, and Tallard's horsemen flee. Many drown in the Danube, and Tallard is captured near Sonderheim. The infantry closes round Blindheim, where the garrison has to give up. Marsin and the elector burn their villages and withdraw in good order (Taylor pp. 217–229)."
+    }
+  ]
+}

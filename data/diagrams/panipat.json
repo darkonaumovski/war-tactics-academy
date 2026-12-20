@@ -1,0 +1,732 @@
+{
+  "slug": "panipat",
+  "after": "Rushbrook Williams, An Empire Builder of the Sixteenth Century (1918), plan 2, p. 131",
+  "scaleNote": "Laid out after the plan in Rushbrook Williams, which has no scale and no compass. It shows two positions, before and during the battle, and they are laid over each other here by the line of carts. Babur faces towards Delhi, beyond the top of the frame, and the town of Panipat covers his right. The march and the night attack are not on the plan.",
+  "sources": [
+    {
+      "title": "L. F. Rushbrook Williams, An Empire Builder of the Sixteenth Century (London: Longmans, Green, 1918)",
+      "url": "https://archive.org/details/empirebuilderofs00rush",
+      "publisher": "Internet Archive",
+      "supplies": "Both positions of the two armies, the carts, the ditch and the village: plan 2, p. 131; the march and the battle (pp. 127–137)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "coast",
+      "label": "Carts and mantelets",
+      "points": [
+        [234, 356],
+        [798, 356]
+      ],
+      "labelAt": [500, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 1"
+        },
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "label": "Ditch",
+      "points": [
+        [21, 585],
+        [63, 525],
+        [105, 462],
+        [151, 392]
+      ],
+      "labelAt": [15, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 1"
+        },
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Felled trees",
+      "points": [
+        [39, 585],
+        [77, 532],
+        [119, 469],
+        [189, 382],
+        [200, 392],
+        [133, 479],
+        [91, 543],
+        [53, 588]
+      ],
+      "labelAt": [130, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 1"
+        },
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Panipat",
+      "points": [[861, 479]],
+      "labelAt": [945, 468],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 1"
+        },
+        {
+          "source": 0,
+          "locator": "plan 2, p. 131, position 2"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "March into Hindustan",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Babur, from Kabul",
+          "points": [
+            [392, 588],
+            [420, 532],
+            [455, 469]
+          ],
+          "labelAt": [300, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Humayun",
+          "points": [
+            [588, 490],
+            [630, 420],
+            [658, 322]
+          ],
+          "labelAt": [720, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Hamid Khan",
+          "points": [
+            [690, 119],
+            [676, 189],
+            [665, 259]
+          ],
+          "labelAt": [770, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Ibrahim, from Delhi",
+          "points": [
+            [392, 28],
+            [403, 91],
+            [413, 161]
+          ],
+          "labelAt": [250, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Babur comes down from Kabul and crosses the Punjab. Ibrahim moves up from Delhi with an army that Williams puts at 100,000 men. Two advance parties threaten the small invading force. On 26 February Prince Humayun beats the first, under Hamid Khan, and takes a hundred prisoners and eight elephants. To do it, Babur has to lend him the whole right wing and part of the centre (Williams p. 127). All this happens far from Panipat. The arrows only show who came from which side."
+    },
+    {
+      "title": "Fortified camp",
+      "units": [
+        {
+          "side": 0,
+          "label": "Left wing",
+          "kind": "cavalry",
+          "points": [
+            [238, 448],
+            [354, 448]
+          ],
+          "labelAt": [265, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Centre",
+          "kind": "cavalry",
+          "points": [
+            [392, 448],
+            [550, 448]
+          ],
+          "labelAt": [470, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "kind": "cavalry",
+          "points": [
+            [588, 448],
+            [704, 448]
+          ],
+          "labelAt": [665, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [165, 469],
+            [207, 469]
+          ],
+          "labelAt": [165, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [739, 469],
+            [777, 469]
+          ],
+          "labelAt": [790, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reserve",
+          "kind": "cavalry",
+          "points": [
+            [438, 509],
+            [507, 509]
+          ],
+          "labelAt": [470, 548],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Matchlocks, guns",
+          "kind": "artillery",
+          "points": [
+            [266, 389],
+            [714, 389]
+          ],
+          "labelAt": [490, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "On 2 April the second advance party, under Daud Khan, is beaten too. Babur reviews his army and finds its front shorter than he thought. He has 700 carts tied together with ropes of raw hide, with breastworks for the matchlock men between them. On 12 April he reaches Panipat. The town covers his right, and a ditch with felled trees covers his left. Gaps in the line of carts leave room for horsemen to ride out. Mustafa commands on the left of the front and Ustad Ali on the right (Williams pp. 127–131)."
+    },
+    {
+      "title": "Provocation",
+      "units": [
+        {
+          "side": 0,
+          "label": "Left wing",
+          "kind": "cavalry",
+          "points": [
+            [238, 448],
+            [354, 448]
+          ],
+          "labelAt": [265, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Centre",
+          "kind": "cavalry",
+          "points": [
+            [392, 448],
+            [550, 448]
+          ],
+          "labelAt": [470, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "kind": "cavalry",
+          "points": [
+            [588, 448],
+            [704, 448]
+          ],
+          "labelAt": [665, 492],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [165, 469],
+            [207, 469]
+          ],
+          "labelAt": [165, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [739, 469],
+            [777, 469]
+          ],
+          "labelAt": [790, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Reserve",
+          "kind": "cavalry",
+          "points": [
+            [438, 509],
+            [507, 509]
+          ],
+          "labelAt": [470, 548],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Matchlocks, guns",
+          "kind": "artillery",
+          "points": [
+            [266, 389],
+            [714, 389]
+          ],
+          "labelAt": [490, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 1"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ibrahim's camp",
+          "kind": "infantry",
+          "points": [
+            [378, 49],
+            [588, 49]
+          ],
+          "labelAt": [480, 35],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 131–133"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Raids",
+          "points": [
+            [364, 336],
+            [385, 217],
+            [420, 88]
+          ],
+          "labelAt": [320, 210],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 131–133"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Night attack",
+          "points": [
+            [658, 336],
+            [644, 217],
+            [567, 88]
+          ],
+          "labelAt": [740, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 132–133"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "For a week Babur tries to make Ibrahim attack the prepared line. Small parties ride up to the enemy camp and shoot into it, but Ibrahim does not move. On the night of 19 April four or five thousand men set out to surprise him. They lose their way in the dark and stand beside his camp at daybreak, and then they get away (Williams pp. 131–133). Williams places Ibrahim's camp some way off. His plan does not show it, so its position here is a guess."
+    },
+    {
+      "title": "Battle and pursuit",
+      "units": [
+        {
+          "side": 1,
+          "label": "Right",
+          "kind": "infantry",
+          "points": [
+            [308, 81],
+            [350, 203]
+          ],
+          "labelAt": [365, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ibrahim",
+          "kind": "infantry",
+          "points": [
+            [406, 117],
+            [543, 117]
+          ],
+          "labelAt": [470, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Centre",
+          "kind": "infantry",
+          "points": [
+            [406, 175],
+            [543, 175]
+          ],
+          "labelAt": [470, 217],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Left",
+          "kind": "infantry",
+          "points": [
+            [641, 81],
+            [595, 203]
+          ],
+          "labelAt": [590, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [255, 56],
+            [291, 39]
+          ],
+          "labelAt": [185, 50],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Left wing",
+          "kind": "cavalry",
+          "points": [
+            [245, 105],
+            [265, 179]
+          ],
+          "labelAt": [165, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Left centre",
+          "kind": "cavalry",
+          "points": [
+            [252, 214],
+            [336, 259]
+          ],
+          "labelAt": [170, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns and matchlocks",
+          "kind": "artillery",
+          "points": [
+            [396, 252],
+            [557, 252]
+          ],
+          "labelAt": [475, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Right centre",
+          "kind": "cavalry",
+          "points": [
+            [609, 259],
+            [693, 217]
+          ],
+          "labelAt": [790, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Right wing",
+          "kind": "cavalry",
+          "points": [
+            [700, 106],
+            [679, 179]
+          ],
+          "labelAt": [790, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flank party",
+          "kind": "cavalry",
+          "points": [
+            [658, 42],
+            [690, 62]
+          ],
+          "labelAt": [790, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [186, 434],
+            [196, 231],
+            [224, 105],
+            [263, 25],
+            [329, 28]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 133–137"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [760, 434],
+            [760, 231],
+            [735, 105],
+            [690, 25],
+            [616, 28]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 133–137"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [472, 77],
+            [483, 18]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 2, p. 131, position 2"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At dawn on 21 April, by Williams's dating, the Afghans come on fast. Their left swings out to pass the town, the front is cramped, and the first ranks stop before the carts while those behind push on. Babur sends his reserve to the right. The flank parties ride round both ends and shoot from the rear, the wings close in, and the guns and matchlocks fire from the centre. By noon the army is broken and Ibrahim lies dead (Williams pp. 133–137). Delhi and Agra are occupied in the following days. Babur himself gives 20 April."
+    }
+  ]
+}

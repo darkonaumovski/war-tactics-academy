@@ -1,0 +1,593 @@
+{
+  "slug": "hastings",
+  "after": "George, Battles of English History (1895), map II, p. 18",
+  "scaleNote": "Laid out after George's map, with north at the top. The frame is about a mile and a quarter from side to side. George marks only the ground, the standard and the general line of the English. The Norman lines and all the movements are placed here from his text. He says himself that the accounts differ and that the details are partly guesswork (pp. 19–20).",
+  "north": 0,
+  "sources": [
+    {
+      "title": "H. B. George, Battles of English History (London: Methuen, 1895)",
+      "url": "https://archive.org/details/battlesofenglish00georuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the standard and the English line: map II, p. 18, at four inches to the mile; the two armies and the course of the day (pp. 17–26)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "The ridge",
+      "points": [
+        [23, 85],
+        [223, 77],
+        [424, 116],
+        [516, 208],
+        [624, 204],
+        [816, 139],
+        [932, 69],
+        [947, 131],
+        [886, 216],
+        [693, 285],
+        [593, 323],
+        [454, 347],
+        [254, 370],
+        [139, 347],
+        [223, 239],
+        [154, 200],
+        [77, 131]
+      ],
+      "labelAt": [360, 195],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Telham hill",
+      "points": [
+        [670, 416],
+        [778, 404],
+        [855, 462],
+        [974, 416],
+        [974, 547],
+        [855, 578],
+        [739, 547],
+        [662, 493]
+      ],
+      "labelAt": [880, 564],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Malfosse",
+      "points": [
+        [539, 162],
+        [566, 139],
+        [639, 131],
+        [732, 85],
+        [762, 73],
+        [839, 42],
+        [932, 0]
+      ],
+      "labelAt": [655, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [262, 193],
+        [239, 270],
+        [177, 323],
+        [116, 370],
+        [77, 447],
+        [62, 547],
+        [58, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [524, 504],
+        [385, 535],
+        [254, 578],
+        [216, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [424, 0],
+        [424, 123],
+        [516, 219],
+        [593, 285],
+        [647, 331],
+        [685, 393],
+        [778, 462],
+        [847, 512],
+        [974, 493]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [23, 77],
+        [216, 81],
+        [331, 96],
+        [424, 123]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Harold's standard",
+      "points": [[524, 262]],
+      "labelAt": [455, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map II, p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The ridge",
+      "units": [
+        {
+          "side": 1,
+          "label": "English line",
+          "kind": "infantry",
+          "points": [
+            [175, 337],
+            [316, 331],
+            [408, 320],
+            [516, 291],
+            [693, 245],
+            [847, 173]
+          ],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map II, p. 18"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "William's army",
+          "kind": "infantry",
+          "points": [
+            [631, 539],
+            [716, 462],
+            [824, 416]
+          ],
+          "labelAt": [640, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 22–23"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [662, 462],
+            [570, 420],
+            [470, 416]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Harold's army fills a spur a little under a mile long, across the road from Hastings to London. His standard stands where the altar of Battle Abbey was later built. The slope is gentle on the English right and steep in the centre. The housecarls and the men of London and Kent hold the middle, and ill-armed men stand on the right. Whether a palisade covered the front is disputed (George pp. 20–24). William's army halts on Telham hill, arms itself and comes down to attack."
+    },
+    {
+      "title": "Assault and rally",
+      "units": [
+        {
+          "side": 1,
+          "label": "English line",
+          "kind": "infantry",
+          "points": [
+            [175, 337],
+            [316, 331],
+            [408, 320],
+            [516, 291],
+            [693, 245],
+            [847, 173]
+          ],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map II, p. 18"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bretons",
+          "kind": "infantry",
+          "points": [
+            [185, 420],
+            [331, 412]
+          ],
+          "labelAt": [335, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Normans",
+          "kind": "infantry",
+          "points": [
+            [377, 412],
+            [578, 366]
+          ],
+          "labelAt": [490, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [631, 347],
+            [801, 277]
+          ],
+          "labelAt": [760, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 23"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Flight",
+          "points": [
+            [246, 431],
+            [223, 493],
+            [162, 547]
+          ],
+          "labelAt": [95, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [208, 347],
+            [193, 393],
+            [146, 470]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [470, 385],
+            [454, 331]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 24"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Bretons and the men of Maine attack on the left, William with his Normans in the centre and the French on the right. Archers open the fight, then come the foot soldiers and the knights. The shield wall holds. On the left the Bretons break and run, and the English right leaves the hill to chase them. A rumour spreads that the duke is dead. William shows his face, rallies his men and cuts off the pursuers. In the centre Harold's brothers Gyrth and Leofwine fall (George pp. 23–25)."
+    },
+    {
+      "title": "Repeated pressure",
+      "units": [
+        {
+          "side": 1,
+          "label": "English line",
+          "kind": "infantry",
+          "points": [
+            [347, 327],
+            [408, 320],
+            [516, 291],
+            [693, 245],
+            [847, 173]
+          ],
+          "labelAt": [720, 190],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map II, p. 18"
+            },
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Normans",
+          "kind": "infantry",
+          "points": [
+            [377, 412],
+            [578, 366]
+          ],
+          "labelAt": [490, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "French",
+          "kind": "infantry",
+          "points": [
+            [631, 347],
+            [801, 277]
+          ],
+          "labelAt": [760, 360],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Pursuit",
+          "points": [
+            [216, 335],
+            [200, 393],
+            [177, 447]
+          ],
+          "labelAt": [265, 405],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Feigned flight",
+          "points": [
+            [270, 416],
+            [239, 493],
+            [162, 539],
+            [116, 470],
+            [139, 377]
+          ],
+          "labelAt": [300, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Along the ridge",
+          "points": [
+            [185, 300],
+            [285, 277],
+            [385, 285]
+          ],
+          "labelAt": [215, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Charges up the slope do not break the line. William has seen that only the rush after the Bretons disturbed it. He tells his left to attack again and to run away on purpose. The English right follows, out of reach of the king's orders, and is cut down when the riders turn. The Norman horsemen can now gain the hilltop on that side and charge along the ridge towards the standard (George p. 25). The study treats the planned retreat as one reading among others."
+    },
+    {
+      "title": "Collapse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Last stand",
+          "kind": "infantry",
+          "points": [
+            [454, 239],
+            [508, 227],
+            [570, 239],
+            [585, 285],
+            [531, 308],
+            [470, 293],
+            [454, 239]
+          ],
+          "labelAt": [655, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 25–26"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Knights",
+          "kind": "cavalry",
+          "points": [
+            [316, 246],
+            [347, 323]
+          ],
+          "labelAt": [260, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Archers and foot",
+          "kind": "infantry",
+          "points": [
+            [408, 404],
+            [631, 339]
+          ],
+          "labelAt": [530, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [362, 277],
+            [447, 266]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [524, 366],
+            [527, 316]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 25"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Flight at dusk",
+          "points": [
+            [593, 223],
+            [670, 177],
+            [739, 108]
+          ],
+          "labelAt": [800, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 26"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "William now uses archers and horsemen together. The archers shoot high, so that the arrows fall on men who are already fighting hand to hand with the knights. Just before sunset an arrow hits Harold in the eye, and four knights kill him at the foot of the standard. Most of his own followers die there. The light-armed men escape in the dark. Some of the Norman riders who chase them fall into the hollow later called Malfosse (George pp. 25–26). George follows the accounts that he trusts most; the study leaves the exact wound open."
+    }
+  ]
+}

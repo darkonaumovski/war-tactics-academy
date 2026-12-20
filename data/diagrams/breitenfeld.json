@@ -1,0 +1,693 @@
+{
+  "slug": "breitenfeld",
+  "after": "Dodge, Gustavus Adolphus (1895), map p. 249 and plans pp. 262 and 267",
+  "scaleNote": "Laid out after Dodge's map of the ground north of Leipzig, with north at the top. The frame is nearly eight miles from side to side. His two battle plans have no scale and place the villages differently, so the later positions are fitted onto the map by the villages and the Düben road. Dodge notes that the Saxon formation is not known.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Theodore A. Dodge, Gustavus Adolphus (Boston: Houghton Mifflin, 1895)",
+      "url": "https://archive.org/details/gustavusadolphus01dodg",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the first lines: map p. 249; the two armies in line: plan p. 262; the second phase: plan p. 267; the battle (pp. 249–269)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "points": [
+        [140, 390],
+        [272, 360],
+        [422, 374],
+        [614, 386],
+        [758, 398],
+        [854, 444],
+        [884, 546],
+        [830, 564],
+        [758, 480],
+        [674, 534],
+        [614, 498],
+        [470, 498],
+        [272, 474]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Loberbach",
+      "points": [
+        [122, 108],
+        [194, 156],
+        [266, 186],
+        [350, 190],
+        [434, 228],
+        [542, 240],
+        [614, 210],
+        [686, 168],
+        [782, 204],
+        [860, 194]
+      ],
+      "labelAt": [190, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [188, 12],
+        [266, 180],
+        [308, 300],
+        [338, 396],
+        [386, 540],
+        [428, 599]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Düben road",
+      "points": [
+        [772, 0],
+        [710, 96],
+        [650, 180],
+        [590, 276],
+        [554, 378],
+        [536, 426],
+        [524, 492],
+        [530, 599]
+      ],
+      "labelAt": [790, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Podelwitz",
+      "points": [[454, 256]],
+      "labelAt": [385, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Göbschelwitz",
+      "points": [[680, 307]],
+      "labelAt": [760, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Breitenfeld",
+      "points": [[222, 475]],
+      "labelAt": [215, 515],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Seehausen",
+      "points": [[682, 440]],
+      "labelAt": [690, 497],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Allies join",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Swedes and Saxons, from Düben",
+          "points": [
+            [768, 10],
+            [698, 114],
+            [656, 174]
+          ],
+          "labelAt": [500, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "p. 252"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tilly, from Leipzig",
+          "points": [
+            [528, 594],
+            [525, 504],
+            [542, 432]
+          ],
+          "labelAt": [720, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 258"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Tilly bombards Leipzig and takes it. On 15 September the elector John George brings his Saxon army to the Swedish camp near Düben, some way north of this map. Each side inspects the other's troops. Gustavus would prefer to manoeuvre, but the elector wants to free his land and asks for a battle at once. On 16 September they march to Wolkau. Early on the 17th they set out for Leipzig, and Tilly comes out of his lines to the low heights north of the city (Dodge pp. 249–258)."
+    },
+    {
+      "title": "Cannonade and cavalry",
+      "units": [
+        {
+          "side": 0,
+          "label": "Banér",
+          "kind": "cavalry",
+          "points": [
+            [272, 326],
+            [384, 336]
+          ],
+          "labelAt": [300, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gustavus",
+          "kind": "infantry",
+          "points": [
+            [390, 335],
+            [484, 344]
+          ],
+          "labelAt": [440, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Horn",
+          "kind": "cavalry",
+          "points": [
+            [494, 346],
+            [548, 352]
+          ],
+          "labelAt": [530, 325],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Saxons",
+          "kind": "infantry",
+          "points": [
+            [572, 353],
+            [762, 372]
+          ],
+          "labelAt": [690, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Pappenheim",
+          "kind": "cavalry",
+          "points": [
+            [264, 380],
+            [398, 395]
+          ],
+          "labelAt": [300, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tilly",
+          "kind": "infantry",
+          "points": [
+            [410, 395],
+            [604, 409]
+          ],
+          "labelAt": [480, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fürstenberg",
+          "kind": "cavalry",
+          "points": [
+            [616, 409],
+            [762, 424]
+          ],
+          "labelAt": [790, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [284, 372],
+            [230, 342],
+            [248, 306]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 264–265"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [332, 380],
+            [330, 340]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 264–265"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The allies cross the Loberbach and form between Podelwitz and Göbschelwitz. Gustavus has small brigades in two lines, with musketeers between the squadrons. Tilly has seventeen large blocks of foot on the rising ground, with guns in front. The guns fire for hours. Pappenheim loses patience and rides out without orders. He tries to get round the Swedish right, but Banér bends back his flank and the musketeers fire into the horsemen. After seven charges they give up and flee (Dodge pp. 258–265)."
+    },
+    {
+      "title": "Saxon collapse",
+      "units": [
+        {
+          "side": 0,
+          "label": "Banér",
+          "kind": "cavalry",
+          "points": [
+            [272, 326],
+            [384, 336]
+          ],
+          "labelAt": [300, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gustavus",
+          "kind": "infantry",
+          "points": [
+            [390, 335],
+            [484, 344]
+          ],
+          "labelAt": [440, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Leipsic and Breitenfeld\", p. 249"
+            },
+            {
+              "source": 0,
+              "locator": "plan \"The Armies in Line\", p. 262"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Horn",
+          "kind": "infantry",
+          "points": [
+            [550, 273],
+            [533, 339]
+          ],
+          "labelAt": [565, 264],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tilly",
+          "kind": "infantry",
+          "points": [
+            [629, 320],
+            [580, 450]
+          ],
+          "labelAt": [665, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fürstenberg",
+          "kind": "cavalry",
+          "points": [
+            [622, 251],
+            [664, 261]
+          ],
+          "labelAt": [695, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Saxon flight",
+          "points": [
+            [734, 342],
+            [782, 252],
+            [842, 168]
+          ],
+          "labelAt": [850, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 265–266"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [458, 410],
+            [530, 444],
+            [590, 432]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 266"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [416, 306],
+            [470, 288],
+            [524, 300]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 266–267"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Fürstenberg's horsemen charge the Saxons on the other wing. Within half an hour the whole Saxon army is in flight, and the elector with it. The Swedish left is now open. Tilly moves his heavy infantry to the right and turns it on that flank. It takes time. Horn swings his wing back until it faces the enemy along the Düben road, and the king sends him the brigades of Vitzthum and Hepburn from the second line (Dodge pp. 265–267). Dodge's plan shows the new front; the movements are taken from his text."
+    },
+    {
+      "title": "Counterattack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Horn",
+          "kind": "infantry",
+          "points": [
+            [550, 273],
+            [533, 339]
+          ],
+          "labelAt": [565, 264],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Swedish foot",
+          "kind": "infantry",
+          "points": [
+            [499, 332],
+            [440, 386]
+          ],
+          "labelAt": [375, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [
+            [468, 386],
+            [474, 430]
+          ],
+          "labelAt": [395, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gustavus",
+          "kind": "cavalry",
+          "points": [
+            [499, 452],
+            [543, 487]
+          ],
+          "labelAt": [530, 525],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Tilly",
+          "kind": "infantry",
+          "points": [
+            [629, 320],
+            [580, 450]
+          ],
+          "labelAt": [665, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Fürstenberg",
+          "kind": "cavalry",
+          "points": [
+            [622, 251],
+            [664, 261]
+          ],
+          "labelAt": [695, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "The king's charge",
+          "points": [
+            [299, 322],
+            [346, 411],
+            [405, 465],
+            [489, 497]
+          ],
+          "labelAt": [275, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the second phase, p. 267"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [550, 484],
+            [577, 465]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 267–268"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [638, 396],
+            [710, 420],
+            [794, 384]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 268–269"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Gustavus takes the cavalry of his right, rides along the slope where the imperial line stood and captures Tilly's guns. They are turned on their old owners. Torstenson's batteries join in, and the Swedish centre wheels up beside Horn. The large squares are hit from the front and the side and cannot turn. They hold until evening, then they break, except for a small group around Tilly. Wounded three times, Tilly escapes towards Halle (Dodge pp. 267–269)."
+    }
+  ]
+}

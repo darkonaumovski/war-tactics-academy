@@ -1,0 +1,688 @@
+{
+  "slug": "agincourt",
+  "after": "George, Battles of English History (1895), map VI, p. 86",
+  "scaleNote": "Laid out after George's map, which is drawn at an approximate scale. The frame is about two miles from side to side, with north towards the upper right. George marks the woods, the villages, the French front and the English line before its advance. He gives no positions for the later stages, so those are placed here from his text.",
+  "north": 29,
+  "sources": [
+    {
+      "title": "H. B. George, Battles of English History (London: Methuen, 1895)",
+      "url": "https://archive.org/details/battlesofenglish00georuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the French front (a) and the English line before the advance (b): map VI, p. 86; the armies and the battle (pp. 86–92)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "wood",
+      "label": "Woods of Agincourt",
+      "points": [
+        [306, 13],
+        [279, 80],
+        [272, 147],
+        [276, 194],
+        [282, 261],
+        [312, 295],
+        [353, 308],
+        [379, 288],
+        [400, 255],
+        [426, 194],
+        [430, 154],
+        [406, 121],
+        [379, 94],
+        [353, 54]
+      ],
+      "labelAt": [238, 95],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Woods of Tramecourt",
+      "points": [
+        [714, 54],
+        [748, 94],
+        [735, 134],
+        [688, 201],
+        [647, 221],
+        [631, 255],
+        [634, 389],
+        [607, 362],
+        [590, 308],
+        [607, 255],
+        [627, 208],
+        [668, 147],
+        [681, 94]
+      ],
+      "labelAt": [985, 130],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [688, 325],
+        [745, 355],
+        [688, 419],
+        [637, 385],
+        [647, 348]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [205, 536],
+        [366, 513],
+        [500, 489],
+        [440, 536],
+        [379, 583],
+        [312, 600],
+        [212, 600]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Road to Calais",
+      "points": [
+        [570, 0],
+        [544, 101],
+        [534, 174],
+        [517, 275],
+        [507, 362],
+        [510, 456],
+        [540, 529],
+        [544, 600]
+      ],
+      "labelAt": [655, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [219, 151],
+        [336, 156],
+        [420, 154],
+        [534, 171],
+        [621, 194],
+        [647, 221],
+        [718, 295]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [327, 583],
+        [440, 516],
+        [554, 486],
+        [634, 452],
+        [805, 439]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Agincourt",
+      "points": [[336, 156]],
+      "labelAt": [215, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tramecourt",
+      "points": [[726, 300]],
+      "labelAt": [810, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maisoncelles",
+      "points": [[327, 583]],
+      "labelAt": [215, 590],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map VI, p. 86"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The armies draw up",
+      "units": [
+        {
+          "side": 0,
+          "label": "English: Camoys, Henry, York",
+          "kind": "infantry",
+          "points": [
+            [401, 310],
+            [433, 310],
+            [470, 312],
+            [534, 317],
+            [564, 318],
+            [588, 318]
+          ],
+          "labelAt": [495, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI, p. 86"
+            },
+            {
+              "source": 0,
+              "locator": "p. 87"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "First division",
+          "kind": "infantry",
+          "points": [
+            [430, 111],
+            [507, 106],
+            [587, 121],
+            [651, 144]
+          ],
+          "labelAt": [540, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI, p. 86"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Second division",
+          "kind": "infantry",
+          "points": [
+            [440, 72],
+            [580, 79]
+          ],
+          "labelAt": [690, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 88–89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Third division",
+          "kind": "cavalry",
+          "points": [
+            [446, 37],
+            [574, 44]
+          ],
+          "labelAt": [690, 48],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 88–89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Horse",
+          "kind": "cavalry",
+          "points": [
+            [420, 127],
+            [440, 141]
+          ],
+          "labelAt": [370, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Horse",
+          "kind": "cavalry",
+          "points": [
+            [637, 157],
+            [651, 171]
+          ],
+          "labelAt": [690, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Rain has fallen all night on ploughed land. The English stand in one line between the woods of Agincourt and Tramecourt. York has the right, Henry the centre and Camoys the left. The men-at-arms are four deep, with archers in wedges between them and on the wings. The French are three to six times as strong. They form three divisions, one behind the other, with mounted men on the flanks, and they wait (George pp. 86–89). The map marks only the front of the French. Their rear divisions are added here."
+    },
+    {
+      "title": "English advance",
+      "units": [
+        {
+          "side": 0,
+          "label": "English line and stakes",
+          "kind": "infantry",
+          "points": [
+            [401, 229],
+            [433, 229],
+            [470, 232],
+            [534, 237],
+            [564, 238],
+            [588, 238]
+          ],
+          "labelAt": [470, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 89–90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "First division",
+          "kind": "infantry",
+          "points": [
+            [430, 111],
+            [507, 106],
+            [587, 121],
+            [651, 144]
+          ],
+          "labelAt": [500, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map VI, p. 86"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [416, 305],
+            [416, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Advance",
+          "points": [
+            [500, 312],
+            [500, 251]
+          ],
+          "labelAt": [655, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [577, 315],
+            [577, 255]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Horse",
+          "points": [
+            [440, 127],
+            [426, 161],
+            [413, 214]
+          ],
+          "labelAt": [375, 185],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Horse",
+          "points": [
+            [634, 154],
+            [621, 181],
+            [601, 221]
+          ],
+          "labelAt": [690, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The French do not attack, so at about ten in the morning Henry orders his line forward. It halts within bowshot, plants its stakes again and begins to shoot. That stings the French into action. Their mounted men on both flanks ride at the archers. The arrows and the stakes stop them, and wounded horses run back into the first division (George pp. 89–90). George draws the English line only before it moves, so the second position is an estimate."
+    },
+    {
+      "title": "Close combat",
+      "units": [
+        {
+          "side": 0,
+          "label": "English line",
+          "kind": "infantry",
+          "points": [
+            [401, 229],
+            [433, 229],
+            [470, 232],
+            [534, 237],
+            [564, 238],
+            [588, 238]
+          ],
+          "labelAt": [470, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 90–91"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "First division",
+          "kind": "infantry",
+          "points": [
+            [440, 211],
+            [487, 201],
+            [534, 202],
+            [574, 218]
+          ],
+          "labelAt": [303, 225],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Second division",
+          "kind": "infantry",
+          "points": [
+            [456, 161],
+            [574, 168]
+          ],
+          "labelAt": [495, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 90–91"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Third division",
+          "kind": "cavalry",
+          "points": [
+            [446, 84],
+            [574, 90]
+          ],
+          "labelAt": [495, 72],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 91"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [406, 228],
+            [433, 204]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [597, 235],
+            [580, 208]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [513, 161],
+            [513, 188]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 90"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Flight",
+          "points": [
+            [580, 87],
+            [597, 54],
+            [604, 30]
+          ],
+          "labelAt": [700, 35],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 91"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The constable leads the dismounted men-at-arms forward in three masses. They wade through deep mud under the arrows, and the woods press them together until they have no room to use their weapons. They push the English line back for a moment. Then the archers drop their bows and strike at the sides of the crowd with bills, axes and swords. The first division is destroyed and the second beaten after it. Most of the third rides off without a fight (George pp. 90–91)."
+    },
+    {
+      "title": "Alarm and killing of prisoners",
+      "units": [
+        {
+          "side": 0,
+          "label": "English line",
+          "kind": "infantry",
+          "points": [
+            [401, 209],
+            [433, 209],
+            [470, 212],
+            [534, 216],
+            [564, 218],
+            [588, 218]
+          ],
+          "labelAt": [470, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 91"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Baggage",
+          "kind": "light",
+          "points": [
+            [353, 529],
+            [393, 523]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 91–92"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "French who rally",
+          "kind": "cavalry",
+          "points": [
+            [473, 94],
+            [580, 102]
+          ],
+          "labelAt": [500, 82],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 91"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Raid on the baggage",
+          "points": [
+            [272, 436],
+            [306, 489],
+            [346, 516]
+          ],
+          "labelAt": [200, 425],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 91–92"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Withdrawal",
+          "points": [
+            [587, 87],
+            [604, 54],
+            [611, 30]
+          ],
+          "labelAt": [705, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 91"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The English are busy with their prisoners when some of the French begin to gather again. News also comes that the camp behind the army is being plundered. Henry fears a new attack and orders the prisoners killed. When the danger has passed, he stops it. The French who are still on the field ride away (George pp. 91–92). No plan shows where the raiders came from. The arrow only points to the camp, which the study places behind the English line near Maisoncelles."
+    }
+  ]
+}

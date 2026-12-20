@@ -133,6 +133,14 @@ import actium from "./diagrams/actium.json" with { type: "json" };
 import dara from "./diagrams/dara.json" with { type: "json" };
 import arsuf from "./diagrams/arsuf.json" with { type: "json" };
 import mohi from "./diagrams/mohi.json" with { type: "json" };
+import hastings from "./diagrams/hastings.json" with { type: "json" };
+import agincourt from "./diagrams/agincourt.json" with { type: "json" };
+import constantinople from "./diagrams/constantinople.json" with { type: "json" };
+import panipat from "./diagrams/panipat.json" with { type: "json" };
+import sekigahara from "./diagrams/sekigahara.json" with { type: "json" };
+import breitenfeld from "./diagrams/breitenfeld.json" with { type: "json" };
+import blenheim from "./diagrams/blenheim.json" with { type: "json" };
+import leuthen from "./diagrams/leuthen.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -275,4 +283,12 @@ export const diagrams = [
   dara,
   arsuf,
   mohi,
+  hastings,
+  agincourt,
+  constantinople,
+  panipat,
+  sekigahara,
+  breitenfeld,
+  blenheim,
+  leuthen,
 ];

@@ -321,3 +321,16 @@ These are American and British official histories written largely from German re
 - **Mohi** on Strakosch-Grassmann's map (1893). Later research has moved the medieval bridge village and the meeting of the rivers, so the routes are one historian's reading. Two of the five phases and the withdrawal happened far from this ground, and their arrows only point in a direction.
 
 LacusCurtius had an expired security certificate on the day of the work. Polybius, Plutarch, Dio and Procopius were therefore read in older translations on Project Gutenberg, and the diagrams cite those.
+
+**E3, done.** Eight battles from 1066 to 1757. The plans and the accounts were read on the Internet Archive. Side 0 is the first faction of each study: the Normans, England at Agincourt, the Ottoman Empire, Babur, the eastern coalition, Sweden and Saxony, the Grand Alliance and Prussia.
+
+- **Hastings** on George's map (_Battles of English History_, map II). George marks only the ground, the standard and the general line of the English. The Norman lines and every movement come from his text and are drawn as conjecture.
+- **Agincourt** on George's map VI. It gives the French front and the English line before the advance. The later positions are estimates.
+- **Constantinople** on the sketch map in Pears, which shows the Ottoman army in the last days of the siege. The fleet's road over the hill of Pera is on the map. The sketch has no scale and no compass.
+- **Panipat** on the plan in Rushbrook Williams. Its two positions are laid over each other by the line of carts. The march and the night attack are not on it. Williams gives 21 April for the battle and Babur 20 April.
+- **Sekigahara** on the western half of Murdoch's plan for 8 a.m., so that the crowded valley stays readable. The men on Nangū hill stand beyond the edge, and their mark shows only a direction. Murdoch names no road for Ishida's night march or for Shimazu's way out. The caption of the last phase gives the doubts about the conventional account.
+- **Breitenfeld** on Dodge's map on p. 249, the only one of his three with a scale. The plan of the second phase (p. 267) is fitted onto it by the villages and the Düben road.
+- **Blenheim** on the 1:50,000 map in Taylor, which shows both armies before the fighting.
+- **Leuthen** on plans 12 A and 12 B of the Prussian General Staff. The volume is in Fraktur and its machine text cannot be read, so the captions follow Frederick's own history in Holcroft's translation of 1789. Both are Prussian sources, and the note says so.
+
+Six opening phases happen far from the ground on the plan: the first at Panipat, Sekigahara, Breitenfeld and Blenheim, and the first two at Leuthen. They have arrows for direction only, and their captions say so. The tests used Hastings as their example of a study without a diagram. They now use Adrianople.

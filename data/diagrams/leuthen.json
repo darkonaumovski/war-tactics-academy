@@ -1,0 +1,816 @@
+{
+  "slug": "leuthen",
+  "after": "Grosser Generalstab, Die Kriege Friedrichs des Großen, part 3, vol. 6, plans 12 A and 12 B",
+  "scaleNote": "Laid out after the two 1:25,000 plans of the Prussian General Staff, with north at the top. The frame is nearly sixteen kilometres from side to side. Plan 12 A goes from the night before the battle to about three in the afternoon, and plan 12 B shows the rest. The first two phases happen outside this ground, so they have only arrows for direction. Frederick's own account is used for the text. Like the plans, it is a Prussian source.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Grosser Generalstab, Kriegsgeschichtliche Abteilung, Die Kriege Friedrichs des Großen, part 3, Der Siebenjährige Krieg, vol. 6 (Berlin: E. S. Mittler)",
+      "url": "https://archive.org/details/diekriegefriedrit3b6prus",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, both armies and the lines of march on 4–5 December 1757: plans 12 A and 12 B, 1:25,000, with their keys"
+    },
+    {
+      "title": "Frederick II, Posthumous Works, vol. 2, History of the Seven Years War, translated by Thomas Holcroft (London: G. G. J. and J. Robinson, 1789)",
+      "url": "https://archive.org/details/bim_eighteenth-century_histoire-de-la-guerre-d_frederick-ii-king-of-p_1789_2",
+      "publisher": "Internet Archive",
+      "supplies": "The march from Saxony, the reconnaissance, the attack and the pursuit to Lissa (pp. 190–206)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Schleier-Berg",
+      "points": [
+        [288, 254],
+        [304, 266],
+        [292, 320],
+        [284, 362],
+        [265, 364],
+        [263, 335],
+        [277, 281]
+      ],
+      "labelAt": [15, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Zettel-Busch",
+      "points": [
+        [423, 12],
+        [504, 12],
+        [504, 58],
+        [473, 104],
+        [446, 100],
+        [425, 65]
+      ],
+      "labelAt": [400, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "points": [
+        [650, 308],
+        [743, 285],
+        [750, 335],
+        [731, 373],
+        [673, 377],
+        [654, 347]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Schweidnitz water",
+      "points": [
+        [827, 389],
+        [793, 404],
+        [773, 443],
+        [750, 470],
+        [727, 501],
+        [712, 539],
+        [712, 585],
+        [685, 600]
+      ],
+      "labelAt": [985, 525],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Breslau road",
+      "points": [
+        [3, 112],
+        [173, 142],
+        [261, 141],
+        [350, 150],
+        [404, 158],
+        [508, 158],
+        [523, 173],
+        [558, 164],
+        [635, 181],
+        [712, 208],
+        [827, 250],
+        [993, 296]
+      ],
+      "labelAt": [985, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Borne",
+      "points": [[256, 158]],
+      "labelAt": [200, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Frobelwitz",
+      "points": [[535, 181]],
+      "labelAt": [600, 200],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Leuthen",
+      "points": [[519, 324]],
+      "labelAt": [580, 315],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lobetinz",
+      "points": [[327, 422]],
+      "labelAt": [395, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sagschütz",
+      "points": [[506, 478]],
+      "labelAt": [590, 490],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan 12 A"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Rossbach and the return",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Saxony",
+          "points": [
+            [7, 116],
+            [84, 131],
+            [161, 144]
+          ],
+          "labelAt": [15, 202],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 190–193"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "At Breslau",
+          "points": [
+            [989, 289],
+            [927, 275],
+            [866, 258]
+          ],
+          "labelAt": [985, 245],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 193–195"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A week after his victory at Rossbach, Frederick leaves Leipzig with nineteen battalions and twenty-eight squadrons. On the way he hears that Schweidnitz has fallen. On 24 November he learns that the Austrians have beaten the prince of Bevern before Breslau and that the city is lost too (Frederick pp. 190–195). All this is far outside the plans. The arrows only show that the Prussians will come from the west and the Austrians from Breslau in the east."
+    },
+    {
+      "title": "The eve",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Army of the Oder",
+          "points": [
+            [109, 19],
+            [130, 69],
+            [150, 112]
+          ],
+          "labelAt": [235, 55],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 196–197"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Frederick",
+          "points": [
+            [7, 116],
+            [84, 131],
+            [161, 144]
+          ],
+          "labelAt": [15, 202],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 197–198"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Austrians",
+          "points": [
+            [904, 281],
+            [812, 250],
+            [727, 216]
+          ],
+          "labelAt": [985, 250],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 199"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The beaten army from Breslau comes back over the Oder at Glogau and joins the king on 2 December. He talks with the soldiers, has food and wine given out, and reminds the officers of what they did before. The men who won at Rossbach cheer up the others (Frederick pp. 196–197). Soon afterwards he learns that the Austrians have left their strong camp and crossed the Schweidnitz water to meet him. No plan covers these days, and the arrows show direction only."
+    },
+    {
+      "title": "The feint",
+      "units": [
+        {
+          "side": 1,
+          "label": "Austrian main line",
+          "kind": "infantry",
+          "points": [
+            [529, 67],
+            [508, 166],
+            [473, 318]
+          ],
+          "labelAt": [655, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lucchese",
+          "kind": "cavalry",
+          "points": [
+            [562, 6],
+            [529, 65]
+          ],
+          "labelAt": [620, 78],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Serbelloni",
+          "kind": "cavalry",
+          "points": [
+            [483, 335],
+            [460, 387]
+          ],
+          "labelAt": [395, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nádasdy",
+          "kind": "infantry",
+          "points": [
+            [500, 395],
+            [483, 477],
+            [508, 489],
+            [537, 508]
+          ],
+          "labelAt": [640, 388],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Vanguard",
+          "kind": "cavalry",
+          "points": [
+            [338, 98],
+            [327, 167]
+          ],
+          "labelAt": [300, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Driesen",
+          "kind": "cavalry",
+          "points": [
+            [259, 350],
+            [252, 416]
+          ],
+          "labelAt": [165, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [150, 150],
+            [246, 189],
+            [256, 258],
+            [252, 335]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "March south",
+          "points": [
+            [250, 420],
+            [300, 466],
+            [373, 497],
+            [438, 527]
+          ],
+          "labelAt": [290, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Reserve",
+          "points": [
+            [654, 39],
+            [616, 19],
+            [581, 6]
+          ],
+          "labelAt": [740, 42],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At dawn on 5 December the Prussian vanguard scatters Nostitz's horsemen at Borne and goes on to within gunshot of the Austrian line. From there the king can count the enemy. Their right is hidden by a wood, and their left rests on a low hill with pine trees. Frederick chooses the left. While the vanguard stays in view, the army turns right and marches south behind the hills. The Austrians send their reserve to the right wing. Daun takes the march for a retreat (Frederick pp. 199–202; plan 12 A)."
+    },
+    {
+      "title": "Attack on the left",
+      "units": [
+        {
+          "side": 1,
+          "label": "Austrian main line",
+          "kind": "infantry",
+          "points": [
+            [529, 67],
+            [508, 166],
+            [473, 318]
+          ],
+          "labelAt": [655, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lucchese",
+          "kind": "cavalry",
+          "points": [
+            [562, 6],
+            [529, 65]
+          ],
+          "labelAt": [620, 78],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Serbelloni",
+          "kind": "cavalry",
+          "points": [
+            [483, 335],
+            [460, 387]
+          ],
+          "labelAt": [395, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Nádasdy",
+          "kind": "infantry",
+          "points": [
+            [500, 395],
+            [483, 477],
+            [508, 489],
+            [537, 508]
+          ],
+          "labelAt": [640, 388],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Prussian foot",
+          "kind": "infantry",
+          "points": [
+            [333, 468],
+            [423, 489],
+            [527, 513]
+          ],
+          "labelAt": [390, 530],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wedel",
+          "kind": "infantry",
+          "points": [
+            [487, 483],
+            [519, 527]
+          ],
+          "labelAt": [430, 572],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zieten",
+          "kind": "cavalry",
+          "points": [
+            [602, 398],
+            [629, 425],
+            [702, 449]
+          ],
+          "labelAt": [735, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Driesen",
+          "kind": "cavalry",
+          "points": [
+            [259, 350],
+            [252, 416]
+          ],
+          "labelAt": [165, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [481, 566],
+            [558, 535],
+            [589, 470],
+            [604, 416]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [423, 481],
+            [435, 424],
+            [442, 373]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 A"
+            },
+            {
+              "source": 1,
+              "locator": "p. 203"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [542, 477],
+            [558, 420],
+            [562, 358]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 203"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the early afternoon Wedel's battalions attack the pine hill near Sagschütz, with twenty heavy guns from the fortress of Glogau behind them. The other battalions follow in steps, each fifty paces behind its neighbour, so that the left is held back. Nádasdy's men give way. Zieten throws back their cavalry, is stopped by guns in the bushes and forms again. The Austrian generals try to turn their army to the south, but the Prussians leave them no time (Frederick pp. 202–204; plan 12 A)."
+    },
+    {
+      "title": "Collapse",
+      "units": [
+        {
+          "side": 0,
+          "label": "Prussian foot",
+          "kind": "infantry",
+          "points": [
+            [413, 324],
+            [519, 351],
+            [606, 371],
+            [642, 361]
+          ],
+          "labelAt": [540, 422],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Driesen",
+          "kind": "cavalry",
+          "points": [
+            [304, 303],
+            [327, 340]
+          ],
+          "labelAt": [270, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zieten",
+          "kind": "cavalry",
+          "points": [
+            [656, 390],
+            [712, 417]
+          ],
+          "labelAt": [700, 455],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "New Austrian line",
+          "kind": "infantry",
+          "points": [
+            [454, 282],
+            [504, 303],
+            [575, 316],
+            [612, 341]
+          ],
+          "labelAt": [570, 238],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Lucchese",
+          "kind": "cavalry",
+          "points": [
+            [359, 307],
+            [421, 247]
+          ],
+          "labelAt": [335, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [315, 316],
+            [342, 307],
+            [365, 290]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [404, 182],
+            [388, 213],
+            [381, 251]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan 12 B"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [515, 349],
+            [517, 330]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 204–205"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Retreat to Lissa",
+          "points": [
+            [596, 305],
+            [712, 251],
+            [823, 259]
+          ],
+          "labelAt": [985, 245],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 205–206"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Austrians form a new front behind Leuthen. The Prussians fight their way through the houses and gardens. Lucchese leads the cavalry of the right against the open Prussian flank, but Driesen's regiments charge out of the low ground by Radaxdorf and scatter them. The infantry beside them is caught in the rush, and the whole army flees to Lissa. Frederick follows in the dark with a few troops, reaches Lissa at about eight and holds the bridge with his guns (Frederick pp. 204–206; plan 12 B)."
+    }
+  ]
+}

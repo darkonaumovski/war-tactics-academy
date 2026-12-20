@@ -1,0 +1,897 @@
+{
+  "slug": "constantinople",
+  "after": "Pears, The Destruction of the Greek Empire (1903), sketch map of the Turkish dispositions in the last days of the siege",
+  "scaleNote": "Laid out after the sketch map in Pears, which has no scale bar and no compass. North is roughly at the top, as the coast shows. The land walls on the left are about 6.5 km long. The map shows the Ottoman army in the last days of May 1453. Earlier positions are placed on it from the text.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Edwin Pears, The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks (London: Longmans, Green, 1903)",
+      "url": "https://archive.org/details/destructionofgr00pearuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The walls, the gates, the boom, the Ottoman divisions and the track of the ships over land: sketch map of May 1453; the siege (pp. 206–350)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Golden Horn",
+      "points": [
+        [264, 0],
+        [282, 27],
+        [315, 57],
+        [339, 87],
+        [345, 117],
+        [378, 147],
+        [411, 177],
+        [438, 213],
+        [462, 243],
+        [504, 261],
+        [540, 279],
+        [558, 297],
+        [594, 298],
+        [618, 291],
+        [573, 234],
+        [522, 237],
+        [504, 219],
+        [486, 189],
+        [492, 165],
+        [486, 144],
+        [468, 147],
+        [444, 111],
+        [408, 108],
+        [378, 99],
+        [348, 69],
+        [330, 21],
+        [318, 0]
+      ],
+      "labelAt": [395, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Sea of Marmara",
+      "points": [
+        [573, 234],
+        [618, 291],
+        [645, 285],
+        [654, 315],
+        [657, 357],
+        [648, 399],
+        [621, 435],
+        [597, 453],
+        [522, 453],
+        [498, 438],
+        [456, 447],
+        [414, 432],
+        [387, 429],
+        [384, 411],
+        [330, 417],
+        [324, 450],
+        [288, 459],
+        [228, 468],
+        [222, 501],
+        [186, 543],
+        [168, 579],
+        [132, 599],
+        [924, 599],
+        [951, 555],
+        [948, 513],
+        [918, 483],
+        [894, 459],
+        [864, 423],
+        [852, 351],
+        [846, 303],
+        [816, 255],
+        [807, 231],
+        [822, 201],
+        [852, 183],
+        [876, 189],
+        [906, 153],
+        [948, 99],
+        [999, 69],
+        [999, 0],
+        [882, 0],
+        [810, 24],
+        [786, 45],
+        [726, 69],
+        [714, 87],
+        [684, 129],
+        [648, 171],
+        [624, 189],
+        [594, 207],
+        [582, 231]
+      ],
+      "labelAt": [560, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "label": "Land walls",
+      "points": [
+        [313, 56],
+        [288, 51],
+        [270, 69],
+        [265, 99],
+        [276, 111],
+        [237, 138],
+        [201, 189],
+        [159, 246],
+        [145, 261],
+        [136, 312],
+        [137, 363],
+        [127, 417],
+        [119, 483],
+        [136, 519],
+        [144, 558],
+        [132, 591]
+      ],
+      "labelAt": [215, 425],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Lycus",
+      "points": [
+        [144, 147],
+        [186, 201],
+        [222, 255],
+        [276, 297],
+        [324, 321],
+        [348, 357],
+        [366, 411]
+      ],
+      "labelAt": [300, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "St Sophia",
+      "points": [[593, 389]],
+      "labelAt": [585, 415],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Galata",
+      "points": [[534, 201]],
+      "labelAt": [545, 190],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch map of the Turkish dispositions"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Preparations",
+      "units": [
+        {
+          "side": 1,
+          "label": "Giustiniani",
+          "kind": "infantry",
+          "points": [
+            [216, 189],
+            [171, 246]
+          ],
+          "labelAt": [225, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 220–221, 248–249"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Boom",
+          "kind": "ships",
+          "points": [
+            [576, 238],
+            [615, 288]
+          ],
+          "labelAt": [545, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 256–257"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Great gun",
+          "points": [
+            [5, 185],
+            [60, 180],
+            [108, 168]
+          ],
+          "labelAt": [12, 218],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 231–232"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Giustiniani, January",
+          "points": [
+            [384, 567],
+            [480, 519],
+            [624, 489],
+            [678, 411],
+            [672, 327]
+          ],
+          "labelAt": [560, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 219–220"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In 1452 Mehmed builds the castle of Roumelia-Hissar on the Bosporus and then declares war. In January 1453 Giustiniani arrives from Genoa with two ships and 700 men, and takes command of the defence. A boom closes the Golden Horn. The great gun leaves Adrianople in January, drawn by sixty oxen, and stands within five miles of the city by the end of March (Pears pp. 206–232). The castle lies beyond the top of this map. The arrows show direction only."
+    },
+    {
+      "title": "Bombardment and blockade",
+      "units": [
+        {
+          "side": 0,
+          "label": "Karaja",
+          "kind": "infantry",
+          "points": [
+            [228, 57],
+            [207, 114]
+          ],
+          "labelAt": [130, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sultan",
+          "kind": "infantry",
+          "points": [
+            [174, 144],
+            [126, 219]
+          ],
+          "labelAt": [12, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 243–244"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ishak",
+          "kind": "infantry",
+          "points": [
+            [93, 381],
+            [78, 465]
+          ],
+          "labelAt": [12, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zagan",
+          "kind": "infantry",
+          "points": [
+            [372, 33],
+            [444, 33]
+          ],
+          "labelAt": [400, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman fleet",
+          "kind": "ships",
+          "points": [
+            [699, 120],
+            [726, 81]
+          ],
+          "labelAt": [760, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boom",
+          "kind": "ships",
+          "points": [
+            [576, 238],
+            [615, 288]
+          ],
+          "labelAt": [545, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 256–257"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [222, 174],
+            [174, 240]
+          ],
+          "labelAt": [240, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 248–249"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [162, 177],
+            [186, 195]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 255–256"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [690, 147],
+            [654, 213]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 260–262"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Relief ships",
+          "points": [
+            [684, 567],
+            [690, 471],
+            [681, 363],
+            [654, 264],
+            [600, 255]
+          ],
+          "labelAt": [715, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 257–262"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Karaja's European troops face the northern walls, and the sultan with his Janissaries the valley of the Lycus. Ishak and Mahmud hold the line down to the Marmara with the Anatolian division. Zagan watches Galata and the Horn. Giustiniani and the emperor stand where the danger is greatest, in the Lycus valley. An assault there fails on the night of 18 April, and so does an attempt on the boom. On 20 April four ships sail up with the south wind. It drops under the Acropolis, but they beat off the Ottoman fleet and reach the harbour (Pears pp. 243–262)."
+    },
+    {
+      "title": "Ships over land",
+      "units": [
+        {
+          "side": 0,
+          "label": "Karaja",
+          "kind": "infantry",
+          "points": [
+            [228, 57],
+            [207, 114]
+          ],
+          "labelAt": [130, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sultan",
+          "kind": "infantry",
+          "points": [
+            [174, 144],
+            [126, 219]
+          ],
+          "labelAt": [12, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 243–244"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ishak",
+          "kind": "infantry",
+          "points": [
+            [93, 381],
+            [78, 465]
+          ],
+          "labelAt": [12, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zagan",
+          "kind": "infantry",
+          "points": [
+            [372, 33],
+            [444, 33]
+          ],
+          "labelAt": [400, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman fleet",
+          "kind": "ships",
+          "points": [
+            [699, 120],
+            [726, 81]
+          ],
+          "labelAt": [760, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boom",
+          "kind": "ships",
+          "points": [
+            [576, 238],
+            [615, 288]
+          ],
+          "labelAt": [545, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 256–257"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ships in the Horn",
+          "kind": "ships",
+          "points": [
+            [444, 126],
+            [474, 162]
+          ],
+          "labelAt": [350, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 274–276"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [222, 174],
+            [174, 240]
+          ],
+          "labelAt": [240, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 248–249"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Track of the ships",
+          "points": [
+            [648, 180],
+            [600, 159],
+            [540, 138],
+            [495, 135]
+          ],
+          "labelAt": [570, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 274–276"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The boom cannot be forced, so Mehmed goes round it. A road is levelled and laid with greased logs from the shore near Tophana over the hill of Pera to the Springs. On 22 April some seventy to eighty ships are hauled across on cradles and slide into the Golden Horn. The guns keep firing all the while to draw attention away (Pears pp. 274–276). The defenders must now man the harbour wall as well. Later a bridge of wine barrels crosses the upper Horn near the walls (p. 284)."
+    },
+    {
+      "title": "Final assault",
+      "units": [
+        {
+          "side": 0,
+          "label": "Bashi-bazouks",
+          "kind": "infantry",
+          "points": [
+            [228, 57],
+            [207, 114]
+          ],
+          "labelAt": [185, 38],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sultan",
+          "kind": "infantry",
+          "points": [
+            [174, 144],
+            [126, 219]
+          ],
+          "labelAt": [12, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 243–244"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ishak",
+          "kind": "infantry",
+          "points": [
+            [93, 381],
+            [78, 465]
+          ],
+          "labelAt": [12, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Zagan",
+          "kind": "infantry",
+          "points": [
+            [372, 33],
+            [444, 33]
+          ],
+          "labelAt": [400, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "p. 243"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman fleet",
+          "kind": "ships",
+          "points": [
+            [699, 120],
+            [726, 81]
+          ],
+          "labelAt": [760, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boom",
+          "kind": "ships",
+          "points": [
+            [576, 238],
+            [615, 288]
+          ],
+          "labelAt": [545, 295],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch map of the Turkish dispositions"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 256–257"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ships in the Horn",
+          "kind": "ships",
+          "points": [
+            [444, 126],
+            [474, 162]
+          ],
+          "labelAt": [350, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 274–276"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "The stockade",
+          "kind": "infantry",
+          "points": [
+            [222, 174],
+            [174, 240]
+          ],
+          "labelAt": [215, 305],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 335–346"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [210, 126],
+            [204, 165]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 335–336"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [156, 183],
+            [189, 204]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 335–346"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [105, 375],
+            [138, 291],
+            [156, 255]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 335–346"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Kerkoporta",
+          "points": [
+            [237, 90],
+            [263, 114]
+          ],
+          "labelAt": [345, 105],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 341–344"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Giustiniani leaves",
+          "points": [
+            [228, 225],
+            [354, 270],
+            [498, 278]
+          ],
+          "labelAt": [430, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 345–346"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The assault begins before dawn on 29 May, against the broken wall and the stockade in the Lycus valley. The Bashi-bazouks go first to tire the defenders, then Ishak's Anatolians, then the Janissaries. Ducas tells that some Turks also enter by a small gate, the Kerkoporta, farther north. Giustiniani is wounded and leaves for his ship. Panic spreads behind him, and the Janissaries break in. The emperor is killed (Pears pp. 335–350). Pears thinks that the men who came in by the Kerkoporta were soon contained."
+    }
+  ]
+}

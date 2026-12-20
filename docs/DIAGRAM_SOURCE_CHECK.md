@@ -2,7 +2,7 @@
 
 Source check of 20 December 2026 for `docs/BATTLE_DIAGRAM_SCAN.md`. After batches D0–D10, 121 of the 189 studies have a sourced battle diagram. This check looks for a plan for each of the other 68. Nothing on the site changes.
 
-**Progress:** batches E1 (Alexander) and E2 (ancient and medieval), eight studies each, are drawn. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
+**Progress:** batches E1 (Alexander), E2 (ancient and medieval) and E3 (1066 to 1757), eight studies each, are drawn. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
 
 ## What was checked
 

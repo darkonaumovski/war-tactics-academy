@@ -1,0 +1,870 @@
+{
+  "slug": "sekigahara",
+  "after": "Murdoch, A History of Japan, 1542–1651 (1903), plan of the battle at 8 a.m. on 21 October 1600",
+  "scaleNote": "Laid out after the western half of Murdoch's plan, which has no scale and no compass. Mount Ibuki, at the top, lies to the north. Mōri, Kikkawa and the others on Nangū hill stand beyond the right edge, so their mark here only shows the direction. Murdoch's preface says that his plans follow those of the Japanese General Staff. That is the conventional account, and newer work doubts parts of it.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "James Murdoch with Isoh Yamagata, A History of Japan during the Century of Early Foreign Intercourse, 1542–1651 (Kobe: Office of the Chronicle, 1903)",
+      "url": "https://archive.org/details/historyofjapan02murd",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and both armies at 8 a.m.: plan of the battle; the campaign and the battle (pp. 396–421)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Foot of Mount Ibuki",
+      "points": [
+        [400, 0],
+        [706, 0],
+        [700, 69],
+        [625, 91],
+        [544, 91],
+        [500, 63],
+        [450, 50]
+      ],
+      "labelAt": [560, 35],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Tenma-yama",
+      "points": [
+        [275, 191],
+        [338, 184],
+        [306, 244],
+        [284, 244]
+      ],
+      "labelAt": [60, 192],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Matsuo hill",
+      "points": [
+        [200, 500],
+        [275, 475],
+        [388, 500],
+        [431, 544],
+        [388, 597],
+        [263, 597],
+        [206, 569]
+      ],
+      "labelAt": [500, 598],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Nangū hill",
+      "points": [
+        [719, 344],
+        [813, 256],
+        [994, 238],
+        [994, 569],
+        [831, 569],
+        [756, 469]
+      ],
+      "labelAt": [860, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Fujikawa",
+      "points": [
+        [88, 0],
+        [103, 56],
+        [134, 125],
+        [188, 150],
+        [238, 178],
+        [266, 194],
+        [281, 250],
+        [325, 313],
+        [356, 350],
+        [394, 388],
+        [413, 438],
+        [469, 469],
+        [525, 491],
+        [569, 478],
+        [619, 497],
+        [678, 488],
+        [663, 519],
+        [694, 556],
+        [706, 597]
+      ],
+      "labelAt": [520, 500],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Hokkoku road",
+      "points": [
+        [106, 0],
+        [144, 31],
+        [188, 50],
+        [250, 53],
+        [288, 66],
+        [344, 94],
+        [375, 131],
+        [438, 156],
+        [475, 181],
+        [506, 219],
+        [531, 253]
+      ],
+      "labelAt": [185, 30],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "Nakasendō",
+      "points": [
+        [0, 481],
+        [38, 472],
+        [81, 438],
+        [113, 388],
+        [131, 350],
+        [150, 319],
+        [200, 316],
+        [250, 322],
+        [325, 317],
+        [375, 303],
+        [406, 288],
+        [475, 286],
+        [538, 263],
+        [597, 250],
+        [688, 234],
+        [788, 216],
+        [844, 194],
+        [950, 159],
+        [994, 138]
+      ],
+      "labelAt": [15, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [597, 256],
+        [625, 294],
+        [663, 350],
+        [700, 400],
+        [744, 481],
+        [772, 569],
+        [806, 597]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sekigahara",
+      "points": [[538, 266]],
+      "labelAt": [640, 285],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battle at 8 a.m."
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Coalitions form",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Ishida's allies, from the west",
+          "points": [
+            [13, 475],
+            [81, 438],
+            [125, 356]
+          ],
+          "labelAt": [60, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 396–412"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ieyasu's allies, from the east",
+          "points": [
+            [994, 144],
+            [900, 175],
+            [813, 209]
+          ],
+          "labelAt": [900, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 396–412"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Hideyoshi dies in 1598 and leaves a small heir. His officers split. Ieyasu becomes the strongest man in the land, and Ishida Mitsunari gathers the lords who want to stop him. In the summer of 1600 Ieyasu marches east against Uesugi, and Ishida's coalition denounces him behind his back (Murdoch pp. 396–412). Sekigahara is only a village where the roads meet. The arrows show from which side each coalition will come, not positions."
+    },
+    {
+      "title": "Converging columns",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ōtani",
+          "kind": "infantry",
+          "points": [
+            [156, 331],
+            [206, 331]
+          ],
+          "labelAt": [180, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 412, 414"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Kobayakawa",
+          "kind": "infantry",
+          "points": [
+            [241, 544],
+            [313, 516]
+          ],
+          "labelAt": [275, 573],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mōri, Kikkawa",
+          "kind": "infantry",
+          "points": [
+            [925, 463],
+            [975, 463]
+          ],
+          "labelAt": [935, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "From Ōgaki, by night",
+          "points": [
+            [794, 594],
+            [750, 488],
+            [694, 388],
+            [606, 281]
+          ],
+          "labelAt": [555, 428],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 413–414"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "From Akasaka",
+          "points": [
+            [994, 138],
+            [875, 184],
+            [750, 224]
+          ],
+          "labelAt": [900, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 412–416"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Gifu falls, and by 1 October the eastern vanguard holds Akasaka. Ōtani stands at Yamanaka, the men from Ise on Nangū hill, and on 20 October Kobayakawa occupies Matsuo hill. Ieyasu arrives and lets it be known that he will march on Ōsaka. Ishida falls for it and leaves Ōgaki to bar the road. His men march ten miles through a night of storm and rain and reach Sekigahara from one in the morning (Murdoch pp. 411–414). Murdoch does not name their road. The arrow follows the one south of Nangū hill."
+    },
+    {
+      "title": "Battle in the valley",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ishida",
+          "kind": "infantry",
+          "points": [
+            [379, 53],
+            [366, 97]
+          ],
+          "labelAt": [430, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shimazu",
+          "kind": "infantry",
+          "points": [
+            [350, 116],
+            [378, 166]
+          ],
+          "labelAt": [290, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ukita, Konishi",
+          "kind": "infantry",
+          "points": [
+            [375, 194],
+            [313, 263]
+          ],
+          "labelAt": [212, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ōtani",
+          "kind": "infantry",
+          "points": [
+            [306, 272],
+            [266, 344]
+          ],
+          "labelAt": [215, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Wakisaka",
+          "kind": "infantry",
+          "points": [
+            [344, 347],
+            [375, 425]
+          ],
+          "labelAt": [305, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Kobayakawa",
+          "kind": "infantry",
+          "points": [
+            [241, 544],
+            [313, 516]
+          ],
+          "labelAt": [275, 573],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mōri, Kikkawa",
+          "kind": "infantry",
+          "points": [
+            [925, 463],
+            [975, 463]
+          ],
+          "labelAt": [935, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fukushima",
+          "kind": "infantry",
+          "points": [
+            [438, 375],
+            [463, 338]
+          ],
+          "labelAt": [505, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tōdō, Kyōgoku",
+          "kind": "infantry",
+          "points": [
+            [534, 306],
+            [539, 353]
+          ],
+          "labelAt": [640, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kuroda to Ii",
+          "kind": "infantry",
+          "points": [
+            [556, 109],
+            [572, 241]
+          ],
+          "labelAt": [650, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ieyasu",
+          "kind": "infantry",
+          "points": [
+            [844, 184],
+            [938, 144]
+          ],
+          "labelAt": [900, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [538, 156],
+            [475, 138],
+            [413, 106]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 417"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [438, 338],
+            [400, 294],
+            [369, 256]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 417"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [519, 334],
+            [438, 313],
+            [325, 294]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 417"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Thick fog hides everything at seven. At about eight it lifts. Ii Naomasa rides forward with thirty spearmen, and Fukushima opens fire on Ukita. Within half an hour the fighting is general. Kuroda and the others go for Ishida on the northern road, and Tōdō and Kyōgoku for Ōtani. Nobody wins ground that lasts. At noon Ishida signals the men on the hills to come down on the eastern flank. Kobayakawa does not move, and Kikkawa holds up the army on Nangū hill (Murdoch pp. 415–418, 420)."
+    },
+    {
+      "title": "Defection and collapse",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ishida",
+          "kind": "infantry",
+          "points": [
+            [379, 53],
+            [366, 97]
+          ],
+          "labelAt": [430, 85],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Shimazu",
+          "kind": "infantry",
+          "points": [
+            [350, 116],
+            [378, 166]
+          ],
+          "labelAt": [290, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ukita, Konishi",
+          "kind": "infantry",
+          "points": [
+            [375, 194],
+            [313, 263]
+          ],
+          "labelAt": [212, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ōtani",
+          "kind": "infantry",
+          "points": [
+            [306, 272],
+            [266, 344]
+          ],
+          "labelAt": [215, 310],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wakisaka",
+          "kind": "infantry",
+          "points": [
+            [344, 347],
+            [375, 425]
+          ],
+          "labelAt": [305, 412],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kobayakawa",
+          "kind": "infantry",
+          "points": [
+            [241, 544],
+            [313, 516]
+          ],
+          "labelAt": [275, 573],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Mōri, Kikkawa",
+          "kind": "infantry",
+          "points": [
+            [925, 463],
+            [975, 463]
+          ],
+          "labelAt": [935, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Fukushima",
+          "kind": "infantry",
+          "points": [
+            [438, 375],
+            [463, 338]
+          ],
+          "labelAt": [505, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Tōdō, Kyōgoku",
+          "kind": "infantry",
+          "points": [
+            [534, 306],
+            [539, 353]
+          ],
+          "labelAt": [640, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Kuroda to Ii",
+          "kind": "infantry",
+          "points": [
+            [556, 109],
+            [572, 241]
+          ],
+          "labelAt": [650, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ieyasu",
+          "kind": "infantry",
+          "points": [
+            [844, 184],
+            [938, 144]
+          ],
+          "labelAt": [900, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battle at 8 a.m."
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [250, 506],
+            [241, 431],
+            [256, 363]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 418"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [350, 381],
+            [319, 356],
+            [300, 325]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 418"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [175, 463],
+            [138, 344],
+            [188, 266],
+            [284, 244]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 418"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Shimazu",
+          "points": [
+            [400, 163],
+            [500, 206],
+            [619, 281],
+            [694, 400]
+          ],
+          "labelAt": [600, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 418–419"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [353, 72],
+            [319, 56],
+            [288, 44]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 418"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Ieyasu has shots fired at Kobayakawa, who now turns on Ōtani. Ōtani throws his first men back twice. Then Wakisaka, Ogawa and two others on his flank change sides as well, and Ōtani kills himself. Kobayakawa's main body sweeps round behind Ukita, and the western line breaks. Shimazu, left alone, cuts his way out with seventy horsemen (Murdoch pp. 418–419). Murdoch does not draw his road. The study also reports the view of Shiramine Jun, through Turnbull, that the defection came at the start and that the shots are a legend."
+    }
+  ]
+}

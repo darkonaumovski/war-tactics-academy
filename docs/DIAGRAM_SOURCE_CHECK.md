@@ -1,0 +1,130 @@
+# Diagram source check (batch D11)
+
+Source check of 20 December 2026 for `docs/BATTLE_DIAGRAM_SCAN.md`. After batches D0–D10, 121 of the 189 studies have a sourced battle diagram. This check looks for a plan for each of the other 68. Nothing on the site changes.
+
+## What was checked
+
+Every plan named below was opened and looked at, page by page, on the Internet Archive. A page given as "n30" is the image number in the scan, for plates without a printed page number. The round's rule still holds: a diagram needs a plan, and the studies' texts alone are not enough.
+
+Each study falls in one of three groups:
+
+- **Ready**: a plan shows the ground and where the forces stood or moved.
+- **Partial**: a map shows the ground, but not the forces, or only a part of the action.
+- **None**: no readable plan was found.
+
+| Collection           | Ready  | Partial | None   | Total  |
+| -------------------- | ------ | ------- | ------ | ------ |
+| Alexander            | 8      | 0       | 0      | 8      |
+| Rome                 | 4      | 1       | 6      | 11     |
+| Other wars, 490–1954 | 15     | 3       | 17     | 35     |
+| Serbian Front        | 5      | 6       | 3      | 14     |
+| **Total**            | **32** | **10**  | **26** | **68** |
+
+The scan of 12 December expected about 70 studies to rest on texts alone. Nearly half of them do have a plan.
+
+## Ready: 32 studies
+
+### Alexander
+
+| Study                 | Plan                                                                                                              | Note                                                             |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Thebes, 335 BCE       | Dodge, [_Alexander_ I](https://archive.org/details/alexanderhistory01dodg), p. 213                                | City, Cadmea and roads; the camps follow Dodge's text            |
+| Halicarnassus         | Dodge I, pp. 263 and 265; [Kromayer–Veith](https://archive.org/details/kromayerveithschlachtenatlas), n154, inset | The best attested of the sieges here: two independent plans      |
+| Tyre                  | Dodge I, p. 329; Kromayer–Veith, n156, insets 1 and 2                                                             | Both show the island and the mole; the second also the fleets    |
+| Gaza, 332 BCE         | Dodge I, p. 344                                                                                                   | Simple: the town, the mounds and the Macedonian lines            |
+| Persian Gate          | Dodge, [_Alexander_ II](https://archive.org/details/alexanderhistory02dodg), p. 402                               | The site is disputed, so the ground must be marked conjectural   |
+| Jaxartes              | Dodge II, p. 475                                                                                                  | A scheme of the crossing and the Scythian circle, without scale  |
+| Sogdian Rock          | Dodge II, p. 501                                                                                                  | The rock has not been located; Dodge's plan is an interpretation |
+| Mallian town, 325 BCE | Dodge II, p. 596 (the campaign) and p. 602 (the battle before the town, which he calls "The 'City of the Malli'") | The town's site is uncertain                                     |
+
+### Rome
+
+| Study        | Plan                                                                                                           | Note                                                                                                                                                               |
+| ------------ | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Ticinus      | Dodge, [_Hannibal_ I](https://archive.org/details/hannibalhistoryo01dodg), p. 252                              | Both lines and the Numidian ride round the flanks                                                                                                                  |
+| New Carthage | Dodge, [_Hannibal_ II](https://archive.org/details/hannibalhistoryo02dodg), p. 502; Kromayer–Veith, n24, inset | City, lagoon, camp and fleet                                                                                                                                       |
+| Baecula      | Kromayer–Veith, n58, map 1                                                                                     | Camps, hill and both attacks. Dodge's "Battle of Baecula" (II, p. 568) is the battle of 206, which the site calls Ilipa, so it must **not** be used for this study |
+| Actium       | Kromayer–Veith, n106, map 9                                                                                    | Camps, strait and both fleets                                                                                                                                      |
+
+### Other wars
+
+| Study          | Plan                                                                                                                                                                                                         | Note                                                                                                                                        |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Marathon       | Grundy, [_The Great Persian War_](https://archive.org/details/greatpersianwari00grunuoft), n190; Kromayer–Veith, n134, maps 1 and 2                                                                          | The two disagree on the lines, and Kromayer–Veith draws three hypotheses: a case for the dispute switch                                     |
+| Dara           | Oman, [_A History of the Art of War_](https://archive.org/details/historyofartofwa00omanuoft) (1898), plate I, n48                                                                                           | Trench, both lines and the two flank attacks                                                                                                |
+| Hastings       | George, [_Battles of English History_](https://archive.org/details/battlesofenglish00georuoft), map II, p. 18                                                                                                | The ridge, the English line and the standard                                                                                                |
+| Arsuf          | Oman, plate IX, n346                                                                                                                                                                                         | Full order of both armies between the forest and the sea                                                                                    |
+| Mohi           | Strakosch-Grassmann, [_Der Einfall der Mongolen in Mitteleuropa_](https://archive.org/details/DerEinfallDerMongolenInMitteleuropa) (1893), map IV, n244                                                      | The Sajó, the Hungarian camp and the Mongol routes                                                                                          |
+| Agincourt      | George, map VI, p. 86                                                                                                                                                                                        | Both lines between the two woods                                                                                                            |
+| Constantinople | Pears, [_The Destruction of the Greek Empire_](https://archive.org/details/destructionofgr00pearuoft), n375                                                                                                  | The Ottoman divisions in the last days of the siege; the ships taken overland need the text                                                 |
+| Panipat        | Rushbrook Williams, [_An Empire Builder of the Sixteenth Century_](https://archive.org/details/empirebuilderofs00rush), p. 131                                                                               | Two positions, without scale                                                                                                                |
+| Sekigahara     | Murdoch, [_A History of Japan_ II](https://archive.org/details/historyofjapan02murd), n438                                                                                                                   | Commanders named at 8 a.m., with the contingents that changed sides marked separately                                                       |
+| Breitenfeld    | Dodge, [_Gustavus Adolphus_](https://archive.org/details/gustavusadolphus01dodg), pp. 249, 262 and 267                                                                                                       | Ground, both lines and the second phase                                                                                                     |
+| Blenheim       | Taylor, [_The Wars of Marlborough_ I](https://archive.org/details/warsofmarlboroug01tayl), n255                                                                                                              | A scaled map with both armies                                                                                                               |
+| Leuthen        | Prussian General Staff, [_Die Kriege Friedrichs des Großen_, part 3, vol. 6](https://archive.org/details/diekriegefriedrit3b6prus), n227 and n228                                                            | The finest plans in this check: two phases on the same surveyed ground                                                                      |
+| Saratoga       | Burgoyne, [_A State of the Expedition from Canada_](https://archive.org/details/stateofexpeditio00burg), n232 and n236                                                                                       | British engineers' plans of 19 September and 7 October; the American side is less certain                                                   |
+| Assaye         | Fortescue, [_A History of the British Army_ V](https://archive.org/details/historyofbritisharm05fort), n468                                                                                                  | The opening of the British attack and the change of the Maratha front                                                                       |
+| Tsushima       | Klado, [_The Battle of the Sea of Japan_](https://archive.org/details/battleofseaofjap00klad), p. 213; Ballard, [_The Influence of the Sea_](https://archive.org/details/influenceofseaon00balluoft), p. 274 | A plan of the whole battle "prepared by an eye-witness" in the Russian cruiser division, and a diagram of Togo's turn marked "not to scale" |
+
+### Serbian Front
+
+| Study                    | Plan                                                                                                                                                                                                                    | Note                                                                                                     |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Cer                      | [_The Times History of the War_ II](https://archive.org/details/timeshistoryofwa02londuoft), pp. 296–297 and 308                                                                                                        | Both armies day by day from 16 to 19 August; the book calls it the battle of the Jadar                   |
+| Kolubara                 | [_The Times History_ III](https://archive.org/details/timeshistoryofwa03lond), pp. 380–381; Falls, [_Military Operations, Macedonia_ I](https://archive.org/details/military-operations-macedonia-vol-1), sketch 1, n30 | Serbian lines of 2, 5, 8 and 10 December, and an official sketch of 3 December with the counteroffensive |
+| Invasion of Serbia, 1915 | [_The Times History_ VII](https://archive.org/details/timeshistoryofwa07londuoft), p. 377                                                                                                                               | The situation on 21 October 1915, at small scale                                                         |
+| Monastir                 | Falls I, sketch 7, n208                                                                                                                                                                                                 | The stages of the Allied advance, 20 August to 19 November 1916                                          |
+| Dobro Pole               | Falls, [_Military Operations, Macedonia_ II](https://archive.org/details/military-operations-macedonia-vol-2), sketches 5 and 7, n154 and n192                                                                          | The plan of the break-through, and the Bulgarian positions from 15 to 25 September                       |
+
+The _Times History_ was written during the war, from Serbian and Allied reports. Its troop lines need checking against Falls, and the diagrams would say so.
+
+## Partial: 10 studies
+
+| Study                 | What exists                                                                                                                                                    | What is missing                                                                                                                                                                                                 |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Jerusalem, 70 CE      | G. A. Smith, [_Jerusalem_ II](https://archive.org/details/cu31924083674154), map XIII, n531: the city of the Herodian period and its walls                     | The Roman camps, mounds and the wall of siege                                                                                                                                                                   |
+| Hattin                | Oman, plate X, n364: the ground from Saffuriya's road to Tiberias                                                                                              | Both armies                                                                                                                                                                                                     |
+| Sedan                 | Pflugk-Harttung (ed.), [_The Franco-German War_](https://archive.org/details/francogermanwar00sonngoog), p. 236: the ground round the town                     | The troops. The German staff history's volumes found have lost their folded maps                                                                                                                                |
+| Adwa                  | Ximenes, [_Sul campo di Adua_](https://archive.org/details/sulcampodiaduad00ximegoog), n232: the sketch given to the Italian officers on the eve of the battle | Troop positions. The sketch itself is part of the story, because Ximenes suggests that Albertone did not find the hill of Kidane Meret where it was drawn. The book's battle plan (n330) is cut off in the scan |
+| Syrmia, 1914          | _The Times History_ II, p. 292: the Save and the frontier                                                                                                      | The Serbian crossing and advance                                                                                                                                                                                |
+| Drina, 1914           | _The Times History_ III, p. 372: a hill map of the second invasion between Krupanj and Ljubovija                                                               | The troops, and the rest of the river                                                                                                                                                                           |
+| Belgrade, 1915        | _The Times History_ VII, p. 377                                                                                                                                | Everything at city scale: the crossings and the streets                                                                                                                                                         |
+| Serbian retreat, 1915 | The same map, and the Serbian campaign map in Buchan, [_A History of the Great War_ II](https://archive.org/details/historyofgreatwa02buch_0), n418            | The columns and their routes over the mountains                                                                                                                                                                 |
+| Kajmakčalan           | Falls I, sketch 7, n208: the mountain, with the Allied front on 14 September and on 7 October 1916                                                             | The fight for the summit in between, and the Bulgarian trenches                                                                                                                                                 |
+| Liberation of Serbia  | Falls II, sketch 10, n286: the armies on 30 September 1918                                                                                                     | The advance in October, from Skopje to Belgrade                                                                                                                                                                 |
+
+## None: 26 studies
+
+- **Korea, 1592–1598 (8):** Okpo, Sacheon, Danghangpo, Hansan Island, Busan, Chilcheollyang, Myeongnyang and Noryang. Murdoch has one map of the whole peninsula (n340), and Ballard's list of plans has none for this war. Underwood's _Korean Boats and Ships_ is on the Archive for lending only.
+- **Rome (6):** Carrhae, the Teutoburg Forest, Watling Street, the Milvian Bridge, Adrianople and the Catalaunian Plains. Kromayer and Veith planned a map of Carrhae (Roman section, map 14), but it is missing from the scan. Nineteenth-century books on the Teutoburg Forest were written before the finds at Kalkriese, so their plans would mislead. The sites of Watling Street and the Catalaunian Plains are unknown.
+- **Asia and the Middle East (8):** Red Cliffs, Yarmouk, Yehuling, Ain Jalut, Nagashino, Pratapgad, Karnal and Dien Bien Phu. Irvine's and Sarkar's texts on Karnal name no plan, and Giap's book has photographs but no map.
+- **Rymnik:** Petrushevsky's life of Suvorov has only a map of the whole theatre (n502).
+- **Serbian Front (3):** Romanija, Mojkovac and the Toplica uprising.
+
+These studies keep the "Conceptual schematic · not to scale" panel. Their text stays the evidence.
+
+## Sources that did not help
+
+- **Kausler, _Atlas der merkwürdigsten Schlachten_ (1831).** Its list covers Marathon, Hastings, Agincourt, Breitenfeld, Blenheim and Leuthen, but the three copies sampled on the Archive hold only the text, without the plates.
+- **_Österreich-Ungarns letzter Krieg_, the Austrian official history.** This is the best source for the Serbian Front. Volume III lists separate maps of the Danube crossing, with an inset for the capture of Belgrade, and of every stage of the 1915 campaign. Volume IV lists sketches of the conquest of Montenegro. The Archive's copies of volumes III and IV have an empty map pocket.
+- **The Upper Austrian State Library's digital collection** lists the same work. Its `robots.txt` excludes AI tools, including Claude Code, so the check stopped there after its home page and one search page. Whether its copy has the maps is not known.
+- **Maps in separate cases.** The large maps that go with Falls's two volumes are not in the scans. Only the sketches bound in the text are.
+
+## Proposed batches
+
+| Batch | Contents                                                                                                         | Studies |
+| ----- | ---------------------------------------------------------------------------------------------------------------- | ------- |
+| E1    | Alexander: Thebes, Halicarnassus, Tyre, Gaza, the Persian Gate, the Jaxartes, the Sogdian Rock, the Mallian town | 8       |
+| E2    | Ancient and medieval: Marathon, the Ticinus, New Carthage, Baecula, Actium, Dara, Arsuf, Mohi                    | 8       |
+| E3    | 1066–1757: Hastings, Agincourt, Constantinople, Panipat, Sekigahara, Breitenfeld, Blenheim, Leuthen              | 8       |
+| E4    | Saratoga, Assaye, Tsushima, and the Serbian Front: Cer, Kolubara, the invasion of 1915, Monastir, Dobro Pole     | 8       |
+| E5    | Only if you decide so: the ten partial studies                                                                   | 10      |
+
+After E1–E4, 153 of the 189 studies would have a sourced diagram.
+
+## Decisions for you
+
+1. **Draw E1–E4?** Recommended. Every one of these 32 has a plan that was opened and read.
+2. **The ten partial studies.** Their ground could be drawn from a map and their troops placed from the text, marked conjectural. That bends the rule against diagrams from texts alone. Recommended: leave them until E1–E4 are done, then decide case by case. Sedan, Hattin, Jerusalem and Adwa have the best ground.
+3. **The Austrian maps.** You can open the library's site yourself. If its copy has the map supplements for 1914 and 1915 and you save them to your computer, they could settle Drina, Syrmia, Romanija, Belgrade and the retreat.
+4. **The 26 without a plan** keep their schematic.

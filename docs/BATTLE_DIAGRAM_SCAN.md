@@ -295,3 +295,5 @@ These are American official histories, so the German and Japanese positions are 
 - **Berlin 1945** on map 42. The fighting inside the city is far smaller than the scale can show.
 
 These are American and British official histories written largely from German records, so the Soviet, Polish and French sides are drawn less closely.
+
+**D11, source check, done.** The 68 studies still without a diagram were checked one by one; the results are in `docs/DIAGRAM_SOURCE_CHECK.md`. A plan good enough to draw exists for 32 of them, only a part of one for 10, and none for 26. The check proposes four drawing batches of eight studies each (E1–E4) and leaves the ten partial studies for a decision. No diagram was added in this batch.

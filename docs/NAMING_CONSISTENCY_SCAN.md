@@ -146,6 +146,8 @@ Each batch is a commit shown for approval first, as before; the source rule (`do
 
 ## Decisions needed before N0
 
+Batch N1 (21 December 2026) changed 234 strings outside the diagrams to the house forms, settled Gallieni, Sébastiani and Malmedy from sources, and found that every alternative name standing without its house form names a different place (the Sambre at Ligny, Châlons in 1814 and 1870, Edirne as the Ottoman capital); the diagrams' 177 remain for N2.
+
 All five were taken as proposed on 21 December 2026 and are written into `docs/NAMING_STYLE.md` (batch N0): the twentieth-century rule for Japanese order stays, the simple English forms are used, diacritics are kept by language with English exonyms where the site uses them, CE follows rule 4, and the six roles are adopted, an unexplained link being given a sentence first where a cited source supports one.
 
 1. **Japanese order.** Keep the written rule (Western order for the twentieth century) and change Tōgō, Yamamoto, Nagumo and Kuribayashi where they break it, or move the line to 1868 and change the three profiles instead.

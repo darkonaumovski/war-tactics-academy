@@ -2237,7 +2237,7 @@ export const slimVolume: LeadershipVolume = {
         },
         {
           title: "Optimism above",
-          text: "The doubts reached Tokyo and were not heard. Kirby writes that on 15 May 1944, when Hata, returning to Tokyo from a tour of the southern fronts with grave doubts, began his report to Tojo by saying that the Imphal operations stood little chance of success, Tojo stopped him and changed the subject. On 5 June Kawabe, Mutaguchi’s superior, urged him to continue. The monograph records that when Mutaguchi himself reported on 26 June that withdrawal was necessary, the Burma Area Army at first urged him to go on, because no order to suspend had come from above; only then did Kawabe propose suspension, which Tokyo and the Southern Army approved, and the orders were issued on 4 July.",
+          text: "The doubts reached Tokyo and were not heard. Kirby writes that on 15 May 1944, when Hata, returning to Tokyo from a tour of the southern fronts with grave doubts, began his report to Tōjō by saying that the Imphal operations stood little chance of success, Tōjō stopped him and changed the subject. On 5 June Kawabe, Mutaguchi’s superior, urged him to continue. The monograph records that when Mutaguchi himself reported on 26 June that withdrawal was necessary, the Burma Area Army at first urged him to go on, because no order to suspend had come from above; only then did Kawabe propose suspension, which Tokyo and the Southern Army approved, and the orders were issued on 4 July.",
           evidence: "fact",
           refs: [
             { source: 2, locator: "ch. XXIV" },
@@ -2282,7 +2282,7 @@ export const slimVolume: LeadershipVolume = {
           who: "S. Woodburn Kirby",
           stake:
             "The British official historian, using Japanese as well as British records.",
-          says: "Tojo stopped the report that the operation had little chance; Sato’s fears were well founded.",
+          says: "Tōjō stopped the report that the operation had little chance; Sato’s fears were well founded.",
           refs: [{ source: 2, locator: "ch. XXIII, XXIV" }],
         },
       ],
@@ -2375,11 +2375,11 @@ export const slimVolume: LeadershipVolume = {
         },
         {
           prompt:
-            "What happened when Hata began his report to Tojo on 15 May 1944 by saying the Imphal operations stood little chance of success?",
+            "What happened when Hata began his report to Tōjō on 15 May 1944 by saying the Imphal operations stood little chance of success?",
           choices: [
-            "Tojo ordered the operation halted.",
-            "Tojo stopped him and changed the subject.",
-            "Tojo sent reinforcements.",
+            "Tōjō ordered the operation halted.",
+            "Tōjō stopped him and changed the subject.",
+            "Tōjō sent reinforcements.",
           ],
           answer: 1,
           explanation: "Kirby records the scene from Japanese sources.",

@@ -738,7 +738,7 @@ export const warDetails: Record<string, WarDetails> = {
       "Syria, Palestine, Egypt, Anatolia and the eastern Mediterranean.",
     developments: t(
       ["634", "Battle of Ajnadayn (traditional date)"],
-      ["636", "Battle of the Yarmuk"],
+      ["636", "Battle of the Yarmouk"],
       ["637/638", "Jerusalem capitulates"],
       ["640–642", "Conquest of Egypt"],
       [
@@ -753,7 +753,7 @@ export const warDetails: Record<string, WarDetails> = {
           "al-Baladhuri, The Origins of the Islamic State (Kitab Futuh al-Buldan), trans. Philip K. Hitti, vol. 1 (New York: Columbia University, 1916)",
         url: "https://archive.org/details/originsofislamic01albauoft",
         publisher: "Internet Archive",
-        note: "The ninth-century Arabic history of the conquests in full translation. Its part on Syria follows Khalid ibn al-Walid’s march, the battles of Ajnadayn, Fihl and Marj al-Suffar, the taking of Damascus and Hims, and the Yarmuk, in short reports each passed down through named narrators, which often disagree. Hitti’s introduction explains that method.",
+        note: "The ninth-century Arabic history of the conquests in full translation. Its part on Syria follows Khalid ibn al-Walid’s march, the battles of Ajnadayn, Fihl and Marj al-Suffar, the taking of Damascus and Hims, and the Yarmouk, in short reports each passed down through named narrators, which often disagree. Hitti’s introduction explains that method.",
       },
       {
         title: "Yarmuk (Encyclopaedia Judaica, 2nd ed.)",
@@ -866,7 +866,7 @@ export const warDetails: Record<string, WarDetails> = {
   },
   "mongol-jin": {
     participants: [
-      "Mongol Empire under Chinggis Khan",
+      "Mongol Empire under Genghis Khan",
       "Jin dynasty (Jurchen) of northern China",
       "Qara Kitat (Khitan) and Jurchen troops in Jin service",
     ],
@@ -890,7 +890,7 @@ export const warDetails: Record<string, WarDetails> = {
         title: "The Secret History of the Mongols, trans. Igor de Rachewiltz",
         url: "https://archive.org/details/the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
         publisher: "Western Washington University, 2015 (Internet Archive)",
-        note: "The Mongols’ own thirteenth-century account of Chinggis Khan’s rise, in the shorter edition of de Rachewiltz’s translation. Its sections on the Jin war tell the campaign of 1211 and the siege of Zhongdu, with a Jin minister urging submission because the Mongols had crushed the Jin’s best troops.",
+        note: "The Mongols’ own thirteenth-century account of Genghis Khan’s rise, in the shorter edition of de Rachewiltz’s translation. Its sections on the Jin war tell the campaign of 1211 and the siege of Zhongdu, with a Jin minister urging submission because the Mongols had crushed the Jin’s best troops.",
       },
       {
         title: "Yuan Shi 119, biography of Muqali, in Chinese",
@@ -976,7 +976,7 @@ export const warDetails: Record<string, WarDetails> = {
           "Rashid al-Din, Jamiʿ al-Tawarikh: the battle of ʿAyn Jalut (trans. W. M. Thackston)",
         url: "https://deremilitari.org/2013/03/jumiut-tawarikh-the-battle-of-ayn-jalut-september-8-1260/",
         publisher: "De Re Militari",
-        note: "The account of the Ilkhans’ own historian, written in Persian in the early fourteenth century, in Thackston’s translation: the Mongol side of the defeat, ending on Ket Buqa’s devotion and Hülegü’s favour to those he left.",
+        note: "The account of the Ilkhans’ own historian, written in Persian in the early fourteenth century, in Thackston’s translation: the Mongol side of the defeat, ending on Kitbuqa’s devotion and Hulagu’s favour to those he left.",
       },
       {
         title:
@@ -989,7 +989,7 @@ export const warDetails: Record<string, WarDetails> = {
         title: "Baybars I",
         url: "https://www.britannica.com/biography/Baybars-I",
         publisher: "Encyclopaedia Britannica (Hassanein Muhammad Rabie)",
-        note: "A biography of the Mamluk commander who led the vanguard at Ayn Jalut, then killed Qutuz and took the throne. It carries the conflict beyond 1260: Baybars rebuilt the Syrian fortresses and fought the Mongols of Persia in nine battles during his seventeen-year reign.",
+        note: "A biography of the Mamluk commander who led the vanguard at Ain Jalut, then killed Qutuz and took the throne. It carries the conflict beyond 1260: Baybars rebuilt the Syrian fortresses and fought the Mongols of Persia in nine battles during his seventeen-year reign.",
       },
     ],
   },
@@ -2314,7 +2314,7 @@ export const warDetails: Record<string, WarDetails> = {
       ["December 1946", "War begins in Hanoi"],
       ["1950", "Border campaign; French posts on the Chinese frontier lost"],
       ["1951", "Viet Minh assaults in the Red River Delta repulsed"],
-      ["March–May 1954", "Siege of Điện Biên Phủ"],
+      ["March–May 1954", "Siege of Dien Bien Phu"],
       ["July 1954", "Geneva agreements"],
     ),
     bibliography: [

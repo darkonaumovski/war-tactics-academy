@@ -1716,7 +1716,7 @@ export const napoleonVolume: LeadershipVolume = {
           "Paid for by the men who marched, and studied by enemies by 1813.",
       },
       moment: {
-        text: "At the end of July 1796 reports reached Bonaparte one after another. Masséna had been driven back, the enemy had appeared near Verona, a French general had been beaten at Salo, and the Austrians were in Brescia on his line of communication. He was besieging Mantua, the prize of the campaign, and its fall was thought to be close. He ordered the siege raised, told Sérurier to burn the siege train if necessary, and gathered everything he had in a central position.",
+        text: "At the end of July 1796 reports reached Bonaparte one after another. Masséna had been driven back, the enemy had appeared near Verona, a French general had been beaten at Salò, and the Austrians were in Brescia on his line of communication. He was besieging Mantua, the prize of the campaign, and its fall was thought to be close. He ordered the siege raised, told Sérurier to burn the siege train if necessary, and gathered everything he had in a central position.",
         evidence: "fact",
         refs: [
           { source: 0, locator: "“La manoeuvre de Castiglione”" },
@@ -1733,7 +1733,7 @@ export const napoleonVolume: LeadershipVolume = {
         },
         {
           title: "Castiglione: what was given up",
-          text: "Having raised the siege, he left rearguards to hold Wurmser on the Mincio and took his main force against Quasdanovich, who was scattered and was beaten at Lonato and Salo. Then he brought it all back against Wurmser and defeated him at Castiglione on 5 August. Britannica attributes the unexpected success both to the sacrifice of the investment of Mantua and to the extraordinarily hard marching his strategy demanded. The Fondation’s article, which calls Castiglione the perfect type of a Napoleonic battle, adds that the victorious army was worn out by eight days of excessive marches and could not pursue.",
+          text: "Having raised the siege, he left rearguards to hold Wurmser on the Mincio and took his main force against Quasdanovich, who was scattered and was beaten at Lonato and Salò. Then he brought it all back against Wurmser and defeated him at Castiglione on 5 August. Britannica attributes the unexpected success both to the sacrifice of the investment of Mantua and to the extraordinarily hard marching his strategy demanded. The Fondation’s article, which calls Castiglione the perfect type of a Napoleonic battle, adds that the victorious army was worn out by eight days of excessive marches and could not pursue.",
           evidence: "fact",
           refs: [
             { source: 0, locator: "“La manoeuvre de Castiglione”" },

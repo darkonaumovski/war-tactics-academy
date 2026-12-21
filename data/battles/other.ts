@@ -140,7 +140,7 @@ export const otherRows: Row[] = [
     "mongol-jin",
     "Campaign of 1211 against the Jin",
     "Mongol Empire|Jin dynasty",
-    "Chinggis Khan’s army broke the Jin field army at Yehuling and pursued it to the Hui river, opening the way toward the Jin capital, Zhongdu.",
+    "Genghis Khan’s army broke the Jin field army at Yehuling and pursued it to the Hui river, opening the way toward the Jin capital, Zhongdu.",
     "Mongol victory",
     "Command & morale",
   ],

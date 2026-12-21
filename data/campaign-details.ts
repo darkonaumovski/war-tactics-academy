@@ -1536,7 +1536,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Bussaco and the Lines of Torres Vedras",
-        text: "In 1810 Masséna invaded Portugal with three corps. Wellington had ordered the country in front of him emptied and had secretly fortified the hills north of Lisbon. At Bussaco on 27 September Masséna attacked the ridge head-on and was beaten off; he turned it the next day, and Wellington fell back into the Lines. Masséna reconnoitred them, judged them too strong to attack, and stayed before them until hunger drove him back to Santarem in November.",
+        text: "In 1810 Masséna invaded Portugal with three corps. Wellington had ordered the country in front of him emptied and had secretly fortified the hills north of Lisbon. At Bussaco on 27 September Masséna attacked the ridge head-on and was beaten off; he turned it the next day, and Wellington fell back into the Lines. Masséna reconnoitred them, judged them too strong to attack, and stayed before them until hunger drove him back to Santarém in November.",
         evidence: "fact",
         studies: ["bussaco-torres-vedras-1810"],
         refs: [{ source: 4, locator: "pp. 341–481" }, { source: 1 }],
@@ -2614,7 +2614,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Into Lithuania",
-        text: "The Grande Armée crossed the Niemen near Kovno at the end of June and took Vilna. The 1911 Britannica describes the damage done in the first days: green fodder gave the horses colic and cost the mounted arms a third of their strength in ten days, men died of sunstroke and straggling began. Supplies from Danzig were lost to British cruisers or used up by the transport horses, and the troops lived by marauding. Jerome, slow at Grodno, let Bagration’s Second Army escape and gave up his command. Barclay fell back to the camp at Drissa and then to Vitebsk, refusing battle each time the French closed. The Britannica reckons that in five weeks the army had lost at least a third of its strength.",
+        text: "The Grande Armée crossed the Niemen near Kovno at the end of June and took Vilna. The 1911 Britannica describes the damage done in the first days: green fodder gave the horses colic and cost the mounted arms a third of their strength in ten days, men died of sunstroke and straggling began. Supplies from Danzig were lost to British cruisers or used up by the transport horses, and the troops lived by marauding. Jérôme, slow at Grodno, let Bagration’s Second Army escape and gave up his command. Barclay fell back to the camp at Drissa and then to Vitebsk, refusing battle each time the French closed. The Britannica reckons that in five weeks the army had lost at least a third of its strength.",
         evidence: "fact",
         studies: [],
         refs: [
@@ -3244,7 +3244,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Germany looks east",
-        text: "The German army’s main effort in 1915 was in the east, where it broke through at Gorlice-Tarnów and drove the Russians far back. In the west it stood on the defensive. Falkenhayn wrote at the end of the year that he had been forced to give up hope of an offensive in the west and to be satisfied with holding the line, a defence he called brilliantly successful.",
+        text: "The German army’s main effort in 1915 was in the east, where it broke through at Gorlice–Tarnów and drove the Russians far back. In the west it stood on the defensive. Falkenhayn wrote at the end of the year that he had been forced to give up hope of an offensive in the west and to be satisfied with holding the line, a defence he called brilliantly successful.",
         evidence: "fact",
         studies: [],
         refs: [{ source: 0 }, { source: 1 }],
@@ -3279,7 +3279,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Bulgaria chooses a side",
-        text: "Both coalitions courted Bulgaria in 1915, and Hall explains why the Central Powers won: the Entente could not promise Macedonia, Serbia’s prize from the Balkan Wars, while Germany and Austria-Hungary could offer it at once. With the Allies failing at Gallipoli and the Russians retreating after Gorlice-Tarnów, Bulgaria signed with the Central Powers on 6 September 1915, gaining the lower Maritsa valley from the Ottomans as well, and mobilized on the 15th. Tasić writes that Serbia proposed to strike before Bulgarian mobilization was complete, but the western Allies refused.",
+        text: "Both coalitions courted Bulgaria in 1915, and Hall explains why the Central Powers won: the Entente could not promise Macedonia, Serbia’s prize from the Balkan Wars, while Germany and Austria-Hungary could offer it at once. With the Allies failing at Gallipoli and the Russians retreating after Gorlice–Tarnów, Bulgaria signed with the Central Powers on 6 September 1915, gaining the lower Maritsa valley from the Ottomans as well, and mobilized on the 15th. Tasić writes that Serbia proposed to strike before Bulgarian mobilization was complete, but the western Allies refused.",
         evidence: "fact",
         studies: [],
         refs: [{ source: 2 }, { source: 3 }, { source: 0 }],
@@ -3369,7 +3369,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The Somme",
-        text: "After a week-long bombardment by 1,537 guns, spread too thinly and firing many defective shells, the infantry attacked on 1 July. South of the river, and on the southern British sector, the attackers took their objectives; to the north British units were cut down by machine guns and pre-registered artillery. The British lost about 57,000 men that day, the French around 1,600. Philpott traces four phases after it: a July advance and a night attack on 14 July, a grinding summer struggle for the woods and villages of the ridge, a renewed offensive under Foch’s coordination in September in which tanks were first used at Flers-Courcelette and Thiepval fell, and a final phase of mud-bound attacks that ended with the capture of Beaumont-Hamel in November.",
+        text: "After a week-long bombardment by 1,537 guns, spread too thinly and firing many defective shells, the infantry attacked on 1 July. South of the river, and on the southern British sector, the attackers took their objectives; to the north British units were cut down by machine guns and pre-registered artillery. The British lost about 57,000 men that day, the French around 1,600. Philpott traces four phases after it: a July advance and a night attack on 14 July, a grinding summer struggle for the woods and villages of the ridge, a renewed offensive under Foch’s coordination in September in which tanks were first used at Flers–Courcelette and Thiepval fell, and a final phase of mud-bound attacks that ended with the capture of Beaumont-Hamel in November.",
         evidence: "fact",
         studies: ["somme"],
         refs: [{ source: 1 }, { source: 0 }],
@@ -4226,7 +4226,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The Coral Sea",
-        text: "A United States force built around the carriers Lexington and Yorktown entered the Coral Sea to meet it. On 7 May American aircraft sank the light carrier Shoho within fifteen minutes; on 8 May the two carrier forces found each other and struck simultaneously, badly damaging the Shokaku and damaging the Yorktown, while the Lexington, wrecked by fires and explosions, had to be abandoned. Short of air cover and pilots, the invasion force turned back, and the losses at Midway in June made the Japanese give up a seaborne landing at Port Moresby.",
+        text: "A United States force built around the carriers Lexington and Yorktown entered the Coral Sea to meet it. On 7 May American aircraft sank the light carrier Shōhō within fifteen minutes; on 8 May the two carrier forces found each other and struck simultaneously, badly damaging the Shōkaku and damaging the Yorktown, while the Lexington, wrecked by fires and explosions, had to be abandoned. Short of air cover and pilots, the invasion force turned back, and the losses at Midway in June made the Japanese give up a seaborne landing at Port Moresby.",
         evidence: "fact",
         studies: ["coral-sea"],
         refs: [{ source: 0 }],
@@ -4282,7 +4282,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "4 June",
-        text: "On the morning of 4 June Marine dive bombers from Midway and the Hornet’s torpedo squadron attacked the Japanese carriers without success. At about 10.20 the dive bombers of the Enterprise and Yorktown hit the Soryu three times, the Akagi twice and the Kaga four times, while the Akagi and Kaga had forty and thirty aircraft aboard. Aircraft from the undamaged Hiryu then struck the Yorktown, and that afternoon American aircraft found and sank the Hiryu. With all four carriers of his striking force lost, Yamamoto abandoned the operation; on 6 June dive bombers sank the cruiser Mikuma.",
+        text: "On the morning of 4 June Marine dive bombers from Midway and the Hornet’s torpedo squadron attacked the Japanese carriers without success. At about 10.20 the dive bombers of the Enterprise and Yorktown hit the Sōryū three times, the Akagi twice and the Kaga four times, while the Akagi and Kaga had forty and thirty aircraft aboard. Aircraft from the undamaged Hiryū then struck the Yorktown, and that afternoon American aircraft found and sank the Hiryū. With all four carriers of his striking force lost, Yamamoto abandoned the operation; on 6 June dive bombers sank the cruiser Mikuma.",
         evidence: "fact",
         studies: ["midway"],
         refs: [{ source: 0 }],
@@ -4387,7 +4387,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Night battles at sea",
-        text: "The Survey follows the naval battles that decided the island’s supply: the Eastern Solomons in August, where American carrier aircraft sank the light carrier Ryujo; Cape Esperance on the night of 11–12 October, where an American cruiser force surprised a Japanese squadron; the Santa Cruz Islands on 26 October, where the Hornet was lost and the Shokaku was hit; and the naval battle of Guadalcanal of 12–15 November, after which the Japanese gave up all plans to retake the island. Lacking landing craft, they had to send reinforcements in small groups that were destroyed piecemeal.",
+        text: "The Survey follows the naval battles that decided the island’s supply: the Eastern Solomons in August, where American carrier aircraft sank the light carrier Ryūjō; Cape Esperance on the night of 11–12 October, where an American cruiser force surprised a Japanese squadron; the Santa Cruz Islands on 26 October, where the Hornet was lost and the Shōkaku was hit; and the naval battle of Guadalcanal of 12–15 November, after which the Japanese gave up all plans to retake the island. Lacking landing craft, they had to send reinforcements in small groups that were destroyed piecemeal.",
         evidence: "fact",
         studies: ["guadalcanal"],
         refs: [{ source: 0 }],
@@ -4485,14 +4485,14 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The salient",
-        text: "Inside the bulge, Rokossovskiy’s Central Front alone had dug over 3,000 miles of trenches, and the engineers had laid 400,000 mines; Konev’s Steppe Front stood behind, with further reserves near Orel and Kharkov. Ziemke judges that Zitadelle was not doomed from the start: the assault divisions were in excellent shape with many new tanks, and the Luftwaffe committed about half of its 2,500 first-line aircraft in the East.",
+        text: "Inside the bulge, Rokossovsky’s Central Front alone had dug over 3,000 miles of trenches, and the engineers had laid 400,000 mines; Konev’s Steppe Front stood behind, with further reserves near Orel and Kharkov. Ziemke judges that Zitadelle was not doomed from the start: the assault divisions were in excellent shape with many new tanks, and the Luftwaffe committed about half of its 2,500 first-line aircraft in the East.",
         evidence: "fact",
         studies: ["kursk"],
         refs: [{ source: 0 }],
       },
       {
         title: "Zitadelle",
-        text: "On 5 July the Ninth Army attacked from the north and the Fourth Panzer Army from the south. The Ninth Army broke Rokossovskiy’s first line on the first day but was stalled within a week; in the south the SS panzer corps reached the Psel. On 12 July Soviet fronts attacked the Orel salient behind the Ninth Army, and on 13 July Hitler called off the offensive, alarmed above all by the Allied landing in Sicily three days earlier. Manstein protested that the battle was just reaching its turning point, but Kluge declared that the Ninth Army could not advance again.",
+        text: "On 5 July the Ninth Army attacked from the north and the Fourth Panzer Army from the south. The Ninth Army broke Rokossovsky’s first line on the first day but was stalled within a week; in the south the SS panzer corps reached the Psel. On 12 July Soviet fronts attacked the Orel salient behind the Ninth Army, and on 13 July Hitler called off the offensive, alarmed above all by the Allied landing in Sicily three days earlier. Manstein protested that the battle was just reaching its turning point, but Kluge declared that the Ninth Army could not advance again.",
         evidence: "fact",
         studies: ["kursk"],
         refs: [{ source: 0 }],
@@ -4639,8 +4639,8 @@ export const campaignDetails: Record<string, CampaignDetails> = {
         refs: [{ source: 1 }, { source: 6 }],
       },
       {
-        title: "Market-Garden",
-        text: "Antwerp was taken almost intact on 4 September but remained useless while the Germans held the Scheldt estuary. Operation Market-Garden, planned by Montgomery’s 21 Army Group and launched on 17 September with 1,545 transport aircraft and 478 gliders, sent airborne divisions to seize the bridges between Eindhoven and Arnhem and open a corridor for the British 30 Corps to cross the Rhine. It rested, Ballard writes, on three assumptions: weak German defences, a single road able to carry 20,000 vehicles quickly, and good flying weather in autumn. On 25 September some 2,000 men of the British 1st Airborne Division crossed back over the Lower Rhine; the other 7,000 who had fought at Arnhem were dead or missing.",
+        title: "Market Garden",
+        text: "Antwerp was taken almost intact on 4 September but remained useless while the Germans held the Scheldt estuary. Operation Market Garden, planned by Montgomery’s 21 Army Group and launched on 17 September with 1,545 transport aircraft and 478 gliders, sent airborne divisions to seize the bridges between Eindhoven and Arnhem and open a corridor for the British 30 Corps to cross the Rhine. It rested, Ballard writes, on three assumptions: weak German defences, a single road able to carry 20,000 vehicles quickly, and good flying weather in autumn. On 25 September some 2,000 men of the British 1st Airborne Division crossed back over the Lower Rhine; the other 7,000 who had fought at Arnhem were dead or missing.",
         evidence: "fact",
         studies: ["market-garden"],
         refs: [{ source: 2 }],
@@ -5239,7 +5239,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The Helvetii",
-        text: "In 58 BCE the Helvetii burned their towns and set out to find new land in western Gaul. Caesar broke the bridge at Geneva and closed the Rhone, then followed them through the lands of the Aedui, destroyed the canton still on the near bank of the Saône and, when they attacked him on his way to Bibracte for corn, beat them in a battle that lasted into the night. He sent the survivors home so that Germans would not settle their empty land.",
+        text: "In 58 BCE the Helvetii burned their towns and set out to find new land in western Gaul. Caesar broke the bridge at Geneva and closed the Rhône, then followed them through the lands of the Aedui, destroyed the canton still on the near bank of the Saône and, when they attacked him on his way to Bibracte for corn, beat them in a battle that lasted into the night. He sent the survivors home so that Germans would not settle their empty land.",
         evidence: "fact",
         studies: ["bibracte"],
         refs: [{ source: 0, locator: "1.7–28" }, { source: 2 }],
@@ -5879,7 +5879,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
   },
   "conquest-of-syria": {
     summary:
-      "The Muslim conquest of Byzantine Syria in the 630s, decided at the Yarmuk River in 636.",
+      "The Muslim conquest of Byzantine Syria in the 630s, decided at the Yarmouk River in 636.",
     narrative: [
       {
         title: "Into Syria",
@@ -5890,13 +5890,13 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The withdrawal from Hims",
-        text: "Al-Baladhuri says Heraclius assembled Greeks, Syrians, Mesopotamians and Armenians, with the Christian Arabs under Jabalah ibn al-Ayham as his vanguard. The Muslims gave back the tribute they had taken at Hims, saying they were too busy to protect the city; its people answered that they preferred Muslim rule and justice, and the Jews swore by the Torah that no governor of Heraclius would enter. Bunting has Khalid persuade a council of war to unite the scattered Arab forces, and the World History Encyclopedia has them fall back south to the Yarmuk plateau, reinforced from Medina.",
+        text: "Al-Baladhuri says Heraclius assembled Greeks, Syrians, Mesopotamians and Armenians, with the Christian Arabs under Jabalah ibn al-Ayham as his vanguard. The Muslims gave back the tribute they had taken at Hims, saying they were too busy to protect the city; its people answered that they preferred Muslim rule and justice, and the Jews swore by the Torah that no governor of Heraclius would enter. Bunting has Khalid persuade a council of war to unite the scattered Arab forces, and the World History Encyclopedia has them fall back south to the Yarmouk plateau, reinforced from Medina.",
         evidence: "fact",
         studies: ["yarmouk"],
         refs: [{ source: 0 }, { source: 3 }, { source: 1 }],
       },
       {
-        title: "The Yarmuk and after",
+        title: "The Yarmouk and after",
         text: "The battle lasted six days in August 636. Abu Ubaidah ceded the field command to Khalid, who seized the bridge over the Wadi Ruqqad by night and turned the Byzantine left with his massed cavalry. The Encyclopaedia Judaica describes the Byzantines outflanked from the northeast, blinded by a desert wind, perishing in the ravines of the gorge; the battle decided the fate of Syria. Heraclius left for Constantinople, bidding Syria farewell as an excellent country for the enemy. Jerusalem surrendered the next year, and Heraclius turned to the defence of Anatolia and Egypt.",
         evidence: "fact",
         studies: ["yarmouk"],
@@ -5953,7 +5953,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "The broken truce",
-        text: "Ibn Shaddad, who entered Saladin’s service in 1188, traces the campaign to Reynald of Châtillon, lord of Kerak, who had attacked an Egyptian caravan during a truce; Saladin swore to kill him. Saladin called up the contingents of Egypt, Syria and Aleppo, camped at ʿAshtera at the end of May 1187, and then stormed the town of Tiberias, whose castle was held by the wife of Raymond of Tripoli. Oman puts his army at perhaps sixty or seventy thousand. The 1911 Britannica finds in it the spirit of the crusaders of 1099, which the kingdom’s own Franks had lost.",
+        text: "Ibn Shaddad, who entered Saladin’s service in 1188, traces the campaign to Reynald of Châtillon, lord of Kerak, who had attacked an Egyptian caravan during a truce; Saladin swore to kill him. Saladin called up the contingents of Egypt, Syria and Aleppo, camped at Ashtera at the end of May 1187, and then stormed the town of Tiberias, whose castle was held by the wife of Raymond of Tripoli. Oman puts his army at perhaps sixty or seventy thousand. The 1911 Britannica finds in it the spirit of the crusaders of 1099, which the kingdom’s own Franks had lost.",
         evidence: "fact",
         studies: ["hattin"],
         refs: [{ source: 3 }, { source: 5 }, { source: 2 }],
@@ -5967,7 +5967,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "The kingdom falls",
-        text: "Acre surrendered within days, freeing more than four thousand captives, and Nazareth, Haifa, Caesarea, Sidon, Beirut, Jibeil, Ascalon and Gaza followed; Tyre held. Jerusalem surrendered on 2 October 1187, after Balian of Ibelin threatened to destroy the Dome of the Rock and kill the Muslim prisoners. Each man paid ten dinars and each woman five; Imad al-Din says the 15,000 left in the city were enslaved, while Saladin and his brother al-ʿAdil freed many others. By the end of 1189 nothing was left to the Latins in the kingdom but Tyre.",
+        text: "Acre surrendered within days, freeing more than four thousand captives, and Nazareth, Haifa, Caesarea, Sidon, Beirut, Jibeil, Ascalon and Gaza followed; Tyre held. Jerusalem surrendered on 2 October 1187, after Balian of Ibelin threatened to destroy the Dome of the Rock and kill the Muslim prisoners. Each man paid ten dinars and each woman five; Imad al-Din says the 15,000 left in the city were enslaved, while Saladin and his brother al-Adil freed many others. By the end of 1189 nothing was left to the Latins in the kingdom but Tyre.",
         evidence: "fact",
         studies: [],
         refs: [{ source: 3 }, { source: 4 }, { source: 2 }],
@@ -6038,11 +6038,11 @@ export const campaignDetails: Record<string, CampaignDetails> = {
   },
   "campaign-of-1211-against-the-jin": {
     summary:
-      "Chinggis Khan’s invasion of the Jin Empire, in which the Jin field army was defeated at Yehuling in the mountains north-west of the capital.",
+      "Genghis Khan’s invasion of the Jin Empire, in which the Jin field army was defeated at Yehuling in the mountains north-west of the capital.",
     narrative: [
       {
         title: "A just cause",
-        text: "Bawden writes that Chinggis first secured his western flank against the Tangut kingdom of Xixia and then fell upon the Jin in 1211. The Yuan Shi’s biography of Muqali has Jin defectors reporting the slaughter of relatives and debauchery at their court, and Chinggis declaring that he now had just cause. The Jin Shi says that the ministers Dujie Sizhong and Wanyan Chengyu held the frontier that year, repairing the fort of Wushabao without preparing for attack; the Mongol vanguard took their camp, Sizhong was dismissed, and Chengyu was given the command.",
+        text: "Bawden writes that Genghis first secured his western flank against the Tangut kingdom of Xixia and then fell upon the Jin in 1211. The Yuan Shi’s biography of Muqali has Jin defectors reporting the slaughter of relatives and debauchery at their court, and Genghis declaring that he now had just cause. The Jin Shi says that the ministers Dujie Sizhong and Wanyan Chengyu held the frontier that year, repairing the fort of Wushabao without preparing for attack; the Mongol vanguard took their camp, Sizhong was dismissed, and Chengyu was given the command.",
         evidence: "fact",
         studies: ["yehuling"],
         refs: [{ source: 3 }, { source: 0 }, { source: 1 }],
@@ -6056,7 +6056,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Bought off, then Beijing",
-        text: "In the Secret History the Jin emperor’s minister advised submission, and a princess with gold, silver and satin was sent, after which Chinggis withdrew. The Yuan Shi has the Mongols blocked at the Juyong pass in 1213 and besieging the capital in 1214, when the Jin ruler asked for peace. Bawden writes that in 1214 Chinggis let himself be bought off with a huge amount of booty, resumed operations in 1215 and took Beijing, leaving the conquest of the north to Muqali. The Jin historians judged that the fall of their state was decided at Huihe; Chengyu was merely struck from the rolls.",
+        text: "In the Secret History the Jin emperor’s minister advised submission, and a princess with gold, silver and satin was sent, after which Genghis withdrew. The Yuan Shi has the Mongols blocked at the Juyong pass in 1213 and besieging the capital in 1214, when the Jin ruler asked for peace. Bawden writes that in 1214 Genghis let himself be bought off with a huge amount of booty, resumed operations in 1215 and took Beijing, leaving the conquest of the north to Muqali. The Jin historians judged that the fall of their state was decided at Huihe; Chengyu was merely struck from the rolls.",
         evidence: "fact",
         studies: [],
         refs: [{ source: 2 }, { source: 0 }, { source: 3 }, { source: 1 }],
@@ -6112,28 +6112,28 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Quduz answers Hulagu",
-        text: "Baghdad had fallen to Hülegü in 1258, and in 1259 his army under Kitbuga took Damascus and Aleppo. When Hulagu left Syria he sent an envoy with forty men to Egypt demanding submission. Rashid al-Din describes Quduz debating with his commanders; Nasiruddin Qaymari warned that Hulagu’s promises could not be trusted, and Baybars advised killing the envoys and riding against Ket Buqa. Al-Maqrizi has the emirs agree to the killing but march only reluctantly, until Quduz shamed them for having long eaten from the treasury. Baybars had returned from exile in Syria that year, welcomed back by Quduz.",
+        text: "Baghdad had fallen to Hulagu in 1258, and in 1259 his army under Kitbuqa took Damascus and Aleppo. When Hulagu left Syria he sent an envoy with forty men to Egypt demanding submission. Rashid al-Din describes Quduz debating with his commanders; Nasiruddin Qaymari warned that Hulagu’s promises could not be trusted, and Baybars advised killing the envoys and riding against Kitbuqa. Al-Maqrizi has the emirs agree to the killing but march only reluctantly, until Quduz shamed them for having long eaten from the treasury. Baybars had returned from exile in Syria that year, welcomed back by Quduz.",
         evidence: "fact",
         studies: ["ain-jalut"],
         refs: [{ source: 2 }, { source: 0 }, { source: 1 }, { source: 3 }],
       },
       {
-        title: "Gaza and ʿAyn Jālūt",
-        text: "Baybars, sent ahead, took Gaza when its Mongol garrison withdrew; Quduz followed by the coast road, declining the help of the Franks of Acre but securing their neutrality. Hulagu had taken most of his force home, and the two armies met at ʿAyn Jālūt about equal at some 20,000 each. The Mongols broke one wing of the Mamluk army; Quduz threw his helmet to the ground and called on Islam, and the Mamluks recovered. Kitbuga was killed or taken, the Syrian auxiliaries went over, and the Mongols, turning to fight again at Baysan, were beaten a second time.",
+        title: "Gaza and Ain Jalut",
+        text: "Baybars, sent ahead, took Gaza when its Mongol garrison withdrew; Quduz followed by the coast road, declining the help of the Franks of Acre but securing their neutrality. Hulagu had taken most of his force home, and the two armies met at Ain Jalut about equal at some 20,000 each. The Mongols broke one wing of the Mamluk army; Quduz threw his helmet to the ground and called on Islam, and the Mamluks recovered. Kitbuqa was killed or taken, the Syrian auxiliaries went over, and the Mongols, turning to fight again at Baysan, were beaten a second time.",
         evidence: "fact",
         studies: ["ain-jalut"],
         refs: [{ source: 1 }, { source: 0 }, { source: 2 }],
       },
       {
         title: "Damascus, Aleppo and a murder",
-        text: "When the news reached Damascus the Mongol governors fled, and a mob attacked the Christians, destroying churches, and plundered Jewish houses; Quduz fined the Christians and took up residence in the citadel. Baybars beat a Mongol force at Homs, Aleppo was given a governor, and Hülegü’s punitive expedition never came, leaving the Mongols contained in Iran and Mesopotamia. Baybars had expected Aleppo for himself. On the road home he asked Quduz for a captive woman and kissed his hand, the prearranged signal; the conspirators cut the sultan down, and Baybars took the throne.",
+        text: "When the news reached Damascus the Mongol governors fled, and a mob attacked the Christians, destroying churches, and plundered Jewish houses; Quduz fined the Christians and took up residence in the citadel. Baybars beat a Mongol force at Homs, Aleppo was given a governor, and Hulagu’s punitive expedition never came, leaving the Mongols contained in Iran and Mesopotamia. Baybars had expected Aleppo for himself. On the road home he asked Quduz for a captive woman and kissed his hand, the prearranged signal; the conspirators cut the sultan down, and Baybars took the throne.",
         evidence: "fact",
         studies: [],
         refs: [{ source: 1 }, { source: 2 }, { source: 3 }],
       },
       {
         title: "Where the sources disagree",
-        text: "Rashid al-Din was a historian of the Mongol court, writing long after the defeat. He has Ket Buqa captured and executed after a defiant speech, al-Maqrizi has him killed in the action, and Phillips gives both versions. Rashid describes a feigned retreat into an ambush, which Britannica credits to Baybars; al-Maqrizi has only a broken wing rallied by the sultan. Rashid’s envoys are crucified by night, al-Maqrizi’s executed at the gates of Cairo, and Rabie has Baybars strike the sultan himself where al-Maqrizi gives the blow to another emir. The battle is dated 3 September, though the page presenting Rashid’s account gives 8 September in its title, and al-Maqrizi gives only Friday, 25 Ramadan.",
+        text: "Rashid al-Din was a historian of the Mongol court, writing long after the defeat. He has Kitbuqa captured and executed after a defiant speech, al-Maqrizi has him killed in the action, and Phillips gives both versions. Rashid describes a feigned retreat into an ambush, which Britannica credits to Baybars; al-Maqrizi has only a broken wing rallied by the sultan. Rashid’s envoys are crucified by night, al-Maqrizi’s executed at the gates of Cairo, and Rabie has Baybars strike the sultan himself where al-Maqrizi gives the blow to another emir. The battle is dated 3 September, though the page presenting Rashid’s account gives 8 September in its title, and al-Maqrizi gives only Friday, 25 Ramadan.",
         evidence: "uncertainty",
         studies: ["ain-jalut"],
         refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
@@ -6231,7 +6231,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Battle and conquest",
-        text: "On Friday 8 Rajab 932 Ibrahim advanced. Babur’s turning parties wheeled round to his rear, his gunners Ustad ʿAli-quli and Mustafa fired from the centre, and the Afghan wings, packed together, could neither attack nor flee; by noon they were broken, and Ibrahim’s head was brought in that afternoon. Humayun rode for Agra and others for Delhi. Babur gave away the treasure, and when his men pressed to return to Kabul before the heat, he persuaded them to stay. Lehmann counts Panipat the first of three victories over much larger forces that made him master of north India.",
+        text: "On Friday 8 Rajab 932 Ibrahim advanced. Babur’s turning parties wheeled round to his rear, his gunners Ustad Ali-quli and Mustafa fired from the centre, and the Afghan wings, packed together, could neither attack nor flee; by noon they were broken, and Ibrahim’s head was brought in that afternoon. Humayun rode for Agra and others for Delhi. Babur gave away the treasure, and when his men pressed to return to Kabul before the heat, he persuaded them to stay. Lehmann counts Panipat the first of three victories over much larger forces that made him master of north India.",
         evidence: "fact",
         studies: ["panipat"],
         refs: [{ source: 1 }, { source: 2 }, { source: 3 }],
@@ -6633,18 +6633,18 @@ export const campaignDetails: Record<string, CampaignDetails> = {
   },
   "indian-campaign-of-1738-1739": {
     summary:
-      "Nadir Shah’s invasion of Mughal India in 1738–1739, the victory at Karnal and the sack of Delhi.",
+      "Nader Shah’s invasion of Mughal India in 1738–1739, the victory at Karnal and the sack of Delhi.",
     narrative: [
       {
         title: "From Kandahar to the Punjab",
-        text: "Nadir Shah, king of Persia since 1736, took Kandahar in 1738, and Tucker writes that his pursuit of Afghans who had fled across the Mughal frontier grew into an invasion of India, driven by dreams of an empire like Timur’s. Sarkar describes a Mughal court that had snubbed his envoys and left the Kabul garrison unpaid for five years; Fraser reports that Nizam-ul-Mulk and Saʿadat Khan wrote inviting him. Kabul fell in June 1738, the Khyber was forced in November, and Lahore submitted in January 1739.",
+        text: "Nader Shah, king of Persia since 1736, took Kandahar in 1738, and Tucker writes that his pursuit of Afghans who had fled across the Mughal frontier grew into an invasion of India, driven by dreams of an empire like Timur’s. Sarkar describes a Mughal court that had snubbed his envoys and left the Kabul garrison unpaid for five years; Fraser reports that Nizam-ul-Mulk and Saadat Khan wrote inviting him. Kabul fell in June 1738, the Khyber was forced in November, and Lahore submitted in January 1739.",
         evidence: "fact",
         studies: ["karnal"],
         refs: [{ source: 0 }, { source: 3 }, { source: 1 }, { source: 2 }],
       },
       {
         title: "Karnal",
-        text: "The Mughal army lay in a vast entrenched camp near Karnal, north of Delhi. When it came out, the Persians waited until it was within close range and then fired, the elephants making easy targets. Khan Dauran was mortally wounded and Saʿadat Khan captured when his elephant was driven into the Persian ranks, and in less than three hours, by Sarkar’s account, the Indian army fled with the Persian horsemen in pursuit. Sarkar blames an army that had lost its mobility in its own camp.",
+        text: "The Mughal army lay in a vast entrenched camp near Karnal, north of Delhi. When it came out, the Persians waited until it was within close range and then fired, the elephants making easy targets. Khan Dauran was mortally wounded and Saadat Khan captured when his elephant was driven into the Persian ranks, and in less than three hours, by Sarkar’s account, the Indian army fled with the Persian horsemen in pursuit. Sarkar blames an army that had lost its mobility in its own camp.",
         evidence: "fact",
         studies: ["karnal"],
         refs: [{ source: 0 }, { source: 1 }],
@@ -7113,25 +7113,25 @@ export const campaignDetails: Record<string, CampaignDetails> = {
   },
   "adwa-campaign": {
     summary:
-      "The Italian attempt to impose a protectorate on Ethiopia, ended by Menilek II’s victory at Adwa on 1 March 1896.",
+      "The Italian attempt to impose a protectorate on Ethiopia, ended by Menelik II’s victory at Adwa on 1 March 1896.",
     narrative: [
       {
         title: "From Wichale to Mekele",
-        text: "Article XVII of the Treaty of Wichale of 1889 was read by Menilek as allowing Ethiopia to use the Italian government in foreign affairs and by Crispi as requiring it, which implied a protectorate. Menilek repudiated it in 1893. After victories at Coatit and Senafè in January 1895, Baratieri crossed the frontier and occupied Adigrat, Mekele, Adwa and Axum. The Dizionario Biografico records that in December Toselli’s 2,000 men were overwhelmed at Amba Alagi after seven hours, and the fort at Mekele was besieged until its garrison was allowed to leave in January.",
+        text: "Article XVII of the Treaty of Wichale of 1889 was read by Menelik as allowing Ethiopia to use the Italian government in foreign affairs and by Crispi as requiring it, which implied a protectorate. Menelik repudiated it in 1893. After victories at Coatit and Senafè in January 1895, Baratieri crossed the frontier and occupied Adigrat, Mekele, Adwa and Axum. The Dizionario Biografico records that in December Toselli’s 2,000 men were overwhelmed at Amba Alagi after seven hours, and the fort at Mekele was besieged until its garrison was allowed to leave in January.",
         evidence: "fact",
         studies: ["adwa"],
         refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
       {
         title: "The decision to attack",
-        text: "Menilek’s army of more than 100,000, well armed, spread false reports of its size; both armies were short of food. Crispi’s telegram complaining of “military phthisis” pressed Baratieri to act, and at the commanders’ meeting, the Dizionario says, Arimondi’s reckless argument for attack prevailed over Baratieri’s judgement. The order issued on 29 February did not say what to do once the first objectives were reached or in a retreat. Wylde gives the Italian force from the official return as 14,519 rifles and 56 guns in four brigades.",
+        text: "Menelik’s army of more than 100,000, well armed, spread false reports of its size; both armies were short of food. Crispi’s telegram complaining of “military phthisis” pressed Baratieri to act, and at the commanders’ meeting, the Dizionario says, Arimondi’s reckless argument for attack prevailed over Baratieri’s judgement. The order issued on 29 February did not say what to do once the first objectives were reached or in a retreat. Wylde gives the Italian force from the official return as 14,519 rifles and 56 guns in four brigades.",
         evidence: "fact",
         studies: ["adwa"],
         refs: [{ source: 0 }, { source: 1 }, { source: 2 }],
       },
       {
         title: "1 March",
-        text: "The columns fought almost in isolation. Wylde, who rode over the field eight times, has the attack on Albertone’s brigade begin at six in the morning and end with its surrender about eleven, its ammunition spent; Arimondi fell at the head of his troops and Dabormida was killed in the retreat, which became confused and tragic. About 4,000 prisoners were taken, and the askaris among them were sentenced to lose a hand and a foot. Hunger kept Menilek from following up. Italy was forced to recognize Ethiopia’s independence, Crispi fell, and Ethiopians still celebrate the victory every March.",
+        text: "The columns fought almost in isolation. Wylde, who rode over the field eight times, has the attack on Albertone’s brigade begin at six in the morning and end with its surrender about eleven, its ammunition spent; Arimondi fell at the head of his troops and Dabormida was killed in the retreat, which became confused and tragic. About 4,000 prisoners were taken, and the askaris among them were sentenced to lose a hand and a foot. Hunger kept Menelik from following up. Italy was forced to recognize Ethiopia’s independence, Crispi fell, and Ethiopians still celebrate the victory every March.",
         evidence: "fact",
         studies: ["adwa"],
         refs: [{ source: 2 }, { source: 1 }, { source: 4 }, { source: 3 }],
@@ -7233,14 +7233,14 @@ export const campaignDetails: Record<string, CampaignDetails> = {
     narrative: [
       {
         title: "Navarre’s plan",
-        text: "General Navarre, appointed in May 1953 without knowledge of Indochina, was sent to find an honourable way out, bringing the Viet Minh to negotiate after weakening them. His two-year plan kept the corps on the defensive in the north for the first year; Cadeau calls it fragile, since it assumed no Viet Minh offensive towards Laos and no growth in Chinese aid. Giap’s answer was to attack where the French were weak, at Lai Chau, in Laos and the Central Highlands. Navarre ordered the valley of Dien Bien Phu reoccupied, and Operation Castor dropped paratroops there on 20 November 1953.",
+        text: "General Navarre, appointed in May 1953 without knowledge of Indochina, was sent to find an honourable way out, bringing the Viet Minh to negotiate after weakening them. His two-year plan kept the corps on the defensive in the north for the first year; Cadeau calls it fragile, since it assumed no Viet Minh offensive towards Laos and no growth in Chinese aid. Giáp’s answer was to attack where the French were weak, at Lai Chau, in Laos and the Central Highlands. Navarre ordered the valley of Dien Bien Phu reoccupied, and Operation Castor dropped paratroops there on 20 November 1953.",
         evidence: "fact",
         studies: ["dien-bien-phu"],
         refs: [{ source: 0 }, { source: 2 }],
       },
       {
         title: "The siege",
-        text: "Giap saw in a garrison dependent on air supply the chance of a major victory, and by the end of December it was surrounded by three divisions and part of a fourth, with the heavy 351st Division and its artillery. In late January he postponed the attack: he writes that the troops lacked experience against fortified camps, so he chose to strike surely and advance cautiously, hauled the guns out again and dug them into the hillsides, while supplies came forward by truck, pack-bicycle and over three million days of civilian labour. The bombardment opened on 13 March; Béatrice and Gabrielle fell, the airstrip was lost by 26 March, and after the battle for the eastern hills and the final assault de Castries ordered the fighting to stop on 7 May.",
+        text: "Giáp saw in a garrison dependent on air supply the chance of a major victory, and by the end of December it was surrounded by three divisions and part of a fourth, with the heavy 351st Division and its artillery. In late January he postponed the attack: he writes that the troops lacked experience against fortified camps, so he chose to strike surely and advance cautiously, hauled the guns out again and dug them into the hillsides, while supplies came forward by truck, pack-bicycle and over three million days of civilian labour. The bombardment opened on 13 March; Béatrice and Gabrielle fell, the airstrip was lost by 26 March, and after the battle for the eastern hills and the final assault de Castries ordered the fighting to stop on 7 May.",
         evidence: "fact",
         studies: ["dien-bien-phu"],
         refs: [{ source: 0 }, { source: 2 }],
@@ -7254,7 +7254,7 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
       {
         title: "Counting and judging",
-        text: "Cadeau counts a little over 10,000 French Union prisoners, 60 per cent of whom died in the camps, and sets Vietnam’s official 4,020 killed against the 22,000 dead and wounded commonly accepted by historians. Giap gives the garrison as 16,200 and its battle as 55 days; Cadeau counts 56, and the State Department speaks of a four-month siege. Navarre argued that the battle saved Laos and tied down 33 Viet Minh battalions, a tactical defeat but a strategic victory; Cadeau finds the case arguable but calls the fall a major political and psychological defeat, and Giap that Navarre saw only Dien Bien Phu’s strong points.",
+        text: "Cadeau counts a little over 10,000 French Union prisoners, 60 per cent of whom died in the camps, and sets Vietnam’s official 4,020 killed against the 22,000 dead and wounded commonly accepted by historians. Giáp gives the garrison as 16,200 and its battle as 55 days; Cadeau counts 56, and the State Department speaks of a four-month siege. Navarre argued that the battle saved Laos and tied down 33 Viet Minh battalions, a tactical defeat but a strategic victory; Cadeau finds the case arguable but calls the fall a major political and psychological defeat, and Giáp that Navarre saw only Dien Bien Phu’s strong points.",
         evidence: "uncertainty",
         studies: ["dien-bien-phu"],
         refs: [{ source: 0 }, { source: 2 }, { source: 1 }],

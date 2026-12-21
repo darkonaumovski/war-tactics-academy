@@ -907,7 +907,7 @@ export const westernFrontVolume: LeadershipVolume = {
         },
         {
           title: "Tanks before they were ready",
-          text: "On 15 September, Haig’s despatch records, the new heavily armoured cars known as tanks were brought into action for the first time, co-operated successfully with the infantry and came as a surprise to the enemy. The National Army Museum says they advanced about a mile and a half at Flers-Courcelette without a breakthrough. Britannica judges their early use, before large numbers were ready, a mistake that forfeited the chance of a great strategic surprise; their success was limited, and some senior officers urged that they be abandoned, while more discerning eyes saw a key that, properly used, would unlock the trench barrier.",
+          text: "On 15 September, Haig’s despatch records, the new heavily armoured cars known as tanks were brought into action for the first time, co-operated successfully with the infantry and came as a surprise to the enemy. The National Army Museum says they advanced about a mile and a half at Flers–Courcelette without a breakthrough. Britannica judges their early use, before large numbers were ready, a mistake that forfeited the chance of a great strategic surprise; their success was limited, and some senior officers urged that they be abandoned, while more discerning eyes saw a key that, properly used, would unlock the trench barrier.",
           evidence: "fact",
           refs: [{ source: 0, locator: "p. 42" }, { source: 1 }, { source: 2 }],
           battleSlugs: ["somme"],

@@ -491,7 +491,7 @@ export const caesarVolume: LeadershipVolume = {
       episodes: [
         {
           title: "The first campaign",
-          text: "Plutarch says Caesar reached the Rhone in seven days on his first journey from Rome to Gaul, and that he slept in carriages and litters to make rest serve movement. Caesar’s own account of 58 shows the same habit in command: hearing that the Helvetii meant to march through the Province, he hurried from Rome to Geneva and broke the bridge; later, when three-quarters of them had crossed the Saône, he left camp in the third watch, destroyed the canton still on the near bank, and bridged the river in a single day, a crossing the migrants had taken twenty days to make. Their envoys came to him in alarm at the speed of his approach.",
+          text: "Plutarch says Caesar reached the Rhône in seven days on his first journey from Rome to Gaul, and that he slept in carriages and litters to make rest serve movement. Caesar’s own account of 58 shows the same habit in command: hearing that the Helvetii meant to march through the Province, he hurried from Rome to Geneva and broke the bridge; later, when three-quarters of them had crossed the Saône, he left camp in the third watch, destroyed the canton still on the near bank, and bridged the river in a single day, a crossing the migrants had taken twenty days to make. Their envoys came to him in alarm at the speed of his approach.",
           evidence: "fact",
           refs: [
             { source: 1, locator: "17" },

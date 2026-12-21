@@ -1964,7 +1964,7 @@ export const scenarios: Scenario[] = [
     battleSlug: "katzbach",
     commander: "Jacques-Étienne Macdonald",
     situation:
-      "25 August 1813, near Goldberg in Silesia. Two days ago Napoleon left for Dresden and gave you the Army of the Bober: your own corps, Lauriston’s, Ney’s corps under Souham, and Sebastiani’s cavalry. Facing you is Blücher’s Army of Silesia, which fell back on Jauer after the fighting at Goldberg on the 22nd.",
+      "25 August 1813, near Goldberg in Silesia. Two days ago Napoleon left for Dresden and gave you the Army of the Bober: your own corps, Lauriston’s, Ney’s corps under Souham, and Sébastiani’s cavalry. Facing you is Blücher’s Army of Silesia, which fell back on Jauer after the fighting at Goldberg on the 22nd.",
     known:
       "The emperor’s instructions are to hold the Army of Silesia in check, keep it from moving on Zittau or on Berlin, push it beyond Jauer and then take post on the Bober. They leave you latitude in detail, but prescribe a defensive role until the enemy attacks; then you are to unite your troops on one point and strike. In your own recollection he also spoke of the need for a diversion towards Breslau. Souham’s corps, through some misunderstanding, marched west and is behind. A Russian force under St Priest has appeared on your right. It has been raining, and the Katzbach and the Neisse, small streams in dry weather, are liable to sudden floods.",
     unknown:

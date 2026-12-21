@@ -250,7 +250,7 @@ export const marshalsVolume: LeadershipVolume = {
         },
         {
           title: "Macdonald on the Katzbach",
-          text: "Macdonald’s Recollections tell the Katzbach as a battle lost by others: his orders were clearly given and none properly carried out; Souham never made his turning march; Sebastiani took his cavalry and guns up the plateau against orders; the losses, apart from the guns and one division, were small. His editor, Camille Rousset, adds a footnote quoting Marbot, who says that the day after the battle Macdonald told his generals and colonels that the defeat was due to one man only, himself. Petre, writing from the German official histories, judges the marshal’s memoir a defence with little in it.",
+          text: "Macdonald’s Recollections tell the Katzbach as a battle lost by others: his orders were clearly given and none properly carried out; Souham never made his turning march; Sébastiani took his cavalry and guns up the plateau against orders; the losses, apart from the guns and one division, were small. His editor, Camille Rousset, adds a footnote quoting Marbot, who says that the day after the battle Macdonald told his generals and colonels that the defeat was due to one man only, himself. Petre, writing from the German official histories, judges the marshal’s memoir a defence with little in it.",
           evidence: "fact",
           refs: [
             { source: 2, locator: "pp. 216–221" },
@@ -423,7 +423,7 @@ export const marshalsVolume: LeadershipVolume = {
           {
             label: "Macdonald’s Recollections",
             claim:
-              "His orders were clear; Souham, Sebastiani and the artillery did not carry them out.",
+              "His orders were clear; Souham, Sébastiani and the artillery did not carry them out.",
           },
           {
             label: "Marbot, quoted by Rousset",
@@ -708,7 +708,7 @@ export const marshalsVolume: LeadershipVolume = {
       episodes: [
         {
           title: "Italy, 1796: the older generals",
-          text: "When Bonaparte took command of the Army of Italy in 1796, his divisional generals were older soldiers of the Republic. Dunn-Pattison says he judged Sérurier, a stern disciplinarian of the old royal army, at once: years of subordination had entered the old soldier’s soul, so that he would obey orders exactly but could never be trusted with an independent command. That was what Bonaparte most needed: Sérurier won Mondovi, by Bonaparte’s own report to the Directory, and held the siege of Mantua. Augereau, a former sergeant, protested wildly against raising the siege before Castiglione; Bonaparte ignored his advice but left the first attack to him, and he did it well.",
+          text: "When Bonaparte took command of the Army of Italy in 1796, his divisional generals were older soldiers of the Republic. Dunn-Pattison says he judged Sérurier, a stern disciplinarian of the old royal army, at once: years of subordination had entered the old soldier’s soul, so that he would obey orders exactly but could never be trusted with an independent command. That was what Bonaparte most needed: Sérurier won Mondovì, by Bonaparte’s own report to the Directory, and held the siege of Mantua. Augereau, a former sergeant, protested wildly against raising the siege before Castiglione; Bonaparte ignored his advice but left the first attack to him, and he did it well.",
           evidence: "fact",
           refs: [{ source: 0, locator: "chs. XV, XXV" }],
           battleSlugs: ["montenotte", "castiglione"],
@@ -744,7 +744,7 @@ export const marshalsVolume: LeadershipVolume = {
           refs: [{ source: 0, locator: "introduction, p. xii" }],
         },
         {
-          who: "Bonaparte, in his report on Mondovi, as Dunn-Pattison gives it",
+          who: "Bonaparte, in his report on Mondovì, as Dunn-Pattison gives it",
           stake:
             "A young commander crediting a subordinate he did not trust alone.",
           says: "The victory was due entirely to Sérurier.",
@@ -789,7 +789,7 @@ export const marshalsVolume: LeadershipVolume = {
         },
       ],
       shadow: {
-        text: "Dunn-Pattison’s phrase for five of the honorary and older marshals, fortunate mediocrities, is a ranking that the sources read do not test, and his own chapters credit Sérurier at Mondovi and Kellermann at Valmy. The same school also formed Masséna, Davout and Suchet, who commanded alone with success. And a school is no guarantee: Scharnhorst served in the Prussian army that was broken in 1806.",
+        text: "Dunn-Pattison’s phrase for five of the honorary and older marshals, fortunate mediocrities, is a ranking that the sources read do not test, and his own chapters credit Sérurier at Mondovì and Kellermann at Valmy. The same school also formed Masséna, Davout and Suchet, who commanded alone with success. And a school is no guarantee: Scharnhorst served in the Prussian army that was broken in 1806.",
         evidence: "interpretation",
         refs: [
           { source: 0, locator: "introduction, p. xi; chs. XXI, XXV" },
@@ -837,7 +837,7 @@ export const marshalsVolume: LeadershipVolume = {
           ],
           answer: 1,
           explanation:
-            "Bonaparte used him for what he could do, and credited him with Mondovi.",
+            "Bonaparte used him for what he could do, and credited him with Mondovì.",
         },
         {
           prompt:

@@ -3071,7 +3071,7 @@ export const alexanderVolume: LeadershipVolume = {
         ],
       },
       counterCase: {
-        text: "Tokugawa Ieyasu used his own lifetime to settle the succession. Britannica’s account says the imperial court appointed him shogun in 1603, and two years later he formally retired to Sumpu and had the title given to his son Hidetada, intending to establish it as a hereditary Tokugawa prerogative, while he kept responsibility for foreign affairs as retired shogun. Military might, he knew, had to become political right. The surviving son of the man he had served, Toyotomi Hideyori, remained a rival at Ōsaka; when enough of Hideyori’s powerful supporters had died, Ieyasu reduced the castle and destroyed those within it. The heir of a ruler who had not secured his succession was destroyed by one who did.",
+        text: "Tokugawa Ieyasu used his own lifetime to settle the succession. Britannica’s account says the imperial court appointed him shogun in 1603, and two years later he formally retired to Sumpu and had the title given to his son Hidetada, intending to establish it as a hereditary Tokugawa prerogative, while he kept responsibility for foreign affairs as retired shogun. Military might, he knew, had to become political right. The surviving son of the man he had served, Toyotomi Hideyori, remained a rival at Osaka; when enough of Hideyori’s powerful supporters had died, Ieyasu reduced the castle and destroyed those within it. The heir of a ruler who had not secured his succession was destroyed by one who did.",
         evidence: "interpretation",
         refs: [{ source: 12 }],
         commanderSlug: "tokugawa-ieyasu",

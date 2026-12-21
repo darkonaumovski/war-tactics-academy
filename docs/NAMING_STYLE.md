@@ -2,13 +2,13 @@
 
 The site's rules for names, dates and command roles, decided on 21 December 2026 from the scan in `docs/NAMING_CONSISTENCY_SCAN.md` (batch N0). They gather the rules written in earlier prompts (`docs/SERBIAN_FRONT_PROMPT.md`, `docs/LEADERSHIP_YI_PROMPT.md`, `docs/LEADERSHIP_SLIM_PROMPT.md`) and settle the open ones. New work follows them; batches N1–N8 bring the existing text into line.
 
-`tests/unit/naming.test.ts` checks sections 1 to 5. Its rules are in `tests/unit/naming-rules.ts`, one line per form ruled out, and the strings that still carry one are listed in `tests/unit/naming-exceptions.ts` by record and count. The test fails if a ruled-out form appears anywhere else, or if a fix lowers a count without the list being lowered with it, so the list only shrinks. A new variant found later is added to the rules with the strings that carry it.
+`tests/unit/naming.test.ts` checks sections 1 to 5. Its rules are in `tests/unit/naming-rules.ts`, one line per form ruled out, and the strings that still carry one are listed in `tests/unit/naming-exceptions.ts` by record and count. The test fails if a ruled-out form appears anywhere else, or if a fix lowers a count without the list being lowered with it, so the list only shrinks. A new variant found later is added to the rules with the strings that carry it. A name that may stand for a different place or event is left out of the rules rather than forced: Noryangjin, in the record of the 1592 battles, is not changed to Noryang, the battle of 1598.
 
 ## What the rules cover
 
 The site's own words: engagement rows, studies, campaign and war narratives, profiles, courses, exercises, Leadership volumes and diagram labels and texts. They do not touch:
 
-- **Titles and publishers of sources**, media attributions and a diagram's `after` line, which cite a work as it was published (Fraser's _History of Nadir Shah_ keeps its spelling).
+- **Titles and publishers of sources**, media attributions, a diagram's `after` line and the published title of a West Point atlas map in a media record, which cite a work as it was published (Fraser's _History of Nadir Shah_ keeps its spelling).
 - **Quotations**, inside “…”, "…" or ‘…’, which keep the source's spelling.
 - **Glosses in parentheses**, where another form is given beside the house form, usually at first mention: the Sabis (the Sambre), Gaugamela (Arbela), Ibn Shaddad (Bahāʾ al-Dīn Ibn Shaddād).
 - **Slugs**, which stay in plain ASCII and are never renamed for spelling, since links depend on them.
@@ -21,7 +21,7 @@ Japanese order (family name first) before the twentieth century: Oda Nobunaga, T
 
 ## 2. Arabic, Persian, Turkic and Mongol names
 
-The simple English form, without macrons, dots, umlauts or ʿayn: Yarmouk, Ain Jalut, Ibn Shaddad, Nader Shah, Genghis Khan (Temujin before 1206), Saladin, Khalid ibn al-Walid, Babur, Hulagu. The scholarly form may be given once, in parentheses at first mention, where a source uses it. A person is named by one name throughout: Saladin's biographer is Ibn Shaddad, not Baha al-Din in one study and Ibn Shaddad in the next. The same holds for Ethiopian names (Menelik II).
+The simple English form, without macrons, dots, umlauts, ʿayn or hamza, in names and in terms such as month names (Shaban, Dhu al-Qada): Yarmouk, Ain Jalut, Ibn Shaddad, Nader Shah, Genghis Khan (Temujin before 1206), Saladin, Khalid ibn al-Walid, Babur, Hulagu. The scholarly form may be given once, in parentheses at first mention, where a source uses it. A person is named by one name throughout: Saladin's biographer is Ibn Shaddad, not Baha al-Din in one study and Ibn Shaddad in the next. The same holds for Ethiopian names (Menelik II).
 
 ## 3. Diacritics
 
@@ -29,7 +29,7 @@ Names keep the diacritics of their own language's Latin spelling: French (Massé
 
 Where English has its own established name for a place and the site already uses it, in a name field or throughout, that form is kept everywhere: Zurich, Dien Bien Phu, Corunna, Kyoto, Osaka, Salonika, Belgrade. Russian names are transliterated without diacritics (Kutuzov, Rokossovsky, Aleksei Brusilov).
 
-Two names are left for N1 to settle from a source, because the forms belong to different people or the spelling is itself disputed: Eugene (Prince Eugene of Savoy) and Eugène (Eugène de Beauharnais) are both right; Gallieni, Sébastiani and Malmedy are to be checked against the sources the studies cite.
+Four names were settled in batch N1 from sources the studies cite or the site already follows. Eugene, for Prince Eugene of Savoy, and Eugène, for Eugène de Beauharnais, are two people, and the prose already keeps them apart. Gallieni has no accent, as the French defence ministry's page on the Marne writes it. Sébastiani takes one, as in Jourdan's memoirs, where it is so spelled fifty times out of fifty-one. Malmedy has none, as the Bundesarchiv and the rest of the site write it.
 
 ## 4. Dates
 

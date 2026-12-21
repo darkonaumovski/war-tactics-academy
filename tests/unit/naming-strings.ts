@@ -1,4 +1,5 @@
-// Collects the site's own text for the naming test (docs/NAMING_STYLE.md).
+// Collects the site's own text for the naming test (docs/NAMING_STYLE.md);
+// pass `(s) => s` to get the strings as written, for an editing script.
 // Each string is keyed by its record ("study:waterloo"), so the test's list of
 // remaining exceptions does not depend on array positions. Source titles and
 // publishers, media attributions and a diagram's `after` line quote other
@@ -66,7 +67,9 @@ function walk(
 ) {
   if (typeof value === "string") {
     if (inCitation && (key === "title" || key === "publisher")) return;
-    out.push({ record, text: ownWords(value) });
+    // A media record's title that gives a published map's title cites it.
+    if (key === "title" && value.startsWith("West Point atlas map:")) return;
+    out.push({ record, text: value });
   } else if (Array.isArray(value))
     for (const v of value) walk(v, record, out, inCitation, key);
   else if (value && typeof value === "object")
@@ -76,7 +79,7 @@ function walk(
     }
 }
 
-export function siteStrings(): SiteString[] {
+export function siteStrings(transform = ownWords): SiteString[] {
   const out: SiteString[] = [];
   const add = (area: string, items: unknown[], id: (x: never) => string) => {
     for (const x of items) walk(x, `${area}:${id(x as never)}`, out);
@@ -99,5 +102,5 @@ export function siteStrings(): SiteString[] {
   add("collection", collections, (c: S) => c.slug);
   add("exercises", Object.entries(lessonExercises), ([k]: [string]) => k);
   add("diagram", diagrams, (d: S) => d.slug);
-  return out;
+  return out.map((s) => ({ record: s.record, text: transform(s.text) }));
 }

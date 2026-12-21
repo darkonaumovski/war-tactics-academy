@@ -26,7 +26,7 @@ export const romeRows: Row[] = [
     "ancient",
     "Battle",
     "Europe",
-    "Trebbia river west of Piacenza, Emilia-Romagna, Italy",
+    "Trebia (Trebbia) river west of Piacenza, Emilia-Romagna, Italy",
     45.03,
     9.6,
     "punic",

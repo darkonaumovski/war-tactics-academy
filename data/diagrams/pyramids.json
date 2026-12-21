@@ -1,13 +1,13 @@
 {
   "slug": "pyramids",
   "after": "Dodge, Napoleon, vol. 1 (1904), plan \"Battle of the Pyramids\" (p. 485), with his account of the march up the Nile and the battle (pp. 481–489)",
-  "scaleNote": "Laid out after Dodge's plan, which has no scale or north point, so none is drawn: the Nile runs down the right side, with Cairo across it, Embabeh on the near bank, Gizeh to the south, and the plain where the Mameluke cavalry stood between the river and the desert. The five French division squares are placed where the plan draws them; the river and its islands are simplified.",
+  "scaleNote": "Laid out after Dodge's plan, which has no scale or north point, so none is drawn: the Nile runs down the right side, with Cairo across it, Embabeh on the near bank, Gizeh to the south, and the plain where the Mamluk cavalry stood between the river and the desert. The five French division squares are placed where the plan draws them; the river and its islands are simplified.",
   "sources": [
     {
       "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
       "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
       "publisher": "Internet Archive",
-      "supplies": "The squares, the Mameluke line and Embabeh: plan \"Battle of the Pyramids\" (p. 485); the march and the battle (pp. 481–489)"
+      "supplies": "The squares, the Mamluk line and Embabeh: plan \"Battle of the Pyramids\" (p. 485); the march and the battle (pp. 481–489)"
     }
   ],
   "terrain": [
@@ -88,7 +88,7 @@
       "units": [
         {
           "side": 1,
-          "label": "Mameluke cavalry",
+          "label": "Mamluk cavalry",
           "kind": "cavalry",
           "points": [
             [250, 492],
@@ -172,14 +172,14 @@
           "confidence": "reconstructed"
         }
       ],
-      "text": "Marching in division squares six men deep, the army beats off Murad Bey's horsemen at Shubra-Khit on July 13, then follows the west bank of the Nile between the river and the desert, short of food, and comes in sight of Cairo and the Pyramids at daylight on the 21st. Murad has ten thousand Mamelukes on the plain, twenty thousand armed fellahin and janissaries behind a wall and ditch at Embabeh with forty guns, and three thousand Arabs in Gizeh; Ibrahim Bey waits on the far bank, ready to flee (Dodge pp. 481–485)."
+      "text": "Marching in division squares six men deep, the army beats off Murad Bey's horsemen at Shubra-Khit on July 13, then follows the west bank of the Nile between the river and the desert, short of food, and comes in sight of Cairo and the Pyramids at daylight on the 21st. Murad has ten thousand Mamluks on the plain, twenty thousand armed fellahin and janissaries behind a wall and ditch at Embabeh with forty guns, and three thousand Arabs in Gizeh; Ibrahim Bey waits on the far bank, ready to flee (Dodge pp. 481–485)."
     },
     {
       "title": "The charge",
       "units": [
         {
           "side": 1,
-          "label": "Mameluke cavalry",
+          "label": "Mamluk cavalry",
           "kind": "cavalry",
           "points": [
             [250, 492],
@@ -368,7 +368,7 @@
           "confidence": "reconstructed"
         }
       ],
-      "text": "Bonaparte advances in five echeloned squares, Desaix and Reynier on the right toward the desert, Dugua with Bonaparte in the centre, Vial and Bon with their left on the Nile, aiming to cut the Mamelukes from Embabeh. Murad guesses it and throws himself on Desaix, who barely closes his square; the second charge, in mass, is torn to tatters by musketry and grape at point-blank range, and forty Mamelukes fall inside the square at Desaix's feet. The main body strikes Reynier, runs into Dugua's fire as well, and breaks (Dodge pp. 485–488)."
+      "text": "Bonaparte advances in five echeloned squares, Desaix and Reynier on the right toward the desert, Dugua with Bonaparte in the centre, Vial and Bon with their left on the Nile, aiming to cut the Mamluks from Embabeh. Murad guesses it and throws himself on Desaix, who barely closes his square; the second charge, in mass, is torn to tatters by musketry and grape at point-blank range, and forty Mamluks fall inside the square at Desaix's feet. The main body strikes Reynier, runs into Dugua's fire as well, and breaks (Dodge pp. 485–488)."
     },
     {
       "title": "Embabeh stormed",
@@ -558,7 +558,7 @@
           "confidence": "conjectural"
         }
       ],
-      "text": "The defeat of the horsemen demoralises the militia in Embabeh, and Bon and Vial are sent to take it: the front ranks of their squares form columns under Rampon and Marmont and rush the village, halting to form square when the Mamelukes in it sally. Part of the column files along a deep ditch to turn the town; after barely two hundred cannon shots its defenders are driven into the Nile. Bonaparte claims ten thousand of the enemy lost against forty French killed and two hundred and sixty wounded, and forty guns taken (Dodge pp. 488–489)."
+      "text": "The defeat of the horsemen demoralises the militia in Embabeh, and Bon and Vial are sent to take it: the front ranks of their squares form columns under Rampon and Marmont and rush the village, halting to form square when the Mamluks in it sally. Part of the column files along a deep ditch to turn the town; after barely two hundred cannon shots its defenders are driven into the Nile. Bonaparte claims ten thousand of the enemy lost against forty French killed and two hundred and sixty wounded, and forty guns taken (Dodge pp. 488–489)."
     },
     {
       "title": "Cairo",

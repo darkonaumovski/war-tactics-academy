@@ -1,7 +1,7 @@
 {
   "slug": "jena-auerstedt",
   "after": "Dodge, Napoleon, vol. 2 (1904), plan \"Battles of Jena and Auerstädt, October 14\" (p. 387), with his account of the two battles (pp. 381–403)",
-  "scaleNote": "Laid out after Dodge's plan of both fields, which he prints sideways; turned upright, Weimar is on the left, the Saale runs up the right from Jena past Dornburg and Camburg to Kösen and Naumburg, the Jena field lies west of Jena, and Auerstädt and Hassenhausen are near the top, a dozen miles to the north. The plan carries a scale of five miles but no north point, so none is drawn. Its villages are crowded; those placed here are approximate.",
+  "scaleNote": "Laid out after Dodge's plan of both fields, which he prints sideways; turned upright, Weimar is on the left, the Saale runs up the right from Jena past Dornburg and Camburg to Kösen and Naumburg, the Jena field lies west of Jena, and Auerstedt and Hassenhausen are near the top, a dozen miles to the north. The plan carries a scale of five miles but no north point, so none is drawn. Its villages are crowded; those placed here are approximate.",
   "sources": [
     {
       "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
@@ -154,7 +154,7 @@
     },
     {
       "kind": "town",
-      "label": "Auerstädt",
+      "label": "Auerstedt",
       "points": [[612, 103]],
       "labelAt": [594, 144],
       "refs": [
@@ -319,7 +319,7 @@
         },
         {
           "side": 1,
-          "label": "The main army marches for Auerstädt",
+          "label": "The main army marches for Auerstedt",
           "points": [
             [252, 396],
             [486, 279],
@@ -339,7 +339,7 @@
           "confidence": "reconstructed"
         }
       ],
-      "text": "By October 12 the Prussians find the French across their line of retreat and resolve to fall back toward the Elbe: next day the king and Brunswick march the main army from Weimar for Auerstädt, while Hohenlohe stays near Kapellendorf to cover it and Rüchel comes to Weimar. On the 13th Lannes takes Jena and the steep heights of the Landgrafenberg behind it; Napoleon, seeing forty or fifty thousand men before him, takes them for the whole Prussian army and spends the night crowding his corps onto the plateau. Davout and Bernadotte reach Naumburg, and Davout holds the pass of Kösen (Dodge pp. 381–383, 395–396)."
+      "text": "By October 12 the Prussians find the French across their line of retreat and resolve to fall back toward the Elbe: next day the king and Brunswick march the main army from Weimar for Auerstedt, while Hohenlohe stays near Kapellendorf to cover it and Rüchel comes to Weimar. On the 13th Lannes takes Jena and the steep heights of the Landgrafenberg behind it; Napoleon, seeing forty or fifty thousand men before him, takes them for the whole Prussian army and spends the night crowding his corps onto the plateau. Davout and Bernadotte reach Naumburg, and Davout holds the pass of Kösen (Dodge pp. 381–383, 395–396)."
     },
     {
       "title": "Jena",
@@ -630,7 +630,7 @@
           "confidence": "reconstructed"
         }
       ],
-      "text": "From one o'clock the Prussians at Auerstädt yield ground on their reserves, and Davout sends Gudin and Friant on the Eckartsberga heights to cut them from the Freiburg road; with no news of Hohenlohe, the king orders a retreat toward Weimar to fight again next day in one body. That night the column marching for Weimar sees French camp-fires on the heights of Apolda and learns that its road is cut, while Hohenlohe's and Rüchel's beaten troops are being driven through Weimar. Napoleon, back at Jena, believes he has beaten the main army; it was Davout's thirty thousand who had done it (Dodge pp. 394, 402–403)."
+      "text": "From one o'clock the Prussians at Auerstedt yield ground on their reserves, and Davout sends Gudin and Friant on the Eckartsberga heights to cut them from the Freiburg road; with no news of Hohenlohe, the king orders a retreat toward Weimar to fight again next day in one body. That night the column marching for Weimar sees French camp-fires on the heights of Apolda and learns that its road is cut, while Hohenlohe's and Rüchel's beaten troops are being driven through Weimar. Napoleon, back at Jena, believes he has beaten the main army; it was Davout's thirty thousand who had done it (Dodge pp. 394, 402–403)."
     }
   ]
 }

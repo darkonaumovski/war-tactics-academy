@@ -2,7 +2,7 @@
 
 The site's rules for names, dates and command roles, decided on 21 December 2026 from the scan in `docs/NAMING_CONSISTENCY_SCAN.md` (batch N0). They gather the rules written in earlier prompts (`docs/SERBIAN_FRONT_PROMPT.md`, `docs/LEADERSHIP_YI_PROMPT.md`, `docs/LEADERSHIP_SLIM_PROMPT.md`) and settle the open ones. New work follows them; batches N1–N8 bring the existing text into line.
 
-`tests/unit/naming.test.ts` checks sections 1 to 5. Its rules are in `tests/unit/naming-rules.ts`, one line per form ruled out, and the strings that still carry one are listed in `tests/unit/naming-exceptions.ts` by record and count. The test fails if a ruled-out form appears anywhere else, or if a fix lowers a count without the list being lowered with it, so the list only shrinks. A new variant found later is added to the rules with the strings that carry it. A name that may stand for a different place or event is left out of the rules rather than forced: Noryangjin, in the record of the 1592 battles, is not changed to Noryang, the battle of 1598.
+`tests/unit/naming.test.ts` checks sections 1 to 5. Its rules are in `tests/unit/naming-rules.ts`, one line per form ruled out, and the strings that still carry one are listed in `tests/unit/naming-exceptions.ts` by record and count. The test fails if a ruled-out form appears anywhere else, or if a fix lowers a count without the list being lowered with it, so the list only shrinks; batches N1 and N2 emptied it. A new variant found later is added to the rules with the strings that carry it. A name that may stand for a different place or event is left out of the rules rather than forced: Noryangjin, in the record of the 1592 battles, is not changed to Noryang, the battle of 1598.
 
 ## What the rules cover
 

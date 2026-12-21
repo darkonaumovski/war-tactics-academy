@@ -141,7 +141,7 @@ export const wars: War[] = [
     "byzantine-sasanian-527",
     "Byzantine–Sasanian war of 527–532",
     "medieval",
-    "527–532",
+    "527–532 CE",
     "Justinian’s empire and Sasanian Iran fought in Lazica, Armenia, northern Mesopotamia and Syria.",
     "Frontier disputes, including a Roman fort begun at Mindouos that the Persians forbade and razed, turned into open war.",
     "The unlimited peace of 532 left Dara in Roman hands, no longer as military headquarters, and Byzantium paid toward the Persian defence of the Caucasus.",
@@ -150,7 +150,7 @@ export const wars: War[] = [
     "byzantine-arab",
     "Early Arab–Byzantine wars",
     "medieval",
-    "7th–8th centuries",
+    "7th–8th centuries CE",
     "Expanding caliphal armies contested Byzantine provinces in the eastern Mediterranean.",
     "Regional exhaustion after Byzantine–Sasanian war shaped the balance of power.",
     "Control of Syria and Egypt shifted; Byzantine rule continued around a smaller territorial core.",
@@ -425,8 +425,13 @@ const months = [
 // Seasons stand for the month in which they begin.
 const seasons: Record<string, number> = { Spring: 3, Summer: 6, Autumn: 9 };
 // Orders engagements within a year by the first month or season named in the
-// date and the day before it; dates with neither sort first.
+// date and the day before it; dates with neither sort first. Korean lunar dates
+// ("8th day of the 7th lunar month, 1592") sort by their own month and day.
 const dateKey = (date: string) => {
+  const lunar = date.match(
+    /^(\d{1,2})(?:st|nd|rd|th)(?:–\d{1,2}(?:st|nd|rd|th))? days? of the (\d{1,2})(?:st|nd|rd|th) lunar month/,
+  );
+  if (lunar) return Number(lunar[2]) * 100 + Number(lunar[1]);
   const names = [...months, ...Object.keys(seasons)].join("|");
   const m = date.match(new RegExp(`\\b(${names})\\b`));
   if (!m) return 0;

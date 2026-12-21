@@ -2174,6 +2174,11 @@ td {
   width: 41%;
   color: var(--muted);
 }
+.era-note {
+  max-width: 72ch;
+  margin: 32px 0 0;
+  line-height: 1.6;
+}
 .war-era {
   margin: 40px 0;
 }

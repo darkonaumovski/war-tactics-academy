@@ -35,32 +35,20 @@ describe("naming style", () => {
   });
 
   // Section 4: CE on years from 1 to 999 and on a range that begins BCE, none
-  // from 1000; "c." followed by a space.
-  const ceExceptions = [
-    "battle:milvian-bridge",
-    "battle:adrianople",
-    "battle:catalaunian-plains",
-    "battle:dara",
-    "battle:yarmouk",
-    "commander:belisarius",
-    "commander:khalid-ibn-al-walid",
-    "war:byzantine-sasanian-527",
-    "war:byzantine-arab",
-  ];
-  const spacingExceptions = [
-    "commander:hannibal-barca",
-    "commander:belisarius",
-    "commander:khalid-ibn-al-walid",
-    "commander:genghis-khan",
-    "commander:subutai",
-    "commander:shaka",
-  ];
+  // from 1000; "c." followed by a space. Batch N3 cleared the date fields and
+  // chronologies that broke it.
   const dateFields = [
     ...battles
       .filter((b) => b.year > 0)
       .map((b) => [`battle:${b.slug}`, b.date]),
     ...commanders.map((c) => [`commander:${c.slug}`, c.years]),
     ...wars.map((w) => [`war:${w.slug}`, w.period]),
+    ...commanders.flatMap((c) =>
+      (c.details?.timeline ?? []).map((e) => [`commander:${c.slug}`, e.date]),
+    ),
+    ...wars.flatMap((w) =>
+      (w.details?.developments ?? []).map((e) => [`war:${w.slug}`, e.date]),
+    ),
   ];
   const latest = (s: string) =>
     Math.max(
@@ -76,16 +64,16 @@ describe("naming style", () => {
       .filter(([, s]) => {
         const ce = /\bCE\b/.test(s);
         if (/BCE/.test(s)) return /BCE\s*[–-]\s*\d/.test(s) && !ce;
-        return ce ? latest(s) >= 1000 : latest(s) < 1000;
+        return ce ? latest(s) >= 1000 : latest(s) > 0 && latest(s) < 1000;
       })
-      .map(([id]) => id);
-    expect(wrong.sort()).toEqual([...ceExceptions].sort());
+      .map(([id, s]) => `${id}: ${s}`);
+    expect(wrong).toEqual([]);
   });
 
   it("spaces c. before a year", () => {
     const wrong = dateFields
       .filter(([, s]) => /c\.\d/.test(s))
-      .map(([id]) => id);
-    expect(wrong.sort()).toEqual([...spacingExceptions].sort());
+      .map(([id, s]) => `${id}: ${s}`);
+    expect(wrong).toEqual([]);
   });
 });

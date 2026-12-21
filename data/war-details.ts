@@ -447,14 +447,14 @@ export const warDetails: Record<string, WarDetails> = {
     geography:
       "Lowland Britain, Wales and northern Britain as far as the Scottish Highlands.",
     developments: t(
-      ["43", "Claudian invasion"],
-      ["Late 40s–50s", "Campaigns in Wales and against the Brigantes"],
+      ["43 CE", "Claudian invasion"],
+      ["Late 40s–50s CE", "Campaigns in Wales and against the Brigantes"],
       [
-        "60 or 61",
+        "60 or 61 CE",
         "Boudica's revolt destroys Camulodunum, Londinium and Verulamium before Roman victory",
       ],
-      ["78", "Agricola brings northern England under Roman control"],
-      ["78–84", "Agricola campaigns in the Scottish Highlands"],
+      ["78 CE", "Agricola brings northern England under Roman control"],
+      ["78–84 CE", "Agricola campaigns in the Scottish Highlands"],
     ),
     bibliography: [
       {
@@ -486,11 +486,11 @@ export const warDetails: Record<string, WarDetails> = {
     geography:
       "Judaea, Galilee and Jerusalem, with the fortress of Masada in the Judaean desert.",
     developments: t(
-      ["66", "Revolt breaks out; Legion XII Fulminata defeated"],
-      ["67", "Vespasian campaigns in Galilee; Jotapata falls"],
-      ["69", "Vespasian proclaimed emperor"],
-      ["70", "Titus besieges and takes Jerusalem; the Temple is destroyed"],
-      ["73 or 74", "Masada falls"],
+      ["66 CE", "Revolt breaks out; Legion XII Fulminata defeated"],
+      ["67 CE", "Vespasian campaigns in Galilee; Jotapata falls"],
+      ["69 CE", "Vespasian proclaimed emperor"],
+      ["70 CE", "Titus besieges and takes Jerusalem; the Temple is destroyed"],
+      ["73 or 74 CE", "Masada falls"],
     ),
     bibliography: [
       {
@@ -522,11 +522,11 @@ export const warDetails: Record<string, WarDetails> = {
     ],
     geography: "The North China Plain, the Yangtze valley and Sichuan.",
     developments: t(
-      ["184", "Yellow Turban rebellion"],
-      ["189–190", "Court crisis; Dong Zhuo seizes control of the capital"],
-      ["200", "Cao Cao defeats Yuan Shao at Guandu"],
-      ["208–209", "Battle of Red Cliffs"],
-      ["220", "End of the Han; Cao Pi proclaims the Wei dynasty"],
+      ["184 CE", "Yellow Turban rebellion"],
+      ["189–190 CE", "Court crisis; Dong Zhuo seizes control of the capital"],
+      ["200 CE", "Cao Cao defeats Yuan Shao at Guandu"],
+      ["208–209 CE", "Battle of Red Cliffs"],
+      ["220 CE", "End of the Han; Cao Pi proclaims the Wei dynasty"],
     ),
     bibliography: [
       {
@@ -561,11 +561,14 @@ export const warDetails: Record<string, WarDetails> = {
     ],
     geography: "Italy, Gaul, the Balkans and Asia Minor.",
     developments: t(
-      ["306", "Constantine proclaimed at York; Maxentius seizes power in Rome"],
-      ["312", "Battle of the Milvian Bridge"],
-      ["313", "Edict of Milan; Licinius takes Maximinus Daia's lands"],
-      ["314 and 316", "Constantine invades Licinius's territory"],
-      ["324", "Constantine defeats Licinius and rules the whole empire"],
+      [
+        "306 CE",
+        "Constantine proclaimed at York; Maxentius seizes power in Rome",
+      ],
+      ["312 CE", "Battle of the Milvian Bridge"],
+      ["313 CE", "Edict of Milan; Licinius takes Maximinus Daia's lands"],
+      ["314 and 316 CE", "Constantine invades Licinius's territory"],
+      ["324 CE", "Constantine defeats Licinius and rules the whole empire"],
     ),
     bibliography: [
       {
@@ -606,9 +609,9 @@ export const warDetails: Record<string, WarDetails> = {
     ],
     geography: "Thrace and the lower Danube frontier.",
     developments: t(
-      ["376", "Goths cross the Danube into the empire and revolt"],
-      ["9 August 378", "Battle of Adrianople; Valens killed"],
-      ["382", "Peace with the Goths under Valens's successor Theodosius"],
+      ["376 CE", "Goths cross the Danube into the empire and revolt"],
+      ["9 August 378 CE", "Battle of Adrianople; Valens killed"],
+      ["382 CE", "Peace with the Goths under Valens's successor Theodosius"],
     ),
     bibliography: [
       {
@@ -649,15 +652,15 @@ export const warDetails: Record<string, WarDetails> = {
     ],
     geography: "The Danube basin, the Balkans, Gaul and northern Italy.",
     developments: t(
-      ["440", "Huns begin raiding the Balkans"],
+      ["440 CE", "Huns begin raiding the Balkans"],
       [
-        "447",
+        "447 CE",
         "Attila invades the Balkans; the eastern empire raises its payments",
       ],
-      ["451", "Invasion of Gaul; siege of Orléans; Catalaunian Plains"],
-      ["452", "Invasion of northern Italy; Aquileia sacked"],
-      ["453", "Attila dies"],
-      ["454", "Aetius assassinated"],
+      ["451 CE", "Invasion of Gaul; siege of Orléans; Catalaunian Plains"],
+      ["452 CE", "Invasion of northern Italy; Aquileia sacked"],
+      ["453 CE", "Attila dies"],
+      ["454 CE", "Aetius assassinated"],
     ),
     bibliography: [
       {
@@ -691,19 +694,19 @@ export const warDetails: Record<string, WarDetails> = {
     geography: "Lazica, Armenia, northern Mesopotamia and Syria.",
     developments: t(
       [
-        "527",
+        "527 CE",
         "Justinian becomes sole emperor; Belisarius commands the troops at Dara",
       ],
       [
-        "After 527",
+        "After 527 CE",
         "Persians stop the Roman fort at Mindouos, defeat its defenders and raze it",
       ],
-      ["530", "Battle of Dara"],
+      ["530 CE", "Battle of Dara"],
       [
-        "531",
+        "531 CE",
         "Belisarius defeated at Sura (Callinicum); Khosrow I succeeds Kavad",
       ],
-      ["532", "Unlimited peace between Khosrow I and Justinian"],
+      ["532 CE", "Unlimited peace between Khosrow I and Justinian"],
     ),
     bibliography: [
       {
@@ -737,15 +740,15 @@ export const warDetails: Record<string, WarDetails> = {
     geography:
       "Syria, Palestine, Egypt, Anatolia and the eastern Mediterranean.",
     developments: t(
-      ["634", "Battle of Ajnadayn (traditional date)"],
-      ["636", "Battle of the Yarmouk"],
-      ["637/638", "Jerusalem capitulates"],
-      ["640–642", "Conquest of Egypt"],
+      ["634 CE", "Battle of Ajnadayn (traditional date)"],
+      ["636 CE", "Battle of the Yarmouk"],
+      ["637/638 CE", "Jerusalem capitulates"],
+      ["640–642 CE", "Conquest of Egypt"],
       [
-        "674–678",
+        "674–678 CE",
         "Umayyad attacks on Constantinople (dating and scale are debated)",
       ],
-      ["717–718", "Umayyad siege of Constantinople fails"],
+      ["717–718 CE", "Umayyad siege of Constantinople fails"],
     ),
     bibliography: [
       {

@@ -37,6 +37,13 @@ export function WarsPage({ c }: { c: Catalog }) {
           </Link>
         ))}
       </nav>
+      <p className="muted era-note">
+        The seven eras are groupings for finding your way, not one periodization
+        of world history. Their edges overlap: the Napoleonic era begins in
+        1792, before the early modern era ends in 1800. Their names come from
+        European history, so the Han dynasty&apos;s Red Cliffs falls under
+        classical antiquity and Assaye, in India, under the Napoleonic era.
+      </p>
       {eras.map((e) => (
         <section className="war-era" key={e.id}>
           <h2>

@@ -37,7 +37,7 @@ Four names were settled in batch N1 from sources the studies cite or the site al
 - **"c."** is followed by a space: "c. 500–565 CE".
 - **Ranges** take an en dash ("1914–1918").
 - **A date field holds a date only**; a citation belongs in the study (Trasimene's "(Livius)").
-- **Lunar dates** stay as the Korean and Chinese sources give them; a Western equivalent is added in parentheses where a source read for the site gives one.
+- **Lunar dates** stay as the Korean and Chinese sources give them; a Western equivalent is added in parentheses where a source read for the site gives one. None of the sources read so far converts the Imjin War dates, so they stand alone; the catalog orders them by their lunar month and day.
 - **Calendars.** Dates are given in the calendar of the sources cited. Where countries used different calendars (Russian dates before 1918, British before 1752), the study says which it gives when the sources differ.
 
 ## 5. Other names
@@ -48,7 +48,7 @@ Compound names take a hyphen after a combining form (Russo-Japanese, Franco-Prus
 
 The world wars are the First World War and the Second World War in the site's text; "World War I" and "World War II" appear only in the names of works and institutions.
 
-States and factions are named for their period and one way within it: the German Empire to 1918 and Germany from 1933; the Russian Empire to 1917; Great Britain before 1801 and the United Kingdom after, with the British Empire where imperial forces fought together. A profile's `state` joins two states with " / " (batch N3).
+States are named for their period and one way within it: Austria before 1804 and the Austrian Empire from 1804; the Russian Empire to 1917; the German Empire to 1918 and Germany from 1933, in profiles as in factions; Great Britain before 1801 and the United Kingdom after, with the British Empire where imperial forces fought together; Japan throughout. A faction of one state takes the period name; a coalition of several may list them by their short names (Russia & Prussia, Austria, Prussia, Russia & Sweden). A profile's `state` joins two states with " / ".
 
 ## 6. Command roles
 

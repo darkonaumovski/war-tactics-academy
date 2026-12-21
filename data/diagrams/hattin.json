@@ -1,0 +1,548 @@
+{
+  "slug": "hattin",
+  "after": "Oman, A History of the Art of War: The Middle Ages (1898), plate X, \"Localities of the Battle of Tiberias\"",
+  "scaleNote": "Laid out after Oman's map of the ground, with north at the top. The frame is about twenty miles from side to side, and the map has a scale bar. Oman marks the roads, the hills and the villages, but no troops, and calls the battle Tiberias. Every position here is placed from his text and from Bahā' al-Dīn, so all of them are conjectural. Saffuriya lies some miles beyond the left edge.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Charles Oman, A History of the Art of War: The Middle Ages from the Fourth to the Fourteenth Century (London: Methuen, 1898)",
+      "url": "https://archive.org/details/historyofartofwa00omanuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The ground between Lubieh, Hattin and Tiberias: plate X; the campaign and the battle (pp. 322–331)"
+    },
+    {
+      "title": "Bahā' al-Dīn Ibn Shaddād, The Life of Saladin, translated by C. W. Wilson and C. R. Conder (London: Palestine Pilgrims' Text Society, 1897)",
+      "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The Muslim side of the battle (pp. 110–115)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Sea of Galilee",
+      "points": [
+        [625, 82],
+        [668, 17],
+        [762, 0],
+        [999, 0],
+        [999, 600],
+        [758, 600],
+        [728, 538],
+        [694, 473],
+        [672, 409],
+        [659, 378],
+        [629, 353],
+        [590, 310],
+        [569, 275],
+        [582, 215],
+        [590, 172],
+        [603, 129]
+      ],
+      "labelAt": [900, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Hills of Tiberias",
+      "points": [
+        [375, 327],
+        [436, 327],
+        [522, 344],
+        [590, 374],
+        [599, 409],
+        [556, 413],
+        [487, 387],
+        [410, 370],
+        [375, 353]
+      ],
+      "labelAt": [470, 378],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Kurn Hattin",
+      "points": [
+        [330, 310],
+        [358, 301],
+        [377, 314],
+        [362, 329],
+        [337, 329]
+      ],
+      "labelAt": [430, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "label": "To Saffuriya",
+      "points": [
+        [6, 533],
+        [135, 533],
+        [332, 531],
+        [436, 490],
+        [522, 464],
+        [608, 387],
+        [644, 370]
+      ],
+      "labelAt": [470, 492],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [212, 598],
+        [251, 430],
+        [294, 314],
+        [311, 306],
+        [341, 297],
+        [393, 262],
+        [479, 239],
+        [500, 202],
+        [565, 211],
+        [569, 267],
+        [608, 327],
+        [644, 370]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lubieh",
+      "points": [[250, 429]],
+      "labelAt": [215, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hattin",
+      "points": [[304, 303]],
+      "labelAt": [250, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tiberias",
+      "points": [[648, 370]],
+      "labelAt": [850, 390],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plate X, \"Localities of the Battle of Tiberias\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Muster at Saffuriya",
+      "units": [
+        {
+          "side": 0,
+          "label": "Saladin",
+          "kind": "cavalry",
+          "points": [
+            [513, 275],
+            [547, 310]
+          ],
+          "labelAt": [545, 255],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 111"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Into Tiberias",
+          "points": [
+            [547, 327],
+            [599, 353],
+            [633, 366]
+          ],
+          "labelAt": [610, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 323"
+            },
+            {
+              "source": 1,
+              "locator": "p. 111"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Franks gather at Saffuriya",
+          "points": [
+            [6, 572],
+            [49, 559],
+            [100, 546]
+          ],
+          "labelAt": [10, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 323–324"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Saladin crosses the Jordan, posts his army on the hills west of Tiberias and storms the town. The countess holds out in the castle. The Franks gather all they have at Saffuriya: twelve hundred knights, many turcopoles and some eighteen thousand foot, with the True Cross. Raymond of Tripoli advises them to wait by their water, but the majority votes to march (Oman pp. 323–324). Saffuriya lies off this map, so the Frankish arrow shows only a direction."
+    },
+    {
+      "title": "March without water",
+      "units": [
+        {
+          "side": 1,
+          "label": "Raymond's van",
+          "kind": "cavalry",
+          "points": [
+            [298, 456],
+            [337, 443]
+          ],
+          "labelAt": [200, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "King and True Cross",
+          "kind": "infantry",
+          "points": [
+            [238, 464],
+            [272, 456]
+          ],
+          "labelAt": [100, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Templars",
+          "kind": "cavalry",
+          "points": [
+            [160, 516],
+            [195, 503]
+          ],
+          "labelAt": [15, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 325–326"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Saladin",
+          "kind": "cavalry",
+          "points": [
+            [401, 353],
+            [479, 374],
+            [547, 396]
+          ],
+          "labelAt": [560, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [6, 533],
+            [178, 531],
+            [242, 495],
+            [264, 464]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Horse archers",
+          "points": [
+            [264, 559],
+            [221, 542],
+            [186, 525]
+          ],
+          "labelAt": [130, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [393, 430],
+            [358, 443],
+            [341, 456]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 325"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 3 July the army leaves its water behind. Raymond leads, the king is in the middle with the Cross, and the Templars bring up the rear. After nine or ten miles horse archers surround it and slow it down. Saladin's main army holds the hills that stand between the Franks and the lake. The Templars say they can go no further, and Guy halts on the hillside near Lubieh, with no water for three miles around (Oman pp. 324–326)."
+    },
+    {
+      "title": "Night of fire",
+      "units": [
+        {
+          "side": 1,
+          "label": "Frankish camp",
+          "kind": "infantry",
+          "points": [
+            [231, 419],
+            [264, 411],
+            [279, 436],
+            [251, 454],
+            [231, 419]
+          ],
+          "labelAt": [145, 395],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 325–326"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Saladin's army",
+          "kind": "cavalry",
+          "points": [
+            [186, 370],
+            [255, 357],
+            [332, 374],
+            [375, 413],
+            [358, 490],
+            [289, 516],
+            [212, 507]
+          ],
+          "labelAt": [400, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 326"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 111–112"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Grass fired",
+          "points": [
+            [178, 469],
+            [203, 452],
+            [223, 439]
+          ],
+          "labelAt": [15, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 326"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Franks camp crowded round the royal standard. There is little food and hardly any water. In the dark the Turks come close and shoot into the camp, and they set the dry grass on fire to windward, so that smoke drifts over it all night. Bahā' al-Dīn writes that both armies spent the night under arms, and that the Muslims knew the Jordan was at their back (Oman p. 326; Bahā' al-Dīn p. 112)."
+    },
+    {
+      "title": "Horns of Hattin",
+      "units": [
+        {
+          "side": 1,
+          "label": "Foot on the hill",
+          "kind": "infantry",
+          "points": [
+            [337, 307],
+            [362, 303],
+            [369, 318],
+            [341, 323],
+            [337, 307]
+          ],
+          "labelAt": [300, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 327"
+            },
+            {
+              "source": 1,
+              "locator": "p. 113"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "King and knights",
+          "kind": "cavalry",
+          "points": [
+            [315, 340],
+            [350, 348],
+            [337, 370],
+            [311, 361],
+            [315, 340]
+          ],
+          "labelAt": [255, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 327–329"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Saladin",
+          "kind": "cavalry",
+          "points": [
+            [401, 301],
+            [444, 335],
+            [436, 387],
+            [375, 409],
+            [307, 400],
+            [264, 370]
+          ],
+          "labelAt": [585, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 327–329"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [264, 430],
+            [285, 387],
+            [319, 353]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 327"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Raymond breaks out",
+          "points": [
+            [328, 344],
+            [276, 267],
+            [229, 185]
+          ],
+          "labelAt": [335, 192],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 327–328"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 112–113"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In the morning Guy turns towards the springs at Hattin. As the fight closes, most of the infantry breaks away and climbs the hill, probably Kurn Hattin, and will not come down. Raymond's division charges through the ring and escapes. The knights halt round the True Cross. Twice they charge towards Saladin, and twice they are driven back. When the king's tent falls, they give up, worn out by thirst. The foot on the hill are surrounded by fires and surrender too (Oman pp. 327–329; Bahā' al-Dīn p. 113)."
+    }
+  ]
+}

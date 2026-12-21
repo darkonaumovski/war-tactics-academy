@@ -1,0 +1,456 @@
+{
+  "slug": "serbian-retreat-1915",
+  "after": "Buchan, A History of the Great War, vol. 2 (1922), map \"The Serbian Campaign\"",
+  "scaleNote": "Laid out after Buchan's map of the Serbian campaign, with north at the top. The frame is about 200 miles from side to side. The map shows the ground and the frontiers, but no troops and no routes. The roads of the retreat are drawn here from the Times History, and the arrows follow the valleys between the places it names, so they are conjectural.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "The Times History of the War, vol. 7 (London: The Times, 1914–21)",
+      "url": "https://archive.org/details/timeshistoryofwa07londuoft",
+      "publisher": "Internet Archive",
+      "supplies": "The retreat through Kosovo, Montenegro and Albania to the coast (pp. 383–387)"
+    },
+    {
+      "title": "John Buchan, A History of the Great War, vol. 2 (London: Thomas Nelson, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa02buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground, the rivers and the frontiers: map \"The Serbian Campaign\""
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Adriatic Sea",
+      "points": [
+        [7, 34],
+        [30, 62],
+        [58, 129],
+        [119, 190],
+        [170, 224],
+        [199, 246],
+        [220, 305],
+        [248, 336],
+        [270, 381],
+        [312, 403],
+        [321, 437],
+        [298, 482],
+        [301, 521],
+        [276, 560],
+        [270, 600],
+        [7, 600]
+      ],
+      "labelAt": [120, 600],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mitrovica",
+      "points": [[570, 87]],
+      "labelAt": [620, 80],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Priština",
+      "points": [[610, 137]],
+      "labelAt": [660, 130],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prizren",
+      "points": [[520, 242]],
+      "labelAt": [560, 230],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Peć",
+      "points": [[461, 154]],
+      "labelAt": [430, 145],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Skopje",
+      "points": [[664, 330]],
+      "labelAt": [705, 340],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Scutari",
+      "points": [[311, 274]],
+      "labelAt": [330, 270],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Giovanni di Medua",
+      "points": [[322, 392]],
+      "labelAt": [150, 405],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Durazzo",
+      "points": [[302, 512]],
+      "labelAt": [370, 520],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Cetinje",
+      "points": [[199, 220]],
+      "labelAt": [180, 210],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Monastir",
+      "points": [[651, 600]],
+      "labelAt": [705, 590],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The order",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian armies",
+          "kind": "infantry",
+          "points": [
+            [567, 101],
+            [612, 146],
+            [590, 196],
+            [545, 224]
+          ],
+          "labelAt": [700, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 383–384"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Montenegrins",
+          "kind": "infantry",
+          "points": [
+            [321, 56],
+            [388, 101],
+            [433, 123]
+          ],
+          "labelAt": [300, 80],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 386"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "points": [
+            [664, 330],
+            [634, 263],
+            [618, 185]
+          ],
+          "labelAt": [770, 290],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 384"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [573, 0],
+            [576, 45],
+            [573, 78]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [500, 0],
+            [506, 28],
+            [511, 62]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 381"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The armies, the king, the government and great crowds of refugees reach the plain of Kosovo in snow. The Bulgarians push up from Skopje to cut the road to Prizren. The army makes a last stand from Lipljan and holds them for six days, until its rifle ammunition runs out. On 25 November the Supreme Command orders the retreat to the Adriatic. Montenegro covers it (Times pp. 383–385). The map has no troops, so the positions are inferred."
+    },
+    {
+      "title": "Across the mountains",
+      "units": [
+        {
+          "side": 0,
+          "label": "At Prizren",
+          "kind": "infantry",
+          "points": [
+            [500, 224],
+            [545, 246]
+          ],
+          "labelAt": [560, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Through Albania",
+          "points": [
+            [520, 246],
+            [489, 297],
+            [433, 300],
+            [371, 286],
+            [321, 277]
+          ],
+          "labelAt": [450, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Through Montenegro",
+          "points": [
+            [567, 140],
+            [500, 151],
+            [455, 162],
+            [399, 190],
+            [354, 230],
+            [321, 266]
+          ],
+          "labelAt": [440, 165],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [651, 594],
+            [539, 582],
+            [433, 571]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 386"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At Prizren the guns, cars and carriages are destroyed. Some 150,000 refugees crowd round the town. Putnik is carried over the mountains in a chair, and King Peter walks. Part of the army, among it the Third Army, goes by Peć through Montenegro. The rest takes the paths through Albania to Scutari, over a hundred miles. Hunger, cold, disease and attacks by Albanians kill great numbers. Columns that tried the road to Monastir are cut off and fall back into southern Albania (Times pp. 385–386)."
+    },
+    {
+      "title": "On the coast",
+      "units": [
+        {
+          "side": 0,
+          "label": "At Scutari",
+          "kind": "infantry",
+          "points": [
+            [298, 258],
+            [343, 291]
+          ],
+          "labelAt": [280, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 386–387"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Durazzo",
+          "points": [
+            [321, 291],
+            [329, 392],
+            [310, 504]
+          ],
+          "labelAt": [425, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 387"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Austrians",
+          "points": [
+            [214, 235],
+            [242, 314],
+            [265, 364]
+          ],
+          "labelAt": [175, 315],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 387"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The armies reach Scutari half starved, and Pavlović rallies part of them at once. San Giovanni di Medua is too close to the enemy and too small for an embarkation, and ships are torpedoed off it. In January the Austrians take Mount Lovćen, then Antivari and Dulcigno, and bomb the camps. The armies march one more stage south to Durazzo, and Medua is given up on 21 January (Times pp. 386–387)."
+    },
+    {
+      "title": "To Corfu",
+      "units": [
+        {
+          "side": 0,
+          "label": "At Durazzo",
+          "kind": "infantry",
+          "points": [
+            [287, 493],
+            [321, 526]
+          ],
+          "labelAt": [250, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 387"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Corfu",
+          "points": [
+            [298, 532],
+            [242, 566],
+            [175, 594]
+          ],
+          "labelAt": [100, 555],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 387"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At Durazzo the French take over under General de Mondésir. Ships carry the Serbian armies, chiefly to Corfu, where they are nursed back to health and fighting strength. By the time they reached the coast they had lost about 120,000 men, half their strength, the Times reckoned. The losses among the civilians will never be known (Times pp. 386–387). Corfu lies far beyond the bottom of the map."
+    }
+  ]
+}

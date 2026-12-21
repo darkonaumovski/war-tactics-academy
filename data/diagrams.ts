@@ -149,6 +149,11 @@ import kolubara from "./diagrams/kolubara.json" with { type: "json" };
 import invasionOfSerbia1915 from "./diagrams/invasion-of-serbia-1915.json" with { type: "json" };
 import monastir1916 from "./diagrams/monastir-1916.json" with { type: "json" };
 import dobroPole from "./diagrams/dobro-pole.json" with { type: "json" };
+import hattin from "./diagrams/hattin.json" with { type: "json" };
+import adwa from "./diagrams/adwa.json" with { type: "json" };
+import kajmakcalan from "./diagrams/kajmakcalan.json" with { type: "json" };
+import serbianRetreat1915 from "./diagrams/serbian-retreat-1915.json" with { type: "json" };
+import liberationOfSerbia1918 from "./diagrams/liberation-of-serbia-1918.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -307,4 +312,9 @@ export const diagrams = [
   invasionOfSerbia1915,
   monastir1916,
   dobroPole,
+  hattin,
+  adwa,
+  kajmakcalan,
+  serbianRetreat1915,
+  liberationOfSerbia1918,
 ];

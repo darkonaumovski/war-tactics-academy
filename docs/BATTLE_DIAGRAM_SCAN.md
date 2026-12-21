@@ -349,3 +349,13 @@ Six opening phases happen far from the ground on the plan: the first at Panipat,
 The _Times History_ came out during the war and follows Serbian and Allied reports. Each of the three diagrams that use it says so or names it as the second source. Falls confirms the Kolubara; nothing read here checks the details of Cer or of 1915.
 
 With E4, every study with a complete plan in the source check has a diagram: 153 of 189. Ten have only a partial plan (E5), and 26 have none.
+
+**E5, done.** Five of the ten partial studies. On these the plan gives the ground, and sometimes dated lines, but most troop positions come from the text and are marked conjectural. Each scale note says so. Side 0 is the first faction of each study: the Ayyubid coalition, the Ethiopian Empire, Serbia, the Serbian army and Serbia with France.
+
+- **Hattin** on Oman's map of the ground (plate X), which has no troops. The positions follow Oman's narrative and Bahā' al-Dīn.
+- **Adwa** on the sketch that Baratieri's staff gave the brigade commanders on the eve of the battle, as Ximenes printed it. The sketch has no scale or compass, and its "Chidane Meret" is not the real col of that name. That mistake is part of the story. The columns follow Baratieri's own account.
+- **Kajmakčalan** on the eastern part of Falls's sketch 7, which dates the Allied front for 20 August, 14, 17 and 20 September and 7 October 1916. The Bulgarian lines are inferred.
+- **The Serbian retreat, 1915** on Buchan's map of the Serbian campaign. The routes follow the _Times History_ and are conjectural.
+- **The liberation of Serbia, 1918** on the same map. The armies on 30 September come from Falls's sketch 10, fitted by five towns, and the October advance follows Falls's text.
+
+The other five partial studies are left to the schematic: Jerusalem (the city walls only), Sedan (the ground, with no troops), Syrmia (the river and the frontier), the Drina in 1914 (part of the river) and Belgrade in 1915 (only a map of the whole country). With E5, 158 of 189 studies have a diagram, and 31 keep the schematic.

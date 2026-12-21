@@ -43,12 +43,13 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
     "actium",
     "admin-box",
+    "adwa",
     "agincourt",
     "alesia",
     "amiens-1918",
@@ -113,6 +114,7 @@ it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to
     "halicarnassus-334-bce",
     "hanau",
     "hastings",
+    "hattin",
     "hydaspes",
     "ilerda",
     "ilipa",
@@ -123,6 +125,7 @@ it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to
     "jaxartes",
     "jena-auerstedt",
     "jutland",
+    "kajmakcalan",
     "katzbach",
     "kolubara",
     "kursk",
@@ -132,6 +135,7 @@ it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to
     "leipzig",
     "leuthen",
     "leyte-gulf",
+    "liberation-of-serbia-1918",
     "ligny",
     "lodi",
     "lutzen-1813",
@@ -172,6 +176,7 @@ it("draws the battles of batches D0 to D10 and E1 to E4 and leaves the others to
     "saratoga",
     "second-ypres",
     "sekigahara",
+    "serbian-retreat-1915",
     "shiloh",
     "singapore-1942",
     "six-days-campaign",

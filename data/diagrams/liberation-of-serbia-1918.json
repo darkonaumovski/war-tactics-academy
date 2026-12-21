@@ -1,0 +1,501 @@
+{
+  "slug": "liberation-of-serbia-1918",
+  "after": "Buchan, A History of the Great War, vol. 2 (1922), map \"The Serbian Campaign\", with Falls, Military Operations, Macedonia, vol. 2 (1935), sketch 10",
+  "scaleNote": "Laid out after Buchan's map of the Serbian campaign, with north at the top. The frame is about 300 miles from side to side. The armies on 30 September come from sketch 10 of the British official history, fitted onto Buchan's map by five towns. Nothing shows the October advance, so it is drawn from Falls's text and is conjectural.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Cyril Falls, Military Operations, Macedonia, vol. 2, From the Spring of 1917 to the End of the War (London: HMSO, 1935)",
+      "url": "https://archive.org/details/military-operations-macedonia-vol-2",
+      "publisher": "Internet Archive",
+      "supplies": "The Allied armies on 30 September 1918: sketch 10; the advance from Skopje to the Danube (pp. 245–246 and 273–277)"
+    },
+    {
+      "title": "John Buchan, A History of the Great War, vol. 2 (London: Thomas Nelson, 1922)",
+      "url": "https://archive.org/details/historyofgreatwa02buch_0",
+      "publisher": "Internet Archive",
+      "supplies": "The ground from Belgrade to Macedonia: map \"The Serbian Campaign\""
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Danube",
+      "points": [
+        [436, 21],
+        [470, 17],
+        [493, 34],
+        [523, 30],
+        [584, 31],
+        [627, 45],
+        [671, 40]
+      ],
+      "labelAt": [690, 15],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Sava",
+      "points": [
+        [262, 5],
+        [316, 13],
+        [363, 0],
+        [383, 13],
+        [416, 27],
+        [436, 21]
+      ],
+      "labelAt": [225, 30],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Morava",
+      "points": [
+        [493, 40],
+        [520, 67],
+        [534, 134],
+        [548, 168],
+        [555, 208],
+        [580, 255],
+        [595, 285],
+        [607, 335],
+        [597, 395],
+        [570, 438]
+      ],
+      "labelAt": [615, 210],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Vardar",
+      "points": [
+        [541, 466],
+        [564, 482],
+        [585, 524],
+        [594, 549],
+        [624, 586]
+      ],
+      "labelAt": [610, 545],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Belgrade",
+      "points": [[436, 21]],
+      "labelAt": [380, 40],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Niš",
+      "points": [[595, 285]],
+      "labelAt": [620, 290],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paraćin",
+      "points": [[548, 165]],
+      "labelAt": [575, 160],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Skopje",
+      "points": [[541, 466]],
+      "labelAt": [500, 470],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Priština",
+      "points": [[509, 350]],
+      "labelAt": [440, 340],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Vranje",
+      "points": [[605, 367]],
+      "labelAt": [645, 365],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Prilep",
+      "points": [[555, 578]],
+      "labelAt": [520, 590],
+      "refs": [
+        {
+          "source": 1,
+          "locator": "\"The Serbian Campaign\" map, n418"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Through Macedonia",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian First Army",
+          "kind": "infantry",
+          "points": [
+            [586, 451],
+            [603, 444],
+            [617, 491]
+          ],
+          "labelAt": [610, 445],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 10"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Serbian Second Army",
+          "kind": "infantry",
+          "points": [
+            [652, 477],
+            [673, 466],
+            [686, 480]
+          ],
+          "labelAt": [740, 480],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 10"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French cavalry",
+          "kind": "cavalry",
+          "points": [
+            [535, 458],
+            [541, 464]
+          ],
+          "labelAt": [440, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 10"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Austrians",
+          "kind": "infantry",
+          "points": [
+            [594, 362],
+            [617, 369]
+          ],
+          "labelAt": [690, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 273"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [546, 572],
+            [529, 526],
+            [535, 471]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 245–246"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After the breakthrough the Serbs take Veles and Štip on 26 September, and French cavalry rides into Skopje on the 29th. Bulgaria signs the armistice that day. The sketch shows the armies on the 30th: the Serbian First Army north of Štip and Kočani, the Second further east, the French round Skopje. German troops cut off west of Skopje try to escape over the mountains (Falls pp. 245–246 and 273). The fit of the sketch onto this map is approximate."
+    },
+    {
+      "title": "Up the Morava",
+      "units": [
+        {
+          "side": 1,
+          "label": "Germans and Austrians",
+          "kind": "infantry",
+          "points": [
+            [567, 255],
+            [597, 268],
+            [624, 271]
+          ],
+          "labelAt": [700, 255],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 273–274"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "First Army",
+          "points": [
+            [570, 438],
+            [597, 372],
+            [601, 302],
+            [590, 288]
+          ],
+          "labelAt": [700, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 273–274"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [590, 281],
+            [564, 218],
+            [549, 174]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 274–276"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "points": [
+            [541, 466],
+            [517, 409],
+            [509, 355],
+            [485, 320],
+            [460, 235]
+          ],
+          "labelAt": [390, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 275–276"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Serbian First Army falls on the Austrian 9th Division on 3 October and drives it back sixty or seventy miles in six days. On 10 October the Serbs fight their way into Niš. Kövess decides to withdraw behind the Danube and the Sava. The Second Army moves up on the left by Priština towards Kraljevo and Čačak, and French troops go to the Danube on the right. The First Army attacks at Paraćin on the 20th and takes it on the 23rd (Falls pp. 273–276)."
+    },
+    {
+      "title": "Belgrade",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian First Army",
+          "kind": "infantry",
+          "points": [
+            [416, 44],
+            [450, 40],
+            [483, 44]
+          ],
+          "labelAt": [470, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 276–277"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Second Army",
+          "kind": "infantry",
+          "points": [
+            [383, 134],
+            [423, 147]
+          ],
+          "labelAt": [330, 155],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Over the rivers",
+          "points": [
+            [443, 34],
+            [440, 13],
+            [436, 0]
+          ],
+          "labelAt": [600, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 276–277"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [517, 147],
+            [487, 84],
+            [467, 50]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 276"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Germans and Austrians hold out to the last and cross the Danube and the Sava in good order, by military bridges and steamers. The crossing starts on 25 October and is finished on 1 November. The last boats have hardly reached the far shore when Bojović rides into Belgrade in triumph. The same day patrols of the Second Army reach the Drina. Serbia is clear of the enemy (Falls pp. 276–277)."
+    },
+    {
+      "title": "Across the rivers",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbian armies",
+          "kind": "infantry",
+          "points": [
+            [383, 40],
+            [436, 34],
+            [483, 44]
+          ],
+          "labelAt": [440, 70],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [436, 27],
+            [436, 10],
+            [436, 2]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [356, 30],
+            [349, 10],
+            [346, 3]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 277"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Danube had been the only goal announced to the armies. Franchet d'Espèrey now sends small detachments over the Drina, the Sava and the Danube, and Serbian troops move into southern Hungary (Falls p. 277). The war against Austria-Hungary ends with its armistice in early November. The arrows here only show the direction. The map gives no positions for these days."
+    }
+  ]
+}

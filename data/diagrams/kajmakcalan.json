@@ -1,0 +1,522 @@
+{
+  "slug": "kajmakcalan",
+  "after": "Falls, Military Operations, Macedonia, vol. 1 (1933), sketch 7",
+  "scaleNote": "Laid out after the eastern part of sketch 7 in the British official history, with north at the top. The frame is about forty miles from side to side. The sketch dates the Allied front for 20 August, 14, 17 and 20 September and 7 October 1916. It does not show the fight for the summit or the Bulgarian lines. Those are drawn a little in front of the Allied ones, from Falls's text, and are conjectural.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Cyril Falls, Military Operations, Macedonia, vol. 1, From the Outbreak of War to the Spring of 1917 (London: HMSO, 1933)",
+      "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+      "publisher": "Internet Archive",
+      "supplies": "The ground and the Allied front on 20 August, 14, 17 and 20 September and 7 October 1916: sketch 7; the Bulgarian advance and the battle (pp. 157–158 and 184–187)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Kajmakčalan",
+      "points": [
+        [694, 112],
+        [732, 101],
+        [758, 118],
+        [745, 144],
+        [702, 146]
+      ],
+      "labelAt": [770, 145],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake Ostrovo",
+      "points": [
+        [706, 361],
+        [728, 355],
+        [767, 378],
+        [775, 396],
+        [762, 482],
+        [737, 568],
+        [694, 597],
+        [642, 597],
+        [663, 525],
+        [685, 439],
+        [694, 387]
+      ],
+      "labelAt": [775, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "points": [
+        [526, 525],
+        [552, 516],
+        [569, 533],
+        [543, 585],
+        [517, 576]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Crna",
+      "points": [
+        [569, 0],
+        [543, 39],
+        [539, 95],
+        [526, 138],
+        [466, 155],
+        [401, 168],
+        [371, 163],
+        [341, 146],
+        [298, 112]
+      ],
+      "labelAt": [455, 120],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [199, 406],
+        [233, 417],
+        [285, 434],
+        [371, 456],
+        [457, 473],
+        [466, 525],
+        [444, 597]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Florina",
+      "points": [[229, 415]],
+      "labelAt": [210, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Banitsa",
+      "points": [[440, 456]],
+      "labelAt": [440, 475],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Gorničevo",
+      "points": [[560, 417]],
+      "labelAt": [560, 400],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Brod",
+      "points": [[386, 163]],
+      "labelAt": [385, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch 7"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The Bulgarian offensive",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbs, 20 August",
+          "kind": "infantry",
+          "points": [
+            [775, 140],
+            [732, 202],
+            [681, 237],
+            [642, 267],
+            [625, 310],
+            [614, 396],
+            [601, 482],
+            [588, 568]
+          ],
+          "labelAt": [700, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 157–158"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [199, 396],
+            [307, 426],
+            [414, 447],
+            [500, 439]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 157"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "points": [
+            [440, 430],
+            [500, 413],
+            [577, 378]
+          ],
+          "labelAt": [480, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 157–158"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 17 August 1916 the Bulgarian First Army advances fast down the railway from Monastir and drives in the Serbian posts. A Serbian counterattack at Banitsa next day meets far stronger forces. On the 19th the Danube Division is attacked there again, and by the evening of the 20th it has fallen back to the ridge west of Lake Ostrovo (Falls pp. 157–158). The Allied front is that of 20 August on the sketch. The Bulgarian arrows are inferred."
+    },
+    {
+      "title": "Gorničevo",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbs, 14 September",
+          "kind": "infantry",
+          "points": [
+            [775, 99],
+            [741, 133],
+            [702, 163],
+            [646, 187],
+            [612, 194],
+            [586, 241],
+            [569, 288],
+            [556, 331],
+            [543, 396],
+            [526, 460],
+            [500, 525],
+            [474, 568]
+          ],
+          "labelAt": [655, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "kind": "infantry",
+          "points": [
+            [737, 82],
+            [702, 116],
+            [663, 146],
+            [608, 170],
+            [573, 176],
+            [547, 224],
+            [530, 271],
+            [517, 314],
+            [504, 378],
+            [487, 443],
+            [461, 507],
+            [436, 550]
+          ],
+          "labelAt": [380, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [612, 361],
+            [577, 396],
+            [552, 421]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [694, 211],
+            [663, 194],
+            [638, 181]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Sarrail strikes back from 12 September. The Serbian Danube and Vardar Divisions attack astride the road through Gorničevo and Banitsa, and the Drina Division is to climb Kajmakčalan, a mountain of more than 2,500 metres. On the 14th the Serbs take Gorničevo with 32 guns, and on their left they reach Ekshisu station. The French march on Florina (Falls pp. 184–185). The front drawn here is that of 14 September."
+    },
+    {
+      "title": "The summit",
+      "units": [
+        {
+          "side": 0,
+          "label": "Serbs, 20 September",
+          "kind": "infantry",
+          "points": [
+            [199, 383],
+            [328, 370],
+            [405, 344],
+            [479, 314],
+            [519, 286],
+            [573, 241],
+            [629, 194],
+            [672, 168],
+            [706, 138],
+            [726, 112]
+          ],
+          "labelAt": [470, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "French, 17 September",
+          "kind": "infantry",
+          "points": [
+            [199, 409],
+            [285, 430],
+            [371, 443],
+            [440, 452],
+            [491, 439],
+            [530, 430]
+          ],
+          "labelAt": [170, 435],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "kind": "infantry",
+          "points": [
+            [178, 357],
+            [307, 344],
+            [384, 318],
+            [457, 288],
+            [498, 260],
+            [552, 215],
+            [608, 168],
+            [651, 142],
+            [685, 112],
+            [704, 86]
+          ],
+          "labelAt": [290, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [737, 163],
+            [732, 142],
+            [728, 127]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The French take Florina on 17 September. Meanwhile the Serbs fight their way up the flank of Kajmakčalan. By the 20th they seem to hold the mountain and look down on the bend of the Crna, but a counterattack throws them off the summit. Further south-west they push the enemy over the Brod and gain a footing on its right bank (Falls p. 187). The fronts are those of 17 and 20 September."
+    },
+    {
+      "title": "Sveti Ilija taken",
+      "units": [
+        {
+          "side": 0,
+          "label": "Allied front, 7 October",
+          "kind": "infantry",
+          "points": [
+            [199, 189],
+            [285, 181],
+            [371, 176],
+            [401, 168],
+            [457, 159],
+            [509, 142],
+            [543, 155],
+            [586, 163],
+            [629, 155],
+            [672, 138],
+            [702, 116],
+            [728, 77],
+            [743, 34],
+            [758, 9]
+          ],
+          "labelAt": [280, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch 7"
+            },
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bulgarians",
+          "kind": "infantry",
+          "points": [
+            [199, 163],
+            [285, 155],
+            [371, 151],
+            [401, 142],
+            [457, 133],
+            [509, 116],
+            [543, 129],
+            [586, 138],
+            [629, 129],
+            [672, 112],
+            [702, 90],
+            [728, 52]
+          ],
+          "labelAt": [280, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [737, 146],
+            [732, 112],
+            [741, 77]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 187"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 30 September the Serbs storm Kajmakčalan again and keep it. Its loss, together with a Serbian advance to the crest of the Stalkov Grob and French pressure north of Florina, forces another Bulgarian withdrawal. On the night of 2 October they fall back to a strong line along the bend of the Crna, through Kenali to the lakes (Falls p. 187). The front is that of 7 October. The fight for Monastir begins here."
+    }
+  ]
+}

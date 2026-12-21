@@ -1,0 +1,585 @@
+{
+  "slug": "adwa",
+  "after": "Ximenes, Sul campo di Adua (1897), the sketch map given to the Italian officers on the eve of the battle",
+  "scaleNote": "Laid out after the sketch that Baratieri's staff handed to the brigade commanders, as Ximenes printed it. It is turned so that Adwa lies to the west of Entisciò, roughly as on the ground. It has no scale and no compass. The sketch matters in its own right: the col it marks as Chidane Meret is not the place of that name, which lies six or seven kilometres further on. All the troops here are placed from Baratieri's account and are conjectural.",
+  "sources": [
+    {
+      "title": "Eduardo Ximenes, Sul campo di Adua: diario, marzo–giugno 1896 (Milan: Fratelli Treves, 1897)",
+      "url": "https://archive.org/details/sulcampodiaduad00ximegoog",
+      "publisher": "Internet Archive",
+      "supplies": "The sketch map distributed to the officers on the eve of the battle"
+    },
+    {
+      "title": "Oreste Baratieri, Memorias: campaña italiana en África, 1892–1896, translated by Aurelio Garcialavín (Madrid, 1902)",
+      "url": "https://archive.org/details/memoriascampaa00bara",
+      "publisher": "Internet Archive",
+      "supplies": "The night march and the battle of 1 March 1896 (pp. 791–840)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "height",
+      "label": "Raio",
+      "points": [
+        [317, 190],
+        [359, 169],
+        [372, 217],
+        [345, 238],
+        [317, 224]
+      ],
+      "labelAt": [395, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Semaiata",
+      "points": [
+        [303, 273],
+        [365, 266],
+        [372, 342],
+        [345, 376],
+        [310, 355]
+      ],
+      "labelAt": [470, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Esciasciò",
+      "points": [
+        [331, 31],
+        [400, 38],
+        [400, 114],
+        [345, 121]
+      ],
+      "labelAt": [420, 20],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Abba Garima",
+      "points": [
+        [234, 307],
+        [269, 307],
+        [283, 348],
+        [248, 355]
+      ],
+      "labelAt": [250, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "points": [
+        [124, 183],
+        [193, 162],
+        [221, 210],
+        [214, 273],
+        [165, 266]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Adwa",
+      "points": [[145, 269]],
+      "labelAt": [100, 270],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chidane Meret (sketch)",
+      "points": [[348, 235]],
+      "labelAt": [330, 240],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Rebbi Arienni",
+      "points": [[369, 136]],
+      "labelAt": [440, 128],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mariam Sciavitù",
+      "points": [[234, 155]],
+      "labelAt": [240, 186],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Saurià",
+      "points": [[697, 286]],
+      "labelAt": [735, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [697, 286],
+        [579, 293],
+        [441, 286],
+        [400, 248],
+        [352, 238],
+        [283, 314],
+        [165, 273]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [697, 286],
+        [579, 210],
+        [483, 162],
+        [400, 141],
+        [255, 155],
+        [165, 273]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "sketch distributed to the officers on the eve of the battle"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Wichale dispute",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Italians, from Eritrea",
+          "points": [
+            [855, 3],
+            [821, 66],
+            [786, 128]
+          ],
+          "labelAt": [770, 40],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "ch. I–X"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Menelik, from Shoa",
+          "points": [
+            [372, 593],
+            [379, 528],
+            [386, 466]
+          ],
+          "labelAt": [440, 590],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "ch. I–X"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Italy reads the treaty of Wichale of 1889 as making Ethiopia its protectorate. Menelik reads it otherwise and in 1893 renounces it. Baratieri governs the Italian colony of Eritrea to the north and pushes its border south. None of this happens on this ground. The arrows only show where each side will come from."
+    },
+    {
+      "title": "Tigray campaign",
+      "units": [],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Baratieri occupies Tigray",
+          "points": [
+            [752, 3],
+            [745, 190],
+            [676, 397],
+            [621, 590]
+          ],
+          "labelAt": [690, 80],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "ch. XII–XVIII"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In 1895 Baratieri marches into Tigray, the northern province of Ethiopia, and occupies it as far south as Amba Alagi. He builds a post at Adigrat and a fort at Mekele. Menelik calls up the whole empire against him. The map shows none of these places. The arrow only marks the direction of the advance."
+    },
+    {
+      "title": "Amba Alagi and Mekele",
+      "units": [
+        {
+          "side": 1,
+          "label": "Italian camp, Saurià",
+          "kind": "infantry",
+          "points": [
+            [676, 273],
+            [724, 307]
+          ],
+          "labelAt": [820, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch distributed to the officers on the eve of the battle"
+            },
+            {
+              "source": 1,
+              "locator": "ch. XXIX"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Menelik's army",
+          "points": [
+            [579, 593],
+            [441, 466],
+            [269, 342],
+            [221, 273]
+          ],
+          "labelAt": [470, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "ch. XIX–XXIX"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Ethiopian vanguard overwhelms Toselli's outpost at Amba Alagi on 7 December 1895. Mekele is besieged and in January 1896 is given up on terms. Menelik's great army moves north into the basin round Adwa, while Baratieri entrenches at Saurià and his men run short of food (Baratieri ch. XIX–XXIX). The camp at Saurià is placed by the sketch. The arrow only shows the direction of Menelik's march."
+    },
+    {
+      "title": "Night advance",
+      "units": [
+        {
+          "side": 1,
+          "label": "Italian camp, Saurià",
+          "kind": "infantry",
+          "points": [
+            [676, 273],
+            [724, 307]
+          ],
+          "labelAt": [820, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch distributed to the officers on the eve of the battle"
+            },
+            {
+              "source": 1,
+              "locator": "ch. XXIX"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ethiopian camps",
+          "kind": "infantry",
+          "points": [
+            [131, 204],
+            [186, 190],
+            [255, 162]
+          ],
+          "labelAt": [235, 210],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 793, 801"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Albertone",
+          "points": [
+            [697, 293],
+            [579, 293],
+            [441, 286],
+            [400, 248],
+            [355, 239]
+          ],
+          "labelAt": [540, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch distributed to the officers on the eve of the battle"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 791–803"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Arimondi, Ellena",
+          "points": [
+            [697, 286],
+            [579, 214],
+            [483, 166],
+            [407, 145]
+          ],
+          "labelAt": [650, 195],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch distributed to the officers on the eve of the battle"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 791–797"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Dabormida",
+          "points": [
+            [690, 279],
+            [621, 148],
+            [566, 138],
+            [455, 129],
+            [390, 133]
+          ],
+          "labelAt": [650, 135],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "sketch distributed to the officers on the eve of the battle"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 795–797"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At nine on the night of 29 February three brigades march west in separate columns. Their objective is the line of cols between Semaiata and Esciasciò. Albertone's native brigade cuts across Arimondi's road and holds the centre up for an hour and a half. Dabormida reaches Rebbi Arienni at a quarter past five. Albertone stops for an hour at the col marked Chidane Meret on the sketch, then marches on (Baratieri pp. 791–803)."
+    },
+    {
+      "title": "Columns destroyed",
+      "units": [
+        {
+          "side": 1,
+          "label": "Albertone",
+          "kind": "infantry",
+          "points": [
+            [234, 307],
+            [283, 331]
+          ],
+          "labelAt": [300, 362],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 803–810"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Arimondi, Ellena",
+          "kind": "infantry",
+          "points": [
+            [345, 176],
+            [372, 214]
+          ],
+          "labelAt": [520, 200],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 796–799"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Dabormida",
+          "kind": "infantry",
+          "points": [
+            [310, 143],
+            [269, 155]
+          ],
+          "labelAt": [300, 120],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 827–839"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ethiopians",
+          "kind": "infantry",
+          "points": [
+            [165, 286],
+            [200, 342],
+            [248, 369]
+          ],
+          "labelAt": [70, 350],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 808–810"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Ethiopians",
+          "kind": "infantry",
+          "points": [
+            [186, 121],
+            [221, 183]
+          ],
+          "labelAt": [235, 72],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 800–801"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [165, 273],
+            [207, 293],
+            [231, 307]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 808–809"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [234, 210],
+            [283, 197],
+            [334, 190]
+          ],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 800"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Retreat",
+          "points": [
+            [386, 210],
+            [510, 259],
+            [621, 279]
+          ],
+          "labelAt": [710, 410],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 830–840"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Albertone's brigade has gone six or seven kilometres too far, to the real Chidane Meret near Abba Garima. Its leading battalion even attacks the Ethiopian outposts. Thousands come out against it and drive it back, and the brigade is destroyed on its own. Dabormida, told to give Albertone a hand, turns the other way into the valley of Mariam Sciavitù. Baratieri calls this a riddle. The Ethiopians beat the columns one after another, and the retreat turns into a rout (Baratieri pp. 803–840)."
+    }
+  ]
+}

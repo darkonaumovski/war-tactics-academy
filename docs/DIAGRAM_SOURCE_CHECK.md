@@ -2,7 +2,7 @@
 
 Source check of 20 December 2026 for `docs/BATTLE_DIAGRAM_SCAN.md`. After batches D0–D10, 121 of the 189 studies have a sourced battle diagram. This check looks for a plan for each of the other 68. Nothing on the site changes.
 
-**Progress:** batches E1 (Alexander), E2 (ancient and medieval), E3 (1066 to 1757) and E4 (Saratoga, Assaye, Tsushima and the Serbian Front), eight studies each, are drawn. Only the ten partial studies of E5 are still open. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
+**Progress:** batches E1 (Alexander), E2 (ancient and medieval), E3 (1066 to 1757) and E4 (Saratoga, Assaye, Tsushima and the Serbian Front), eight studies each, are drawn. Batch E5 drew five of the ten partial studies: Hattin, Adwa, Kajmakčalan, the Serbian retreat and the liberation of Serbia. Jerusalem, Sedan, Syrmia, the Drina in 1914 and Belgrade in 1915 were left to the schematic, because their maps show little more than the ground. The notes on each diagram are in `docs/BATTLE_DIAGRAM_SCAN.md`.
 
 ## What was checked
 

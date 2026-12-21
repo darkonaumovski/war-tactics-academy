@@ -146,6 +146,8 @@ Each batch is a commit shown for approval first, as before; the source rule (`do
 
 ## Decisions needed before N0
 
+All five were taken as proposed on 21 December 2026 and are written into `docs/NAMING_STYLE.md` (batch N0): the twentieth-century rule for Japanese order stays, the simple English forms are used, diacritics are kept by language with English exonyms where the site uses them, CE follows rule 4, and the six roles are adopted, an unexplained link being given a sentence first where a cited source supports one.
+
 1. **Japanese order.** Keep the written rule (Western order for the twentieth century) and change Tōgō, Yamamoto, Nagumo and Kuribayashi where they break it, or move the line to 1868 and change the three profiles instead.
 2. **Arabic, Persian and Mongol names.** The proposal is the simple English form in prose without macrons or ʿayn (Yarmouk, Ain Jalut, Ibn Shaddad, Nader Shah, Genghis Khan as the profiles have them), with the scholarly form once at first mention where a source uses it, and source titles left as published.
 3. **Diacritics elsewhere.** The proposal is to keep them where the site already does in the majority (French, Spanish, Portuguese, Polish, Vietnamese and Japanese long vowels, as with Serbian), so the minority forms go.

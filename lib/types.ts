@@ -309,3 +309,19 @@ export type Catalog = {
   courses: Course[];
   scenarios: Scenario[];
 };
+// A commander's part in one engagement (docs/NAMING_STYLE.md, section 6):
+// the side is an index into the engagement's factions, as the diagrams use it.
+export type CommandRole =
+  | "commander-in-chief"
+  | "army or wing"
+  | "subordinate"
+  | "staff"
+  | "nominal"
+  | "allied";
+export type CommandLink = {
+  commander: string;
+  side: number;
+  role: CommandRole;
+  // A short phrase from the study or profile: what he commanded.
+  note?: string;
+};

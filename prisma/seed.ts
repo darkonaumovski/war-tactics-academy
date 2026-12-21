@@ -11,6 +11,8 @@ import {
 import { warDetails } from "../data/war-details";
 import { research as researchData } from "../data/research";
 import { media } from "../lib/media";
+import { commandRoles } from "../data/command-roles";
+import { commandRoleText } from "../lib/command";
 import type { Prisma } from "../generated/prisma/client";
 import type { Source } from "../lib/types";
 const json = (v: unknown) =>
@@ -130,9 +132,25 @@ await db.$transaction(
           create: { battleId: battle.slug, factionId: id },
         });
       }
-      for (const commander of commanders.filter((c) =>
+      const linked = commanders.filter((c) =>
         c.battleSlugs.includes(battle.slug),
-      ))
+      );
+      // A link taken off a profile is taken out of the database too.
+      await tx.commanderAssignment.deleteMany({
+        where: {
+          battleId: battle.slug,
+          commanderId: { notIn: linked.map((c) => c.slug) },
+        },
+      });
+      for (const commander of linked) {
+        const link = commandRoles[battle.slug]?.find(
+          (l) => l.commander === commander.slug,
+        );
+        // The side and part recorded for the engagement (docs/NAMING_STYLE.md,
+        // section 6), or the generic note until a batch records them.
+        const role = link
+          ? `${commandRoleText(link)} (${battle.factions[link.side]})`
+          : "Associated historical command; see profile for responsibility";
         await tx.commanderAssignment.upsert({
           where: {
             battleId_commanderId: {
@@ -140,13 +158,10 @@ await db.$transaction(
               commanderId: commander.slug,
             },
           },
-          update: {},
-          create: {
-            battleId: battle.slug,
-            commanderId: commander.slug,
-            role: "Associated historical command; see profile for responsibility",
-          },
+          update: { role },
+          create: { battleId: battle.slug, commanderId: commander.slug, role },
         });
+      }
       for (const [i, phase] of (study?.phases ?? []).entries()) {
         const id = `${battle.slug}-${i}`;
         await tx.battlePhase.upsert({

@@ -13,6 +13,10 @@ import { SaveRecord } from "../persistence-ui";
 import { lessonsForBattle } from "../../data/leadership";
 import { media } from "../../lib/media";
 import { RelatedMedia } from "../media-library";
+import { commandGroups, type CommandGroups } from "../../lib/command";
+
+const noProfile =
+  "No profile yet for the commanders of this engagement; the study names them.";
 export function BattlesPage({ c }: { c: Catalog }) {
   return (
     <div className="page-container">
@@ -27,6 +31,7 @@ export function BattlesPage({ c }: { c: Catalog }) {
 }
 export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
   const commanders = c.commanders.filter((x) => x.battleSlugs.includes(b.slug));
+  const command = commandGroups(b, c.commanders);
   const war = c.wars.find((x) => x.slug === b.warId)!;
   const campaign = c.campaigns.find((x) => x.slug === b.campaignId)!;
   const related = media.filter((m) => m.battleSlugs.includes(b.slug));
@@ -146,18 +151,8 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
                 </dd>
               </dl>
               <h3>Commanders in context</h3>
-              {commanders.map((x) => (
-                <Link key={x.slug} href={`/commanders/${x.slug}`}>
-                  {x.name}
-                  <ArrowUpRight size={15} />
-                </Link>
-              ))}
-              {!commanders.length && (
-                <p>
-                  Named commanders are discussed in the analysis; individual
-                  profiles are pending.
-                </p>
-              )}
+              <CommandList command={command} />
+              {!commanders.length && <p>{noProfile}</p>}
               <Link className="text-link" href="#sources">
                 Read the sources ↓
               </Link>
@@ -275,17 +270,11 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
             <section>
               <h2>Related commanders</h2>
               {commanders.length ? (
-                commanders.map((x) => (
-                  <p key={x.slug}>
-                    <Link className="text-link" href={`/commanders/${x.slug}`}>
-                      {x.name} →
-                    </Link>
-                  </p>
-                ))
+                <div className="related-command">
+                  <CommandList command={command} />
+                </div>
               ) : (
-                <p>
-                  Commander profiles for this engagement are awaiting expansion.
-                </p>
+                <p>{noProfile}</p>
               )}
               <IntentLink
                 className="text-link"
@@ -304,5 +293,33 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
         </>
       )}
     </div>
+  );
+}
+
+// The linked profiles grouped by side, each with its recorded part; profiles
+// whose part is not yet recorded follow under "Also linked".
+function CommandList({ command }: { command: CommandGroups }) {
+  const link = (x: CommandGroups["unplaced"][number], role?: string) => (
+    <Link key={x.slug} href={`/commanders/${x.slug}`}>
+      <span className="command-name">
+        {x.name}
+        {role && <small>{role}</small>}
+      </span>
+      <ArrowUpRight size={15} />
+    </Link>
+  );
+  return (
+    <>
+      {command.sides.map((s) => [
+        <p className="command-side" key={s.faction}>
+          {s.faction}
+        </p>,
+        ...s.entries.map((e) => link(e.commander, e.role)),
+      ])}
+      {!!command.sides.length && !!command.unplaced.length && (
+        <p className="command-side">Also linked</p>
+      )}
+      {command.unplaced.map((x) => link(x))}
+    </>
   );
 }

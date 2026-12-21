@@ -11,7 +11,7 @@ The authoritative schema is `prisma/schema.prisma`; three checked-in SQL migrati
 | Commander           | Profile, lifetime, role, context and assessment; belongs to an era                                                                                                            |
 | Faction             | Named participant group                                                                                                                                                       |
 | BattleParticipant   | Composite-key battle–faction join                                                                                                                                             |
-| CommanderAssignment | Composite-key battle–commander join with responsibility note                                                                                                                  |
+| CommanderAssignment | Composite-key battle–commander join; its role gives the commander's side and part from `data/command-roles.ts`, or a generic note where none is recorded yet                  |
 | BattlePhase         | Ordered phase within one battle; unique battle/ordinal pair                                                                                                                   |
 | MapEvent            | Phase-associated event; coordinate system explicitly `schematic`                                                                                                              |
 | HistoricalDecision  | Curated exercise linked to a battle                                                                                                                                           |

@@ -1495,6 +1495,28 @@ p.progress-transfer-message {
 .study-aside p {
   font-size: 12px;
 }
+.study-aside .command-side,
+.related-command .command-side {
+  color: var(--gold);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 22px 0 0;
+}
+.related-command > a {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 15px 0;
+  font-size: 12px;
+}
+.command-name small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
 .aside-challenge {
   display: flex;
   gap: 12px;

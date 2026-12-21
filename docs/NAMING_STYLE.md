@@ -52,7 +52,7 @@ States are named for their period and one way within it: Austria before 1804 and
 
 ## 6. Command roles
 
-Each link between a profile and an engagement will carry a side, the index of the engagement's faction as the diagrams use it, and one of six roles (batch N4):
+Each link between a profile and an engagement carries a side, the index of the engagement's faction as the diagrams use it, and one of six roles, with an optional short note saying what the commander led. They are recorded by engagement in `data/command-roles.ts`; the engagement page lists the linked profiles under their side with their part, the seed writes the part to `CommanderAssignment.role`, and `tests/unit/command-roles.test.ts` checks that every profile linked to a recorded engagement has one side and one part. Batch N4 gave the format and three pilots (Munda, Talavera, Noryang); until N5–N8 record the rest, an engagement's other profiles are listed without a side.
 
 | Role               | Meaning                                                                   |
 | ------------------ | ------------------------------------------------------------------------- |
@@ -63,4 +63,4 @@ Each link between a profile and an engagement will carry a side, the index of th
 | nominal            | holding the command in name while another directed it                     |
 | allied             | commanding an allied contingent beside the side's commander (Chen Lin)    |
 
-A role is written only from the study, the profile or a source already read for them. Where the study does not name a linked commander, the batch first adds a sentence from a source the study already cites; if none supports one, the link is taken off the engagement, the profile's own text keeps what it says of him, and the change is recorded in the batch notes.
+A role is written only from the study, the profile or a source already read for them. Where the study does not name a linked commander, the batch first adds a sentence from a source the study already cites; if none supports one, the link is taken off the engagement, the profile's own text keeps what it says of him, and the change is recorded in the batch notes. Two allied commanders who led their own armies with no one over both are each given their own command (army or wing) or, for the ally beside the side's main force, "allied": at Talavera Wellesley commanded the British army beside Cuesta's Spanish, and at Noryang Chen Lin the Ming fleet beside Yi's Korean fleet.

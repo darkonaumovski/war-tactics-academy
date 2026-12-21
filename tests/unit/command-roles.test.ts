@@ -12,9 +12,30 @@ describe("command roles", () => {
 
   it("records the engagements done so far", () =>
     expect(Object.keys(commandRoles).sort()).toEqual([
+      "aboukir-1799",
+      "acre",
+      "arcole",
+      "aspern-essling",
+      "austerlitz",
+      "castiglione",
+      "corunna-1809",
+      "eckmuhl",
+      "eylau",
+      "friedland",
+      "jena-auerstedt",
+      "lodi",
+      "marengo",
+      "montenotte",
       "munda",
       "noryang",
+      "pyramids",
+      "rivoli",
       "talavera-1809",
+      "toulon",
+      "ulm",
+      "vendemiaire",
+      "wagram",
+      "zurich-1799",
     ]));
 
   for (const [slug, links] of Object.entries(commandRoles))

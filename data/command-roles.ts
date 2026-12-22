@@ -11,8 +11,7 @@ export const commandRoleLabels: Record<CommandRole, string> = {
 
 // Each linked commander's side and part, by engagement, written only from the
 // engagement's study, the commander's profile or a source read for them.
-// Batch N4 gave the format and three pilots, N5 and N6 the Napoleon collection
-// and N7 the world wars and the Serbian Front; N8 fills the rest.
+// Recorded in batches N4–N8; every linked profile has a part.
 export const commandRoles: Record<string, CommandLink[]> = {
   munda: [
     {
@@ -2341,5 +2340,623 @@ export const commandRoles: Record<string, CommandLink[]> = {
       role: "army or wing",
       note: "the 8th Guards Army",
     },
+  ],
+  "thebes-335-bce": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  granicus: [
+    {
+      commander: "alexander-the-great",
+      side: 0,
+      role: "commander-in-chief",
+      note: "also led the right wing",
+    },
+    {
+      commander: "parmenion",
+      side: 0,
+      role: "army or wing",
+      note: "the left wing",
+    },
+  ],
+  "halicarnassus-334-bce": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  issus: [
+    {
+      commander: "alexander-the-great",
+      side: 0,
+      role: "commander-in-chief",
+      note: "also led the right wing",
+    },
+    {
+      commander: "parmenion",
+      side: 0,
+      role: "army or wing",
+      note: "the left wing, by the sea",
+    },
+    {
+      commander: "darius-iii",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the royal army",
+    },
+  ],
+  tyre: [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  "gaza-332-bce": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  gaugamela: [
+    {
+      commander: "alexander-the-great",
+      side: 0,
+      role: "commander-in-chief",
+      note: "also led the right wing",
+    },
+    {
+      commander: "parmenion",
+      side: 0,
+      role: "army or wing",
+      note: "the left wing",
+    },
+    {
+      commander: "darius-iii",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the royal army",
+    },
+  ],
+  "persian-gate": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  jaxartes: [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+    {
+      commander: "spitamenes",
+      side: 1,
+      role: "allied",
+      note: "leader of the Sogdian revolt, besieging Maracanda to the south",
+    },
+  ],
+  "sogdian-rock": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  hydaspes: [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+    {
+      commander: "porus",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the army of the Paurava; wounded",
+    },
+  ],
+  "malli-town-325-bce": [
+    { commander: "alexander-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  ticinus: [
+    { commander: "hannibal-barca", side: 0, role: "commander-in-chief" },
+  ],
+  trebia: [
+    { commander: "hannibal-barca", side: 0, role: "commander-in-chief" },
+  ],
+  "lake-trasimene": [
+    { commander: "hannibal-barca", side: 0, role: "commander-in-chief" },
+  ],
+  cannae: [
+    { commander: "hannibal-barca", side: 0, role: "commander-in-chief" },
+  ],
+  "new-carthage": [
+    { commander: "scipio-africanus", side: 0, role: "commander-in-chief" },
+  ],
+  baecula: [
+    { commander: "scipio-africanus", side: 0, role: "commander-in-chief" },
+    { commander: "hasdrubal-barca", side: 1, role: "commander-in-chief" },
+  ],
+  metaurus: [
+    {
+      commander: "hasdrubal-barca",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the second Carthaginian army in Italy; killed",
+    },
+  ],
+  ilipa: [
+    { commander: "scipio-africanus", side: 0, role: "commander-in-chief" },
+    {
+      commander: "masinissa",
+      side: 1,
+      role: "subordinate",
+      note: "the cavalry, with Mago",
+    },
+  ],
+  zama: [
+    { commander: "scipio-africanus", side: 0, role: "commander-in-chief" },
+    {
+      commander: "masinissa",
+      side: 0,
+      role: "allied",
+      note: "the Numidian cavalry",
+    },
+    { commander: "hannibal-barca", side: 1, role: "commander-in-chief" },
+  ],
+  bibracte: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "titus-labienus",
+      side: 0,
+      role: "subordinate",
+      note: "the force sent to seize the height",
+    },
+  ],
+  sabis: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "titus-labienus",
+      side: 0,
+      role: "subordinate",
+      note: "took the Nervian camp and sent the Tenth back",
+    },
+  ],
+  carrhae: [
+    {
+      commander: "marcus-licinius-crassus",
+      side: 0,
+      role: "commander-in-chief",
+    },
+  ],
+  gergovia: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "vercingetorix",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Gallic coalition",
+    },
+  ],
+  alesia: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "titus-labienus",
+      side: 0,
+      role: "subordinate",
+      note: "with Caesar at the siege",
+    },
+    {
+      commander: "vercingetorix",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the besieged army",
+    },
+  ],
+  ilerda: [{ commander: "julius-caesar", side: 0, role: "commander-in-chief" }],
+  dyrrhachium: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "mark-antony",
+      side: 0,
+      role: "subordinate",
+      note: "commanded on the siege lines",
+    },
+    { commander: "pompey", side: 1, role: "commander-in-chief" },
+    {
+      commander: "titus-labienus",
+      side: 1,
+      role: "subordinate",
+      note: "served Pompey",
+    },
+  ],
+  pharsalus: [
+    { commander: "julius-caesar", side: 0, role: "commander-in-chief" },
+    {
+      commander: "mark-antony",
+      side: 0,
+      role: "army or wing",
+      note: "the left wing",
+    },
+    { commander: "pompey", side: 1, role: "commander-in-chief" },
+    {
+      commander: "titus-labienus",
+      side: 1,
+      role: "army or wing",
+      note: "the massed cavalry, archers and slingers",
+    },
+  ],
+  actium: [
+    { commander: "augustus", side: 0, role: "commander-in-chief" },
+    {
+      commander: "marcus-agrippa",
+      side: 0,
+      role: "army or wing",
+      note: "the fleet, in charge of the battle at sea",
+    },
+    { commander: "mark-antony", side: 1, role: "commander-in-chief" },
+  ],
+  teutoburg: [
+    {
+      commander: "arminius",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Cheruscan-led coalition",
+    },
+  ],
+  "watling-street": [
+    {
+      commander: "boudica",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Iceni, the Trinovantes and their allies",
+    },
+  ],
+  "jerusalem-70": [{ commander: "titus", side: 0, role: "commander-in-chief" }],
+  "milvian-bridge": [
+    { commander: "constantine-i", side: 0, role: "commander-in-chief" },
+  ],
+  "catalaunian-plains": [
+    {
+      commander: "flavius-aetius",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Roman and allied coalition",
+    },
+    { commander: "attila", side: 1, role: "commander-in-chief" },
+  ],
+  dara: [
+    {
+      commander: "belisarius",
+      side: 0,
+      role: "commander-in-chief",
+      note: "with Hermogenes",
+    },
+  ],
+  yarmouk: [
+    {
+      commander: "khalid-ibn-al-walid",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the direction of the battle, left to him by Abu Ubaidah",
+    },
+  ],
+  hattin: [{ commander: "saladin", side: 0, role: "commander-in-chief" }],
+  arsuf: [
+    { commander: "richard-i", side: 0, role: "commander-in-chief" },
+    { commander: "saladin", side: 1, role: "commander-in-chief" },
+  ],
+  yehuling: [
+    { commander: "genghis-khan", side: 0, role: "commander-in-chief" },
+  ],
+  mohi: [
+    {
+      commander: "subutai",
+      side: 0,
+      role: "subordinate",
+      note: "senior general, with Batu in the centre",
+    },
+  ],
+  constantinople: [
+    { commander: "mehmed-ii", side: 0, role: "commander-in-chief" },
+  ],
+  nagashino: [
+    {
+      commander: "oda-nobunaga",
+      side: 0,
+      role: "army or wing",
+      note: "the Oda army",
+    },
+    {
+      commander: "tokugawa-ieyasu",
+      side: 0,
+      role: "allied",
+      note: "the Tokugawa army",
+    },
+  ],
+  okpo: [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "army or wing",
+      note: "the Left Jeolla fleet",
+    },
+    {
+      commander: "won-gyun",
+      side: 0,
+      role: "army or wing",
+      note: "what was left of the Right Gyeongsang fleet",
+    },
+  ],
+  "sacheon-1592": [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "army or wing",
+      note: "the Left Jeolla fleet",
+    },
+    {
+      commander: "won-gyun",
+      side: 0,
+      role: "army or wing",
+      note: "what was left of the Right Gyeongsang fleet",
+    },
+  ],
+  danghangpo: [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "army or wing",
+      note: "the Left Jeolla fleet, beside Yi Eok-gi's Right Jeolla fleet",
+    },
+  ],
+  "hansan-island": [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "army or wing",
+      note: "the Left Jeolla fleet, beside Yi Eok-gi's Right Jeolla fleet",
+    },
+    {
+      commander: "won-gyun",
+      side: 0,
+      role: "army or wing",
+      note: "the Right Gyeongsang fleet",
+    },
+  ],
+  busanpo: [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "army or wing",
+      note: "the Left Jeolla fleet, beside Yi Eok-gi's Right Jeolla fleet",
+    },
+    {
+      commander: "won-gyun",
+      side: 0,
+      role: "army or wing",
+      note: "the Right Gyeongsang fleet",
+    },
+  ],
+  chilcheollyang: [
+    {
+      commander: "won-gyun",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the navies of the three provinces; killed",
+    },
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "subordinate",
+      note: "removed and serving without rank, not with the fleet",
+    },
+  ],
+  myeongnyang: [
+    {
+      commander: "yi-sun-sin",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the fleet that survived Chilcheollyang",
+    },
+  ],
+  sekigahara: [
+    {
+      commander: "tokugawa-ieyasu",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the eastern coalition",
+    },
+  ],
+  breitenfeld: [
+    {
+      commander: "gustavus-adolphus",
+      side: 0,
+      role: "army or wing",
+      note: "the Swedish army, beside the Saxon elector's",
+    },
+  ],
+  pratapgad: [{ commander: "shivaji", side: 0, role: "commander-in-chief" }],
+  blenheim: [
+    {
+      commander: "john-churchill",
+      side: 0,
+      role: "army or wing",
+      note: "the allied army, sharing the command with Prince Eugene",
+    },
+  ],
+  karnal: [{ commander: "nader-shah", side: 0, role: "commander-in-chief" }],
+  leuthen: [
+    { commander: "frederick-the-great", side: 0, role: "commander-in-chief" },
+  ],
+  rymnik: [
+    {
+      commander: "alexander-suvorov",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the whole allied force, on his arrival",
+    },
+  ],
+  "assaye-1803": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+  ],
+  "fort-donelson": [
+    { commander: "ulysses-s-grant", side: 0, role: "commander-in-chief" },
+  ],
+  shiloh: [
+    {
+      commander: "ulysses-s-grant",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Army of the Tennessee",
+    },
+    {
+      commander: "william-t-sherman",
+      side: 0,
+      role: "subordinate",
+      note: "a division, whose camps were surprised",
+    },
+  ],
+  chancellorsville: [
+    {
+      commander: "robert-e-lee",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Northern Virginia",
+    },
+    {
+      commander: "thomas-j-jackson",
+      side: 1,
+      role: "army or wing",
+      note: "the Second Corps, on the flank march; mortally wounded",
+    },
+  ],
+  vicksburg: [
+    {
+      commander: "ulysses-s-grant",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Army of the Tennessee",
+    },
+    {
+      commander: "william-t-sherman",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+  ],
+  gettysburg: [
+    {
+      commander: "george-g-meade",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Army of the Potomac",
+    },
+    {
+      commander: "robert-e-lee",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Northern Virginia",
+    },
+    {
+      commander: "james-longstreet",
+      side: 1,
+      role: "army or wing",
+      note: "the First Corps",
+    },
+  ],
+  "atlanta-campaign": [
+    {
+      commander: "william-t-sherman",
+      side: 0,
+      role: "commander-in-chief",
+      note: "three armies, under Thomas, McPherson and Schofield",
+    },
+  ],
+  wilderness: [
+    {
+      commander: "ulysses-s-grant",
+      side: 0,
+      role: "commander-in-chief",
+      note: "all the Union armies, from Meade's headquarters",
+    },
+    {
+      commander: "george-g-meade",
+      side: 0,
+      role: "army or wing",
+      note: "the Army of the Potomac, under Grant's direction",
+    },
+    {
+      commander: "philip-h-sheridan",
+      side: 0,
+      role: "army or wing",
+      note: "the Cavalry Corps",
+    },
+    {
+      commander: "robert-e-lee",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Northern Virginia",
+    },
+    {
+      commander: "james-longstreet",
+      side: 1,
+      role: "army or wing",
+      note: "the First Corps; wounded by his own men",
+    },
+  ],
+  spotsylvania: [
+    {
+      commander: "ulysses-s-grant",
+      side: 0,
+      role: "commander-in-chief",
+      note: "all the Union armies, with Meade's",
+    },
+    {
+      commander: "george-g-meade",
+      side: 0,
+      role: "army or wing",
+      note: "the Army of the Potomac, under Grant's direction",
+    },
+    {
+      commander: "philip-h-sheridan",
+      side: 0,
+      role: "army or wing",
+      note: "the Cavalry Corps, away on a raid from 9 May",
+    },
+    {
+      commander: "robert-e-lee",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Northern Virginia",
+    },
+  ],
+  petersburg: [
+    {
+      commander: "ulysses-s-grant",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Armies of the Potomac and the James",
+    },
+    {
+      commander: "george-g-meade",
+      side: 0,
+      role: "army or wing",
+      note: "the Army of the Potomac, under Grant's direction",
+    },
+    {
+      commander: "philip-h-sheridan",
+      side: 0,
+      role: "army or wing",
+      note: "the cavalry, in the last offensive",
+    },
+    {
+      commander: "robert-e-lee",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Northern Virginia",
+    },
+    {
+      commander: "james-longstreet",
+      side: 1,
+      role: "army or wing",
+      note: "the First Corps, from October 1864",
+    },
+  ],
+  sedan: [
+    {
+      commander: "helmuth-von-moltke",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the German armies, as chief of the General Staff",
+    },
+  ],
+  adwa: [{ commander: "menelik-ii", side: 0, role: "commander-in-chief" }],
+  tsushima: [
+    {
+      commander: "togo-heihachiro",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Combined Fleet",
+    },
+  ],
+  "dien-bien-phu": [
+    { commander: "vo-nguyen-giap", side: 0, role: "commander-in-chief" },
   ],
 };

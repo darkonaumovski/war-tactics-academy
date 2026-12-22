@@ -158,7 +158,7 @@ export const romeRows: Row[] = [
     "punic",
     "Scipio’s African campaign",
     "Roman Republic & Numidian allies|Carthage",
-    "Scipio, with Massinissa’s Numidian cavalry, defeated Hannibal and ended the Second Punic War.",
+    "Scipio, with Masinissa’s Numidian cavalry, defeated Hannibal and ended the Second Punic War.",
     "Roman victory",
     "Adaptive formations",
   ],

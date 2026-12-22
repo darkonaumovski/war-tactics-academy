@@ -53,7 +53,7 @@ export const collections: Collection[] = [
         studies: ["ticinus", "trebia", "lake-trasimene", "cannae", "metaurus"],
       },
       {
-        text: "Meanwhile the young Scipio took the war to Carthage’s base in Spain. He seized New Carthage through its lagoon, drove Hasdrubal Barca from Baecula and broke the last Carthaginian army in Spain at Ilipa; at Zama, with Massinissa’s Numidian cavalry, he defeated Hannibal and ended the Second Punic War. In the east, Cynoscephalae broke Philip V’s phalanx, and Pydna ended the Antigonid kingdom; Macedonia became a province in 148 BCE.",
+        text: "Meanwhile the young Scipio took the war to Carthage’s base in Spain. He seized New Carthage through its lagoon, drove Hasdrubal Barca from Baecula and broke the last Carthaginian army in Spain at Ilipa; at Zama, with Masinissa’s Numidian cavalry, he defeated Hannibal and ended the Second Punic War. In the east, Cynoscephalae broke Philip V’s phalanx, and Pydna ended the Antigonid kingdom; Macedonia became a province in 148 BCE.",
         studies: [
           "new-carthage",
           "baecula",

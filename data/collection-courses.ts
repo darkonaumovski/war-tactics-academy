@@ -593,8 +593,8 @@ export const collectionCourses: Course[] = [
         ],
         [
           "At Cannae in 216 BCE a concentrated Roman attack on the Carthaginian centre left the flanks exposed: victorious Carthaginian cavalry returned against the Roman rear while infantry closed from the sides. Rome did not surrender. Livy's epitome records emergency recruitment and the refusal to ransom prisoners, and the war went on in other theatres.",
-          "By 202 the cavalry balance had changed. The Numidian prince Massinissa, promised Roman support for his claim to the throne, had come over to Scipio, and Numidian horsemen who had served Carthage now rode with Rome. At Zama Scipio placed his maniples one behind another, leaving lanes for Hannibal's elephants, and the charge failed. Laelius and Massinissa drove the Carthaginian cavalry from the field; Scipio re-formed his lines before meeting Hannibal's veterans, and the infantry fought evenly until the Roman horse returned and struck from the rear.",
-          "The Zama study concludes that Rome won by changing what had lost it Cannae: an alliance reversed the cavalry balance, and a formation was adapted to a specific threat. Livius reads Hannibal as trying to repeat Cannae and failing, a reading Polybius's narrative does not make explicit. The peace of 201 cost Carthage its fleet and a large indemnity; Massinissa's later encroachments led to the war that ended with the sack of Carthage in 146.",
+          "By 202 the cavalry balance had changed. The Numidian prince Masinissa, promised Roman support for his claim to the throne, had come over to Scipio, and Numidian horsemen who had served Carthage now rode with Rome. At Zama Scipio placed his maniples one behind another, leaving lanes for Hannibal's elephants, and the charge failed. Laelius and Masinissa drove the Carthaginian cavalry from the field; Scipio re-formed his lines before meeting Hannibal's veterans, and the infantry fought evenly until the Roman horse returned and struck from the rear.",
+          "The Zama study concludes that Rome won by changing what had lost it Cannae: an alliance reversed the cavalry balance, and a formation was adapted to a specific threat. Livius reads Hannibal as trying to repeat Cannae and failing, a reading Polybius's narrative does not make explicit. The peace of 201 cost Carthage its fleet and a large indemnity; Masinissa's later encroachments led to the war that ended with the sack of Carthage in 146.",
         ],
         ["cannae", "zama"],
         [polybius15, livMassinissa],
@@ -608,15 +608,15 @@ export const collectionCourses: Course[] = [
         [
           "A reform of the Roman citizen cavalry",
           "Hannibal's decision to leave his horsemen in Italy",
-          "Massinissa's Numidians coming over to Rome",
+          "Masinissa's Numidians coming over to Rome",
         ],
         2,
-        "Massinissa changed sides in return for Roman support for his claim, so Numidian horsemen who had served Carthage rode with Scipio at Zama.",
+        "Masinissa changed sides in return for Roman support for his claim, so Numidian horsemen who had served Carthage rode with Scipio at Zama.",
         {
           prompt:
             "Did Scipio learn from Cannae, or had the circumstances simply changed?",
           guidance:
-            "Use Polybius's account of the lanes and the re-formed lines, and weigh it against the political bargain with Massinissa. Treat Livius's comparison with Cannae as an interpretation the narrative does not state.",
+            "Use Polybius's account of the lanes and the re-formed lines, and weigh it against the political bargain with Masinissa. Treat Livius's comparison with Cannae as an interpretation the narrative does not state.",
         },
       ),
       unit(

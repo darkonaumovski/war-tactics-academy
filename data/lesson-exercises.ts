@@ -927,7 +927,7 @@ export const lessonExercises: Record<
           "Hannibal’s withdrawal before contact.",
         ],
         0,
-        "The infantry fought evenly until Laelius and Massinissa came back.",
+        "The infantry fought evenly until Laelius and Masinissa came back.",
       ),
     ],
     sourceCheck: {

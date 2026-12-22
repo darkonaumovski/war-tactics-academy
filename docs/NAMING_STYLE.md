@@ -52,7 +52,7 @@ States are named for their period and one way within it: Austria before 1804 and
 
 ## 6. Command roles
 
-Each link between a profile and an engagement carries a side, the index of the engagement's faction as the diagrams use it, and one of six roles, with an optional short note saying what the commander led. They are recorded by engagement in `data/command-roles.ts`; the engagement page lists the linked profiles under their side with their part, the seed writes the part to `CommanderAssignment.role`, and `tests/unit/command-roles.test.ts` checks that every profile linked to a recorded engagement has one side and one part. Batch N4 gave the format and three pilots (Munda, Talavera, Noryang); until N5–N8 record the rest, an engagement's other profiles are listed without a side.
+Each link between a profile and an engagement carries a side, the index of the engagement's faction as the diagrams use it, and one of six roles, with an optional short note saying what the commander led. They are recorded by engagement in `data/command-roles.ts`; the engagement page lists the linked profiles under their side with their part, the seed writes the part to `CommanderAssignment.role`, and `tests/unit/command-roles.test.ts` checks that every profile linked to an engagement has one side and one part. Batches N4–N8 recorded them all, so a new link needs its part in the same change. A profile's `role` line gives the offices held with their dates, not a bare rank.
 
 | Role               | Meaning                                                                   |
 | ------------------ | ------------------------------------------------------------------------- |

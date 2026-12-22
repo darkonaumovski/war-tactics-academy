@@ -1785,6 +1785,186 @@ const delhi1857Sources: Source[] = [
     publisher: "Internet Archive",
   },
 ];
+// East and South-east Asia (coverage batch Y4): the campaigns share their
+// studies’ sources.
+const salsuSources: Source[] = [
+  {
+    title:
+      "Kim Busik, Samguk Sagi (1145), book 44, life of Eulji Mundeok, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B744",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Kim Busik, Samguk Sagi (1145), book 20, annals of King Yeongyang of Goguryeo, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B720",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Book of Sui (seventh century), book 61, life of Yuwen Shu, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B761",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Book of Sui (seventh century), book 60, lives of Yu Zhongwen and Duan Wenzhen, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B760",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Book of Sui (seventh century), book 81, account of Goguryeo, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B781",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Choi Jin Yeoul, “The Recruitment of Soldiers and Transportation of Military Supplies of the Goguryo-Sui War in 612”, International Journal of Glocal Language and Literary Studies 18 (2024), abstract",
+    url: "https://journal.kci.go.kr/glocal/archive/articleView?artiId=ART003156510",
+    publisher: "Korea Citation Index",
+  },
+  {
+    title:
+      "Homer B. Hulbert, History of Korea, vol. 1 (1905), ed. Clarence Norwood Weems",
+    url: "https://archive.org/details/in.ernet.dli.2015.500099",
+    publisher: "Internet Archive",
+  },
+];
+const hakata1281Sources: Source[] = [
+  {
+    title:
+      "Yuan Shi, the history of the Yuan dynasty (1370), book 208, account of Japan, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7208",
+    publisher: "Wikisource",
+  },
+  {
+    title: "Yuan Shi (1370), book 165, life of Zhang Xi, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7165",
+    publisher: "Wikisource",
+  },
+  {
+    title: "Yuan Shi (1370), book 154, life of Hong Dagu, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7154",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Yuan Shi (1370), book 11, annals of Kublai Khan for 1280–1281, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7011",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Nakaba Yamada, Ghenko, the Mongol Invasion of Japan (London: Smith, Elder, 1916)",
+    url: "https://archive.org/details/ghenkomongolinva00yamarich",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "James Murdoch, A History of Japan, vol. 1 (third impression, London: Routledge & Kegan Paul, 1949)",
+    url: "https://archive.org/details/murdoch-a-history-of-japan-v-1",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Thomas D. Conlan, Scrolls of the Mongol Invasions of Japan, with the scrolls of Takezaki Suenaga",
+    url: "https://digital.princeton.edu/mongol-invasions/",
+    publisher: "Princeton University",
+  },
+  {
+    title:
+      "Haruko Wakabayashi, review of Thomas Conlan, In Little Need of Divine Intervention, Japanese Journal of Religious Studies 31/1 (2004)",
+    url: "https://nirc.nanzan-u.ac.jp/journal/6/article/1142/pdf/download",
+    publisher: "Nanzan Institute for Religion and Culture",
+  },
+  {
+    title:
+      "Mark Staniforth, “The original kamikaze: Kublai Khan’s invasion shipwreck found?” (4 November 2011)",
+    url: "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
+    publisher: "The Conversation",
+  },
+];
+const bachDang1288Sources: Source[] = [
+  {
+    title:
+      "Ngô Sĩ Liên, Đại Việt sử ký toàn thư (1479), basic annals, book 5, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Yuan Shi, the history of the Yuan dynasty (1370), book 209, account of Annam, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7209",
+    publisher: "Wikisource",
+  },
+  {
+    title: "Yuan Shi (1370), book 166, life of Fan Ji, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7166",
+    publisher: "Wikisource",
+  },
+  {
+    title: "Yuan Shi (1370), book 129, life of Abachi, in classical Chinese",
+    url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7129",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Mark Staniforth, “The original kamikaze: Kublai Khan’s invasion shipwreck found?” (4 November 2011), with a report on the survey at the Bạch Đằng",
+    url: "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
+    publisher: "The Conversation",
+  },
+  {
+    title:
+      "Heather Pringle, “The Khan’s Lost Fleet”, Archaeology 62/4 (July/August 2009)",
+    url: "https://archive.archaeology.org/0907/underwater/vietnam.html",
+    publisher: "Archaeological Institute of America",
+  },
+  {
+    title:
+      "Constantin d’Ohsson, Histoire des Mongols, vol. 2 (The Hague and Amsterdam: Van Cleef, 1834), in French",
+    url: "https://archive.org/details/histoiredesmongo02ohss",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "“Ancient war trap shows great campaign by Trần army in 13th century”, 26 December 2019",
+    url: "https://vietnamnews.vn/life-style/570377/ancient-war-trap-shows-great-campaign-by-tran-army-in-13th-century.html",
+    publisher: "Viet Nam News",
+  },
+];
+const portArthurSources: Source[] = [
+  {
+    title:
+      "Committee of Imperial Defence, Official History of the Russo-Japanese War, part 3: The Siege of Port Arthur (London: HMSO, 1909)",
+    url: "https://archive.org/details/russo-japanese-war-pt3",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "N. A. Tretyakov, My Experiences at Nan Shan and Port Arthur with the Fifth East Siberian Rifles, trans. A. C. Alford (London: Hugh Rees, 1911)",
+    url: "https://archive.org/details/myexperiencesatn01tret_0",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Tadayoshi Sakurai, Human Bullets: A Soldier’s Story of Port Arthur, trans. Masujiro Honda (Boston: Houghton Mifflin, 1907)",
+    url: "https://archive.org/details/humanbulletssold00sakuiala",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "E. K. Nozhin, The Truth about Port Arthur, trans. A. B. Lindsay (London: John Murray, 1908)",
+    url: "https://archive.org/details/truthaboutportar00nozh",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "B. W. Nørregaard, The Great Siege: The Investment and Fall of Port Arthur (London: Methuen, 1906)",
+    url: "https://archive.org/details/greatsiegeinvest01norr_0",
+    publisher: "Internet Archive",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -8364,5 +8544,293 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: delhi1857Sources,
+  },
+  "emperor-yang-s-goguryeo-campaign-of-612": {
+    summary:
+      "The great Sui expedition of 612 against Goguryeo, from the march out of north China to the disaster at the Salsu.",
+    narrative: [
+      {
+        title: "A summons refused",
+        text: "In 607 Emperor Yang found envoys of Goguryeo with the khagan of the eastern Turks. A minister told him that the land had once been Chinese and that its king could be frightened into coming to court. The king was told to come, and stayed away. Yang began to gather ships, horses and grain.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "Yeongyang years 18–23" },
+          { source: 4 },
+          { source: 5 },
+        ],
+      },
+      {
+        title: "A column of 960 li",
+        text: "The histories write that no army so splendid had set out in recent times. One division left each day with its banners, colours and drums, and the last of them forty days after the first. Choi’s reading of the same sources is that twice as many labourers as soldiers were taken from almost every part of the empire to feed it.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "Yeongyang year 23 (612)" },
+          { source: 5 },
+        ],
+      },
+      {
+        title: "Stopped at Liaodong",
+        text: "The Liao was crossed at the second attempt. Then the city of Liaodong held out through the early summer. The generals had to ask before they acted, and each offer of surrender won the defenders a few days. The emperor came to look at the walls in the sixth month and threatened to behead his commanders.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 1, locator: "Yeongyang year 23 (612)" },
+          { source: 4 },
+        ],
+      },
+      {
+        title: "By sea and by land to Pyongyang",
+        text: "Lai Huer’s fleet arrived first. He chased a beaten force through the outer wall, his men scattered to plunder, and an ambush broke them. He went back to the coast and waited. The nine land armies crossed the Yalu with little food, and Eulji Mundeok led them on from one small victory to the next.",
+        evidence: "fact",
+        studies: ["salsu"],
+        refs: [
+          { source: 1, locator: "Yeongyang year 23 (612)" },
+          { source: 2 },
+          { source: 3, locator: "Yu Zhongwen" },
+          { source: 0 },
+        ],
+      },
+      {
+        title: "The way back",
+        text: "Thirty li from the capital Yuwen Shu accepted an offer of surrender that he can hardly have believed. It gave him a reason to leave. The army was cut in two at the Salsu. The fleet sailed home when the news came, and the emperor turned back to China with his generals in chains.",
+        evidence: "interpretation",
+        studies: ["salsu"],
+        refs: [
+          { source: 2 },
+          { source: 1, locator: "Yeongyang year 23 (612)" },
+          { source: 0 },
+        ],
+      },
+      {
+        title: "Twice more",
+        text: "Yang said in 613 that a small enemy had insulted a great country, and called up new men. A rebellion ended that campaign, and in 614 many of the troops did not arrive because rebels held the roads. Goguryeo was worn out too and asked for peace. Its king was summoned once more and did not come.",
+        evidence: "fact",
+        studies: ["salsu"],
+        refs: [
+          { source: 1, locator: "Yeongyang years 24–25" },
+          { source: 4 },
+          { source: 6, locator: "pp. 91–92" },
+        ],
+      },
+    ],
+    sources: salsuSources,
+  },
+  "mongol-expedition-to-japan-of-1281": {
+    summary:
+      "Kublai Khan’s second attempt on Japan, in which fleets from Korea and south China failed to land in force and were wrecked by a typhoon.",
+    narrative: [
+      {
+        title: "After 1274",
+        text: "The first landing had shown the Japanese what they were facing. The landholders of Kyushu were made to build a wall along Hakata Bay and to take turns on guard. In 1280 Kublai heard that his envoys had been killed. He put off an answer until he had men and ships from the conquered Song.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0 },
+          { source: 4, locator: "pp. 133, 174" },
+          { source: 5, locator: "pp. 516–518" },
+        ],
+      },
+      {
+        title: "Korea’s share",
+        text: "Goryeo provided 900 ships, 15,000 sailors, 10,000 soldiers and a hundred thousand measures of grain. Fan Wenhu asked for two thousand horses and for engineers who could work the great stone-throwers. Kublai refused both: of what use were they in ships, he said.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 3 }, { source: 5, locator: "pp. 517–518" }],
+      },
+      {
+        title: "One fleet alone",
+        text: "The two forces were to join at Iki. The eastern fleet attacked the islands by itself and entered Hakata Bay in June. It took the spit of Shiga and an island and could not get past the wall. Murdoch says that what happened from day to day until the storm cannot be told, because the records are poor and contradict each other.",
+        evidence: "uncertainty",
+        studies: ["hakata-bay-1281"],
+        refs: [
+          { source: 5, locator: "pp. 518–520" },
+          { source: 2 },
+          { source: 4, locator: "pp. 179–183" },
+        ],
+      },
+      {
+        title: "War in small boats",
+        text: "Japanese warriors rowed out by day and night to board ships at anchor. Yamada tells their stories as legend had kept them. The invaders answered by lashing their hulls together. The southern army came late and landed on the islands and shores west of the bay, and no attack on Dazaifu followed.",
+        evidence: "interpretation",
+        studies: ["hakata-bay-1281"],
+        refs: [
+          { source: 4, locator: "pp. 184–191" },
+          { source: 5, locator: "pp. 519–522" },
+          { source: 6 },
+        ],
+      },
+      {
+        title: "The storm and the island",
+        text: "The typhoon caught the ships off Takashima and Hirado. Zhang Xi’s ships, moored well apart, came through. He threw seventy horses overboard to make room for stranded men. Fan Wenhu had left by then, and tens of thousands stayed behind and were killed or enslaved. A wreck with thousands of objects was found off Takashima in 2011.",
+        evidence: "fact",
+        studies: ["hakata-bay-1281"],
+        refs: [
+          { source: 1 },
+          { source: 0 },
+          { source: 5, locator: "pp. 521–522" },
+          { source: 8 },
+        ],
+      },
+      {
+        title: "What the victory cost",
+        text: "The guard on the coast went on for a generation. The warriors asked for rewards that the shogunate did not have. Shrines and temples were served first. Modern historians have taken the credit back from the wind and given it to the men on the wall, and they still argue about how far.",
+        evidence: "interpretation",
+        studies: ["hakata-bay-1281"],
+        refs: [
+          { source: 5, locator: "pp. 523–526" },
+          { source: 7, locator: "pp. 211–213" },
+          { source: 6 },
+        ],
+      },
+    ],
+    sources: hakata1281Sources,
+  },
+  "toghan-s-campaign-of-1287-1288": {
+    summary:
+      "The third Mongol invasion of Đại Việt, which took an empty capital, ran out of food and lost its fleet on the Bạch Đằng.",
+    narrative: [
+      {
+        title: "A prince’s second chance",
+        text: "Toghan had come back from Đại Việt in 1285, by the Vietnamese account hidden in a bronze vessel. His father gave him another army, put off the war with Japan and set up a new office to govern a country that had still to be conquered. Trần Hưng Đạo was asked how things stood. This year the enemy will be easy, he said.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "1285–1287" },
+          { source: 1 },
+          { source: 6, locator: "pp. 446–448" },
+        ],
+      },
+      {
+        title: "The way in",
+        text: "The columns crossed the border passes in the eleventh lunar month. The Yuan history counts seventeen fights on one road and says that all were won. The fleet broke through at the mouth of the rivers. At Vạn Kiếp the forces met and built stockades.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1 }, { source: 2 }, { source: 0, locator: "1287" }],
+      },
+      {
+        title: "Khánh Dư waits",
+        text: "Trần Khánh Dư had let the war fleet through at Vân Đồn, and the retired emperor sent to have him put in chains. He asked for a delay. The warships had passed, he reasoned, so the transports must be behind. He took grain and weapons beyond counting and was forgiven. The chronicle adds that he was greedy, and had made money by ordering his garrison to wear a kind of hat that he sold.",
+        evidence: "fact",
+        studies: ["bach-dang-1288"],
+        refs: [{ source: 0, locator: "1287" }, { source: 1 }],
+      },
+      {
+        title: "Winter in Thăng Long",
+        text: "The city was empty, and the grain fleet did not come. Toghan’s men went out to look for food and fought for every village. Messages came that the emperor would surrender. Abachi did not believe them. In the second month of 1288 the generals told Toghan that there was no city to hold, no store to eat, and hot weather on the way.",
+        evidence: "fact",
+        studies: ["bach-dang-1288"],
+        refs: [
+          { source: 1 },
+          { source: 2 },
+          { source: 3 },
+          { source: 0, locator: "1288" },
+        ],
+      },
+      {
+        title: "The river",
+        text: "The fleet left first, by the Bạch Đằng. The stakes had been driven in and covered. At the turn of the tide the ships were caught, and troops led by both emperors came up to finish the fight. The annals report some 400 vessels taken.",
+        evidence: "fact",
+        studies: ["bach-dang-1288"],
+        refs: [
+          { source: 0, locator: "1288" },
+          { source: 2 },
+          { source: 4 },
+          { source: 5 },
+          { source: 7 },
+        ],
+      },
+      {
+        title: "Home by the mountains",
+        text: "Trần troops held the passes for more than a hundred li, and Toghan slipped past them on side roads. Abachi was hit by three poisoned arrows. The Trần sent an apology and a golden man. The capital had been burned, the taxes of the ruined districts were remitted, and the chronicle records a famine in 1290 and 1291.",
+        evidence: "fact",
+        studies: ["bach-dang-1288"],
+        refs: [
+          { source: 1 },
+          { source: 3 },
+          { source: 0, locator: "1288–1291" },
+        ],
+      },
+    ],
+    sources: bachDang1288Sources,
+  },
+  "port-arthur-campaign-of-1904-1905": {
+    summary:
+      "The isolation, siege and surrender of Russia’s naval base in Manchuria, fought in the hills above the harbour from May 1904 to January 1905.",
+    narrative: [
+      {
+        title: "Blocked from the sea",
+        text: "The war began with an attack on the ships at Port Arthur. The Japanese shelled the harbour from beyond the hills and sank old steamers in the entrance. On 5 May troops came ashore to the north, and the viceroy left by train just before the line was cut.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0, locator: "pp. 11–12" }],
+      },
+      {
+        title: "The road to the fortress",
+        text: "The Russians lost Nanshan on 26 May and left Dalny in such a hurry that the Japanese could use its port. General Kuropatkin ordered Stessel to give up his command and come out. Stessel kept the order from Smirnov, according to Nozhin, and two generals went on giving orders in one fortress.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 12, 141" },
+          { source: 1, locator: "pp. 55–58" },
+          { source: 3, locator: "p. 174" },
+        ],
+      },
+      {
+        title: "August",
+        text: "The attack of 19 August went in against the north-eastern forts, across open ground. Sakurai, a lieutenant, describes men lying for thirteen hours below the wire, unable to move. He walked to the next attack over the dead of the last one. More than 15,000 were lost in six days.",
+        evidence: "fact",
+        studies: ["port-arthur"],
+        refs: [
+          { source: 2, locator: "pp. 203–205, 215–218, 229–231" },
+          { source: 0, locator: "pp. 43–53, 133" },
+        ],
+      },
+      {
+        title: "Down into the ground",
+        text: "The Japanese sent home for coast-defence howitzers and dug. News came in late September that Kuropatkin had retreated from Liaoyang, and the garrison understood that nobody would come. Beriberi filled the Japanese hospitals and scurvy the Russian ones. The second general assault, at the end of October, took trenches and no fort.",
+        evidence: "fact",
+        studies: ["port-arthur"],
+        refs: [
+          { source: 0, locator: "pp. 54–80" },
+          { source: 4, locator: "pp. 190–191" },
+          { source: 1, locator: "pp. 286, 294" },
+        ],
+      },
+      {
+        title: "203 Metre Hill",
+        text: "The attack of 26 November failed like the others. On the next evening the Japanese began on the western hill, whose defenders were partly sailors. It changed hands several times in eight days. When it fell on 5 December a naval lieutenant went up with a telephone and began to direct the fire on the ships.",
+        evidence: "fact",
+        studies: ["port-arthur"],
+        refs: [
+          { source: 0, locator: "pp. 89–99" },
+          { source: 4, locator: "pp. 246–259" },
+          { source: 1, locator: "pp. 271–288" },
+        ],
+      },
+      {
+        title: "The last weeks",
+        text: "Kondratenko was killed on 15 December. The forts were blown up one after another by mines dug under their walls. On the 29th most of the senior officers voted to fight on. Three days later Stessel’s envoy rode out with a white flag. Admiral Wiren was told that he had one night to destroy what was left of his ships.",
+        evidence: "fact",
+        studies: ["port-arthur"],
+        refs: [
+          { source: 0, locator: "pp. 102–104, 121–123" },
+          { source: 3, locator: "pp. 303–309, 325–327" },
+        ],
+      },
+      {
+        title: "After the surrender",
+        text: "Tretyakov’s officers wanted to refuse the privilege of going home on parole and share the captivity of their men. The Third Army marched north. Stessel was tried in Russia. Nogi entered the town on 13 January with a detachment from every unit of his army.",
+        evidence: "fact",
+        studies: ["port-arthur"],
+        refs: [
+          { source: 1, locator: "pp. 298–301" },
+          { source: 0, locator: "pp. 123–124, 141–143" },
+          { source: 4, locator: "pp. 290–291" },
+        ],
+      },
+    ],
+    sources: portArthurSources,
   },
 };

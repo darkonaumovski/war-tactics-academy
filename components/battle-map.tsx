@@ -63,6 +63,8 @@ export function BattleMap({
     "chilcheollyang",
     "myeongnyang",
     "noryang",
+    "hakata-bay-1281",
+    "bach-dang-1288",
     "tsushima",
     "jutland",
     "battle-of-the-atlantic",

@@ -56,6 +56,8 @@ describe("catalog filtering", () => {
       filterBattles(battles, { era: "ancient", region: "Pacific" }),
     ).toEqual([]));
   it("matches accented names", () => expect(normalize("Tōgō")).toBe("togo"));
+  it("matches the Vietnamese đ", () =>
+    expect(normalize("Bạch Đằng")).toBe("bach dang"));
   it("filters by war and campaign", () => {
     expect(
       filterBattles(battles, { war: "napoleonic" }).every(

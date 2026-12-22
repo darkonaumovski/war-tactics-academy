@@ -1959,7 +1959,12 @@ export const warDetails: Record<string, WarDetails> = {
     developments: t(
       ["February 1904", "Japanese attack on Port Arthur"],
       ["August 1904", "Battles of the Yellow Sea and Liaoyang"],
-      ["January 1905", "Port Arthur surrenders"],
+      ["August 1904 – January 1905", "Siege of Port Arthur"],
+      [
+        "5 December 1904",
+        "The Japanese take 203 Metre Hill and shell the squadron in the harbour",
+      ],
+      ["2 January 1905", "Port Arthur surrenders"],
       ["February–March 1905", "Battle of Mukden"],
       ["May 1905", "Battle of Tsushima"],
       ["September 1905", "Treaty of Portsmouth"],
@@ -1984,6 +1989,20 @@ export const warDetails: Record<string, WarDetails> = {
         publisher:
           "JACAR Newsletter 47, Japan Center for Asian Historical Records (Kawano Yasuhiro, 2025)",
         note: "An archival feature of 2025 on Okinoshima, the island nearest the battle: the watch posts and cables that relayed the fight to Imperial Headquarters, and the accounts of people on the island who watched it. The Japanese side, from the shore.",
+      },
+      {
+        title:
+          "Committee of Imperial Defence, Official History of the Russo-Japanese War, part 3: The Siege of Port Arthur (London: HMSO, 1909)",
+        url: "https://archive.org/details/russo-japanese-war-pt3",
+        publisher: "Internet Archive",
+        note: "The volume of the British official history on the siege, written for officers from observers’ reports, with tables of guns and losses, the terms of capitulation and the verdict of the Russian court martial.",
+      },
+      {
+        title:
+          "B. W. Nørregaard, The Great Siege: The Investment and Fall of Port Arthur (London: Methuen, 1906)",
+        url: "https://archive.org/details/greatsiegeinvest01norr_0",
+        publisher: "Internet Archive",
+        note: "The siege watched from the Japanese lines by a Norwegian correspondent. Good on how the attackers learned from failure, and a balanced discussion of whether the surrender was needed.",
       },
     ],
   },
@@ -2830,6 +2849,191 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://archive.org/details/in.ernet.dli.2015.211113",
         publisher: "Internet Archive",
         note: "Two accounts from inside Delhi, translated by a British official of the city. Jiwan Lal’s diary, by a man who informed for the British, shows the court short of money and command.",
+      },
+    ],
+  },
+  "goguryeo-sui": {
+    participants: [
+      "Goguryeo",
+      "Sui dynasty",
+      "Mohe allies of Goguryeo",
+      "Baekje, which promised the Sui help and kept out",
+    ],
+    geography:
+      "The Liao valley, the walled towns east of it, and the road over the Yalu and the Salsu to Pyongyang.",
+    developments: t(
+      [
+        "598 CE",
+        "Goguryeo raids west of the Liao; the first Sui expedition fails",
+      ],
+      [
+        "607 CE",
+        "Emperor Yang meets envoys of Goguryeo at a Turkic court and orders their king to attend him",
+      ],
+      [
+        "612 CE",
+        "Siege of Liaodong city; destruction of the Sui army at the Salsu",
+      ],
+      [
+        "613 CE",
+        "A second invasion under Emperor Yang breaks off when Yang Xuangan rebels",
+      ],
+      [
+        "614 CE",
+        "A third campaign ends with an offer of submission that is not kept",
+      ],
+    ),
+    bibliography: [
+      {
+        title:
+          "Kim Busik, Samguk Sagi (1145), book 20, annals of King Yeongyang of Goguryeo, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B720",
+        publisher: "Wikisource",
+        note: "The annals of the Korean king who fought all four Sui expeditions. Written down in 1145 and largely taken from Chinese histories; the fullest continuous story of the war that is told from the Korean side.",
+      },
+      {
+        title:
+          "Book of Sui (seventh century), book 81, account of Goguryeo, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B781",
+        publisher: "Wikisource",
+        note: "The account of Goguryeo in the official history of the Sui. It is short and blunt about the emperor’s order that cost his army the summer of 612.",
+      },
+      {
+        title:
+          "Book of Sui (seventh century), book 61, life of Yuwen Shu, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B761",
+        publisher: "Wikisource",
+        note: "The life of the general who led the march over the Yalu, with the order of events on the retreat and the number of men who came back.",
+      },
+      {
+        title:
+          "Choi Jin Yeoul, “The Recruitment of Soldiers and Transportation of Military Supplies of the Goguryo-Sui War in 612”, International Journal of Glocal Language and Literary Studies 18 (2024), abstract",
+        url: "https://journal.kci.go.kr/glocal/archive/articleView?artiId=ART003156510",
+        publisher: "Korea Citation Index",
+        note: "A summary of recent research on how the host of 612 was raised and fed. It explains why years of preparation ended with soldiers carrying their own grain.",
+      },
+      {
+        title:
+          "Homer B. Hulbert, History of Korea, vol. 1 (1905), ed. Clarence Norwood Weems",
+        url: "https://archive.org/details/in.ernet.dli.2015.500099",
+        publisher: "Internet Archive",
+        note: "The first full history of Korea in English, by an American teacher in Seoul, drawn from Korean chronicles. Lively and careless with geography; the later editor’s notes correct it.",
+      },
+    ],
+  },
+  "mongol-japan": {
+    participants: [
+      "Kamakura shogunate and the vassals of Kyushu",
+      "Yuan dynasty",
+      "Goryeo",
+      "Soldiers of the former Song empire in Yuan service",
+    ],
+    geography:
+      "The strait between Korea and Kyushu, with the islands of Tsushima and Iki, and the coast from Hakata Bay to Hirado.",
+    developments: t(
+      ["1266", "Kublai Khan writes to Japan"],
+      [
+        "November 1274",
+        "First invasion: Tsushima, Iki and Hakata are attacked",
+      ],
+      ["1275", "Work begins on a stone wall round Hakata Bay"],
+      [
+        "June – August 1281",
+        "Second invasion; a typhoon destroys most of the fleet",
+      ],
+      ["1286", "Kublai gives up a third expedition"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Yuan Shi, the history of the Yuan dynasty (1370), book 208, account of Japan, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7208",
+        publisher: "Wikisource",
+        note: "The Yuan dynasty’s own account of its dealings with Japan: the letters, the two expeditions, the quarrels of the generals and the tale of a soldier who escaped. The best starting point from the invaders’ side.",
+      },
+      {
+        title:
+          "James Murdoch, A History of Japan, vol. 1 (third impression, London: Routledge & Kegan Paul, 1949)",
+        url: "https://archive.org/details/murdoch-a-history-of-japan-v-1",
+        publisher: "Internet Archive",
+        note: "A Scottish historian’s critical narrative, which warns where Japanese, Korean and Chinese records fail to agree. It leads from the first letters to the troubles of the shogunate afterwards.",
+      },
+      {
+        title:
+          "Thomas D. Conlan, Scrolls of the Mongol Invasions of Japan, with the scrolls of Takezaki Suenaga",
+        url: "https://digital.princeton.edu/mongol-invasions/",
+        publisher: "Princeton University",
+        note: "The scrolls that a warrior who fought in both invasions had painted of his deeds, in several copies, with maps and a guide. Conlan argues that the Japanese did not need a miracle.",
+      },
+      {
+        title:
+          "Nakaba Yamada, Ghenko, the Mongol Invasion of Japan (London: Smith, Elder, 1916)",
+        url: "https://archive.org/details/ghenkomongolinva00yamarich",
+        publisher: "Internet Archive",
+        note: "The first book on the subject in English by a Japanese author. It prints traditions and heroic stories which later historians treat with caution.",
+      },
+      {
+        title:
+          "Haruko Wakabayashi, review of Thomas Conlan, In Little Need of Divine Intervention, Japanese Journal of Religious Studies 31/1 (2004)",
+        url: "https://nirc.nanzan-u.ac.jp/journal/6/article/1142/pdf/download",
+        publisher: "Nanzan Institute for Religion and Culture",
+        note: "A review that sets Conlan’s argument beside the work of a historian of the Mongols and asks how temples used the story of the divine wind.",
+      },
+    ],
+  },
+  "mongol-dai-viet": {
+    participants: [
+      "Đại Việt under the Trần dynasty",
+      "Mongol Empire and Yuan dynasty",
+      "Champa, invaded by the Yuan in the same years",
+      "Trần princes who went over to the Yuan",
+    ],
+    geography:
+      "The Red River delta from the passes on the Chinese border to the sea, and the coast to the south.",
+    developments: t(
+      [
+        "Winter 1257–1258",
+        "Uriyangkhadai’s army comes down from Yunnan and is driven back",
+      ],
+      [
+        "1285",
+        "Toghan takes Thăng Long and is forced to retreat; Sogetu is killed",
+      ],
+      [
+        "Winter 1287–1288",
+        "Third invasion; Trần Khánh Dư destroys the grain fleet",
+      ],
+      ["1288", "The Yuan fleet is destroyed on the Bạch Đằng"],
+      ["1294", "Kublai dies, and his successor cancels a new expedition"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Ngô Sĩ Liên, Đại Việt sử ký toàn thư (1479), basic annals, book 5, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
+        publisher: "Wikisource",
+        note: "The great Vietnamese chronicle, finished in 1479. Year by year it tells the councils, defeats and victories of the Trần, and its author does not hesitate to criticise them.",
+      },
+      {
+        title:
+          "Yuan Shi, the history of the Yuan dynasty (1370), book 209, account of Annam, in classical Chinese",
+        url: "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7209",
+        publisher: "Wikisource",
+        note: "The Yuan account of Annam, with the diplomacy of thirty years and the orders and marches of 1284–1288. It passes over the disaster on the river.",
+      },
+      {
+        title:
+          "Constantin d’Ohsson, Histoire des Mongols, vol. 2 (The Hague and Amsterdam: Van Cleef, 1834), in French",
+        url: "https://archive.org/details/histoiredesmongo02ohss",
+        publisher: "Internet Archive",
+        note: "A nineteenth-century history of the Mongols from Persian and Chinese materials. It shows what European readers knew of these wars before Vietnamese sources were used.",
+      },
+      {
+        title:
+          "Mark Staniforth, “The original kamikaze: Kublai Khan’s invasion shipwreck found?” (4 November 2011), with a report on the survey at the Bạch Đằng",
+        url: "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
+        publisher: "The Conversation",
+        note: "An archaeologist’s report on the survey of the Bạch Đằng stake fields, written when a wreck from the Japanese expedition had just been found.",
       },
     ],
   },

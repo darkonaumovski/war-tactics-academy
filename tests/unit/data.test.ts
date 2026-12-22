@@ -9,12 +9,12 @@ import {
 import { battles, wars, campaigns, eras } from "../../data/catalog";
 import { courses } from "../../data/learning";
 it("validates source-backed analyses and the commander corpus", () => {
-  expect(researchSchema.parse(research)).toHaveLength(201);
+  expect(researchSchema.parse(research)).toHaveLength(205);
   expect(commanderSchema.parse(commanders)).toHaveLength(156);
 });
-it("provides 201 unique engagement slugs and a connected hierarchy", () => {
-  expect(battles).toHaveLength(201);
-  expect(new Set(battles.map((b) => b.slug)).size).toBe(201);
+it("provides 205 unique engagement slugs and a connected hierarchy", () => {
+  expect(battles).toHaveLength(205);
+  expect(new Set(battles.map((b) => b.slug)).size).toBe(205);
   for (const b of battles) {
     expect(wars.some((w) => w.slug === b.warId)).toBe(true);
     expect(
@@ -78,7 +78,7 @@ it("orders engagements in the same year by date", () => {
     ["barbarossa", "moscow-1941"],
     ["moscow-1941", "pearl-harbor"],
     ["pearl-harbor", "singapore-1942"],
-    ["poland-2019", "battle-of-the-atlantic"],
+    ["poland-2059", "battle-of-the-atlantic"],
     ["coral-sea", "midway"],
     ["midway", "guadalcanal"],
     ["guadalcanal", "el-alamein"],

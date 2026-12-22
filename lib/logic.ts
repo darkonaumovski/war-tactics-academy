@@ -8,6 +8,8 @@ export const normalize = (v: string) =>
   v
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
+    // The Vietnamese đ is a letter of its own and has no accent to strip.
+    .replace(/[đĐ]/g, "d")
     .toLocaleLowerCase();
 // Catalog filters live in the URL so a filtered view can be shared. Keys are
 // written in this order and only when they differ from the default.

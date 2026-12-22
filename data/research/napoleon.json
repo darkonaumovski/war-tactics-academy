@@ -11449,6 +11449,11 @@
         "title": "Gebhard Leberecht von Blücher, Fürst von Wahlstatt",
         "url": "https://www.britannica.com/biography/Gebhard-Leberecht-von-Blucher-Furst-von-Wahlstatt",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "Napoleon's Last Campaign in Germany, 1813 (F. Loraine Petre, London: John Lane, 1912), chs. XIX–XX",
+        "url": "https://archive.org/details/napoleonslastcam00petr",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
@@ -11512,7 +11517,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon concentrated his army at Leipzig, leaving Gouvion Saint-Cyr at Dresden. The Allied armies were commanded by Schwarzenberg, Blücher, Bennigsen and Bernadotte; Austrians, Prussians, Russians and Swedes fought in their ranks, and Schwarzenberg was commander-in-chief. The French were outnumbered; figures are given in the sources but not repeated here.",
+        "text": "Napoleon concentrated his army at Leipzig, leaving Gouvion Saint-Cyr at Dresden. The Allied armies were commanded by Schwarzenberg, Blücher, Bennigsen and Bernadotte; Austrians, Prussians, Russians and Swedes fought in their ranks, and Schwarzenberg was commander-in-chief. Under Schwarzenberg, Petre writes, Barclay de Tolly had the chief command of the attack from the south on the 16th, which Wittgenstein carried out, and led the second of the six columns on the 18th. On the French side Ney commanded in the north, and on the 18th the left wing, with the corps of Marmont, Reynier and Souham. The French were outnumbered; figures are given in the sources but not repeated here.",
         "evidence": "fact",
         "refs": [
           {
@@ -11523,6 +11528,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 6,
+            "locator": "pp. 331, 341–344, 354–357"
           }
         ]
       },
@@ -11538,7 +11547,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "On 16 October Napoleon held off Schwarzenberg's attacks from the south and Blücher's from the north but defeated neither; the fighting at Liebertwolkwitz, Wachau and Gossa ended roughly as a draw, and Murat's cavalry charge came to nothing. The 17th was a lull, during which Bennigsen and Bernadotte arrived. On the 18th the Allies attacked from north and south; Schönefeld fell, two Saxon divisions and the Württemberg cavalry changed sides, and after nine hours of assaults the French were pushed back into the suburbs. At 2 a.m. on 19 October Napoleon began the retreat west over the single Elster bridge; at 1 p.m. a corporal blew it up while it was still crowded with French troops, trapping the rearguard and the wounded in Leipzig. Poniatowski, made a marshal during the battle, died trying to cross the Elster on horseback.",
+        "text": "On 16 October Napoleon held off Schwarzenberg's attacks from the south and Blücher's from the north but defeated neither; the fighting at Liebertwolkwitz, Wachau and Gossa ended roughly as a draw, and Murat's cavalry charge came to nothing. North of the city Marmont's corps held the village of Möckern against Yorck's Prussians in a fight that swayed back and forth until, soon after five o'clock, Yorck threw in all his cavalry and Marmont was driven back to Gohlis and Eutritzsch. The 17th was a lull, during which Bennigsen and Bernadotte arrived. On the 18th the Allies attacked from north and south. Barclay's column was thrown back from Probstheida, the key of the French position, after the Tsar had insisted on attacking without waiting for the columns on either side. Marmont directed the defence of Schönefeld in person, and Ney was wounded beside it; the village fell, two Saxon divisions and the Württemberg cavalry changed sides, and after nine hours of assaults the French were pushed back into the suburbs. At 2 a.m. on 19 October Napoleon began the retreat west over the single Elster bridge; at 1 p.m. a corporal blew it up while it was still crowded with French troops, trapping the rearguard and the wounded in Leipzig. Poniatowski, made a marshal during the battle, died trying to cross the Elster on horseback.",
         "evidence": "fact",
         "refs": [
           {
@@ -11549,6 +11558,14 @@
           },
           {
             "source": 3
+          },
+          {
+            "source": 6,
+            "locator": "pp. 344–347"
+          },
+          {
+            "source": 6,
+            "locator": "pp. 363–367"
           }
         ]
       },
@@ -11644,7 +11661,7 @@
       },
       {
         "title": "Source references",
-        "text": "Britannica's article on the battle and its narrative of the autumn campaign give the outline; the Fondation Napoléon's 1813 timeline gives the course of each day. Britannica's biographies of Poniatowski and Blücher and the Fondation's biography of Schwarzenberg add the commanders.",
+        "text": "Britannica's article on the battle and its narrative of the autumn campaign give the outline; the Fondation Napoléon's 1813 timeline gives the course of each day. F. Loraine Petre's history of the campaign, written from the German and French studies of his day, gives the commands on each front and the fighting at Möckern, Probstheida and Schönefeld. Britannica's biographies of Poniatowski and Blücher and the Fondation's biography of Schwarzenberg add the commanders.",
         "evidence": "fact",
         "refs": [
           {
@@ -11664,6 +11681,9 @@
           },
           {
             "source": 5
+          },
+          {
+            "source": 6
           }
         ]
       }
@@ -11677,7 +11697,7 @@
       {
         "title": "Wachau",
         "time": "16 October 1813",
-        "description": "Schwarzenberg attacks from the south and Blücher from the north; neither side wins."
+        "description": "Schwarzenberg attacks from the south and neither side wins; in the north Blücher's Prussians drive Marmont from Möckern."
       },
       {
         "title": "The lull",
@@ -13509,7 +13529,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon faced Wellington's multinational army and, later, Blücher's Prussian corps. William Siborne, the constructor of the Waterloo model, gives the strengths in the field: an Anglo-Allied army of 67,661 men and 156 guns, of whom the British were about 24,000 and the rest King's German Legion, Hanoverian, Brunswick, Nassau and Dutch-Belgian troops, against a French army of 68,900 men and 246 guns.",
+        "text": "Napoleon faced Wellington's multinational army and, later, Blücher's Prussian corps. William Siborne, the constructor of the Waterloo model, gives the strengths in the field: an Anglo-Allied army of 67,661 men and 156 guns, of whom the British were about 24,000 and the rest King's German Legion, Hanoverian, Brunswick, Nassau and Dutch-Belgian troops, against a French army of 68,900 men and 246 guns. Marshal Ney made ready and launched the main French attacks on Napoleon's orders, and Marshal Soult, at the Emperor's side, signed the despatches to Grouchy. In Wellington's army Lord Hill commanded the Second Corps, part of it posted behind and beyond the right of the first line.",
         "evidence": "fact",
         "refs": [
           {
@@ -13520,6 +13540,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "pp. 73, 371, 386–392"
           }
         ]
       },
@@ -13535,7 +13559,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "Attacks on the strongpoints and center were followed by cavalry assaults, Prussian intervention and the final Guard attack. Siborne's timetable: the battle opened about half past eleven with an attack on the wood of Hougoumont by part of Jérôme's division; about half past one d'Erlon's four divisions, more than 16,000 men, advanced against the Allied left and centre under the fire of seventy-four guns, and were broken by Picton's infantry and the charge of Ponsonby's and Somerset's cavalry brigades, which then rode on into the French batteries and suffered heavily. In the afternoon repeated massed cavalry attacks failed against the Allied squares; at half past four Blücher decided to attack the French right with the first two brigades of Bülow's corps without waiting for the rest; and La Haye Sainte fell when its King's German Legion garrison under Major Baring ran out of rifle ammunition.",
+        "text": "Attacks on the strongpoints and center were followed by cavalry assaults, Prussian intervention and the final Guard attack. Siborne's timetable: the battle opened about half past eleven with an attack on the wood of Hougoumont by part of Jérôme's division; about half past one d'Erlon's four divisions, more than 16,000 men, advanced against the Allied left and centre under the fire of seventy-four guns, and were broken by Picton's infantry and the charge of Ponsonby's and Somerset's cavalry brigades, which then rode on into the French batteries and suffered heavily. About four o'clock Ney formed the cavalry that Napoleon had told him to send against the Allied right wing: forty-three squadrons, joined in a second attack by thirty-seven more. At Wellington's wish Hill brought up infantry from the second line to strengthen the right. In the afternoon repeated massed cavalry attacks failed against the Allied squares; at half past four Blücher decided to attack the French right with the first two brigades of Bülow's corps without waiting for the rest; and La Haye Sainte fell when its King's German Legion garrison under Major Baring ran out of rifle ammunition.",
         "evidence": "fact",
         "refs": [
           {
@@ -13546,12 +13570,16 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "pp. 443, 452, 467"
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wellington chose to stand with promised Prussian support. Blücher marched toward him after the defeat at Ligny. Siborne defends Napoleon's late start: the ground was sodden after the night's rain, the formal deployment raised his troops' morale, and the delay may have been meant to give Grouchy time to place himself between the Prussians and the battlefield. He criticises Napoleon for neglecting to secure his right flank once Bülow's corps was seen, and Grouchy for not holding the defiles of St Lambert and Lasne.",
+        "text": "Wellington chose to stand with promised Prussian support. Blücher marched toward him after the defeat at Ligny. When a mass of troops was seen near St Lambert early in the afternoon, Napoleon asked Soult what it was; Soult took it for a detachment from Grouchy, and a captured hussar then showed it to be Bülow's advanced guard. After the cavalry had failed, Ney asked for fresh infantry to renew the attack on the centre, and Napoleon answered by asking where he was to get it, and whether Ney wanted him to make some. Siborne defends Napoleon's late start: the ground was sodden after the night's rain, the formal deployment raised his troops' morale, and the delay may have been meant to give Grouchy time to place himself between the Prussians and the battlefield. He criticises Napoleon for neglecting to secure his right flank once Bülow's corps was seen, and Grouchy for not holding the defiles of St Lambert and Lasne.",
         "evidence": "fact",
         "refs": [
           {
@@ -13562,12 +13590,16 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "pp. 386–387, 473–474"
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Prussian pressure forced Napoleon to divide attention and reserves. The Imperial Guard's repulse preceded general French retreat. Siborne describes the final attack: as the Guard advanced, Napoleon sent aides along the line with the false news that Grouchy had arrived. The leading column was defeated by Maitland's brigade of British Guards, and the second was charged in flank by the 52nd Regiment and the 2nd Battalion of the 95th of Adam's brigade and dispersed; Wellington then ordered the general advance, while Bülow's corps attacked Plancenoit and Zieten's advanced guard joined the Allied left.",
+        "text": "Prussian pressure forced Napoleon to divide attention and reserves. The Imperial Guard's repulse preceded general French retreat. Siborne describes the final attack: as the Guard advanced, Napoleon sent aides along the line with the false news that Grouchy had arrived. Ney, his horse shot under him, went forward on foot, sword in hand, with the leading column. That column was defeated by Maitland's brigade of British Guards, and the second was charged in flank by the 52nd Regiment and the 2nd Battalion of the 95th of Adam's brigade and dispersed; Wellington then ordered the general advance, while Bülow's corps attacked Plancenoit and Zieten's advanced guard joined the Allied left.",
         "evidence": "fact",
         "refs": [
           {
@@ -13581,12 +13613,16 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "p. 521"
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The coalition won on 18 June. Napoleon's attempt to restore his rule failed. Siborne writes that the French army, almost wholly veterans, did not so much retreat as flee, without a rearguard, and that the Prussians, less exhausted, took over the pursuit through the night while Wellington's army bivouacked on the field.",
+        "text": "The coalition won on 18 June. Napoleon's attempt to restore his rule failed. Siborne writes that the French army, almost wholly veterans, did not so much retreat as flee, without a rearguard, and that the Prussians, less exhausted, took over the pursuit through the night while Wellington's army bivouacked on the field. Gneisenau led it, with a few battalions and squadrons in front, driving the French from one bivouac after another past Genappe and Quatre-Bras.",
         "evidence": "fact",
         "refs": [
           {
@@ -13594,6 +13630,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "pp. 583–586"
           }
         ]
       },
@@ -13622,7 +13662,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "National narratives assign credit differently, including the weight given to the Prussian intervention. The schematic simplifies simultaneous engagements and is not derived from period maps. Siborne's history, here in its fifth edition, became the standard British account; this edition's preface calls it the best comprehensive account in English. It credits the defeat of the first Guard column to Maitland's British Guards and of the second to the flank charge of the 52nd and 95th, and it explains the loss of La Haye Sainte by the failure to supply rifle ammunition, citing information that the only cart carrying it had overturned in a ditch.",
+        "text": "National narratives assign credit differently, including the weight given to the Prussian intervention. The schematic simplifies simultaneous engagements and is not derived from period maps. Siborne's history, here in its fifth edition, became the standard British account; this edition's preface calls it the best comprehensive account in English. It credits the defeat of the first Guard column to Maitland's British Guards and of the second to the flank charge of the 52nd and 95th. It writes that Napoleon had asked Ney for the first great cavalry attack, and doubts only whether he wanted the Guard's heavy cavalry, his last mounted reserve, sent in with the second. It explains the loss of La Haye Sainte by the failure to supply rifle ammunition, citing information that the only cart carrying it had overturned in a ditch.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -13630,6 +13670,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 4,
+            "locator": "pp. 443, 452"
           }
         ]
       },

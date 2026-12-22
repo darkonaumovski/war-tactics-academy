@@ -303,6 +303,11 @@
         "title": "Paulus, Friedrich Wilhelm Ernst (Manfred Kehrig, NDB 20, 2001)",
         "url": "https://www.deutsche-biographie.de/sfz94261.html",
         "publisher": "Neue Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington, D.C.: Center of Military History, U.S. Army, 1987)",
+        "url": "https://archive.org/details/MoscowToStalingradDecisionInTheEast",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
@@ -357,7 +362,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Paulus commanded the German Sixth Army, which he had taken over in January 1942, with Arthur Schmidt as his chief of staff. Soviet defense included the 62nd Army under Chuikov; Romanian formations held exposed sectors outside the city, and Italian and Hungarian armies held other parts of the flank. Paulus raised his concerns about these allied armies with Hitler on 12 September and with the army high command until the Soviet attack began, without result.",
+        "text": "Paulus commanded the German Sixth Army, which he had taken over in January 1942, with Arthur Schmidt as his chief of staff. Soviet defense included the 62nd Army under Chuikov; north of the city stood the Don Front, as the Stalingrad Front was renamed when Konstantin Rokossovsky took it over at the end of September; Romanian formations held exposed sectors outside the city, and Italian and Hungarian armies held other parts of the flank. Paulus raised his concerns about these allied armies with Hitler on 12 September and with the army high command until the Soviet attack began, without result.",
         "evidence": "fact",
         "refs": [
           {
@@ -365,6 +370,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 5,
+            "locator": "p. 397"
           }
         ]
       },
@@ -383,7 +392,7 @@
       },
       {
         "title": "Chronological phases",
-        "text": "The campaign moved from the summer advance through urban fighting to Operation Uranus and the destruction of the encircled force. The Sixth Army reached the city at the end of August and by mid-November held most of it, while its assault groups wore themselves down in house-to-house fighting. On 19 November Soviet forces attacked north-west and south of the city, and by 22 November the Sixth Army, part of the Fourth Panzer Army and Romanian troops were encircled. Hitler ordered the army to hold between the Don and the Volga until relieved. A relief attack under Erich von Manstein began on 12 December but stalled short of the pocket and was broken off. The last Soviet offensive against the pocket began on 10 January; by 18 January the defenders had been driven back into the city and split into two pockets. Paulus, promoted to field marshal on the night of 30–31 January, went into captivity on 31 January with the southern pocket; the northern pocket stopped fighting two days later.",
+        "text": "The campaign moved from the summer advance through urban fighting to Operation Uranus and the destruction of the encircled force. The Sixth Army reached the city at the end of August and by mid-November held most of it, while its assault groups wore themselves down in house-to-house fighting. On 19 November Soviet forces attacked north-west and south of the city, and by 22 November the Sixth Army, part of the Fourth Panzer Army and Romanian troops were encircled. Hitler ordered the army to hold between the Don and the Volga until relieved. A relief attack under Erich von Manstein began on 12 December but stalled short of the pocket and was broken off. The last Soviet offensive against the pocket began on 10 January; it was made by Rokossovsky's Don Front, which since 1 January had held the whole ring with seven armies and whose call to surrender Paulus had rejected; by 18 January the defenders had been driven back into the city and split into two pockets. Paulus, promoted to field marshal on the night of 30–31 January, went into captivity on 31 January with the southern pocket; the northern pocket stopped fighting two days later.",
         "evidence": "fact",
         "refs": [
           {
@@ -397,12 +406,16 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 5,
+            "locator": "pp. 496–499"
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Soviet learning and organizational reform helped make the counteroffensive possible; no single commander's personality adequately explains it. On the German side, the decisions after the encirclement are central. LeMO writes that Hitler flatly refused Paulus's request to break out and trusted Göring's empty promise to supply the pocket from the air until it was relieved, though the Wehrmacht lacked the means for either. The Neue Deutsche Biographie adds that Paulus, unlike his corps commander Walther von Seydlitz, accepted Hitler's plan, taking the promised air supply as a temporary expedient and believing that by holding he tied down Soviet forces that would otherwise turn on the German armies in the Caucasus; when the relief stalled, he judged a breakout impossible for lack of fuel and the troops' starving condition. When Hitler refused his request in late January to surrender, he let events take their course.",
+        "text": "Soviet learning and organizational reform helped make the counteroffensive possible; no single commander's personality adequately explains it. The plan had two chief authors. As Georgy Zhukov tells it, he and Aleksandr Vasilevsky were with Stalin on 12 September when they saw that attacks close to the city would not be enough; they proposed to wear the Germans down in defence and prepare a counteroffensive, studied the ground, and came back with a map that Stalin approved. They then worked out the details, supervised the build-up in great secrecy and, early in November, went round the headquarters to see that the plans were understood. On the German side, the decisions after the encirclement are central. LeMO writes that Hitler flatly refused Paulus's request to break out and trusted Göring's empty promise to supply the pocket from the air until it was relieved, though the Wehrmacht lacked the means for either. The Neue Deutsche Biographie adds that Paulus, unlike his corps commander Walther von Seydlitz, accepted Hitler's plan, taking the promised air supply as a temporary expedient and believing that by holding he tied down Soviet forces that would otherwise turn on the German armies in the Caucasus; when the relief stalled, he judged a breakout impossible for lack of fuel and the troops' starving condition. When Hitler refused his request in late January to surrender, he let events take their course.",
         "evidence": "interpretation",
         "refs": [
           {
@@ -413,6 +426,10 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 5,
+            "locator": "pp. 441–446, 465"
           }
         ]
       },
@@ -485,7 +502,7 @@
       },
       {
         "title": "Historiographical debates",
-        "text": "German and Soviet postwar narratives both simplified responsibility. Casualty totals depend on whether they cover the city, encirclement or wider campaign. The German sources place the blame for the decision to hold differently: LeMO puts it on Hitler's refusal of a breakout and Göring's promises, while the Neue Deutsche Biographie stresses that Paulus accepted the plan and later judged a breakout impossible. It describes his conduct during the encirclement as sober and responsible, while noting that he had helped plan the war against the Soviet Union and that the motives of his change of sides in captivity are disputed; the battle itself became a German myth. The sources also put the relief force's closest approach at 48 kilometres (LeMO) or 35 (the Neue Deutsche Biographie). LeMO's figures for losses and prisoners are not used.",
+        "text": "German and Soviet postwar narratives both simplified responsibility. Ziemke and Bauer, writing the U.S. Army's history, conclude that the idea of the November offensive was apparently not Stalin's but Zhukov's and Vasilevsky's, though the account of its birth is Zhukov's own. They also record that the last offensive overran its seven days because the Don Front had expected to find less than half the troops that were in the pocket. Casualty totals depend on whether they cover the city, encirclement or wider campaign. The German sources place the blame for the decision to hold differently: LeMO puts it on Hitler's refusal of a breakout and Göring's promises, while the Neue Deutsche Biographie stresses that Paulus accepted the plan and later judged a breakout impossible. It describes his conduct during the encirclement as sober and responsible, while noting that he had helped plan the war against the Soviet Union and that the motives of his change of sides in captivity are disputed; the battle itself became a German myth. The sources also put the relief force's closest approach at 48 kilometres (LeMO) or 35 (the Neue Deutsche Biographie). LeMO's figures for losses and prisoners are not used.",
         "evidence": "uncertainty",
         "refs": [
           {
@@ -499,12 +516,16 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 5,
+            "locator": "pp. 441–442, 498–499"
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National WWII Museum emphasizes Soviet adaptation; USHMM places the defeat in the war's broader course. NAM supplies additional operational context. Arnulf Scriba's article for the German Historical Museum's LeMO and Manfred Kehrig's article on Paulus in the Neue Deutsche Biographie, both in German, give the German plan, the encirclement, the decisions to hold and the effect of the defeat in Germany.",
+        "text": "The National WWII Museum emphasizes Soviet adaptation; USHMM places the defeat in the war's broader course. NAM supplies additional operational context. Earl Ziemke and Magna Bauer's history for the U.S. Army, drawn from German records and Soviet memoirs, gives the Soviet planning and the reduction of the pocket. Arnulf Scriba's article for the German Historical Museum's LeMO and Manfred Kehrig's article on Paulus in the Neue Deutsche Biographie, both in German, give the German plan, the encirclement, the decisions to hold and the effect of the defeat in Germany.",
         "evidence": "fact",
         "refs": [
           {
@@ -521,6 +542,9 @@
           },
           {
             "source": 4
+          },
+          {
+            "source": 5
           }
         ]
       }
@@ -1271,7 +1295,7 @@
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Both sides concentrated vast forces, with the Soviets holding a clear numerical advantage and a reserve front behind the salient: the Steppe Front under Konev, which Zhukov describes as the high command's strategic reserve, meant to stop any deep breakthrough and then add weight to the counteroffensive. Zhukov coordinated the fronts in the north and Vasilevsky those in the south. Model's Ninth Army attacked from the north and Hoth's Fourth Panzer Army from the south, under Manstein's command in the south. Totals differ substantially between the sources.",
+        "text": "Both sides concentrated vast forces, with the Soviets holding a clear numerical advantage and a reserve front behind the salient: the Steppe Front under Konev, which Zhukov describes as the high command's strategic reserve, meant to stop any deep breakthrough and then add weight to the counteroffensive. Zhukov coordinated the fronts in the north and Vasilevsky those in the south. Konstantin Rokossovsky's Central Front held the northern face of the salient and Nikolai Vatutin's Voronezh Front the southern. Model's Ninth Army attacked from the north and Hoth's Fourth Panzer Army from the south, under Manstein's command in the south. Totals differ substantially between the sources.",
         "evidence": "fact",
         "refs": [
           {
@@ -1286,12 +1310,16 @@
           {
             "source": 4,
             "locator": "Zhukov, “In the Kursk Bulge”"
+          },
+          {
+            "source": 4,
+            "locator": "Rokossovsky, “On the Central Front in the Winter and Summer of 1943”"
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Soviet forces built up to six belts of fortifications, which Zhukov says reached more than 150 kilometres in depth. Good intelligence, possibly including Enigma intercepts passed on by the British, helped them anticipate the attack: on 2 July the high command warned the fronts that it would come between 3 and 6 July.",
+        "text": "Soviet forces built up to six belts of fortifications, which Zhukov says reached more than 150 kilometres in depth. Rokossovsky writes that he expected the main blow from Orel toward Kursk, the only direction that seemed to him a serious threat, and so put his strongest grouping and most of his reserves on his right. Good intelligence, possibly including Enigma intercepts passed on by the British, helped them anticipate the attack: on 2 July the high command warned the fronts that it would come between 3 and 6 July.",
         "evidence": "fact",
         "refs": [
           {
@@ -1300,12 +1328,16 @@
           {
             "source": 4,
             "locator": "Zhukov, “In the Kursk Bulge”"
+          },
+          {
+            "source": 4,
+            "locator": "Rokossovsky, “On the Central Front in the Winter and Summer of 1943”"
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In the small hours of 5 July, after a captured German sapper said the attack would begin at about three o'clock, the Central Front opened a pre-emptive counter-barrage on Zhukov's advice. The German attack began that morning. It stalled in the north with slight gains and culminated in the south near Prokhorovka on 11–12 July. A Soviet counteroffensive toward Orel, code-named Kutuzov, began on 12 July and retook the city on 5 August, a second in the south followed from 3 August, and the campaign ended with the capture of Kharkov on 23 August.",
+        "text": "In the small hours of 5 July, after a captured German sapper said the attack would begin at about three o'clock, the Central Front opened a pre-emptive counter-barrage on Zhukov's advice. The German attack began that morning. In the north the main blow fell not along the railway, as one variant of Rokossovsky's plan had assumed, but farther west, toward Olkhovatka; his counter-blow at dawn on 6 July was driven back, but by his account it won a day in which to bring up reserves, and the attacks on Ponyri and Olkhovatka on 7 and 8 July did not break through. The offensive stalled in the north with slight gains and culminated in the south near Prokhorovka on 11–12 July. A Soviet counteroffensive toward Orel, code-named Kutuzov, began on 12 July and retook the city on 5 August, a second in the south followed from 3 August, and the campaign ended with the capture of Kharkov on 23 August.",
         "evidence": "fact",
         "refs": [
           {
@@ -1324,6 +1356,10 @@
           {
             "source": 4,
             "locator": "Vasilevsky, “Strategic Planning of the Battle of Kursk”"
+          },
+          {
+            "source": 4,
+            "locator": "Rokossovsky, “On the Central Front in the Winter and Summer of 1943”"
           }
         ]
       },
@@ -1431,7 +1467,7 @@
       },
       {
         "title": "Source references",
-        "text": "Menning's encyclopedia entry gives the operational narrative and historiography. The National WWII Museum article sets out the battle's scale and the Soviet counteroffensive. LeMO, the German Historical Museum's online history, gives a short German account, and Britannica a summary; their force and loss figures are not used. The Soviet side comes from the chapters by Zhukov and Vasilevsky in The Battle of Kursk, a collection of Soviet participants' accounts published in English by Progress Publishers in 1974; their figures are not used.",
+        "text": "Menning's encyclopedia entry gives the operational narrative and historiography. The National WWII Museum article sets out the battle's scale and the Soviet counteroffensive. LeMO, the German Historical Museum's online history, gives a short German account, and Britannica a summary; their force and loss figures are not used. The Soviet side comes from the chapters by Zhukov, Vasilevsky and Rokossovsky in The Battle of Kursk, a collection of Soviet participants' accounts published in English by Progress Publishers in 1974; their figures are not used.",
         "evidence": "fact",
         "refs": [
           {

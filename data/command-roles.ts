@@ -1049,7 +1049,7 @@ export const commandRoles: Record<string, CommandLink[]> = {
       commander: "auguste-de-marmont",
       side: 0,
       role: "army or wing",
-      note: "a corps",
+      note: "a corps, at Möckern and Schönefeld",
     },
     {
       commander: "jozef-poniatowski",
@@ -1060,8 +1060,8 @@ export const commandRoles: Record<string, CommandLink[]> = {
     {
       commander: "michel-ney",
       side: 0,
-      role: "subordinate",
-      note: "fought under Napoleon",
+      role: "army or wing",
+      note: "the northern wing; wounded at Schönefeld",
     },
     {
       commander: "karl-philipp-schwarzenberg",
@@ -1090,7 +1090,7 @@ export const commandRoles: Record<string, CommandLink[]> = {
       commander: "barclay-de-tolly",
       side: 1,
       role: "army or wing",
-      note: "a central part of the Allied armies",
+      note: "the attack in the south, against Probstheida",
     },
     {
       commander: "august-von-gneisenau",

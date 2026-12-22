@@ -11,8 +11,8 @@ export const commandRoleLabels: Record<CommandRole, string> = {
 
 // Each linked commander's side and part, by engagement, written only from the
 // engagement's study, the commander's profile or a source read for them.
-// Batch N4 gave the format and three pilots, N5 and N6 the Napoleon collection;
-// N7 and N8 fill the rest.
+// Batch N4 gave the format and three pilots, N5 and N6 the Napoleon collection
+// and N7 the world wars and the Serbian Front; N8 fills the rest.
 export const commandRoles: Record<string, CommandLink[]> = {
   munda: [
     {
@@ -1263,6 +1263,1083 @@ export const commandRoles: Record<string, CommandLink[]> = {
       side: 1,
       role: "staff",
       note: "chief of staff to Blücher; led the pursuit",
+    },
+  ],
+  cer: [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Serbian Supreme Command",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army",
+    },
+    {
+      commander: "petar-bojovic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army",
+    },
+    {
+      commander: "pavle-jurisic-sturm",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Army",
+    },
+    { commander: "oskar-potiorek", side: 1, role: "commander-in-chief" },
+    {
+      commander: "franz-conrad-von-hotzendorf",
+      side: 1,
+      role: "staff",
+      note: "chief of the General Staff; planned the invasion and turned the Second Army east",
+    },
+  ],
+  tannenberg: [
+    {
+      commander: "paul-von-hindenburg",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Eighth Army",
+    },
+    {
+      commander: "august-von-mackensen",
+      side: 0,
+      role: "army or wing",
+      note: "the XVII Army Corps",
+    },
+    {
+      commander: "erich-ludendorff",
+      side: 0,
+      role: "staff",
+      note: "chief of staff of the Eighth Army",
+    },
+  ],
+  "syrmia-1914": [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Serbian Supreme Command",
+    },
+    {
+      commander: "petar-bojovic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army",
+    },
+  ],
+  "marne-1914": [
+    {
+      commander: "joseph-joffre",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the French armies",
+    },
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "army or wing",
+      note: "the Ninth Army",
+    },
+    {
+      commander: "louis-franchet-desperey",
+      side: 0,
+      role: "army or wing",
+      note: "the Fifth Army",
+    },
+    {
+      commander: "helmuth-von-moltke-the-younger",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the German armies, from Luxembourg",
+    },
+  ],
+  "drina-1914": [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Serbian Supreme Command",
+    },
+    {
+      commander: "petar-bojovic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army; wounded",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army",
+    },
+    {
+      commander: "pavle-jurisic-sturm",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Army, driven off Gučevo",
+    },
+    {
+      commander: "oskar-potiorek",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Fifth and Sixth Armies",
+    },
+  ],
+  "romanija-1914": [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "drew up the joint plan with Montenegro",
+    },
+    { commander: "oskar-potiorek", side: 1, role: "commander-in-chief" },
+  ],
+  "first-ypres": [
+    {
+      commander: "douglas-haig",
+      side: 0,
+      role: "army or wing",
+      note: "the British I Corps",
+    },
+    {
+      commander: "edmund-allenby",
+      side: 0,
+      role: "army or wing",
+      note: "the Cavalry Corps, on the Messines ridge",
+    },
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "allied",
+      note: "coordinated the Allied effort for Joffre",
+    },
+    {
+      commander: "erich-von-falkenhayn",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the German armies, as chief of the General Staff",
+    },
+  ],
+  kolubara: [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Serbian Supreme Command",
+    },
+    {
+      commander: "zivojin-misic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army, which led the counteroffensive",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army",
+    },
+    {
+      commander: "pavle-jurisic-sturm",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Army",
+    },
+    {
+      commander: "oskar-potiorek",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Fifth and Sixth Armies",
+    },
+  ],
+  gallipoli: [
+    {
+      commander: "mustafa-kemal-ataturk",
+      side: 1,
+      role: "subordinate",
+      note: "the 19th Division, then the Anafarta sector",
+    },
+  ],
+  "second-ypres": [
+    {
+      commander: "edmund-allenby",
+      side: 0,
+      role: "army or wing",
+      note: "V Corps, in May",
+    },
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "allied",
+      note: "ordered the French counter-attack",
+    },
+  ],
+  "belgrade-1915": [
+    { commander: "august-von-mackensen", side: 1, role: "commander-in-chief" },
+    {
+      commander: "hermann-kovess",
+      side: 1,
+      role: "army or wing",
+      note: "the Austro-Hungarian Third Army, which took the city",
+    },
+  ],
+  "invasion-of-serbia-1915": [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Serbian Supreme Command",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army, facing the Bulgarians in the east",
+    },
+    { commander: "august-von-mackensen", side: 1, role: "commander-in-chief" },
+    {
+      commander: "hermann-kovess",
+      side: 1,
+      role: "army or wing",
+      note: "the Austro-Hungarian Third Army",
+    },
+    {
+      commander: "max-von-gallwitz",
+      side: 1,
+      role: "army or wing",
+      note: "the German Eleventh Army",
+    },
+    {
+      commander: "stjepan-sarkotic",
+      side: 1,
+      role: "army or wing",
+      note: "the troops from Bosnia",
+    },
+    {
+      commander: "hans-von-seeckt",
+      side: 1,
+      role: "staff",
+      note: "planned the campaign with Mackensen",
+    },
+    {
+      commander: "erich-von-falkenhayn",
+      side: 1,
+      role: "staff",
+      note: "chief of the German General Staff; launched the attack",
+    },
+  ],
+  "serbian-retreat-1915": [
+    {
+      commander: "radomir-putnik",
+      side: 0,
+      role: "commander-in-chief",
+      note: "ill, carried in a sedan chair",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army",
+    },
+  ],
+  verdun: [
+    {
+      commander: "joseph-joffre",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the French armies",
+    },
+    {
+      commander: "philippe-petain",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army, from 26 February",
+    },
+    {
+      commander: "adolphe-guillaumat",
+      side: 0,
+      role: "army or wing",
+      note: "took part in the defence; the Second Army from December 1916",
+    },
+    {
+      commander: "erich-von-falkenhayn",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the German armies, as chief of the General Staff",
+    },
+    {
+      commander: "max-von-gallwitz",
+      side: 1,
+      role: "army or wing",
+      note: "the Fifth Army, from December 1916",
+    },
+  ],
+  jutland: [
+    {
+      commander: "john-jellicoe",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Grand Fleet",
+    },
+    {
+      commander: "reinhard-scheer",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the High Seas Fleet",
+    },
+  ],
+  "brusilov-offensive": [
+    {
+      commander: "aleksei-brusilov",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Southwestern Front",
+    },
+    {
+      commander: "franz-conrad-von-hotzendorf",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Austro-Hungarian army",
+    },
+  ],
+  somme: [
+    {
+      commander: "douglas-haig",
+      side: 0,
+      role: "army or wing",
+      note: "the British armies",
+    },
+    {
+      commander: "joseph-joffre",
+      side: 0,
+      role: "army or wing",
+      note: "the French armies; agreed the date with Haig",
+    },
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "army or wing",
+      note: "the French forces in the battle",
+    },
+    {
+      commander: "arthur-currie",
+      side: 0,
+      role: "subordinate",
+      note: "the 1st Canadian Division, at Courcelette",
+    },
+    {
+      commander: "adolphe-guillaumat",
+      side: 0,
+      role: "subordinate",
+      note: "took part in the offensive",
+    },
+    {
+      commander: "max-von-gallwitz",
+      side: 1,
+      role: "army or wing",
+      note: "the Second Army, and the First Army until the end of August",
+    },
+  ],
+  "monastir-1916": [
+    {
+      commander: "otto-von-below",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the German–Bulgarian army group in Macedonia",
+    },
+  ],
+  "toplica-uprising": [
+    {
+      commander: "kosta-pecanac",
+      side: 0,
+      role: "army or wing",
+      note: "insurgent forces, beside Vojinović and other leaders",
+    },
+  ],
+  passchendaele: [
+    { commander: "douglas-haig", side: 0, role: "commander-in-chief" },
+    {
+      commander: "arthur-currie",
+      side: 0,
+      role: "army or wing",
+      note: "the Canadian Corps",
+    },
+    {
+      commander: "john-monash",
+      side: 0,
+      role: "subordinate",
+      note: "the 3rd Australian Division",
+    },
+  ],
+  caporetto: [
+    {
+      commander: "otto-von-below",
+      side: 0,
+      role: "army or wing",
+      note: "the Fourteenth Army, which made the breakthrough",
+    },
+    {
+      commander: "erwin-rommel",
+      side: 0,
+      role: "subordinate",
+      note: "a junior officer, promoted captain for his part",
+    },
+  ],
+  "operation-michael": [
+    {
+      commander: "erich-ludendorff",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the German army, as first quartermaster-general",
+    },
+    {
+      commander: "ferdinand-foch",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Allied armies in the west, from 26 March",
+    },
+    {
+      commander: "douglas-haig",
+      side: 1,
+      role: "army or wing",
+      note: "the British Expeditionary Force",
+    },
+  ],
+  "amiens-1918": [
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Allied armies in the west",
+    },
+    {
+      commander: "douglas-haig",
+      side: 0,
+      role: "army or wing",
+      note: "the British armies and the French First Army",
+    },
+    {
+      commander: "arthur-currie",
+      side: 0,
+      role: "army or wing",
+      note: "the Canadian Corps",
+    },
+    {
+      commander: "john-monash",
+      side: 0,
+      role: "army or wing",
+      note: "the Australian Corps",
+    },
+  ],
+  "dobro-pole": [
+    {
+      commander: "louis-franchet-desperey",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Allied armies at Salonika",
+    },
+    {
+      commander: "zivojin-misic",
+      side: 0,
+      role: "army or wing",
+      note: "the Serbian armies, as chief of the Supreme Command",
+    },
+    {
+      commander: "stepa-stepanovic",
+      side: 0,
+      role: "army or wing",
+      note: "the Second Army",
+    },
+    {
+      commander: "petar-bojovic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army",
+    },
+  ],
+  "megiddo-1918": [
+    {
+      commander: "edmund-allenby",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Egyptian Expeditionary Force",
+    },
+    {
+      commander: "mustafa-kemal-ataturk",
+      side: 1,
+      role: "army or wing",
+      note: "the Seventh Army",
+    },
+  ],
+  "meuse-argonne": [
+    {
+      commander: "ferdinand-foch",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Allied armies in the west",
+    },
+    {
+      commander: "john-j-pershing",
+      side: 0,
+      role: "army or wing",
+      note: "the American First Army",
+    },
+  ],
+  "liberation-of-serbia-1918": [
+    {
+      commander: "louis-franchet-desperey",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Allied armies",
+    },
+    {
+      commander: "zivojin-misic",
+      side: 0,
+      role: "army or wing",
+      note: "the Serbian armies, as chief of the Supreme Command",
+    },
+    {
+      commander: "petar-bojovic",
+      side: 0,
+      role: "army or wing",
+      note: "the First Army, which led the pursuit",
+    },
+    {
+      commander: "crown-prince-alexander",
+      side: 0,
+      role: "nominal",
+      note: "commander-in-chief while the Supreme Command directed operations",
+    },
+    {
+      commander: "kosta-pecanac",
+      side: 0,
+      role: "subordinate",
+      note: "guerrillas in occupied Serbia",
+    },
+  ],
+  "poland-1939": [
+    {
+      commander: "gerd-von-rundstedt",
+      side: 0,
+      role: "army or wing",
+      note: "Army Group South",
+    },
+    {
+      commander: "heinz-guderian",
+      side: 0,
+      role: "army or wing",
+      note: "XIX Army Corps",
+    },
+    {
+      commander: "erich-von-manstein",
+      side: 0,
+      role: "staff",
+      note: "chief of staff to Rundstedt",
+    },
+  ],
+  "battle-of-the-atlantic": [
+    {
+      commander: "karl-donitz",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the U-boat arm, and the whole navy from 1943",
+    },
+  ],
+  "france-1940": [
+    {
+      commander: "gerd-von-rundstedt",
+      side: 0,
+      role: "army or wing",
+      note: "Army Group A",
+    },
+    {
+      commander: "heinz-guderian",
+      side: 0,
+      role: "army or wing",
+      note: "XIX Panzer Corps",
+    },
+    {
+      commander: "erich-von-manstein",
+      side: 0,
+      role: "army or wing",
+      note: "XXXVIII Army Corps in June; author of the Ardennes plan",
+    },
+    {
+      commander: "erwin-rommel",
+      side: 0,
+      role: "subordinate",
+      note: "the 7th Panzer Division",
+    },
+  ],
+  "battle-of-britain": [
+    {
+      commander: "hugh-dowding",
+      side: 0,
+      role: "commander-in-chief",
+      note: "Fighter Command",
+    },
+  ],
+  gallabat: [
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the 10th Indian Infantry Brigade",
+    },
+  ],
+  barbarossa: [
+    {
+      commander: "gerd-von-rundstedt",
+      side: 0,
+      role: "army or wing",
+      note: "Army Group South",
+    },
+    {
+      commander: "heinz-guderian",
+      side: 0,
+      role: "army or wing",
+      note: "Panzer Group 2",
+    },
+    {
+      commander: "erich-von-manstein",
+      side: 0,
+      role: "army or wing",
+      note: "LVI Panzer Corps",
+    },
+    {
+      commander: "walter-model",
+      side: 0,
+      role: "subordinate",
+      note: "the 3rd Panzer Division, later XXXXI Panzer Corps",
+    },
+    {
+      commander: "georgy-zhukov",
+      side: 1,
+      role: "army or wing",
+      note: "chief of the General Staff to July, then the Moscow front",
+    },
+  ],
+  "moscow-1941": [
+    {
+      commander: "georgy-zhukov",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Moscow front",
+    },
+    {
+      commander: "ivan-konev",
+      side: 0,
+      role: "army or wing",
+      note: "the Western Front, encircled in October",
+    },
+    {
+      commander: "heinz-guderian",
+      side: 1,
+      role: "army or wing",
+      note: "the 2nd Panzer Army; dismissed in December",
+    },
+    {
+      commander: "walter-model",
+      side: 1,
+      role: "army or wing",
+      note: "XXXXI Panzer Corps",
+    },
+  ],
+  "pearl-harbor": [
+    {
+      commander: "isoroku-yamamoto",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Combined Fleet; planned the attack",
+    },
+  ],
+  "singapore-1942": [
+    {
+      commander: "tomoyuki-yamashita",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the 25th Army",
+    },
+  ],
+  "burma-1942": [
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "army or wing",
+      note: "Burma Corps",
+    },
+    {
+      commander: "joseph-stilwell",
+      side: 0,
+      role: "allied",
+      note: "the Chinese Fifth and Sixth Armies",
+    },
+  ],
+  midway: [
+    {
+      commander: "chester-w-nimitz",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Pacific Fleet",
+    },
+    {
+      commander: "raymond-spruance",
+      side: 0,
+      role: "army or wing",
+      note: "Task Force 16",
+    },
+    {
+      commander: "isoroku-yamamoto",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Combined Fleet",
+    },
+  ],
+  stalingrad: [
+    {
+      commander: "vasily-chuikov",
+      side: 0,
+      role: "army or wing",
+      note: "the 62nd Army, in the city",
+    },
+    {
+      commander: "konstantin-rokossovsky",
+      side: 0,
+      role: "army or wing",
+      note: "the Don Front, which reduced the pocket",
+    },
+    {
+      commander: "georgy-zhukov",
+      side: 0,
+      role: "staff",
+      note: "helped plan the November counteroffensive",
+    },
+    {
+      commander: "erich-von-manstein",
+      side: 1,
+      role: "army or wing",
+      note: "Army Group Don, which failed to relieve the pocket",
+    },
+  ],
+  guadalcanal: [
+    {
+      commander: "william-halsey",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the South Pacific, from 18 October 1942",
+    },
+  ],
+  "first-arakan": [
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "army or wing",
+      note: "XV Corps, from 14 April 1943",
+    },
+  ],
+  "el-alamein": [
+    {
+      commander: "bernard-montgomery",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Eighth Army",
+    },
+    {
+      commander: "erwin-rommel",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Axis army; away ill when the offensive began",
+    },
+  ],
+  kursk: [
+    {
+      commander: "konstantin-rokossovsky",
+      side: 0,
+      role: "army or wing",
+      note: "the Central Front, on the northern face",
+    },
+    {
+      commander: "ivan-konev",
+      side: 0,
+      role: "army or wing",
+      note: "the Steppe Front, in reserve",
+    },
+    {
+      commander: "georgy-zhukov",
+      side: 0,
+      role: "staff",
+      note: "coordinated the northern fronts for the high command",
+    },
+    {
+      commander: "erich-von-manstein",
+      side: 1,
+      role: "army or wing",
+      note: "the southern attack",
+    },
+    {
+      commander: "walter-model",
+      side: 1,
+      role: "army or wing",
+      note: "the Ninth Army, attacking from the north",
+    },
+  ],
+  "admin-box": [
+    {
+      commander: "louis-mountbatten",
+      side: 0,
+      role: "commander-in-chief",
+      note: "supreme commander, South East Asia",
+    },
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "army or wing",
+      note: "the Fourteenth Army",
+    },
+  ],
+  "operation-thursday": [
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Fourteenth Army, over Special Force until 17 May",
+    },
+    {
+      commander: "orde-wingate",
+      side: 0,
+      role: "army or wing",
+      note: "Special Force; killed on 24 March",
+    },
+    {
+      commander: "joseph-stilwell",
+      side: 0,
+      role: "army or wing",
+      note: "the northern front, over Special Force from 17 May",
+    },
+  ],
+  "imphal-kohima": [
+    {
+      commander: "louis-mountbatten",
+      side: 0,
+      role: "commander-in-chief",
+      note: "supreme commander, South East Asia",
+    },
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "army or wing",
+      note: "the Fourteenth Army, which fought the battle",
+    },
+  ],
+  normandy: [
+    {
+      commander: "dwight-d-eisenhower",
+      side: 0,
+      role: "commander-in-chief",
+      note: "Supreme Allied Commander",
+    },
+    {
+      commander: "bernard-montgomery",
+      side: 0,
+      role: "army or wing",
+      note: "the Allied ground forces",
+    },
+    {
+      commander: "george-s-patton",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Army, in the August breakout",
+    },
+    {
+      commander: "gerd-von-rundstedt",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the western theatre; removed in July",
+    },
+    {
+      commander: "erwin-rommel",
+      side: 1,
+      role: "army or wing",
+      note: "Army Group B; wounded in July",
+    },
+  ],
+  bagration: [
+    {
+      commander: "konstantin-rokossovsky",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Belorussian Front, on the southern wing",
+    },
+    {
+      commander: "walter-model",
+      side: 1,
+      role: "commander-in-chief",
+      note: "Army Group Centre, from 28 June",
+    },
+  ],
+  "market-garden": [
+    {
+      commander: "dwight-d-eisenhower",
+      side: 0,
+      role: "commander-in-chief",
+      note: "Supreme Allied Commander; approved the plan",
+    },
+    {
+      commander: "bernard-montgomery",
+      side: 0,
+      role: "army or wing",
+      note: "the 21st Army Group; proposed the plan",
+    },
+    {
+      commander: "walter-model",
+      side: 1,
+      role: "commander-in-chief",
+      note: "Army Group B",
+    },
+  ],
+  "leyte-gulf": [
+    {
+      commander: "douglas-macarthur",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Leyte operation",
+    },
+    {
+      commander: "chester-w-nimitz",
+      side: 0,
+      role: "army or wing",
+      note: "the Pacific Fleet, to which the Third Fleet reported",
+    },
+    {
+      commander: "william-halsey",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Fleet",
+    },
+  ],
+  "battle-of-the-bulge": [
+    {
+      commander: "dwight-d-eisenhower",
+      side: 0,
+      role: "commander-in-chief",
+      note: "Supreme Allied Commander",
+    },
+    {
+      commander: "bernard-montgomery",
+      side: 0,
+      role: "army or wing",
+      note: "the northern flank",
+    },
+    {
+      commander: "george-s-patton",
+      side: 0,
+      role: "army or wing",
+      note: "the Third Army, which relieved Bastogne",
+    },
+    {
+      commander: "gerd-von-rundstedt",
+      side: 1,
+      role: "commander-in-chief",
+      note: "overall command of the offensive",
+    },
+    {
+      commander: "walter-model",
+      side: 1,
+      role: "army or wing",
+      note: "Army Group B, which made the attack",
+    },
+  ],
+  "meiktila-mandalay": [
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Fourteenth Army",
+    },
+  ],
+  "iwo-jima": [
+    {
+      commander: "chester-w-nimitz",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Pacific Ocean Areas",
+    },
+    {
+      commander: "raymond-spruance",
+      side: 0,
+      role: "army or wing",
+      note: "the Fifth Fleet",
+    },
+    {
+      commander: "tadamichi-kuribayashi",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the garrison",
+    },
+  ],
+  "rangoon-1945": [
+    {
+      commander: "louis-mountbatten",
+      side: 0,
+      role: "commander-in-chief",
+      note: "supreme commander, South East Asia",
+    },
+    {
+      commander: "william-slim",
+      side: 0,
+      role: "army or wing",
+      note: "the Fourteenth Army",
+    },
+  ],
+  okinawa: [
+    {
+      commander: "chester-w-nimitz",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Pacific Ocean Areas",
+    },
+    {
+      commander: "raymond-spruance",
+      side: 0,
+      role: "army or wing",
+      note: "the Fifth Fleet",
+    },
+    {
+      commander: "william-halsey",
+      side: 0,
+      role: "army or wing",
+      note: "the naval operations, from 28 May",
+    },
+  ],
+  "berlin-1945": [
+    {
+      commander: "georgy-zhukov",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Belorussian Front",
+    },
+    {
+      commander: "ivan-konev",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Ukrainian Front",
+    },
+    {
+      commander: "konstantin-rokossovsky",
+      side: 0,
+      role: "army or wing",
+      note: "the 2nd Belorussian Front",
+    },
+    {
+      commander: "vasily-chuikov",
+      side: 0,
+      role: "army or wing",
+      note: "the 8th Guards Army",
     },
   ],
 };

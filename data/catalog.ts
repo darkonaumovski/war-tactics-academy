@@ -237,6 +237,15 @@ export const wars: War[] = [
     "The Mughal state emerged, although its later territorial consolidation required further wars.",
   ],
   [
+    "mughal-mewar",
+    "Mughal–Mewar wars",
+    "early-modern",
+    "1567–1615",
+    "Akbar and Jahangir fought the Ranas of Mewar for nearly half a century before the last Rajput kingdom to hold out came to terms.",
+    "Akbar would not accept an independent ruler in Rajasthan, and the Ranas refused the service and marriages by which other Rajput houses made peace.",
+    "Amar Singh submitted to Jahangir on easy terms: he recovered Chitor and was excused from attending court in person.",
+  ],
+  [
     "sengoku",
     "Unification of Japan",
     "early-modern",
@@ -244,6 +253,15 @@ export const wars: War[] = [
     "Regional lords competed for power during Japan’s age of civil war.",
     "Weakened central authority and disputes among warrior houses fostered fragmentation.",
     "Tokugawa ascendancy produced a shogunate that endured until the nineteenth century.",
+  ],
+  [
+    "vijayanagara-sultanates",
+    "Wars of Vijayanagara and the Deccan sultanates",
+    "early-modern",
+    "14th–17th centuries",
+    "The Hindu empire of Vijayanagara and the Muslim states of the Deccan fought, traded and allied with one another along the Krishna for two centuries.",
+    "Both sides claimed the rich land between the Krishna and the Tungabhadra, and each sultan looked for help against the others.",
+    "The defeat of 1565 ruined the city of Vijayanagara and split the south among the sultans, a smaller Aravidu kingdom and local chiefs.",
   ],
   [
     "portuguese-morocco",
@@ -309,6 +327,15 @@ export const wars: War[] = [
     "Muhammad Shah kept his throne as Nader’s vassal; Nader took the Mughal treasure, including the Peacock Throne.",
   ],
   [
+    "afghan-maratha",
+    "Afghan–Maratha war",
+    "early-modern",
+    "1758–1761",
+    "The Marathas and Ahmad Shah Durrani’s Afghans fought for the Punjab and for control of the Mughal emperor in Delhi.",
+    "The Maratha capture of Lahore in 1758 took a province that Ahmad Shah had already claimed, and Indian rulers threatened by Maratha demands asked him to return.",
+    "Panipat destroyed a Maratha army and a generation of its leaders; the Afghans went home, and Sikhs and the British gained most from the gap.",
+  ],
+  [
     "seven-years",
     "Seven Years’ War",
     "early-modern",
@@ -361,6 +388,15 @@ export const wars: War[] = [
     "The East India Company fought Sindia, the Raja of Berar and then Holkar, and broke the independent power of the Maratha chiefs.",
     "The Company restored the Peshwa at Poona; when Sindia would not withdraw his army from the Nizam’s frontier, Arthur Wellesley declared war in August 1803.",
     "Treaties with the Raja of Berar and Sindia ended the war in the Deccan in December 1803; the war with Holkar lasted until 1805.",
+  ],
+  [
+    "indian-rebellion-1857",
+    "Indian Rebellion",
+    "industrial",
+    "1857–1859",
+    "A mutiny in the East India Company’s Bengal army grew into a war against British rule across northern and central India.",
+    "Soldiers feared for their religion and pay, while princes, landholders and townspeople had lost land, titles and livelihoods under the Company.",
+    "The British restored their rule with great violence, exiled the last Mughal and ended the Company’s government in favour of the Crown.",
   ],
   [
     "civil-war",

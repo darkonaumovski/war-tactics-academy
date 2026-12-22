@@ -2632,4 +2632,205 @@ export const warDetails: Record<string, WarDetails> = {
       },
     ],
   },
+  "vijayanagara-sultanates": {
+    participants: [
+      "Vijayanagara Empire",
+      "Bijapur",
+      "Ahmadnagar",
+      "Golkonda",
+      "Bidar",
+    ],
+    geography:
+      "The Deccan plateau, above all the country between the Krishna and the Tungabhadra.",
+    developments: t(
+      ["c. 1336", "Foundation of Vijayanagara"],
+      ["1520", "Krishnadevaraya of Vijayanagara takes Raichur"],
+      [
+        "1557",
+        "Ali Adil Shah of Bijapur becomes sultan and seeks Rama Raya’s alliance",
+      ],
+      ["1564", "Bijapur, Ahmadnagar, Golkonda and Bidar form a league"],
+      ["23 January 1565", "Battle of Talikota; Rama Raya is killed"],
+      ["1565", "Sack of Vijayanagara; the court withdraws to Penukonda"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Robert Sewell, A Forgotten Empire (Vijayanagar) (London: Swan Sonnenschein, 1900)",
+        url: "https://archive.org/details/aforgottenempir00paesgoog",
+        publisher: "Internet Archive",
+        note: "The book that made the ruined city known to English readers. It translates the Portuguese chronicles of Paes and Nuniz and tells the wars with the sultans from Firishta and Couto; its picture of a Hindu bulwark against Islam has been much argued over.",
+      },
+      {
+        title:
+          "Henry Heras, The Aravidu Dynasty of Vijayanagara, vol. 1 (Madras: B. G. Paul, 1927)",
+        url: "https://archive.org/details/india.history.resource.106169",
+        publisher: "Internet Archive",
+        note: "A history of the last dynasty of Vijayanagara from inscriptions, Telugu poems and Jesuit letters. It gives the fullest account here of Rama Raya’s rule and of what survived after 1565.",
+      },
+      {
+        title:
+          "Firishta, History of the Rise of the Mahomedan Power in India, trans. John Briggs, vol. 3 (Calcutta: R. Cambray, 1910 reprint)",
+        url: "https://archive.org/details/historyofriseofm03feri",
+        publisher: "Internet Archive",
+        note: "Firishta’s histories of Bijapur, Ahmadnagar and Golkonda, written at the Bijapur court about 1600. The same battle is told more than once in it, each time from another sultan’s side.",
+      },
+      {
+        title:
+          "Jadunath Sarkar, Military History of India (Orient Longmans, 1960; 1969 impression)",
+        url: "https://archive.org/details/dli.ernet.505817",
+        publisher: "Internet Archive",
+        note: "Short studies of Indian battles by a leading historian of the twentieth century. The chapter on Talikota compares the Persian accounts and tries to bring the numbers down to earth.",
+      },
+    ],
+  },
+  "mughal-mewar": {
+    participants: [
+      "Mughal Empire",
+      "Kingdom of Mewar",
+      "Kachhwahas of Amber and other Rajput houses in Mughal service",
+      "Bhils of the Aravalli hills",
+    ],
+    geography:
+      "Southern Rajasthan: the plain around Chitor in the east and the Aravalli hills in the west.",
+    developments: t(
+      ["October 1567 – February 1568", "Akbar besieges and takes Chitor"],
+      ["1572", "Pratap Singh becomes Rana"],
+      ["18 June 1576", "Battle of Haldighati"],
+      ["1578", "Shahbaz Khan takes Kumbhalgarh"],
+      ["1597", "Pratap dies; Amar Singh succeeds"],
+      ["1614–1615", "Amar Singh makes peace with Jahangir"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Vincent A. Smith, Akbar the Great Mogul, 1542–1605 (Oxford: Clarendon Press, 1917)",
+        url: "https://archive.org/details/cu31924024056503",
+        publisher: "Internet Archive",
+        note: "A critical life of Akbar from Persian chronicles and Jesuit letters. It describes the siege of Chitor and the campaign of 1576 and takes the Rana’s side against the court historian.",
+      },
+      {
+        title:
+          "James Tod, Annals and Antiquities of Rajasthan, ed. William Crooke, vol. 1 (London: Oxford University Press, 1920)",
+        url: "https://archive.org/details/annalsantiquitie01todj",
+        publisher: "Internet Archive",
+        note: "The great collection of Rajput tradition by a British officer who knew Mewar in the 1820s. Stirring and often wrong on numbers and persons; Crooke’s notes correct it, and it prints Jahangir’s own account of the peace.",
+      },
+      {
+        title:
+          "Abu’l-Fazl, The Akbarnama, vol. 3, trans. H. Beveridge (Calcutta: Asiatic Society of Bengal, from 1907)",
+        url: "https://archive.org/details/in.ernet.dli.2015.55650",
+        publisher: "Internet Archive",
+        note: "The official history of the reign by Akbar’s friend and secretary. It tells every campaign against Mewar as the punishment of disobedience.",
+      },
+      {
+        title:
+          "Abd al-Qadir Badauni, Muntakhab ut-Tawarikh, vol. 2, trans. W. H. Lowe (Calcutta: Asiatic Society of Bengal, 1884)",
+        url: "https://archive.org/details/in.ernet.dli.2015.196147",
+        publisher: "Internet Archive",
+        note: "A secret history by a court cleric who disliked Akbar’s religious policy. He fought at Haldighati and left the only eyewitness account of it.",
+      },
+    ],
+  },
+  "afghan-maratha": {
+    participants: [
+      "Durrani Empire",
+      "Maratha Confederacy",
+      "Rohillas under Najib-ud-daula",
+      "Oudh under Shuja-ud-daula",
+      "Jats of Bharatpur",
+    ],
+    geography:
+      "The Punjab, Delhi and the plain between the Jumna and the Ganges.",
+    developments: t(
+      ["April 1758", "Raghunathrao’s Marathas occupy Lahore"],
+      ["1759", "Ahmad Shah reconquers the Punjab"],
+      ["9 January 1760", "Dattaji Sindia is killed at Barari Ghat, near Delhi"],
+      ["August 1760", "Sadashivrao Bhau takes Delhi"],
+      ["17 October 1760", "The Marathas storm Kunjpura"],
+      ["14 January 1761", "Third Battle of Panipat"],
+      ["22 March 1761", "Ahmad Shah leaves Delhi for home"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (Calcutta: M. C. Sarkar, 1934)",
+        url: "https://archive.org/details/fall-of-the-mughal-empire-02",
+        publisher: "Internet Archive",
+        note: "The standard history of these years from Persian and Marathi papers, day by day where the letters allow. Its long account of Panipat weighs each witness and rebuilds the numbers and the order of battle.",
+      },
+      {
+        title:
+          "Kashi Raj, An Account of the Last Battle of Panipat, trans. James Browne, ed. H. G. Rawlinson (London: Oxford University Press for the University of Bombay, 1926)",
+        url: "https://archive.org/details/dli.csl.6002",
+        publisher: "Internet Archive",
+        note: "The narrative of an official of the Nawab of Oudh who carried letters between the two camps and saw the battle. The most detailed account by anyone who was there, critical of the Bhau and horrified by the massacre.",
+      },
+      {
+        title:
+          "James Grant Duff, A History of the Mahrattas, vol. 2 (London: Longman, Rees, Orme, Brown and Green, 1826)",
+        url: "https://archive.org/details/ahistorymahratt06duffgoog",
+        publisher: "Internet Archive",
+        note: "A history of the Marathas by a British officer who had access to their state papers and family records. It tells the campaign from the Maratha camp; its date for the battle is a week early.",
+      },
+      {
+        title:
+          "Muhammad Jafar Shamlu, Manazilu-l Futuh, trans. Major Fuller, in Elliot and Dowson, The History of India as Told by Its Own Historians, vol. 8 (London: Trübner, 1877)",
+        url: "https://archive.org/details/in.ernet.dli.2015.22817",
+        publisher: "Internet Archive",
+        note: "Extracts from the story of a soldier in the Afghan vanguard. It is good on small actions and the mood of the camp, and useless for the strength of the enemy.",
+      },
+    ],
+  },
+  "indian-rebellion-1857": {
+    participants: [
+      "British Empire and the East India Company",
+      "Sikh, Punjabi, Gurkha and other Indian troops in British service",
+      "Mutinied regiments of the Bengal army",
+      "The Mughal court at Delhi",
+      "Oudh, Jhansi and other rebel states and landholders",
+    ],
+    geography: "The Ganges plain from Delhi to Bihar, Oudh, and central India.",
+    developments: t(
+      ["10 May 1857", "Indian soldiers rise at Meerut"],
+      ["11 May 1857", "The rebels enter Delhi and proclaim Bahadur Shah"],
+      ["8 June – 20 September 1857", "Siege and capture of Delhi"],
+      ["March 1858", "Colin Campbell takes Lucknow"],
+      ["17 June 1858", "The Rani of Jhansi is killed near Gwalior"],
+      [
+        "1858–1859",
+        "The last rebel forces are hunted down in central India and on the border of Nepal",
+      ],
+    ),
+    bibliography: [
+      {
+        title:
+          "Surendra Nath Sen, Eighteen Fifty-Seven (Delhi: Publications Division, 1957)",
+        url: "https://archive.org/details/dli.csl.7286",
+        publisher: "Internet Archive",
+        note: "The Indian government’s centenary history, by a historian who used both British and Indian papers. It asks who rebelled, where and why, and refuses simple answers about mutiny and national war.",
+      },
+      {
+        title:
+          "John Kaye and G. B. Malleson, History of the Indian Mutiny of 1857–8, vol. 4 (London: Longmans, Green, 1898)",
+        url: "https://archive.org/details/kayesmallesonshi04kaye_0",
+        publisher: "Internet Archive",
+        note: "A volume of the standard Victorian history, detailed on operations and full of praise for British officers, yet ready to condemn some of what they did after the victory.",
+      },
+      {
+        title:
+          "George Forrest, A History of the Indian Mutiny, vol. 1 (Edinburgh: Blackwood, 1904; reprint)",
+        url: "https://archive.org/details/historyofindianm01geor",
+        publisher: "Internet Archive",
+        note: "A history by the editor of the Indian government’s military papers, strong on orders, numbers and letters and firmly on the British side.",
+      },
+      {
+        title:
+          "Charles Metcalfe (trans.), Two Native Narratives of the Mutiny in Delhi (Westminster: Constable, 1898)",
+        url: "https://archive.org/details/in.ernet.dli.2015.211113",
+        publisher: "Internet Archive",
+        note: "Two accounts from inside Delhi, translated by a British official of the city. Jiwan Lal’s diary, by a man who informed for the British, shows the court short of money and command.",
+      },
+    ],
+  },
 };

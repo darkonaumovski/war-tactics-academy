@@ -1667,6 +1667,124 @@ const kutSources: Source[] = [
     publisher: "Internet Archive",
   },
 ];
+// South Asia (coverage batch Y3): the campaigns share their studies’
+// sources.
+const talikotaSources: Source[] = [
+  {
+    title:
+      "Firishta, History of the Rise of the Mahomedan Power in India, trans. John Briggs, vol. 3 (Calcutta: R. Cambray, 1910 reprint)",
+    url: "https://archive.org/details/historyofriseofm03feri",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Robert Sewell, A Forgotten Empire (Vijayanagar) (London: Swan Sonnenschein, 1900)",
+    url: "https://archive.org/details/aforgottenempir00paesgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Henry Heras, The Aravidu Dynasty of Vijayanagara, vol. 1 (Madras: B. G. Paul, 1927)",
+    url: "https://archive.org/details/india.history.resource.106169",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Jadunath Sarkar, Military History of India (Orient Longmans, 1960; 1969 impression)",
+    url: "https://archive.org/details/dli.ernet.505817",
+    publisher: "Internet Archive",
+  },
+];
+const haldighatiSources: Source[] = [
+  {
+    title:
+      "Abd al-Qadir Badauni, Muntakhab ut-Tawarikh, vol. 2, trans. W. H. Lowe (Calcutta: Asiatic Society of Bengal, 1884)",
+    url: "https://archive.org/details/in.ernet.dli.2015.196147",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Abu’l-Fazl, The Akbarnama, vol. 3, trans. H. Beveridge (Calcutta: Asiatic Society of Bengal, from 1907)",
+    url: "https://archive.org/details/in.ernet.dli.2015.55650",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Nizamuddin Ahmad, Tabakat-i Akbari, extracts trans. in Elliot and Dowson, The History of India (reprint; first published 1871–1877)",
+    url: "https://archive.org/details/in.ernet.dli.2015.115998",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "James Tod, Annals and Antiquities of Rajasthan, ed. William Crooke, vol. 1 (London: Oxford University Press, 1920)",
+    url: "https://archive.org/details/annalsantiquitie01todj",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Vincent A. Smith, Akbar the Great Mogul, 1542–1605 (Oxford: Clarendon Press, 1917)",
+    url: "https://archive.org/details/cu31924024056503",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Jadunath Sarkar, Military History of India (Orient Longmans, 1960; 1969 impression)",
+    url: "https://archive.org/details/dli.ernet.505817",
+    publisher: "Internet Archive",
+  },
+];
+const panipat1761Sources: Source[] = [
+  {
+    title:
+      "Kashi Raj, An Account of the Last Battle of Panipat, trans. James Browne, ed. H. G. Rawlinson (London: Oxford University Press for the University of Bombay, 1926)",
+    url: "https://archive.org/details/dli.csl.6002",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Muhammad Jafar Shamlu, Manazilu-l Futuh, trans. Major Fuller, in Elliot and Dowson, The History of India as Told by Its Own Historians, vol. 8 (London: Trübner, 1877)",
+    url: "https://archive.org/details/in.ernet.dli.2015.22817",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (Calcutta: M. C. Sarkar, 1934)",
+    url: "https://archive.org/details/fall-of-the-mughal-empire-02",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "James Grant Duff, A History of the Mahrattas, vol. 2 (London: Longman, Rees, Orme, Brown and Green, 1826)",
+    url: "https://archive.org/details/ahistorymahratt06duffgoog",
+    publisher: "Internet Archive",
+  },
+];
+const delhi1857Sources: Source[] = [
+  {
+    title:
+      "John Kaye and G. B. Malleson, History of the Indian Mutiny of 1857–8, vol. 4 (London: Longmans, Green, 1898)",
+    url: "https://archive.org/details/kayesmallesonshi04kaye_0",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "George Forrest, A History of the Indian Mutiny, vol. 1 (Edinburgh: Blackwood, 1904; reprint)",
+    url: "https://archive.org/details/historyofindianm01geor",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Charles Metcalfe (trans.), Two Native Narratives of the Mutiny in Delhi (Westminster: Constable, 1898)",
+    url: "https://archive.org/details/in.ernet.dli.2015.211113",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Surendra Nath Sen, Eighteen Fifty-Seven (Delhi: Publications Division, 1957)",
+    url: "https://archive.org/details/dli.csl.7286",
+    publisher: "Internet Archive",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -7989,5 +8107,262 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: kutSources,
+  },
+  "the-sultans-campaign-of-1564-1565": {
+    summary:
+      "The league of four Deccan sultans against Vijayanagara, from the marriages that sealed it to the sack of the imperial city in 1565.",
+    narrative: [
+      {
+        title: "The regent and his neighbours",
+        text: "Rama Raya ruled for an emperor whom he kept shut away. He made war beside Bijapur against Ahmadnagar and was paid in land. Ali Adil Shah of Bijapur had come to him in person for help when his own kingdom was overrun, and Rama Raya’s wife had called him her son. According to Firishta the campaigns that followed turned friend and enemy alike against Vijayanagara, because its soldiers spared no mosque.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 87–88, 200–205" },
+          { source: 1, locator: "pp. 196–199" },
+          { source: 0, locator: "pp. 124–126" },
+        ],
+      },
+      {
+        title: "Marriages and a demand",
+        text: "Bijapur and Ahmadnagar had fought for years over Sholapur. Now it went to Ali Adil Shah as the dowry of Chand Bibi, and the quarrel was closed for a time. Golkonda and Bidar joined. Bijapur asked Rama Raya for four districts, and he sent the envoy away.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 124–126" },
+          { source: 1, locator: "pp. 198–199" },
+          { source: 3, locator: "pp. 91–96" },
+        ],
+      },
+      {
+        title: "The ford on the Krishna",
+        text: "The four armies left the plains of Bijapur in the last week of December 1564 and camped at Talikota. The one good ford was held against them. For three days they marched along the bank, and the enemy marched with them on the other side. Then they went back and crossed where they had started.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 126–128" },
+          { source: 1, locator: "pp. 199–202" },
+          { source: 3, locator: "pp. 96–97" },
+        ],
+      },
+      {
+        title: "The battle",
+        text: "Both wings of the allies gave ground. In the centre the guns of Ahmadnagar fired at close range into the mass that came at them, and Rama Raya was taken in the confusion and beheaded. Sarkar places the battle on 5 January and Sewell on the 23rd, which shows how much of the story still hangs on the reading of one Persian date.",
+        evidence: "uncertainty",
+        studies: ["talikota"],
+        refs: [
+          { source: 0, locator: "pp. 127–130, 247–249" },
+          { source: 1, locator: "pp. 200–204" },
+          { source: 3, locator: "pp. 97–102" },
+        ],
+      },
+      {
+        title: "The city and after",
+        text: "Tirumala came back to the capital with the news, loaded elephants with treasure and left with the royal family. The people had nobody to defend them. The victors destroyed for five months, by Sewell’s account, and the city was given up. Federici, who passed through in 1567, saw houses still standing and nobody in them but wild animals. The sultans had soon fallen out again, and Tirumala reigned at Penukonda.",
+        evidence: "fact",
+        studies: ["talikota"],
+        refs: [
+          { source: 1, locator: "pp. 204–208" },
+          { source: 2, locator: "pp. 213–223" },
+          { source: 0, locator: "pp. 130, 249" },
+        ],
+      },
+    ],
+    sources: talikotaSources,
+  },
+  "man-singh-s-mewar-campaign-of-1576": {
+    summary:
+      "Akbar’s attempt in the summer of 1576 to destroy Rana Pratap of Mewar, which won a battle at Haldighati and missed its purpose.",
+    narrative: [
+      {
+        title: "One kingdom left",
+        text: "Chitor had fallen in 1568, and Mewar’s eastern plain with it. Pratap ruled what was left from the hills. Other Rajput houses had joined the emperor, and Man Singh of Amber, who was given the command, belonged to the first of them. Tod tells a story of an insult at dinner between the two men; the Mughal writers do not have it.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 4, locator: "pp. 89–90, 151–152" },
+          { source: 5, locator: "pp. 75–76" },
+          { source: 3, locator: "pp. 390–393" },
+        ],
+      },
+      {
+        title: "Into the hills",
+        text: "The army gathered at Mandalgarh in eastern Mewar and moved west to Khamnor, a day’s march from Gogunda. Badauni had asked the emperor’s leave to go, to dye his black beard in blood out of loyalty, as he put it. He served with Asaf Khan in the van.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 233–236" },
+          { source: 1, locator: "ch. XXXII, pp. 244–245" },
+          { source: 5, locator: "pp. 76–77" },
+        ],
+      },
+      {
+        title: "Haldighati",
+        text: "On 18 June the Rana attacked from the pass. For some hours the outcome was open. The Sayyids of Barha held, the reserve came up, and the Rana’s elephants were shot down or taken. Pratap was led away wounded while the Jhala chief drew the pursuit on himself.",
+        evidence: "fact",
+        studies: ["haldighati"],
+        refs: [
+          { source: 0, locator: "pp. 236–239" },
+          { source: 5, locator: "pp. 77–83" },
+          { source: 2, locator: "pp. 78–80" },
+        ],
+      },
+      {
+        title: "Hungry in Gogunda",
+        text: "The army found the town empty and walled itself in. There was little grown in those hills, and the grain merchants did not come. The soldiers lived on meat and mangoes, and Nizamuddin says that Man Singh would still not let them plunder the country. Akbar called the commanders back and for a time would not see them.",
+        evidence: "fact",
+        studies: ["haldighati"],
+        refs: [
+          { source: 0, locator: "pp. 239–243" },
+          { source: 2, locator: "pp. 80–81" },
+          { source: 1, locator: "ch. XXXII, pp. 246–247" },
+        ],
+      },
+      {
+        title: "The war without a battle",
+        text: "Akbar came to the Mewar country himself in October, and Shahbaz Khan took Kumbhalgarh in 1578. Pratap moved from one hill to another. When the emperor went to the Punjab for thirteen years the pressure eased, and the Rana recovered nearly everything but Chitor. The peace that Akbar wanted was made by their sons.",
+        evidence: "interpretation",
+        studies: ["haldighati"],
+        refs: [
+          { source: 4, locator: "pp. 152–154" },
+          { source: 3, locator: "pp. 396–407" },
+          { source: 5, locator: "p. 83" },
+        ],
+      },
+    ],
+    sources: haldighatiSources,
+  },
+  "panipat-campaign-of-1760-1761": {
+    summary:
+      "The Maratha march to Delhi in 1760 and the long blockade at Panipat that ended in the destruction of Sadashivrao Bhau’s army.",
+    narrative: [
+      {
+        title: "The road to Delhi",
+        text: "The Bhau left the Deccan in the spring of 1760 with regular infantry, heavy guns and a court’s worth of tents. Holkar and Suraj Mal the Jat, who knew the north, told him to leave guns, women and baggage behind and to fight as Marathas had always fought. He took Delhi in August, found little in its treasury, and had the silver ceiling of the audience hall melted for pay.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 13–18" },
+          { source: 3, locator: "pp. 141–146" },
+          { source: 2, locator: "pp. 272–279" },
+        ],
+      },
+      {
+        title: "Kunjpura and the crossing",
+        text: "The Jumna in flood kept the armies apart all summer. In October the Marathas stormed Kunjpura, with its stores and its Afghan garrison. Ahmad Shah was so angry that he led his men across the river at Baghpat, where many drowned, and came between the Bhau and Delhi.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "pp. 146–148" },
+          { source: 0, locator: "pp. 18–21" },
+          { source: 2, locator: "pp. 279–282, 298–300" },
+        ],
+      },
+      {
+        title: "Two camps",
+        text: "From the beginning of November the armies lay a few kilometres apart. At first it was the Afghans who went short. Then Govind Ballal, whose horsemen had been stopping their grain, was surprised and killed. After that nothing reached the Marathas from any side. The Bhau asked for terms. Shuja and the vizier were for granting them; Najib was against, and Ahmad Shah listened to him.",
+        evidence: "fact",
+        studies: ["panipat-1761"],
+        refs: [
+          { source: 0, locator: "pp. 22–30" },
+          { source: 2, locator: "pp. 300–318" },
+          { source: 1, locator: "pp. 149–152" },
+        ],
+      },
+      {
+        title: "14 January 1761",
+        text: "The officers told the Bhau that they would rather die fighting than of hunger. He wrote a last note to Kashi Raj that the cup was now full to the brim. By midday his left and centre had broken the troops in front of them. By three o’clock his army was running, with Afghan horse behind it.",
+        evidence: "fact",
+        studies: ["panipat-1761"],
+        refs: [
+          { source: 0, locator: "pp. 30–38" },
+          { source: 2, locator: "pp. 317–346" },
+          { source: 3, locator: "pp. 150–153" },
+        ],
+      },
+      {
+        title: "Who won?",
+        text: "The news reached the Peshwa as he was marching north with help, and he died within half a year. Ahmad Shah’s soldiers would not stay. Maratha armies returned to Delhi in the 1770s, and patriotic historians therefore called the battle a disaster without consequences. Sarkar disagrees: a dynasty lost its heir and its best men, and the years of recovery were those in which the British settled in Bengal.",
+        evidence: "interpretation",
+        studies: ["panipat-1761"],
+        refs: [
+          { source: 2, locator: "pp. 351–360" },
+          { source: 3, locator: "pp. 153–157" },
+          { source: 0, locator: "pp. 48–52" },
+        ],
+      },
+    ],
+    sources: panipat1761Sources,
+  },
+  "delhi-campaign-of-1857": {
+    summary:
+      "The struggle for Delhi from the rising of May 1857 to its storming in September, which decided the course of the Indian Rebellion.",
+    narrative: [
+      {
+        title: "An emperor again",
+        text: "The soldiers from Meerut found no British regiment in Delhi. A handful of men blew up the magazine rather than lose it, and the rest of the Europeans fled or were killed. Bahadur Shah had not sought the crown that was put on him. Orders went out in his name, and the soldiers camped in his gardens.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "pp. 71–77" },
+          { source: 2, locator: "pp. 235–236" },
+        ],
+      },
+      {
+        title: "To the ridge",
+        text: "General Anson gathered what British troops there were in the hills and died of cholera on the way. Barnard joined the force from Meerut, broke through at Badli-ki-Serai on 8 June and camped behind the ridge. He was too weak to surround the city. The road to the south stayed open, and mutinied regiments went on arriving through June and July.",
+        evidence: "fact",
+        studies: ["delhi-1857"],
+        refs: [
+          { source: 3, locator: "pp. 78–85" },
+          { source: 0, locator: "pp. 21–22" },
+        ],
+      },
+      {
+        title: "Summer",
+        text: "The attacks on the ridge were brave and never coordinated. Bakht Khan, who came with money and guns from Bareilly, was given the command, and the princes resented it. On the feast of Id the king forbade the killing of cows so that Hindus and Muslims should not quarrel. On the ridge, Sen writes, cholera, dysentery and sunstroke claimed as many as sword and bullet. John Lawrence in the Punjab pressed for action.",
+        evidence: "interpretation",
+        studies: ["delhi-1857"],
+        refs: [
+          { source: 3, locator: "pp. 86–101" },
+          { source: 2, locator: "pp. 222–227" },
+          { source: 1, locator: "p. 150" },
+        ],
+      },
+      {
+        title: "The guns arrive",
+        text: "Nicholson’s victory at Najafgarh saved the siege train. From 7 September the batteries went up in the dark, dug by Indian labourers of whom many were killed. On the night of the 13th four engineers climbed down into the ditch to look at the breaches. The assault, planned for three in the morning of the 14th, started just after dawn.",
+        evidence: "fact",
+        studies: ["delhi-1857"],
+        refs: [
+          { source: 0, locator: "pp. 10–24" },
+          { source: 3, locator: "pp. 91–92, 101–105" },
+          { source: 1, locator: "pp. 143–145" },
+        ],
+      },
+      {
+        title: "Inside",
+        text: "The first day won little more than a strip inside the northern wall, and the rest took six. Many of the attackers were drunk on the 15th, and Wilson had the stores of liquor destroyed. Bakht Khan asked the king to come away with him and go on with the war in Oudh. The king went to Humayun’s tomb and waited there.",
+        evidence: "fact",
+        studies: ["delhi-1857"],
+        refs: [
+          { source: 0, locator: "pp. 36–49" },
+          { source: 3, locator: "pp. 105–110" },
+          { source: 2, locator: "pp. 229–231" },
+        ],
+      },
+      {
+        title: "After the fall",
+        text: "The loss of Delhi took away the one name that could bind the rebels together. The war moved to Lucknow and central India. In Delhi itself came hangings, plunder and the trial of the king. Kaye and Malleson close their account with praise of the besiegers and the roll of their losses. Sen gives as much room to what the victors did to the city, for which no roll of the dead was kept.",
+        evidence: "interpretation",
+        studies: ["delhi-1857"],
+        refs: [
+          { source: 0, locator: "pp. 56–60" },
+          { source: 3, locator: "pp. 107–114" },
+          { source: 1, locator: "pp. 147–151" },
+        ],
+      },
+    ],
+    sources: delhi1857Sources,
   },
 };

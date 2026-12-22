@@ -14,27 +14,50 @@ describe("command roles", () => {
     expect(Object.keys(commandRoles).sort()).toEqual([
       "aboukir-1799",
       "acre",
+      "arcis-sur-aube",
       "arcole",
       "aspern-essling",
       "austerlitz",
+      "badajoz-1812",
+      "bautzen",
+      "berezina",
+      "borodino",
+      "burgos-1812",
+      "bussaco-torres-vedras-1810",
       "castiglione",
       "corunna-1809",
+      "dennewitz",
+      "dresden",
       "eckmuhl",
       "eylau",
       "friedland",
+      "gross-beeren",
+      "hanau",
       "jena-auerstedt",
+      "katzbach",
+      "la-rothiere",
+      "laon",
+      "leipzig",
+      "ligny",
       "lodi",
+      "lutzen-1813",
+      "maloyaroslavets",
       "marengo",
       "montenotte",
       "munda",
       "noryang",
       "pyramids",
       "rivoli",
+      "salamanca-1812",
+      "six-days-campaign",
+      "smolensk-1812",
       "talavera-1809",
       "toulon",
       "ulm",
       "vendemiaire",
+      "vitoria-1813",
       "wagram",
+      "waterloo",
       "zurich-1799",
     ]));
 
@@ -65,9 +88,13 @@ describe("command roles", () => {
   });
 
   it("leaves profiles unplaced where no part is recorded", () => {
-    const waterloo = battles.find((b) => b.slug === "waterloo")!;
-    const groups = commandGroups(waterloo, profiles);
+    // An invented slug, so that recording more engagements cannot break this.
+    const battle = { ...battles[0], slug: "unrecorded" };
+    const linked = profiles
+      .slice(0, 2)
+      .map((c) => ({ ...c, battleSlugs: ["unrecorded"] }));
+    const groups = commandGroups(battle, linked);
     expect(groups.sides).toEqual([]);
-    expect(groups.unplaced.length).toBeGreaterThan(0);
+    expect(groups.unplaced).toEqual(linked);
   });
 });

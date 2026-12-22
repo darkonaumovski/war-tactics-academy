@@ -11,8 +11,8 @@ export const commandRoleLabels: Record<CommandRole, string> = {
 
 // Each linked commander's side and part, by engagement, written only from the
 // engagement's study, the commander's profile or a source read for them.
-// Batch N4 gave the format and three pilots, N5 the Napoleon collection to
-// 1809; N6–N8 fill the rest.
+// Batch N4 gave the format and three pilots, N5 and N6 the Napoleon collection;
+// N7 and N8 fill the rest.
 export const commandRoles: Record<string, CommandLink[]> = {
   munda: [
     {
@@ -674,6 +674,595 @@ export const commandRoles: Record<string, CommandLink[]> = {
       side: 1,
       role: "army or wing",
       note: "a cavalry corps",
+    },
+  ],
+  "bussaco-torres-vedras-1810": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+    {
+      commander: "rowland-hill",
+      side: 0,
+      role: "subordinate",
+      note: "a division, on the right above the Mondego",
+    },
+    {
+      commander: "william-carr-beresford",
+      side: 0,
+      role: "subordinate",
+      note: "marshal of the Portuguese army, under Wellington",
+    },
+    {
+      commander: "andre-massena",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Portugal",
+    },
+    {
+      commander: "michel-ney",
+      side: 1,
+      role: "army or wing",
+      note: "the 6th Corps",
+    },
+  ],
+  "badajoz-1812": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+    {
+      commander: "william-carr-beresford",
+      side: 0,
+      role: "subordinate",
+      note: "the investing troops, with Picton",
+    },
+    {
+      commander: "jean-de-dieu-soult",
+      side: 1,
+      role: "army or wing",
+      note: "the army marching from Andalusia to relieve the fortress",
+    },
+  ],
+  "salamanca-1812": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+    {
+      commander: "william-carr-beresford",
+      side: 0,
+      role: "subordinate",
+      note: "advised against the noon attack; wounded",
+    },
+    {
+      commander: "auguste-de-marmont",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Portugal, until he was wounded",
+    },
+  ],
+  "smolensk-1812": [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "louis-nicolas-davout",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Corps, in the centre",
+    },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "the 3rd Corps",
+    },
+    {
+      commander: "joachim-murat",
+      side: 0,
+      role: "army or wing",
+      note: "the cavalry",
+    },
+    {
+      commander: "barclay-de-tolly",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the First Western Army and the united forces",
+    },
+    {
+      commander: "pyotr-bagration",
+      side: 1,
+      role: "army or wing",
+      note: "the Second Western Army",
+    },
+  ],
+  borodino: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "louis-nicolas-davout",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Corps; wounded",
+    },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "the 3rd Corps, which took the flèches",
+    },
+    {
+      commander: "joachim-murat",
+      side: 0,
+      role: "army or wing",
+      note: "the cavalry",
+    },
+    {
+      commander: "jozef-poniatowski",
+      side: 0,
+      role: "army or wing",
+      note: "the 5th (Polish) Corps",
+    },
+    {
+      commander: "jean-baptiste-bessieres",
+      side: 0,
+      role: "subordinate",
+      note: "the Guard cavalry; advised against committing the Guard",
+    },
+    {
+      commander: "louis-alexandre-berthier",
+      side: 0,
+      role: "staff",
+      note: "chief of staff; advised against committing the Guard",
+    },
+    { commander: "mikhail-kutuzov", side: 1, role: "commander-in-chief" },
+    {
+      commander: "pyotr-bagration",
+      side: 1,
+      role: "army or wing",
+      note: "the Second Western Army, on the left; mortally wounded",
+    },
+    {
+      commander: "barclay-de-tolly",
+      side: 1,
+      role: "army or wing",
+      note: "the right wing",
+    },
+    {
+      commander: "levin-von-bennigsen",
+      side: 1,
+      role: "army or wing",
+      note: "the centre; also Kutuzov's chief of staff",
+    },
+  ],
+  "burgos-1812": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+  ],
+  maloyaroslavets: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "louis-nicolas-davout",
+      side: 0,
+      role: "army or wing",
+      note: "the 1st Corps",
+    },
+    { commander: "mikhail-kutuzov", side: 1, role: "commander-in-chief" },
+  ],
+  berezina: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "nicolas-charles-oudinot",
+      side: 0,
+      role: "army or wing",
+      note: "the 2nd Corps, first across; wounded",
+    },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "the west bank, after Oudinot was wounded",
+    },
+    {
+      commander: "claude-victor-perrin",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, which held the east bank",
+    },
+  ],
+  "lutzen-1813": [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, the flank guard at Lützen",
+    },
+    {
+      commander: "jacques-etienne-macdonald",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, sent to cut the Allied retreat to the Elster",
+    },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "army or wing",
+      note: "the Prussian field army",
+    },
+    {
+      commander: "gerhard-von-scharnhorst",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher; mortally wounded",
+    },
+  ],
+  bautzen: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "the northern wing",
+    },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "army or wing",
+      note: "the Allied right wing",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "on Blücher's staff",
+    },
+  ],
+  "vitoria-1813": [
+    { commander: "arthur-wellesley", side: 0, role: "commander-in-chief" },
+    {
+      commander: "rowland-hill",
+      side: 0,
+      role: "army or wing",
+      note: "the right wing",
+    },
+    {
+      commander: "william-carr-beresford",
+      side: 0,
+      role: "subordinate",
+      note: "fought under Wellington",
+    },
+    {
+      commander: "joseph-bonaparte",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Armies of the South, the Centre and Portugal",
+    },
+    {
+      commander: "jean-baptiste-jourdan",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to King Joseph",
+    },
+  ],
+  "gross-beeren": [
+    {
+      commander: "nicolas-charles-oudinot",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the army sent against Berlin, with his own XII Corps",
+    },
+    {
+      commander: "jean-baptiste-bernadotte",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of the North",
+    },
+  ],
+  katzbach: [
+    {
+      commander: "jacques-etienne-macdonald",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the Army of the Bober",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Silesia",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher",
+    },
+  ],
+  dresden: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "laurent-de-gouvion-saint-cyr",
+      side: 0,
+      role: "army or wing",
+      note: "the garrison, until Napoleon arrived",
+    },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, brought up on the night of the 26th",
+    },
+    {
+      commander: "claude-victor-perrin",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, brought up on the night of the 26th",
+    },
+    {
+      commander: "karl-philipp-schwarzenberg",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Bohemia",
+    },
+    {
+      commander: "barclay-de-tolly",
+      side: 1,
+      role: "army or wing",
+      note: "the Russo-Prussian forces",
+    },
+  ],
+  dennewitz: [
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "commander-in-chief",
+      note: "the army sent against Berlin",
+    },
+    {
+      commander: "nicolas-charles-oudinot",
+      side: 0,
+      role: "army or wing",
+      note: "the XII Corps",
+    },
+    {
+      commander: "jean-baptiste-bernadotte",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of the North",
+    },
+  ],
+  leipzig: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "joachim-murat",
+      side: 0,
+      role: "army or wing",
+      note: "the cavalry",
+    },
+    {
+      commander: "jacques-etienne-macdonald",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, awaited on the first morning",
+    },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "jozef-poniatowski",
+      side: 0,
+      role: "army or wing",
+      note: "the Polish corps; drowned in the Elster",
+    },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "subordinate",
+      note: "fought under Napoleon",
+    },
+    {
+      commander: "karl-philipp-schwarzenberg",
+      side: 1,
+      role: "commander-in-chief",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "army or wing",
+      note: "the Army of Silesia",
+    },
+    {
+      commander: "jean-baptiste-bernadotte",
+      side: 1,
+      role: "army or wing",
+      note: "the Army of the North",
+    },
+    {
+      commander: "levin-von-bennigsen",
+      side: 1,
+      role: "army or wing",
+      note: "the Army of Poland",
+    },
+    {
+      commander: "barclay-de-tolly",
+      side: 1,
+      role: "army or wing",
+      note: "a central part of the Allied armies",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher",
+    },
+  ],
+  hanau: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "jacques-etienne-macdonald",
+      side: 0,
+      role: "subordinate",
+      note: "with the retreating army",
+    },
+  ],
+  "la-rothiere": [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "claude-victor-perrin",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    { commander: "michel-ney", side: 0, role: "army or wing", note: "a corps" },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "commander-in-chief",
+      note: "led the Allied attack",
+    },
+  ],
+  "six-days-campaign": [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, at Champaubert with Ney",
+    },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, at Champaubert with Marmont",
+    },
+    {
+      commander: "edouard-mortier",
+      side: 0,
+      role: "army or wing",
+      note: "a corps",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Silesia",
+    },
+  ],
+  laon: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "auguste-de-marmont",
+      side: 0,
+      role: "army or wing",
+      note: "a corps, surprised by night near Athies",
+    },
+    {
+      commander: "edouard-mortier",
+      side: 0,
+      role: "army or wing",
+      note: "the Young Guard, behind the main body",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Silesia",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher",
+    },
+  ],
+  "arcis-sur-aube": [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "karl-philipp-schwarzenberg",
+      side: 1,
+      role: "commander-in-chief",
+      note: "the Army of Bohemia",
+    },
+  ],
+  ligny: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "emmanuel-de-grouchy",
+      side: 0,
+      role: "army or wing",
+      note: "the reserve cavalry",
+    },
+    {
+      commander: "jean-de-dieu-soult",
+      side: 0,
+      role: "staff",
+      note: "chief of staff of the army",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "commander-in-chief",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher; chose Wavre as the rallying point",
+    },
+  ],
+  waterloo: [
+    { commander: "napoleon-bonaparte", side: 0, role: "commander-in-chief" },
+    {
+      commander: "michel-ney",
+      side: 0,
+      role: "army or wing",
+      note: "the left wing; sent the cavalry against the plateau",
+    },
+    {
+      commander: "jean-de-dieu-soult",
+      side: 0,
+      role: "staff",
+      note: "chief of staff of the army",
+    },
+    {
+      commander: "arthur-wellesley",
+      side: 1,
+      role: "army or wing",
+      note: "the Anglo-Allied army",
+    },
+    {
+      commander: "rowland-hill",
+      side: 1,
+      role: "army or wing",
+      note: "a corps of the Anglo-Allied army",
+    },
+    {
+      commander: "gebhard-leberecht-von-blucher",
+      side: 1,
+      role: "allied",
+      note: "the Prussian army, which came in on the French right",
+    },
+    {
+      commander: "august-von-gneisenau",
+      side: 1,
+      role: "staff",
+      note: "chief of staff to Blücher; led the pursuit",
     },
   ],
 };

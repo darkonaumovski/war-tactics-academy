@@ -2343,4 +2343,196 @@ export const warDetails: Record<string, WarDetails> = {
       },
     ],
   },
+  "portuguese-morocco": {
+    participants: [
+      "Saadi Morocco under Abd al-Malik and Ahmad al-Mansur",
+      "Kingdom of Portugal under Sebastian",
+      "Muhammad al-Mutawakkil and his followers",
+      "German, Spanish and Italian contingents in Portuguese service",
+    ],
+    geography:
+      "Northern Morocco between Tangier, Arzila, Larache and Ksar el-Kebir.",
+    developments: t(
+      ["1576", "Abd al-Malik drives out his nephew Muhammad al-Mutawakkil"],
+      ["July 1578", "Sebastian lands at Arzila"],
+      ["29 July 1578", "The Portuguese army marches inland"],
+      [
+        "4 August 1578",
+        "Battle of Alcácer Quibir; Ahmad al-Mansur becomes sultan",
+      ],
+      ["1580", "The Portuguese crown passes to Philip II of Spain"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Henry de Castries (ed.), Les sources inédites de l’histoire du Maroc, 1st series, France, vol. 1 (Paris: Leroux, 1905), with the relation of Fray Luis Nieto, in French",
+        url: "https://archive.org/details/s1p1lessourcesindi01cast",
+        publisher: "Internet Archive",
+        note: "Castries’s collection of European documents on Saadi Morocco, with a critical note on how few accounts of the battle exist and Fray Luis Nieto’s relation, printed in the French translation of 1579. In French.",
+      },
+      {
+        title:
+          "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
+        url: "https://archive.org/details/dli.ministry.17967",
+        publisher: "Internet Archive",
+        note: "The Moroccan history of the Saadi dynasty: the exile’s bargain with Portugal, Abd al-Malik’s letters to Sebastian, the cut bridge and the hidden death. In Houdas’s French translation.",
+      },
+      {
+        title:
+          "Girolamo Conestaggio, The Historie of the Uniting of the Kingdom of Portugall to the Crowne of Castill (London, 1600)",
+        url: "https://archive.org/details/bim_early-english-books-1475-1640_the-historie-of-the-unit_conestaggio-g_1600",
+        publisher: "Internet Archive",
+        note: "A Genoese history of how Portugal passed to Spain, in the English of 1600. Its second book follows the council of war, the march and the battle and judges Sebastian’s rashness severely.",
+      },
+    ],
+  },
+  "moroccan-songhay": {
+    participants: [
+      "Saadi Morocco under Ahmad al-Mansur",
+      "Songhay Empire under Askia Ishaq II",
+      "Renegade and Andalusian soldiers in Moroccan service",
+    ],
+    geography:
+      "The western Sahara from the Draa to the middle Niger between Timbuktu and Gao.",
+    developments: t(
+      ["1580s", "Moroccan forces occupy the oases of Tuat and Gurara"],
+      ["16 October 1590", "Judar Pasha’s army leaves Marrakesh"],
+      ["28 February 1591", "The army reaches the Niger near Kabara"],
+      ["13 March 1591", "Battle of Tondibi"],
+      ["30 May 1591", "Judar enters Timbuktu"],
+      ["October 1591", "Mahmud ben Zarqun defeats the Askia near Bamba"],
+      ["1595", "The conquest is complete, by Dubois’s reckoning"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Abd al-Rahman al-Sadi, Tarikh es-Soudan, trans. O. Houdas (Paris: Leroux, 1900), in French",
+        url: "https://archive.org/details/tarikhessoudanpa00sadauoft",
+        publisher: "Internet Archive",
+        note: "The history of the Sudan by a seventeenth-century scholar of Timbuktu: the causes of the invasion, the battle, the flight across the Niger and the disorder that followed. In Houdas’s French translation.",
+      },
+      {
+        title:
+          "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
+        url: "https://archive.org/details/dli.ministry.17967",
+        publisher: "Internet Archive",
+        note: "The Moroccan court’s side: the demand for a tax on salt, al-Mansur’s speech to his council, the march and the gold that gave him the surname al-Dhahabi. In Houdas’s French translation.",
+      },
+      {
+        title:
+          "Henry de Castries, “La conquête du Soudan par El-Mansour (1591)”, Hespéris 3 (1923), with the relation of an anonymous Spaniard, in French",
+        url: "https://archive.org/details/hesperis-tamuda-1923",
+        publisher: "Internet Archive",
+        note: "Castries’s study of the campaign, its route and its dates, printed with the relation that an anonymous Spaniard wrote in Marrakesh in 1591 from returning soldiers. In French.",
+      },
+      {
+        title:
+          "Félix Dubois, Timbuctoo the Mysterious, trans. Diana White (New York: Longmans, Green, 1896)",
+        url: "https://archive.org/details/timbuctoomysteri00duborich",
+        publisher: "Internet Archive",
+        note: "A French journalist’s book of the 1890s. Its chapter on the Moors in the Sudan follows the garrisons after the conquest until they ceased to obey Morocco; it shares the assumptions of its colonial time.",
+      },
+    ],
+  },
+  "anglo-asante-1873": {
+    participants: [
+      "Asante Empire under Kofi Karikari",
+      "British Empire",
+      "Fante, Assin and other peoples allied with Britain",
+      "Hausa and other African troops in British service",
+    ],
+    geography:
+      "The Gold Coast from Cape Coast and Elmina across the Pra to Kumasi, in today’s Ghana.",
+    developments: t(
+      ["1872", "The Dutch cede Elmina to Britain"],
+      ["Early 1873", "The Asante army crosses the Pra"],
+      ["2 October 1873", "Wolseley lands at Cape Coast"],
+      ["31 January 1874", "Battle of Amoaful"],
+      ["4 February 1874", "Battle of Ordahsu; the British enter Kumasi"],
+      ["6 February 1874", "Kumasi is burned"],
+      ["13 February 1874", "Draft treaty at Fomena"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Henry Brackenbury, The Ashanti War: A Narrative, vol. 2 (Edinburgh: Blackwood, 1874)",
+        url: "https://archive.org/details/in.ernet.dli.2015.91119",
+        publisher: "Internet Archive",
+        note: "The narrative of an officer of Wolseley’s staff, written in 1874 from official papers, with the orders, dispatches, strengths and casualties of Amoaful and the text of the treaty.",
+      },
+      {
+        title:
+          "W. Walton Claridge, A History of the Gold Coast and Ashanti, vol. 2 (London: John Murray, 1915)",
+        url: "https://archive.org/details/in.ernet.dli.2015.148432",
+        publisher: "Internet Archive",
+        note: "A colonial history of 1915 that weighs the causes of the war and finds the Asante grievances over the fugitive and over Elmina just. It calls the war the sixth, not the third.",
+      },
+      {
+        title:
+          "Friedrich August Ramseyer and Johannes Kühne, Four Years in Ashantee (New York: Robert Carter, 1875)",
+        url: "https://archive.org/details/fouryearsinashan1875rams",
+        publisher: "Internet Archive",
+        note: "The journal of two missionaries held in Kumasi from 1869 to January 1874, with what they learned of the Asante court, its generals and its losses, seen through strong religious convictions.",
+      },
+      {
+        title:
+          "Henry M. Stanley, Coomassie and Magdala: The Story of Two British Campaigns in Africa (London: Sampson Low, 1874)",
+        url: "https://archive.org/details/coomassieandmag00stangoog",
+        publisher: "Internet Archive",
+        note: "The dispatches of the New York Herald’s correspondent, who marched with headquarters and describes the battle hour by hour. Vivid, and contemptuous of Africans in the manner of its time.",
+      },
+    ],
+  },
+  "anglo-zulu": {
+    participants: [
+      "Zulu Kingdom under Cetshwayo",
+      "British Empire",
+      "African troops raised in Natal",
+    ],
+    geography:
+      "Zululand and its border with Natal and the Transvaal, in today’s South Africa.",
+    developments: t(
+      ["December 1878", "A British ultimatum is read to the Zulu deputies"],
+      ["11 January 1879", "British columns cross the border"],
+      [
+        "22 January 1879",
+        "Battle of Isandlwana; night attack on Rorke’s Drift",
+      ],
+      ["29 March 1879", "The Zulu army is beaten at Kambula"],
+      ["2 April 1879", "British victory at Gingindlovu"],
+      ["4 July 1879", "Battle of Ulundi"],
+      ["August 1879", "Cetshwayo is captured"],
+      ["1 September 1879", "Zululand is divided among thirteen chiefs"],
+    ),
+    bibliography: [
+      {
+        title:
+          "War Office, Intelligence Branch, Narrative of the Field Operations Connected with the Zulu War of 1879 (London: HMSO, 1881)",
+        url: "https://archive.org/details/zuluwar1879",
+        publisher: "Internet Archive",
+        note: "The British official narrative, compiled by the intelligence branch in 1881, with the movements of each column, strengths, losses and a Zulu statement on Isandlwana.",
+      },
+      {
+        title:
+          "James Young Gibson, The Story of the Zulus (London: Longmans, Green, 1911)",
+        url: "https://archive.org/details/storyzulus00gibsgoog",
+        publisher: "Internet Archive",
+        note: "A colonial magistrate’s history built partly on Zulu recollections, from Shaka to the civil wars after 1879. It explains the military system from within and follows the kingdom’s division.",
+      },
+      {
+        title:
+          "Frances E. Colenso and Edward Durnford, History of the Zulu War and Its Origin (London: Chapman and Hall, 1880)",
+        url: "https://archive.org/details/historyofzuluwar00colerich",
+        publisher: "Internet Archive",
+        note: "The case against the war and in defence of Colonel Durnford, by the bishop of Natal’s daughter and the colonel’s brother, with survivors’ statements and a criticism of the court of inquiry.",
+      },
+      {
+        title:
+          "Cornelius Vijn, Cetshwayo’s Dutchman, trans. and ed. J. W. Colenso (London: Longmans, Green, 1880)",
+        url: "https://archive.org/details/cetshwayosdutchm00cornrich",
+        publisher: "Internet Archive",
+        note: "The journal of a young trader held in Zululand during the invasion, translated by Bishop Colenso, whose notes set out the Zulu king’s case and compare the evidence on Isandlwana.",
+      },
+    ],
+  },
 };

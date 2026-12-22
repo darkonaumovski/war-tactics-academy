@@ -41,6 +41,12 @@ What could not be used:
 - _Britannica_ cannot be opened from the browser used for this work, so short lives for new profiles must come from elsewhere.
 - _Encyclopaedia Iranica_ opens, but the one address tried for its Chaldiran article was wrong; it is still to be searched.
 
+## Progress
+
+The four decisions below were taken as proposed on 22 December 2026.
+
+- **Y1, Africa**: written on 22 December. The catalog now holds 193 engagements, ten of them in Africa. Reindorf, listed for Amoaful, proved to treat earlier wars and an earlier Amankwatia, and was replaced by Claridge, Ramseyer and Kühne, and Stanley.
+
 ## Proposed engagements
 
 Twenty-four engagements in six batches of four. Codes are archive.org identifiers unless a site is named.

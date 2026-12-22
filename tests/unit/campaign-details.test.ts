@@ -42,6 +42,7 @@ describe("campaign narratives", () => {
       "eastern-front-in-1916",
       "egyptian-and-syrian-campaign",
       "final-soviet-offensives-of-1945",
+      "first-invasion-of-zululand",
       "gallic-revolt-of-52-bce",
       "german-campaign-of-1813",
       "german-invasion-of-the-soviet-union",
@@ -61,6 +62,8 @@ describe("campaign narratives", () => {
       "joseon-naval-operations-of-1592",
       "joseon-naval-operations-of-1597-1598",
       "judaean-campaign-of-vespasian-and-titus",
+      "judar-pasha-s-expedition-to-the-niger",
+      "kumasi-campaign-of-1874",
       "kursk-and-soviet-counteroffensives",
       "macedonian-front",
       "macedonian-invasion-of-persia",
@@ -82,6 +85,7 @@ describe("campaign narratives", () => {
       "saladin-s-campaign-of-1187",
       "scipio-s-african-campaign",
       "scipio-s-spanish-campaign",
+      "sebastian-s-moroccan-expedition",
       "second-macedonian-war",
       "sekigahara-campaign",
       "serbian-campaign-of-1914",
@@ -165,7 +169,7 @@ describe("campaign narratives", () => {
 describe("war bibliographies", () => {
   it("give every war page annotated, unique https sources", () => {
     const entries = Object.entries(warDetails);
-    expect(entries).toHaveLength(43);
+    expect(entries).toHaveLength(47);
     for (const [slug, d] of entries) {
       const list = d.bibliography;
       expect(list, slug).toBeDefined();

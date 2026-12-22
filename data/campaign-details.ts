@@ -1421,6 +1421,117 @@ const frederickLeuthen: Source = {
   publisher: "German History in Documents and Images",
 };
 
+// Africa outside the collections (coverage batch Y1): the campaigns share
+// their studies' sources.
+const alcacerSources: Source[] = [
+  {
+    title:
+      "Henry de Castries (ed.), Les sources inédites de l’histoire du Maroc, 1st series, France, vol. 1 (Paris: Leroux, 1905), with the relation of Fray Luis Nieto, in French",
+    url: "https://archive.org/details/s1p1lessourcesindi01cast",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
+    url: "https://archive.org/details/dli.ministry.17967",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Girolamo Conestaggio, The Historie of the Uniting of the Kingdom of Portugall to the Crowne of Castill (London, 1600)",
+    url: "https://archive.org/details/bim_early-english-books-1475-1640_the-historie-of-the-unit_conestaggio-g_1600",
+    publisher: "Internet Archive",
+  },
+  {
+    title: "Battle of Ksar el-Kebir",
+    url: "https://www.ebsco.com/research-starters/military-history-and-science/battle-ksar-el-kebir",
+    publisher: "EBSCO Research Starters",
+  },
+];
+const tondibiSources: Source[] = [
+  {
+    title:
+      "Abd al-Rahman al-Sadi, Tarikh es-Soudan, trans. O. Houdas (Paris: Leroux, 1900), in French",
+    url: "https://archive.org/details/tarikhessoudanpa00sadauoft",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
+    url: "https://archive.org/details/dli.ministry.17967",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Henry de Castries, “La conquête du Soudan par El-Mansour (1591)”, Hespéris 3 (1923), with the relation of an anonymous Spaniard, in French",
+    url: "https://archive.org/details/hesperis-tamuda-1923",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Félix Dubois, Timbuctoo the Mysterious, trans. Diana White (New York: Longmans, Green, 1896)",
+    url: "https://archive.org/details/timbuctoomysteri00duborich",
+    publisher: "Internet Archive",
+  },
+];
+const amoafulSources: Source[] = [
+  {
+    title:
+      "Henry Brackenbury, The Ashanti War: A Narrative, vol. 2 (Edinburgh: Blackwood, 1874)",
+    url: "https://archive.org/details/in.ernet.dli.2015.91119",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "W. Walton Claridge, A History of the Gold Coast and Ashanti, vol. 2 (London: John Murray, 1915)",
+    url: "https://archive.org/details/in.ernet.dli.2015.148432",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Friedrich August Ramseyer and Johannes Kühne, Four Years in Ashantee (New York: Robert Carter, 1875)",
+    url: "https://archive.org/details/fouryearsinashan1875rams",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Henry M. Stanley, Coomassie and Magdala: The Story of Two British Campaigns in Africa (London: Sampson Low, 1874)",
+    url: "https://archive.org/details/coomassieandmag00stangoog",
+    publisher: "Internet Archive",
+  },
+];
+const isandlwanaSources: Source[] = [
+  {
+    title:
+      "War Office, Intelligence Branch, Narrative of the Field Operations Connected with the Zulu War of 1879 (London: HMSO, 1881)",
+    url: "https://archive.org/details/zuluwar1879",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "James Young Gibson, The Story of the Zulus (London: Longmans, Green, 1911)",
+    url: "https://archive.org/details/storyzulus00gibsgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Bertram Mitford, Through the Zulu Country: Its Battlefields and Its People (London: Kegan Paul, Trench, 1883)",
+    url: "https://archive.org/details/throughzulucount00mitfrich",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Frances E. Colenso and Edward Durnford, History of the Zulu War and Its Origin (London: Chapman and Hall, 1880)",
+    url: "https://archive.org/details/historyofzuluwar00colerich",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Cornelius Vijn, Cetshwayo’s Dutchman, trans. and ed. J. W. Colenso (London: Longmans, Green, 1880)",
+    url: "https://archive.org/details/cetshwayosdutchm00cornrich",
+    publisher: "Internet Archive",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -7261,5 +7372,243 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: [dbpDefense, dbpState, giapDienBienPhu, frusIndochina],
+  },
+  "sebastian-s-moroccan-expedition": {
+    summary:
+      "The Portuguese expedition of 1578 to restore a deposed Moroccan sultan, destroyed at Alcácer Quibir on 4 August.",
+    narrative: [
+      {
+        title: "The exile’s bargain",
+        text: "Muhammad al-Mutawakkil, deposed by his uncle Abd al-Malik in 1576, offered Sebastian the Moroccan coast in return for his throne. Sebastian, who had already visited Africa and dreamed of conquest there, collected about 20,000 men: raw Portuguese levies, gentleman volunteers, Germans, Italians and a Spanish contingent lent by Philip II. A large train of priests, servants and families went with them.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 1, locator: "ch. XXIV" }, { source: 3 }],
+      },
+      {
+        title: "By sea or by land",
+        text: "The army landed at Arzila in July and lost about two weeks there while Abd al-Malik gathered his forces. Larache, its first aim, could have been reached by ship. Conestaggio describes a council in which one party argued for the sea, warning that the army would have to go far inland to find a ford, and says that many saw the danger but did not dare to contradict the king. He chose the land road and marched on 29 July.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "book 2" },
+          { source: 0, locator: "Nieto, pp. 437–505" },
+        ],
+      },
+      {
+        title: "4 August",
+        text: "The Portuguese forded the Makhazin and found the Moroccan army across their way near Ksar el-Kebir. Enclosed by a crescent of cavalry, they broke the enemy’s centre and then lost their order. Abd al-Malik died of his illness during the fight and his officers hid it; Sebastian was killed among his men; Muhammad drowned in the river. Hardly anyone reached the coast.",
+        evidence: "fact",
+        studies: ["alcacer-quibir"],
+        refs: [
+          { source: 2, locator: "book 2" },
+          { source: 1, locator: "ch. XXIV" },
+          { source: 0, locator: "Nieto, pp. 437–505" },
+        ],
+      },
+      {
+        title: "A victory and an empty throne",
+        text: "Ahmad al-Mansur used the victory to secure Fez and Marrakesh and grew rich on ransoms; ambassadors came from Christian and Ottoman rulers. In Portugal the regents at first kept the news secret. The old Cardinal Henry succeeded, and after him Philip II of Spain took the crown in 1580.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3 },
+          { source: 2, locator: "book 2" },
+          { source: 1, locator: "pp. 138–143" },
+        ],
+      },
+      {
+        title: "Who was to blame",
+        text: "The accounts were written by men with a case. Conestaggio blames the king’s youth and the courtiers who flattered him; Nieto admires Abd al-Malik and is hostile to his brother; al-Ifrani sees a snare laid by a wise sultan. They contradict each other on numbers, on what the exiled sultan advised and on whether Abd al-Malik was ill or poisoned. Castries notes how few witnesses wrote at all.",
+        evidence: "uncertainty",
+        studies: ["alcacer-quibir"],
+        refs: [
+          { source: 2, locator: "book 2" },
+          { source: 0, locator: "critical note, pp. 395–405" },
+          { source: 1, locator: "chs. XXIV–XXV" },
+        ],
+      },
+    ],
+    sources: alcacerSources,
+  },
+  "judar-pasha-s-expedition-to-the-niger": {
+    summary:
+      "The Moroccan army’s crossing of the Sahara in 1590–1591, its victory over the Songhay at Tondibi and the occupation of Gao and Timbuktu.",
+    narrative: [
+      {
+        title: "Salt and gold",
+        text: "Salt from Taghaza was the Sudan’s most precious import, Dubois writes, because the interior had none of its own. After his victory of 1578 Ahmad al-Mansur took the oases on the road south, sent envoys who studied the Songhay kingdom, and then claimed a tax on every load of salt. Askia Ishaq II answered with javelins. A runaway from Gao who called himself the Askia’s brother urged the sultan on; he was found to be an impostor when the army arrived.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 437–444, 452" },
+          { source: 0, locator: "ch. XXI" },
+          { source: 3, locator: "pp. 122–125" },
+        ],
+      },
+      {
+        title: "Across the desert",
+        text: "Judar Pasha left Marrakesh on 16 October 1590 with some 3,000 soldiers and a train of thousands of camels. Castries traces the route by the Draa, the dunes of Iguidi and the salt pans of Taoudenni across the Tanezrouft, where wells lay 80 kilometres apart, and has the army reach the Niger near Kabara on 28 February 1591, after 135 days. The survivors were worn out, but no Songhay force met them there.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 440–450" },
+          { source: 0, locator: "ch. XXI" },
+        ],
+      },
+      {
+        title: "Tondibi",
+        text: "Judar passed Timbuktu by and marched on Gao. At Tondibi on 13 March the Songhay army met him, far larger but without firearms. Its cattle charge failed, its picked vanguard died where it knelt, and the rest crossed the Niger. Gao, almost empty, held rice, butter and honey but not the gold that the soldiers had been promised.",
+        evidence: "fact",
+        studies: ["tondibi"],
+        refs: [
+          { source: 2, locator: "pp. 450–452, 468–474" },
+          { source: 0, locator: "ch. XXI" },
+          { source: 1, locator: "ch. XXXIV" },
+        ],
+      },
+      {
+        title: "Peace refused",
+        text: "Fever killed men and animals, and Judar, who thought the country poor, sent the Askia’s offer of tribute to Marrakesh and went to Timbuktu. Al-Mansur dismissed him and sent Mahmud ben Zarqun, who beat Ishaq again in October 1591. The Askia’s own army turned against him; Mahmud had his successor killed with his followers and later deported the scholars of Timbuktu.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 452–455" },
+          { source: 3, locator: "pp. 127–129" },
+          { source: 0, locator: "ch. XXI" },
+        ],
+      },
+      {
+        title: "What the conquest was worth",
+        text: "The court poets of Marrakesh praised the victory of the army of day over the army of night, and al-Ifrani describes gold in such quantity that al-Mansur paid his officials in pure metal. Al-Sadi, in Timbuktu, describes ruin and insecurity. By 1613 the garrison elected its own pashas. Castries calls the attempt to tie the Sudan to Morocco a chimera. Each verdict belongs to the place where it was written, and they cannot be reconciled.",
+        evidence: "uncertainty",
+        studies: ["tondibi"],
+        refs: [
+          { source: 1, locator: "chs. XXXV–XXXVI" },
+          { source: 0, locator: "ch. XXI" },
+          { source: 2, locator: "p. 439" },
+          { source: 3, locator: "pp. 127–131" },
+        ],
+      },
+    ],
+    sources: tondibiSources,
+  },
+  "kumasi-campaign-of-1874": {
+    summary:
+      "Wolseley’s march from the Pra to Kumasi in January and February 1874, fought at Amoaful and Ordahsu.",
+    narrative: [
+      {
+        title: "Elmina and the invasion of 1873",
+        text: "The transfer of Elmina from the Dutch to Britain in 1872 threatened the Asante kingdom’s way to the sea and reopened an older quarrel. In early 1873 Amankwatia’s army crossed the Pra and beat the coastal allies, whom the British governor at first told to defend themselves. By the end of the year disease, hunger and Wolseley’s first operations had driven it back over the river.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 3–5, 11–13" },
+          { source: 2, locator: "pp. 290–291" },
+        ],
+      },
+      {
+        title: "To the Adanse hills",
+        text: "European battalions landed at the New Year and marched up a road that engineers had cut to the Pra. Letters went back and forth: Kofi Karikari freed his European captives and asked for time, while Wolseley demanded gold and the heirs of the great chiefs as hostages. Other columns, above all Glover’s from the Volta, drew off part of the Asante army; Claridge puts the men who left to defend Dwaben at 12,000.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 291–293" },
+          { source: 1, locator: "pp. 118–121" },
+        ],
+      },
+      {
+        title: "Amoaful",
+        text: "On 31 January the column met the main Asante army in the forest south of Amoaful. The Highlanders and two light guns forced a swamp and ridge by about noon, while Asante detachments fought round the whole square and struck the road behind it until evening. Amankwatia was killed.",
+        evidence: "fact",
+        studies: ["amoaful"],
+        refs: [
+          { source: 0, locator: "pp. 157–183" },
+          { source: 1, locator: "pp. 120–126" },
+          { source: 3, locator: "pp. 191–206" },
+        ],
+      },
+      {
+        title: "Kumasi burned",
+        text: "The army left most of its baggage and pushed on. On 4 February it fought for seven hours at Ordahsu under the eyes of the king and entered Kumasi that evening. No envoy came to make peace, heavy rain began, and on the 6th the palace was mined and the town set on fire. A week later at Fomena Asante envoys brought about 1,000 ounces of gold and took away a draft treaty.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 294–296" },
+          { source: 0, locator: "pp. 207–209, 267–270" },
+        ],
+      },
+      {
+        title: "A short war and a long result",
+        text: "British writers celebrated a quick campaign; Ramseyer and Kühne saw a judgement on the kingdom. The treaty promised 50,000 ounces of gold, which Brackenbury himself did not expect to be paid. The kingdom survived but lost control of several states, and its king was deposed the same year. Whether the war could have been avoided is a question Claridge puts to British policy over Elmina rather than to Kumasi.",
+        evidence: "interpretation",
+        studies: ["amoaful"],
+        refs: [
+          { source: 0, locator: "pp. 267–273" },
+          { source: 1, locator: "pp. 3–5, 190–193" },
+          { source: 2, locator: "pp. 295–297" },
+        ],
+      },
+    ],
+    sources: amoafulSources,
+  },
+  "first-invasion-of-zululand": {
+    summary:
+      "The British advance into Zululand in January 1879, broken by the destruction of the camp at Isandlwana.",
+    narrative: [
+      {
+        title: "An ultimatum",
+        text: "In December 1878 British commissioners gave Cetshwayo’s deputies thirty days to accept demands that would have ended the Zulu military system. Gibson, who knew the country, thought them very hard to meet. When it ran out, columns crossed the border on 11 January 1879 at the lower Tugela and at Rorke’s Drift, with Wood’s force further north; the plan was to converge on Ulundi.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 159–171" },
+          { source: 0, locator: "pp. 27–30" },
+        ],
+      },
+      {
+        title: "A slow advance",
+        text: "Rain turned the tracks to mud, and the centre column needed ten days for ten miles. Chelmsford now meant to clear the border districts from fixed camps and hoped that hunger would force the king to attack. The Zulu army gathered near Ulundi, left on 17 January and marched against the centre column.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 171–175" },
+          { source: 0, locator: "pp. 27–49" },
+        ],
+      },
+      {
+        title: "Isandlwana",
+        text: "On 22 January Chelmsford took half the column to look for Zulus in the south-east. The main Zulu army, disturbed on the heights north of the camp, attacked at once and overran it in about two hours. More than 800 white soldiers and some hundreds of Africans in British service died, and perhaps 1,000 Zulus or more.",
+        evidence: "fact",
+        studies: ["isandlwana"],
+        refs: [
+          { source: 0, locator: "pp. 31–49" },
+          { source: 1, locator: "pp. 173–180" },
+          { source: 2, locator: "pp. 88–95" },
+        ],
+      },
+      {
+        title: "Retreat to the border",
+        text: "The same night a small garrison held Rorke’s Drift against the Zulu reserve. The centre column went back to Natal without transport or tents. On the coast Pearson’s column had won at Inyezane but was shut up in Eshowe until April. Cetshwayo did not follow up into Natal. Britain sent reinforcements, and the second invasion ended the war at Ulundi in July.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 47–50, 116–117" },
+          { source: 1, locator: "pp. 181–200" },
+        ],
+      },
+      {
+        title: "The search for a culprit",
+        text: "A court of inquiry collected statements but gave no judgement. Chelmsford’s supporters accused the dead Durnford of disobeying orders; his brother and Frances Colenso replied with the orders themselves, and Bishop Colenso attacked the justice of the war. The Zulu accounts, taken down by Mitford, Gibson and others, agree that the battle began before its commanders wished.",
+        evidence: "uncertainty",
+        studies: ["isandlwana"],
+        refs: [
+          { source: 3, locator: "pp. 315–318" },
+          { source: 4 },
+          { source: 1, locator: "pp. 175–178" },
+          { source: 2, locator: "pp. 88–95" },
+        ],
+      },
+    ],
+    sources: isandlwanaSources,
   },
 };

@@ -112,7 +112,7 @@ The unchanged pages show the variation between runs. Splitting the catalog's car
 
 All 176 unit tests, lint and type checks passed, and the Playwright suite passed in Chromium (98 of 98), including the tests for filters in the address, shared list links, links from war and commander pages to the filtered catalog, and engagement pages locating their atlas marker. In the browser, `/battles/?war=napoleonic&view=list` listed the 34 Napoleonic engagements and `/atlas/?battle=myeongnyang` opened on Myeongnyang, with no console errors.
 
-Still open: the catalog still hydrates all 189 cards at once (two tasks of about 230 ms on a simulated phone); the 16 KB stylesheet could be split by route, for which Lighthouse estimates 150–300 ms on the catalog and the atlas; and field data (Core Web Vitals from real readers) would show whether the simulated largest paint matches what readers see.
+Still open: the catalog still hydrates every card at once (189 when measured) (two tasks of about 230 ms on a simulated phone); the 16 KB stylesheet could be split by route, for which Lighthouse estimates 150–300 ms on the catalog and the atlas; and field data (Core Web Vitals from real readers) would show whether the simulated largest paint matches what readers see.
 
 ## Battle-card maps (13 November 2026)
 

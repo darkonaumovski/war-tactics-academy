@@ -1965,6 +1965,112 @@ const portArthurSources: Source[] = [
     publisher: "Internet Archive",
   },
 ];
+// The Americas to 1847 (coverage batch Y5): the campaigns share their
+// studies’ sources.
+const tenochtitlan1521Sources: Source[] = [
+  {
+    title:
+      "Florentine Codex, book 12, compiled by Bernardino de Sahagún with Nahua authors (finished 1577), trans. from the Nahuatl by James Lockhart, Digital Florentine Codex (2023)",
+    url: "https://florentinecodex.getty.edu/en/book/12/folio/54r",
+    publisher: "Getty Research Institute",
+  },
+  {
+    title:
+      "Hernán Cortés, Letters of Cortes, trans. and ed. Francis Augustus MacNutt, vol. 2 (New York and London: G. P. Putnam’s Sons, 1908)",
+    url: "https://archive.org/details/lettersofcorts02cortuoft",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. Alfred Percival Maudslay, vol. 4 (London: Hakluyt Society, 1912)",
+    url: "https://archive.org/details/in.ernet.dli.2015.181593",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Fernando de Alva Ixtlilxóchitl, Cruautés horribles des conquérants du Mexique, trans. Henri Ternaux-Compans (Paris: A. Bertrand, 1838), in French",
+    url: "https://archive.org/details/cruauteshorribles00alva",
+    publisher: "Internet Archive",
+  },
+];
+const creteAPierrotSources: Source[] = [
+  {
+    title:
+      "Pamphile de Lacroix, Mémoires pour servir à l’histoire de la révolution de Saint-Domingue, vol. 2 (Paris: Pillet aîné, 1819), in French",
+    url: "https://archive.org/details/mmoirespourser02lacr",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Thomas Madiou, Histoire d’Haïti, vol. 2 (Port-au-Prince: J. Courtois, 1847), in French",
+    url: "https://archive.org/details/histoiredhaiti02madi",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Michel Étienne Descourtilz, Voyages d’un naturaliste, vol. 3 (Paris: Dufart père, 1809), in French",
+    url: "https://archive.org/details/voyagesdunnatura03desc",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Antoine Métral, Histoire de l’expédition des Français à Saint-Domingue, with the memoirs of Isaac Louverture (Paris: Fanjat aîné and A.-A. Renouard, 1825), in French",
+    url: "https://archive.org/details/histoiredelexpdi00mtra_0",
+    publisher: "Internet Archive",
+  },
+];
+const ayacuchoSources: Source[] = [
+  {
+    title:
+      "John Miller, Memoirs of General Miller, in the Service of the Republic of Peru, vol. 2, 2nd edn (London: Longman, Rees, Orme, Brown, and Green, 1829)",
+    url: "https://archive.org/details/memoirsofgeneral02milliala",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Antonio José de Sucre, report on the battle of Ayacucho, 11 December 1824, printed as document 31 in the appendix to García Camba’s Memorias, vol. 2, in Spanish",
+    url: "https://archive.org/details/memoriasdelgener02garc/page/488",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Andrés García Camba, Memorias del general García Camba para la historia de las armas españolas en el Perú, vol. 2 (Madrid: Editorial-América, 1916), in Spanish",
+    url: "https://archive.org/details/memoriasdelgener02garc",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Jerónimo Valdés, reply to the critics of the campaign, in Conde de Torata, Documentos para la historia de la guerra separatista del Perú, vol. 3 (Madrid: Viuda de M. Minuesa de los Ríos, 1896), in Spanish",
+    url: "https://archive.org/details/bub_gb_6zsTAAAAYAAJ",
+    publisher: "Internet Archive",
+  },
+];
+const mexicoCity1847Sources: Source[] = [
+  {
+    title:
+      "Ramón Alcaraz and others, The Other Side: or, Notes for the History of the War between Mexico and the United States, trans. Albert C. Ramsey (New York: John Wiley, 1850)",
+    url: "https://archive.org/details/othersideornotes00alca",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Winfield Scott, Memoirs of Lieut.-General Scott, written by himself, vol. 2 (New York: Sheldon, 1864)",
+    url: "https://archive.org/details/memlieutgen02scotrich",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "José María Roa Bárcena, Obras, vol. 3: Recuerdos de la invasión norteamericana (Mexico: V. Agüeros, 1897), in Spanish",
+    url: "https://archive.org/details/obrasroa03roab",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Justin H. Smith, The War with Mexico, vol. 2 (New York: Macmillan, 1919)",
+    url: "https://archive.org/details/warwithmexico02smituoft",
+    publisher: "Internet Archive",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -8832,5 +8938,281 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: portArthurSources,
+  },
+  "cortes-s-campaign-of-1521": {
+    summary:
+      "Cortés’s return to the valley of Mexico with Tlaxcalan and Texcocan allies, from the end of 1520 to the fall of Tenochtitlan.",
+    narrative: [
+      {
+        title: "The year of smallpox",
+        text: "After the Spaniards had been driven out the Mexica cleaned their city and thought that they would not come back. Then the sickness came. It lasted sixty days, says the Codex, and nobody could walk or tend the sick. The lord of Tlaxcala died of it too. Cortés was asked to name successors to dead rulers, and did so to his own advantage.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "ff. 51r–53v" },
+          { source: 1, locator: "pp. 4–5" },
+        ],
+      },
+      {
+        title: "Texcoco",
+        text: "Cortés marched in the last days of December. Texcoco lay on the eastern shore. Most of its people left by canoe when he came, and he set up a ruler of his own choice. From there he could reach the lake and still get food from Tlaxcala. The new ruler’s brother Ixtlilxochitl brought him tens of thousands of men in the summer.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 10–25, 77–78" },
+          { source: 3, locator: "pp. 43–44" },
+        ],
+      },
+      {
+        title: "Timbers over the mountains",
+        text: "The brigantines were built in pieces in Tlaxcala. Eight thousand men carried them to Texcoco, with an escort in front and behind. A canal had to be dug to float them. Díaz says that thousands of Indian labourers worked on it every day.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 5, 31–32, 59" },
+          { source: 2, locator: "pp. 1–40" },
+        ],
+      },
+      {
+        title: "Round the lakes",
+        text: "In April Cortés took horse and foot right round the valley. At Xochimilco the Mexica attacked by land and water. He fell from his horse in the fight and was nearly dragged off. Some of his men were caught and sacrificed. When he came back the ships were ready.",
+        evidence: "fact",
+        studies: ["tenochtitlan-1521"],
+        refs: [{ source: 1, locator: "pp. 42–59" }],
+      },
+      {
+        title: "The siege",
+        text: "Three camps closed the causeways at the end of May. The brigantines broke the canoes, and the lake towns began to change sides. On 30 June the besiegers were badly beaten, and for some days nearly all the allies stayed away. When they returned the city was taken down house by house.",
+        evidence: "fact",
+        studies: ["tenochtitlan-1521"],
+        refs: [
+          { source: 1, locator: "pp. 60–108" },
+          { source: 2, locator: "pp. 137–160" },
+          { source: 0, locator: "ff. 54r–68v" },
+        ],
+      },
+      {
+        title: "Whose victory?",
+        text: "Cuauhtemoc was taken on 13 August. Cortés wrote that he had fewer than a thousand Spaniards among 150,000 allies on the last days, and could not stop the killing and plunder. The Texcocan historian turns this round: it was his people’s war, and the Spaniards were ungrateful. The Mexica of the Codex remember a wail, a smell of the dead and the search for gold.",
+        evidence: "interpretation",
+        studies: ["tenochtitlan-1521"],
+        refs: [
+          { source: 1, locator: "pp. 124–129" },
+          { source: 3, locator: "pp. 103–107" },
+          { source: 0, locator: "ff. 80r–86v" },
+        ],
+      },
+    ],
+    sources: tenochtitlan1521Sources,
+  },
+  "leclerc-s-campaign-of-1802": {
+    summary:
+      "The French attempt to take Saint-Domingue back from Toussaint Louverture, from the landing early in 1802 to his arrest and the fever.",
+    narrative: [
+      {
+        title: "Fifty-four ships",
+        text: "The first squadrons brought 10,500 soldiers, veterans of the Rhine, Egypt and Italy. Toussaint watched them gather off Cape Samaná. All France has come, he is said to have told his officers. His own regular army was over 20,000 strong but spread over the whole island, and his orders to resist did not reach everyone in time.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0, locator: "pp. 62–66" }],
+      },
+      {
+        title: "Ashes on the coast",
+        text: "Christophe refused to hand over Le Cap without orders and burned it. Port-au-Prince was taken before it could be set on fire. In Santo Domingo and the south, commanders went over to the French, Toussaint’s brother among them. Dessalines burned Saint-Marc behind him.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0, locator: "pp. 82–112, 142–144" }],
+      },
+      {
+        title: "Into the mountains",
+        text: "On 23 February Rochambeau attacked Toussaint in the narrow Ravine à Couleuvre. Toussaint’s guards fought well and were driven out, with 800 dead by Lacroix’s count. Maurepas, who had been beating off the French in the north, then gave up. What was left fell back towards the Artibonite and the Cahos.",
+        evidence: "fact",
+        studies: ["crete-a-pierrot"],
+        refs: [{ source: 0, locator: "pp. 133–135" }],
+      },
+      {
+        title: "Three weeks at one fort",
+        text: "Crête-à-Pierrot should have been a day’s work. It held four divisions from 4 to 24 March and cost more men than any other fight of the campaign. Toussaint meanwhile went north and raised the country behind Leclerc.",
+        evidence: "fact",
+        studies: ["crete-a-pierrot"],
+        refs: [
+          { source: 0, locator: "pp. 149–172" },
+          { source: 1, locator: "pp. 210–225" },
+          { source: 2, locator: "pp. 341–368" },
+          { source: 3, locator: "pp. 253–261" },
+        ],
+      },
+      {
+        title: "The generals make peace",
+        text: "Leclerc promised freedom and rank to those who submitted. Christophe wrote on 20 April that he would. Without him the north was open, and Toussaint went to Le Cap to make his own peace. The colonial regiments cheered him as he rode in. Madiou thinks that Dessalines gave way only because he had no choice.",
+        evidence: "interpretation",
+        studies: ["crete-a-pierrot"],
+        refs: [{ source: 1, locator: "pp. 240–251" }],
+      },
+      {
+        title: "Arrest and fever",
+        text: "Leclerc had Toussaint seized at a meeting and sent to France. They have cut down only the trunk of the tree of liberty, he is reported to have said; it will grow again from the roots. Fever was already in the army. Métral, from the expedition’s own lists, gives 1,500 officers, 20,000 soldiers and 9,000 sailors dead of it.",
+        evidence: "fact",
+        studies: ["crete-a-pierrot"],
+        refs: [{ source: 3, locator: "pp. 122–134" }],
+      },
+      {
+        title: "The war begins again",
+        text: "Ships brought word that slavery was back in the other French islands. The generals who had made peace took up arms once more, first in small bands and then as an army under Dessalines. War with Britain shut the sea. The last French troops left Le Cap in November 1803.",
+        evidence: "fact",
+        studies: ["crete-a-pierrot"],
+        refs: [
+          { source: 3, locator: "pp. 131, 139–145, 212–216" },
+          { source: 1, locator: "close of the volume" },
+        ],
+      },
+    ],
+    sources: creteAPierrotSources,
+  },
+  "ayacucho-campaign-of-1824": {
+    summary:
+      "The last campaign for Peru, from Bolívar’s crossing of the Andes and Junín to the surrender of the viceroy’s army at Ayacucho.",
+    narrative: [
+      {
+        title: "The viceroy’s quarrel",
+        text: "At the start of 1824 the royalists were winning. Callao fell into their hands and they took Lima again. Then Olañeta, in Upper Peru, declared against the viceroy and his constitution. Valdés signed an agreement with him at Tarapaya, and it did not hold. The viceroy told the king that Olañeta had cost him a whole campaign.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 2, locator: "pp. 186–206" },
+          { source: 0, locator: "pp. 112–115" },
+        ],
+      },
+      {
+        title: "Junín",
+        text: "Bolívar brought about 9,000 men over the mountains. On 6 August 900 of his horsemen met some 1,200 royalists on the plain by the lake. They were thrown back at first, and a Peruvian squadron that had been passed over charged from behind. Hardly a shot was fired. Canterac’s retreat did more damage than the fight.",
+        evidence: "fact",
+        studies: [],
+        refs: [{ source: 0, locator: "pp. 158–170" }],
+      },
+      {
+        title: "Two armies in the gorges",
+        text: "Bolívar left for the coast in October. La Serna, with Valdés’s troops back from the south, came out of Cuzco and marched round Sucre by the west. For three weeks the armies moved within sight of each other. The villages behind Sucre rose against him, and more than a hundred of his sick were killed with their escort.",
+        evidence: "fact",
+        studies: ["ayacucho"],
+        refs: [
+          { source: 0, locator: "pp. 170–192" },
+          { source: 1, locator: "pp. 488–490" },
+        ],
+      },
+      {
+        title: "Corpahuaico",
+        text: "The rearguard was caught in the ravine on 3 December. Sucre lost 300 men, his baggage and a gun. He wrote that this unhappy fight had given Peru its liberty, for it made the royalists sure of themselves.",
+        evidence: "fact",
+        studies: ["ayacucho"],
+        refs: [
+          { source: 1, locator: "pp. 489–490" },
+          { source: 0, locator: "pp. 187–188" },
+        ],
+      },
+      {
+        title: "The ninth of December",
+        text: "The royalists had nothing left to eat and came down to fight. Within about an hour their centre was gone and the viceroy taken. García Camba saw soldiers who would not rally, and says that they killed a captain who tried to make them.",
+        evidence: "fact",
+        studies: ["ayacucho"],
+        refs: [
+          { source: 2, locator: "pp. 298–309" },
+          { source: 0, locator: "pp. 192–201" },
+          { source: 3, locator: "pp. 61–69" },
+        ],
+      },
+      {
+        title: "The end in the south",
+        text: "The capitulation gave up Peru as far as the Desaguadero. Beyond that river Olañeta would not hear of it. The towns behind him declared for the republic one after another, and in April 1825 his own troops turned on him. Upper Peru became Bolivia. Rodil, at Callao, ate his horses and waited for a fleet until January 1826.",
+        evidence: "fact",
+        studies: ["ayacucho"],
+        refs: [
+          { source: 3, locator: "pp. 86–89" },
+          { source: 0, locator: "pp. 231–247" },
+        ],
+      },
+    ],
+    sources: ayacuchoSources,
+  },
+  "scott-s-campaign-of-1847": {
+    summary:
+      "The American march from Veracruz to Mexico City between March and September 1847, and the peace that followed.",
+    narrative: [
+      {
+        title: "The landing",
+        text: "Scott had asked for more men and got fewer than twelve thousand. They went ashore near Veracruz in one day in March without a fight. The city was shelled and occupied on the 29th. He needed to be out of the lowlands before the yellow fever season.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 414–430" },
+          { source: 3, locator: "pp. 41–42" },
+        ],
+      },
+      {
+        title: "Cerro Gordo",
+        text: "Santa Anna left the capital on 2 April to stop him on the road to Jalapa. His engineers told him that the hills on his left could be passed. He said that a rabbit could not get through. On 18 April the Americans came that way. Scott reports about 3,000 prisoners and 43 guns.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "pp. 41–59" },
+          { source: 1, locator: "pp. 437–443" },
+        ],
+      },
+      {
+        title: "A halt at Puebla",
+        text: "Many of Scott’s volunteers would not sign on again and went home. He waited at Puebla for others until August and then gave up his line to the sea. In the city Santa Anna put together a new army out of the garrison, the Army of the North and the National Guard.",
+        evidence: "fact",
+        studies: ["mexico-city-1847"],
+        refs: [
+          { source: 3, locator: "pp. 63–64, 92–93" },
+          { source: 1, locator: "pp. 453–460, 530" },
+          { source: 0, locator: "pp. 238–268" },
+        ],
+      },
+      {
+        title: "Padierna and Churubusco",
+        text: "Two quarrelling generals were more use to Scott than a division. Valencia stayed at Padierna against orders, and Santa Anna watched his troops being beaten and did not come. In the convent of Churubusco the National Guard fought until its cartridges were gone. Many of them had been given the wrong calibre.",
+        evidence: "interpretation",
+        studies: ["mexico-city-1847"],
+        refs: [
+          { source: 0, locator: "pp. 268–299" },
+          { source: 3, locator: "pp. 99–120" },
+        ],
+      },
+      {
+        title: "Truce and mill",
+        text: "Trist met Mexican commissioners during the armistice, and nothing came of it. On 8 September Worth attacked Molino del Rey at dawn. It was the bloodiest day of the campaign for the number engaged. A staff officer called it a sad mistake.",
+        evidence: "fact",
+        studies: ["mexico-city-1847"],
+        refs: [
+          { source: 1, locator: "pp. 499–505, 530–531" },
+          { source: 3, locator: "pp. 140–147" },
+          { source: 0, locator: "pp. 335–346" },
+        ],
+      },
+      {
+        title: "Chapultepec and the gates",
+        text: "Nicolás Bravo held the hill with 832 men. He asked for more, and few came. The ladders arrived late, the walls were climbed about half past nine, and cadets of the college were among the last to fight. By night both western gates had gone. Santa Anna’s council decided to leave.",
+        evidence: "fact",
+        studies: ["mexico-city-1847"],
+        refs: [
+          { source: 2, locator: "pp. 249, 263–265" },
+          { source: 0, locator: "pp. 355–373" },
+          { source: 3, locator: "pp. 154–163" },
+        ],
+      },
+      {
+        title: "Occupation and treaty",
+        text: "For more than a day there was firing from the roofs. Then the city lived under an American governor. The treaty was signed on 2 February 1848 by a commissioner whom his own president had dismissed.",
+        evidence: "fact",
+        studies: ["mexico-city-1847"],
+        refs: [
+          { source: 0, locator: "pp. 374–376" },
+          { source: 1, locator: "pp. 526–529" },
+          { source: 3, locator: "pp. 236–242" },
+        ],
+      },
+    ],
+    sources: mexicoCity1847Sources,
   },
 };

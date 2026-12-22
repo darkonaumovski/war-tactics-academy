@@ -64,6 +64,7 @@ export const atlasRegions = [
     name: "The Americas and the Pacific",
     box: [-180, 15, -65, 50],
   },
+  { id: "south-america", name: "South America", box: [-82, -56, -34, 13] },
 ] as const satisfies {
   id: string;
   name: string;

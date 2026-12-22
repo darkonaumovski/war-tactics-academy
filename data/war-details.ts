@@ -3037,4 +3037,229 @@ export const warDetails: Record<string, WarDetails> = {
       },
     ],
   },
+  "spanish-mexico": {
+    participants: [
+      "Spain",
+      "Tlaxcala",
+      "Texcoco, divided until 1521",
+      "Mexica of Tenochtitlan and Tlatelolco",
+      "Towns of the lakes, which changed sides during the war",
+    ],
+    geography:
+      "The road from the Gulf coast by Tlaxcala to the valley of Mexico, and the lakes in the middle of the valley.",
+    developments: t(
+      [
+        "1519",
+        "Cortés lands, allies himself with Tlaxcala and is received in Tenochtitlan",
+      ],
+      [
+        "1520",
+        "Massacre at a festival in the city; the Mexica rise and drive the Spaniards out",
+      ],
+      ["Autumn 1520", "Smallpox in the valley of Mexico"],
+      ["28 April 1521", "Thirteen brigantines are launched at Texcoco"],
+      ["30 May 1521", "The siege begins"],
+      [
+        "30 June 1521",
+        "The Mexica defeat an attack on the market of Tlatelolco",
+      ],
+      ["13 August 1521", "Cuauhtemoc is taken and the city falls"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Florentine Codex, book 12, compiled by Bernardino de Sahagún with Nahua authors (finished 1577), trans. from the Nahuatl by James Lockhart, Digital Florentine Codex (2023)",
+        url: "https://florentinecodex.getty.edu/en/book/12/folio/54r",
+        publisher: "Getty Research Institute",
+        note: "The war as Nahua men of the sixteenth century told it to a Franciscan, in their own language and with pictures. Lockhart’s translation can be read page by page beside the manuscript; no other source says so much about life in the besieged city.",
+      },
+      {
+        title:
+          "Hernán Cortés, Letters of Cortes, trans. and ed. Francis Augustus MacNutt, vol. 2 (New York and London: G. P. Putnam’s Sons, 1908)",
+        url: "https://archive.org/details/lettersofcorts02cortuoft",
+        publisher: "Internet Archive",
+        note: "Cortés’s reports to Charles V, written to win approval. The third letter tells the whole siege, and more than once it shows how much depended on the allies.",
+      },
+      {
+        title:
+          "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. Alfred Percival Maudslay, vol. 4 (London: Hakluyt Society, 1912)",
+        url: "https://archive.org/details/in.ernet.dli.2015.181593",
+        publisher: "Internet Archive",
+        note: "The memories of a soldier in Alvarado’s camp, full of names, fear and grumbling about his commander. This volume covers the siege.",
+      },
+      {
+        title:
+          "Fernando de Alva Ixtlilxóchitl, Cruautés horribles des conquérants du Mexique, trans. Henri Ternaux-Compans (Paris: A. Bertrand, 1838), in French",
+        url: "https://archive.org/details/cruauteshorribles00alva",
+        publisher: "Internet Archive",
+        note: "A Texcocan nobleman’s version, written to have his family’s service paid for. It puts Ixtlilxochitl, his ancestor, where the Spaniards put Cortés, and needs the same caution.",
+      },
+    ],
+  },
+  "haitian-revolution": {
+    participants: [
+      "Enslaved people and free people of colour of Saint-Domingue",
+      "France",
+      "Britain",
+      "Spain",
+      "Planters and royalists of the colony",
+    ],
+    geography:
+      "The western third of the island of Hispaniola: sugar plains near the ports and steep mountains behind them.",
+    developments: t(
+      ["1791", "Slaves rise in the north of the colony"],
+      [
+        "1794",
+        "Toussaint Louverture is in arms in the north and takes Dessalines into his guides",
+      ],
+      ["1801", "A constitution makes Toussaint governor for life"],
+      ["Early 1802", "Leclerc’s fleet arrives, and Le Cap is burned"],
+      ["March 1802", "Siege of Crête-à-Pierrot"],
+      ["April 1803", "Toussaint dies in prison in France"],
+      [
+        "October – November 1803",
+        "The French leave their last towns in the west",
+      ],
+      ["1 January 1804", "Independence of Haiti is proclaimed"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Thomas Madiou, Histoire d’Haïti, vol. 2 (Port-au-Prince: J. Courtois, 1847), in French",
+        url: "https://archive.org/details/histoiredhaiti02madi",
+        publisher: "Internet Archive",
+        note: "The first full history of the country by a Haitian, from documents and from the memories of old soldiers. This volume runs from Toussaint’s rule to the death of Leclerc’s expedition, and its author argues with the French writers at every turn.",
+      },
+      {
+        title:
+          "Pamphile de Lacroix, Mémoires pour servir à l’histoire de la révolution de Saint-Domingue, vol. 2 (Paris: Pillet aîné, 1819), in French",
+        url: "https://archive.org/details/mmoirespourser02lacr",
+        publisher: "Internet Archive",
+        note: "A French general’s account of the revolution and of the campaign he fought in. He is often prejudiced and unusually honest about defeats, and he prints letters that are found nowhere else.",
+      },
+      {
+        title:
+          "Antoine Métral, Histoire de l’expédition des Français à Saint-Domingue, with the memoirs of Isaac Louverture (Paris: Fanjat aîné and A.-A. Renouard, 1825), in French",
+        url: "https://archive.org/details/histoiredelexpdi00mtra_0",
+        publisher: "Internet Archive",
+        note: "A French liberal’s history of the expedition, hostile to Bonaparte and full of admiration for Toussaint. Its appendix has the memoir of Toussaint’s son Isaac, the family’s own story.",
+      },
+      {
+        title:
+          "Michel Étienne Descourtilz, Voyages d’un naturaliste, vol. 3 (Paris: Dufart père, 1809), in French",
+        url: "https://archive.org/details/voyagesdunnatura03desc",
+        publisher: "Internet Archive",
+        note: "A naturalist’s travels, which turn into a prisoner’s diary in 1802. He saw Dessalines and the inside of the fort. His contempt for black people marks every page and has to be read as evidence too.",
+      },
+    ],
+  },
+  "spanish-american-independence": {
+    participants: [
+      "Republic of Colombia",
+      "Peru",
+      "Chile",
+      "United Provinces of the Río de la Plata",
+      "Spain and American royalists",
+    ],
+    geography:
+      "The Andes from Venezuela to Upper Peru, the coast of Chile and Peru, and the plains of the Orinoco and the Río de la Plata.",
+    developments: t(
+      ["19 April 1810", "Caracas sets up its own government"],
+      ["7 August 1819", "Bolívar wins at Boyacá"],
+      ["24 June 1821", "Bolívar wins at Carabobo"],
+      [
+        "Early 1824",
+        "Callao returns to the royalists; Olañeta breaks with the viceroy",
+      ],
+      ["6 August 1824", "Cavalry fight at Junín"],
+      ["9 December 1824", "Battle of Ayacucho"],
+      ["April 1825", "Olañeta is mortally wounded by his own men"],
+      ["19 January 1826", "The castles of Callao surrender"],
+    ),
+    bibliography: [
+      {
+        title:
+          "John Miller, Memoirs of General Miller, in the Service of the Republic of Peru, vol. 2, 2nd edn (London: Longman, Rees, Orme, Brown, and Green, 1829)",
+        url: "https://archive.org/details/memoirsofgeneral02milliala",
+        publisher: "Internet Archive",
+        note: "The adventures of an English officer who served under San Martín, Bolívar and Sucre. This volume takes in the war in Peru and Bolivia, with a sketch of Bolívar’s life; lively, partial and good on how the soldiers lived.",
+      },
+      {
+        title:
+          "Andrés García Camba, Memorias del general García Camba para la historia de las armas españolas en el Perú, vol. 2 (Madrid: Editorial-América, 1916), in Spanish",
+        url: "https://archive.org/details/memoriasdelgener02garc",
+        publisher: "Internet Archive",
+        note: "The royalist side by an officer of the Army of Peru, with a large appendix of letters, proclamations and reports from both camps. It lays the defeat at Olañeta’s door.",
+      },
+      {
+        title:
+          "Jerónimo Valdés, reply to the critics of the campaign, in Conde de Torata, Documentos para la historia de la guerra separatista del Perú, vol. 3 (Madrid: Viuda de M. Minuesa de los Ríos, 1896), in Spanish",
+        url: "https://archive.org/details/bub_gb_6zsTAAAAYAAJ",
+        publisher: "Internet Archive",
+        note: "Papers of the royalist general Valdés, published by his son. Written to answer the charge of treachery, they are the best source for the state of the viceroy’s army.",
+      },
+      {
+        title:
+          "Antonio José de Sucre, report on the battle of Ayacucho, 11 December 1824, printed as document 31 in the appendix to García Camba’s Memorias, vol. 2, in Spanish",
+        url: "https://archive.org/details/memoriasdelgener02garc/page/488",
+        publisher: "Internet Archive",
+        note: "The victor’s own report, two days after the battle: short, clear and generous to his officers. Its figure for the enemy was contested by the other side.",
+      },
+    ],
+  },
+  "mexican-american": {
+    participants: ["United States", "Mexico", "Texas, annexed in 1845"],
+    geography:
+      "The lower Rio Grande and northern Mexico, California and New Mexico, and the road from Veracruz to Mexico City.",
+    developments: t(
+      ["1845", "The United States annexes Texas"],
+      [
+        "May 1846",
+        "First battles near the Rio Grande at Palo Alto and the Resaca",
+      ],
+      [
+        "22–23 February 1847",
+        "Battle of Buena Vista, called La Angostura in Mexico",
+      ],
+      ["29 March 1847", "Scott occupies Veracruz"],
+      ["18 April 1847", "Battle of Cerro Gordo"],
+      ["19–20 August 1847", "Padierna and Churubusco"],
+      [
+        "8–14 September 1847",
+        "Molino del Rey, Chapultepec and the fall of Mexico City",
+      ],
+      ["2 February 1848", "Treaty of Guadalupe Hidalgo"],
+      ["30 May 1848", "Ratifications are exchanged"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Ramón Alcaraz and others, The Other Side: or, Notes for the History of the War between Mexico and the United States, trans. Albert C. Ramsey (New York: John Wiley, 1850)",
+        url: "https://archive.org/details/othersideornotes00alca",
+        publisher: "Internet Archive",
+        note: "The first Mexican history of the war, put together by a group of writers from their own notes and those of witnesses. It is hard on Mexican generals and politicians, and it begins with a long statement of the case over Texas.",
+      },
+      {
+        title:
+          "Justin H. Smith, The War with Mexico, vol. 2 (New York: Macmillan, 1919)",
+        url: "https://archive.org/details/warwithmexico02smituoft",
+        publisher: "Internet Archive",
+        note: "The most detailed history in English, from archives in both countries, with a huge apparatus of notes. Smith defends American policy almost without reserve, and his facts are more useful than his judgements.",
+      },
+      {
+        title:
+          "José María Roa Bárcena, Obras, vol. 3: Recuerdos de la invasión norteamericana (Mexico: V. Agüeros, 1897), in Spanish",
+        url: "https://archive.org/details/obrasroa03roab",
+        publisher: "Internet Archive",
+        note: "A Mexican writer’s patient comparison of the reports on both sides, with returns of strength and losses. This volume covers the fighting in the valley of Mexico.",
+      },
+      {
+        title:
+          "Winfield Scott, Memoirs of Lieut.-General Scott, written by himself, vol. 2 (New York: Sheldon, 1864)",
+        url: "https://archive.org/details/memlieutgen02scotrich",
+        publisher: "Internet Archive",
+        note: "Scott’s own story, vain and informative. It reprints his dispatches on the landing, Cerro Gordo and the battles before the capital, and the long quarrel with his own government.",
+      },
+    ],
+  },
 };

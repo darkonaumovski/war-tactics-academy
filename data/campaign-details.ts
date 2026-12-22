@@ -1532,6 +1532,141 @@ const isandlwanaSources: Source[] = [
     publisher: "Internet Archive",
   },
 ];
+// The Middle East and Egypt (coverage batch Y2): the campaigns share their
+// studies' sources.
+const manzikertSources: Source[] = [
+  {
+    title:
+      "Bar Hebraeus, The Chronography of Gregory Abû’l Faraj, trans. E. A. Wallis Budge, vol. 1 (London: Oxford University Press, 1932)",
+    url: "https://archive.org/details/b31365334",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Matthew of Edessa, Chronique, trans. Édouard Dulaurier (Paris: Durand, 1858), in French",
+    url: "https://archive.org/details/bub_gb_YlkuAAAAQAAJ",
+    publisher: "Internet Archive",
+  },
+  {
+    title: "Michael Psellus, Chronographia, trans. E. R. A. Sewter",
+    url: "https://archive.org/details/michael-psellus-chronographia",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "John Haldon, Vince Gaffney, Georgios Theodoropoulos and Phil Murgatroyd, “Marching across Anatolia: Medieval Logistics and Modeling the Mantzikert Campaign”, Dumbarton Oaks Papers 65–66 (2011)",
+    url: "https://archive.org/details/DOP65-66_10_Haldon_Gaffney_Theodoropoulos_and_Murgatroyd",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Speros Vryonis, “The Greek and Arabic Sources on the Battle of Mantzikert, 1071 A.D.” (1992), trans. into Turkish by Sedat Kekeç, Ortaçağ Araştırmaları Dergisi 4/1 (2021)",
+    url: "https://dergipark.org.tr/en/download/article-file/1754149",
+    publisher: "DergiPark",
+  },
+  {
+    title:
+      "Joseph Laurent, Byzance et les Turcs seldjoucides dans l’Asie occidentale jusqu’en 1081 (Nancy, 1919), in French",
+    url: "https://archive.org/details/LaurentByzanceTurcs",
+    publisher: "Internet Archive",
+  },
+];
+const ankaraSources: Source[] = [
+  {
+    title:
+      "Ahmad ibn Arabshah, Tamerlane, or Timur the Great Amir, trans. J. H. Sanders (London: Luzac, 1936)",
+    url: "https://archive.org/details/dli.pahar.2650",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Sharaf al-Din Ali Yazdi, Histoire de Timur-Bec, trans. François Pétis de la Croix, vol. 4 (Paris, 1722), in French",
+    url: "https://archive.org/details/histoiredetimur00yazdgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Johannes Schiltberger, The Bondage and Travels, trans. J. Buchan Telfer (London: Hakluyt Society, 1879)",
+    url: "https://archive.org/details/bondagetravelsof00schirich",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Ruy González de Clavijo, Narrative of the Embassy to the Court of Timour, trans. Clements R. Markham (London: Hakluyt Society, 1859)",
+    url: "https://archive.org/details/narrativeembass00markgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Herbert Adams Gibbons, The Foundation of the Ottoman Empire (New York: Century, 1916)",
+    url: "https://archive.org/details/foundationofotto00gibb",
+    publisher: "Internet Archive",
+  },
+];
+const marjDabiqSources: Source[] = [
+  {
+    title:
+      "Ibn Iyas, An Account of the Ottoman Conquest of Egypt in the Year A.H. 922 (A.D. 1516), trans. W. H. Salmon (London: Royal Asiatic Society, 1921)",
+    url: "https://archive.org/details/39020024827787-anaccountoftheo",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Joseph von Hammer-Purgstall, Histoire de l’empire ottoman, trans. Dochez (Paris: Parent-Desbarres, 1840), in French",
+    url: "https://archive.org/details/bub_gb_DQspAAAAYAAJ",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "William Muir, The Mameluke or Slave Dynasty of Egypt, 1260–1517 A.D. (London: Smith, Elder, 1896)",
+    url: "https://archive.org/details/mamelukeorslaved00sirw",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Stanley Lane-Poole, A History of Egypt in the Middle Ages (New York: Scribner, 1901)",
+    url: "https://archive.org/details/historyofegyptin00lane",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Edward S. Creasy, History of the Ottoman Turks (New York: Holt, 1878)",
+    url: "https://archive.org/details/historyofottoman00creauoft",
+    publisher: "Internet Archive",
+  },
+];
+const kutSources: Source[] = [
+  {
+    title:
+      "Charles V. F. Townshend, My Campaign, vol. 2 (New York: James A. McCann, 1920)",
+    url: "https://archive.org/details/mycampaign00towngoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "F. J. Moberly, The Campaign in Mesopotamia, 1914–1918, vol. 2 (London: HMSO, 1924)",
+    url: "https://archive.org/details/in.ernet.dli.2015.285005",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Zekeriya Türkmen, “Birinci Dünya Savaşı’nda Irak Cephesi ve 101. Yılında Kutü’l-Amare Zaferi”, Türk Dünyası Araştırmaları 116/228 (2017), in Turkish",
+    url: "https://dergipark.org.tr/en/download/article-file/1541999",
+    publisher: "DergiPark",
+  },
+  {
+    title:
+      "Otto Liman von Sanders, Five Years in Turkey, trans. Carl Reichmann (Annapolis: United States Naval Institute, 1927)",
+    url: "https://archive.org/details/in.ernet.dli.2015.24341",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "E. W. C. Sandes, In Kut and Captivity with the Sixth Indian Division (London: John Murray, 1919)",
+    url: "https://archive.org/details/inkutcaptivitywi00sand",
+    publisher: "Internet Archive",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -7610,5 +7745,249 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: isandlwanaSources,
+  },
+  "romanus-iv-s-eastern-campaign-of-1071": {
+    summary:
+      "The march of the emperor Romanus IV to Lake Van in 1071, ended by his defeat and capture at Manzikert on 26 August.",
+    narrative: [
+      {
+        title: "A soldier on the throne",
+        text: "Romanus Diogenes was a general under suspicion of treason when the widowed empress Eudocia pardoned and married him. He owed his throne to the need for a commander against the Turks, and he campaigned every year. Psellus, who served the rival Ducas family, says that the raids went on and calls him a braggart.",
+        evidence: "interpretation",
+        studies: [],
+        refs: [
+          { source: 2, locator: "Romanus IV, chs. 6–17" },
+          { source: 5, locator: "pp. 58–61" },
+        ],
+      },
+      {
+        title: "Eleven hundred kilometres",
+        text: "The army left Constantinople on 13 March 1071 and marched for five months. Haldon and his colleagues have worked out what such a march asks for: grain, fodder and water for tens of thousands of men and animals, in a country that could not have fed the hundreds of thousands of whom the chroniclers speak. Matthew of Edessa remembers the army for the sack of Sebastea, where Armenians were the victims.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "pp. 212–215, 224" },
+          { source: 4, locator: "pp. 150–157" },
+          { source: 1, locator: "ch. CIII, pp. 166–170" },
+        ],
+      },
+      {
+        title: "Two fortresses and two enemies",
+        text: "The aims were Mantzikert and Khliat. Romanus sent a strong corps to Khliat and took Mantzikert himself. He believed the sultan to be far off, but Alp Arslan had given up the siege of Aleppo and come north by forced marches. The corps at Khliat withdrew to Melitene without a fight and without a word, for reasons nobody has explained.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "pp. 212–215" },
+          { source: 1, locator: "ch. CIII, pp. 166–170" },
+          { source: 2, locator: "Romanus IV, chs. 18–27" },
+        ],
+      },
+      {
+        title: "26 August",
+        text: "The sultan offered peace and was refused. On the Friday his horsemen attacked, Turkic troops in the emperor’s service went over, and part of the army left the field while Romanus was still fighting. Bar Hebraeus tells how Alp Arslan asked what Romanus would have done in his place, and then set him free.",
+        evidence: "fact",
+        studies: ["manzikert"],
+        refs: [
+          { source: 0, locator: "pp. 220–223" },
+          { source: 1, locator: "ch. CIII, pp. 166–170" },
+          { source: 2, locator: "Romanus IV, chs. 18–27" },
+        ],
+      },
+      {
+        title: "The war after the battle",
+        text: "The court had already deposed him. Romanus fought for his throne, sent what money he could to the sultan, gave himself up and was blinded so cruelly that he died. The treaty lapsed. For ten years rival generals fought over the empire, some with Turkish help, and Turkish bands settled behind them. Laurent put the loss of Asia Minor down to these years.",
+        evidence: "interpretation",
+        studies: ["manzikert"],
+        refs: [
+          { source: 5, locator: "pp. 58–61" },
+          { source: 0, locator: "pp. 220–223" },
+          { source: 2, locator: "Romanus IV, chs. 28–43" },
+          { source: 4, locator: "pp. 150–157" },
+        ],
+      },
+    ],
+    sources: manzikertSources,
+  },
+  "timur-s-anatolian-campaign": {
+    summary:
+      "Timur’s invasion of Ottoman Anatolia, from the fall of Sivas in 1400 to the victory at Ankara in July 1402 and his withdrawal.",
+    narrative: [
+      {
+        title: "Two conquerors and their guests",
+        text: "Bayezid I had taken the lands of the Turkish princes of Anatolia, and some of them went to Timur for help. Bayezid for his part sheltered two of Timur’s enemies, Ahmad Jalayir and Qara Yusuf. Ibn Arabshah quotes a letter in which Timur complains that Bayezid had written his own name in gold above his.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "chs. XIX–XX, pp. 175–177" },
+          { source: 4, locator: "pp. 243–250" },
+        ],
+      },
+      {
+        title: "Sivas and a pause",
+        text: "In August 1400 Timur took Sivas after eighteen days. He did not go on into Anatolia but turned against Syria and Baghdad. Bayezid had two years to prepare, which he used to press the blockade of Constantinople. In the city the young co-emperor promised to hand it over if the Ottomans won the coming battle.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 4, locator: "pp. 247–250" },
+          { source: 3, locator: "pp. 23–25" },
+        ],
+      },
+      {
+        title: "Round the Ottoman army",
+        text: "In the summer of 1402 Bayezid marched towards Sivas. Timur slipped away to the south-west, reached Kirşehir by way of Kayseri and went on to Ankara, with well-diggers in front. Yazdi presents this as a plan made in council: the enemy’s foot soldiers would have to hurry after them. Bayezid came back to find the enemy before Ankara and the water taken.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "book V, chs. XLVI–XLVII" },
+          { source: 0, locator: "chs. XXII–XXIII, pp. 179–183" },
+        ],
+      },
+      {
+        title: "Ankara",
+        text: "The Tatars and the men of the former princes changed sides early in the battle. The Serbian vassals fought hard and Suleiman rode away with a large part of the army. Bayezid stood on his hill until dark and was taken as he tried to get away. Schiltberger, a prisoner of the Ottomans since Nicopolis, now became a prisoner of Timur.",
+        evidence: "fact",
+        studies: ["ankara"],
+        refs: [
+          { source: 1, locator: "book V, chs. XLVIII–XLIX" },
+          { source: 0, locator: "chs. XXIII–XXIV, pp. 180–185" },
+          { source: 2, locator: "chs. 12–13, pp. 20–21" },
+        ],
+      },
+      {
+        title: "Conquered and left",
+        text: "Timur’s men plundered Bursa and western Anatolia and took Smyrna from the Knights of Rhodes. The princes came back to their old lands. Then Timur went home and was dead within three years. The sultan’s sons fought for ten years over what was left. Gibbons, against most writers, thinks the defeat only an interruption, since the Ottoman lands in Europe had not been touched.",
+        evidence: "interpretation",
+        studies: ["ankara"],
+        refs: [
+          { source: 4, locator: "pp. 255–259" },
+          { source: 0, locator: "chs. XXIV–XXVII, pp. 184–189" },
+        ],
+      },
+    ],
+    sources: ankaraSources,
+  },
+  "selim-i-s-conquest-of-syria-and-egypt": {
+    summary:
+      "Selim I’s campaign of 1516–1517, which took Syria at Marj Dabiq and Egypt at Raydaniyya and ended the Mamluk Sultanate.",
+    narrative: [
+      {
+        title: "Between shah and sultan",
+        text: "Selim I had beaten the Persian shah at Chaldiran in 1514 and meant to march against him again. A Mamluk army on the Syrian border would have stood on his flank. Creasy, after Hammer, describes a council in Constantinople at which his secretary argued for war with Egypt and was made a vizier for it. The old sultan al-Ghuri left Cairo on 18 May 1516 with his amirs, the caliph and the chief judges.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 4, locator: "pp. 141–142" },
+          { source: 2, locator: "pp. 196–199" },
+          { source: 3, locator: "pp. 352–353" },
+        ],
+      },
+      {
+        title: "Marj Dabiq",
+        text: "Embassies went back and forth, and each side insulted the other’s envoys. The armies met north of Aleppo on 24 August. The Mamluk veterans’ charge shook the Ottomans, but the two parts of al-Ghuri’s army distrusted each other, Khayrbak’s wing left, and the sultan died on the field. Aleppo, which had suffered from its garrison, closed its gates to the fugitives and opened them to Selim.",
+        evidence: "fact",
+        studies: ["marj-dabiq-raydaniyya"],
+        refs: [
+          { source: 0, locator: "pp. 41–51" },
+          { source: 1, locator: "pp. 440–442" },
+          { source: 2, locator: "pp. 199–200" },
+        ],
+      },
+      {
+        title: "A new sultan in Cairo",
+        text: "Cairo chose Tuman Bay, who took the throne unwillingly. Selim offered to leave him Egypt if Ottoman authority was named on the coinage and in the prayers. Lane-Poole thinks that he would have accepted; the amirs had the envoys killed. A force sent to Gaza was beaten by Sinan Pasha, and the people of Gaza and Ramla, who had risen during the fight, were massacred on Selim’s order.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "p. 354" },
+          { source: 1, locator: "pp. 446–447" },
+          { source: 0, locator: "pp. 98–99" },
+        ],
+      },
+      {
+        title: "Raydaniyya and Cairo",
+        text: "Selim’s army crossed Sinai in about ten days, with rain for water. On 22 January 1517 it turned the trench at Raydaniyya. Cairo was sacked, and a few nights later Tuman Bay was back in the streets with his men and Bedouin allies. The city was fought over house by house. Ibn Iyas, who lived through it, describes the sack at length.",
+        evidence: "fact",
+        studies: ["marj-dabiq-raydaniyya"],
+        refs: [
+          { source: 0, locator: "pp. 108–117" },
+          { source: 2, locator: "pp. 204–206" },
+          { source: 1, locator: "pp. 446–448" },
+        ],
+      },
+      {
+        title: "The end of the Mamluk state",
+        text: "Tuman Bay offered to submit and was again overruled by his amirs. Beaten near Giza and betrayed, he spoke so boldly before Selim that the sultan was inclined to spare him; Khayrbak and Janbirdi al-Ghazali advised against it. He was hanged in April. Hammer’s Ottoman historians and Ibn Iyas agree on his courage. They differ on the numbers of the dead, up to 50,000 in Cairo for Hammer, which no modern reader should take as a count.",
+        evidence: "uncertainty",
+        studies: ["marj-dabiq-raydaniyya"],
+        refs: [
+          { source: 2, locator: "pp. 206–209" },
+          { source: 1, locator: "pp. 447–452" },
+          { source: 3, locator: "pp. 354–355" },
+        ],
+      },
+    ],
+    sources: marjDabiqSources,
+  },
+  "mesopotamian-campaign-of-1914-1918": {
+    summary:
+      "The British and Indian campaign on the Tigris, its check at Ctesiphon in November 1915 and the loss of the garrison of Kut in April 1916.",
+    narrative: [
+      {
+        title: "Up the river",
+        text: "An Indian force landed in November 1914 to hold Basra and the head of the Gulf. Easy victories drew it on: Amara in June 1915, Kut in September. Townshend had about 15,000 men for the last stage to Baghdad, and the inquiry held afterwards found them too tired and too few, with too little transport.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 3, locator: "p. 112" },
+          { source: 2, locator: "pp. 73–74" },
+        ],
+      },
+      {
+        title: "Ctesiphon and retreat",
+        text: "On 22 November 1915 Townshend took the first Ottoman line at Ctesiphon, near the great arch of the Persian kings, and could not take the second. Each side thought itself beaten: Moberly prints a Turkish account of despair at Nurettin’s headquarters. But the Ottoman army had fresh men, and Townshend had lost about 4,600 of his. He fell back to Kut in ten days.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 98–99" },
+          { source: 2, locator: "pp. 74–77" },
+          { source: 0, locator: "pp. 7–8" },
+        ],
+      },
+      {
+        title: "Kut besieged",
+        text: "Townshend stopped at Kut and was surrounded by 7 December. The Ottoman assaults failed, and both armies turned to the question of food. When a search of the houses in January showed that the garrison could last until April, Aylmer’s first costly attacks had already been made.",
+        evidence: "fact",
+        studies: ["kut"],
+        refs: [
+          { source: 1, locator: "pp. 158–187" },
+          { source: 0, locator: "pp. 83–86, 95–96" },
+          { source: 2, locator: "pp. 77–80" },
+        ],
+      },
+      {
+        title: "The relief that failed",
+        text: "From January to April the Tigris Corps attacked one position after another in mud and flood: Shaikh Saad, the Wadi, Hanna, Dujaila, Fallahiya, Sannaiyat. It lost over 23,000 men. Aeroplanes dropped food into the town, too little to help, and the steamer Julnar tried to run past the Ottoman guns. Kut surrendered on 29 April 1916.",
+        evidence: "fact",
+        studies: ["kut"],
+        refs: [
+          { source: 1, locator: "pp. 243–277, 310–349, 422–438" },
+          { source: 2, locator: "pp. 80–86" },
+        ],
+      },
+      {
+        title: "Captivity and return",
+        text: "More than 4,000 of the men captured at Kut died as prisoners. Halil sent a corps into Persia; Liman von Sanders thought that he should have attacked the weakened British instead. They used the summer to improve the river line and came back in strength. By March 1917 they held Kut and Baghdad. Turkish writers remember the siege as a triumph and British ones as a scandal of supply and command, and each side’s books are short on the other’s dead.",
+        evidence: "interpretation",
+        studies: ["kut"],
+        refs: [
+          { source: 1, locator: "pp. 459–463" },
+          { source: 3, locator: "pp. 133–134" },
+          { source: 4, locator: "pp. 262–263, 310–312" },
+          { source: 0, locator: "pp. 264–267" },
+          { source: 2, locator: "pp. 86, 91" },
+        ],
+      },
+    ],
+    sources: kutSources,
   },
 };

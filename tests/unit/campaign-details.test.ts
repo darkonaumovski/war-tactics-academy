@@ -68,6 +68,7 @@ describe("campaign narratives", () => {
       "macedonian-front",
       "macedonian-invasion-of-persia",
       "marengo-campaign",
+      "mesopotamian-campaign-of-1914-1918",
       "mesopotamian-campaign-of-530",
       "mongol-invasion-of-hungary",
       "nagashino-campaign",
@@ -81,6 +82,7 @@ describe("campaign narratives", () => {
       "persian-expedition-to-the-aegean",
       "petersburg-campaign",
       "philippines-campaign-of-1944-1945",
+      "romanus-iv-s-eastern-campaign-of-1071",
       "russian-campaign-of-1812",
       "saladin-s-campaign-of-1187",
       "scipio-s-african-campaign",
@@ -88,6 +90,7 @@ describe("campaign narratives", () => {
       "sebastian-s-moroccan-expedition",
       "second-macedonian-war",
       "sekigahara-campaign",
+      "selim-i-s-conquest-of-syria-and-egypt",
       "serbian-campaign-of-1914",
       "serbian-campaign-of-1915",
       "siege-of-constantinople",
@@ -101,6 +104,7 @@ describe("campaign narratives", () => {
       "swiss-campaign-of-1799",
       "third-crusade",
       "third-macedonian-war",
+      "timur-s-anatolian-campaign",
       "varus-s-campaign-in-germania",
       "vicksburg-campaign",
       "war-in-the-north-sea",
@@ -169,7 +173,7 @@ describe("campaign narratives", () => {
 describe("war bibliographies", () => {
   it("give every war page annotated, unique https sources", () => {
     const entries = Object.entries(warDetails);
-    expect(entries).toHaveLength(47);
+    expect(entries).toHaveLength(48);
     for (const [slug, d] of entries) {
       const list = d.bibliography;
       expect(list, slug).toBeDefined();

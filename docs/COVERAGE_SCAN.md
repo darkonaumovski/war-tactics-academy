@@ -46,6 +46,7 @@ What could not be used:
 The four decisions below were taken as proposed on 22 December 2026.
 
 - **Y1, Africa**: written on 22 December. The catalog now holds 193 engagements, ten of them in Africa. Reindorf, listed for Amoaful, proved to treat earlier wars and an earlier Amankwatia, and was replaced by Claridge, Ramseyer and Kühne, and Stanley.
+- **Y2, the Middle East and Egypt**: written on 22 December. The catalog now holds 197 engagements. The gaps the scan found on one side were closed: Bar Hebraeus and Vryonis for the Muslim accounts of Manzikert, Hammer-Purgstall for the Ottoman histories of Selim I, and Türkmen and Liman von Sanders for the Ottoman side of Kut. Ankara and Marj Dabiq join the war page on Ottoman expansion and Kut the First World War and its collection, so only Manzikert needed a new war.
 
 ## Proposed engagements
 

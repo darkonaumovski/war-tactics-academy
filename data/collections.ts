@@ -184,7 +184,7 @@ export const collections: Collection[] = [
     summary:
       "Engagements of the First World War, from the opening campaigns of 1914 to the collapse of the Central Powers in 1918.",
     introduction:
-      "The collection follows the war from the battles of movement of 1914, at Tannenberg, on the Marne and at Ypres, through the deadlock of 1915 to 1917: gas at Ypres, Gallipoli, Verdun, the Somme, Jutland, the Brusilov offensive, Caporetto, Passchendaele and Cambrai. It ends with the offensives of 1918, from Operation Michael and Amiens to Megiddo and the Meuse-Argonne, and includes the whole Serbian Front, which also has a collection of its own. Together they show a war of movement turning into trench warfare, armies learning at great cost to combine artillery, infantry, tanks and aircraft, and the fronts of the Central Powers giving way one after another in the autumn of 1918.",
+      "The collection follows the war from the battles of movement of 1914, at Tannenberg, on the Marne and at Ypres, through the deadlock of 1915 to 1917: gas at Ypres, Gallipoli, Kut, Verdun, the Somme, Jutland, the Brusilov offensive, Caporetto, Passchendaele and Cambrai. It ends with the offensives of 1918, from Operation Michael and Amiens to Megiddo and the Meuse-Argonne, and includes the whole Serbian Front, which also has a collection of its own. Together they show a war of movement turning into trench warfare, armies learning at great cost to combine artillery, infantry, tanks and aircraft, and the fronts of the Central Powers giving way one after another in the autumn of 1918.",
     arc: [
       {
         text: "In August 1914 the war opened with battles of movement on its eastern fronts. German forces encircled the Russian Second Army at Tannenberg but could not turn the victory into a strategic one. Serbia defeated the first Austro-Hungarian invasion on Cer; a Serbian crossing into Syrmia was aborted, an offensive with Montenegro toward Sarajevo was turned back, and a second invasion was held on the Drina. After giving up Belgrade, the Serbian army drove the third invasion out of the country on the Kolubara.",
@@ -202,8 +202,8 @@ export const collections: Collection[] = [
         studies: ["marne-1914", "first-ypres"],
       },
       {
-        text: "In 1915 neither new weapons nor new fronts broke the deadlock. At Ypres in April the Germans released chlorine from cylinders, the first large-scale gas attack on the Western Front; it opened a gap that they were not prepared to exploit. At Gallipoli, Allied landings meant to open the Dardanelles were held to shallow beachheads by Ottoman troops on the heights and ended in evacuation.",
-        studies: ["second-ypres", "gallipoli"],
+        text: "In 1915 neither new weapons nor new fronts broke the deadlock. At Ypres in April the Germans released chlorine from cylinders, the first large-scale gas attack on the Western Front; it opened a gap that they were not prepared to exploit. At Gallipoli, Allied landings meant to open the Dardanelles were held to shallow beachheads by Ottoman troops on the heights and ended in evacuation. In Mesopotamia a British and Indian division stopped short of Baghdad fell back to Kut, was besieged there from December and, after the relief attempts had failed, surrendered in April 1916.",
+        studies: ["second-ypres", "gallipoli", "kut"],
       },
       {
         text: "In the autumn of 1915 the Central Powers, now joined by Bulgaria, attacked Serbia from the north and the east and took Belgrade. The Serbian army escaped encirclement but was driven out of the country, and the Central Powers opened the Danube route and the railway to Constantinople. The army, the government and refugees crossed the winter mountains to the Adriatic and were evacuated to Corfu, while the Montenegrin army, which held at Mojkovac, covered the withdrawal.",

@@ -165,6 +165,15 @@ export const wars: War[] = [
     "Norman elite rule transformed landholding and institutions, accompanied by violent repression.",
   ],
   [
+    "byzantine-seljuk",
+    "Byzantine–Seljuk wars",
+    "medieval",
+    "11th–12th centuries",
+    "Seljuk raids and Byzantine counter-campaigns turned into a long struggle for Armenia and Asia Minor.",
+    "Turkish raiders and then the sultans’ armies pressed on the empire’s eastern frontier while its court and army were divided.",
+    "Civil war after Manzikert opened much of Asia Minor to Turkish settlement.",
+  ],
+  [
     "crusades",
     "Crusading conflicts",
     "medieval",

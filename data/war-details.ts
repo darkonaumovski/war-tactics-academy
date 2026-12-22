@@ -1046,9 +1046,10 @@ export const warDetails: Record<string, WarDetails> = {
       "Serbia, Hungary and other Balkan powers",
       "Venice and Genoa",
       "Anatolian beyliks and the Timurids",
+      "Mamluk Sultanate",
     ],
     geography:
-      "Anatolia, the Balkans and the coasts of the Aegean and Black Sea.",
+      "Anatolia, the Balkans, the coasts of the Aegean and Black Sea, and from 1516 Syria and Egypt.",
     developments: t(
       ["1354", "Ottomans occupy Gallipoli"],
       ["1389", "Battle of Kosovo"],
@@ -1056,6 +1057,10 @@ export const warDetails: Record<string, WarDetails> = {
       ["1402", "Timur defeats Bayezid I at Ankara"],
       ["1444", "Battle of Varna"],
       ["1453", "Fall of Constantinople"],
+      [
+        "1516–1517",
+        "Selim I conquers Syria and Egypt at Marj Dabiq and Raydaniyya",
+      ],
       ["1526", "Battle of Mohács"],
     ),
     bibliography: [
@@ -1084,6 +1089,27 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://fhw.gr/chronos/10/en/pl/pn/pnc2b.html",
         publisher: "Foundation of the Hellenic World",
         note: "A short guide to the four Greek historians of the fall, Chalkokondyles, Doukas, Kritovoulos and Sphrantzes: what period each covers, from which side, and in what form each survives. It helps in weighing the narratives above.",
+      },
+      {
+        title:
+          "Herbert Adams Gibbons, The Foundation of the Ottoman Empire (New York: Century, 1916)",
+        url: "https://archive.org/details/foundationofotto00gibb",
+        publisher: "Internet Archive",
+        note: "An American historian’s account of the first Ottoman century, from Osman to Bayezid I. Its last chapter compares the Ottoman, Persian and Western accounts of Ankara; its idea of an Ottoman people formed largely from converts has been much disputed.",
+      },
+      {
+        title:
+          "Ibn Iyas, An Account of the Ottoman Conquest of Egypt in the Year A.H. 922 (A.D. 1516), trans. W. H. Salmon (London: Royal Asiatic Society, 1921)",
+        url: "https://archive.org/details/39020024827787-anaccountoftheo",
+        publisher: "Internet Archive",
+        note: "A Cairo chronicler’s record, almost day by day, of the last Mamluk army’s departure, the news of Marj Dabiq, the fall of the city and the first months of Ottoman rule, from the side of the conquered.",
+      },
+      {
+        title:
+          "Joseph von Hammer-Purgstall, Histoire de l’empire ottoman, trans. Dochez (Paris: Parent-Desbarres, 1840), in French",
+        url: "https://archive.org/details/bub_gb_DQspAAAAYAAJ",
+        publisher: "Internet Archive",
+        note: "The great nineteenth-century history from Ottoman manuscripts, here in French. Book XXIV follows Selim I to Cairo through his own court’s histories and the Egyptian Ibn Zunbul.",
       },
     ],
   },
@@ -1995,6 +2021,10 @@ export const warDetails: Record<string, WarDetails> = {
         "October–November 1915",
         "German, Austro-Hungarian and Bulgarian invasion of Serbia; the Serbian army retreats through Montenegro and Albania",
       ],
+      [
+        "7 December 1915 – 29 April 1916",
+        "Siege of Kut; the British garrison surrenders to the Ottoman Sixth Army",
+      ],
       ["February–December 1916", "Battle of Verdun"],
       [
         "31 May – 1 June 1916",
@@ -2143,6 +2173,20 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://archive.org/details/gallipolidiaryvo19317gut",
         publisher: "Internet Archive (Project Gutenberg text)",
         note: "The British commander’s diary of the Dardanelles campaign, published after the war, including his order on the night of the landing that the Anzacs dig in and hold on.",
+      },
+      {
+        title:
+          "F. J. Moberly, The Campaign in Mesopotamia, 1914–1918, vol. 2 (London: HMSO, 1924)",
+        url: "https://archive.org/details/in.ernet.dli.2015.285005",
+        publisher: "Internet Archive",
+        note: "The British official history of the advance on Baghdad, Ctesiphon, the siege of Kut and the attempts to relieve it. It uses some Turkish and German accounts, corrects Townshend on his men and supplies, and is severe on the treatment of the prisoners.",
+      },
+      {
+        title:
+          "Zekeriya Türkmen, “Birinci Dünya Savaşı’nda Irak Cephesi ve 101. Yılında Kutü’l-Amare Zaferi”, Türk Dünyası Araştırmaları 116/228 (2017), in Turkish",
+        url: "https://dergipark.org.tr/en/download/article-file/1541999",
+        publisher: "DergiPark",
+        note: "A Turkish military historian’s article on the Iraq front from the General Staff archive and Halil Pasha’s memoirs, with the quarrel between Nurettin and Goltz and the talks before the surrender. Written in praise of the victory. In Turkish.",
       },
     ],
   },
@@ -2532,6 +2576,59 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://archive.org/details/cetshwayosdutchm00cornrich",
         publisher: "Internet Archive",
         note: "The journal of a young trader held in Zululand during the invasion, translated by Bishop Colenso, whose notes set out the Zulu king’s case and compare the evidence on Isandlwana.",
+      },
+    ],
+  },
+  "byzantine-seljuk": {
+    participants: [
+      "Byzantine Empire",
+      "Seljuk Sultanate",
+      "Armenian lords",
+      "Norman, Uze and Pecheneg troops in Byzantine service",
+    ],
+    geography:
+      "Armenia, eastern Anatolia and northern Syria, and later most of Asia Minor.",
+    developments: t(
+      ["1068", "Romanus IV Diogenes becomes emperor and campaigns in the east"],
+      ["13 March 1071", "Romanus leaves Constantinople"],
+      ["26 August 1071", "Battle of Manzikert; the emperor is captured"],
+      ["1072", "Romanus is blinded and dies"],
+      ["1071–1081", "Byzantine civil wars; Turkish bands settle in Asia Minor"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Joseph Laurent, Byzance et les Turcs seldjoucides dans l’Asie occidentale jusqu’en 1081 (Nancy, 1919), in French",
+        url: "https://archive.org/details/LaurentByzanceTurcs",
+        publisher: "Internet Archive",
+        note: "A French thesis of 1919 on the first Turkish settlement in Asia Minor to 1081. It argues that Byzantine civil war, more than the sultans’ armies, delivered the country to the Turks. In French.",
+      },
+      {
+        title: "Michael Psellus, Chronographia, trans. E. R. A. Sewter",
+        url: "https://archive.org/details/michael-psellus-chronographia",
+        publisher: "Internet Archive",
+        note: "The memoirs of a courtier and philosopher, hostile to Romanus and close to the Ducas family that brought him down. It says little of the battle and much about the politics around it.",
+      },
+      {
+        title:
+          "Matthew of Edessa, Chronique, trans. Édouard Dulaurier (Paris: Durand, 1858), in French",
+        url: "https://archive.org/details/bub_gb_YlkuAAAAQAAJ",
+        publisher: "Internet Archive",
+        note: "An Armenian chronicle of the twelfth century, bitter about Byzantine treatment of the Armenians and generous to Alp Arslan. In Dulaurier’s French translation.",
+      },
+      {
+        title:
+          "Bar Hebraeus, The Chronography of Gregory Abû’l Faraj, trans. E. A. Wallis Budge, vol. 1 (London: Oxford University Press, 1932)",
+        url: "https://archive.org/details/b31365334",
+        publisher: "Internet Archive",
+        note: "A Syriac history of the thirteenth century by a bishop who read Arabic and Persian books. Its account of the battle and of the captive emperor preserves the Muslim tradition.",
+      },
+      {
+        title:
+          "John Haldon, Vince Gaffney, Georgios Theodoropoulos and Phil Murgatroyd, “Marching across Anatolia: Medieval Logistics and Modeling the Mantzikert Campaign”, Dumbarton Oaks Papers 65–66 (2011)",
+        url: "https://archive.org/details/DOP65-66_10_Haldon_Gaffney_Theodoropoulos_and_Murgatroyd",
+        publisher: "Internet Archive",
+        note: "A study of what an army could carry, eat and do on the road from Constantinople to Lake Van, with a sober estimate of the numbers at Manzikert.",
       },
     ],
   },

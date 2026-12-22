@@ -40,7 +40,7 @@ export const atlasRegions = [
     name: "Eastern Europe and Russia",
     box: [17, 44, 48, 58],
   },
-  { id: "middle-east", name: "Middle East and Egypt", box: [28, 27, 53, 40] },
+  { id: "middle-east", name: "Middle East and Egypt", box: [28, 27, 53, 41] },
   {
     id: "north-west-africa",
     name: "North-west Africa",

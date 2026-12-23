@@ -130,3 +130,59 @@ After E1–E4, 153 of the 189 studies would have a sourced diagram.
 2. **The ten partial studies.** Their ground could be drawn from a map and their troops placed from the text, marked conjectural. That bends the rule against diagrams from texts alone. Recommended: leave them until E1–E4 are done, then decide case by case. Sedan, Hattin, Jerusalem and Adwa have the best ground.
 3. **The Austrian maps.** You can open the library's site yourself. If its copy has the map supplements for 1914 and 1915 and you save them to your computer, they could settle Drina, Syrmia, Romanija, Belgrade and the retreat.
 4. **The 26 without a plan** keep their schematic.
+
+## The coverage round: 24 studies (check of 23 December 2026)
+
+Batches Y1–Y6 of the coverage round (`docs/COVERAGE_SCAN.md`) added 24 engagements, all with the conceptual schematic. This check looks for a plan for each of them, with the same rule and the same three groups as above. The lists of maps and illustrations in every source the studies cite were searched, and every plate named below was opened and looked at on the Internet Archive. A page given as "n436" is the image number in the scan.
+
+| Group   | Studies |
+| ------- | ------- |
+| Ready   | 7       |
+| Partial | 3       |
+| None    | 14      |
+| Total   | 24      |
+
+### Ready: 7 studies
+
+| Study           | Plan                                                                                                                                                                         | What it shows                                                                                                                                                                        |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Ōrākau          | Cowan, _The New Zealand Wars_, vol. 1 (`newzealandwarshi01cowa`), p. 356, "Locality Plan of Orakau", and p. 364, plan of the pā after Captain Greaves's sketch of April 1864 | The three British columns' routes, Kihikihi, Rangiaowhia, the guns on the ridge, the swamp and the Pūniu; the redoubt itself                                                         |
+| Tuyutí          | Thompson, _The War in Paraguay_ (`warinparaguaywit00thom`), Plate I (n346), "Paso la Patria"                                                                                 | The allied camp, the 24 May field, Potrero Sauce and Piris, Yataity Corá, Paso Gómez, Rojas and both arms of the Bellaco                                                             |
+| The Imjin River | Mossman, _Ebb and Flow_ (`DTIC_ADA232745`), Map 32 (p. 380) and Map 34 (p. 423)                                                                                              | Map 32: the Chinese main effort, 22–30 April, with the line each evening; Map 34: the 29th Brigade's sector at 0900 on 25 April, with units, Chinese axes and the Glosters' breakout |
+| Panipat (1761)  | Sarkar, _Fall of the Mughal Empire_, vol. 2 (`fall-of-the-mughal-empire-02`), plans at pp. 331 and 339                                                                       | The two lines at 10 a.m. and at 2.30 p.m., numbered by unit                                                                                                                          |
+| Crête-à-Pierrot | Pamphile de Lacroix, _Mémoires_, vol. 1 (`mmoirespourser01lacr`), n436, "Plan du siège de la Crête-à-Pierrot"                                                                | The fort, the Artibonite, Petite-Rivière and the French positions of the siege                                                                                                       |
+| Mexico City     | Alcaraz and others, _The Other Side_ (`othersideornotes00alca`), plans of El Peñón (n318), Contreras or Padierna (n346) and Churubusco (n364)                                | The Mexican works and positions on 19–20 August; Molino del Rey and Chapultepec are not covered by the plates seen                                                                   |
+| Kut             | Sandes, _In Kut and Captivity_ (`inkutcaptivitywi00sand`), Map 8, "Defences of Kut on 29th April 1916" (n164), and Map 7, plan of the fort (n206)                            | The British and Turkish lines round the town and the fort                                                                                                                            |
+
+### Partial: 3 studies
+
+- **Tenochtitlan.** _Letters of Cortés_, vol. 2 (`lettersofcorts02cortuoft`), n30, "A plan of the city and lake of Mexico", after Díaz: the island, the causeways and the lake towns, among them Tacuba, Coyoacan and Iztapalapa, where the three camps stood. No troops are drawn.
+- **Hakata Bay.** Yamada, _Ghenko_ (`ghenkomongolinva00yamarich`), n228, "An ancient map of Hakata", facing p. 174: the bay, the stone wall and the Hakozaki shrine. The fleets are not drawn; the book's map of the invasion of 1281 (facing p. 182) shows only the sea routes.
+- **The siege of Delhi.** Forrest's sketch of the action at Badli-ki-Serai (_History of the Indian Mutiny_, vol. 1, `historyofindianm01geor`, facing p. 72) covers only 8 June. Kaye and Malleson's plan of the operations before Delhi (vol. 4, `kayesmallesonshi04kaye_0`, n59) was scanned folded and cannot be read.
+
+### None: 14 studies
+
+Alcácer Quibir, Tondibi, Amoaful, Isandlwana, Manzikert, Ankara, Marj Dabiq and Raydaniyya, Talikota, Haldighati, the Salsu River, the Bạch Đằng, Port Arthur, Ayacucho and Boyacá. Their sources list no plan, or the plan is missing from the scan.
+
+### Sources that did not help
+
+- Brackenbury, _The Ashanti War_, vol. 2 (`in.ernet.dli.2015.91119`), lists a "Sketch to illustrate the action of Amoaful" facing p. 190, but the scan goes from p. 190 to p. 192 without it.
+- The British official history of the siege of Port Arthur (`russo-japanese-war-pt3`) kept its maps in a pocket, and the Google scan has none. Tretyakov refers to his maps, which are not in the scan either; Nørregaard has no plan.
+- Moberly's _Campaign in Mesopotamia_, vol. 2 (`campaigninmesopo02mobe`), has its maps in a pocket, photographed folded; only the map of the relief operations of March and April 1916 (n642) can be read, and it does not show the defences of Kut.
+- The copy of Lacroix's vol. 2 (`mmoirespourser02lacr`) has only the general map of the island; the siege plan is in vol. 1.
+- The Zulu War books checked for Isandlwana have views and maps of the country, but no plan of the battle.
+
+### Proposed batches
+
+| Batch | Studies                                                                     | Count |
+| ----- | --------------------------------------------------------------------------- | ----- |
+| F1    | Ōrākau, Tuyutí, the Imjin River, Panipat, Crête-à-Pierrot, Mexico City, Kut | 7     |
+| F2    | Only if you decide so: Tenochtitlan, Hakata Bay and the siege of Delhi      | 3     |
+
+After F1, 165 of the 213 studies would have a sourced diagram.
+
+### Decisions for you
+
+1. **Draw F1?** Recommended. Every one of these seven has a plan that was opened and looked at.
+2. **The three partial studies.** As in batch E5, the ground could be drawn from the plan and the troops placed from the text, marked conjectural. Tenochtitlan is the strongest case: the camps stood at towns the plan names. Recommended: decide after F1.
+3. **The 14 without a plan** keep their schematic.

@@ -1,0 +1,135 @@
+# Sentence-level citations: Phase 0 scan
+
+Scan of 23 December 2026. It prepares the open part of `docs/PRODUCT_ROADMAP.md`, Priority 1.1: "Extend section-level references to sentence-level citations with editions and page locators, add contrasting scholarship, and expand the brief study sections." The historian review named in the same item needs outside reviewers and is not part of this work. Nothing on the site changes with this scan.
+
+## What the studies hold now
+
+Every study has the same fourteen sections, and every section already names the sources it rests on, as a list of `refs` under the text. Each ref points to one of the study's sources and may carry a locator.
+
+| Measure                                  | Count   |
+| ---------------------------------------- | ------- |
+| Studies                                  | 213     |
+| Sections                                 | 2,982   |
+| Sentences (approximate)                  | 10,465  |
+| Words                                    | 231,834 |
+| Section refs                             | 8,347   |
+| Refs with a locator                      | 2,630   |
+| Studies with no locator anywhere         | 83      |
+| Studies in which every ref has a locator | 0       |
+
+A section averages 78 words in about three and a half sentences, and three or so refs. So a reader can tell which sources a section rests on, but not which source supports which sentence, and two refs in three give no page or chapter. The locators that do exist are of three kinds: page numbers (1,145), book and chapter (313) and bare numbers in the classical style, such as Polybius 3.113 (856).
+
+Each section is also marked as fact, interpretation or uncertainty: 2,242, 518 and 222. That label stays as it is.
+
+## Where a page or chapter can be given
+
+A locator only means something if the source has pages or numbered parts. The 1,144 sources fall into four groups by what they allow.
+
+| Group                       | Sources | Refs to them | Refs with a locator now | Examples                                                                                                                    |
+| --------------------------- | ------- | ------------ | ----------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Scanned books and PDFs      | 292     | 2,276        | 1,540                   | Internet Archive (218), HyperWar, Project Gutenberg, journal PDFs, the _London Gazette_                                     |
+| Texts with numbered parts   | 282     | 1,798        | 1,021                   | LacusCurtius (81), Wikisource (121), Perseus, the Korean annals and Yi Sun-sin's diary, FRUS, Hansard                       |
+| Reference articles          | 334     | 2,555        | 69                      | Britannica (148), the _1914-1918-online_ encyclopedia (60), Iranica, the _Deutsche Biographie_, the Korean encyclopedia     |
+| Institutional and web pages | 236     | 1,718        | 0                       | napoleon.org (97), the Deutsches Historisches Museum, the Imperial War Museums, the National Army Museum, national archives |
+
+About half the refs (4,074 of 8,347) point to the first two groups, where a sentence can be tied to a page or a chapter. The other half point to articles and web pages, which can be cited only as a whole or by a heading.
+
+The 182 Internet Archive books were checked on 23 December. All but two have searchable text, 152 have page-number data, and none is a lending-only item. So a page can be found for almost every sentence that rests on them; earlier rounds have done this many times.
+
+The _1914-1918-online_ encyclopedia is cited 479 times in 28 studies, all of the First World War and the Serbian Front. Its site turns away automated readers, and this project has decided not to try it again. Those refs can stay in the source lists, but the sentences that rest on them will need a source that can be read here.
+
+### By collection
+
+| Collection    | Studies | Sentences | Refs with a locator | Refs to books and numbered texts | Studies with no such source | Studies citing _1914-1918-online_ | Sections under 40 words |
+| ------------- | ------- | --------- | ------------------- | -------------------------------- | --------------------------- | --------------------------------- | ----------------------- |
+| Rome          | 27      | 1,277     | 55%                 | 76%                              | 0                           | 0                                 | 66                      |
+| Alexander     | 12      | 571       | 56%                 | 59%                              | 0                           | 0                                 | 20                      |
+| Napoleon      | 46      | 1,930     | 19%                 | 29%                              | 16                          | 0                                 | 212                     |
+| Serbian Front | 14      | 432       | 2%                  | 20%                              | 5                           | 14                                | 110                     |
+| World War I   | 17      | 937       | 11%                 | 20%                              | 4                           | 14                                | 5                       |
+| World War II  | 30      | 1,573     | 16%                 | 37%                              | 6                           | 0                                 | 36                      |
+| Other         | 67      | 3,745     | 45%                 | 70%                              | 0                           | 0                                 | 86                      |
+
+The share is an average over the studies in each collection. Across all 213 studies, 62 rest three-quarters or more on books and numbered texts, 42 between half and three-quarters, 36 between a quarter and half, and 73 less than a quarter.
+
+The 31 studies with no book or numbered text among their sources are: Rivoli, the Pyramids, Acre, Aboukir, Marengo, Jena–Auerstedt, Eylau, Aspern-Essling, Wagram, Borodino, Maloyaroslavets, Lützen, Dresden, Hanau, La Rothière, Ligny, Belgrade 1915, the Serbian retreat, Kajmakčalan, Monastir, Dobro Pole, the Marne, Second Ypres, the Brusilov offensive, Megiddo, El Alamein, France 1940, the Battle of the Atlantic, Bagration, Market Garden and the Bulge.
+
+Almost all of them already have a diagram drawn from a book that was read page by page in the diagram round: Dodge's _Napoleon_ for the Napoleonic studies, Buchan and the British official history for the First World War and Macedonia, and the American and British official histories on HyperWar for the Second World War. Those books can serve the citation pass too, so the weakest collections are less work than the table suggests.
+
+## Brief sections
+
+Of the 2,982 sections, 1,186 have fewer than 60 words and 535 fewer than 40. The averages run from 49 words for the lessons to 137 for the chronology. The Napoleonic and Serbian Front studies have the most short sections (212 and 110 under 40 words), because they were written early and briefly. Expanding them goes naturally with the citation pass, since the pages being read for each sentence are the material for a longer one.
+
+## Modern scholarship
+
+A rough count by date in the source titles finds that 157 studies list no work published since 1945 other than reference articles. Many of their sources are modern websites with no date in the title, so the count is only a pointer. Even so, the sources are mostly ancient and nineteenth- and early twentieth-century texts, official histories and encyclopedias. Modern monographs are mostly under copyright and cannot be read here, so contrasting scholarship will have to come from open-access journals, official histories and university repositories. Earlier rounds found such work for Korea, Japan, Turkey and Vietnam.
+
+## Commander profiles
+
+The 156 profiles name one source each and carry an annotated bibliography of several works (done in the bibliography round). Their fields (summary, approach, strength, limitation, legacy and the details) have no references at all. Citing them sentence by sentence is a separate job with a different shape and should get its own scan once the studies are done.
+
+## A worked example
+
+The chronology of Tuyutí cites Thompson at pp. 143–146, Centurión at pp. 115–119 and Schneider at pp. 28–33. Thompson's pages were read again on 23 December for the diagram. Six of its seven sentences can be pinned to them: the late signal gun and the attack along the whole line to p. 143, the allies under arms for a reconnaissance and the fighting on the left and in the centre to p. 144, and Resquín's cavalry to pp. 144–145. The seventh sentence says that "by half past four the Paraguayan army had been destroyed"; Thompson's p. 145 says the firing was over at 4 p.m. The half past four must come from Centurión or Schneider, and the pass would have to find which, or correct the sentence. That is the kind of thing sentence-level citation is for.
+
+## Proposed format
+
+Each section would gain a list of sentences, each with its own refs, in place of the single text:
+
+```json
+{
+  "title": "Chronological phases",
+  "evidence": "fact",
+  "sentences": [
+    {
+      "text": "Barrios’s men had to pass the forest in single file, and the signal gun was fired at half past eleven, two and a half hours late.",
+      "refs": [{ "source": 0, "locator": "p. 143" }]
+    },
+    {
+      "text": "The whole line attacked at once.",
+      "refs": [{ "source": 0, "locator": "p. 143" }]
+    }
+  ]
+}
+```
+
+- **The text** is the sentences joined, so search, the reading time and the text-only views keep working. A study converts all its sections at once; until then it keeps its section-level refs and shows as it does now.
+- **Rendering**: a small note number after each sentence, and under the section a numbered list giving the source and the page, linked to the full entry in the study's source list. Repeated notes are merged, so two sentences on p. 144 share one number.
+- **Checks**: every sentence has at least one ref. Refs to scanned books and numbered texts must have a locator, and a page locator must name pages (`p.` or `pp.`). Refs to articles and web pages may have a heading or none. A test counts converted studies, as the naming test did.
+- **Editions**: page numbers depend on the edition, and 68 of the 280 book sources do not name theirs in the title (for example the eight uses of Johnston's _The Corsican_). The pass would add place, publisher and year to every book it cites by page. A separate field is not needed.
+- **Source kinds**: an optional `kind` on each source (primary, official, scholarship or reference) would let the page and a test show the balance of a study's sources, and make the lack of contrasting scholarship visible. It can be filled in during the pass.
+
+## Proposed batches
+
+Batch C0 adds the format, the renderer, the checks and three pilots, one of each kind:
+
+- **Tuyutí**, whose sources are scanned books with page numbers;
+- **Cannae**, which rests on Polybius and Livy, cited by book and chapter on Perseus and in a translation;
+- **Marengo**, whose sources are all web pages, with Dodge's _Napoleon_, vol. 2, added from the diagram round.
+
+Then the studies by collection, about six to a batch, the strongest first so that the method is settled before the harder ones:
+
+| Batches | Collection    | Studies | Notes                                                                               |
+| ------- | ------------- | ------- | ----------------------------------------------------------------------------------- |
+| C1–C5   | Rome          | 26      | Classical texts on LacusCurtius and Perseus, Dodge                                  |
+| C6–C7   | Alexander     | 12      | Arrian, Curtius and Diodorus, Dodge                                                 |
+| C8–C18  | Other         | 66      | Many already cite scanned books, among them most of the coverage round's 24 studies |
+| C19–C26 | Napoleon      | 45      | Dodge's four volumes, Oman for the Peninsula; 16 studies need a book added          |
+| C27–C29 | World War I   | 17      | Buchan and the British official history; replaces the _1914-1918-online_ articles   |
+| C30–C31 | Serbian Front | 14      | Falls's Macedonia volumes, the _Times History_; replaces _1914-1918-online_         |
+| C32–C36 | World War II  | 30      | The official histories on HyperWar                                                  |
+
+That is 37 batches with C0, after which every study would cite sentence by sentence. The profiles would follow, after a scan of their own.
+
+## Decisions for you
+
+1. **Format.** Sentences with their own refs, as above (recommended), or markers inside the existing text. Markers would change less data but are hard to check and easy to break when the text is edited.
+2. **What a sentence needs.** Recommended: every sentence has a ref; any sentence with a number, a date, a quotation or a named decision needs one that gives a page or chapter; general sentences may rest on an article as a whole.
+3. **The _1914-1918-online_ articles.** Recommended: keep them in the source lists, but support each sentence with a source that can be read here.
+4. **Brief sections.** Recommended: expand the sections under 40 words in the same pass, from the pages being read, and only as far as those pages allow.
+5. **Contrasting scholarship.** Recommended: add an open-access modern work wherever a batch finds one, with no fixed quota, since most modern books cannot be read here.
+6. **Order.** Rome first, as above (recommended), or the weakest collections first.
+
+## What this scan did not do
+
+It did not read any study's sources beyond the Tuyutí example, so the shares above say where a page can be given, not whether every sentence is right. Sentence counts are approximate: they split on full stops followed by a capital. The modern-scholarship count reads dates from source titles only.

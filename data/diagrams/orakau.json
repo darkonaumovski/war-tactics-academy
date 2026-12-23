@@ -1,0 +1,1023 @@
+{
+  "slug": "orakau",
+  "after": "Cowan, The New Zealand Wars, vol. 1 (1922): \"Plan of the Battlefield of Orakau, showing disposition of the British troops, 31st March and 1st and 2nd April, 1864\" (p. 362), with the locality plan (p. 356)",
+  "scaleNote": "Laid out after the plan of the battlefield in Cowan, which marks the British posts round the pā, the sap, the two swamps and the line of the garrison's retreat. Cowan prints it sideways and gives it no scale and no north point. It is turned here so that Kihikihi lies to the left, to the west, as his text and his locality plan place it. The pā and the sap are drawn larger than the ground. The routes of the three columns on the first night come from the locality plan, which covers some five miles, and are shown only as directions.",
+  "sources": [
+    {
+      "title": "James Cowan, The New Zealand Wars: A History of the Maori Campaigns and the Pioneering Period, vol. 1 (Wellington: Government Printer, 1922)",
+      "url": "https://archive.org/details/newzealandwarshi01cowa",
+      "publisher": "Internet Archive",
+      "supplies": "Plan of the battlefield with the British dispositions (p. 362), locality plan with the routes of the columns (p. 356), plan of the pā after Captain Greaves (p. 364), and the account of the siege (pp. 358–394)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "reef",
+      "label": "Tea-tree swamp",
+      "points": [
+        [98, 174],
+        [183, 149],
+        [213, 225],
+        [353, 242],
+        [366, 319],
+        [387, 370],
+        [327, 438],
+        [208, 446],
+        [115, 412],
+        [85, 285]
+      ],
+      "labelAt": [190, 340],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Raupo swamp",
+      "points": [
+        [378, 404],
+        [463, 394],
+        [565, 395],
+        [616, 428],
+        [735, 438],
+        [812, 480],
+        [744, 531],
+        [574, 533],
+        [395, 540],
+        [349, 489]
+      ],
+      "labelAt": [700, 505],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "label": "Foot of the ridge",
+      "points": [
+        [149, 60],
+        [179, 123],
+        [208, 213],
+        [259, 232],
+        [353, 235],
+        [366, 293],
+        [378, 344],
+        [412, 377],
+        [480, 387],
+        [557, 383],
+        [591, 412],
+        [667, 425],
+        [735, 425]
+      ],
+      "labelAt": [870, 410],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        },
+        {
+          "source": 0,
+          "locator": "p. 385"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [327, 599],
+        [361, 550],
+        [446, 533],
+        [548, 530],
+        [667, 524],
+        [752, 524],
+        [829, 489],
+        [880, 438]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "points": [
+        [132, 591],
+        [102, 489],
+        [74, 370],
+        [65, 251],
+        [82, 149]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [374, 4],
+        [412, 72],
+        [463, 149],
+        [506, 230]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        },
+        {
+          "source": 0,
+          "locator": "p. 370"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Ōrākau pā",
+      "points": [[514, 258]],
+      "labelAt": [610, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan of the battlefield, p. 362"
+        },
+        {
+          "source": 0,
+          "locator": "pp. 363–365"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "The fort in the peach groves",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[514, 258]],
+          "labelAt": [514, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 363–365"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Carey, main body",
+          "points": [
+            [378, 9],
+            [417, 77],
+            [463, 153],
+            [490, 208]
+          ],
+          "labelAt": [330, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "locality plan, p. 356"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Blewitt",
+          "points": [
+            [710, 21],
+            [667, 89],
+            [633, 149],
+            [599, 200]
+          ],
+          "labelAt": [760, 40],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "locality plan, p. 356"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Blyth, by the Pūniu",
+          "points": [
+            [982, 540],
+            [956, 421],
+            [871, 319],
+            [769, 272],
+            [701, 275]
+          ],
+          "labelAt": [800, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "locality plan, p. 356"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Some three hundred men and about twenty women build an oblong earthwork, about 80 feet by 40, on a gentle slope among peach trees, with a ditch, a parapet bound with fern, covered pits inside and a post-and-rail fence round it. Rewi had wanted it nearer the forest. Surveyors at Kihikihi see the work through a theodolite on 30 March, and Carey sends out three columns: Blyth by a long night march across the Pūniu and back to the rear, the main body by the cart road, and Blewitt from Rangiaowhia (Cowan pp. 361–369)."
+    },
+    {
+      "title": "The first assaults",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[514, 258]],
+          "labelAt": [514, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "18th and Rangers",
+          "kind": "infantry",
+          "points": [
+            [438, 293],
+            [438, 251],
+            [463, 200]
+          ],
+          "labelAt": [250, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 370"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Two charges",
+          "points": [
+            [446, 217],
+            [476, 238],
+            [497, 251]
+          ],
+          "labelAt": [500, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 370–371"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The garrison is at morning prayers when the soldiers are seen. Rewi puts most of his men in the outer ditch and tells them to hold their fire. The 18th Royal Irish under Captain Ring and the Forest Rangers charge from the west and north-west. A volley at fifty yards stops them, and Ring falls mortally wounded by the ditch. A second charge, with a company of the 40th, fares no better. The east parapet and the north-west outwork are still unfinished (Cowan pp. 369–371)."
+    },
+    {
+      "title": "Investment",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[514, 258]],
+          "labelAt": [514, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 371–372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Haultain",
+          "kind": "infantry",
+          "points": [
+            [319, 167],
+            [361, 142],
+            [404, 133],
+            [446, 133],
+            [485, 142]
+          ],
+          "labelAt": [400, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Blewitt",
+          "kind": "infantry",
+          "points": [
+            [540, 167],
+            [591, 154],
+            [633, 150],
+            [659, 183],
+            [672, 221]
+          ],
+          "labelAt": [610, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "40th, Leslie",
+          "kind": "infantry",
+          "points": [
+            [506, 350],
+            [557, 342],
+            [616, 332],
+            [693, 303]
+          ],
+          "labelAt": [690, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Forest Rangers",
+          "kind": "infantry",
+          "points": [[786, 305]],
+          "labelAt": [800, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Guns",
+          "kind": "artillery",
+          "points": [[393, 314]],
+          "labelAt": [350, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Relief force",
+          "kind": "infantry",
+          "points": [[948, 145]],
+          "labelAt": [860, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 372–373"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sap",
+          "points": [
+            [419, 244],
+            [422, 232],
+            [451, 235],
+            [476, 234],
+            [476, 234]
+          ],
+          "labelAt": [450, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Carey gives up storming and surrounds the pā. Two Armstrong guns on the Karaponia ridge shell it from 350 yards, with little effect on the fern-bound earth. A sap is opened on the west side, about 120 yards out, first northwards and then east towards the redoubt. Von Tempsky's Rangers close the ring on the east. Māori reinforcements gather beyond the Manga-o-Hoi swamp more than a mile away and dance and fire, but cannot cross the open ground (Cowan pp. 371–373)."
+    },
+    {
+      "title": "The second day",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[514, 258]],
+          "labelAt": [514, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 374–377"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Haultain",
+          "kind": "infantry",
+          "points": [
+            [319, 167],
+            [361, 142],
+            [404, 133],
+            [446, 133],
+            [485, 142]
+          ],
+          "labelAt": [400, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Blewitt",
+          "kind": "infantry",
+          "points": [
+            [540, 167],
+            [591, 154],
+            [633, 150],
+            [659, 183],
+            [672, 221]
+          ],
+          "labelAt": [610, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "40th, Leslie",
+          "kind": "infantry",
+          "points": [
+            [506, 350],
+            [557, 342],
+            [616, 332],
+            [693, 303]
+          ],
+          "labelAt": [690, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Forest Rangers",
+          "kind": "infantry",
+          "points": [[786, 305]],
+          "labelAt": [800, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Simeon, 40th",
+          "kind": "infantry",
+          "points": [[607, 395]],
+          "labelAt": [640, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sap",
+          "points": [
+            [419, 244],
+            [422, 232],
+            [451, 235],
+            [476, 234],
+            [489, 235]
+          ],
+          "labelAt": [450, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sally",
+          "points": [
+            [531, 261],
+            [582, 278],
+            [642, 293]
+          ],
+          "labelAt": [690, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 374–375"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Fog hides the pā at dawn on 1 April, and Tupotahi asks the council to leave under its cover; it refuses. At noon the garrison charges out against the cordon on the east, the side from which they hope for relief, and is driven back with loss. Jackson's company brings the Rangers on that flank to a hundred. That night, with almost no lead left, the defenders fire pieces of apple wood, peach stones and the legs of iron pots (Cowan pp. 374–377)."
+    },
+    {
+      "title": "Grenades and the summons",
+      "units": [
+        {
+          "side": 1,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[514, 258]],
+          "labelAt": [514, 212],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 378–383"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Haultain",
+          "kind": "infantry",
+          "points": [
+            [319, 167],
+            [361, 142],
+            [404, 133],
+            [446, 133],
+            [485, 142]
+          ],
+          "labelAt": [400, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Blewitt",
+          "kind": "infantry",
+          "points": [
+            [540, 167],
+            [591, 154],
+            [633, 150],
+            [659, 183],
+            [672, 221]
+          ],
+          "labelAt": [610, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "40th, Leslie",
+          "kind": "infantry",
+          "points": [
+            [506, 350],
+            [557, 342],
+            [616, 332],
+            [693, 303]
+          ],
+          "labelAt": [690, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Forest Rangers",
+          "kind": "infantry",
+          "points": [[786, 305]],
+          "labelAt": [800, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gun and grenades",
+          "kind": "artillery",
+          "points": [[493, 238]],
+          "labelAt": [300, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 378"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Sap",
+          "points": [
+            [419, 244],
+            [422, 232],
+            [451, 235],
+            [476, 234],
+            [497, 239]
+          ],
+          "labelAt": [450, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 371"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "By the morning of 2 April the sap has reached the fence, a few yards from the north-west outwork. Hand-grenades are thrown over the parapet, and an Armstrong gun brought into the sap breaches the outwork. Cameron arrives at noon; 1,800 troops now surround the pā. He offers terms, and William Mair goes to the head of the sap to put them. The answer is that they will fight on for ever, and that if the men die the women and children must die too (Cowan pp. 378–383)."
+    },
+    {
+      "title": "The breakout",
+      "units": [
+        {
+          "side": 0,
+          "label": "Haultain",
+          "kind": "infantry",
+          "points": [
+            [319, 167],
+            [361, 142],
+            [404, 133],
+            [446, 133],
+            [485, 142]
+          ],
+          "labelAt": [400, 125],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Blewitt",
+          "kind": "infantry",
+          "points": [
+            [540, 167],
+            [591, 154],
+            [633, 150],
+            [659, 183],
+            [672, 221]
+          ],
+          "labelAt": [610, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 369"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "40th, Leslie",
+          "kind": "infantry",
+          "points": [
+            [506, 350],
+            [557, 342],
+            [616, 332],
+            [693, 303]
+          ],
+          "labelAt": [690, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Forest Rangers",
+          "kind": "infantry",
+          "points": [[786, 305]],
+          "labelAt": [800, 280],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 372"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Gabion cutters",
+          "kind": "infantry",
+          "points": [[424, 405]],
+          "labelAt": [300, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Breakout",
+          "points": [
+            [519, 268],
+            [519, 319],
+            [510, 370],
+            [485, 412],
+            [446, 451]
+          ],
+          "labelAt": [480, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 384–385"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [502, 251],
+            [510, 293]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At half past three the garrison comes out of the south-east angle in a silent, compact body, women and children in the middle. It makes for the dip at the lower end of the ridge, where a thin cordon of the 40th under Leslie stands below a scarped bank and other men are cutting manuka at the edge of the swamp. Raureti breaks through, and the rest follow. Troops on both sides fear to hit each other, which saves many (Cowan pp. 384–385)."
+    },
+    {
+      "title": "Pursuit to the Pūniu",
+      "units": [
+        {
+          "side": 0,
+          "label": "40th, Leslie",
+          "kind": "infantry",
+          "points": [
+            [506, 350],
+            [557, 342],
+            [616, 332],
+            [693, 303]
+          ],
+          "labelAt": [690, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "p. 385"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "To the Pūniu",
+          "points": [
+            [446, 451],
+            [395, 502],
+            [353, 553],
+            [315, 595]
+          ],
+          "labelAt": [270, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan of the battlefield, p. 362"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 385–388"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rangers and cavalry",
+          "points": [
+            [786, 319],
+            [778, 404],
+            [735, 480],
+            [667, 540],
+            [599, 587]
+          ],
+          "labelAt": [880, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 389"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The fugitives run through the manuka and raupo under fire from the ridge. The Rangers and the cavalry race south along the Ngamako spurs to head them off and follow them for several miles, some across the Pūniu. Rewi escapes unwounded with a guard of kinsmen; sixty men gather south of the river that night. Cowan counts about 160 of the garrison killed and half the survivors wounded. The British lose seventeen killed and fifty-two wounded (Cowan pp. 385–392)."
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "slug": "panipat-1761",
+  "after": "Sarkar, Fall of the Mughal Empire, vol. 2 (1934): the plans \"Battle of Panipat — 10 A.M.\" (p. 331) and \"Battle of Panipat — 2.30 P.M.\" (p. 339), with his key on p. 330",
+  "scaleNote": "Laid out after Sarkar's two plans of the battle of 14 January, which number every contingent of both armies and explain the numbers on p. 330. The plans are printed with north to the left; they are turned here so that north is at the top, the Maratha line facing south and the Durrani line facing north. They have no scale; Sarkar gives the Afghan line as seven miles long. The first three phases take place round the two entrenched camps, which lie beyond the top and bottom edges of the plans: Panipat and the Maratha camp to the north, the Durrani camp about three miles to the south. There they are shown only by their direction.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (Calcutta: M. C. Sarkar, 1934)",
+      "url": "https://archive.org/details/fall-of-the-mughal-empire-02",
+      "publisher": "Internet Archive",
+      "supplies": "The plans of the battle at 10 a.m. and 2.30 p.m. (pp. 331, 339) with their key (p. 330), and the account of the campaign and battle of Panipat (pp. 298–348)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "camp",
+      "label": "Abdali's tent",
+      "points": [[529, 586]],
+      "labelAt": [530, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+        },
+        {
+          "source": 0,
+          "locator": "p. 328"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Entrenchment and blockade",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maratha trenches round Panipat",
+          "kind": "infantry",
+          "points": [
+            [32, 5],
+            [952, 5]
+          ],
+          "labelAt": [500, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Durrani camp",
+          "kind": "infantry",
+          "points": [
+            [78, 593],
+            [925, 593]
+          ],
+          "labelAt": [300, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 301, 328"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Gardi night attack, 19 November",
+          "points": [
+            [465, 18],
+            [474, 285],
+            [483, 570]
+          ],
+          "labelAt": [390, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 302"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 4 November the Bhau decides to entrench and starve the Afghans out. He camps on a plain some six miles long south of Panipat, with the town inside his lines, a ditch sixty feet wide and twelve deep, and his guns on the rampart. Ahmad Shah fortifies a camp about three miles to the south with trenches and felled trees. For two months they skirmish between the camps; on 19 November the Gardi infantry attacks the Shah's camp by night and is driven out (Sarkar pp. 298–302)."
+    },
+    {
+      "title": "Night attack of the Rohillas",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maratha trenches round Panipat",
+          "kind": "infantry",
+          "points": [
+            [32, 5],
+            [952, 5]
+          ],
+          "labelAt": [500, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Durrani camp",
+          "kind": "infantry",
+          "points": [
+            [78, 593],
+            [925, 593]
+          ],
+          "labelAt": [300, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 301, 328"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Najib's Rohillas",
+          "points": [
+            [520, 570],
+            [529, 285],
+            [538, 18]
+          ],
+          "labelAt": [380, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 304–305"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 7 December, as the Maratha guns are going back to camp before sunset, Najib's Rohillas, 1,000 horse and 5,000 foot, fall on them and follow them to the trenches in the centre of the southern face. In the darkness of a moonless night their musketeers get inside and almost reach the market of the camp. Balwantrao Mehendale is killed driving them out. Sarkar calls it the turning point of the campaign: from then on everything goes against the Bhau (Sarkar pp. 304–306)."
+    },
+    {
+      "title": "The Maratha supplies fail",
+      "units": [
+        {
+          "side": 1,
+          "label": "Maratha trenches round Panipat",
+          "kind": "infantry",
+          "points": [
+            [32, 5],
+            [952, 5]
+          ],
+          "labelAt": [500, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 301"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Durrani camp",
+          "kind": "infantry",
+          "points": [
+            [78, 593],
+            [925, 593]
+          ],
+          "labelAt": [300, 560],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 301, 328"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Night patrols, 5,000 horse",
+          "points": [
+            [860, 561],
+            [888, 331],
+            [906, 55]
+          ],
+          "labelAt": [800, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 307–308"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Treasure party, 6 January",
+          "points": [
+            [3, 600],
+            [60, 595]
+          ],
+          "labelAt": [20, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 315"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Every night 5,000 Durrani horse under leaders like Shah Pasand Khan watch the Maratha camp and cut off every convoy and every party sent out for wood and fodder. On 17 December fresh Durrani horse surprise Govind Ballal's raiders beyond the Jumna, and the Bhau receives his head. A party of troopers carrying money from Delhi loses its way before dawn on 6 January, rides into the left wing of the Afghan camp and is cut down (Sarkar pp. 307–315)."
+    },
+    {
+      "title": "The Maratha attack",
+      "units": [
+        {
+          "side": 1,
+          "label": "Ibrahim Khan Gardi",
+          "kind": "infantry",
+          "points": [
+            [846, 121],
+            [761, 121]
+          ],
+          "labelAt": [805, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 328–329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Damaji",
+          "kind": "cavalry",
+          "points": [
+            [754, 121],
+            [695, 121]
+          ],
+          "labelAt": [690, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bhau, centre",
+          "kind": "cavalry",
+          "points": [
+            [596, 121],
+            [465, 121]
+          ],
+          "labelAt": [530, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 333"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sindhia",
+          "kind": "cavalry",
+          "points": [
+            [271, 125],
+            [179, 125]
+          ],
+          "labelAt": [225, 90],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 326–327"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Holkar",
+          "kind": "cavalry",
+          "points": [
+            [172, 125],
+            [124, 125]
+          ],
+          "labelAt": [115, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 326–327"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Barkhurdar",
+          "kind": "cavalry",
+          "points": [
+            [996, 299],
+            [914, 299]
+          ],
+          "labelAt": [950, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rohillas",
+          "kind": "infantry",
+          "points": [
+            [911, 374],
+            [722, 374]
+          ],
+          "labelAt": [820, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Shah Wali, centre",
+          "kind": "cavalry",
+          "points": [
+            [638, 374],
+            [435, 374]
+          ],
+          "labelAt": [535, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 321, 333"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Shuja",
+          "kind": "cavalry",
+          "points": [
+            [400, 374],
+            [345, 374]
+          ],
+          "labelAt": [370, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Najib",
+          "kind": "infantry",
+          "points": [
+            [310, 377],
+            [129, 377]
+          ],
+          "labelAt": [220, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Shah Pasand",
+          "kind": "cavalry",
+          "points": [
+            [115, 304],
+            [32, 304]
+          ],
+          "labelAt": [75, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 321"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Gardi charge",
+          "points": [
+            [802, 131],
+            [802, 322]
+          ],
+          "labelAt": [880, 230],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "points": [
+            [888, 152],
+            [934, 281]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 329"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bhau's charge",
+          "points": [
+            [531, 131],
+            [535, 331]
+          ],
+          "labelAt": [620, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 10 A.M.\", p. 331"
+            },
+            {
+              "source": 0,
+              "locator": "p. 333"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Starving, the Marathas march out an hour before dawn on 14 January. Ibrahim Khan Gardi, on the left, throws two battalions forward to hold Barkhurdar's Durranis and with the other seven, 6,300 men, falls on the Rohillas of Hafiz Rahmat and Dundi Khan. For three hours the Rohillas are pressed back and lose eight or nine thousand men. In the centre the Bhau charges the wazir Shah Wali Khan, and his line gives way. On the right Holkar and Sindhia do not attack, and Najib and Shah Pasand wait (Sarkar pp. 318–333)."
+    },
+    {
+      "title": "The Afghan reserve",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bhau's centre",
+          "kind": "cavalry",
+          "points": [
+            [593, 340],
+            [603, 377],
+            [575, 414],
+            [520, 414],
+            [509, 377],
+            [529, 340],
+            [593, 340]
+          ],
+          "labelAt": [430, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 336–340"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Gardis broken",
+          "kind": "infantry",
+          "points": [[787, 129]],
+          "labelAt": [800, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 332–333"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Sindhia",
+          "kind": "cavalry",
+          "points": [
+            [225, 193],
+            [170, 235]
+          ],
+          "labelAt": [200, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Holkar",
+          "kind": "cavalry",
+          "points": [
+            [69, 74],
+            [32, 115]
+          ],
+          "labelAt": [60, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Rohillas",
+          "kind": "infantry",
+          "points": [
+            [837, 414],
+            [759, 414]
+          ],
+          "labelAt": [800, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Wazir and reserve",
+          "kind": "cavalry",
+          "points": [
+            [653, 503],
+            [455, 503]
+          ],
+          "labelAt": [360, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "p. 337"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Najib",
+          "kind": "infantry",
+          "points": [
+            [267, 317],
+            [147, 317]
+          ],
+          "labelAt": [205, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Shah Pasand",
+          "kind": "cavalry",
+          "points": [
+            [143, 143],
+            [78, 248]
+          ],
+          "labelAt": [60, 270],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "p. 344"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Slave squadrons",
+          "points": [
+            [667, 432],
+            [612, 405]
+          ],
+          "labelAt": [700, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338–340"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [557, 474],
+            [557, 421]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338–340"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [451, 437],
+            [515, 405]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 338–340"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [69, 391],
+            [46, 304],
+            [23, 230]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Soon after noon Ahmad Shah, watching from his red tent, sends his guards to drive the fugitives back into the fight, 3,000 fresh men to the Rohillas and some 10,000 to the centre. Ibrahim Khan's battalions are almost wiped out. Three squadrons of his slave musketeers fire into the Bhau's division from three sides and wheel away, while Najib and Shah Pasand attack each time the wazir charges. The Bhau's men are pressed together into one dense mass (Sarkar pp. 332–340)."
+    },
+    {
+      "title": "Rout and massacre",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wazir and reserve",
+          "kind": "cavalry",
+          "points": [
+            [653, 503],
+            [455, 503]
+          ],
+          "labelAt": [360, 500],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Flight",
+          "points": [
+            [557, 359],
+            [538, 193],
+            [520, 18]
+          ],
+          "labelAt": [560, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 341–342"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Holkar",
+          "points": [
+            [51, 87],
+            [3, 28]
+          ],
+          "labelAt": [90, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "plan \"Battle of Panipat — 2.30 P.M.\", p. 339"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 343–345"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Pursuit",
+          "points": [
+            [465, 488],
+            [437, 304],
+            [409, 101]
+          ],
+          "labelAt": [380, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 345"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At a quarter past two Vishwasrao is shot dead. The Bhau has his body laid on an elephant, takes a horse and rides into the fight, and is not seen again. Less than an hour later the Maratha army has gone from the field like camphor, in the words of one account. The troops of Holkar and Sindhia flee. The pursuers kill the fugitives for miles, and the next morning the prisoners are beheaded in front of the Afghan tents (Sarkar pp. 341–348)."
+    }
+  ]
+}

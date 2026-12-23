@@ -1,0 +1,757 @@
+{
+  "slug": "kut",
+  "after": "Moberly, The Campaign in Mesopotamia, vol. 2 (1924), Map 19, \"To illustrate operations between 10th March & end of April 1916\"",
+  "scaleNote": "Laid out after Moberly's map of the Tigris from Kut to Shaikh Saad, with north at the top. It has a scale of ten miles, and the frame is about thirty miles from side to side. It marks the loop of the river round Kut, the relief battlefields at Shaikh Saad, the Wadi, Hanna, Fallahiya, Sannaiyat, Bait Isa and Dujaila, and the Turkish positions in green. The Turkish lines round Kut are drawn as the map gives them for the spring; the British lines inside the loop are too small to show at this scale and are drawn as one front across its neck. The retreat from Ctesiphon comes in from upstream, beyond the left edge.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "F. J. Moberly, The Campaign in Mesopotamia, 1914–1918, vol. 2 (London: HMSO, 1924)",
+      "url": "https://archive.org/details/campaigninmesopo02mobe",
+      "publisher": "Internet Archive",
+      "supplies": "Map 19 (in the pocket, the one folded map that can be read in this scan), and the account of the siege and the attempts at relief (pp. 155–465)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Tigris",
+      "points": [
+        [8, 282],
+        [48, 302],
+        [56, 363],
+        [93, 383],
+        [125, 351],
+        [161, 330],
+        [189, 347],
+        [197, 391],
+        [218, 411],
+        [246, 407],
+        [258, 379],
+        [246, 347],
+        [274, 326],
+        [322, 306],
+        [347, 294],
+        [359, 334],
+        [375, 306],
+        [395, 266],
+        [419, 238],
+        [451, 210],
+        [484, 189],
+        [520, 184],
+        [556, 169],
+        [605, 141],
+        [629, 101],
+        [665, 109],
+        [709, 89],
+        [766, 85],
+        [806, 113],
+        [838, 161],
+        [862, 226],
+        [887, 242],
+        [927, 270],
+        [959, 286],
+        [995, 262]
+      ],
+      "labelAt": [70, 265],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Shatt al Hai",
+      "points": [
+        [202, 415],
+        [197, 459],
+        [210, 508],
+        [230, 532],
+        [266, 528],
+        [314, 528],
+        [339, 572]
+      ],
+      "labelAt": [250, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Suwaikiya marsh",
+      "points": [
+        [242, 40],
+        [403, 32],
+        [564, 36],
+        [725, 40],
+        [693, 81],
+        [564, 89],
+        [403, 81],
+        [258, 81]
+      ],
+      "labelAt": [400, 45],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Suwada marsh",
+      "points": [
+        [306, 169],
+        [371, 133],
+        [435, 141],
+        [427, 193],
+        [371, 230],
+        [306, 218]
+      ],
+      "labelAt": [370, 180],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Umm al Baram",
+      "points": [
+        [605, 290],
+        [693, 270],
+        [806, 298],
+        [814, 363],
+        [725, 403],
+        [629, 403],
+        [596, 347]
+      ],
+      "labelAt": [700, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kut",
+      "points": [[226, 391]],
+      "labelAt": [225, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Shaikh Saad",
+      "points": [[959, 266]],
+      "labelAt": [935, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Wadi",
+      "points": [[834, 125]],
+      "labelAt": [860, 108],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hanna",
+      "points": [[733, 73]],
+      "labelAt": [760, 55],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Fallahiya",
+      "points": [[629, 89]],
+      "labelAt": [650, 70],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Bait Isa",
+      "points": [[512, 193]],
+      "labelAt": [560, 212],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Maqasis",
+      "points": [[363, 330]],
+      "labelAt": [335, 305],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Retreat to Kut",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 159–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "From Ctesiphon",
+          "points": [
+            [4, 282],
+            [52, 322],
+            [121, 351],
+            [185, 359]
+          ],
+          "labelAt": [100, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 155–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Nurettin follows",
+          "points": [
+            [4, 310],
+            [52, 351],
+            [113, 371]
+          ],
+          "labelAt": [80, 465],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 159–167"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "After Ctesiphon, where it lost about 4,600 men, Townshend's 6th Division retreats down the Tigris with Nurettin's army behind it and reaches Kut on 3 December. The town lies in a loop of the river, so only its northern side is open to attack. Townshend decides to stand there and block the river until the reinforcements arriving at Basra can relieve him. The cavalry is sent away downstream, and the Turks close the ring (Moberly pp. 155–169)."
+    },
+    {
+      "title": "Assaults on the town",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 171–181"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman lines",
+          "kind": "infantry",
+          "points": [
+            [173, 343],
+            [202, 314],
+            [242, 313],
+            [268, 347],
+            [274, 391],
+            [264, 435]
+          ],
+          "labelAt": [215, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 171–181"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Christmas Eve",
+          "points": [
+            [298, 302],
+            [274, 324],
+            [251, 345]
+          ],
+          "labelAt": [360, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 177–181"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [202, 306],
+            [214, 330],
+            [222, 348]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 171–173"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The defenders dig lines across the neck of the loop, with a mud fort at the north-east corner. The Turks attack in December and fail; on 20 December the garrison counts 9,185 effective combatants. On Christmas Eve the heaviest attack breaks into the fort and is thrown out again with severe loss. After that the besiegers settle down to starve the town (Moberly pp. 159–183)."
+    },
+    {
+      "title": "First relief attempt",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman lines",
+          "kind": "infantry",
+          "points": [
+            [173, 343],
+            [202, 314],
+            [242, 313],
+            [268, 347],
+            [274, 391],
+            [264, 435]
+          ],
+          "labelAt": [215, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 201"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Hanna",
+          "kind": "infantry",
+          "points": [
+            [697, 109],
+            [713, 93],
+            [729, 81]
+          ],
+          "labelAt": [680, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 267–271"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Aylmer",
+          "points": [
+            [999, 282],
+            [959, 270],
+            [911, 242],
+            [862, 193],
+            [838, 139],
+            [806, 114],
+            [766, 95]
+          ],
+          "labelAt": [905, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 207–275"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Aylmer must reach Kut before its food runs out: on 3 December Townshend had reported a month's full rations for his British troops and two months' for his Indians, and the relief is pressed on before all its troops have arrived. In January the relief force drives the Turks from Shaikh Saad and then from the Wadi, losing heavily in both, in cold and rain. On 21 January it attacks the Hanna position, a narrow front between the river and the Suwaikiya marsh, and is thrown back (Moberly pp. 207–275)."
+    },
+    {
+      "title": "Dujaila",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 313"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Es Sinn position",
+          "kind": "infantry",
+          "points": [
+            [347, 210],
+            [403, 274],
+            [435, 306],
+            [459, 347],
+            [459, 379],
+            [451, 411],
+            [427, 459]
+          ],
+          "labelAt": [520, 485],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 311"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dujaila redoubt",
+          "kind": "infantry",
+          "points": [[455, 409]],
+          "labelAt": [560, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 311"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Night march",
+          "points": [
+            [649, 226],
+            [613, 266],
+            [556, 306],
+            [508, 355],
+            [476, 399]
+          ],
+          "labelAt": [700, 482],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 315–323"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Reinforcements",
+          "points": [
+            [363, 334],
+            [403, 367],
+            [442, 399]
+          ],
+          "labelAt": [380, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 325–337"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On the night of 7 March Aylmer marches a strong force round the south of the Turkish right bank lines towards the Dujaila redoubt. It arrives at dawn and finds the Turks apparently surprised. But the orders call for a bombardment before the infantry advances, and the delay lets the Turks bring men across the river to man the line. The attack that follows fails, and the column marches back (Moberly pp. 311–347)."
+    },
+    {
+      "title": "Sannaiyat",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 365"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sannaiyat",
+          "kind": "infantry",
+          "points": [
+            [536, 129],
+            [556, 123],
+            [576, 118]
+          ],
+          "labelAt": [560, 100],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 379–391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Bait Isa lines",
+          "kind": "infantry",
+          "points": [
+            [476, 270],
+            [484, 226],
+            [500, 193]
+          ],
+          "labelAt": [330, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 407–419"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Gorringe",
+          "points": [
+            [790, 101],
+            [725, 89],
+            [669, 97],
+            [621, 106],
+            [588, 116]
+          ],
+          "labelAt": [770, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 373–391"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bait Isa, 17 April",
+          "points": [
+            [645, 210],
+            [580, 197],
+            [532, 195]
+          ],
+          "labelAt": [690, 245],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Map 19, \"Operations between 10th March & end of April 1916\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 407–419"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Gorringe, who took over from Aylmer on 11 March, takes the Hanna and Fallahiya positions on 5 April. Three times, on 6, 9 and 22 April, his men assault the Sannaiyat lines between the river and the marsh, and three times they fail in mud and floodwater. On the right bank Bait Isa is taken on 17 April and held against a heavy counter-attack, but the way to Kut stays closed. (Moberly pp. 357–437)."
+    },
+    {
+      "title": "Hunger and surrender",
+      "units": [
+        {
+          "side": 1,
+          "label": "Townshend",
+          "kind": "infantry",
+          "points": [
+            [197, 356],
+            [246, 352]
+          ],
+          "labelAt": [130, 400],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 441–459"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Ottoman lines",
+          "kind": "infantry",
+          "points": [
+            [173, 343],
+            [202, 314],
+            [242, 313],
+            [268, 347],
+            [274, 391],
+            [264, 435]
+          ],
+          "labelAt": [215, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 433"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Julnar",
+          "points": [
+            [621, 133],
+            [564, 165],
+            [500, 193],
+            [435, 230],
+            [395, 266],
+            [371, 300]
+          ],
+          "labelAt": [470, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 435–436"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "In Kut the rations are cut again and again, and many Indian soldiers refuse horseflesh until April. On the night of 24 April the steamer Julnar, loaded with food, tries to run up the river and is taken. Townshend is allowed to negotiate; Halil will not let the garrison go on parole. On 29 April Kut surrenders: 13,309 people, 3,248 of them followers. The siege had cost the garrison 3,776 casualties (Moberly pp. 433–459)."
+    }
+  ]
+}

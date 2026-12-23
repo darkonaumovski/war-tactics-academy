@@ -1,0 +1,868 @@
+{
+  "slug": "mexico-city-1847",
+  "after": "Smith, The War with Mexico (1919), vol. 2: the map \"A Part of the Valley of Mexico\" (p. 80), with his general map of the battles of September (p. 141) and the Mexican plans in The Other Side (1850)",
+  "scaleNote": "Laid out after Justin Smith's map of the southern part of the Valley of Mexico, with north at the top. It has a scale of five miles, and the frame is about twenty-five miles from side to side. It shows the lakes, El Peñón, the road round Lake Chalco, San Agustín, the Pedregal, Padierna, Churubusco, Chapultepec and the city with its gates. Molino del Rey is not named on it; it is placed after Smith's map of the September battles, about a thousand yards west of Chapultepec. The Mexican plans of El Peñón, Contreras and Churubusco in The Other Side confirm the works of the first two phases. At this scale the fighting of September is crowded into a few miles round the city.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Justin H. Smith, The War with Mexico, vol. 2 (New York: Macmillan, 1919)",
+      "url": "https://archive.org/details/warwithmexico02smituoft",
+      "publisher": "Internet Archive",
+      "supplies": "Maps of the Valley of Mexico (p. 80) and of the battles of Mexico (p. 141), and the account of the march and the battles from El Peñón to the occupation of the city (pp. 89–168)"
+    },
+    {
+      "title": "Ramón Alcaraz and others, The Other Side: or, Notes for the History of the War between Mexico and the United States, trans. Albert C. Ramsey (New York: John Wiley, 1850)",
+      "url": "https://archive.org/details/othersideornotes00alca",
+      "publisher": "Internet Archive",
+      "supplies": "Mexican plans of El Peñón, of Contreras (Padierna) and of Churubusco, bound between pp. 245 and 281"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake Texcoco",
+      "points": [
+        [380, 0],
+        [374, 25],
+        [418, 82],
+        [481, 113],
+        [513, 151],
+        [531, 183],
+        [544, 176],
+        [594, 148],
+        [670, 158],
+        [683, 139],
+        [657, 113],
+        [607, 95],
+        [588, 44],
+        [613, 0]
+      ],
+      "labelAt": [560, 90],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake Xochimilco",
+      "points": [
+        [301, 284],
+        [336, 290],
+        [342, 334],
+        [393, 384],
+        [443, 428],
+        [544, 422],
+        [594, 441],
+        [607, 485],
+        [576, 498],
+        [481, 510],
+        [431, 536],
+        [342, 510],
+        [317, 473],
+        [336, 422],
+        [330, 359],
+        [305, 315]
+      ],
+      "labelAt": [470, 518],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "label": "Lake Chalco",
+      "points": [
+        [695, 258],
+        [733, 284],
+        [859, 284],
+        [884, 347],
+        [872, 441],
+        [840, 536],
+        [796, 567],
+        [765, 573],
+        [733, 554],
+        [670, 510],
+        [626, 485],
+        [601, 391],
+        [657, 359],
+        [689, 309]
+      ],
+      "labelAt": [760, 380],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Pedregal",
+      "points": [
+        [135, 384],
+        [216, 372],
+        [254, 410],
+        [242, 454],
+        [198, 473],
+        [147, 460],
+        [135, 422]
+      ],
+      "labelAt": [195, 440],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        },
+        {
+          "source": 0,
+          "locator": "p. 101"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [960, 271],
+        [919, 270],
+        [761, 284],
+        [702, 258],
+        [639, 202],
+        [531, 183],
+        [418, 158],
+        [248, 98]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [919, 270],
+        [887, 384],
+        [875, 419],
+        [821, 551],
+        [765, 583],
+        [607, 491],
+        [511, 526],
+        [278, 495],
+        [228, 493]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [228, 493],
+        [235, 460],
+        [270, 391],
+        [261, 347],
+        [232, 315],
+        [229, 284],
+        [221, 171],
+        [216, 113]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [228, 493],
+        [135, 476],
+        [65, 454],
+        [78, 422],
+        [122, 362],
+        [189, 339],
+        [232, 316]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [100, 170],
+        [160, 142],
+        [204, 120]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Mexico",
+      "points": [[216, 113]],
+      "labelAt": [255, 72],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "El Peñón",
+      "points": [[506, 189]],
+      "labelAt": [500, 175],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        },
+        {
+          "source": 1,
+          "locator": "plan of El Peñón"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ayotla",
+      "points": [[761, 284]],
+      "labelAt": [760, 268],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "San Agustín",
+      "points": [[228, 493]],
+      "labelAt": [228, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Padierna",
+      "points": [[65, 454]],
+      "labelAt": [20, 485],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        },
+        {
+          "source": 1,
+          "locator": "plan of Contreras"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Churubusco",
+      "points": [[232, 316]],
+      "labelAt": [300, 345],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        },
+        {
+          "source": 1,
+          "locator": "plan of Churubusco"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chapultepec",
+      "points": [[100, 170]],
+      "labelAt": [130, 200],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        },
+        {
+          "source": 0,
+          "locator": "map \"Battles of Mexico\", p. 141"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tacubaya",
+      "points": [[97, 215]],
+      "labelAt": [20, 252],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Molino del Rey",
+      "points": [[75, 161]],
+      "labelAt": [15, 140],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "map \"Battles of Mexico\", p. 141"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Round the lakes",
+      "units": [
+        {
+          "side": 1,
+          "label": "Santa Anna",
+          "kind": "infantry",
+          "points": [[216, 113]],
+          "labelAt": [310, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 88–90"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Works at El Peñón",
+          "kind": "artillery",
+          "points": [[506, 192]],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 89"
+            },
+            {
+              "source": 1,
+              "locator": "plan of El Peñón"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Scott, from Puebla",
+          "points": [
+            [960, 272],
+            [919, 271],
+            [796, 280]
+          ],
+          "labelAt": [900, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 93–95"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Round Lake Chalco",
+          "points": [
+            [909, 284],
+            [891, 347],
+            [875, 419],
+            [821, 551],
+            [765, 583],
+            [607, 491],
+            [511, 526],
+            [278, 496],
+            [232, 495]
+          ],
+          "labelAt": [800, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"A Part of the Valley of Mexico\", p. 80"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 95–97"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Scott leaves Puebla in the first days of August with 10,738 men and cuts loose from the coast. The direct road to the capital passes El Peñón, a steep hill of rock seven miles from the city, covered with breastworks and guns. Scott looks at it and leaves it alone. Worth leads the army round the south side of Lake Chalco and past Lake Xochimilco to San Agustín, some ten miles south of Mexico, and Santa Anna has to turn his front (Smith pp. 88–98)."
+    },
+    {
+      "title": "Padierna and Churubusco",
+      "units": [
+        {
+          "side": 1,
+          "label": "Valencia",
+          "kind": "infantry",
+          "points": [
+            [68, 441],
+            [100, 450]
+          ],
+          "labelAt": [110, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 101–103"
+            },
+            {
+              "source": 1,
+              "locator": "plan of Contreras"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Convent and bridgehead",
+          "kind": "infantry",
+          "points": [
+            [229, 309],
+            [237, 324]
+          ],
+          "labelAt": [420, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 113–115"
+            },
+            {
+              "source": 1,
+              "locator": "plan of Churubusco"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Across the Pedregal",
+          "points": [
+            [228, 488],
+            [185, 454],
+            [135, 410],
+            [90, 422],
+            [75, 441]
+          ],
+          "labelAt": [330, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 103–109"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Worth",
+          "points": [
+            [270, 397],
+            [257, 353],
+            [240, 326]
+          ],
+          "labelAt": [370, 410],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 113–117"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Twiggs, Pillow",
+          "points": [
+            [103, 403],
+            [147, 347],
+            [189, 339],
+            [223, 321]
+          ],
+          "labelAt": [150, 355],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 111–117"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "General Valencia takes the Army of the North forward to Padierna, at the western edge of the lava field of the Pedregal, and will not come back when ordered. American brigades cross the Pedregal by night, and at dawn on 20 August fall on his camp from behind; the fight is over in seventeen minutes, as one of their officers remarked. In the afternoon the convent and the bridgehead of Churubusco, held among others by the San Patricio company of deserters, are stormed (Smith pp. 101–119)."
+    },
+    {
+      "title": "The armistice",
+      "units": [
+        {
+          "side": 1,
+          "label": "Santa Anna",
+          "kind": "infantry",
+          "points": [[216, 113]],
+          "labelAt": [310, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 133–137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Scott",
+          "kind": "infantry",
+          "points": [[100, 217]],
+          "labelAt": [190, 232],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 133"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "Scott stops on the road to the city. He wants a government that can sign a peace, not one that has fled, and an armistice is agreed on 24 August. Trist, the American commissioner, meets the Mexican commissioners, but the talks fail, and early in September the fighting begins again (Smith pp. 121–139)."
+    },
+    {
+      "title": "Molino del Rey",
+      "units": [
+        {
+          "side": 1,
+          "label": "Santa Anna",
+          "kind": "infantry",
+          "points": [[216, 113]],
+          "labelAt": [310, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Molino del Rey",
+          "kind": "infantry",
+          "points": [
+            [72, 154],
+            [79, 170]
+          ],
+          "labelAt": [200, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 141–143"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Álvarez's horse",
+          "kind": "cavalry",
+          "points": [
+            [53, 192],
+            [56, 221]
+          ],
+          "labelAt": [60, 292],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 143–145"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Worth",
+          "points": [
+            [100, 217],
+            [87, 189],
+            [78, 173]
+          ],
+          "labelAt": [190, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 143–145"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Told that cannon are being cast in the mill and foundry of Molino del Rey, west of Chapultepec, Scott sends Worth's division against it on 8 September. The buildings are almost a fortress and are held by several brigades, with 3,000 or 4,000 horse under Álvarez on the flank. The mill is taken after hard fighting; a few cannon moulds are found. The Americans lose 124 killed and 582 wounded, the Mexicans perhaps 2,000, and Álvarez's cavalry is beaten off without having been of use (Smith pp. 140–146)."
+    },
+    {
+      "title": "Chapultepec",
+      "units": [
+        {
+          "side": 1,
+          "label": "Santa Anna",
+          "kind": "infantry",
+          "points": [[216, 113]],
+          "labelAt": [310, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [[100, 170]],
+          "labelAt": [205, 172],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 149–151"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Pillow",
+          "points": [
+            [68, 164],
+            [84, 167],
+            [95, 169]
+          ],
+          "labelAt": [20, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 152–155"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Quitman",
+          "points": [
+            [100, 217],
+            [101, 195],
+            [100, 176]
+          ],
+          "labelAt": [170, 250],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 152–157"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The hill of Chapultepec, crowned by the old palace that houses the Military College, guards the causeways to the western gates. On 12 September the American guns shell it all day. On the 13th Pillow's division attacks from Molino del Rey on the west and Quitman's from Tacubaya on the south. The storming parties climb the walls with ladders, and the castle falls (Smith pp. 149–157)."
+    },
+    {
+      "title": "The gates",
+      "units": [
+        {
+          "side": 1,
+          "label": "Santa Anna",
+          "kind": "infantry",
+          "points": [[216, 113]],
+          "labelAt": [310, 130],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 158–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Quitman, to Belén",
+          "points": [
+            [106, 167],
+            [160, 144],
+            [198, 125]
+          ],
+          "labelAt": [260, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 158–159"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Worth, to San Cosme",
+          "points": [
+            [100, 164],
+            [116, 132],
+            [135, 113],
+            [160, 106]
+          ],
+          "labelAt": [60, 60],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "map \"Battles of Mexico\", p. 141"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 159–161"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "In the afternoon Quitman pushes along the Belén causeway and takes the garita of Belén, and Worth fights his way along the San Cosme causeway, through the houses, to the San Cosme gate, which falls at dusk. Scott had pretended to attack in the south, and Santa Anna kept his reserves at the southern gates. That night Santa Anna leaves the city with his army (Smith pp. 158–163)."
+    },
+    {
+      "title": "Entry and street fighting",
+      "units": [
+        {
+          "side": 0,
+          "label": "Scott, grand plaza",
+          "kind": "infantry",
+          "points": [[220, 113]],
+          "labelAt": [420, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 163"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [163, 106],
+            [191, 108],
+            [213, 112]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Santa Anna withdraws",
+          "points": [
+            [223, 101],
+            [223, 57],
+            [223, 6]
+          ],
+          "labelAt": [420, 20],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 163–165"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 14 September the Americans march in, and Scott rides into the grand plaza before the palace and the cathedral. Almost at once shots are fired on the troops from roofs and windows, and the fighting in the streets goes on into the next day. Santa Anna's army has gone, and the capital is in American hands (Smith pp. 163–168)."
+    }
+  ]
+}

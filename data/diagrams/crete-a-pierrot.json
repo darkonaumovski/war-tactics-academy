@@ -1,0 +1,890 @@
+{
+  "slug": "crete-a-pierrot",
+  "after": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue (1819), vol. 1: \"Plan du siège de la Crête à Pierrot par l'Armée Française\"",
+  "scaleNote": "Laid out after Lacroix's plan of the siege, with north at the top. The plan has a scale of one league, and the frame covers about two leagues from side to side. It marks the fort and the new redoubt beside it, the French divisions in their siege lines, Bourke's post at the ford, the batteries' lines of fire, the route of the garrison's escape, and the positions of Toussaint Louverture and Dessalines outside the ring. The marches of the first three phases, and Verrettes, lie partly beyond the frame and are shown only by their direction.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 1 (Paris: Pillet aîné, 1819), in French",
+      "url": "https://archive.org/details/mmoirespourser01lacr",
+      "publisher": "Internet Archive",
+      "supplies": "The plan of the siege of Crête-à-Pierrot, bound at the end of the volume"
+    },
+    {
+      "title": "Pamphile de Lacroix, Mémoires pour servir à l'histoire de la révolution de Saint-Domingue, vol. 2 (Paris: Pillet aîné, 1819), in French",
+      "url": "https://archive.org/details/mmoirespourser02lacr",
+      "publisher": "Internet Archive",
+      "supplies": "The march into the Cahos, the attacks and siege of Crête-à-Pierrot and the garrison's escape (pp. 147–171)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Artibonite",
+      "points": [
+        [5, 112],
+        [35, 130],
+        [30, 180],
+        [55, 240],
+        [100, 265],
+        [140, 235],
+        [175, 270],
+        [200, 310],
+        [230, 310],
+        [259, 266],
+        [282, 251],
+        [305, 259],
+        [309, 282],
+        [294, 305],
+        [282, 335],
+        [286, 373],
+        [301, 400],
+        [324, 404],
+        [336, 381],
+        [332, 343],
+        [328, 305],
+        [347, 293],
+        [366, 305],
+        [382, 343],
+        [391, 389],
+        [385, 442],
+        [385, 469],
+        [405, 473],
+        [427, 457],
+        [454, 457],
+        [468, 473],
+        [468, 511],
+        [450, 530],
+        [412, 526],
+        [393, 545],
+        [393, 572],
+        [412, 595]
+      ],
+      "labelAt": [110, 300],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Ester",
+      "points": [
+        [340, 82],
+        [410, 72],
+        [480, 90],
+        [560, 140],
+        [660, 150],
+        [750, 180],
+        [780, 270],
+        [860, 312],
+        [960, 305]
+      ],
+      "labelAt": [700, 125],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [0, 55],
+        [110, 100],
+        [220, 150],
+        [340, 195]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [430, 260],
+        [520, 210],
+        [600, 170],
+        [680, 150]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Morne de l'Acul",
+      "points": [
+        [600, 255],
+        [660, 245],
+        [710, 280],
+        [700, 330],
+        [640, 340],
+        [600, 305]
+      ],
+      "labelAt": [655, 270],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "Morne du Calvaire",
+      "points": [
+        [750, 420],
+        [830, 410],
+        [890, 440],
+        [860, 490],
+        [780, 490]
+      ],
+      "labelAt": [810, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Petite-Rivière",
+      "points": [[360, 202]],
+      "labelAt": [255, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "Crête-à-Pierrot",
+      "points": [[420, 328]],
+      "labelAt": [330, 378],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+        },
+        {
+          "source": 1,
+          "locator": "p. 149"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Into the Cahos",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 149"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Hardy and Rochambeau",
+          "points": [
+            [720, 5],
+            [780, 70],
+            [860, 150]
+          ],
+          "labelAt": [800, 40],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 149–150"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Debelle",
+          "points": [
+            [260, 10],
+            [320, 100],
+            [355, 180]
+          ],
+          "labelAt": [230, 60],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 150"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Leclerc means to follow Toussaint into the mountains of the Cahos, where his last stores of arms and powder are said to lie. The main entrance is covered by Crête-à-Pierrot, a closed redoubt on the right bank of the Artibonite above Petite-Rivière. On 2 March the divisions of Hardy and Rochambeau march into the Cahos from the north, while Debelle's division of 2,000 men sets out from Gonaïves for the Artibonite (Lacroix II pp. 149–150)."
+    },
+    {
+      "title": "The first attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 150"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Debelle",
+          "points": [
+            [355, 180],
+            [380, 250],
+            [410, 305]
+          ],
+          "labelAt": [470, 245],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 150"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Behind Petite-Rivière Debelle meets Dessalines's bands and chases them with the bayonet right up to the glacis. There the fugitives drop into the ditches and the steep banks along the river, unmasking the French, and the parapets pour out grape and musketry. Three or four hundred men fall; Debelle and his brigadier Devaux are badly wounded. The division falls back under an artillery officer, Pambour (Lacroix II pp. 150–151)."
+    },
+    {
+      "title": "Verrettes",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 155"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Boudet, to Verrettes",
+          "points": [
+            [990, 595],
+            [810, 585],
+            [620, 595]
+          ],
+          "labelAt": [850, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 151–153"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Leclerc sends Boudet's division from Port-au-Prince, with Lacroix commanding it, to join Debelle's men on the Artibonite. On 9 March it reaches Verrettes, south of this frame, and finds in the burned town eight hundred whites murdered by Dessalines's order the day before. A deserter from Toussaint's guard tells them that Toussaint himself was in Crête-à-Pierrot that morning and that it is now his chief depot (Lacroix II pp. 151–156)."
+    },
+    {
+      "title": "The second attack",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 159–160"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Boudet",
+          "points": [
+            [660, 595],
+            [560, 490],
+            [460, 390],
+            [430, 345]
+          ],
+          "labelAt": [700, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 158–159"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Dugua",
+          "points": [
+            [350, 195],
+            [380, 260],
+            [410, 310]
+          ],
+          "labelAt": [300, 270],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 160"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Boudet's division fords the Artibonite by night opposite Labadie and at dawn surprises the outlying camp within cannon shot of the fort. Again the fugitives drop into the ditches, again the redoubt fires grape, and Boudet is hit in the heel. Dugua's division from Petite-Rivière comes up too late and is shot down in its turn; Dugua is wounded twice and Leclerc is bruised. Boudet's division loses 480 men and Dugua's two or three hundred (Lacroix II pp. 158–161)."
+    },
+    {
+      "title": "The siege",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 163–165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Redoubt",
+          "kind": "artillery",
+          "points": [[452, 322]],
+          "labelAt": [505, 352],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boudet (Lacroix)",
+          "kind": "infantry",
+          "points": [
+            [332, 255],
+            [378, 238],
+            [393, 234],
+            [431, 221]
+          ],
+          "labelAt": [235, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hardy",
+          "kind": "infantry",
+          "points": [
+            [504, 234],
+            [535, 280],
+            [569, 328]
+          ],
+          "labelAt": [640, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 162–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rochambeau",
+          "kind": "infantry",
+          "points": [
+            [452, 442],
+            [493, 408],
+            [534, 375]
+          ],
+          "labelAt": [610, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 162"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bourke",
+          "kind": "infantry",
+          "points": [
+            [320, 419],
+            [347, 450],
+            [374, 480]
+          ],
+          "labelAt": [250, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Dessalines",
+          "kind": "infantry",
+          "points": [
+            [695, 406],
+            [760, 398],
+            [820, 390]
+          ],
+          "labelAt": [790, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Rochambeau's assault",
+          "points": [
+            [520, 385],
+            [485, 355],
+            [458, 330]
+          ],
+          "labelAt": [640, 415],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Hardy cuts Dessalines off from the fort on the Morne Nolo. On 22 March Rochambeau arrives by the right bank, and the fort is invested: Lacroix with Boudet's and Dugua's men before Petite-Rivière, Hardy beyond the road to the Petits Cahos, Rochambeau with his left on the river, and Bourke at the ford the defenders had used to escape. Rochambeau silences a new redoubt on the summit with seven guns, tries to storm it, and loses three hundred men in its abatis (Lacroix II pp. 162–165)."
+    },
+    {
+      "title": "Bombardment",
+      "units": [
+        {
+          "side": 0,
+          "label": "Garrison",
+          "kind": "infantry",
+          "points": [[420, 328]],
+          "labelAt": [330, 330],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 166"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Redoubt",
+          "kind": "artillery",
+          "points": [[452, 322]],
+          "labelAt": [505, 352],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Boudet (Lacroix)",
+          "kind": "infantry",
+          "points": [
+            [332, 255],
+            [378, 238],
+            [393, 234],
+            [431, 221]
+          ],
+          "labelAt": [235, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hardy",
+          "kind": "infantry",
+          "points": [
+            [504, 234],
+            [535, 280],
+            [569, 328]
+          ],
+          "labelAt": [640, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 162–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rochambeau",
+          "kind": "infantry",
+          "points": [
+            [452, 442],
+            [493, 408],
+            [534, 375]
+          ],
+          "labelAt": [610, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 162"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bourke",
+          "kind": "infantry",
+          "points": [
+            [320, 419],
+            [347, 450],
+            [374, 480]
+          ],
+          "labelAt": [250, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Battery",
+          "kind": "artillery",
+          "points": [[365, 260]],
+          "labelAt": [330, 285],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Battery",
+          "kind": "artillery",
+          "points": [[481, 248]],
+          "labelAt": [500, 235],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Battery",
+          "kind": "artillery",
+          "points": [[553, 347]],
+          "labelAt": [610, 375],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 165"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "The French at last do what they should have done at first: they blockade the fort and bombard it. From 22 to 24 March their batteries and a mortar laid by Pétion fire on it without stop. Lacroix reckons that the place, with no more than a thousand or twelve hundred men inside, has already cost them more than 1,500. While the lines close in, the garrison's band plays the patriotic songs of the Republic, and the French soldiers ask themselves whose side they are on (Lacroix II pp. 164–166)."
+    },
+    {
+      "title": "The breakout",
+      "units": [
+        {
+          "side": 1,
+          "label": "Boudet (Lacroix)",
+          "kind": "infantry",
+          "points": [
+            [332, 255],
+            [378, 238],
+            [393, 234],
+            [431, 221]
+          ],
+          "labelAt": [235, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 163–164"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Hardy",
+          "kind": "infantry",
+          "points": [
+            [504, 234],
+            [535, 280],
+            [569, 328]
+          ],
+          "labelAt": [640, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 162–163"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rochambeau",
+          "kind": "infantry",
+          "points": [
+            [452, 442],
+            [493, 408],
+            [534, 375]
+          ],
+          "labelAt": [610, 460],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 162"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Bourke",
+          "kind": "infantry",
+          "points": [
+            [320, 419],
+            [347, 450],
+            [374, 480]
+          ],
+          "labelAt": [250, 440],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 164"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Repulsed",
+          "points": [
+            [410, 312],
+            [390, 282],
+            [375, 260]
+          ],
+          "labelAt": [320, 300],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 168–169"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Escape",
+          "points": [
+            [415, 350],
+            [412, 379],
+            [405, 440],
+            [392, 490],
+            [385, 540]
+          ],
+          "labelAt": [320, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "p. 169"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Toussaint's detachment",
+          "points": [
+            [210, 65],
+            [250, 130],
+            [290, 180]
+          ],
+          "labelAt": [180, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan du siège de la Crête à Pierrot par l'Armée Française\""
+            },
+            {
+              "source": 1,
+              "locator": "pp. 169–171"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Warned that Toussaint will strike his rear while the garrison sallies, Lacroix has abatis cut along his front. At eight in the evening of 24 March the garrison comes out against his line and is met by heavy fire. It turns back and cuts its way out past the extreme left of Rochambeau's division, leaving only its dead and wounded. Lacroix calls it a remarkable feat of arms: more than 12,000 men surrounded the fort, and its commander, Lamartinière, lost less than half his garrison (Lacroix II pp. 167–171)."
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "slug": "tuyuti",
+  "after": "Thompson, The War in Paraguay (1869), Plate I, \"Paso la Patria\", drawn by the author",
+  "scaleNote": "Laid out after Thompson's own map of the ground between the Paraná and the northern Estero Bellaco, at one inch to 4,000 yards. It is turned a quarter turn, so that north lies to the right and the allied advance runs from left to right. It marks the allied camp, the fields of 2 and 24 May, the woods of Potrero Sauce and Potrero Piris, Yataity Corá, Paso Gómez and Rojas, but no troops. The lines and the routes of the attacking columns are placed from his text. The landing of 16 April was made on the River Paraguay, to the west, beyond the map.",
+  "north": 98,
+  "sources": [
+    {
+      "title": "George Thompson, The War in Paraguay, with a Historical Sketch of the Country and its People (London: Longmans, Green, 1869)",
+      "url": "https://archive.org/details/warinparaguaywit00thom",
+      "publisher": "Internet Archive",
+      "supplies": "Plate I, \"Paso la Patria\", and the account of the crossing and of the battles of 2 and 24 May 1866 (pp. 128–148)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Paraná",
+      "points": [
+        [0, 0],
+        [17, 11],
+        [115, 23],
+        [161, 80],
+        [201, 195],
+        [224, 368],
+        [241, 597],
+        [0, 597]
+      ],
+      "labelAt": [110, 480],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "reef",
+      "label": "Esteros",
+      "points": [
+        [888, 217],
+        [918, 353],
+        [965, 435],
+        [988, 597],
+        [748, 597],
+        [742, 377],
+        [789, 353],
+        [807, 306],
+        [830, 247]
+      ],
+      "labelAt": [870, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "p. 141"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Palm forest",
+      "points": [
+        [648, 200],
+        [683, 270],
+        [695, 377],
+        [718, 494],
+        [730, 597],
+        [565, 597],
+        [588, 494],
+        [588, 406],
+        [577, 306],
+        [595, 200]
+      ],
+      "labelAt": [600, 585],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "pp. 134–135"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "wood",
+      "label": "Jungle",
+      "points": [
+        [888, 134],
+        [888, 201],
+        [850, 218],
+        [586, 201],
+        [615, 126],
+        [735, 115]
+      ],
+      "labelAt": [600, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "p. 141"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Northern Bellaco",
+      "points": [
+        [908, 172],
+        [912, 200],
+        [927, 270],
+        [941, 347],
+        [967, 435],
+        [988, 523],
+        [997, 575]
+      ],
+      "labelAt": [985, 110],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "river",
+      "label": "Southern Bellaco",
+      "points": [
+        [618, 124],
+        [595, 188],
+        [571, 247],
+        [560, 306],
+        [577, 341],
+        [568, 406],
+        [601, 435],
+        [603, 494],
+        [588, 553],
+        [577, 597]
+      ],
+      "labelAt": [330, 540],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [23, 11],
+        [161, 57],
+        [230, 161],
+        [287, 244],
+        [368, 253],
+        [460, 259],
+        [552, 267],
+        [643, 287],
+        [735, 299],
+        [839, 301],
+        [919, 310]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Itapirú",
+      "points": [[29, 11]],
+      "labelAt": [60, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "pp. 128–130"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paso la Patria",
+      "points": [[293, 244]],
+      "labelAt": [293, 210],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "pp. 128–129"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Potrero Sauce",
+      "points": [[867, 170]],
+      "labelAt": [760, 160],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "p. 141"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Paso Gómez",
+      "points": [[933, 300]],
+      "labelAt": [990, 260],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "pp. 140–142"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Yataity Corá",
+      "points": [[822, 388]],
+      "labelAt": [822, 365],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "Plate I, \"Paso la Patria\""
+        },
+        {
+          "source": 0,
+          "locator": "p. 143"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Into Paraguay",
+      "units": [
+        {
+          "side": 1,
+          "label": "López's army",
+          "kind": "infantry",
+          "points": [
+            [923, 253],
+            [941, 347],
+            [967, 435],
+            [988, 523]
+          ],
+          "labelAt": [890, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 132–134"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Allies take Paso la Patria",
+          "points": [
+            [40, 17],
+            [167, 69],
+            [230, 161],
+            [276, 230]
+          ],
+          "labelAt": [260, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 130–133"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 16 April 1866 Osorio lands 10,000 Brazilians on the bank of the River Paraguay, west of this map, and 10,000 Argentines follow. On the 18th the allies take Itapirú, and Mitre crosses. Bringing over their cavalry, guns and stores takes more than a fortnight. The fleet bombards Paso la Patria, and López, instead of defending its trench, pulls his army back behind the northern Estero Bellaco. The village is evacuated and burned on 23 April (Thompson pp. 129–134)."
+    },
+    {
+      "title": "Estero Bellaco",
+      "units": [
+        {
+          "side": 1,
+          "label": "López's army",
+          "kind": "infantry",
+          "points": [
+            [923, 253],
+            [941, 347],
+            [967, 435],
+            [988, 523]
+          ],
+          "labelAt": [890, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Flores, vanguard",
+          "kind": "infantry",
+          "points": [
+            [483, 190],
+            [477, 236],
+            [483, 282]
+          ],
+          "labelAt": [470, 160],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Plate I, \"Paso la Patria\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Allied army",
+          "kind": "infantry",
+          "points": [
+            [368, 184],
+            [379, 264],
+            [391, 345]
+          ],
+          "labelAt": [370, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 134"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Díaz, 5,000",
+          "points": [
+            [666, 368],
+            [586, 310],
+            [506, 253]
+          ],
+          "labelAt": [640, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Plate I, \"Paso la Patria\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 136"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Mitre",
+          "points": [
+            [391, 368],
+            [460, 356],
+            [494, 310]
+          ],
+          "labelAt": [470, 380],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At the end of April the allies entrench on the heights a mile north of Paso la Patria. Flores's vanguard camps on the south side of the southern Bellaco, its sentries a marsh away from the Paraguayans. On 2 May Díaz crosses with 4,000 foot and 1,000 horse, takes the vanguard's camp, its guns and Flores's own tent, and cuts up the Uruguayan battalions. He then presses on against the whole allied army, is outflanked by Mitre and falls back with heavy loss. Each side loses about 2,300 (Thompson pp. 134–137)."
+    },
+    {
+      "title": "The camp at Tuyutí",
+      "units": [
+        {
+          "side": 1,
+          "label": "López's army",
+          "kind": "infantry",
+          "points": [
+            [923, 253],
+            [941, 347],
+            [967, 435],
+            [988, 523]
+          ],
+          "labelAt": [890, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Plate I, \"Paso la Patria\""
+            },
+            {
+              "source": 0,
+              "locator": "pp. 141–142"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Osorio",
+          "kind": "infantry",
+          "points": [
+            [839, 198],
+            [781, 207],
+            [730, 224]
+          ],
+          "labelAt": [700, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Flores",
+          "kind": "infantry",
+          "points": [
+            [839, 270],
+            [816, 310],
+            [793, 345]
+          ],
+          "labelAt": [745, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 140–141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Argentines",
+          "kind": "infantry",
+          "points": [
+            [735, 368],
+            [722, 437],
+            [715, 506]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [494, 253],
+            [575, 259],
+            [655, 267]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "points": [
+            [506, 368],
+            [586, 379],
+            [666, 385]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 140"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 20 May the allies cross the southern Bellaco in three columns and camp at the edge of the palm forest, with Osorio's Brazilians on the left by Potrero Piris, Flores in the centre on the low ground and the Argentines on the right. About 45,000 men and 150 guns hold a front of three miles and build two redoubts. López's 25,000 hold the northern Bellaco from Gómez to Rojas behind trenches. He had meant to wait and send 10,000 men through the woods of Potrero Sauce into their rear; on 23 May he decides to attack (Thompson pp. 140–142)."
+    },
+    {
+      "title": "The signal gun",
+      "units": [
+        {
+          "side": 0,
+          "label": "Osorio",
+          "kind": "infantry",
+          "points": [
+            [839, 198],
+            [781, 207],
+            [730, 224]
+          ],
+          "labelAt": [700, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Flores",
+          "kind": "infantry",
+          "points": [
+            [839, 270],
+            [816, 310],
+            [793, 345]
+          ],
+          "labelAt": [745, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 140–141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Argentines",
+          "kind": "infantry",
+          "points": [
+            [735, 368],
+            [722, 437],
+            [715, 506]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Signal gun",
+          "kind": "artillery",
+          "points": [[928, 300]],
+          "labelAt": [985, 345],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Barrios",
+          "points": [
+            [862, 172],
+            [781, 144],
+            [701, 138],
+            [689, 172],
+            [735, 198]
+          ],
+          "labelAt": [700, 95],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "Plate I, \"Paso la Patria\""
+            },
+            {
+              "source": 0,
+              "locator": "p. 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Díaz",
+          "points": [
+            [919, 300],
+            [873, 293],
+            [827, 282]
+          ],
+          "labelAt": [880, 222],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Resquín",
+          "points": [
+            [839, 414],
+            [781, 419],
+            [735, 431]
+          ],
+          "labelAt": [930, 430],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 143"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "Barrios is to take 8,000 foot and 1,000 horse along the edge of the swamp to Potrero Piris against the allied left, Díaz 5,000 men against the centre, and Resquín 7,000 horse and 2,000 foot, hidden behind Yataity Corá, against the right. His men must file one by one through the jungle, and the gun at Paso Gómez fires at half past eleven instead of nine. The whole line attacks at once, but the allies happen to be under arms for a reconnaissance in force (Thompson pp. 143–144)."
+    },
+    {
+      "title": "Marsh and cavalry",
+      "units": [
+        {
+          "side": 0,
+          "label": "Osorio",
+          "kind": "infantry",
+          "points": [
+            [839, 198],
+            [781, 207],
+            [730, 224]
+          ],
+          "labelAt": [700, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Flores",
+          "kind": "infantry",
+          "points": [
+            [839, 270],
+            [816, 310],
+            [793, 345]
+          ],
+          "labelAt": [745, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 140–141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Argentines",
+          "kind": "infantry",
+          "points": [
+            [735, 368],
+            [722, 437],
+            [715, 506]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Díaz in the morass",
+          "kind": "infantry",
+          "points": [
+            [856, 253],
+            [845, 293],
+            [827, 327]
+          ],
+          "labelAt": [985, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 144"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Barrios, three times",
+          "points": [
+            [689, 172],
+            [735, 207],
+            [689, 172]
+          ],
+          "labelAt": [610, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 144"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Resquín's horse",
+          "points": [
+            [781, 437],
+            [712, 471],
+            [689, 437],
+            [689, 391]
+          ],
+          "labelAt": [760, 540],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 144–145"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Argentine reserves",
+          "points": [
+            [643, 356],
+            [678, 391],
+            [707, 414]
+          ],
+          "labelAt": [560, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 145"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "On the allied left the Brazilians are driven back to the Bellaco and come forward again three times. In the centre Díaz's men must cross a deep morass under the rifles and guns of Flores, and it fills with dead. On the right Resquín's cavalry scatters the Correntino horse and reaches the guns, losing half its men on the way, but is cut down by the Argentine reserves; none will surrender. By four o'clock the Paraguayan army is destroyed (Thompson pp. 144–145)."
+    },
+    {
+      "title": "Aftermath",
+      "units": [
+        {
+          "side": 1,
+          "label": "López's army",
+          "kind": "infantry",
+          "points": [
+            [923, 253],
+            [941, 347],
+            [967, 435],
+            [988, 523]
+          ],
+          "labelAt": [890, 545],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 146–147"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Osorio",
+          "kind": "infantry",
+          "points": [
+            [839, 198],
+            [781, 207],
+            [730, 224]
+          ],
+          "labelAt": [700, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Flores",
+          "kind": "infantry",
+          "points": [
+            [839, 270],
+            [816, 310],
+            [793, 345]
+          ],
+          "labelAt": [745, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 140–141"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Argentines",
+          "kind": "infantry",
+          "points": [
+            [735, 368],
+            [722, 437],
+            [715, 506]
+          ],
+          "labelAt": [690, 490],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 141"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [],
+      "text": "Thompson counts 6,000 Paraguayan dead on the field and 7,000 wounded in the hospitals; the allies take only about 350 prisoners, all wounded. He puts the allied loss at over 8,000. López, who watched from a wood far behind, has his bands play all night and his newspaper calls it a glorious victory. Wounded men crawl in from the woods for days. Mitre had commanded the Argentines and left Flores and Osorio to fight their own parts of the field (Thompson pp. 145–147)."
+    }
+  ]
+}

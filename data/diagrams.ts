@@ -154,6 +154,13 @@ import adwa from "./diagrams/adwa.json" with { type: "json" };
 import kajmakcalan from "./diagrams/kajmakcalan.json" with { type: "json" };
 import serbianRetreat1915 from "./diagrams/serbian-retreat-1915.json" with { type: "json" };
 import liberationOfSerbia1918 from "./diagrams/liberation-of-serbia-1918.json" with { type: "json" };
+import orakau from "./diagrams/orakau.json" with { type: "json" };
+import tuyuti from "./diagrams/tuyuti.json" with { type: "json" };
+import imjinRiver1951 from "./diagrams/imjin-river-1951.json" with { type: "json" };
+import panipat1761 from "./diagrams/panipat-1761.json" with { type: "json" };
+import creteAPierrot from "./diagrams/crete-a-pierrot.json" with { type: "json" };
+import mexicoCity1847 from "./diagrams/mexico-city-1847.json" with { type: "json" };
+import kut from "./diagrams/kut.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -317,4 +324,11 @@ export const diagrams = [
   kajmakcalan,
   serbianRetreat1915,
   liberationOfSerbia1918,
+  orakau,
+  tuyuti,
+  imjinRiver1951,
+  panipat1761,
+  creteAPierrot,
+  mexicoCity1847,
+  kut,
 ];

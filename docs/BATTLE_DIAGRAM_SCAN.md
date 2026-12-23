@@ -359,3 +359,15 @@ With E4, every study with a complete plan in the source check has a diagram: 153
 - **The liberation of Serbia, 1918** on the same map. The armies on 30 September come from Falls's sketch 10, fitted by five towns, and the October advance follows Falls's text.
 
 The other five partial studies are left to the schematic: Jerusalem (the city walls only), Sedan (the ground, with no troops), Syrmia (the river and the frontier), the Drina in 1914 (part of the river) and Belgrade in 1915 (only a map of the whole country). With E5, 158 of 189 studies have a diagram, and 31 keep the schematic.
+
+**F1, done.** The seven studies of the coverage round with a plan. Side 0 is the first faction of each study: the British and colonial forces, the allies at Tuyutí, the United Nations Command, the Durrani Empire and its allies, Toussaint Louverture's army, the United States and the Ottoman Empire.
+
+- **Ōrākau** on Cowan's plan of the battlefield (p. 362), which marks the British posts from 31 March to 2 April and the line of the garrison's retreat. His locality plan (p. 356) gives the routes of the three columns, as directions only.
+- **Tuyutí** on Thompson's Plate I, turned a quarter turn so that the allies advance from left to right. The plate has no troops; the lines and the three columns of 24 May follow his text.
+- **The Imjin River** on Mossman's Map 34, which shows the brigade's sector at 0900 on 25 April. The positions of 22 to 24 April are placed from his text, and the last phase follows Map 32 as directions only.
+- **Panipat (1761)** on Sarkar's two plans of the battle, at 10 a.m. and 2.30 p.m., with his key to the numbered contingents. The three phases of the siege happen round the two camps beyond the plans and are shown as directions.
+- **Crête-à-Pierrot** on Lacroix's plan of the siege, with his account in volume 2. The plan marks the new redoubt, the batteries and Bourke's post at the ford; Verrettes and the marches into the Cahos lie beyond the frame.
+- **Mexico City** on Justin Smith's map of the Valley of Mexico. The plans in _The Other Side_ confirm the works at El Peñón, Padierna and Churubusco, and Molino del Rey is placed from Smith's map of the September battles. At this scale the fighting of September is crowded round the city.
+- **Kut** on Moberly's Map 19, from Kut to Shaikh Saad. The Turkish lines round the town are drawn as the map gives them for the spring, and the British lines in the loop as one front.
+
+With F1, 165 of 213 studies have a diagram.

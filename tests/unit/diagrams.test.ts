@@ -43,7 +43,7 @@ it("follows the study's phases and gives each phase a text equivalent", () => {
   }
 });
 
-it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to the schematic", () => {
+it("draws the battles of batches D0 to D10, E1 to E5 and F1 and leaves the others to the schematic", () => {
   expect(diagrams.map((d) => d.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -88,6 +88,7 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "constantinople",
     "coral-sea",
     "corunna-1809",
+    "crete-a-pierrot",
     "cynoscephalae",
     "dara",
     "dennewitz",
@@ -118,6 +119,7 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "hydaspes",
     "ilerda",
     "ilipa",
+    "imjin-river-1951",
     "imphal-kohima",
     "invasion-of-serbia-1915",
     "issus",
@@ -129,6 +131,7 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "katzbach",
     "kolubara",
     "kursk",
+    "kut",
     "la-rothiere",
     "lake-trasimene",
     "laon",
@@ -149,6 +152,7 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "meiktila-mandalay",
     "metaurus",
     "meuse-argonne",
+    "mexico-city-1847",
     "midway",
     "mohi",
     "monastir-1916",
@@ -160,7 +164,9 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "okinawa",
     "operation-michael",
     "operation-thursday",
+    "orakau",
     "panipat",
+    "panipat-1761",
     "passchendaele",
     "pearl-harbor",
     "persian-gate",
@@ -192,6 +198,7 @@ it("draws the battles of batches D0 to D10 and E1 to E5 and leaves the others to
     "toulon",
     "trebia",
     "tsushima",
+    "tuyuti",
     "tyre",
     "ulm",
     "vendemiaire",

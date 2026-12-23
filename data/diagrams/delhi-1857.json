@@ -1,0 +1,707 @@
+{
+  "slug": "delhi-1857",
+  "after": "Kaye and Malleson, History of the Indian Mutiny, vol. 4 (1897): \"Plan to illustrate the operations of the British Army before Dehli in the year 1857\"",
+  "scaleNote": "Laid out after the plan in Kaye and Malleson, drawn for the Government of India's State Papers, at four inches to a mile. It is printed with north to the left, with the Jumna along the top, and is kept that way here: the north arrow points left. The frame is about two and a half miles from side to side. The plan marks the ridge, the British camp behind it, the siege batteries, Ludlow Castle, the Sabzi Mandi and the city with its gates and bastions. The scan of the plan used here is the Wellcome Library's copy of the volume; the copy the study cites has it folded. Badli-ki-Serai, Najafgarh and the road from Meerut lie beyond the frame, and moves there are shown only by their direction.",
+  "north": 270,
+  "sources": [
+    {
+      "title": "John Kaye and G. B. Malleson, Kaye's and Malleson's History of the Indian Mutiny of 1857–8, vol. 4 (London: Longmans, Green, 1897), Wellcome Library copy",
+      "url": "https://archive.org/details/b28710782_0004",
+      "publisher": "Internet Archive",
+      "supplies": "The plan of the operations before Delhi (facing p. 18) and the composition of the assaulting columns (pp. 18–19)"
+    },
+    {
+      "title": "George Forrest, A History of the Indian Mutiny, vol. 1 (Edinburgh: Blackwood, 1904; reprint)",
+      "url": "https://archive.org/details/historyofindianm01geor",
+      "publisher": "Internet Archive",
+      "supplies": "The outbreak at Delhi, the siege and the assault and capture (pp. 37–152)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "river",
+      "label": "Jumna",
+      "points": [
+        [279, 32],
+        [355, 54],
+        [418, 88],
+        [481, 120],
+        [544, 101],
+        [607, 70],
+        [671, 57],
+        [734, 51],
+        [860, 32],
+        [955, 19]
+      ],
+      "labelAt": [330, 60],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Delhi",
+      "points": [
+        [589, 228],
+        [611, 196],
+        [664, 88],
+        [765, 82],
+        [898, 63],
+        [901, 183],
+        [898, 259],
+        [854, 310],
+        [854, 348],
+        [765, 363],
+        [671, 370],
+        [611, 354],
+        [595, 310]
+      ],
+      "labelAt": [830, 260],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "height",
+      "label": "The ridge",
+      "points": [
+        [102, 278],
+        [197, 310],
+        [291, 357],
+        [355, 379],
+        [418, 404],
+        [481, 436],
+        [544, 461],
+        [595, 493],
+        [582, 509],
+        [532, 487],
+        [468, 461],
+        [393, 430],
+        [323, 398],
+        [247, 373],
+        [165, 335],
+        [96, 297]
+      ],
+      "labelAt": [170, 330],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [291, 600],
+        [336, 544],
+        [393, 499],
+        [481, 474],
+        [589, 474],
+        [626, 404],
+        [671, 373]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "camp",
+      "label": "British camp",
+      "points": [[247, 417]],
+      "labelAt": [250, 470],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Palace",
+      "points": [[721, 120]],
+      "labelAt": [720, 105],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Kashmir Gate",
+      "points": [[592, 259]],
+      "labelAt": [705, 292],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Ludlow Castle",
+      "points": [[528, 313]],
+      "labelAt": [470, 362],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Sabzi Mandi",
+      "points": [[503, 512]],
+      "labelAt": [500, 545],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Lahore Gate",
+      "points": [[728, 373]],
+      "labelAt": [760, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Rising at Meerut and Delhi",
+      "units": [
+        {
+          "side": 1,
+          "label": "Bahadur Shah proclaimed",
+          "kind": "infantry",
+          "points": [
+            [607, 212],
+            [592, 259],
+            [611, 310],
+            [630, 351]
+          ],
+          "labelAt": [640, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 37–44"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Troopers from Meerut",
+          "points": [
+            [519, 13],
+            [595, 38],
+            [645, 82],
+            [709, 120]
+          ],
+          "labelAt": [560, 40],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 37–40"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Soon after dawn on 11 May the troopers who had mutinied at Meerut the day before ride into Delhi across the bridge of boats and go to the palace. The old king, Bahadur Shah, hesitates and then accepts them as their emperor. Europeans and Christians are killed in the streets and the palace; the magazine is defended and blown up by its own officers, and the cantonment north of the ridge is abandoned (Forrest pp. 37–50)."
+    },
+    {
+      "title": "The ridge",
+      "units": [
+        {
+          "side": 0,
+          "label": "Field force on the ridge",
+          "kind": "infantry",
+          "points": [
+            [304, 370],
+            [393, 398],
+            [475, 430],
+            [538, 468]
+          ],
+          "labelAt": [330, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 77–80"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rebels in the city",
+          "kind": "infantry",
+          "points": [
+            [607, 212],
+            [592, 259],
+            [611, 310],
+            [630, 351]
+          ],
+          "labelAt": [640, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 80"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "From Badli-ki-Serai, 8 June",
+          "points": [
+            [291, 600],
+            [317, 512],
+            [342, 411]
+          ],
+          "labelAt": [290, 560],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 71–77"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "Attacks on Hindu Rao's",
+          "points": [
+            [671, 379],
+            [595, 436],
+            [519, 449]
+          ],
+          "labelAt": [700, 470],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 80–115"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 8 June Barnard's force beats a rebel army at Badli-ki-Serai on the Karnal road and that afternoon occupies the ridge north of the city, with Hindu Rao's house as its most exposed post. The next day the rebels attack it, and through June and July they come out again and again against the ridge and the Sabzi Mandi. The British are too few to storm the city or to surround it (Forrest pp. 71–115)."
+    },
+    {
+      "title": "Nicholson and the siege train",
+      "units": [
+        {
+          "side": 0,
+          "label": "Field force on the ridge",
+          "kind": "infantry",
+          "points": [
+            [304, 370],
+            [393, 398],
+            [475, 430],
+            [538, 468]
+          ],
+          "labelAt": [330, 420],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 116–124"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Rebels in the city",
+          "kind": "infantry",
+          "points": [
+            [607, 212],
+            [592, 259],
+            [611, 310],
+            [630, 351]
+          ],
+          "labelAt": [640, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 121"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Nicholson's column",
+          "points": [
+            [51, 373],
+            [115, 386],
+            [184, 404]
+          ],
+          "labelAt": [30, 345],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 116–118"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "To Najafgarh, 25 August",
+          "points": [
+            [228, 449],
+            [203, 525],
+            [184, 600]
+          ],
+          "labelAt": [140, 520],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 121–124"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 7 August Nicholson rides into camp ahead of his movable column from the Punjab. On 25 August he marches out to catch a rebel force sent against the expected siege train, wades a flooded canal at Najafgarh and takes its guns at the bayonet, losing about a hundred men. No further attempt is made on the train, and on 3 September more than thirty heavy guns arrive in camp (Forrest pp. 116–124)."
+    },
+    {
+      "title": "Breaching batteries",
+      "units": [
+        {
+          "side": 1,
+          "label": "Defenders on the walls",
+          "kind": "infantry",
+          "points": [
+            [607, 212],
+            [592, 259],
+            [611, 310],
+            [630, 351]
+          ],
+          "labelAt": [640, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 131"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "No. 1",
+          "kind": "artillery",
+          "points": [[570, 348]],
+          "labelAt": [620, 370],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 126–127"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "No. 2",
+          "kind": "artillery",
+          "points": [[544, 291]],
+          "labelAt": [480, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "p. 128"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "No. 4",
+          "kind": "artillery",
+          "points": [[535, 259]],
+          "labelAt": [480, 262],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "p. 129"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "No. 3",
+          "kind": "artillery",
+          "points": [[570, 235]],
+          "labelAt": [560, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 129–130"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "The attack is made on the left, by the river, against the Mori, Kashmir and Water bastions. From 7 September the batteries are built by night, closer each time: No. 1 at 700 yards from the Mori bastion, No. 2 in front of Ludlow Castle at 500, No. 4 of mortars in the Kudsia Bagh, and No. 3 behind an old custom house 160 yards from the Water bastion. On the 11th the great breaching battery opens; by the 12th some fifty guns and mortars are firing on the city (Forrest pp. 124–131)."
+    },
+    {
+      "title": "The assault",
+      "units": [
+        {
+          "side": 1,
+          "label": "Defenders",
+          "kind": "infantry",
+          "points": [
+            [607, 212],
+            [592, 259],
+            [611, 310],
+            [630, 351]
+          ],
+          "labelAt": [640, 175],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 135–146"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "1st column",
+          "points": [
+            [519, 272],
+            [557, 275],
+            [587, 272]
+          ],
+          "labelAt": [440, 268],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 18–19"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 136–137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "2nd column",
+          "points": [
+            [544, 228],
+            [576, 222],
+            [604, 218]
+          ],
+          "labelAt": [440, 205],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 18–19"
+            },
+            {
+              "source": 1,
+              "locator": "p. 137"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "3rd column",
+          "points": [
+            [519, 297],
+            [557, 281],
+            [589, 264]
+          ],
+          "labelAt": [455, 322],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 138–139"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "4th column",
+          "points": [
+            [503, 509],
+            [570, 474],
+            [626, 436]
+          ],
+          "labelAt": [640, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Plan to illustrate the operations of the British Army before Dehli in the year 1857\", facing p. 18"
+            },
+            {
+              "source": 1,
+              "locator": "pp. 139–141"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Nicholson falls",
+          "points": [
+            [626, 348],
+            [664, 367],
+            [690, 367]
+          ],
+          "labelAt": [600, 400],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "pp. 143–145"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "At sunrise on 14 September five columns attack. The first two climb the breaches at the Kashmir and Water bastions with ladders under heavy fire. For the third, an explosion party blows in the Kashmir Gate; Salkeld and Burgess are mortally wounded laying and firing the charge. The fourth is thrown back at Kishanganj. Nicholson leads the first column along the walls towards the Lahore Gate and is shot through the chest in the narrow lane by the Burn bastion. At nightfall only part of the walls is held, at a cost of 66 officers and 1,104 men (Forrest pp. 131–147)."
+    },
+    {
+      "title": "Fighting through the city",
+      "units": [],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Magazine, 16 September",
+          "points": [
+            [607, 253],
+            [633, 209],
+            [652, 177]
+          ],
+          "labelAt": [560, 150],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Palace, 20 September",
+          "points": [
+            [645, 183],
+            [677, 152],
+            [709, 126]
+          ],
+          "labelAt": [800, 185],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Lahore Gate, 20 September",
+          "points": [
+            [671, 367],
+            [702, 370],
+            [724, 370]
+          ],
+          "labelAt": [720, 430],
+          "refs": [
+            {
+              "source": 1,
+              "locator": "p. 147"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "The rest of the city is taken day by day under the fire of the guns. The magazine is stormed at dawn on the 16th, and the rebels leave Kishanganj the same day. On the evening of the 19th the Burn bastion is surprised; the Lahore Gate and the Garstin bastion fall early next morning, and that afternoon the gates of the palace are blown in. The king is taken prisoner the next day. Nicholson dies of his wound on 23 September (Forrest pp. 147–149)."
+    }
+  ]
+}

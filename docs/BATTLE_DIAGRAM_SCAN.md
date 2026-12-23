@@ -371,3 +371,11 @@ The other five partial studies are left to the schematic: Jerusalem (the city wa
 - **Kut** on Moberly's Map 19, from Kut to Shaikh Saad. The Turkish lines round the town are drawn as the map gives them for the spring, and the British lines in the loop as one front.
 
 With F1, 165 of 213 studies have a diagram.
+
+**F2, done.** The three studies of the coverage round with a partial plan. Side 0 is the first faction of each study: Spain with Tlaxcala and Texcoco, Kamakura Japan and the British Empire.
+
+- **Tenochtitlan** on the plan of the city and lake that MacNutt reproduces from Keatinge's Bernal Díaz. It is a picture map, but it marks the causeways and the camps of Alvarado, Olid and Sandoval. The fighting inside the city follows Cortés's third letter and is conjectural.
+- **Hakata Bay** on Yamada's fold-out map of the stone walls, joined from two photographs. The walls are drawn as the warriors' line; the fleets are placed from Yamada's text, and Iki, Hirado and Takashima lie beyond the frame.
+- **The siege of Delhi** on Kaye and Malleson's plan of the operations before Delhi, from the Wellcome copy, which is printed with north to the left and is kept so. The text follows Forrest, whose first volume covers the whole siege; the columns of 14 September follow Kaye and Malleson as well.
+
+With F2, 168 of 213 studies have a diagram. The other 45 keep the schematic: the 31 left by decision in rounds D and E, and the 14 coverage studies with no plan.

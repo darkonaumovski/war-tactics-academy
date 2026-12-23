@@ -1,0 +1,782 @@
+{
+  "slug": "hakata-bay-1281",
+  "after": "Yamada, Ghenko, the Mongol Invasion of Japan (1916): \"Map showing remainders of the stone-walls in North Kiushu\"",
+  "scaleNote": "Laid out after Yamada's map of the stone walls round Hakata Bay, with north at the top. The map folds out and was photographed in two halves, which are joined here along the coast; the join is clean but may be a little out. A scale on the map gives one mile at Imazu, and the frame is about twelve miles from side to side. The map marks the walls, Shiga, Noko and Genkai, but no ships or troops. The fleets are placed from Yamada's text and are conjectural. Iki, Hirado and Takashima lie far to the west, beyond the frame, and the moves there are shown only by their direction.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Nakaba Yamada, Ghenko, the Mongol Invasion of Japan (London: Smith, Elder, 1916)",
+      "url": "https://archive.org/details/ghenkomongolinva00yamarich",
+      "publisher": "Internet Archive",
+      "supplies": "The map of the stone walls in North Kyushu, bound in two parts after p. 178, and the account of the invasion of 1281 (pp. 178–198)"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "land",
+      "label": "Shiga",
+      "points": [
+        [428, 86],
+        [464, 83],
+        [475, 115],
+        [471, 165],
+        [428, 169],
+        [425, 122]
+      ],
+      "labelAt": [455, 72],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "points": [
+        [471, 169],
+        [543, 179],
+        [607, 165],
+        [678, 108],
+        [750, 51],
+        [785, 26],
+        [850, 0],
+        [860, 8],
+        [800, 51],
+        [764, 86],
+        [714, 115],
+        [678, 136],
+        [643, 158],
+        [614, 201],
+        [593, 208],
+        [571, 192],
+        [500, 192],
+        [475, 185]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Noko",
+      "points": [
+        [336, 293],
+        [350, 301],
+        [361, 351],
+        [350, 379],
+        [318, 379],
+        [321, 336]
+      ],
+      "labelAt": [335, 278],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Genkai",
+      "points": [
+        [118, 122],
+        [143, 119],
+        [157, 136],
+        [143, 151],
+        [121, 144]
+      ],
+      "labelAt": [140, 108],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "coast",
+      "points": [
+        [14, 365],
+        [32, 322],
+        [21, 279],
+        [46, 229],
+        [71, 222],
+        [100, 243],
+        [136, 258],
+        [121, 293],
+        [118, 322],
+        [143, 358],
+        [200, 383],
+        [236, 379],
+        [250, 408],
+        [228, 422],
+        [186, 429],
+        [175, 465],
+        [214, 493],
+        [271, 508],
+        [328, 486],
+        [368, 443],
+        [428, 447],
+        [500, 458],
+        [585, 454],
+        [600, 415],
+        [614, 422],
+        [643, 451],
+        [685, 447],
+        [714, 408],
+        [735, 351],
+        [757, 322],
+        [793, 308],
+        [743, 279],
+        [743, 265],
+        [793, 236],
+        [800, 194],
+        [764, 151],
+        [714, 145],
+        [671, 147],
+        [643, 161]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Imazu",
+      "points": [[211, 390]],
+      "labelAt": [265, 418],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hakata",
+      "points": [[718, 443]],
+      "labelAt": [790, 455],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Hakozaki",
+      "points": [[764, 351]],
+      "labelAt": [905, 335],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Two fleets",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            },
+            {
+              "source": 0,
+              "locator": "p. 181"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "From Korea",
+          "points": [
+            [4, 22],
+            [107, 79],
+            [228, 151]
+          ],
+          "labelAt": [150, 30],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 178–180"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "label": "From China, via Hirado",
+          "points": [
+            [4, 236],
+            [18, 194]
+          ],
+          "labelAt": [100, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 178–179"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Kublai raises a new army, Yamada writes, of 100,000 Chinese and Mongols and 7,000 Koreans, in two parts. The eastern army, with 900 ships, is to sail from Korea; the southern army, with 2,600, from the ports of south China. They are to join forces, at Iki or at Hirado as Yamada's sources differ, and crush the Japanese with a single blow. Along the shore of Hakata Bay the warriors of Kyushu have built stone walls since the first invasion (Yamada pp. 178–179)."
+    },
+    {
+      "title": "The islands",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Tsushima and Iki taken",
+          "points": [
+            [4, 36],
+            [143, 94],
+            [300, 151],
+            [371, 179]
+          ],
+          "labelAt": [190, 75],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 180"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The eastern fleet does not wait for the other. It takes Tsushima and Iki, raiding Iki on 21 May, and when it comes in sight of the hills of Chikuzen its prows are hung with the bodies of the islanders. The southern fleet is held back for nearly a month: its commander, Alaqan, falls sick at the start and Atahai has to take his place, food spoils and sickness spreads (Yamada pp. 180–183)."
+    },
+    {
+      "title": "The wall",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            },
+            {
+              "source": 0,
+              "locator": "p. 181"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 181–182"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Eastern fleet",
+          "kind": "ships",
+          "points": [
+            [386, 179],
+            [414, 222],
+            [400, 272],
+            [371, 308]
+          ],
+          "labelAt": [500, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 180"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "points": [
+            [393, 279],
+            [428, 351],
+            [471, 408]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 182"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The invaders seize the small islands of Shiga and Noko at the mouth of the bay and anchor round them, five miles from the walls. Kamakura calls up the warriors of Kyushu, Shikoku and western Honshu, and the great families gather on the Hakata shore. For more than fifty days they keep the enemy from landing. The invaders build towers thirty feet high on their ships and shoot over the walls, and small parties get ashore here and there (Yamada pp. 180–182)."
+    },
+    {
+      "title": "Fighting on the water",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Ships chained together",
+          "kind": "ships",
+          "points": [
+            [386, 179],
+            [414, 222],
+            [400, 272],
+            [371, 308]
+          ],
+          "labelAt": [500, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 185–186"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Kusano",
+          "points": [
+            [428, 447],
+            [421, 379],
+            [411, 322]
+          ],
+          "labelAt": [520, 470],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 185"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Kōno Michiari",
+          "points": [
+            [271, 501],
+            [328, 422],
+            [364, 343]
+          ],
+          "labelAt": [330, 520],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 188–191"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "The Japanese do not wait behind the walls. Kusano Jirō rows out in daylight, loses an arm to a dart, lets down his mast onto a ship, boards it and burns it. Kōno Michiari camps in front of the wall, takes two boats out, cuts down his masts to bridge the gap and captures a ship and a high officer, though wounded in the shoulder and arm. The fleet chains its ships together and mounts catapults and bow-guns against the boats (Yamada pp. 185–191)."
+    },
+    {
+      "title": "The southern fleet",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Eastern fleet",
+          "kind": "ships",
+          "points": [
+            [386, 179],
+            [414, 222],
+            [400, 272],
+            [371, 308]
+          ],
+          "labelAt": [500, 170],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Southern fleet off Takashima",
+          "points": [
+            [328, 151],
+            [179, 179],
+            [21, 222],
+            [4, 236]
+          ],
+          "labelAt": [190, 215],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 183"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "At the end of June, by Yamada's account, the southern armada reaches the waters off Kyushu. Where the fleets met is not known: perhaps off Shiga, after which the newcomers moved west to Takashima off Hizen. Either way, more than 3,400 ships now lie along the coasts of Chikuzen and Hizen. The arrow shows only the direction of Takashima, which lies well beyond this map (Yamada p. 183)."
+    },
+    {
+      "title": "The typhoon",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Warriors on the wall",
+          "kind": "infantry",
+          "points": [
+            [318, 501],
+            [375, 468],
+            [428, 451],
+            [514, 458],
+            [596, 426],
+            [643, 447],
+            [685, 418],
+            [739, 361],
+            [764, 315]
+          ],
+          "labelAt": [560, 590],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 1,
+          "label": "Wrecked",
+          "points": [
+            [386, 208],
+            [300, 122],
+            [200, 79]
+          ],
+          "labelAt": [330, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 192–194"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [421, 243],
+            [500, 279],
+            [557, 329]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 192–194"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [386, 279],
+            [328, 236],
+            [264, 222]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 192–194"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Clouds gather one evening, the wind rises and a typhoon falls on the fleet. The chained ships are driven against each other, onto the rocks and the shore; the bodies float so thick that it seems one could walk on them. Yamada puts the loss at more than 70,000 men. Survivors drift to Takashima, and the admiral Fan Wenhu sails home with his ships, leaving the rest behind (Yamada pp. 192–195)."
+    },
+    {
+      "title": "Takashima",
+      "units": [
+        {
+          "side": 0,
+          "label": "Wall at Imazu",
+          "kind": "infantry",
+          "points": [
+            [125, 333],
+            [150, 379],
+            [193, 395],
+            [221, 385]
+          ],
+          "labelAt": [110, 335],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"Map showing remainders of the stone-walls in North Kiushu\", facing p. 178"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "To Takashima",
+          "points": [
+            [214, 401],
+            [107, 293],
+            [29, 222],
+            [4, 208]
+          ],
+          "labelAt": [230, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 196–198"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "When the storm has passed, the Japanese go out to clear the islands. At Takashima a band of 5,000 in 500 boats attacks the men left there under General Zhang Xi, who refuses to flee and dies fighting; the remnant, about 1,500, surrender. Yamada notes that the Chinese annals tell of many thousands taken to Hakata, the Mongols and Koreans killed and the southern Chinese kept as slaves (Yamada pp. 195–202)."
+    }
+  ]
+}

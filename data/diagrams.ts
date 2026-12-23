@@ -161,6 +161,9 @@ import panipat1761 from "./diagrams/panipat-1761.json" with { type: "json" };
 import creteAPierrot from "./diagrams/crete-a-pierrot.json" with { type: "json" };
 import mexicoCity1847 from "./diagrams/mexico-city-1847.json" with { type: "json" };
 import kut from "./diagrams/kut.json" with { type: "json" };
+import tenochtitlan1521 from "./diagrams/tenochtitlan-1521.json" with { type: "json" };
+import hakataBay1281 from "./diagrams/hakata-bay-1281.json" with { type: "json" };
+import delhi1857 from "./diagrams/delhi-1857.json" with { type: "json" };
 import cynoscephalae from "./diagrams/cynoscephalae.json" with { type: "json" };
 import pydna from "./diagrams/pydna.json" with { type: "json" };
 // Battle diagrams, one file per study; consumers validate with diagramSchema
@@ -331,4 +334,7 @@ export const diagrams = [
   creteAPierrot,
   mexicoCity1847,
   kut,
+  tenochtitlan1521,
+  hakataBay1281,
+  delhi1857,
 ];

@@ -1,0 +1,978 @@
+{
+  "slug": "tenochtitlan-1521",
+  "after": "\"A Plan of the City and Lake of Mexico\", from Keatinge's translation of Bernal Díaz, as reproduced in MacNutt's Letters of Cortes, vol. 2 (1908)",
+  "scaleNote": "Laid out after the old plan of the city and lake that MacNutt reproduces from Keatinge's Bernal Díaz, with north at the top. It has a scale of ten miles, and the frame is about twenty-five miles from side to side. It is a picture map rather than a survey: the lake is drawn as a ring and the city is too large. But it marks the causeways, the lake towns and the camps of the siege: Alvarado at Tacuba, Olid and the brigantines at Coyoacan, and Sandoval first at Iztapalapa and then at Tepeyac. The fighting inside the city is placed from Cortés's letter and is conjectural.",
+  "north": 0,
+  "sources": [
+    {
+      "title": "Hernán Cortés, Letters of Cortes, trans. and ed. Francis Augustus MacNutt, vol. 2 (New York and London: G. P. Putnam's Sons, 1908)",
+      "url": "https://archive.org/details/lettersofcorts02cortuoft",
+      "publisher": "Internet Archive",
+      "supplies": "\"A Plan of the City and Lake of Mexico\" (facing p. 12, after Keatinge's Bernal Díaz), and the third letter's account of the siege (pp. 54–129) with MacNutt's notes"
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "sea",
+      "label": "Lake",
+      "points": [
+        [334, 87],
+        [354, 54],
+        [404, 21],
+        [504, 8],
+        [570, 29],
+        [620, 62],
+        [653, 112],
+        [661, 170],
+        [666, 220],
+        [678, 253],
+        [653, 286],
+        [628, 336],
+        [603, 386],
+        [529, 411],
+        [487, 403],
+        [429, 394],
+        [388, 369],
+        [363, 386],
+        [354, 411],
+        [346, 394],
+        [321, 369],
+        [280, 344],
+        [246, 295],
+        [246, 220],
+        [255, 145],
+        [288, 95]
+      ],
+      "labelAt": [480, 120],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "sea",
+      "points": [
+        [346, 419],
+        [371, 398],
+        [404, 394],
+        [421, 423],
+        [404, 461],
+        [512, 461],
+        [603, 469],
+        [736, 461],
+        [769, 477],
+        [769, 552],
+        [736, 585],
+        [653, 577],
+        [529, 585],
+        [429, 577],
+        [388, 569],
+        [338, 544],
+        [329, 469]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "land",
+      "label": "Tenochtitlan",
+      "points": [
+        [280, 170],
+        [313, 162],
+        [346, 187],
+        [383, 220],
+        [388, 270],
+        [371, 311],
+        [350, 299],
+        [321, 286],
+        [288, 278],
+        [271, 237]
+      ],
+      "labelAt": [335, 290],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [336, 95],
+        [336, 170]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [336, 286],
+        [336, 411],
+        [367, 419],
+        [429, 419]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [234, 232],
+        [280, 235]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [246, 286],
+        [284, 261]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "road",
+      "points": [
+        [309, 365],
+        [334, 320]
+      ],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tacuba",
+      "points": [[226, 227]],
+      "labelAt": [215, 205],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Coyoacan",
+      "points": [[217, 374]],
+      "labelAt": [190, 405],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Iztapalapa",
+      "points": [[462, 411]],
+      "labelAt": [470, 395],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Tepeyac",
+      "points": [[354, 94]],
+      "labelAt": [395, 75],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Texcoco",
+      "points": [[736, 245]],
+      "labelAt": [735, 225],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Xochimilco",
+      "points": [[367, 593]],
+      "labelAt": [380, 575],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    },
+    {
+      "kind": "town",
+      "label": "Chalco",
+      "points": [[757, 544]],
+      "labelAt": [790, 520],
+      "refs": [
+        {
+          "source": 0,
+          "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+        }
+      ],
+      "confidence": "reconstructed"
+    }
+  ],
+  "phases": [
+    {
+      "title": "Round the lakes",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mexica",
+          "kind": "infantry",
+          "points": [[334, 232]],
+          "labelAt": [335, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 54–55"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Cortés",
+          "kind": "infantry",
+          "points": [[728, 241]],
+          "labelAt": [770, 260],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 58–59"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Circuit of the lakes",
+          "points": [
+            [749, 270],
+            [786, 419],
+            [773, 527],
+            [653, 593],
+            [379, 600],
+            [230, 403],
+            [217, 253],
+            [255, 112],
+            [404, 4],
+            [554, 4],
+            [720, 220]
+          ],
+          "labelAt": [600, 45],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 42–58"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "From Texcoco, on the eastern shore, Cortés wins or burns the towns round the lakes. In April he marches right round them, by Chalco, Xochimilco, Coyoacan and Tacuba, and back to Texcoco, to see where the city can be attacked. Meanwhile eight thousand men dig a canal half a league long to the lake, and on 28 April the thirteen brigantines are launched. His review counts 86 horsemen, 118 archers and musketeers, more than 700 foot and 18 guns (Cortés pp. 42–59)."
+    },
+    {
+      "title": "The ring closes",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mexica",
+          "kind": "infantry",
+          "points": [[334, 232]],
+          "labelAt": [335, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alvarado",
+          "kind": "infantry",
+          "points": [
+            [217, 245],
+            [234, 257]
+          ],
+          "labelAt": [200, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 60–64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Olid",
+          "kind": "infantry",
+          "points": [
+            [213, 361],
+            [234, 374]
+          ],
+          "labelAt": [140, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 61–65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sandoval",
+          "kind": "infantry",
+          "points": [
+            [446, 423],
+            [475, 432]
+          ],
+          "labelAt": [430, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Brigantines",
+          "kind": "ships",
+          "points": [
+            [288, 328],
+            [321, 340],
+            [354, 353]
+          ],
+          "labelAt": [330, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Aqueduct cut",
+          "points": [
+            [213, 253],
+            [207, 286],
+            [205, 307]
+          ],
+          "labelAt": [110, 330],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "points": [
+            [720, 249],
+            [587, 303],
+            [471, 328],
+            [379, 328]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 66–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 1,
+          "label": "Canoes",
+          "points": [
+            [504, 336],
+            [429, 311],
+            [379, 278]
+          ],
+          "labelAt": [500, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 67–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "text": "More than fifty thousand Tlaxcalans join the army. Cortés divides it into three: Alvarado to Tacuba, Olid to Coyoacan and Sandoval to Iztapalapa, each with Spaniards and tens of thousands of allies, while he takes the thirteen brigantines himself. Alvarado and Olid break the aqueduct that brings the city its fresh water. On the lake more than five hundred canoes come out against the brigantines; a land wind lets them sail through the fleet and drive it back into the city (Cortés pp. 60–68)."
+    },
+    {
+      "title": "Fighting for the canals",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mexica",
+          "kind": "infantry",
+          "points": [[334, 232]],
+          "labelAt": [335, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 74–84"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alvarado",
+          "kind": "infantry",
+          "points": [
+            [217, 245],
+            [234, 257]
+          ],
+          "labelAt": [200, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 60–64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Olid",
+          "kind": "infantry",
+          "points": [
+            [213, 361],
+            [234, 374]
+          ],
+          "labelAt": [140, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 61–65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sandoval",
+          "kind": "infantry",
+          "points": [
+            [446, 423],
+            [475, 432]
+          ],
+          "labelAt": [430, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Brigantines",
+          "kind": "ships",
+          "points": [
+            [288, 328],
+            [321, 340],
+            [354, 353]
+          ],
+          "labelAt": [330, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [238, 235],
+            [280, 235],
+            [305, 235]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 74–84"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Into the city",
+          "points": [
+            [336, 336],
+            [336, 303],
+            [336, 278]
+          ],
+          "labelAt": [420, 320],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 74–84"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "Day after day the Spaniards and their allies fight their way along the causeways and into the streets, taking the barricades and filling the broken bridges with stones and adobes so that the horsemen can move. At nightfall they go back to their camps, with the Mexica pressing hard on the rear. The next day the bridges have to be taken and filled again, and little else gets done (Cortés pp. 74–84)."
+    },
+    {
+      "title": "The Mexica counter-stroke",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mexica",
+          "kind": "infantry",
+          "points": [[334, 232]],
+          "labelAt": [300, 140],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 94–98"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alvarado",
+          "kind": "infantry",
+          "points": [
+            [217, 245],
+            [234, 257]
+          ],
+          "labelAt": [200, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 60–64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sandoval",
+          "kind": "infantry",
+          "points": [
+            [446, 423],
+            [475, 432]
+          ],
+          "labelAt": [430, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Towards the market",
+          "points": [
+            [336, 286],
+            [329, 245],
+            [321, 203]
+          ],
+          "labelAt": [400, 240],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 92–94"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 1,
+          "points": [
+            [309, 187],
+            [321, 241],
+            [333, 295],
+            [339, 336]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 94–96"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "A three-pronged push towards the great market of Tlatelolco goes well until one column passes a gap ten paces wide that it has filled only with wood and maize. The Mexica charge, the attackers flee, and the gap is full of drowning men; canoes come up the canals to take them alive. Cortés is seized and saved by his men, and is wounded in the leg. He counts thirty-five or forty Spaniards and more than a thousand allies killed; the captives are sacrificed on the temple at Tlatelolco in sight of Alvarado's camp (Cortés pp. 92–98)."
+    },
+    {
+      "title": "House by house",
+      "units": [
+        {
+          "side": 1,
+          "label": "Mexica",
+          "kind": "infantry",
+          "points": [[334, 232]],
+          "labelAt": [335, 150],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 109"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Alvarado",
+          "kind": "infantry",
+          "points": [
+            [217, 245],
+            [234, 257]
+          ],
+          "labelAt": [200, 275],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 60–64"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Olid",
+          "kind": "infantry",
+          "points": [
+            [213, 361],
+            [234, 374]
+          ],
+          "labelAt": [140, 340],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 61–65"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Sandoval",
+          "kind": "infantry",
+          "points": [
+            [446, 423],
+            [475, 432]
+          ],
+          "labelAt": [430, 450],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66"
+            }
+          ],
+          "confidence": "reconstructed"
+        },
+        {
+          "side": 0,
+          "label": "Brigantines",
+          "kind": "ships",
+          "points": [
+            [288, 328],
+            [321, 340],
+            [354, 353]
+          ],
+          "labelAt": [330, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "points": [
+            [280, 253],
+            [305, 249],
+            [321, 245]
+          ],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 107–109"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Demolishing the city",
+          "points": [
+            [371, 295],
+            [354, 270],
+            [342, 249]
+          ],
+          "labelAt": [470, 300],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 107–109"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "When the priests' promised victory does not come, the allies return in great numbers. Cortés changes his method: from now on every street that is won is levelled, the houses on both sides are pulled down, and what was water is filled in. With more than 150,000 warriors at his side, the city is taken piece by piece. Starving people come out at night to look for roots and herbs among the ruins (Cortés pp. 99–109)."
+    },
+    {
+      "title": "The last quarter",
+      "units": [
+        {
+          "side": 1,
+          "label": "Last defenders",
+          "kind": "infantry",
+          "points": [
+            [300, 178],
+            [321, 187]
+          ],
+          "labelAt": [270, 120],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 117–126"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Spaniards and allies",
+          "kind": "infantry",
+          "points": [
+            [280, 220],
+            [321, 216],
+            [371, 208]
+          ],
+          "labelAt": [470, 200],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 117–126"
+            }
+          ],
+          "confidence": "conjectural"
+        },
+        {
+          "side": 0,
+          "label": "Brigantines",
+          "kind": "ships",
+          "points": [
+            [288, 328],
+            [321, 340],
+            [354, 353]
+          ],
+          "labelAt": [330, 365],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "\"A Plan of the City and Lake of Mexico\", facing p. 12"
+            },
+            {
+              "source": 0,
+              "locator": "pp. 62, 66–68"
+            }
+          ],
+          "confidence": "reconstructed"
+        }
+      ],
+      "moves": [],
+      "text": "The defenders are pressed into the northern quarter of Tlatelolco, round the market. They drink the salt water of the lake. Cortés writes that more than fifty thousand have died of it, of hunger and of disease, and that their bodies were kept in the houses so that the besiegers would not see how desperate they were. Offers of peace come to nothing (Cortés pp. 117–126)."
+    },
+    {
+      "title": "The end",
+      "units": [
+        {
+          "side": 1,
+          "label": "Cuauhtemoc taken",
+          "kind": "ships",
+          "points": [[280, 145]],
+          "labelAt": [180, 110],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "pp. 127–128"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "moves": [
+        {
+          "side": 0,
+          "label": "Garci Holguín",
+          "points": [
+            [404, 129],
+            [346, 137],
+            [292, 145]
+          ],
+          "labelAt": [400, 175],
+          "refs": [
+            {
+              "source": 0,
+              "locator": "p. 127"
+            }
+          ],
+          "confidence": "conjectural"
+        }
+      ],
+      "text": "On 13 August, the feast of San Hipólito, canoes try to escape across the lake. The captain of a brigantine, Garci Holguín, overtakes one carrying people of rank; in it is Cuauhtemoc, the young ruler, who is brought to Cortés on a terrace by the lake. The fighting stops. Cortés counts seventy-five days from the beginning of the siege on 30 May (Cortés pp. 127–129)."
+    }
+  ]
+}

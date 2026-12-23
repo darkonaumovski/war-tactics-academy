@@ -444,6 +444,15 @@ export const wars: War[] = [
     "Spain lost its mainland colonies in South America; the new republics soon fell out over borders and constitutions.",
   ],
   [
+    "new-zealand-wars",
+    "New Zealand Wars",
+    "industrial",
+    "1845–1872",
+    "British and colonial forces fought Māori tribes over land and authority in the North Island, from the northern war of the 1840s to the campaigns of the 1860s.",
+    "Settlers wanted land that many tribes would not sell; disputed purchases such as Waitara and the rise of the King movement led to war.",
+    "The Waikato and other tribes lost great areas of land by confiscation, while the King movement held the country south of the Pūniu for a generation.",
+  ],
+  [
     "mexican-american",
     "Mexican–American War",
     "industrial",
@@ -469,6 +478,15 @@ export const wars: War[] = [
     "The United States fought the seceded Confederacy.",
     "Secession was fundamentally bound to the preservation of slavery.",
     "Union victory ended legal slavery; Reconstruction contested the meaning of freedom and citizenship.",
+  ],
+  [
+    "paraguayan",
+    "Paraguayan War",
+    "industrial",
+    "1864–1870",
+    "Paraguay under Francisco Solano López fought an alliance of Brazil, Argentina and Uruguay and was invaded, occupied and ruined.",
+    "In 1864 López seized a Brazilian steamer and invaded Mato Grosso, and in 1865 he attacked the Argentine province of Corrientes; the three states then allied against him.",
+    "López was killed in March 1870, and Paraguay was left occupied and devastated.",
   ],
   [
     "franco-prussian",
@@ -541,6 +559,15 @@ export const wars: War[] = [
     "The Viet Minh fought French colonial restoration in Indochina.",
     "Competing claims to independence and colonial authority escalated after 1945.",
     "The Geneva agreements ended French rule and provisionally divided Vietnam.",
+  ],
+  [
+    "korean",
+    "Korean War",
+    "modern",
+    "1950–1953",
+    "North Korea invaded the South; United Nations forces led by the United States and Chinese armies then fought for the peninsula, which stayed divided.",
+    "The governments in the north and south each claimed the whole peninsula; North Korea invaded in June 1950, and China entered the war in October when UN forces approached its border.",
+    "An armistice signed at Panmunjom (Panmunjeom) on 27 July 1953 left Korea divided near the 38th parallel.",
   ],
 ].map(([slug, name, eraId, period, summary, causes, consequences]) => ({
   slug,

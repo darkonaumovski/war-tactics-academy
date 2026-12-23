@@ -52,7 +52,7 @@ export const atlasRegions = [
   {
     id: "south-west-pacific",
     name: "South-east Asia and the South-west Pacific",
-    box: [95, -25, 165, 12],
+    box: [95, -48, 180, 12],
   },
   {
     id: "north-atlantic",

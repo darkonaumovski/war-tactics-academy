@@ -2071,6 +2071,142 @@ const mexicoCity1847Sources: Source[] = [
     publisher: "Internet Archive",
   },
 ];
+// Later wars and the south (coverage batch Y6): the campaigns share their
+// studies’ sources.
+const boyacaSources: Source[] = [
+  {
+    title:
+      "Daniel Florencio O’Leary, Bolívar y la emancipación de Sur América: memorias del general O’Leary, vol. 1, ed. R. Blanco-Fombona (Madrid: Sociedad Española de Librería, 1915), in Spanish",
+    url: "https://archive.org/details/bolvarylaemanc01olea",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Mariano Torrente, Historia de la revolución hispano-americana, vol. 2 (Madrid: León Amarita, 1830), in Spanish",
+    url: "https://archive.org/details/bub_gb_5-d5Gkwp1_4C",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "El general Simón Bolívar en la campaña de la Nueva Granada de 1819, a letter by a New Granadan attached to the staff, published by General Santander (Santa Fe: Nicomedes Lora, 1820), in Spanish",
+    url: "https://archive.org/details/elgeneralsimonbo00sant",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "[Richard Longeville Vowell], Campaigns and Cruises, in Venezuela and New Grenada, and in the Pacific Ocean, from 1817 to 1830 (London: Longman, 1831)",
+    url: "https://archive.org/details/campaignsandcru00vowegoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "José Manuel Restrepo, Historia de la revolución de la República de Colombia, vol. 2 (Besançon: José Jacquin, 1858), in Spanish",
+    url: "https://archive.org/details/historiadelarevo02rest",
+    publisher: "Internet Archive",
+  },
+];
+const orakauSources: Source[] = [
+  {
+    title:
+      "James Cowan, The New Zealand Wars: A History of the Maori Campaigns and the Pioneering Period, vol. 1 (Wellington: Government Printer, 1922)",
+    url: "https://archive.org/details/newzealandwarshi01cowa",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "James Edward Alexander, Bush Fighting: Illustrated by Remarkable Actions and Incidents of the Maori War in New Zealand (London: Sampson Low, 1873)",
+    url: "https://archive.org/details/bushfightingill01alexgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "George William Rusden, History of New Zealand, vol. 2 (London: Chapman and Hall, 1883)",
+    url: "https://archive.org/details/historyofnewzeal02rusdiala",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "John Eldon Gorst, The Maori King; or, The Story of Our Quarrel with the Natives of New Zealand (London: Macmillan, 1864)",
+    url: "https://archive.org/details/maorikingorstor00gorsgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Thomas Wayth Gudgeon, Reminiscences of the War in New Zealand (London: Sampson Low, 1879)",
+    url: "https://archive.org/details/reminiscenceswa00gudggoog",
+    publisher: "Internet Archive",
+  },
+];
+const tuyutiSources: Source[] = [
+  {
+    title:
+      "George Thompson, The War in Paraguay, with a Historical Sketch of the Country and its People (London: Longmans, Green, 1869)",
+    url: "https://archive.org/details/warinparaguaywit00thom",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Juan Crisóstomo Centurión, Memorias del coronel Juan Crisóstomo Centurión, ó sea reminiscencias históricas sobre la guerra del Paraguay, vol. 2 (Buenos Aires: J. A. Berra, 1894), in Spanish",
+    url: "https://archive.org/details/memoriasdelcoro01centgoog",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Louis Schneider, A guerra da tríplice alliança contra o governo da República do Paraguay (1864–1870), vol. 2, trans. Manoel Thomaz Alves Nogueira, with notes by J. M. da Silva Paranhos (Rio de Janeiro: H. Garnier, 1902), in Portuguese",
+    url: "https://archive.org/details/guerradatrplic02schnuoft",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "José Ignacio Garmendia, Recuerdos de la guerra del Paraguay, 3rd edn (Buenos Aires: J. Peuser, 1889), in Spanish",
+    url: "https://archive.org/details/recuerdosdelague00garmuoft",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "George Frederick Masterman, Seven Eventful Years in Paraguay: A Narrative of Personal Experience amongst the Paraguayans (London: Sampson Low, 1870)",
+    url: "https://archive.org/details/seveneventfulyea00mast",
+    publisher: "Internet Archive",
+  },
+];
+const imjin1951Sources: Source[] = [
+  {
+    title:
+      "Billy C. Mossman, Ebb and Flow, November 1950 – July 1951, United States Army in the Korean War (Washington: Center of Military History, 1990)",
+    url: "https://archive.org/details/DTIC_ADA232745",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "John J. McGrath, The Korean War: Restoring the Balance, 25 January – 8 July 1951, CMH Pub 19-9 (Washington: Center of Military History, 2001)",
+    url: "https://archive.org/details/CMHPub19-9",
+    publisher: "Internet Archive",
+  },
+  {
+    title:
+      "Emanuel Shinwell, Minister of Defence, statement on operations in Korea, House of Commons, 2 May 1951 (HC Deb vol. 487, cols 1189–1198)",
+    url: "https://api.parliament.uk/historic-hansard/commons/1951/may/02/korea-operations-1",
+    publisher: "UK Parliament, Hansard 1803–2005",
+  },
+  {
+    title:
+      "People’s Daily, 1 May 1951, front page: Xinhua communiqué from the Korean front of 30 April, in Chinese",
+    url: "https://zh.wikisource.org/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E5%A0%B1/1951/05/01",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "People’s Daily, 3 May 1951: Xinhua article on the spring offensive, in Chinese",
+    url: "https://zh.wikisource.org/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E5%A0%B1/1951/05/03",
+    publisher: "Wikisource",
+  },
+  {
+    title:
+      "Peng Dehuai, report on the work of the Chinese People’s Volunteers, 12 September 1953, in Chinese",
+    url: "https://zh.wikisource.org/wiki/%E9%97%9C%E6%96%BC%E4%B8%AD%E5%9C%8B%E4%BA%BA%E6%B0%91%E5%BF%97%E9%A1%98%E8%BB%8D%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%A0%B1%E5%91%8A",
+    publisher: "Wikisource",
+  },
+];
 export const campaignDetails: Record<string, CampaignDetails> = {
   "balkan-and-greek-campaign-of-335": {
     summary:
@@ -9214,5 +9350,259 @@ export const campaignDetails: Record<string, CampaignDetails> = {
       },
     ],
     sources: mexicoCity1847Sources,
+  },
+  "bolivar-s-new-granada-campaign-of-1819": {
+    summary:
+      "Bolívar’s march from the plains of Venezuela over the Andes into New Granada, from Mantecal in May to Santa Fe in August 1819.",
+    narrative: [
+      {
+        title: "A plan kept secret",
+        text: "Bolívar set out from Mantecal in late May with the army of the plains. Páez was to invade New Granada by Cúcuta at the same time and did not. The staff letter says that the plan was kept so secret that the Spaniards waited for the army on the easier roads.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 664–665, 679, 685" },
+          { source: 2, locator: "pp. 7–9" },
+        ],
+      },
+      {
+        title: "Over the Pisba",
+        text: "For a month the army waded through the flooded plains of Casanare. In four marches over the mountains, Bolívar wrote, it lost nearly all its transport and the cattle it drove with it. The British legion lost a quarter of its men. Vowell says that the army reached the valley of Sogamoso before the royalist commander knew it had crossed.",
+        evidence: "fact",
+        studies: ["boyaca"],
+        refs: [
+          { source: 0, locator: "pp. 666–668, 676" },
+          { source: 3, locator: "pp. 167–168" },
+        ],
+      },
+      {
+        title: "Barreiro waits",
+        text: "Torrente writes that Morillo had sent Barreiro, a young artillery officer, to command the division, and that he refused to hand over to the more experienced Calzada when the viceroy sent him. The patriot letter admits that the royalists made good their losses, paid their men well and lost only one deserter. Barreiro held strong positions and waited for help.",
+        evidence: "interpretation",
+        studies: ["boyaca"],
+        refs: [
+          { source: 1, locator: "pp. 533–535" },
+          { source: 2, locator: "pp. 5–6" },
+          { source: 0, locator: "pp. 673–674, 679" },
+        ],
+      },
+      {
+        title: "Vargas",
+        text: "On 25 July the royalists caught the patriots in the marsh of Vargas. Barreiro’s report says that despair gave the enemy unexampled courage. Both sides had heavy losses; Torrente claims that one company of grenadiers saved the royal army.",
+        evidence: "fact",
+        studies: ["boyaca"],
+        refs: [
+          { source: 0, locator: "pp. 677–679" },
+          { source: 1, locator: "pp. 535–536" },
+          { source: 3, locator: "pp. 168–169" },
+        ],
+      },
+      {
+        title: "Recruits in ponchos",
+        text: "Martial law brought in peasants in woollen ruanas who had never held a gun. Within days 800 of them were drilled into companies. Then Bolívar marched round Barreiro by night and entered Tunja, where the people clothed his army from the royal stores.",
+        evidence: "fact",
+        studies: ["boyaca"],
+        refs: [
+          { source: 0, locator: "pp. 680–681" },
+          { source: 2, locator: "pp. 6–7, 9–10" },
+        ],
+      },
+      {
+        title: "The bridge and the capital",
+        text: "At Boyacá the royal army surrendered almost whole. The viceroy left Santa Fe as soon as the news came, and many Spanish families fled on foot towards Honda. Bolívar entered the capital on 10 August and sent columns to the provinces, which went over without a fight.",
+        evidence: "fact",
+        studies: ["boyaca"],
+        refs: [
+          { source: 0, locator: "pp. 682–689" },
+          { source: 4, locator: "pp. 537–539" },
+          { source: 1, locator: "pp. 536–539" },
+        ],
+      },
+      {
+        title: "The prisoners",
+        text: "Bolívar proposed an exchange of prisoners to the viceroy. While he was away Santander had Barreiro and 38 officers shot in the main square on 11 October. O’Leary calls it a cowardly crime; Torrente lays it on Bolívar. The letter published by Santander praises Bolívar for never ordering a death.",
+        evidence: "interpretation",
+        studies: ["boyaca"],
+        refs: [
+          { source: 0, locator: "pp. 690–693" },
+          { source: 1, locator: "p. 536" },
+          { source: 2, locator: "p. 13" },
+        ],
+      },
+    ],
+    sources: boyacaSources,
+  },
+  "waikato-campaign-of-1863-1864": {
+    summary:
+      "The British invasion of the Waikato, the heart of the Māori King movement, from the crossing of the Mangatāwhiri in July 1863 to Ōrākau in April 1864.",
+    narrative: [
+      {
+        title: "The King and the press",
+        text: "The King movement chose Pōtatau te Wherowhero in 1857. In the Waikato the King’s newspaper and the government’s answered each other. On 24 March 1863 eighty armed Ngāti Maniapoto entered Te Awamutu and took away Gorst’s printing press, while Rewi Maniapoto sat nearby.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 145–147" },
+          { source: 3, locator: "pp. 336–341" },
+        ],
+      },
+      {
+        title: "Into the Waikato",
+        text: "On 12 July 1863 the first troops crossed the Mangatāwhiri. Military settlers were promised farms from the land that would be confiscated. On 20 November the army stormed Rangiriri and took many prisoners, whose fate the Māori did not forget.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 237, 245, 317" },
+          { source: 2, locator: "pp. 209–210" },
+        ],
+      },
+      {
+        title: "Rangiaowhia",
+        text: "In February 1864 the troops entered Rangiaowhia behind the Māori lines. Gudgeon tells that Colonel Nixon called on men in a house to surrender, was shot, and that the house was burned with its defenders.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 341–345" },
+          { source: 4, locator: "pp. 17–18" },
+        ],
+      },
+      {
+        title: "Ōrākau",
+        text: "At the end of March the tribes built a new fort near Kihikihi. It held for three days, and most of its people broke out when it could hold no longer.",
+        evidence: "fact",
+        studies: ["orakau"],
+        refs: [
+          { source: 0, locator: "pp. 355–397" },
+          { source: 1, locator: "pp. 159–174" },
+          { source: 2, locator: "pp. 204–209" },
+        ],
+      },
+      {
+        title: "The Pūniu line",
+        text: "The army stopped at the Pūniu and the King movement built new forts beyond it. The war turned to Tauranga. The government confiscated land up to the river and settled soldiers on it.",
+        evidence: "fact",
+        studies: ["orakau"],
+        refs: [
+          { source: 0, locator: "pp. 397–402" },
+          { source: 2, locator: "p. 210" },
+          { source: 1, locator: "p. 175" },
+        ],
+      },
+    ],
+    sources: orakauSources,
+  },
+  "allied-invasion-of-paraguay-of-1866": {
+    summary:
+      "The allied crossing into Paraguay in April 1866 and the battles at the Estero Bellaco and Tuyutí that destroyed López’s first army.",
+    narrative: [
+      {
+        title: "A war on the rivers",
+        text: "The war began on the rivers that were Paraguay’s only road to the sea. After its invasions of Brazil and Argentina had failed, Paraguay had to defend its own soil.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 25–26, 58–60, 76–80" },
+          { source: 2, locator: "pp. 1–2" },
+        ],
+      },
+      {
+        title: "Across the Paraná",
+        text: "In mid-April 1866 the allies crossed the Paraná and camped on its banks. López left his lines at Paso de la Patria without a fight.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 4, locator: "p. 132" },
+          { source: 2, locator: "pp. 2–4" },
+        ],
+      },
+      {
+        title: "Estero Bellaco",
+        text: "On 2 May Díaz surprised Flores’s vanguard and took four guns before reinforcements drove his men back. Flores blamed Mitre, who he said had refused to move the camp.",
+        evidence: "fact",
+        studies: ["tuyuti"],
+        refs: [
+          { source: 0, locator: "pp. 134–139" },
+          { source: 2, locator: "pp. 9–10" },
+        ],
+      },
+      {
+        title: "Tuyutí",
+        text: "On 24 May López attacked the allied camp with most of his army. Centurión calls the day the tomb of the finest army the nation had.",
+        evidence: "fact",
+        studies: ["tuyuti"],
+        refs: [
+          { source: 0, locator: "pp. 140–149" },
+          { source: 1, locator: "pp. 95–119" },
+          { source: 3, locator: "pp. 20–26" },
+        ],
+      },
+      {
+        title: "Paralysis",
+        text: "Instead of marching on, the allies stayed where they were for months. Paranhos asks why, and finds no reason that explains it. López rebuilt his army and fortified his lines towards Humaitá.",
+        evidence: "interpretation",
+        studies: ["tuyuti"],
+        refs: [
+          { source: 0, locator: "p. 150" },
+          { source: 2, locator: "p. 43" },
+          { source: 4, locator: "p. 133" },
+        ],
+      },
+    ],
+    sources: tuyutiSources,
+  },
+  "chinese-spring-offensive-of-1951": {
+    summary:
+      "The Chinese offensive of 22–30 April 1951 against the UN line north of Seoul, in which the British 29th Brigade fought on the Imjin and the Commonwealth brigade at Kapyong (Gapyeong).",
+    narrative: [
+      {
+        title: "Before the offensive",
+        text: "The Chinese had hoped for air support. Their engineers repaired airfields in North Korea, and American bombers struck them from 17 to 23 April. There would be no air cover. Peng planned to converge on Seoul with three army groups.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 0, locator: "pp. 378–381" },
+          { source: 1, locator: "pp. 16–17" },
+        ],
+      },
+      {
+        title: "The front gives way",
+        text: "The attack began on the night of 21–22 April. A South Korean division in the centre broke, and the British 27th Commonwealth Brigade, with Canadian and Australian battalions, stopped the Chinese at Kapyong (Gapyeong). In the west the Chinese crossed the Imjin.",
+        evidence: "fact",
+        studies: [],
+        refs: [
+          { source: 1, locator: "pp. 17–19" },
+          { source: 2, locator: "col. 1190" },
+        ],
+      },
+      {
+        title: "The Glosters",
+        text: "On the Imjin the 29th Brigade held for three days. Its left battalion was cut off on a hill near Solma-ri and, after attempts to relieve it failed, was destroyed.",
+        evidence: "fact",
+        studies: ["imjin-river-1951"],
+        refs: [
+          { source: 0, locator: "pp. 385–429" },
+          { source: 2, locator: "cols 1190–1191" },
+        ],
+      },
+      {
+        title: "Seoul holds",
+        text: "The Eighth Army fell back to a line north of Seoul by 28 April. The Chinese announced that they had destroyed more than 15,000 American, British and South Korean troops in eight days and retaken Kaesong (Gaeseong) and other towns.",
+        evidence: "fact",
+        studies: ["imjin-river-1951"],
+        refs: [{ source: 1, locator: "pp. 19–20" }, { source: 3 }],
+      },
+      {
+        title: "Two kinds of report",
+        text: "In London Shinwell gave the House the British casualties and Van Fleet’s guess of 70,000 Chinese losses. In Beijing the People’s Daily quoted an American news agency on the loss of the Glosters. Peng’s report of 1953 counts 190,000 enemy destroyed in all five offensives.",
+        evidence: "interpretation",
+        studies: ["imjin-river-1951"],
+        refs: [
+          { source: 2, locator: "cols 1191–1192" },
+          { source: 4 },
+          { source: 5 },
+        ],
+      },
+    ],
+    sources: imjin1951Sources,
   },
 };

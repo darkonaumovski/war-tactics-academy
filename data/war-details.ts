@@ -3165,6 +3165,7 @@ export const warDetails: Record<string, WarDetails> = {
       "The Andes from Venezuela to Upper Peru, the coast of Chile and Peru, and the plains of the Orinoco and the Río de la Plata.",
     developments: t(
       ["19 April 1810", "Caracas sets up its own government"],
+      ["25 July 1819", "Battle of the Pantano de Vargas"],
       ["7 August 1819", "Bolívar wins at Boyacá"],
       ["24 June 1821", "Bolívar wins at Carabobo"],
       [
@@ -3204,6 +3205,20 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://archive.org/details/memoriasdelgener02garc/page/488",
         publisher: "Internet Archive",
         note: "The victor’s own report, two days after the battle: short, clear and generous to his officers. Its figure for the enemy was contested by the other side.",
+      },
+      {
+        title:
+          "Daniel Florencio O’Leary, Bolívar y la emancipación de Sur América: memorias del general O’Leary, vol. 1, ed. R. Blanco-Fombona (Madrid: Sociedad Española de Librería, 1915), in Spanish",
+        url: "https://archive.org/details/bolvarylaemanc01olea",
+        publisher: "Internet Archive",
+        note: "The memoirs of an officer of Bolívar’s staff, built on his great collection of documents; this volume runs from the conquest to Boyacá and the shooting of the prisoners, which he condemns.",
+      },
+      {
+        title:
+          "Mariano Torrente, Historia de la revolución hispano-americana, vol. 2 (Madrid: León Amarita, 1830), in Spanish",
+        url: "https://archive.org/details/bub_gb_5-d5Gkwp1_4C",
+        publisher: "Internet Archive",
+        note: "The history of a Spanish royalist, written in Madrid within a few years of the events. It judges the patriot leaders harshly and its own generals hardly less so.",
       },
     ],
   },
@@ -3259,6 +3274,170 @@ export const warDetails: Record<string, WarDetails> = {
         url: "https://archive.org/details/memlieutgen02scotrich",
         publisher: "Internet Archive",
         note: "Scott’s own story, vain and informative. It reprints his dispatches on the landing, Cerro Gordo and the battles before the capital, and the long quarrel with his own government.",
+      },
+    ],
+  },
+  "new-zealand-wars": {
+    participants: [
+      "British Army and colonial forces",
+      "Māori King movement and its allies",
+      "Tribes that fought with the government",
+    ],
+    geography:
+      "The North Island: the far north, Taranaki, the Waikato basin and the Bay of Plenty.",
+    developments: t(
+      ["1845", "War in the far north"],
+      ["1857", "Pōtatau te Wherowhero is chosen as Māori King at Pukawa"],
+      ["1860", "War in Taranaki over the Waitara purchase"],
+      [
+        "24 March 1863",
+        "Rewi Maniapoto’s men carry off the government press at Te Awamutu",
+      ],
+      [
+        "12 July 1863",
+        "Cameron’s troops cross the Mangatāwhiri into the Waikato",
+      ],
+      ["20 November 1863", "Battle of Rangiriri"],
+      ["21 February 1864", "Rangiaowhia"],
+      ["31 March – 2 April 1864", "Siege of Ōrākau"],
+    ),
+    bibliography: [
+      {
+        title:
+          "James Cowan, The New Zealand Wars: A History of the Maori Campaigns and the Pioneering Period, vol. 1 (Wellington: Government Printer, 1922)",
+        url: "https://archive.org/details/newzealandwarshi01cowa",
+        publisher: "Internet Archive",
+        note: "The government’s own history of the wars, by a writer who grew up on the battlefield of Ōrākau and collected the stories of Māori and British veterans. This volume runs to 1864; it is long, generous to both sides and the fullest account in English.",
+      },
+      {
+        title:
+          "John Eldon Gorst, The Maori King; or, The Story of Our Quarrel with the Natives of New Zealand (London: Macmillan, 1864)",
+        url: "https://archive.org/details/maorikingorstor00gorsgoog",
+        publisher: "Internet Archive",
+        note: "The book of the government’s commissioner in the Waikato, written just after Rewi Maniapoto drove him out. It explains the King movement from close by.",
+      },
+      {
+        title:
+          "George William Rusden, History of New Zealand, vol. 2 (London: Chapman and Hall, 1883)",
+        url: "https://archive.org/details/historyofnewzeal02rusdiala",
+        publisher: "Internet Archive",
+        note: "A history that takes the side of the Māori against the colonial ministers, from the parliamentary papers. Partisan and well documented.",
+      },
+      {
+        title:
+          "James Edward Alexander, Bush Fighting: Illustrated by Remarkable Actions and Incidents of the Maori War in New Zealand (London: Sampson Low, 1873)",
+        url: "https://archive.org/details/bushfightingill01alexgoog",
+        publisher: "Internet Archive",
+        note: "A British general’s collection of actions of the war, close to the official reports. Useful for the army’s view, and for the admiration it could not hide.",
+      },
+    ],
+  },
+  paraguayan: {
+    participants: ["Paraguay", "Empire of Brazil", "Argentina", "Uruguay"],
+    geography:
+      "The rivers Paraná and Paraguay, the marshes of south-west Paraguay around Humaitá, and later the interior of the country.",
+    developments: t(
+      [
+        "November 1864",
+        "Paraguay seizes the Brazilian steamer Marquês de Olinda",
+      ],
+      [
+        "April 1865",
+        "Paraguayan troops take two Argentine steamers and invade Corrientes",
+      ],
+      [
+        "1 May 1865",
+        "Treaty of alliance between Brazil, Argentina and Uruguay",
+      ],
+      ["11 June 1865", "Battle of Riachuelo on the Paraná"],
+      ["April 1866", "The allies cross the Paraná into Paraguay"],
+      ["24 May 1866", "Battle of Tuyutí"],
+      ["22 September 1866", "The allies are repulsed at Curupayty"],
+      ["1 March 1870", "López is killed at Aquidabán"],
+    ),
+    bibliography: [
+      {
+        title:
+          "George Thompson, The War in Paraguay, with a Historical Sketch of the Country and its People (London: Longmans, Green, 1869)",
+        url: "https://archive.org/details/warinparaguaywit00thom",
+        publisher: "Internet Archive",
+        note: "The history by an officer of López’s engineers who saw most of the war from the Paraguayan side and is critical of López. Clear, technical and indispensable.",
+      },
+      {
+        title:
+          "Louis Schneider, A guerra da tríplice alliança contra o governo da República do Paraguay (1864–1870), vol. 2, trans. Manoel Thomaz Alves Nogueira, with notes by J. M. da Silva Paranhos (Rio de Janeiro: H. Garnier, 1902), in Portuguese",
+        url: "https://archive.org/details/guerradatrplic02schnuoft",
+        publisher: "Internet Archive",
+        note: "A German history of the war in Portuguese, whose Brazilian editor added notes from the returns of the allied armies. The notes often argue with the text and with Thompson.",
+      },
+      {
+        title:
+          "Juan Crisóstomo Centurión, Memorias del coronel Juan Crisóstomo Centurión, ó sea reminiscencias históricas sobre la guerra del Paraguay, vol. 2 (Buenos Aires: J. A. Berra, 1894), in Spanish",
+        url: "https://archive.org/details/memoriasdelcoro01centgoog",
+        publisher: "Internet Archive",
+        note: "The memoirs of a Paraguayan officer who served to the end, critical of López’s decisions. This volume covers the battles of 1866.",
+      },
+      {
+        title:
+          "George Frederick Masterman, Seven Eventful Years in Paraguay: A Narrative of Personal Experience amongst the Paraguayans (London: Sampson Low, 1870)",
+        url: "https://archive.org/details/seveneventfulyea00mast",
+        publisher: "Internet Archive",
+        note: "An Englishman’s account of his years in Paraguay during the war and of the end of López. Vivid, bitter and prejudiced.",
+      },
+      {
+        title:
+          "José Ignacio Garmendia, Recuerdos de la guerra del Paraguay, 3rd edn (Buenos Aires: J. Peuser, 1889), in Spanish",
+        url: "https://archive.org/details/recuerdosdelague00garmuoft",
+        publisher: "Internet Archive",
+        note: "Sketches by an Argentine officer of the battles he fought in, with careful descriptions of the ground.",
+      },
+    ],
+  },
+  korean: {
+    participants: [
+      "North Korea",
+      "South Korea",
+      "United States and other United Nations contingents",
+      "Chinese People’s Volunteers",
+    ],
+    geography:
+      "The Korean peninsula, from the Busan perimeter in the south to the Yalu on the Chinese border.",
+    developments: t(
+      ["25 June 1950", "North Korea invades the South"],
+      ["September 1950", "Landing at Inchon"],
+      ["25 October 1950", "The Chinese People’s Volunteers enter the war"],
+      ["22–25 April 1951", "Battle of the Imjin River"],
+      ["10 July 1951", "Armistice talks begin"],
+      ["27 July 1953", "Armistice signed at Panmunjom (Panmunjeom)"],
+    ),
+    bibliography: [
+      {
+        title:
+          "Billy C. Mossman, Ebb and Flow, November 1950 – July 1951, United States Army in the Korean War (Washington: Center of Military History, 1990)",
+        url: "https://archive.org/details/DTIC_ADA232745",
+        publisher: "Internet Archive",
+        note: "The official American history of the war’s most fluid months, from the retreat of winter 1950 to the start of the talks. Detailed to the company and frank about mistakes.",
+      },
+      {
+        title:
+          "John J. McGrath, The Korean War: Restoring the Balance, 25 January – 8 July 1951, CMH Pub 19-9 (Washington: Center of Military History, 2001)",
+        url: "https://archive.org/details/CMHPub19-9",
+        publisher: "Internet Archive",
+        note: "A short official summary of the first half of 1951, with maps.",
+      },
+      {
+        title:
+          "Peng Dehuai, report on the work of the Chinese People’s Volunteers, 12 September 1953, in Chinese",
+        url: "https://zh.wikisource.org/wiki/%E9%97%9C%E6%96%BC%E4%B8%AD%E5%9C%8B%E4%BA%BA%E6%B0%91%E5%BF%97%E9%A1%98%E8%BB%8D%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%A0%B1%E5%91%8A",
+        publisher: "Wikisource",
+        note: "The Chinese commander’s report to his government after the armistice, setting out the war as China’s leaders wished it remembered.",
+      },
+      {
+        title:
+          "Emanuel Shinwell, Minister of Defence, statement on operations in Korea, House of Commons, 2 May 1951 (HC Deb vol. 487, cols 1189–1198)",
+        url: "https://api.parliament.uk/historic-hansard/commons/1951/may/02/korea-operations-1",
+        publisher: "UK Parliament, Hansard 1803–2005",
+        note: "The British Minister of Defence reporting to the House of Commons in the week after the Imjin, with the first casualty figures.",
       },
     ],
   },

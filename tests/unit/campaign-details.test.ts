@@ -10,6 +10,7 @@ describe("campaign narratives", () => {
     expect(Object.keys(campaignDetails).sort()).toEqual([
       "adwa-campaign",
       "afzal-khan-s-expedition",
+      "allied-invasion-of-paraguay-of-1866",
       "atlanta-campaign",
       "attila-s-invasion-of-gaul",
       "ayacucho-campaign-of-1824",
@@ -18,6 +19,7 @@ describe("campaign narratives", () => {
       "baltic-fleet-voyage",
       "battle-of-britain",
       "battle-of-the-atlantic",
+      "bolivar-s-new-granada-campaign-of-1819",
       "boudican-revolt",
       "burgoyne-s-northern-campaign",
       "burma-campaign",
@@ -31,6 +33,7 @@ describe("campaign narratives", () => {
       "campaigns-in-bactria-and-sogdiana",
       "central-pacific-drive",
       "chancellorsville-campaign",
+      "chinese-spring-offensive-of-1951",
       "conquest-of-syria",
       "constantine-s-italian-campaign",
       "cortes-s-campaign-of-1521",
@@ -119,6 +122,7 @@ describe("campaign narratives", () => {
       "toghan-s-campaign-of-1287-1288",
       "varus-s-campaign-in-germania",
       "vicksburg-campaign",
+      "waikato-campaign-of-1863-1864",
       "war-in-the-north-sea",
       "war-of-actium",
       "war-of-the-fifth-coalition",
@@ -185,7 +189,7 @@ describe("campaign narratives", () => {
 describe("war bibliographies", () => {
   it("give every war page annotated, unique https sources", () => {
     const entries = Object.entries(warDetails);
-    expect(entries).toHaveLength(59);
+    expect(entries).toHaveLength(62);
     for (const [slug, d] of entries) {
       const list = d.bibliography;
       expect(list, slug).toBeDefined();

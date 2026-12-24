@@ -172,12 +172,21 @@ export function Sources({ sources }: { sources: Source[] }) {
               {s.title}
             </a>
             <span>{s.publisher}</span>
+            {s.kind && (
+              <span className="source-kind">{sourceKindLabel[s.kind]}</span>
+            )}
           </li>
         ))}
       </ol>
     </section>
   );
 }
+const sourceKindLabel = {
+  primary: "Primary source",
+  official: "Official history or record",
+  scholarship: "Scholarship",
+  reference: "Reference work",
+} as const;
 // An annotated list of sources that were read, each with a note on what it
 // covers and where its limits lie: a war bibliography or a profile bibliography.
 export function Bibliography({

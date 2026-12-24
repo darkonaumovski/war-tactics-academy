@@ -1,0 +1,130 @@
+import { it, expect } from "vitest";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { research } from "../../data/research";
+import { researchSchema } from "../../lib/validation";
+import {
+  citationClass,
+  citationProblems,
+  isConverted,
+  pageLocator,
+  sectionNotes,
+  shortTitle,
+} from "../../lib/citations";
+import { Sources } from "../../components/ui";
+
+const studies = researchSchema.parse(research);
+const converted = studies.filter(isConverted);
+
+it("converts the studies of batch C0 to sentence-level citations", () => {
+  expect(converted.map((s) => s.slug).sort()).toEqual([
+    "cannae",
+    "marengo",
+    "tuyuti",
+  ]);
+});
+
+it("gives every sentence of a converted study a reference and a locator where one is needed", () => {
+  for (const study of converted) {
+    expect(citationProblems(study), study.slug).toEqual([]);
+    for (const s of study.sections) {
+      expect(s.sentences?.length, `${study.slug}: ${s.title}`).toBeTruthy();
+      // The section text is the sentences joined, and its refs are theirs.
+      expect(s.text).toBe(s.sentences!.map((x) => x.text).join(" "));
+      expect(s.refs!.length).toBeGreaterThan(0);
+    }
+  }
+});
+
+it("leaves every other study's sections as they were", () => {
+  for (const study of studies.filter((s) => !isConverted(s))) {
+    expect(citationProblems(study)).toEqual([]);
+    for (const s of study.sections) expect(s.sentences).toBeUndefined();
+  }
+});
+
+it("rejects a section with both text and sentences, and one with neither", () => {
+  const study = research.find((r) => r.slug === "marathon")!;
+  const section = study.sections[0];
+  const bad = (s: object) =>
+    researchSchema.safeParse([
+      { ...study, sections: [s, ...study.sections.slice(1)] },
+    ]).success;
+  expect(bad(section)).toBe(true);
+  expect(
+    bad({ ...section, sentences: [{ text: "x.", refs: [{ source: 0 }] }] }),
+  ).toBe(false);
+  expect(bad({ title: section.title, evidence: section.evidence })).toBe(false);
+});
+
+it("finds the problems the checks are for", () => {
+  const study = studies.find((s) => s.slug === "tuyuti")!;
+  const broken = {
+    ...study,
+    sections: study.sections.map((s, i) =>
+      i === 0
+        ? {
+            ...s,
+            sentences: [
+              { text: "In 1864 the war began.", refs: [{ source: 0 }] },
+              { text: "It went badly.", refs: [{ source: 9 }] },
+            ],
+          }
+        : s,
+    ),
+  };
+  expect(citationProblems(broken)).toEqual([
+    "tuyuti: Historical background, sentence 1: a book needs a page locator",
+    "tuyuti: Historical background, sentence 1: a number or quotation needs a located reference",
+    "tuyuti: Historical background, sentence 2: source 9 does not exist",
+  ]);
+});
+
+it("classifies sources and page locators", () => {
+  expect(citationClass("https://archive.org/details/x")).toBe("book");
+  expect(
+    citationClass(
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+    ),
+  ).toBe("text");
+  expect(citationClass("https://www.britannica.com/event/x")).toBe("article");
+  expect(pageLocator.test("pp. 143–146")).toBe(true);
+  expect(pageLocator.test("title page")).toBe(true);
+  expect(pageLocator.test("3.113")).toBe(false);
+});
+
+it("numbers each section's notes in order of first use and merges repeats", () => {
+  const { notes, marks } = sectionNotes([
+    { refs: [{ source: 0, locator: "p. 1" }] },
+    { refs: [{ source: 1 }, { source: 0, locator: "p. 1" }] },
+    { refs: [{ source: 0, locator: "p. 2" }] },
+  ]);
+  expect(notes.map((n) => n.n)).toEqual([1, 2, 3]);
+  expect(marks).toEqual([[1], [2, 1], [3]]);
+  expect(
+    shortTitle({
+      title:
+        "George Thompson, The War in Paraguay, with a Historical Sketch (London: Longmans, 1869)",
+      url: "https://archive.org/details/x",
+      publisher: "Internet Archive",
+    }),
+  ).toBe("George Thompson, The War in Paraguay");
+});
+
+it("labels the kind of a source in the source list", () => {
+  const html = renderToStaticMarkup(
+    createElement(Sources, {
+      sources: [
+        {
+          title: "A",
+          url: "https://example.org/a",
+          publisher: "P",
+          kind: "primary",
+        },
+        { title: "B", url: "https://example.org/b", publisher: "Q" },
+      ],
+    }),
+  );
+  expect(html).toContain("Primary source");
+  expect(html.match(/source-kind/g)).toHaveLength(1);
+});

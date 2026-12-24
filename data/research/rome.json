@@ -1036,194 +1036,718 @@
     "slug": "cannae",
     "sources": [
       {
-        "title": "Polybius, Histories, Book 3",
+        "title": "Polybius, Histories, Book 3, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889)",
         "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0234%3Abook%3D3&force=y",
-        "publisher": "Perseus Digital Library, Tufts University"
+        "publisher": "Perseus Digital Library, Tufts University",
+        "kind": "primary"
       },
       {
-        "title": "Livy, Book XXII: Cannae",
-        "url": "https://facultystaff.richmond.edu/~wstevens/romanhistory/history222texts/livycannae.pdf",
-        "publisher": "University of Richmond"
+        "title": "Livy, The History of Rome, Book 22, trans. Canon Roberts (New York: E. P. Dutton, 1912)",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0144%3Abook%3D22",
+        "publisher": "Perseus Digital Library, Tufts University",
+        "kind": "primary"
       },
       {
         "title": "Livy: Book XXII, introduction",
         "url": "https://assets.cambridge.org/97811084/80147/excerpt/9781108480147_excerpt.pdf",
-        "publisher": "Cambridge University Press"
+        "publisher": "Cambridge University Press",
+        "kind": "scholarship"
       },
       {
-        "title": "Livy, Periochae 21–25",
-        "url": "https://www.livius.org/sources/content/livy/livy-periochae-21-25/",
-        "publisher": "Livius.org"
+        "title": "Livy, Periochae, Book 22, trans. Jona Lendering",
+        "url": "https://www.livius.org/sources/content/livy?level=5.2",
+        "publisher": "Livius.org",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Cannae followed Roman defeats at the Trebia and Lake Trasimene during Hannibal's invasion of Italy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.70–74, 3.80–85"
+            "text": "Cannae followed two great Roman defeats in Hannibal’s invasion of Italy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.74"
+              },
+              {
+                "source": 0,
+                "locator": "3.84"
+              }
+            ]
+          },
+          {
+            "text": "At the Trebia, Numidians hidden in an ambush fell on the Roman rear, and both Roman wings were driven back onto the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.74"
+              }
+            ]
+          },
+          {
+            "text": "On a misty morning by Lake Trasimene, Flaminius’s army was attacked in its order of march from front, rear and both flanks at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.84"
+              },
+              {
+                "source": 3,
+                "locator": "22.2"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal sent the captured allies home without ransom, saying that he had come to fight for the Italians against Rome.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Fabius had avoided favorable battle conditions for Hannibal. The consuls of 216 BCE instead commanded a major concentration of Roman forces.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.87–90, 3.106–107"
+            "text": "The dictator Fabius then refused to risk a battle and made the safety of his men his first object; at first he was called a coward for it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              },
+              {
+                "source": 3,
+                "locator": "22.6"
+              }
+            ]
+          },
+          {
+            "text": "For the year 216 BCE Rome elected Lucius Aemilius Paullus and Gaius Terentius Varro consuls.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.106"
+              }
+            ]
+          },
+          {
+            "text": "Over the winter the commanders in the field were told to avoid a general engagement and to train the new levies in skirmishes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.106"
+              }
+            ]
+          },
+          {
+            "text": "When Hannibal seized the depot at Cannae at harvest time, the Senate ordered a battle and, for the first time, put eight legions into the field.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Rome sought a decisive battlefield recovery; Hannibal sought another defeat severe enough to weaken Roman resistance.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.107–109"
+            "text": "The consuls were sent to seek a decisive battle, and Paullus told the army that Rome was risking not a number of legions but its existence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.108–109"
+              }
+            ]
+          },
+          {
+            "text": "He argued that the earlier defeats came from raw troops and ignorance of the enemy, and that this army, nearly twice as strong, should win.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.108–109"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal, soon to be short of supplies, wanted battle on open ground where his cavalry could decide it, and told his men that victory would give them all Italy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.111–112"
+              },
+              {
+                "source": 1,
+                "locator": "22.44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies fought near the Aufidus river in Apulia. Polybius reports that Paullus judged the open, level ground unfavorable because Hannibal was stronger in cavalry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.110, 3.113"
+            "text": "The armies met by the Aufidus in Apulia, near the town of Cannae, whose citadel Hannibal had taken with the stores in it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.107"
+              },
+              {
+                "source": 0,
+                "locator": "3.110"
+              }
+            ]
+          },
+          {
+            "text": "The ground was flat and bare; Paullus judged it wrong to fight there against an enemy stronger in cavalry and wanted to draw Hannibal onto ground for infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.110"
+              }
+            ]
+          },
+          {
+            "text": "The Romans made two camps, two-thirds of the army on one bank and a third across the river, and both sides fought for the water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.110"
+              },
+              {
+                "source": 1,
+                "locator": "22.44"
+              }
+            ]
+          },
+          {
+            "text": "Polybius has the Romans facing south and the Carthaginians north, so that the rising sun troubled neither; Livy has them the other way round and adds a wind that blew dust into the Romans’ faces.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.114"
+              },
+              {
+                "source": 1,
+                "locator": "22.46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Hannibal commanded African, Iberian, Celtic and Numidian contingents. Roman consuls were Lucius Aemilius Paullus and Gaius Terentius Varro.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.110, 3.113–114"
+            "text": "Polybius gives the Romans and their allies eighty thousand foot and a little more than six thousand horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal had about forty thousand foot, including the Celts, and ten thousand horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.114"
+              },
+              {
+                "source": 1,
+                "locator": "22.46"
+              }
+            ]
+          },
+          {
+            "text": "His Libyans fought in Roman armour taken in earlier battles; the Celts fought naked to the waist and the Iberians in linen tunics bordered with purple.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.114"
+              },
+              {
+                "source": 1,
+                "locator": "22.46"
+              }
+            ]
+          },
+          {
+            "text": "The consuls commanded on alternate days; in the battle Paullus led the Roman right, Varro the left, and the consuls of the year before the centre.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.110"
+              },
+              {
+                "source": 0,
+                "locator": "3.114"
+              }
+            ]
+          },
+          {
+            "text": "Hasdrubal led the Carthaginian left, Hanno the right, and Hannibal and his brother Mago the centre; Livy puts Maharbal on the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.114"
+              },
+              {
+                "source": 1,
+                "locator": "22.46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Polybius describes a projecting Iberian-Celtic center with African infantry on either side; both armies placed cavalry on their wings.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.113–114"
+            "text": "On his day of command Varro crossed the river and formed a single line, with the Roman horse on the right by the river and the allied horse on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              },
+              {
+                "source": 1,
+                "locator": "22.45"
+              }
+            ]
+          },
+          {
+            "text": "He packed the maniples closer than usual and made them many times deeper than their front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal put his Iberian and Celtic horse by the river, Libyan foot on either side of the Iberian and Celtic infantry, and the Numidian horse on the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              },
+              {
+                "source": 1,
+                "locator": "22.46"
+              }
+            ]
+          },
+          {
+            "text": "He pushed the Iberians and Celts forward in a crescent that thinned towards its ends, keeping the Libyans back as a reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Cavalry fighting accompanied the infantry collision. Roman pressure bent Hannibal's center inward before the Africans attacked the Roman flanks.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.115"
+            "text": "The light troops opened the battle without result.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.115"
+              }
+            ]
+          },
+          {
+            "text": "By the river the Iberian and Celtic horse closed with the Roman cavalry; men dismounted and grappled, and the Romans were cut down or driven along the bank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.115"
+              },
+              {
+                "source": 1,
+                "locator": "22.47"
+              }
+            ]
+          },
+          {
+            "text": "In the centre the legions pressed back the thin line of Celts and Iberians until the crescent bent inward.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.115"
+              },
+              {
+                "source": 1,
+                "locator": "22.47"
+              }
+            ]
+          },
+          {
+            "text": "Following too far, they came between the Libyans, who turned inward and charged both their flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.115"
+              },
+              {
+                "source": 1,
+                "locator": "22.47"
+              }
+            ]
+          },
+          {
+            "text": "On the Roman left the Numidians kept the allied horse busy until Hasdrubal came across from the river and drove it off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.116"
+              },
+              {
+                "source": 1,
+                "locator": "22.48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Concentration against the enemy center made sense as a breakthrough attempt, but success there did not guarantee security on the flanks.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.113, 3.115"
+            "text": "Varro fought on ground that Paullus had judged unfit, on the day his own turn of command came round.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.110"
+              },
+              {
+                "source": 0,
+                "locator": "3.113"
+              }
+            ]
+          },
+          {
+            "text": "His deep formation was meant to break the enemy’s centre, and it did, but its weight carried the legions into the trap between the Libyans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              },
+              {
+                "source": 0,
+                "locator": "3.115"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal’s crescent was meant to give ground, and Polybius says that the battle went as he had planned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113"
+              },
+              {
+                "source": 0,
+                "locator": "3.115"
+              }
+            ]
+          },
+          {
+            "text": "Hasdrubal left the pursuit to the Numidians and brought his horsemen against the rear of the legions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.116"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Victorious Carthaginian cavalry returned against the Roman rear while infantry closed from the sides.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.115–116"
+            "text": "Hasdrubal’s horse charged the rear of the legions squadron after squadron while the Libyans pressed their flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.116"
+              }
+            ]
+          },
+          {
+            "text": "The Romans held out while they could face about, but the ring closed and they were killed where they stood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.116"
+              },
+              {
+                "source": 1,
+                "locator": "22.47"
+              }
+            ]
+          },
+          {
+            "text": "Polybius draws the lesson that it is better to have half the infantry and the stronger cavalry than to be equal in both.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.117"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Roman army suffered a catastrophic defeat. Paullus died; Varro survived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.116–117"
+            "text": "Polybius says that about seventy thousand Romans died, that the ten thousand left to attack the Carthaginian camp were captured, and that seventy horsemen escaped with Varro to Venusia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.117"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Periocha 22"
+            "text": "Livy gives 45,500 foot and 2,700 horse killed, with twenty-nine military tribunes and eighty senators or men qualified for the senate among them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.49"
+              }
+            ]
+          },
+          {
+            "text": "Paullus fell covered with wounds; Livy tells that he refused a horse and sent a last message to Fabius.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.116"
+              },
+              {
+                "source": 1,
+                "locator": "22.49"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal lost about four thousand Celts, fifteen hundred Iberians and Libyans and two hundred horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.117"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Rome continued the war. Livy's epitome records emergency recruitment and the refusal to ransom prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "Periocha 22"
+            "text": "Much of the south went over to Hannibal: Polybius names Tarentum and states in Apulia and Campania, and Livy adds the Samnites, the Bruttians, the Lucanians and Magna Graecia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.118"
+              },
+              {
+                "source": 1,
+                "locator": "22.61"
+              }
+            ]
+          },
+          {
+            "text": "Rome armed eight thousand slaves, enrolled youths below military age and refused to ransom the prisoners.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.57"
+              },
+              {
+                "source": 1,
+                "locator": "22.61"
+              },
+              {
+                "source": 3,
+                "locator": "22.12–13"
+              }
+            ]
+          },
+          {
+            "text": "Varro was met on his return and thanked because he had not despaired of the republic.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.61"
+              },
+              {
+                "source": 3,
+                "locator": "22.16"
+              }
+            ]
+          },
+          {
+            "text": "Maharbal had urged an immediate march on Rome; in Livy’s story he told Hannibal that he knew how to win a victory but not how to use it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Cannae separates tactical achievement from strategic resolution: destroying an army did not compel the Roman state to surrender.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.118"
+            "text": "Cannae separates tactical achievement from strategic resolution: destroying an army did not make the Roman state surrender.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.118"
+              },
+              {
+                "source": 1,
+                "locator": "22.61"
+              }
+            ]
+          },
+          {
+            "text": "Polybius credits Rome’s recovery to its constitution and the prudence of its counsels.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.118"
+              }
+            ]
+          },
+          {
+            "text": "A larger army can be beaten by its own weight if it runs forward without guarding its flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.115"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Ancient casualty totals differ. Livy's hostile portrayal of Varro should not be treated as a neutral record of responsibility or private motives.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.117"
+            "text": "Ancient casualty totals differ: Polybius has some seventy thousand dead, Livy 45,500 foot and 2,700 horse, and the Periochae forty-five thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.117"
+              },
+              {
+                "source": 1,
+                "locator": "22.49"
+              },
+              {
+                "source": 3,
+                "locator": "22.10"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Periocha 22"
+            "text": "Polybius blames Varro’s inexperience and calls his flight disgraceful, but has nothing of Livy’s story of Paullus’s last words; his translator thinks he had never heard it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.110"
+              },
+              {
+                "source": 0,
+                "locator": "3.116"
+              }
+            ]
+          },
+          {
+            "text": "Livy’s hostile portrayal of Varro should not be treated as a neutral record of responsibility or private motives.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.44–45"
+              }
+            ]
+          },
+          {
+            "text": "Livy himself records the thanks voted to Varro, and admits that his authorities disagree about the fate of the prisoners.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius supplies the core battle narrative. Livy provides another tradition, read here in translation and through the periochae. The Cambridge edition's introduction explains Livy's life, composition and how his text survives.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Polybius supplies the core battle narrative, with the order of battle and the losses.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.113–117"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livy gives another tradition, richer in speeches, anecdotes and Roman figures, read here in Roberts’s translation.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.44–61"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Periochae, an ancient summary of each of Livy’s books, give the Cannae book in sixteen short sections.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "22.1–16"
+              }
+            ]
           }
         ]
       }

@@ -58,7 +58,13 @@ await db.$transaction(
       return tx.historicalSource.upsert({
         where: { url: s.url },
         update: { title: s.title, publisher: s.publisher },
-        create: { id: slugify(s.url), ...s },
+        // The source's kind stays with the study's own data.
+        create: {
+          id: slugify(s.url),
+          title: s.title,
+          url: s.url,
+          publisher: s.publisher,
+        },
       });
     }
     for (const commander of commanders) {

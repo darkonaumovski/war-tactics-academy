@@ -3307,221 +3307,617 @@
       {
         "title": "Battle of Marengo",
         "url": "https://www.britannica.com/event/Battle-of-Marengo",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Marengo",
         "url": "https://www.napoleon.org/en/magazine/places/marengo-2/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Desaix, Louis-Charles-Antoine (Jacques Juillet, Revue du Souvenir Napoléonien 363)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/desaix-louis-charles-antoine/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "scholarship"
       },
       {
         "title": "André Masséna, duc de Rivoli, prince d'Essling",
         "url": "https://www.britannica.com/biography/Andre-Massena-duc-de-Rivoli-prince-dEssling",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Murat, Joachim",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After seizing power in November 1799, Bonaparte faced the Second Coalition. In Italy Masséna held out against Austrian besiegers in Genoa from 21 April to 4 June 1800, which helped Bonaparte manoeuvre behind the Austrians.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After seizing power on 18 Brumaire (9 November 1799), Bonaparte faced the Second Coalition, which had won victories while he was in Egypt.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1, 4"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In Italy Melas shut Masséna up in Genoa by 21 April 1800, and Masséna held out until early June, tying down the Austrians while Bonaparte came over the Alps behind them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 21"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–48"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "As First Consul, Bonaparte needed a victory; Britannica says Marengo secured his military and civilian authority in Paris.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge writes that France and the First Consul both needed a victory, and Britannica that Marengo secured Bonaparte’s authority in Paris.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 13"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Moreau, who commanded the main army on the Rhine, would not carry out Bonaparte’s plans, so Bonaparte took the new Army of the Reserve into Italy himself.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 10–13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Leading the Army of the Reserve across several Alpine passes in May, Bonaparte cut Melas off from communication with Austria and sought to bring him to battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In March Bonaparte showed his secretary on the map how, by crossing the Great St Bernard, he would cut Melas’s communications and beat him on the plain of San Giuliano.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 14"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In May he led the Army of the Reserve over the Alpine passes and came down behind the Austrians.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 1"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Melas, cut off, decided after a council of war to fight his way out rather than slip away.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 61–62"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought on the Marengo plain, about 5 km south-east of Alessandria, one of the few good cavalry grounds in northern Italy. The Bormida separated the armies. Melas's headquarters was in the citadel of Alessandria, Bonaparte's at the farm of Torre di Garofoli toward Tortona.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought on the plain between the Bormida and San Giuliano, east of Alessandria, open ground without the usual irrigation ditches and fit for cavalry.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 58"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The village of Marengo stood halfway to Alessandria on the Fontanone brook, whose banks were marshy and steep in places.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 58"
+              }
+            ]
+          },
+          {
+            "text": "The Austrians had to cross the Bormida by two bridges with a single bridgehead, which slowed their deployment.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 62"
+              }
+            ]
+          },
+          {
+            "text": "Melas had his headquarters in Alessandria; Bonaparte’s was at Torre di Garofoli, towards Tortona.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 61, 68"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Melas's army attacked in columns under himself, Ott and O'Reilly. On the French side Victor and Lannes held the front, with Monnier's division as the only reserve; Desaix had been detached south with Boudet's division, and Kellermann commanded a cavalry brigade. Murat commanded the cavalry of the Army of the Reserve. Britannica's strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge counts about 28,000 Austrians in the field, with 200 guns and the stronger cavalry, and about 28,000 French with forty guns; the rest of each army was detached or in garrison.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Melas attacked in columns, the main one under his own command with Haddick, Kaim and other generals, and a second under Ott; O’Reilly led the way out of the bridgehead.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 57, 62"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the French side Victor and Lannes held the front, Monnier’s division and the Consular Guard were the only reserve, Desaix had been detached south with Boudet’s division, and Kellermann commanded a cavalry brigade.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 60–61, 65"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Murat commanded the cavalry of the Army of the Reserve.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 57–58"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Believing Melas was at Turin, Bonaparte had sent detachments to find him. Melas was still at Alessandria, and on the morning of 14 June his army crossed the Bormida onto the plain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Believing that Melas would not fight but was trying to escape, Bonaparte sent Desaix with Boudet’s division towards Novi and left his other divisions where they had halted for the night.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 59–61"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Melas was still at Alessandria, and at dawn on 14 June his army began to file across the Bormida onto the plain.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 62–63"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Austrian attack began about 9 a.m. Victor and Lannes disputed the ground but were driven back across the plain, abandoning guns. Around 11 a.m. Bonaparte realised he faced the main Austrian army, recalled his detachments and committed Monnier. By 3 p.m. the French held a ragged line near San Giuliano. Melas, lightly wounded and believing he had won, returned to Alessandria and left Zach to organise the pursuit. Between 4 and 5 p.m. Boudet's division arrived with Desaix. Marmont's guns opened fire, Desaix's infantry attacked the head of Zach's column, and Kellermann's cavalry charged its flank. Zach was captured, the Austrian cavalry was routed, and by nightfall the Austrians were in retreat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austrian line was formed by about 8 a.m. and drove Victor back behind the brook to Marengo.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 63"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Victor and Lannes held Marengo for hours, Kellermann’s horse beating off the Austrian cavalry, until Ott came round the French right by Castel Ceriolo.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 63–64"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Bonaparte reached the field about 11 a.m., recalled Desaix and put in his Guard and Monnier, but by early afternoon the French were falling back along the Tortona road.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 63–66"
+              }
+            ]
+          },
+          {
+            "text": "Melas, lightly wounded and believing he had won, rode back to Alessandria and left Zach to organise the pursuit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 68"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Soon after five Boudet’s division arrived with Desaix and formed across the Tortona road near San Giuliano.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 69–70"
+              }
+            ]
+          },
+          {
+            "text": "Marmont’s guns opened on the head of Zach’s column with canister, Desaix’s infantry attacked it, and Kellermann’s cavalry charged its flank.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 70–72"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Zach was captured with some two thousand men, the Austrian cavalry was broken, and by nightfall the Austrians were back at the Bormida.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 72–73"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte's dispersal of his army nearly lost the battle; his recall of the detachments and the combined counterattack of guns, fresh infantry and cavalry won it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte’s dispersal of his army nearly lost the battle; Dodge calls the detachment of Desaix inexcusable, and Bonaparte later admitted that he had run too great a risk.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 53, 60"
+              }
+            ]
+          },
+          {
+            "text": "His recall of Desaix and the combined counter-attack of guns, fresh infantry and cavalry won it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 63, 72"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Melas threw away his advantage by sending off part of his cavalry before the battle and leaving the field before the pursuit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 63, 68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Kellermann's charge into the flank of Zach's column, just as Desaix's attack was losing momentum, turned Austrian surprise into panic.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kellermann’s charge into the flank of Zach’s column, as Desaix’s attack went in, turned Austrian surprise into panic.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Austrian pursuit came on in marching column over too broad a front, and was not ready to fight another battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 69, 71"
+              }
+            ]
+          },
+          {
+            "text": "Dodge holds that the battle, won by the Austrians at four o’clock, was lost by their own tardiness.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 69, 75"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Desaix was killed early in the counterattack. The next day Melas agreed to an armistice, the Convention of Alessandria, under which the Austrians gave up northern Italy west of the Mincio.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Desaix was killed at the first fire of the counter-attack.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge gives the Austrian loss as 1,000 killed, 5,500 wounded and 3,000 captured, with twenty-five guns, and the French as 1,100 killed, 3,600 wounded and 900 prisoners.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 73"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Early the next day Melas asked for a truce, and before night he had agreed to give up northern Italy to the line of the Mincio.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 75"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Britannica calls the defeat the beginning of the end of the Second Coalition: Austria made peace at Lunéville within a year, and Britain signed the Treaty of Amiens in March 1802. Desaix was buried at the Great St Bernard hospice, and Murat received a sabre of honour for the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Britannica calls the defeat the beginning of the end of the Second Coalition: Austria made peace at Lunéville in February 1801, and Britain at Amiens in March 1802.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 103, 122"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Desaix was buried at the Great St Bernard hospice, and Murat received a sabre of honour for the battle.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 16 June Bonaparte wrote to the emperor from the field, among fifteen thousand corpses as he put it, offering peace on the terms of Campo Formio.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Dispersing an army to find the enemy risks meeting him with only part of it. A reserve that returns in time, and guns, infantry and cavalry used together at the decisive moment, can still reverse a lost battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dispersing an army to find the enemy risks meeting him with only part of it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 54–56"
+              }
+            ]
+          },
+          {
+            "text": "A commander who does not use his cavalry to watch the enemy may mistake a stand for a retreat, as Bonaparte did on the eve of the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 59–60"
+              }
+            ]
+          },
+          {
+            "text": "A reserve that returns in time, and guns, infantry and cavalry used together at the decisive moment, can still reverse a lost battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica shares credit for the victory among Desaix, Kellermann and Marmont. Desaix's words that there was still time to win are reported in the Fondation's biography only as something he is said to have declared. Britannica has Desaix's column turned back by Bonaparte's recall, the biography by the sound of the guns. The battle's glory was promoted afterwards in paintings, monuments and tombs, and the Fondation doubts the tradition linking a plane tree on the field to Bonaparte.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Britannica shares credit for the victory among Desaix, Kellermann and Marmont; Dodge insists that it was Bonaparte, not Desaix, who won it.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Desaix’s words that there was still time to win are reported in the Fondation’s biography only as something he is said to have declared, and Bonaparte’s bulletin gives him other last words.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 75"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Britannica has Desaix’s column turned back by Bonaparte’s recall, the biography by the sound of the guns; Dodge says he heard the guns and turned back before the order reached him.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 64"
+              }
+            ]
+          },
+          {
+            "text": "Stories of a quarrel over the credit for Kellermann’s charge are doubtful, but the bulletin of 16 June praised it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 74"
+              }
+            ]
+          },
+          {
+            "text": "The battle’s glory was promoted afterwards in paintings, monuments and tombs, and the Fondation doubts the tradition linking a plane tree on the field to Bonaparte.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's battle article gives the detailed narrative, and the Fondation Napoléon's places page the ground and its monuments. Jacques Juillet's biography of Desaix, Britannica's biography of Masséna and the Fondation's biography of Murat add the roles of the three generals.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge gives the fullest narrative, from the Austrian and French accounts and Napoleon’s memoirs, with plans of the defeat and the victory.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 59–75"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Britannica’s battle article gives a short narrative, and the Fondation Napoléon’s places page the ground and its monuments.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Jacques Juillet’s biography of Desaix, Britannica’s biography of Masséna and the Fondation’s biography of Murat add the roles of the three generals.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }

@@ -3,11 +3,53 @@ export const sourceSchema = z.object({
   title: z.string().min(1),
   url: z.url().refine((v) => v.startsWith("https://")),
   publisher: z.string(),
+  kind: z.enum(["primary", "official", "scholarship", "reference"]).optional(),
 });
 // A source that was read, with a note on what it covers and its limits.
 export const bibliographyEntrySchema = sourceSchema.extend({
   note: z.string().min(40),
 });
+const sectionRefSchema = z.object({
+  source: z.number().int().nonnegative(),
+  locator: z.string().min(1).optional(),
+});
+// A study section: either one text with section-level refs, or, in a study
+// converted to sentence-level citations (docs/CITATION_SCAN.md), sentences that
+// each carry their own refs. The text and refs are then derived from them.
+const studySectionSchema = z
+  .object({
+    title: z.string(),
+    text: z.string().optional(),
+    evidence: z.enum(["fact", "interpretation", "uncertainty"]),
+    refs: z.array(sectionRefSchema).min(1).optional(),
+    sentences: z
+      .array(
+        z.object({
+          text: z.string().min(1),
+          refs: z.array(sectionRefSchema).min(1),
+        }),
+      )
+      .min(1)
+      .optional(),
+  })
+  .refine((s) => (s.text === undefined) !== (s.sentences === undefined), {
+    message: "a section has either text or sentences",
+  })
+  .transform((s) => {
+    if (!s.sentences) return { ...s, text: s.text! };
+    const seen = new Set<string>();
+    const refs = s.sentences
+      .flatMap((x) => x.refs)
+      .filter((r) => {
+        const k = `${r.source}|${r.locator ?? ""}`;
+        return !seen.has(k) && !!seen.add(k);
+      });
+    return {
+      ...s,
+      text: s.sentences.map((x) => x.text).join(" "),
+      refs,
+    };
+  });
 const chronologySchema = z
   .array(z.object({ date: z.string().min(1), event: z.string().min(1) }))
   .min(1);
@@ -15,24 +57,7 @@ export const researchSchema = z.array(
   z.object({
     slug: z.string(),
     sources: z.array(sourceSchema).min(1),
-    sections: z
-      .array(
-        z.object({
-          title: z.string(),
-          text: z.string(),
-          evidence: z.enum(["fact", "interpretation", "uncertainty"]),
-          refs: z
-            .array(
-              z.object({
-                source: z.number().int().nonnegative(),
-                locator: z.string().min(1).optional(),
-              }),
-            )
-            .min(1)
-            .optional(),
-        }),
-      )
-      .min(14),
+    sections: z.array(studySectionSchema).min(14),
     phases: z
       .array(
         z.object({

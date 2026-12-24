@@ -1352,6 +1352,22 @@ test("war page shows participants, chronology and key commanders", async ({
     .click();
   await expect(page).toHaveURL(/commanders\/hannibal-barca\/$/);
 });
+test("a converted study cites each sentence and its notes lead to the sources", async ({
+  page,
+}) => {
+  await page.goto("/battles/tuyuti");
+  const chronology = page.locator(".analysis-section").filter({
+    has: page.getByRole("heading", { name: "Chronological phases" }),
+  });
+  await expect(chronology.locator(".section-refs")).toHaveCount(0);
+  await chronology.getByRole("link", { name: "Note 1" }).first().click();
+  await expect(page).toHaveURL(/#s7-note-1$/);
+  const note = page.locator("#s7-note-1");
+  await expect(note).toContainText("George Thompson, The War in Paraguay, p. 143");
+  await note.getByRole("link").click();
+  await expect(page).toHaveURL(/#source-1$/);
+  await expect(page.locator("#source-1")).toContainText("Primary source");
+});
 test("study sections link to their sources and perspectives show every field", async ({
   page,
 }) => {

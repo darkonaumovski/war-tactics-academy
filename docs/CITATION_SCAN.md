@@ -123,6 +123,8 @@ That is 37 batches with C0, after which every study would cite sentence by sente
 
 ## Decisions for you
 
+Taken on 24 December 2026: all six as recommended.
+
 1. **Format.** Sentences with their own refs, as above (recommended), or markers inside the existing text. Markers would change less data but are hard to check and easy to break when the text is edited.
 2. **What a sentence needs.** Recommended: every sentence has a ref; any sentence with a number, a date, a quotation or a named decision needs one that gives a page or chapter; general sentences may rest on an article as a whole.
 3. **The _1914-1918-online_ articles.** Recommended: keep them in the source lists, but support each sentence with a source that can be read here.
@@ -133,3 +135,15 @@ That is 37 batches with C0, after which every study would cite sentence by sente
 ## What this scan did not do
 
 It did not read any study's sources beyond the Tuyutí example, so the shares above say where a page can be given, not whether every sentence is right. Sentence counts are approximate: they split on full stops followed by a capital. The modern-scholarship count reads dates from source titles only.
+
+## C0, done
+
+The format is in place as proposed. A converted section stores its sentences, each with its own refs; the schema builds the section text and its refs from them, so search, the reading time and the other pages are unchanged. The study page puts small note numbers after each sentence and a numbered note list under the section, with a short title and the page, linked to the source list; repeated notes share a number. The source list shows a source's kind where it is given. `lib/citations.ts` checks a converted study: every sentence has a ref, a book is cited by page (`p.`, `pp.` or the title page), a numbered text by its part, and a sentence with a number or a quotation by at least one located ref. A unit test runs the checks on every converted study, and an end-to-end test follows a note to its source.
+
+The three pilots:
+
+- **Tuyutí**, 61 sentences, all from the five books, each read on the page it cites: Thompson, Centurión, Schneider with Paranhos's notes, Garmendia and Masterman. Two sentences were wrong. The time the battle ended came from Centurión's half past four (p. 117), while Thompson says four (p. 145); the sentence now gives both. The Paraguayan total of 24,280 "by the newspaper and the prisoners" could not be found in the pages cited, so the sentence now gives Thompson's 25,000 and 23,000 and Paranhos's "more than 24,000". López's death at Aquidabán is now cited to the preface of Masterman's second edition, the only source here that reaches 1870.
+- **Cannae**, 54 sentences, from Polybius 3.70–118 and Livy 22.44–61 on Perseus and the Periochae of Book 22. The study was one of the earliest and briefest, with sections of one or two sentences; every section now has three or more. Two of its sources could not be read here: the Richmond translation of Livy is a scan with no text layer, so Roberts's translation on Perseus replaces it, and the Cambridge introduction stays in the list but no sentence rests on it. The Livius page of the Periochae has moved and its address is updated. The pass also caught a difference the old text hid: Polybius has the Romans facing south, Livy north.
+- **Marengo**, 47 sentences. Its five sources are web articles, so Dodge's _Napoleon_, vol. 2, read for the diagram, was added and supplies every number, date and position, by page. Where Dodge differs from Britannica the text now follows Dodge and says so: the Austrian line formed about 8 a.m., not 9, and Bonaparte believed Melas was trying to escape, not that he was at Turin.
+
+On average a pilot took three to five sources and some sixty pages of reading. The batches that follow can be expected to find a wrong number or an unsupported clause in most studies.

@@ -14,7 +14,66 @@ import { lessonsForBattle } from "../../data/leadership";
 import { media } from "../../lib/media";
 import { RelatedMedia } from "../media-library";
 import { commandGroups, type CommandGroups } from "../../lib/command";
+import { sectionNotes, shortTitle } from "../../lib/citations";
 
+// A section of a converted study: each sentence ends with the numbers of its
+// notes, and the notes below give the source and the page or chapter.
+function CitedText({
+  sentences,
+  sources,
+  id,
+}: {
+  sentences: NonNullable<
+    NonNullable<Battle["research"]>["sections"][number]["sentences"]
+  >;
+  sources: NonNullable<Battle["research"]>["sources"];
+  id: string;
+}) {
+  const { notes, marks } = sectionNotes(sentences);
+  return (
+    <>
+      <p className="cited-text">
+        {sentences.map((x, i) => (
+          <span key={i}>
+            {i > 0 && " "}
+            {x.text}
+            <sup className="note-marks">
+              {marks[i].map((n, j) => (
+                <span key={n}>
+                  {j > 0 && ","}
+                  <a
+                    href={`#${id}-note-${n}`}
+                    id={
+                      i === marks.findIndex((m) => m.includes(n))
+                        ? `${id}-ref-${n}`
+                        : undefined
+                    }
+                    aria-label={`Note ${n}`}
+                  >
+                    {n}
+                  </a>
+                </span>
+              ))}
+            </sup>
+          </span>
+        ))}
+      </p>
+      <ol className="section-notes" aria-label="Notes">
+        {notes.map(({ n, ref }) => {
+          const source = sources[ref.source];
+          return (
+            <li key={n} id={`${id}-note-${n}`} value={n}>
+              <a href={`#source-${ref.source + 1}`} title={source.title}>
+                [{ref.source + 1}] {shortTitle(source)}
+              </a>
+              {ref.locator && `, ${ref.locator}`}
+            </li>
+          );
+        })}
+      </ol>
+    </>
+  );
+}
 const noProfile =
   "No profile yet for the commanders of this engagement; the study names them.";
 export function BattlesPage({ c }: { c: Catalog }) {
@@ -111,8 +170,16 @@ export function BattlePage({ battle: b, c }: { battle: Battle; c: Catalog }) {
                           : "Uncertainty"}
                     </span>
                   </div>
-                  <p>{s.text}</p>
-                  {!!s.refs?.length && (
+                  {s.sentences ? (
+                    <CitedText
+                      sentences={s.sentences}
+                      sources={b.research!.sources}
+                      id={`s${i + 1}`}
+                    />
+                  ) : (
+                    <p>{s.text}</p>
+                  )}
+                  {!s.sentences && !!s.refs?.length && (
                     <p className="section-refs">
                       <span>Draws on</span>
                       {s.refs.map((r) => {

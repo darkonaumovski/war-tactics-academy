@@ -1,5 +1,12 @@
 export type Evidence = "fact" | "interpretation" | "uncertainty";
-export type Source = { title: string; url: string; publisher: string };
+// What a source is, so a study can show the balance of its sources.
+export type SourceKind = "primary" | "official" | "scholarship" | "reference";
+export type Source = {
+  title: string;
+  url: string;
+  publisher: string;
+  kind?: SourceKind;
+};
 export type Phase = { title: string; time: string; description: string };
 export type Perspective = {
   name: string;
@@ -15,6 +22,8 @@ export type Perspective = {
 };
 // Index into the study's `sources`, with a standard book/chapter locator where one exists.
 export type SectionRef = { source: number; locator?: string };
+// A sentence with its own references (docs/CITATION_SCAN.md).
+export type CitedSentence = { text: string; refs: SectionRef[] };
 export type Research = {
   slug: string;
   sources: Source[];
@@ -23,6 +32,9 @@ export type Research = {
     text: string;
     evidence: Evidence;
     refs?: SectionRef[];
+    // In a converted study, the section's sentences; its text and refs are
+    // derived from them.
+    sentences?: CitedSentence[];
   }[];
   phases: Phase[];
   perspectives?: Perspective[];

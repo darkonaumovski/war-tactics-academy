@@ -20864,284 +20864,801 @@
       {
         "title": "George Thompson, The War in Paraguay, with a Historical Sketch of the Country and its People (London: Longmans, Green, 1869)",
         "url": "https://archive.org/details/warinparaguaywit00thom",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Juan Crisóstomo Centurión, Memorias del coronel Juan Crisóstomo Centurión, ó sea reminiscencias históricas sobre la guerra del Paraguay, vol. 2 (Buenos Aires: J. A. Berra, 1894), in Spanish",
         "url": "https://archive.org/details/memoriasdelcoro01centgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Louis Schneider, A guerra da tríplice alliança contra o governo da República do Paraguay (1864–1870), vol. 2, trans. Manoel Thomaz Alves Nogueira, with notes by J. M. da Silva Paranhos (Rio de Janeiro: H. Garnier, 1902), in Portuguese",
         "url": "https://archive.org/details/guerradatrplic02schnuoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "José Ignacio Garmendia, Recuerdos de la guerra del Paraguay, 3rd edn (Buenos Aires: J. Peuser, 1889), in Spanish",
         "url": "https://archive.org/details/recuerdosdelague00garmuoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "George Frederick Masterman, Seven Eventful Years in Paraguay: A Narrative of Personal Experience amongst the Paraguayans (London: Sampson Low, 1870)",
         "url": "https://archive.org/details/seveneventfulyea00mast",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In November 1864 Paraguay, ruled by Francisco Solano López, stopped and seized the Brazilian steamer Marquês de Olinda on the river above Asunción, with the new governor of Mato Grosso on board. Paraguayan armies invaded Mato Grosso and then the Argentine province of Corrientes. On 1 May 1865 Brazil, Argentina and Uruguay signed an alliance against him. The Brazilian fleet won on the Paraná at Riachuelo in June, and before the allies crossed into Paraguay its armies had been driven out of Brazil and Argentina.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 25–26, 58–59, 76–80"
+            "text": "In November 1864 Paraguay, ruled by Francisco Solano López, stopped and seized the Brazilian steamer Marquês de Olinda on the river above Asunción, with the new governor of Mato Grosso on board.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 25–26"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 1–2"
+            "text": "Paraguayan armies invaded Mato Grosso and then the Argentine province of Corrientes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 32–39"
+              },
+              {
+                "source": 0,
+                "locator": "p. 59"
+              }
+            ]
+          },
+          {
+            "text": "On 1 May 1865 Brazil, Argentina and Uruguay signed an alliance against him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 58"
+              }
+            ]
+          },
+          {
+            "text": "The Brazilian fleet won on the Paraná at Riachuelo in June, and before the allies crossed into Paraguay its armies had been driven out of Brazil and Argentina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 70–80"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 85–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The allies wanted to take the river fortress of Humaitá and the capital, Asunción, and to remove López. Their commander-in-chief was the Argentine president, Bartolomé Mitre; the Brazilians were led by Manuel Osorio and the Uruguayans by Venancio Flores. They did not trust each other: Flores wrote to his wife after a defeat on 2 May that Mitre was to blame and that the army spent its time on plans and parades.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 1–2"
+            "text": "The allies wanted to take the river fortress of Humaitá and the capital, Asunción, and to remove López.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 137–139"
+            "text": "Their commander-in-chief was the Argentine president, Bartolomé Mitre; the Brazilians were led by Manuel Osorio and the Uruguayans by Venancio Flores.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 86"
+              }
+            ]
+          },
+          {
+            "text": "They did not trust each other: Flores wrote to his wife after a defeat on 2 May that Mitre was to blame and that the army spent its time on plans and parades.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 137–139"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "After crossing the Paraná in April 1866 the allies pushed north towards Humaitá. López meant at first to wait for their attack behind marshes and trenches and then send 10,000 men into their rear by a hidden track through the forest. On 23 May he changed his mind and decided to attack first. He said later that he had heard that Mitre would attack on the 25th.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 140–142"
+            "text": "After crossing the Paraná in April 1866 the allies pushed north towards Humaitá.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 129–133"
+              },
+              {
+                "source": 0,
+                "locator": "p. 140"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 99–101"
+            "text": "López meant at first to wait for their attack behind marshes and trenches and then send 10,000 men into their rear by a hidden track through the forest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 142"
+              },
+              {
+                "source": 1,
+                "locator": "p. 100"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "p. 132"
+            "text": "On 23 May he changed his mind and decided to attack first.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 142"
+              },
+              {
+                "source": 1,
+                "locator": "p. 101"
+              }
+            ]
+          },
+          {
+            "text": "He said later that he had heard that Mitre would attack on the 25th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 142"
+              },
+              {
+                "source": 1,
+                "locator": "p. 101"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Tuyutí means white mud; Garmendia thought it should be called mud of blood. The allied camp lay on a sandy rise with palm groves, between the two arms of the Estero Bellaco. Before it lay deep marsh with a few fords, behind it the Paraná. To the west was the forest and reed swamp of Potrero Sauce and Potrero Piris, which hid movements until the last moment.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 20–26"
+            "text": "Tuyutí means white mud; Garmendia thought it should be called mud of blood.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 20"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 140–142"
+            "text": "The allied camp lay on a sandy rise with palm groves, between the two arms of the Estero Bellaco.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 21"
+              }
+            ]
+          },
+          {
+            "text": "Before it lay deep marsh, passable only at a few fords, and behind it the road back to Itapirú on the Paraná, the army's only line of retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 134–135"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 21–22"
+              }
+            ]
+          },
+          {
+            "text": "To the west was the forest and reed swamp of Potrero Sauce and Potrero Piris, which hid movements until the last moment.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 24–26"
+              },
+              {
+                "source": 0,
+                "locator": "p. 141"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Thompson puts the allies at about 45,000 men with 150 guns, Centurión at 35,000 to 40,000. Paranhos, in his notes to Schneider, counts about 32,000 present, 21,000 of them Brazilians, and cites Jourdan’s estimate of 28,000. The Paraguayan attack force was about 24,000 men, by Thompson 23,000 and by the Paraguayan newspaper and prisoners 24,280. Their infantry had flintlocks; nearly all allied small arms were rifled. The allies also had a Brazilian battery of rifled guns in the centre.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 141–144"
+            "text": "Thompson puts the allies at about 45,000 men with 150 guns, Centurión at 35,000 to 40,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 141"
+              },
+              {
+                "source": 1,
+                "locator": "p. 98"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 97–98"
+            "text": "Paranhos, in his notes to Schneider, counts about 32,000 present, 21,000 of them Brazilians, and cites Jourdan’s estimate of 28,000.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 23"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 23, 28, 30"
+            "text": "Thompson gives the Paraguayan army 25,000 men, and the three attacking columns he lists add up to 23,000; Paranhos puts the attackers at more than 24,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 142–143"
+              },
+              {
+                "source": 2,
+                "locator": "p. 31"
+              }
+            ]
+          },
+          {
+            "text": "Their infantry had flintlocks; nearly all allied small arms were rifled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "The allies also had a Brazilian regiment of twenty-five rifled guns in the centre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The allies camped at Tuyutí from 20 May in several lines, as Mitre had advised Osorio, with redoubts in the centre and on the left. The Paraguayans dug in along the northern Bellaco from Paso Gómez to Rojas. López’s orders gave General Barrios 8,000 infantry and 1,000 horse to march through the forest against the allied left, Colonel Díaz 5,000 men and four howitzers for the centre, and General Resquín 7,000 horse and 2,000 foot against the right. A gun would give the signal, and the horse were to meet behind the allies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 140–143"
+            "text": "The allies camped at Tuyutí from 20 May in several lines, as Mitre had advised Osorio, with redoubts in the centre and on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 140–141"
+              },
+              {
+                "source": 3,
+                "locator": "p. 24"
+              },
+              {
+                "source": 1,
+                "locator": "p. 98"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 97–99"
+            "text": "The Paraguayans dug in along the northern Bellaco from Paso Gómez to Rojas.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 141–142"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 98–99"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 24–25"
+            "text": "López’s orders gave General Barrios 8,000 infantry and 1,000 horse to march through the forest against the allied left, Colonel Díaz 5,000 men and four howitzers for the centre, and General Resquín 7,000 horse and 2,000 foot against the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              }
+            ]
+          },
+          {
+            "text": "A gun would give the signal, and the horse were to meet behind the allies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Barrios’s men had to pass the forest in single file, and the signal gun was fired at half past eleven, two and a half hours late. The whole line attacked at once. The allies were under arms because Mitre had ordered a reconnaissance in force for that day. On the left the Brazilians were driven back three times and came back three times. In the centre Díaz’s men had to cross a morass under the guns, and it filled with dead. On the right Resquín’s cavalry broke the Corrientes horse and reached the guns but was cut down by the Argentine reserves. By half past four the Paraguayan army had been destroyed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 143–146"
+            "text": "Barrios’s men had to pass the forest in single file, and the signal gun was fired at half past eleven, two and a half hours late.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 115–119"
+            "text": "The whole line attacked at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 28–33"
+            "text": "The allies were under arms because Mitre had ordered a reconnaissance in force for that day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              },
+              {
+                "source": 1,
+                "locator": "p. 118"
+              }
+            ]
+          },
+          {
+            "text": "On the left the Brazilians were driven back three times and came back three times.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "In the centre Díaz’s men had to cross a morass under the guns, and it filled with dead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "On the right Resquín’s cavalry broke the Corrientes horse and reached the guns but was cut down by the Argentine reserves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 144–145"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 115–117"
+              }
+            ]
+          },
+          {
+            "text": "Centurión says the firing stopped along the whole line at half past four, Thompson at four; by then the Paraguayan army had been destroyed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 117"
+              },
+              {
+                "source": 0,
+                "locator": "p. 145"
+              },
+              {
+                "source": 2,
+                "locator": "p. 32"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "López gave up a defensive plan that might have worked for an attack in the open against a larger army. Centurión calls it caprice and impatience. He fought the battle from a distance and did not see it. The allied commanders had arranged their camp in depth, and each fought his own part of the field; Thompson says that Mitre did not interfere with Flores and Osorio.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 99–101, 118–119"
+            "text": "López gave up a defensive plan that might have worked for an attack in the open against a larger army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 100–101"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 142, 146–147"
+            "text": "Centurión calls it caprice and impatience.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 101"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 24–25"
+            "text": "He fought the battle from a distance and did not see it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 146–147"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 118–119"
+              }
+            ]
+          },
+          {
+            "text": "The allied commanders had arranged their camp in depth, and each fought his own part of the field; Thompson says that Mitre did not interfere with Flores and Osorio.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 24"
+              },
+              {
+                "source": 0,
+                "locator": "p. 146"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The delay of Barrios cost the attack its surprise and its timing. The allies were already formed. Their rifles and guns, which the Paraguayans could not answer from the marsh, decided the battle within the first hours. Garmendia credits Osorio’s four lines: the attack broke through two and was held by the third.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 143–145"
+            "text": "The delay of Barrios cost the attack its surprise and its timing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              },
+              {
+                "source": 3,
+                "locator": "p. 25"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 25"
+            "text": "The allies were already formed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 118–119"
+            "text": "Their rifles and guns, which the Paraguayans could not answer from the marsh, decided the battle within the first hours.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "Garmendia credits Osorio’s four lines: the attack broke through two and was held by the third.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Thompson writes that the Paraguayans left 6,000 dead on the field, that 7,000 wounded came into their hospitals and that the allies took only about 350 prisoners, all wounded, because the rest would not surrender. Resquín put the Paraguayan losses at 12,000. Paranhos gives the allied loss as 3,943 killed and wounded, 3,011 of them Brazilian; Thompson had estimated over 8,000. The allies burned the Paraguayan dead in piles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 145–149"
+            "text": "Thompson writes that the Paraguayans left 6,000 dead on the field, that 7,000 wounded came into their hospitals and that the allies took only about 350 prisoners, all wounded, because the rest would not surrender.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 145"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 30, 33, 37"
+            "text": "Resquín put the Paraguayan losses at 12,000.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 30"
+              }
+            ]
+          },
+          {
+            "text": "Paranhos gives the allied loss as 3,943 killed and wounded, 3,011 of them Brazilian; Thompson had estimated over 8,000.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 33"
+              },
+              {
+                "source": 0,
+                "locator": "p. 146"
+              }
+            ]
+          },
+          {
+            "text": "The allies burned the Paraguayan dead in piles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 148–149"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The allies did not pursue, and for months did almost nothing. López had his bands play all night and his newspaper call the battle a glorious victory. He filled the ranks again with old men and boys, and in September his trenches at Curupayty beat the allies back with heavy loss. The war lasted until 1 March 1870, when López was killed by Brazilian cavalry at Aquidabán, in the north of his country.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 147, 150"
+            "text": "The allies did not pursue, and for months did almost nothing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 150"
+              },
+              {
+                "source": 4,
+                "locator": "p. 133"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 133, preface"
+            "text": "López had his bands play all night and his newspaper call the battle a glorious victory.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 147"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 3, 43"
+            "text": "He filled the ranks again with old men and boys, and in September his trenches at Curupayty beat the allies back with heavy loss.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 133"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 176–178"
+              }
+            ]
+          },
+          {
+            "text": "The war lasted until 1 March 1870, when López was killed by Brazilian cavalry at Aquidabán, in the north of his country.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. vi–vii"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An attack across marshes in the open against a prepared and better-armed enemy wastes the attacker’s best men. A plan that needs a column to arrive on time through a forest may not survive the forest. Victory is wasted if no one follows it up.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 143–145, 150"
+            "text": "An attack across marshes in the open against a prepared and better-armed enemy wastes the attacker’s best men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              },
+              {
+                "source": 4,
+                "locator": "p. 133"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 99–101"
+            "text": "A plan that needs a column to arrive on time through a forest may not survive the forest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 143"
+              },
+              {
+                "source": 3,
+                "locator": "p. 25"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 43"
+            "text": "Victory is wasted if no one follows it up.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 150"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The numbers are the main dispute. Thompson, who served López, gave the allies two men to every Paraguayan; Paranhos answers that they had fewer present and that not all of them fought. Thompson’s figure for allied losses is twice the allied returns. Thompson in turn denies the allied story that the Paraguayans were made drunk before the battle. Garmendia, an Argentine, praises Mitre’s advice to Osorio; Flores had blamed Mitre for the surprise of 2 May. Masterman, who was not on the field, calls it the battle in which the best families of Paraguay were killed almost to a man; his preface hopes that Anglo-Saxons will one day outnumber what he calls the Indio-Spanish race.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 144–148"
+            "text": "The numbers are the main dispute.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 23"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 23, 33–37"
+            "text": "Thompson, who served López, gave the allies two men to every Paraguayan; Paranhos answers that they had fewer present and that not all of them fought.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 144"
+              },
+              {
+                "source": 2,
+                "locator": "p. 23"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 25"
+            "text": "Thompson’s figure for allied losses is twice the allied returns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 146"
+              },
+              {
+                "source": 2,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 133, preface"
+            "text": "Thompson in turn denies the allied story that the Paraguayans were made drunk before the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 148"
+              }
+            ]
+          },
+          {
+            "text": "Garmendia, an Argentine, praises Mitre’s advice to Osorio; Flores had blamed Mitre for the surprise of 2 May.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 24"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 137–138"
+              }
+            ]
+          },
+          {
+            "text": "Masterman, the army’s chief apothecary in Asunción, calls it the battle in which the best families of Paraguay were killed almost to a man; his preface hopes that Anglo-Saxons or Teutons will one day outnumber what he calls the Indio-Spanish race.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. ix"
+              },
+              {
+                "source": 4,
+                "locator": "p. 133"
+              },
+              {
+                "source": 4,
+                "locator": "p. iv"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Thompson was an engineer officer in López’s army who was with him during the battle; his book appeared in 1869. Centurión was a Paraguayan officer whose memoirs are often critical of López. Schneider wrote in German; his Brazilian editor Paranhos added long notes from Brazilian returns that often correct the text. Garmendia fought in the Argentine army and dedicated his book to his comrades. Masterman lived in Paraguay during the war and writes of his own experience.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Thompson was an engineer officer in López’s army who was with him during the battle; his book appeared in 1869.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "title page"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 146–147"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Centurión was a Paraguayan officer whose memoirs are often critical of López.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 100–101"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Schneider wrote in German; his Brazilian editor Paranhos added long notes from Brazilian returns that often correct the text.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "title page"
+              },
+              {
+                "source": 2,
+                "locator": "p. 23"
+              },
+              {
+                "source": 2,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Garmendia fought in the Argentine army and dedicated his book to his comrades.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 5"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 9–10"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Masterman lived in Paraguay during the war, as chief military apothecary from 1861, and writes of his own experience.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. ix"
+              }
+            ]
           }
         ]
       }

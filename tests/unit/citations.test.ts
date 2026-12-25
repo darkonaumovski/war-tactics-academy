@@ -16,10 +16,16 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batch C0 to sentence-level citations", () => {
+it("converts the studies of batches C0 and C1 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
+    "baecula",
     "cannae",
+    "lake-trasimene",
     "marengo",
+    "metaurus",
+    "new-carthage",
+    "ticinus",
+    "trebia",
     "tuyuti",
   ]);
 });
@@ -88,6 +94,17 @@ it("classifies sources and page locators", () => {
     ),
   ).toBe("text");
   expect(citationClass("https://www.britannica.com/event/x")).toBe("article");
+  expect(
+    citationClass(
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Trebia",
+    ),
+  ).toBe("article");
+  expect(
+    citationClass(
+      "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21",
+    ),
+  ).toBe("text");
+  expect(citationClass("https://www.gutenberg.org/ebooks/12582")).toBe("text");
   expect(pageLocator.test("pp. 143–146")).toBe(true);
   expect(pageLocator.test("title page")).toBe(true);
   expect(pageLocator.test("3.113")).toBe(false);

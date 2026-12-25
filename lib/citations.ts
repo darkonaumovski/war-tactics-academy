@@ -17,13 +17,14 @@ export function citationClass(url: string): CitationClass {
   }
   if (
     /\.pdf($|\?)/i.test(url) ||
-    /archive\.org|ibiblio\.org|gutenberg\.org|hathitrust\.org|thegazette\.co\.uk/.test(
-      host,
-    )
+    /archive\.org|ibiblio\.org|hathitrust\.org|thegazette\.co\.uk/.test(host)
   )
     return "book";
+  // The 1911 Britannica on Wikisource is an encyclopedia article, cited whole.
+  if (/wikisource\.org\/wiki\/1911_Encyclop/.test(url)) return "article";
   if (
-    /perseus\.tufts\.edu|penelope\.uchicago\.edu|wikisource\.org|lexundria\.com|tertullian\.org|newadvent\.org|fordham\.edu|itkc\.or\.kr|sillok\.history\.go\.kr|history\.state\.gov|api\.parliament\.uk|florentinecodex\.getty\.edu/.test(
+    // A Project Gutenberg ebook has no pages, so it is cited by its parts.
+    /gutenberg\.org|perseus\.tufts\.edu|penelope\.uchicago\.edu|wikisource\.org|lexundria\.com|tertullian\.org|newadvent\.org|fordham\.edu|itkc\.or\.kr|sillok\.history\.go\.kr|history\.state\.gov|api\.parliament\.uk|florentinecodex\.getty\.edu/.test(
       host,
     ) ||
     (/livius\.org/.test(host) && /\/sources\//.test(url)) ||

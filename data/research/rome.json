@@ -10153,263 +10153,697 @@
       {
         "title": "Carrhae",
         "url": "https://www.iranicaonline.org/articles/carrhae-harran-town-in-mesopotamia-where-in-may-53-b/",
-        "publisher": "Encyclopaedia Iranica (A. Shapur Shahbazi)"
+        "publisher": "Encyclopaedia Iranica (A. Shapur Shahbazi)",
+        "kind": "scholarship"
       },
       {
         "title": "Carrhae (53 BCE)",
         "url": "https://www.livius.org/articles/battle/carrhae-53-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Plutarch, Life of Crassus 16–33 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Parthian Empire",
         "url": "https://www.livius.org/articles/misc/parthian-empire/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Cassius Dio, Roman History 40 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/40*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Roman expansion had brought Rome to the Parthian frontier: Lucullus and Pompey pressed on Parthian dependencies, and Gabinius backed a rebel against the Parthian king Orodes II. Shahbazi argues that the war followed from a century of converging expansion rather than simply from Crassus's ambition.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Roman expansion had brought Rome to the Parthian frontier: Lucullus and Pompey pressed on Parthian dependencies, and Gabinius backed a rebel against the Parthian king Orodes II.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Shahbazi argues that the war followed from a century of converging expansion rather than simply from Crassus’s ambition.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Dio describes the Parthians as a people who had risen under Arsaces after Alexander’s successors quarrelled, and who in his own day were still reckoned a match for Rome.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Crassus, one of the triumvirs, received Syria as his province in 55 BCE. Plutarch says he boasted of conquests as far as Bactria and India, and that Caesar encouraged the war and sent Gallic cavalry under Crassus's son Publius. Shahbazi notes that Crassus plundered temples at Jerusalem and Hierapolis during his first year in Syria. Cassius Dio says Crassus had no complaint against the Parthians and the war had not been assigned to him, but that he wanted glory and profit and expected Orodes, newly established, to be easy prey. He crossed the Euphrates the year before the battle, won over the Greek cities of Mesopotamia, but then went back to winter in Syria instead of pressing on, which Dio says gave the Parthians time to prepare.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "16–17"
+            "text": "Crassus, one of the triumvirs, received Syria as his province by lot; Plutarch says he boasted of conquests as far as Bactria and India, although the decree said nothing of a Parthian war.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "16"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Caesar wrote from Gaul encouraging the war and sent a thousand picked Gallic horsemen under Crassus’s son Publius, while the tribune Ateius cursed Crassus at the city gate.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "16–17"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Cassius Dio says Crassus had no complaint against the Parthians and the war had not been assigned to him, but that he wanted glory and profit and expected Orodes, newly established, to be easy prey.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.12"
+              }
+            ]
+          },
+          {
+            "text": "He crossed the Euphrates the year before the battle and won over the Greek cities of Mesopotamia, leaving seven thousand foot and a thousand horse in garrisons, but then went back to winter in Syria, which Plutarch and Dio both say gave the Parthians time to prepare.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17"
+              },
+              {
+                "source": 4,
+                "locator": "40.13"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch adds that he spent the winter weighing the treasures of the goddess at Hierapolis instead of training his army, and Shahbazi that he also plundered the temple at Jerusalem.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Crassus aimed to strike toward Seleucia and Ctesiphon. King Artavasdes II of Armenia urged a route through the Armenian hills, where Parthian cavalry would be least effective; Crassus chose Mesopotamia, where he had garrisons. Orodes then invaded Armenia himself, while Surena waited in Mesopotamia with his own horsemen. Dio has Crassus intend to march down the Euphrates to Seleucia and then cross to Ctesiphon, until Abgarus of Osroene persuaded him to turn aside and attack Surena, who was near and, he said, had few men.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "19"
+            "text": "Crassus aimed to strike toward Seleucia and Ctesiphon, and told the Parthian envoys he would give his answer in Seleucia.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "18"
+              },
+              {
+                "source": 4,
+                "locator": "40.16"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "King Artavasdes II of Armenia, who came with six thousand horse, urged a route through the Armenian hills, where Parthian cavalry would be least effective; Crassus chose Mesopotamia, where he had left garrisons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "19"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Orodes then invaded Armenia himself, while Surena waited in Mesopotamia with his own horsemen.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "21"
+              },
+              {
+                "source": 4,
+                "locator": "40.16"
+              }
+            ]
+          },
+          {
+            "text": "Dio has Crassus intend to march down the Euphrates to Seleucia and then cross to Ctesiphon, until Abgarus of Osroene persuaded him to turn aside and attack Surena, who was near and, he said, had few men.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought on the plain near Carrhae (Harran), close to the river Balikh. Plutarch describes deep sand and a waterless waste, but Livius describes a steppe with rivers and farmland, and Shahbazi doubts that the route lacked water in spring.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought on the plain near Carrhae (Harran), by a stream Plutarch calls the Balissus, the river Balikh.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "23"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Plutarch describes deep sand and a waterless waste, but Livius describes a steppe with rivers and farmland, and Shahbazi doubts that the route lacked water in spring.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "22"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "22"
+            "text": "Dio has the Parthians hide most of their army in broken and wooded ground.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Crassus led legions with cavalry and light infantry, together with Arab and Osrhoenian allies. Surena commanded his own levies: mailed cavalry and horse archers with a powerful compound bow, backed by a camel train loaded with arrows. Shahbazi notes that the Romans had no experience of such archery and, on foot, could neither escape nor catch the horsemen. Dio describes the Parthian way of war: no shields, mounted archers and armoured pikemen, droves of spare horses, and no campaigns in winter, when the damp slackens their bowstrings; almost invincible in their own country, but unable to wage a sustained offensive war abroad.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Crassus led seven legions of heavy infantry, nearly four thousand horsemen and about as many light troops, together with Arab and Osrhoenian allies.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "20"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "21, 25"
+            "text": "Surena, not yet thirty and second only to the king, commanded mailed cavalry and horse archers with a powerful bow, backed by camels loaded with arrows; Plutarch says his own retinue alone came to ten thousand men.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "21"
+              },
+              {
+                "source": 2,
+                "locator": "25"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Shahbazi notes that the Romans had no experience of such archery and, on foot, could neither escape nor catch the horsemen.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Dio describes the Parthian way of war: no shields, mounted archers and armoured pikemen, droves of spare horses, and no campaigns in winter, when the damp slackens their bowstrings; almost invincible in their own country, but unable to wage a sustained offensive war abroad.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Crassus formed a hollow square with cavalry along its sides; Shahbazi, following modern reconstructions, places Cassius on the left by the river, Crassus in the centre and Publius on the right. The Parthians approached unseen behind rising ground and kept their armour covered until they were close.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "23"
+            "text": "Crassus first spread his line thin, then changed his mind and formed a hollow square of twelve cohorts on each side, with a squadron of horse beside each cohort.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "23"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He gave one wing to Cassius and one to Publius, and took the centre himself.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "23"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Parthians kept their main force behind an advance guard, their armour covered with robes and skins, until they were close, and then opened with the roar of their drums.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "23–24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Shahbazi dates the battle to the afternoon of 6 May 53 BCE, 9 June in the Roman calendar of the time. The Romans reached the Balikh tired, and Crassus pressed on rather than camp. The Parthians surrounded the square and kept shooting, their arrows resupplied from the camels. Publius led a sortie, was drawn away by a feigned retreat, surrounded and killed; the Parthians returned with his head on a lance and shot at the square until nightfall. In Dio's account the Parthians kept most of their army hidden in broken, wooded ground; the younger Crassus charged what he took for a small force, was drawn off by a feigned flight and cut down; the infantry then fought on, caught between the pikemen if they spread out and the archers if they closed up, and when Abgarus's Osroenians attacked their rear they wheeled back and forth until they could no longer move. Dio places the action at noon in midsummer, with heat, thirst and dust adding to the losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Romans reached the Balissus tired and thirsty, and Crassus, urged by his son, pressed on rather than camp, letting the men eat in their ranks.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "23"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "23–26"
+            "text": "The Parthians surrounded the square and kept shooting, and when the Romans saw camels bringing fresh arrows they lost hope of outlasting them.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "24–25"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Publius led out thirteen hundred horse, five hundred archers and eight cohorts, was drawn away by a feigned retreat, surrounded and killed; not more than five hundred of his men were taken alive.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25"
+              }
+            ]
+          },
+          {
+            "text": "The Parthians returned with his head on a spear and shot at the square until nightfall.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "26–27"
+              }
+            ]
+          },
+          {
+            "text": "In Dio’s account the infantry were caught between the pikemen if they spread out and the archers if they closed up, and when Abgarus’s Osroenians attacked their rear they wheeled back and forth until they could no longer move.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.22–23"
+              }
+            ]
+          },
+          {
+            "text": "Dio places the action at noon in midsummer, with heat, thirst and dust adding to the losses.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Crassus's choices of the Mesopotamian route, of pressing on past the Balikh without rest and of sending Publius out became the familiar charges against him. Surena's decision to bring a camel train of arrows meant that his archers did not run out; Livius judges that this settled the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Crassus’s choices of the Mesopotamian route, of pressing on past the Balissus without rest and of sending Publius out became the familiar charges against him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "19–25"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His quaestor Cassius twice advised him to rest in a garrisoned town or to march along the river, where the transports could supply him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "18"
+              },
+              {
+                "source": 2,
+                "locator": "20"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "25"
+            "text": "Surena’s decision to bring a camel train of arrows meant that his archers did not run out; Livius judges that this settled the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The destruction of Publius's force cost Crassus his cavalry and his only offensive option. His Osrhoenian and Arab allies had already left the field, which Roman writers later called treachery.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The destruction of Publius’s force cost Crassus his cavalry and his only offensive option, and the sight of his son’s head unnerved the army more than anything else.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25–26"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "25"
+            "text": "His Osrhoenian and Arab allies had already left or turned against him, which Roman writers later called treachery.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.20–23"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "That night the legates led the army away to Carrhae, leaving the wounded, whom the Parthians killed or took prisoner. A further night march toward the Armenian hills failed for Crassus's own group. Surena offered a parley; a scuffle broke out, and Crassus and his officers were killed. His head and hand were sent to Orodes. Dio says the Parthians broke off at nightfall because their pikes were bent and broken, their bowstrings snapped, their arrows spent and their men weary; they took no prisoners that day because the Romans still stood in their ranks. He describes the retreat to Carrhae, the full moon that betrayed the first attempt to escape, Cassius leading part of the army to Syria, and Crassus's death at the parley, either at the hands of one of his own men to save him from capture or of the enemy, adding the story, as some say, of molten gold poured into his mouth.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "27–31"
+            "text": "That night the legates Octavius and Cassius led the army away to Carrhae, leaving four thousand wounded, whom the Parthians killed next morning.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "27–28"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A further night march toward the Armenian hills, misled by the guide Andromachus, failed for Crassus’s own group, while Octavius reached Sinnaca with about five thousand men and Cassius rode off to Syria with five hundred.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "29"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Surena offered a parley; a scuffle broke out over the horse he gave Crassus, and Crassus and his officers were killed, by a Parthian named Pomaxathres as Plutarch tells it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "30–31"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Plutarch says twenty thousand were killed in the whole campaign and ten thousand taken, and that Crassus’s head and hand were sent to Orodes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "31–32"
+              }
+            ]
+          },
+          {
+            "text": "Dio says the Parthians broke off at nightfall because their pikes were bent and broken, their bowstrings snapped, their arrows spent and their men weary, and has Crassus killed at the parley either by one of his own men or by the enemy, adding that some say molten gold was poured into his mouth.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.24"
+              },
+              {
+                "source": 4,
+                "locator": "40.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Shahbazi says the victory halted Roman expansion, returned Mesopotamia to Parthia and fixed the Euphrates as the boundary, beginning centuries of rivalry. Crassus's death left Pompey and Caesar as the remaining triumvirs. Captured Romans were settled at Merv, and Orodes later had Surena executed. The lost standards came back only through a peace negotiated by Tiberius in 20 BCE.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Shahbazi says the victory halted Roman expansion, returned Mesopotamia to Parthia and fixed the Euphrates as the boundary, beginning centuries of rivalry.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "40.28"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Crassus’s death left Pompey and Caesar as the remaining triumvirs.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Captured Romans were settled at Merv, and Orodes later had Surena executed out of jealousy.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "33"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "33"
+            "text": "Cassius held Syria against the Parthian raids that followed, and the lost standards came back only through a peace negotiated later by Tiberius.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.28–29"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Missile fire decides a battle only if it can be sustained: Surena's supply train turned archery into fire that an infantry army could not answer. An army without effective missile troops and cavalry of its own could not close with a mobile enemy, and choosing a route meant choosing terrain and allies.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Missile fire decides a battle only if it can be sustained: Surena’s supply train turned archery into fire that an infantry army could not answer.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "An army without effective missile troops and cavalry of its own could not close with a mobile enemy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "24"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Choosing a route meant choosing terrain and allies, as Artavasdes had warned.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "19"
+              },
+              {
+                "source": 2,
+                "locator": "22"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The traditional story blames Crassus's greed, a treacherous guide and a waterless desert. Shahbazi argues that the duplicity of Abgar of Osrhoene, Plutarch's Ariamnes, cannot be demonstrated, and Livius treats treachery and the desert as later excuses. Plutarch's narrative is a moral tale full of omens, though Shahbazi thinks it draws on a well-informed eyewitness. Plutarch's army sizes and losses, including his seven legions, are not repeated as fact, and the sources place the battlefield variously south and east of Carrhae. Dio is the clearest ancient witness for the treachery story: he calls Abgarus of Osroene the cause of the greatest harm, a secret Parthian partisan who diverted Crassus from the Euphrates and attacked the Romans in the battle, which Shahbazi and Livius doubt. His statement that the Parthian arrows ran out also sits uneasily with Plutarch's camel train of arrows, on which Livius rests the outcome. Dio's account is full of portents, including the eagle that would not move at the Euphrates crossing and Crassus's ill-omened promise that none of them would come back that way.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The traditional story blames Crassus’s greed, a treacherous guide and a waterless desert.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "21–22"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Shahbazi argues that the duplicity of Abgar of Osrhoene, Plutarch’s Ariamnes, cannot be demonstrated, and Livius treats treachery and the desert as later excuses.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "17–22"
+            "text": "Dio is the clearest ancient witness for the treachery story: he calls Abgarus the cause of the greatest harm, a secret Parthian partisan who diverted Crassus from the Euphrates and attacked the Romans in the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.20–23"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Plutarch’s narrative is a moral tale full of omens, though Shahbazi thinks it draws on a well-informed eyewitness; Dio’s is full of portents too, among them the eagle that would not move at the Euphrates and Crassus’s ill-omened promise that none of them would come back that way.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "19"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "40.18–19"
+              }
+            ]
+          },
+          {
+            "text": "Dio’s statement that the Parthian arrows ran out sits uneasily with Plutarch’s camel train of arrows, on which Livius rests the outcome.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.24"
+              },
+              {
+                "source": 2,
+                "locator": "25"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Plutarch's Life of Crassus is the main narrative. Shahbazi's Encyclopaedia Iranica entry, read in a browser, evaluates it alongside Dio Cassius. Livius gives a shorter assessment of the supply and terrain arguments and the later course of the wars. Cassius Dio's Roman History 40, in the Loeb translation on LacusCurtius, gives the first invasion, the Parthian way of war, Abgarus's role, the battle, the retreat and Crassus's death; Shahbazi's evaluation of it can now be checked against the text.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Plutarch’s Life of Crassus 16–33, in the Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "16–33"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cassius Dio’s Roman History 40.12–30, in the Loeb translation on LacusCurtius, gives the first invasion, the Parthian way of war, Abgarus’s role, the battle, the retreat and Crassus’s death.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.12–30"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "16–33"
+            "text": "Shahbazi’s Encyclopaedia Iranica entry, read in a browser, evaluates the ancient accounts and the modern studies.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Livius gives a shorter assessment of the supply and terrain arguments and the later course of the wars.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -10469,271 +10903,735 @@
       {
         "title": "Caesar, The Gallic War 7.34–52 (Loeb translation by H. J. Edwards)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7D%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Caesar, The Gallic War 7.53–62 (Loeb translation by H. J. Edwards)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7E%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History, Book 40 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/40%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Suetonius, Life of Julius Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "“Gergovia”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gergovia",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“L'affaire Gergovie: historique de la controverse autour de la localisation de Gergovie”",
         "url": "https://www.gergovie.fr/htmfr/affaire.html",
-        "publisher": "ASCOT (gergovie.fr)"
+        "publisher": "ASCOT (gergovie.fr)",
+        "kind": "scholarship"
       },
       {
         "title": "Caesar, The Civil Wars 3.56–81 (Loeb translation by A. G. Peskett)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/3C%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Early in 52 BCE Roman traders were massacred at Cenabum and the Arverni rose under Vercingetorix. Caesar took Avaricum, whose occupants were massacred, and then divided his army: Labienus went north against the Senones and the Parisii, and Caesar marched up the Allier toward Gergovia, the Arvernian capital. Vercingetorix broke the bridges and shadowed him along the far bank, but Caesar hid part of his force, rebuilt a bridge on its old piles while the rest marched on, and crossed. Dio tells the crossing differently, by rafts built while the Gauls watched the column ahead.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The Arverni had risen under Vercingetorix, and Caesar had taken Avaricum, where, as the women of Gergovia later recalled, not even women and children were spared.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 0,
+                "locator": "7.47"
+              },
+              {
+                "source": 0,
+                "locator": "7.52"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "7.34–35"
+            "text": "Caesar then divided his army: Labienus went north with four legions against the Senones and the Parisii, and Caesar marched up the Allier with six toward Gergovia, the Arvernian capital.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.34"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.35"
+            "text": "Vercingetorix broke the bridges and shadowed him along the far bank, but Caesar hid two legions, rebuilt a bridge on its old piles while the rest marched on, and crossed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.34–35"
+              }
+            ]
+          },
+          {
+            "text": "Dio tells the crossing differently, by rafts built while the Gauls watched the column ahead.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "40.35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Aedui, Rome's oldest allies in Gaul, were wavering. Convictolitavis, whom Caesar had confirmed as their chief magistrate, took an Arvernian bribe and persuaded young nobles led by Litaviccus that the Aedui alone stood between Gaul and victory. Litaviccus turned the Aeduan force marching to join Caesar with an invented story that the Romans had killed the Aeduan horsemen and their chiefs, and Romans travelling with it were tortured and killed. Caesar's narrative makes the siege a race between his army and the defection of his allies; Dio links the defeat to the same cause, saying the Romans were beaten while Caesar was away dealing with the Aedui.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.37–43"
+            "text": "The Aedui, Rome’s oldest allies in Gaul, were wavering.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.37"
+              },
+              {
+                "source": 2,
+                "locator": "40.37"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.37–38"
+            "text": "Convictolitavis, whom Caesar had confirmed as their chief magistrate, took an Arvernian bribe and persuaded young nobles led by Litaviccus that the Aedui alone stood between Gaul and victory.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.37"
+              }
+            ]
+          },
+          {
+            "text": "Litaviccus turned the ten thousand Aeduan infantry marching to join Caesar with an invented story that the Romans had killed the Aeduan horsemen and their chiefs, and Romans travelling with the column were tortured and killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.37–38"
+              },
+              {
+                "source": 2,
+                "locator": "40.37"
+              }
+            ]
+          },
+          {
+            "text": "Caesar’s narrative makes the siege a race between his army and the defection of his allies; Dio links the defeat to the same cause, saying the Romans were beaten while Caesar was away dealing with the Aedui.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.43"
+              },
+              {
+                "source": 2,
+                "locator": "40.36"
+              },
+              {
+                "source": 2,
+                "locator": "40.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Caesar judged the town too strong to storm and would not blockade it until his corn supply was secure. He took a hill opposite the town to cut the defenders off from much of their water and forage. After the Aeduan crisis his aim changed: by his own account he was planning how to leave Gergovia and reunite his army without making the departure look like flight, and he describes the assault as a bid for surprise, not a battle. Vercingetorix's aim was to hold the heights and refuse battle on level ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.36, 7.43–45"
+            "text": "Caesar judged the town too strong to storm and would not blockade it until his corn supply was secure.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "7.53"
+            "text": "He took a hill opposite the town to cut the defenders off from much of their water and forage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              }
+            ]
+          },
+          {
+            "text": "After the Aeduan crisis his aim changed: by his own account he was planning how to leave Gergovia and reunite his army without making the departure look like flight, and he describes the assault as a question of surprise, not of battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.43"
+              },
+              {
+                "source": 0,
+                "locator": "7.45"
+              }
+            ]
+          },
+          {
+            "text": "Vercingetorix’s aim was to hold the heights and refuse battle on level ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              },
+              {
+                "source": 1,
+                "locator": "7.53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Gergovia stood on a very high hill with difficult approaches on every side; Vercingetorix camped the contingent of each state separately on the ridge, holding every point with a view. Caesar's large camp lay below, joined by a double ditch to a lesser camp on the captured hill. Halfway up the slope the Gauls had built a stone wall, and above it their camps filled the hillside to the town wall; a valley separated part of the assaulting force from the rest. Dio stresses that the Romans, camped in the plain, were overlooked and could not reach the heights with their missiles. The 1911 Britannica places Gergovia on a hill about eight miles from the Puy de Dôme. The plateau that Napoleon III's excavations identified, and that was renamed Gergovie in 1865, carries the monument and the museum; an association founded with Paul Eychart's support argues instead for the Côtes de Clermont, north of Clermont-Ferrand.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.36, 7.44–47"
+            "text": "Gergovia stood on a very high hill with difficult approaches on every side; Vercingetorix camped the contingent of each state separately on the ridge, holding every point with a view.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              },
+              {
+                "source": 2,
+                "locator": "40.36"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.36"
+            "text": "Caesar’s large camp lay below, joined by a double ditch twelve feet wide to a lesser camp on the captured hill.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The wall of the town stood twelve hundred paces from the foot of the ascent; halfway up the Gauls had built a six-foot wall of large stones, and above it their camps filled the hillside to the town wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.46"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "A valley separated part of the assaulting force from the rest, and Dio stresses that the Romans, camped in the plain, were overlooked and could not reach the heights with their missiles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.47"
+              },
+              {
+                "source": 2,
+                "locator": "40.36"
+              }
+            ]
+          },
+          {
+            "text": "The eleventh-edition Britannica places Gergovia on a hill in the Auvergne near the Puy de Dôme; the plateau above Merdogne that Napoleon III’s excavations identified took the name Gergovie and later a monument, while an association continuing Paul Eychart’s work argues instead for the Côtes de Clermont.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Caesar commanded with a legate at the head of each legion. Gaius Fabius held the camps while Caesar marched against the Aeduan column, and Titus Sextius the lesser camp during the assault. The Aedui supplied cavalry and an infantry force, until Litaviccus turned it; the Aeduan nobles Eporedorix and Viridomarus served with Caesar. Vercingetorix led a coalition: he met the chiefs of the states in council every dawn and tested his men daily in cavalry skirmishes with archers among the horsemen. Teutomatus, king of the Nitiobriges, was among his allies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.34, 7.36–41, 7.45–46, 7.49"
+            "text": "Caesar commanded six legions with a legate at the head of each.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.34"
+              },
+              {
+                "source": 0,
+                "locator": "7.45"
+              }
+            ]
+          },
+          {
+            "text": "Gaius Fabius held the camps with two legions while Caesar marched with four against the Aeduan column, and Titus Sextius held the lesser camp during the assault.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.40"
+              },
+              {
+                "source": 0,
+                "locator": "7.49"
+              }
+            ]
+          },
+          {
+            "text": "The Aedui supplied cavalry and an infantry force, until Litaviccus turned it; the Aeduan nobles Eporedorix and Viridomarus served with Caesar.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.34"
+              },
+              {
+                "source": 0,
+                "locator": "7.38–39"
+              }
+            ]
+          },
+          {
+            "text": "Vercingetorix led a coalition: he met the chiefs of the states in council every dawn and tested his men daily in cavalry skirmishes with archers among the horsemen, and Teutomatus, king of the Nitiobriges, was among his allies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              },
+              {
+                "source": 0,
+                "locator": "7.46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "For the assault Caesar drew the enemy to the far side of the town. Cavalry ranged noisily round the hills at night; at dawn muleteers in helmets rode round like cavalry, and a legion was shown and then hidden in the woods. While the Gauls hurried to fortify the threatened hill, he moved soldiers in small parties into the lesser camp with their badges covered, told his legates to keep the men in hand, warned them of the ground, and sent the Aedui up by another ascent on the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.44–45"
+            "text": "For the assault Caesar drew the enemy to the far side of the town, which deserters told him the Gauls feared to lose.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.44"
+              }
+            ]
+          },
+          {
+            "text": "Cavalry ranged noisily round the hills at night; at dawn muleteers in helmets rode round like cavalry, and a legion was shown and then hidden in the woods.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.45"
+              }
+            ]
+          },
+          {
+            "text": "While the Gauls hurried to fortify the threatened hill, he moved soldiers in small parties into the lesser camp with their badges covered, told his legates to keep the men in hand, warned them of the ground, and sent the Aedui up by another ascent on the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "After crossing the Allier, Caesar reached Gergovia in five days, reconnoitred and took the hill opposite by night. When the Aeduan column was turned, he marched out with most of his army, recovered it without bloodshed and came back by forced march to relieve Fabius, whose camp had been attacked all day. Then came the assault. At the signal the legions crossed the stone wall and took three camps, so suddenly that King Teutomatus escaped half-dressed. Caesar sounded the retreat and halted the Tenth, but the other legions, beyond the valley, did not hear and went on to the walls. Women on the walls first begged for mercy, then, as Gallic reinforcements arrived, urged their own men on. The Aedui, appearing on the Roman flank in arms like the enemy's, caused alarm; the attackers were driven down, and the Tenth and cohorts of the Thirteenth checked the pursuit.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.35–51"
+            "text": "After crossing the Allier, Caesar reached Gergovia in five days, reconnoitred and took the hill opposite by night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              }
+            ]
+          },
+          {
+            "text": "When the Aeduan column was turned, he marched twenty-five miles with most of his army, recovered it without bloodshed and came back by forced march to relieve Fabius, whose camp had been attacked all day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.40–41"
+              }
+            ]
+          },
+          {
+            "text": "At the signal for the assault the legions crossed the stone wall and took three camps, so suddenly that King Teutomatus escaped from his noonday sleep half-dressed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.46"
+              }
+            ]
+          },
+          {
+            "text": "Caesar sounded the retreat and halted the Tenth, but the other legions, beyond the valley, did not hear and went on to the walls, where a centurion, Lucius Fabius, climbed up with three of his men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.47"
+              }
+            ]
+          },
+          {
+            "text": "Women on the walls first begged for mercy, then, as Gallic reinforcements arrived, urged their own men on.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.47–48"
+              }
+            ]
+          },
+          {
+            "text": "The Aedui, appearing on the Roman flank in arms like the enemy’s, caused alarm; the attackers were driven down, and the Tenth and cohorts of the Thirteenth checked the pursuit.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.50–51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar chose not to storm or blockade at once, but to seize the hill that threatened the enemy's water. When the Aedui were turned, he left the siege with most of his army and forbade his men to kill any of the column, and the Aedui returned to their allegiance. The assault was a limited surprise meant to cover a withdrawal, with Sextius's cohorts posted at the foot of the hill and Caesar himself advancing with the Tenth in case of a repulse. After the defeat he offered battle on level ground for two days; when Vercingetorix declined, he marched into Aeduan territory and recrossed the Allier.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.36, 7.40, 7.43–45, 7.49"
+            "text": "Caesar chose not to storm or blockade at once, but to seize the hill that threatened the enemy’s water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "7.53"
+            "text": "When the Aedui were turned, he left the siege with most of his army and forbade his men to kill any of the column, and the Aedui returned to their allegiance for the time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.40"
+              },
+              {
+                "source": 0,
+                "locator": "7.43"
+              }
+            ]
+          },
+          {
+            "text": "The assault was a limited surprise meant to cover a withdrawal, with Sextius’s cohorts posted at the foot of the hill and Caesar himself advancing with the Tenth in case of a repulse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.43–45"
+              },
+              {
+                "source": 0,
+                "locator": "7.49"
+              }
+            ]
+          },
+          {
+            "text": "After the defeat he offered battle on level ground for two days; when Vercingetorix declined, he marched into Aeduan territory and recrossed the Allier.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The recall failed. The legions beyond the valley did not hear the trumpet and, in Caesar's account, pressed on against the efforts of their tribunes and legates, carried away by hope and earlier success. The Gauls from the far side of the town returned in force, and the sight of the Aedui on the flank turned an advance into a rout.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.47–50"
+            "text": "The recall failed: the legions beyond the valley did not hear the trumpet and, in Caesar’s account, pressed on against the efforts of their tribunes and legates, carried away by hope and earlier success.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.47"
+              }
+            ]
+          },
+          {
+            "text": "The Gauls from the far side of the town returned in force, and the Romans, tired and on bad ground, could not hold them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.48"
+              }
+            ]
+          },
+          {
+            "text": "The sight of the Aedui on the flank, mistaken for the enemy despite the bared right shoulder they wore as a sign, turned an advance into a rout.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.50"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The assault failed with heavy loss among the centurions, and Caesar raised the siege. Dio says he had been repulsed throughout, lost a number of soldiers and saw that the town could not be taken. The defeat emboldened the Aedui to revolt; Litaviccus went to rouse their state, and Eporedorix and Viridomarus asked to go ahead of him; Caesar, though he expected the revolt, let them go.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.51"
+            "text": "The assault failed with the loss of forty-six centurions and nearly seven hundred soldiers, by Caesar’s count, and Caesar raised the siege.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.51"
+              },
+              {
+                "source": 1,
+                "locator": "7.53"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "7.53–54"
+            "text": "Dio says he had been repulsed throughout, lost a number of soldiers and saw that the town could not be taken.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "40.36"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.36–38"
+            "text": "The defeat emboldened the Aedui to revolt: Litaviccus went to rouse their state, and Eporedorix and Viridomarus asked to go ahead of him; Caesar, though he expected the revolt, let them go, and they sacked his depot at Noviodunum.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.54–55"
+              },
+              {
+                "source": 2,
+                "locator": "40.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Within weeks, by the 1911 Britannica's account, Caesar had marched toward the Province, beaten Vercingetorix near Dijon and shut him in Alesia. Suetonius counts the rout of a legion at Gergovia among only three reverses in Caesar's Gallic wars. Caesar himself later used it as an example: after his defeat at Dyrrhachium he told his army that the loss might be turned to advantage, as it had been at Gergovia.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Within weeks, by the eleventh-edition Britannica’s account and Dio’s, Caesar had beaten Vercingetorix in a cavalry battle and shut him in Alesia.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 2,
+                "locator": "40.39"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25"
+            "text": "Suetonius counts the rout of a legion at Gergovia among only three reverses in Caesar’s Gallic wars.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25"
+              }
+            ]
           },
           {
-            "source": 7,
-            "locator": "3.73"
+            "text": "Caesar himself later used it as an example: after his defeat at Dyrrhachium he told his army that the loss might be turned to advantage, as it had been at Gergovia.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "3.73"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A deception can work and the plan still fail if its limits cannot be enforced: the surprise succeeded, but the halt depended on a signal half the army could not hear. Caesar's speech the next day states the problem as he saw it: he required discipline and self-restraint no less than courage. A siege by an army whose allies are wavering places the commander in two places at once.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.45, 7.47, 7.52"
+            "text": "A deception can work and the plan still fail if its limits cannot be enforced: the surprise succeeded, but the halt depended on a signal half the army could not hear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.45"
+              },
+              {
+                "source": 0,
+                "locator": "7.47"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.36"
+            "text": "Caesar’s speech the next day states the problem as he saw it: he required discipline and self-restraint no less than courage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.52"
+              }
+            ]
+          },
+          {
+            "text": "A siege by an army whose allies are wavering places the commander in two places at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.40–41"
+              },
+              {
+                "source": 2,
+                "locator": "40.36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar is the only full source. He explains the defeat by his soldiers' disobedience and the unfavourable ground, and insists that the plan was a surprise, not a battle, a reading that protects his judgement. Dio describes a long, failing siege and ties the defeat to Caesar's absence among the Aedui. The losses Caesar gives are not repeated here. The site itself is disputed: the association's history of the controversy traces the identification of the plateau of Merdogne to a sixteenth-century scholar, Gabriele Simeoni, and to Colonel Stoffel's excavations for Napoleon III, and the rival case for the Côtes de Clermont to Maurice Busset in 1933 and Paul Eychart from 1952. That account comes from one side of the debate.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.45, 7.47–52"
+            "text": "Caesar is the only full source.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.36–52"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "40.36"
+            "text": "He explains the defeat by his soldiers’ disobedience and the unfavourable ground, and insists that the plan was a surprise, not a battle, a reading that protects his judgement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.45"
+              },
+              {
+                "source": 0,
+                "locator": "7.47–52"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Dio describes a long, failing siege and ties the defeat to Caesar’s absence among the Aedui.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "40.36"
+              },
+              {
+                "source": 2,
+                "locator": "40.38"
+              }
+            ]
+          },
+          {
+            "text": "The site itself is disputed: the association’s history of the controversy traces the plateau of Merdogne to a sixteenth-century scholar, Gabriele Simeoni, and to Colonel Stoffel’s excavations for Napoleon III, and the rival case for the Côtes de Clermont to Maurice Busset and Paul Eychart.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
+          },
+          {
+            "text": "That account comes from one side of the debate.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Gallic War 7.34–54, in H. J. Edwards's Loeb translation on LacusCurtius, is the main narrative, and the Civil War 3.73 shows how he recalled the defeat later. Cassius Dio's Book 40 and Suetonius's Life of Julius Caesar, also in Loeb translations there, give a later Greek narrative and a Roman biographer's verdict. The 1911 Britannica's articles on Gergovia and on Caesar give a modern outline, and the website of the ASCOT association sets out the controversy over the site from the point of view of those who reject the official one.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Gallic War 7.34–56, in H. J. Edwards’s Loeb translation on LacusCurtius, is the main narrative, and the Civil War 3.73 shows how he recalled the defeat later.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.34–52"
+              },
+              {
+                "source": 1,
+                "locator": "7.53–56"
+              },
+              {
+                "source": 7,
+                "locator": "3.73"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cassius Dio’s Book 40 and Suetonius’s Life of Julius Caesar, also in Loeb translations there, give a later Greek narrative and a Roman biographer’s verdict.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "40.35–39"
+              },
+              {
+                "source": 3,
+                "locator": "25"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The eleventh-edition Britannica’s articles on Gergovia and on Caesar give a modern outline.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
+            "text": "The website of the ASCOT association sets out the controversy over the site from the point of view of those who reject the official one.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       }
@@ -10798,222 +11696,641 @@
       {
         "title": "Caesar, Gallic War, Book 7",
         "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D7",
-        "publisher": "Perseus Digital Library, Tufts University"
+        "publisher": "Perseus Digital Library, Tufts University",
+        "kind": "primary"
       },
       {
         "title": "Caesar, Gallic War 7.75–90",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7G%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Alésia MuséoParc",
         "url": "https://alesia.com/en/",
-        "publisher": "Alésia MuséoParc"
+        "publisher": "Alésia MuséoParc",
+        "kind": "reference"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History 40 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/40*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 52 BCE Vercingetorix's forces occupied Alesia during the resistance to Caesar's conquest of Gaul.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.68–69"
+            "text": "After the repulse at Gergovia the Aedui joined the revolt, and a council of all Gaul at Bibracte confirmed Vercingetorix as commander, with only the Remi, the Lingones and the Treveri absent.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.63"
+              }
+            ]
+          },
+          {
+            "text": "Vercingetorix called up fifteen thousand cavalry, meaning to starve the Romans of corn rather than fight a pitched battle, while Caesar, cut off from the Province and Italy, sent across the Rhine for German horsemen and light infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.64–65"
+              }
+            ]
+          },
+          {
+            "text": "As Caesar marched through the land of the Lingones toward the Sequani, the Gallic cavalry attacked his column; the Germans broke them, and Vercingetorix fell back to Alesia, a town of the Mandubii.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.66–68"
+              },
+              {
+                "source": 4,
+                "locator": "40.39"
+              },
+              {
+                "source": 3,
+                "locator": "26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Caesar's account presents Roman command from the conqueror's perspective. Political self-presentation shapes the narrative. Plutarch sets the revolt in its wider frame: led by the Arverni and Carnutes, it chose Vercingetorix as supreme commander, and Plutarch judges that had it come a little later, when Caesar was caught up in the civil war, Italy would have faced a terror like the Cimbri; the defection of the Aedui, long called brothers of the Romans, dismayed Caesar's army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Plutarch sets the revolt in its wider frame: led by the Arverni and Carnutes, it chose Vercingetorix as supreme commander, and had it come a little later, when Caesar was caught up in the civil war, Italy would have faced a terror like that of the Cimbri.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25–26"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25–26"
+            "text": "The defection of the Aedui, long called brothers of the Romans, dismayed Caesar’s army.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "26"
+              },
+              {
+                "source": 0,
+                "locator": "7.63"
+              }
+            ]
+          },
+          {
+            "text": "Caesar’s account presents the siege from the conqueror’s side, and his reports of it earned him a thanksgiving of twenty days at Rome.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.90"
+              }
+            ]
+          },
+          {
+            "text": "The speech he gives to the Arvernian Critognatus frames the war as the defence of Gallic liberty against perpetual slavery under the Roman axes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Romans sought surrender by siege; the defenders awaited a relief army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.71–72"
+            "text": "Caesar meant to take the town by blockade, since its position ruled out a storm.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.68–69"
+              }
+            ]
+          },
+          {
+            "text": "Vercingetorix sent his cavalry away to raise all Gaul, telling them that eighty thousand picked men would perish with him and that he had corn for thirty days.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.71"
+              }
+            ]
+          },
+          {
+            "text": "The Gallic council instead required a fixed quota from each state, fearing that a general levy could be neither fed nor controlled.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.75"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Caesar describes a hilltop settlement, nearby rivers, a plain and surrounding heights. The museum interprets the site at Alise-Sainte-Reine.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.69"
+            "text": "Alesia stood on a high hilltop, with rivers washing the foot of the hill on two sides, a plain about three miles long in front and hills of equal height around it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.69"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Gauls camped on the eastern slope below the wall, behind a ditch and a six-foot stone wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.69"
+              }
+            ]
+          },
+          {
+            "text": "On the north a hill too large to enclose forced the Romans to build one camp on sloping ground, which the Gauls later chose to attack.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.83"
+              }
+            ]
+          },
+          {
+            "text": "The MuséoParc presents the site in the Côte-d’Or, in Burgundy, with the Gallo-Roman town that grew up after the siege and Napoleon III’s statue of Vercingetorix.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Caesar directed Roman legions and cavalry; Vercingetorix led the besieged force. Several Gallic leaders shared command of the relief army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.71"
+            "text": "Caesar directed his legions and the German cavalry, with Antonius, Trebonius, Labienus, Brutus, Fabius and other legates commanding sectors of the lines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.65"
+              },
+              {
+                "source": 1,
+                "locator": "7.81"
+              },
+              {
+                "source": 1,
+                "locator": "7.86–87"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "7.75–76"
+            "text": "Vercingetorix had, by his own count in Caesar, eighty thousand men inside the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.71"
+              },
+              {
+                "source": 1,
+                "locator": "7.77"
+              }
+            ]
+          },
+          {
+            "text": "The relief army mustered in the land of the Aedui, eight thousand horse and about 250,000 foot by Caesar’s count, under Commius, Viridomarus, Eporedorix and Vercassivellaunus, a cousin of Vercingetorix.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.76"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch puts the relief at three hundred thousand and the defenders at a hundred and seventy thousand.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Roman works faced both the settlement and the approaching relief force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.72–74"
+            "text": "Caesar ran a line of circumvallation eleven miles round, with twenty-three redoubts, and then a second line fourteen miles round facing outward.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.69"
+              },
+              {
+                "source": 0,
+                "locator": "7.74"
+              }
+            ]
+          },
+          {
+            "text": "In front of the inner works he dug a twenty-foot trench, then two trenches fifteen feet wide, one filled with river water, behind which rose a twelve-foot rampart with towers every eighty feet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.72"
+              }
+            ]
+          },
+          {
+            "text": "Before the trenches his men planted rows of sharpened branches, pits with fire-hardened stakes and iron-hooked spikes, which the soldiers called cippi, lilies and spurs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.73"
+              }
+            ]
+          },
+          {
+            "text": "He ordered thirty days’ forage and corn so that his men need not leave the lines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.74"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Investment was followed by relief attempts, attacks from inside and outside, and the defeat of the relieving army. Cassius Dio adds a grim episode: as food ran short, Vercingetorix drove out the children, the women and those least useful, hoping the Romans would take them as booty; Caesar, short of food himself and expecting them to be taken back, forced them back, and they perished between the town and the Roman camp because neither side would receive them. Dio also describes the hidden pits and stakes that broke the relief army's night attack on the outer lines.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.79–88"
+            "text": "Early cavalry fighting in the plain went the Romans’ way when the Germans charged, and Vercingetorix sent his horsemen out by night before the lines were closed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.70–71"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "40.40"
+            "text": "When the relief was late and the corn gone, the council in the town heard Critognatus urge them to live on those useless for war rather than surrender; instead the Mandubii, with their wives and children, were sent out, and Caesar refused to admit them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.77–78"
+              }
+            ]
+          },
+          {
+            "text": "The relief army arrived and fought a cavalry battle in the plain from noon to sunset, until the Germans broke it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.79–80"
+              }
+            ]
+          },
+          {
+            "text": "A night assault on the lines in the plain was beaten off at the obstacles, while the sortie from the town arrived too late.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.81–82"
+              }
+            ]
+          },
+          {
+            "text": "Then sixty thousand picked men under Vercassivellaunus attacked the camp on the northern hill at midday, as the cavalry and the garrison of the town attacked elsewhere.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.83–84"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar reports moving reserves to threatened sectors and sending cavalry around the outer works.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.85–87"
+            "text": "Caesar watched from a point where he could see every sector and sent supports wherever his men were pressed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.85"
+              }
+            ]
+          },
+          {
+            "text": "He sent Labienus with six cohorts to the northern camp, then Brutus and Fabius against the sortie from the town, and finally led fresh troops himself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.86–87"
+              }
+            ]
+          },
+          {
+            "text": "He then took four cohorts and part of the cavalry to Labienus, sending the rest of the horse round the outer works to take the attackers in the rear.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.87"
+              }
+            ]
+          },
+          {
+            "text": "Vercingetorix’s decision to send out his cavalry and wait for relief made the battle a test of whether the lines could hold on both sides at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.71"
+              },
+              {
+                "source": 1,
+                "locator": "7.76"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "In his narrative, Roman reinforcement and a cavalry attack in the rear broke the final external assault.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.87–88"
+            "text": "Caesar’s arrival, known by the colour of his cloak, and the sudden appearance of his cavalry behind the attackers broke the assault on the northern camp.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.88"
+              }
+            ]
+          },
+          {
+            "text": "Vercassivellaunus was captured and seventy-four standards taken; the Gauls in the town, seeing the rout, withdrew from the works, and the relief army fled from its camp.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.88"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Vercingetorix surrendered. Caesar distributed many prisoners as enslaved captives. The later writers dramatise the surrender differently: Plutarch has Vercingetorix ride out in his finest armour on a decorated horse, circle Caesar, then dismount, strip off his armour and sit silent at his feet; Dio has him come unannounced, hoping for pardon on the strength of a former friendship, and kneel in supplication, while Caesar reproached him with that very friendship, put him in chains and later had him executed after the triumph.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.89–90"
+            "text": "Next day Vercingetorix offered himself to his council to be killed or handed over, and was surrendered with the other chiefs.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.89"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "27"
+            "text": "Caesar kept back the Aedui and Arverni to win back their states and gave the other prisoners to his soldiers, one apiece, as plunder.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.89"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "40.41"
+            "text": "Plutarch has Vercingetorix ride out in his finest armour on a decorated horse, circle Caesar, then dismount, strip off his armour and sit silent at his feet.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "27"
+              }
+            ]
+          },
+          {
+            "text": "Dio has him come unannounced, hoping for pardon on the strength of a former friendship, and kneel in supplication, while Caesar reproached him with that very friendship, put him in chains and later had him executed after the triumph.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The result strengthened Roman domination while imposing conquest and captivity on the defeated population.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.89–90"
+            "text": "Caesar recovered the Aedui and received the submission of the Arverni, returning about twenty thousand prisoners to them, and wintered at Bibracte.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.90"
+              }
+            ]
+          },
+          {
+            "text": "Rome voted a thanksgiving of twenty days for the campaign.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.90"
+              }
+            ]
+          },
+          {
+            "text": "For the defeated the result was slavery: the prisoners were handed out as plunder and the expelled Mandubii were left to their fate between the lines.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.78"
+              },
+              {
+                "source": 1,
+                "locator": "7.89"
+              },
+              {
+                "source": 4,
+                "locator": "40.40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Study siege engineering together with food supply and coordination. Static fortifications still required decisions about mobile reserves.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "7.72–74, 7.77"
+            "text": "A besieger threatened by a relief army must fortify against both, and Caesar’s two lines let a smaller force hold out against attacks from inside and outside at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.74"
+              },
+              {
+                "source": 1,
+                "locator": "7.76"
+              }
+            ]
+          },
+          {
+            "text": "Static works still needed mobile reserves: the battle was won by moving cohorts and cavalry to the threatened sector at the right moment.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.85–88"
+              }
+            ]
+          },
+          {
+            "text": "Food decided as much as fighting: the defenders’ thirty days of corn set the clock, and the Romans laid in thirty days of their own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.71"
+              },
+              {
+                "source": 0,
+                "locator": "7.74"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Enemy numbers and dramatic speeches come from Caesar's interested account. The displayed phases simplify an extended siege, not a measured hour-by-hour reconstruction. Plutarch preserves a trace of the Gallic memory of the war: the Arverni showed a short sword hanging in a temple which they said had been taken from Caesar, who, seeing it later, smiled and would not let it be taken down. The surrender scene differs between Plutarch and Dio, and Dio's account of the noncombatants expelled from the town has no counterpart in Plutarch. Both later authors show how the story was retold, and neither is an eyewitness; Plutarch's figures are not used. No Gallic narrative survives.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "7.76–77"
+            "text": "Caesar’s account is the only full narrative, written by the victor, and his figures for the Gallic armies are very large.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "7.76"
+              },
+              {
+                "source": 0,
+                "locator": "7.71"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "26–27"
+            "text": "Plutarch’s figures are larger still, and he says the Romans facing the town did not learn of the victory outside until they heard the wailing in Alesia.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "27"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "40.40–41"
+            "text": "Plutarch preserves a trace of the Gallic memory of the war: the Arverni showed a short sword hanging in a temple which they said had been taken from Caesar, who, seeing it later, smiled and would not let it be taken down.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "26"
+              }
+            ]
+          },
+          {
+            "text": "Dio has Vercingetorix drive out the children, women and others least useful, and Caesar force them back to die between the lines; Caesar says the Mandubii were sent out and that he refused to admit them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40.40"
+              },
+              {
+                "source": 1,
+                "locator": "7.78"
+              }
+            ]
+          },
+          {
+            "text": "The surrender scene differs between Plutarch and Dio, neither of them was an eyewitness, and no Gallic narrative survives.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "27"
+              },
+              {
+                "source": 4,
+                "locator": "40.41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar supplies the principal narrative; museum archaeology and landscape interpretation provide a different kind of evidence. Plutarch's Life of Caesar and Cassius Dio's Roman History 40, both in the Loeb translations on LacusCurtius, give later Greek retellings that differ from Caesar on the surrender and the fate of the noncombatants.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Gallic War 7.63–74, in the translation on Perseus, and 7.75–90, in H. J. Edwards’s Loeb translation on LacusCurtius, give the principal narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "7.63–74"
+              },
+              {
+                "source": 1,
+                "locator": "7.75–90"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Plutarch’s Life of Caesar and Cassius Dio’s Roman History 40, both in the Loeb translations on LacusCurtius, are later Greek retellings that differ from Caesar on the surrender and the fate of the noncombatants.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25–27"
+              },
+              {
+                "source": 4,
+                "locator": "40.39–41"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The MuséoParc at Alesia presents the site and the later Gallo-Roman town.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       }
@@ -11073,290 +12390,681 @@
       {
         "title": "Caesar, The Civil Wars 1.30–58 (Loeb translation by A. G. Peskett)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/1B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Caesar, The Civil Wars 1.59–87 (Loeb translation by A. G. Peskett)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/1C%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Appian, The Civil Wars, Book 2 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/2%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History, Book 41 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/41%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Cassius Dio, Roman History, Book 43 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/43%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Early in 49 BCE Caesar drove Pompey out of Italy, but Pompey's legates held Spain with veteran legions: Afranius the nearer province, Petreius Lusitania and Varro the further province. Caesar sent Gaius Fabius ahead to seize the Pyrenean passes and followed; the 1911 Britannica dates his arrival at Ilerda to 23 June. Afranius and Petreius had joined forces there because of the natural strength of the position, while Varro held the south.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.37–38"
+            "text": "After Pompey left Italy for Epirus, his legates still held Spain with veteran legions: Afranius the nearer province with three, Petreius Lusitania and the land of the Vettones with two, and Varro the further province with two.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.40"
+              },
+              {
+                "source": 0,
+                "locator": "1.38"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Caesar sent Gaius Fabius ahead with three legions to seize the Pyrenean passes and followed with the rest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.37"
+              },
+              {
+                "source": 3,
+                "locator": "41.20"
+              }
+            ]
+          },
+          {
+            "text": "Afranius and Petreius joined forces at Ilerda because of the natural strength of the position, while Varro held the south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.38"
+              },
+              {
+                "source": 3,
+                "locator": "41.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Plutarch says Caesar meant to leave no enemy in his rear before marching against Pompey. Opinion in Rome counted: when Afranius and Petreius sent home exaggerated reports of Caesar's troubles, crowds congratulated Afranius's household and men set out from Italy to join Pompey, and Dio says Romans at home gave Caesar up for lost. Before the campaign Caesar borrowed money from his tribunes and centurions and gave it to the soldiers, which, he writes, bound the officers to him by the debt and the men by the bounty. His account, written for the same public, stresses his reluctance to shed citizens' blood.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "36"
+            "text": "Plutarch and Appian say Caesar meant to leave no enemy in his rear before marching against Pompey.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "36"
+              },
+              {
+                "source": 2,
+                "locator": "2.40"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1.39, 1.53"
+            "text": "Opinion in Rome counted: when Afranius and Petreius sent home exaggerated reports of Caesar’s troubles, crowds congratulated Afranius’s household and men set out from Italy to join Pompey, and Dio says Romans at home gave Caesar up for lost.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.53"
+              },
+              {
+                "source": 3,
+                "locator": "41.21"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.21"
+            "text": "Before the campaign Caesar borrowed money from his tribunes and centurions and gave it to the soldiers, which, he writes, bound the officers to him by the debt and the men by the bounty.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.39"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.72"
+            "text": "His account, written for the same public, stresses his reluctance to shed citizens’ blood.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.72"
+              },
+              {
+                "source": 1,
+                "locator": "1.85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Afranius and Petreius meant to hold Ilerda and its bridge and, when that became unsafe, to carry the war into Celtiberia, where Pompey's name was strong and Caesar's barely known, and to prolong it into the winter. Caesar's aim, as he states it, was to cut them off from food and water and finish the business without exposing his men to battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.38"
+            "text": "Afranius and Petreius meant to hold Ilerda and its bridge and, when that became unsafe, to carry the war into Celtiberia, where Pompey’s name was strong and Caesar’s barely known, and to prolong it into the winter.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.38"
+              },
+              {
+                "source": 1,
+                "locator": "1.61"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.61, 1.72"
+            "text": "Caesar’s aim, as he states it, was to cut them off from food and water and finish the business without exposing his men to battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.72"
+              },
+              {
+                "source": 1,
+                "locator": "1.81"
+              }
+            ]
+          },
+          {
+            "text": "Both sides understood that whoever first reached the defiles on the road to the Ebro could hold the other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.66"
+              },
+              {
+                "source": 1,
+                "locator": "1.70"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Ilerda stood on a hill by the river Sicoris, with the Pompeian camp on the next height and a narrow plain between them, a mound in its middle. Caesar's camp lay between the Sicoris and the Cinga, which a flood could make impassable. To the south lay the Ebro, the town of Octogesa and a belt of rugged hills and defiles that whoever reached first could hold against the other. Dio calls the region bowl-shaped and terribly dry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.43, 1.45, 1.48"
+            "text": "Ilerda stood on a hill by the river Sicoris, with the Pompeian camp on the next height and a plain about three hundred paces wide between them, a mound in its middle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.43"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.61, 1.65–66, 1.68"
+            "text": "Caesar’s camp lay between the Sicoris and the Cinga, thirty miles apart, which a flood could make impassable.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.48"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.22"
+            "text": "To the south lay the Ebro, the town of Octogesa thirty miles from the camp, and a belt of rugged hills and defiles five miles beyond five miles of level road.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.61"
+              },
+              {
+                "source": 1,
+                "locator": "1.65–66"
+              }
+            ]
+          },
+          {
+            "text": "Dio calls the region bowl-shaped and terribly dry.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "41.22"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Afranius and Petreius shared command of Pompey's legions in Spain, with heavy and light auxiliaries from both provinces and cavalry. Caesar had veteran legions, cavalry from Gaul and lightly armed Germans. He describes the Afranian infantry as fighting in loose order, charging and giving ground without shame, a style learned against the Lusitanians. The two Pompeian commanders decided by council and disagreed; on Caesar's side, officers and men pressed him openly to fight. No figures are given here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.39, 1.44"
+            "text": "Afranius and Petreius shared command of five legions, about eighty cohorts of heavy and light auxiliaries from both provinces, and about five thousand cavalry from each.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.39"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.67, 1.71–72, 1.83"
+            "text": "Caesar had six legions, five thousand auxiliary infantry, three thousand veteran cavalry and as many again from Gaul, with lightly armed Germans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.39"
+              },
+              {
+                "source": 1,
+                "locator": "1.83"
+              }
+            ]
+          },
+          {
+            "text": "He describes the Afranian infantry as fighting in loose order, charging and giving ground without shame, a style learned against the Lusitanians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.44"
+              }
+            ]
+          },
+          {
+            "text": "The two Pompeian commanders decided by council and disagreed; on Caesar’s side, officers and men pressed him openly to fight.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.67"
+              },
+              {
+                "source": 1,
+                "locator": "1.71–72"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Caesar arrived to find that a storm had broken one of Fabius's two bridges over the Sicoris and that Plancus had held off Afranius until relieved. He offered battle in three lines below the Pompeian camp; Afranius stayed on the slope. Caesar then entrenched close by, digging a ditch with the front lines standing under arms rather than raising a rampart the enemy could see.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.40–42"
+            "text": "Caesar arrived with nine hundred horse to find that a storm had broken one of Fabius’s two bridges over the Sicoris and that Plancus had held off Afranius until relieved.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.40–41"
+              }
+            ]
+          },
+          {
+            "text": "He offered battle in three lines below the Pompeian camp; Afranius stayed on the slope.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.41"
+              }
+            ]
+          },
+          {
+            "text": "Caesar then entrenched four hundred paces from the hills, digging a fifteen-foot ditch behind his front lines under arms rather than raising a rampart the enemy could see.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.41–42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "First came the fight for the mound, lost to the faster Afranians, and a struggle of five hours under the walls of the town. Then a flood broke both of Caesar's bridges, cutting him off from his allies and his convoys while the Pompeians had plenty. Caesar built light boats of a kind he had seen in Britain, carried them overland, crossed upstream and bridged the river, and communities began to come over to him. Afranius and Petreius set out for the Ebro; Caesar's infantry forded the Sicoris, which he had partly diverted, caught the column and, marching by no road, reached the defiles first. Cut off from the Ebro and then from water, the Pompeians tried to return to Ilerda under constant attack, killed their baggage animals and asked for terms. The 1911 Britannica dates the submission to 2 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.43–54"
+            "text": "First came the fight for the mound, lost to the faster Afranians, and a struggle of five hours under the walls of the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.43–47"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.59–84"
+            "text": "Then a flood broke both of Caesar’s bridges, cutting him off from his allies and his convoys while the Pompeians had plenty, and corn rose to fifty denarii a peck.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.48–52"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Caesar built light boats of a kind he had seen in Britain, carried them twenty-two miles overland, crossed upstream and bridged the river in two days, and communities began to come over to him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.54"
+              },
+              {
+                "source": 1,
+                "locator": "1.60"
+              }
+            ]
+          },
+          {
+            "text": "Afranius and Petreius set out for the Ebro; Caesar’s infantry forded the Sicoris, which he had partly diverted, caught the column and, marching by no road, reached the defiles first.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.61–70"
+              }
+            ]
+          },
+          {
+            "text": "Cut off from the Ebro and then from water, the Pompeians tried to return to Ilerda under constant attack, killed their baggage animals and asked for terms.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.78–84"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar's choices were to restore his communications by building boats rather than wait for the water to fall; to divert part of the Sicoris to make a ford; to let the army attempt the ford when the men demanded it, after setting the weakest aside; to march across country by no marked road to get ahead of the enemy; and, above all, to refuse battle when his legates, centurions and tribunes demanded it against a shaken enemy. He writes that he hoped to win by cutting off supply, asked why he should lose soldiers even in a successful battle, and was moved by compassion for fellow citizens.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.54"
+            "text": "Caesar restored his communications by building boats rather than waiting for the water to fall, and diverted part of the Sicoris to make a ford.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.54"
+              },
+              {
+                "source": 1,
+                "locator": "1.61"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.61–64, 1.68–72, 1.81–82"
+            "text": "He let the army attempt the ford when the men demanded it, after setting the weakest aside, and marched across country by no marked road to get ahead of the enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.64"
+              },
+              {
+                "source": 1,
+                "locator": "1.68"
+              }
+            ]
+          },
+          {
+            "text": "Above all, he refused battle when his legates, centurions and tribunes demanded it against a shaken enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.71–72"
+              }
+            ]
+          },
+          {
+            "text": "He writes that he hoped to win by cutting off supply, asked why he should lose soldiers even in a successful battle, and was moved by compassion for fellow citizens.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.72"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The bridge upstream reversed the supply situation within days, and the arrival at the defiles ahead of the Pompeian column closed the road to the Ebro. The soldiers of the two armies then began to visit each other's camps and talk of surrender; Petreius broke up the talks, had Caesarians found in his camp killed and made his army swear a new oath, while Caesar sent the Pompeians in his camp back unharmed. That delayed the end by a few days.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.54"
+            "text": "The bridge upstream reversed the supply situation within days, and the arrival at the defiles ahead of the Pompeian column closed the road to the Ebro.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.59–60"
+              },
+              {
+                "source": 1,
+                "locator": "1.70"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.59–60, 1.70, 1.74–77"
+            "text": "The soldiers of the two armies then began to visit each other’s camps and talk of surrender.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.74"
+              },
+              {
+                "source": 2,
+                "locator": "2.42"
+              }
+            ]
+          },
+          {
+            "text": "Petreius broke up the talks, had Caesarians found in his camp killed and made his army swear a new oath, while Caesar sent the Pompeians in his camp back unharmed; that delayed the end by a few days.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.75–77"
+              },
+              {
+                "source": 2,
+                "locator": "2.43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Afranius asked for terms in the hearing of both armies. Caesar answered that he wanted only the armies raised against him disbanded: men with homes in Spain were released at once and the rest at the river Varus, none was to be forced to swear allegiance to him, and he fed them on the march and paid for property his soldiers had taken. Afranius and Petreius went to Pompey.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.84–87"
+            "text": "Afranius asked for terms in the hearing of both armies, after four days without fodder for the animals.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.84"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.43"
+            "text": "Caesar answered that he wanted only the armies raised against him disbanded: men with homes in Spain were released at once and the rest at the river Varus, and none was to be forced to swear allegiance to him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.85–86"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "36"
+            "text": "He fed them on the march and paid for property his soldiers had taken.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.87"
+              }
+            ]
+          },
+          {
+            "text": "Afranius and Petreius went to Pompey.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "36"
+              },
+              {
+                "source": 2,
+                "locator": "2.43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Spain came over to Caesar, including the legions with Varro, and Dio says his reputation and his cause profited from his clemency; he put no prisoner to death. Appian has him address the released men at the Varus, reminding them that he had spared them though Petreius had killed his men. Clemency had limits as policy: Dio says many of the men who fought against Caesar at Munda four years later had been captured with Afranius and Varro and spared.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "41.23"
+            "text": "Spain came over to Caesar, including the legions with Varro, and Dio says his reputation and his cause profited from his clemency; he put no prisoner to death.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "41.23"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.43"
+            "text": "Appian has him address the released men at the Varus, reminding them that he had spared them though Petreius had killed his men.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.43"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "43.36"
+            "text": "Clemency had limits as policy: Dio says many of the men who fought against Caesar at Munda had been captured with Afranius and Varro and spared.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "43.36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Supply can decide a campaign without a pitched battle, but it nearly decided this one against Caesar when the floods cut him off. A commander who declines a battle he could win must carry his army with him: Caesar records the soldiers saying they would not fight later when he wanted them to. When the enemy's soldiers are fellow citizens who can talk to one's own, clemency works as a weapon.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.48–52"
+            "text": "Supply can decide a campaign without a pitched battle, but it nearly decided this one against Caesar when the floods cut him off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.48–52"
+              },
+              {
+                "source": 1,
+                "locator": "1.81"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.72, 1.74"
+            "text": "A commander who declines a battle he could win must carry his army with him: Caesar records the soldiers saying they would not fight later when he wanted them to.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.72"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.23"
+            "text": "When the enemy’s soldiers are fellow citizens who can talk to one’s own, clemency works as a weapon.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.74"
+              },
+              {
+                "source": 3,
+                "locator": "41.23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar's account is detailed and self-justifying; the reply he gives himself at the surrender is a political case against Pompey's long command in Spain. Appian tells it otherwise: Caesar was at first worsted and then fought an indecisive engagement, the men cut off by the broken bridge were destroyed by Petreius, and Caesar surrounded and released a division sent against his camp. Dio also has the cut-off men destroyed and says Caesar surrounded the retreating enemy with his superior numbers. Caesar says Plancus held out until relieved. The losses he gives for the fight at the mound and for the ambushed Gallic convoy are not repeated.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.40, 1.46–47, 1.51"
+            "text": "Caesar’s account is detailed and self-justifying; the reply he gives himself at the surrender is a political case against Pompey’s long command in Spain.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.85"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.85"
+            "text": "Appian tells it otherwise: Caesar was at first worsted and then fought an indecisive engagement, the men cut off by the broken bridge were destroyed by Petreius, and Caesar surrounded and released a division sent against his camp.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.42–43"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.42–43"
+            "text": "Dio also has the cut-off men destroyed and says Caesar surrounded the retreating enemy with his superior numbers, while Caesar says Plancus held out until relieved.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "41.20–22"
+              },
+              {
+                "source": 0,
+                "locator": "1.40"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.20–22"
+            "text": "Caesar gives about seventy dead and more than six hundred wounded on his side at the mound, against more than two hundred Afranians, and says each side claimed the day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.46–47"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Civil War 1.37–87, in A. G. Peskett's Loeb translation on LacusCurtius, is the main narrative. Appian's Civil Wars 2, Cassius Dio's Books 41 and 43 and Plutarch's Life of Caesar, in Loeb translations on LacusCurtius, give shorter later versions that differ on the opening fights. The 1911 Britannica's article on Caesar supplies the dates of his arrival and of the surrender.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Civil War 1.37–87, in A. G. Peskett’s Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.37–55"
+              },
+              {
+                "source": 1,
+                "locator": "1.59–87"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Appian’s Civil Wars 2, Cassius Dio’s Books 41 and 43 and Plutarch’s Life of Caesar, in Loeb translations on LacusCurtius, give shorter later versions that differ on the opening fights.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.40–43"
+              },
+              {
+                "source": 3,
+                "locator": "41.20–23"
+              },
+              {
+                "source": 6,
+                "locator": "43.36"
+              },
+              {
+                "source": 4,
+                "locator": "36"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The eleventh-edition Britannica’s article on Caesar gives a modern outline.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -11421,343 +13129,777 @@
       {
         "title": "Caesar, The Civil Wars 3.31–55 (Loeb translation by A. G. Peskett)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/3B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Caesar, The Civil Wars 3.56–81 (Loeb translation by A. G. Peskett)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Civil_Wars/3C%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Appian, The Civil Wars, Book 2 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/2%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History, Book 41 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/41%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Pompey (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Suetonius, Life of Julius Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Siege of Dyrrhachium (49/48 BCE)",
         "url": "https://www.livius.org/articles/battle/siege-of-dyrrhachium-48-48-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "“Durazzo”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Durazzo",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Spain Caesar sailed from Brundisium for Epirus, on 4 January 48 BCE by the 1911 Britannica's date, running the blockade of Pompey's fleets. Suetonius says that when the rest of his troops were slow to follow, he tried to cross back alone at night in a small boat. Antony brought them over later. Pompey, who had raised a new army in the east, refused battle at Asparagium; Caesar then marched round by a long, difficult route and placed himself between Pompey and Dyrrhachium, where Pompey kept his stores and war material.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 9
+            "text": "After Spain Caesar sailed from Brundisium for Epirus at the winter solstice, Plutarch says with five legions and six hundred horse, running the blockade of Pompey’s fleets.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "37"
+              },
+              {
+                "source": 6,
+                "locator": "58"
+              },
+              {
+                "source": 2,
+                "locator": "2.54"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "58"
+            "text": "When the rest of his troops were slow to follow, Suetonius, Plutarch, Appian and Dio all say he tried to cross back alone at night in a small boat, and had to turn back.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "58"
+              },
+              {
+                "source": 4,
+                "locator": "38"
+              },
+              {
+                "source": 2,
+                "locator": "2.57"
+              },
+              {
+                "source": 3,
+                "locator": "41.46"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.47–49"
+            "text": "Antony brought the others over later, and Pompey, who had raised a new army in the east, refused battle at Asparagium.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "41.48"
+              },
+              {
+                "source": 0,
+                "locator": "3.41"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "3.41"
+            "text": "Caesar then marched round by a long, difficult route and placed himself between Pompey and Dyrrhachium, where Pompey kept his stores and war material.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Caesar says he began to wall Pompey in for three reasons: to bring in supplies with less risk, since Pompey was stronger in cavalry; to stop Pompey foraging and make his cavalry useless; and to damage the prestige on which Pompey relied among foreign peoples, once it was known that he was besieged and dared not fight. Pompey held the sea and drew corn from Asia and every district he controlled; Plutarch says every wind brought him grain, troops or money while Caesar was reduced to straits by land and sea. The Livius article frames the stakes as monarchy, which Caesar eventually created, against a republic with a strong military leader.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.42–43"
+            "text": "Caesar says he began to wall Pompey in for three reasons: to bring in supplies with less risk, since Pompey was stronger in cavalry; to stop Pompey foraging and make his cavalry useless; and to damage the prestige on which Pompey relied among foreign peoples, once it was known that he was besieged and dared not fight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.43"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "65"
+            "text": "Pompey held the sea and drew corn from Asia and every district he controlled; Plutarch says every wind brought him grain, troops or money while Caesar was reduced to straits by land and sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.42"
+              },
+              {
+                "source": 5,
+                "locator": "65"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Plutarch counts five hundred warships and seven thousand cavalry in Pompey’s forces, and Labienus, Caesar’s lieutenant in Gaul, among those who came to him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "64"
+              }
+            ]
+          },
+          {
+            "text": "The Livius article frames the stakes as monarchy, which Caesar eventually created, against a republic with a strong military leader.",
+            "refs": [
+              {
+                "source": 7
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Caesar aimed to enclose Pompey's army with a ring of forts and lines and force it to fight or starve. Pompey aimed to keep his base by the sea, to hold as wide a circle of hills as he could so that Caesar's lines were stretched, and to break out before the ring closed. He had decided not to fight a pitched battle at that time.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.43–45"
+            "text": "Caesar aimed to enclose Pompey’s army with a ring of forts and lines and force it to fight or starve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.43"
+              },
+              {
+                "source": 0,
+                "locator": "3.47"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Pompey aimed to keep his base by the sea, to hold as wide a circle of hills as he could so that Caesar’s lines were stretched, and to break out before the ring closed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.44"
+              },
+              {
+                "source": 7
+              }
+            ]
+          },
+          {
+            "text": "He had decided not to fight a pitched battle at that time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Dyrrhachium, at the start of the Via Egnatia to Thessalonica, was protected by broad swamps, according to the 1911 Britannica. Cut off from the town, Pompey camped on Petra, a height with a fair anchorage. The country around was hilly and rugged; Caesar fortified the heights and joined them with lines, and dammed or diverted the streams running to the sea. The southern end of his lines, by the sea, had a double rampart facing both ways, but the cross-wall that was to join the two along the shore was unfinished.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.42–44, 3.49"
+            "text": "Dyrrhachium was protected by broad swamps, according to the eleventh-edition Britannica, and the Livius article places it at the start of the Via Egnatia to Thessalonica.",
+            "refs": [
+              {
+                "source": 8
+              },
+              {
+                "source": 7
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "3.63"
+            "text": "Cut off from the town, Pompey camped on Petra, a height with a fair anchorage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.42"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The country around was hilly and rugged; Caesar fortified the heights, joined them with lines, and dammed or diverted the streams running to the sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.43"
+              },
+              {
+                "source": 0,
+                "locator": "3.49"
+              }
+            ]
           },
           {
-            "source": 8
+            "text": "The southern end of his lines, by the sea, had a double rampart facing both ways, six hundred feet apart, but the cross-wall that was to join the two along the shore was unfinished.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.63"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Pompey had the larger army, by Caesar's account, with a great superiority in cavalry and many archers and slingers, and command of the sea. Labienus, once Caesar's lieutenant in Gaul, served him. Caesar's veterans included the Ninth, which suffered badly in the fighting; Antony commanded on the lines, and Publius Sulla held the main camp in Caesar's absence. Two Allobrogian brothers, Raucillus and Egus, deserted from Caesar's cavalry after being accused of embezzling pay, and told Pompey where his lines were weak. Dio, unlike Caesar, says Caesar had the larger army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.44, 3.47, 3.51"
+            "text": "Pompey had the larger army, by Caesar’s account, with a great superiority in cavalry and many archers and slingers, and command of the sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.44"
+              },
+              {
+                "source": 0,
+                "locator": "3.47"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "3.59–62, 3.65"
+            "text": "Caesar’s veterans included the Ninth, which suffered badly in the fighting; Antony commanded on the lines, and Publius Sulla held the main camp in Caesar’s absence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.46"
+              },
+              {
+                "source": 0,
+                "locator": "3.51"
+              },
+              {
+                "source": 1,
+                "locator": "3.65"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.49–50"
+            "text": "Two Allobrogian brothers, Raucillus and Egus, deserted from Caesar’s cavalry after being accused of embezzling pay, and told Pompey where his lines were weak.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.59–61"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Dio, unlike Caesar, says Caesar had the larger army.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "41.49–50"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The armies built facing rings: Caesar's outer line of forts and works around Pompey's positions, and Pompey's inner line of redoubts, which he completed faster because it was shorter and he had more men. Appian calls Caesar's plan an extremely difficult and chimerical task, undertaken because even failure would bring renown for its boldness.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.43–44"
+            "text": "The armies built facing rings: Caesar’s outer line, seventeen miles round, and Pompey’s inner line of twenty-four redoubts over fifteen miles, which he completed faster because it was shorter and he had more men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.44"
+              },
+              {
+                "source": 1,
+                "locator": "3.63"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.61"
+            "text": "Pompey’s archers and slingers harassed every post Caesar tried to occupy, and Caesar’s men made themselves jerkins of felt and hide against the arrows.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.44"
+              }
+            ]
+          },
+          {
+            "text": "Appian calls Caesar’s plan an extremely difficult and chimerical task, undertaken because even failure would bring renown for its boldness.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "For weeks the armies fought for hills. Caesar's men lived on barley, meat and bread made from a root called chara, while the Pompeians' animals died and their men fell sick from the cramped space and the lack of water. In one day of six fights Sulla relieved a hard-pressed redoubt, whose defenders brought Caesar the arrows shot at it and the centurion Scaeva's shield. Then the deserters came. At dawn Pompey's men attacked the unfinished sea end of the lines from land and from boats and took the defenders from behind; Antony and then Caesar came up and halted them, but Pompey entrenched a new camp by the sea. Caesar's counterattack on an old camp, where a Pompeian legion had been seen, broke in and then collapsed when his right wing followed a wall to the river and Pompey came up with his legions. Caesar's men fled. The Livius article dates the breakout to 7 July by the Roman calendar.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.45–53"
+            "text": "For weeks the armies fought for hills, Caesar calling it a new kind of warfare.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.45–47"
+              },
+              {
+                "source": 0,
+                "locator": "3.50"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "3.58–70"
+            "text": "Caesar’s men lived on barley, meat and bread made from a root called chara, while the Pompeians’ animals died and their men fell sick from the cramped space and the lack of water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.47–49"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "In one day of six fights Sulla relieved a hard-pressed redoubt, whose defenders brought Caesar about thirty thousand arrows shot at it and the centurion Scaeva’s shield, pierced in a hundred and twenty places.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.51–53"
+              }
+            ]
+          },
+          {
+            "text": "After the deserters came, Pompey’s men attacked the unfinished sea end of the lines at dawn from land and from boats and took the defenders from behind; Antony and then Caesar came up and halted them, but Pompey entrenched a new camp by the sea.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.62–65"
+              }
+            ]
+          },
+          {
+            "text": "Caesar’s counterattack on an old camp, where a Pompeian legion had been seen, broke in and then collapsed when his right wing followed a wall to the river and Pompey came up with five legions, and Caesar’s men fled.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.66–69"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar chose to enclose an army larger than his own, in what he calls a new kind of warfare. Sulla, after relieving the redoubt, would not pursue; Caesar defends him, writing that a legate should act under direction and leave pitched battles to the commander. After the breakout Caesar attacked the isolated legion to repair the day's loss. After the defeat he gave up the lines, concentrated and marched away rather than fight with shaken troops and his corn supply in doubt. Plutarch says he spent that night reproaching himself for posting his army by a sea the enemy controlled instead of carrying the war into Macedonia and Thessaly.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.43, 3.47, 3.51"
+            "text": "Caesar chose to enclose an army larger than his own, in what he calls a new kind of warfare.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.47"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "3.67, 3.73–75"
+            "text": "Sulla, after relieving the redoubt, would not pursue; Caesar defends him, writing that a legate should act under direction and leave pitched battles to the commander.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.51"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "39"
+            "text": "After the breakout Caesar attacked the isolated legion to repair the day’s loss, and after the defeat he gave up the lines, concentrated and marched away rather than fight with shaken troops and his corn supply in doubt.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.67"
+              },
+              {
+                "source": 1,
+                "locator": "3.73–75"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch says he spent that night reproaching himself for posting his army by a sea the enemy controlled instead of carrying the war into Macedonia and Thessaly.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The unfinished cross-wall at the sea, known to Pompey through the deserters, let his men land between Caesar's two ramparts and take the defenders in the rear. In the counterattack, the wall from the old camp to the river, which Caesar's right wing mistook for part of the camp, divided his force. Caesar observes that the same wall, by checking Pompey's pursuit, saved his army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "3.61–63, 3.68–70"
+            "text": "The unfinished cross-wall at the sea, known to Pompey through the deserters, let his men land between Caesar’s two ramparts and take the defenders in the rear.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.61–63"
+              }
+            ]
+          },
+          {
+            "text": "In the counterattack, the wall from the old camp to the river, which Caesar’s right wing mistook for part of the camp, divided his force.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.68–69"
+              }
+            ]
+          },
+          {
+            "text": "Caesar observes that the same wall, by checking Pompey’s pursuit, saved his army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.70"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Caesar was beaten and lost many men, centurions and standards; Pompey was hailed imperator. By Caesar's account Labienus had the captured Caesarian soldiers paraded, mocked them as veterans who ran away, and killed them in front of the army. Caesar abandoned the siege and marched off toward Apollonia and then into Thessaly. The 1911 Britannica calls Dyrrhachium the place where Pompey made his last successful resistance to Caesar.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "3.69–75"
+            "text": "Caesar lost nine hundred and sixty men, thirty-two tribunes and centurions and thirty-two standards in the two fights of that day, by his own count, and Pompey was hailed imperator.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.71"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.51"
+            "text": "By Caesar’s account Labienus had the captured Caesarian soldiers paraded, mocked them as veterans who ran away, and killed them in front of the army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.71"
+              }
+            ]
           },
           {
-            "source": 8
+            "text": "Caesar abandoned the siege and marched off toward Apollonia and then into Thessaly, where he stormed Gomphi.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.75"
+              },
+              {
+                "source": 2,
+                "locator": "2.64"
+              },
+              {
+                "source": 3,
+                "locator": "41.51"
+              }
+            ]
+          },
+          {
+            "text": "The eleventh-edition Britannica calls Dyrrhachium the place where Pompey made his last successful resistance to Caesar.",
+            "refs": [
+              {
+                "source": 8
+              },
+              {
+                "source": 9
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Pompeians, Caesar says, behaved as though they had already won and announced the victory throughout the world. Plutarch says Pompey still preferred to wear Caesar down by delay while Afranius urged him to recover Italy, and that his followers could no longer be restrained. Caesar's soldiers, ashamed, asked to be punished: Suetonius says their commander had rather to console than chastise them, and Appian that they demanded decimation, which he refused, punishing only a few standard-bearers. Within weeks the armies met at Pharsalus.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "3.72–74"
+            "text": "The Pompeians, Caesar says, behaved as though they had already won and announced the victory throughout the world.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.72"
+              },
+              {
+                "source": 2,
+                "locator": "2.63"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "66"
+            "text": "Plutarch says Pompey still preferred to wear Caesar down by delay while Afranius urged him to recover Italy, and that his followers could no longer be restrained.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "66"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "68"
+            "text": "Caesar’s soldiers, ashamed, asked to be punished: Suetonius says their commander had rather to console than chastise them, and Appian that they demanded decimation, which he refused, punishing only a few standard-bearers.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "68"
+              },
+              {
+                "source": 2,
+                "locator": "2.63"
+              },
+              {
+                "source": 1,
+                "locator": "3.74"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.63"
-          },
-          {
-            "source": 7
+            "text": "Within weeks the armies met at Pharsalus, which Appian says Caesar reached after seven days of rapid marching from Gomphi.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.64"
+              },
+              {
+                "source": 7
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A blockade is only as strong as its weakest unfinished stretch, and deserters can find it. A commander who chooses the theatre must count who controls the sea: Plutarch's Caesar concluded that he had been besieged by want rather than besieging. Recovery after a defeat depended on the decision to break off at once and on an army that wanted to repair its disgrace.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "3.61–63, 3.73–74"
+            "text": "A blockade is only as strong as its weakest unfinished stretch, and deserters can find it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.61–63"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "39"
+            "text": "A commander who chooses the theatre must count who controls the sea: Plutarch’s Caesar concluded that he had been besieged by want rather than besieging, and Appian has him admit the mistake to his friends.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "39"
+              },
+              {
+                "source": 2,
+                "locator": "2.64"
+              }
+            ]
+          },
+          {
+            "text": "Recovery after a defeat depended on the decision to break off at once and on an army that wanted to repair its disgrace.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.73–74"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar says he enclosed a larger army with fewer men; Dio says he had the larger army. Caesar thinks Pompey did not follow up because he feared an ambush; Appian blames Labienus for persuading Pompey to chase the fugitives instead of taking Caesar's camp, and has Pompey hesitate. The saying that Pompey did not know how to use a victory survives in different words in Suetonius, in both of Plutarch's Lives and in Appian; Pompey's remark, on seeing the root bread, that he was fighting wild beasts is told by Suetonius and Appian; Plutarch has him hide the bread from his men, who already thought the enemy like wild beasts. None is an eyewitness report. Caesar, Plutarch and Appian give different numbers of standards and men lost, and these are not repeated.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.47"
+            "text": "Caesar says he enclosed a larger army with fewer men; Dio says he had the larger army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.47"
+              },
+              {
+                "source": 3,
+                "locator": "41.50"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "3.70–71"
+            "text": "Caesar thinks Pompey did not follow up because he feared an ambush; Appian blames Labienus for persuading Pompey to chase the fugitives instead of taking Caesar’s camp, and has Pompey hesitate.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "3.70"
+              },
+              {
+                "source": 2,
+                "locator": "2.62"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "41.50"
+            "text": "The saying that Pompey did not know how to use a victory survives in different words in Suetonius, in both of Plutarch’s Lives and in Appian.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "36"
+              },
+              {
+                "source": 4,
+                "locator": "39"
+              },
+              {
+                "source": 5,
+                "locator": "65"
+              },
+              {
+                "source": 2,
+                "locator": "2.62"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.61–62"
+            "text": "Pompey’s remark, on seeing the root bread, that he was fighting wild beasts is told by Suetonius and Appian; Plutarch has him hide the bread from his men, who already thought the enemy like wild beasts.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "68"
+              },
+              {
+                "source": 2,
+                "locator": "2.61"
+              },
+              {
+                "source": 4,
+                "locator": "39"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "39"
-          },
-          {
-            "source": 5,
-            "locator": "65"
-          },
-          {
-            "source": 6,
-            "locator": "36, 68"
+            "text": "The losses differ: Plutarch has two thousand dead and Appian twenty-eight standards, against Caesar’s figures, and none of these accounts is an eyewitness report but Caesar’s own.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "65"
+              },
+              {
+                "source": 2,
+                "locator": "2.62"
+              },
+              {
+                "source": 1,
+                "locator": "3.71"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Civil War 3.41–75, in A. G. Peskett's Loeb translation on LacusCurtius, is the main narrative. Appian's Civil Wars 2, Cassius Dio's Book 41, Plutarch's Lives of Caesar and Pompey and Suetonius's Life of Julius Caesar, all in Loeb translations on LacusCurtius, give later versions. The Livius article by Jona Lendering gives a modern summary and the date, and the 1911 Britannica's articles on Durazzo and on Caesar give the setting.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Civil War 3.41–75, in A. G. Peskett’s Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.41–55"
+              },
+              {
+                "source": 1,
+                "locator": "3.56–75"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Appian’s Civil Wars 2, Cassius Dio’s Book 41, Plutarch’s Lives of Caesar and Pompey and Suetonius’s Life of Julius Caesar, all in Loeb translations on LacusCurtius, give later versions.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.54–64"
+              },
+              {
+                "source": 3,
+                "locator": "41.44–51"
+              },
+              {
+                "source": 4,
+                "locator": "37–39"
+              },
+              {
+                "source": 5,
+                "locator": "62–66"
+              },
+              {
+                "source": 6,
+                "locator": "36, 58, 68"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 8
-          },
-          {
-            "source": 9
+            "text": "The Livius article by Jona Lendering gives a modern summary, and the eleventh-edition Britannica’s articles on Durazzo and on Caesar give the setting.",
+            "refs": [
+              {
+                "source": 7
+              },
+              {
+                "source": 8
+              },
+              {
+                "source": 9
+              }
+            ]
           }
         ]
       }
@@ -11827,242 +13969,696 @@
       {
         "title": "Pharsalus (48 BCE), with Caesar, Civil War 3.88–99 (trans. McDevitte and Bohn)",
         "url": "https://www.livius.org/articles/battle/pharsalus-48-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Pompey (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio on the Battle of Pharsalus (41.52–63, trans. E. Cary)",
         "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-the-battle-of-pharsalus/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Appian, Civil Wars 2 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/2*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Caesar crossed the Rubicon early in 49 BCE when the Senate would not let him stand for the consulship; Pompey fought for the Senate and withdrew from Italy to the east. In January 48 Caesar crossed the Adriatic. After months of opposing siege lines at Dyrrhachium he was defeated on 7 July and marched inland into Thessaly.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The civil war began when Caesar, refused leave by the senate to stand for the consulship, crossed the Rubicon; Pompey fought for the senate and withdrew from Italy to the east.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "62–63"
+              }
+            ]
+          },
+          {
+            "text": "Caesar crossed the Adriatic at the winter solstice, early in January by Plutarch’s reckoning, and after months of opposing siege lines at Dyrrhachium was beaten there and marched inland into Thessaly.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "37"
+              },
+              {
+                "source": 4,
+                "locator": "39"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Pompey followed, and the armies camped thirty stades apart near Pharsalus.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.65"
+              },
+              {
+                "source": 1,
+                "locator": "68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Pompey's camp held many senators. Plutarch says Pompey wanted to wear Caesar down by delay, but his followers mocked his caution and pressed for a decisive battle, and he gave way. Appian sets out Pompey's reasoning in full: his own supplies came by land and sea while Caesar's men had only what they could seize, so it was safer to reduce them by want than to risk everything on a battle with desperate veterans. He was overruled by the senators, knights and kings around him, some inexperienced, some elated by Dyrrhachium, some tired of the war, who accused him of delaying to prolong his command and called him “king of kings” and “Agamemnon”; against his will, Appian writes, he prepared for battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "66–67"
+            "text": "Pompey’s camp held many senators, knights and kings.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.67"
+              },
+              {
+                "source": 1,
+                "locator": "64"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "2.66–67"
+            "text": "Plutarch says Pompey wanted to wear Caesar down by delay, but his followers mocked his caution, Domitius calling him Agamemnon and king of kings, and pressed for a decisive battle until he gave way.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "67"
+              }
+            ]
+          },
+          {
+            "text": "Appian sets out Pompey’s reasoning in full: his own supplies came by land and sea while Caesar’s men had only what they could seize, so it was safer to reduce them by want than to risk everything on a battle with desperate veterans.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.66"
+              }
+            ]
+          },
+          {
+            "text": "He was overruled, Appian writes, by men who were inexperienced, elated by Dyrrhachium or tired of the war, and prepared for battle against his will.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.67"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Caesar, short of supplies after Dyrrhachium, needed a battle; Pompey's best course was delay, which his own camp would not accept. The two commanders therefore had unequal reasons to fight. Appian says Caesar, approving Pompey's delays and not expecting a change, had sent three legions out to forage the night before, and recalled them with delight when he saw the enemy preparing to fight.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "66–67"
+            "text": "Caesar, short of supplies after Dyrrhachium, needed a battle; Pompey’s best course was delay, which his own camp would not accept.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.66–67"
+              },
+              {
+                "source": 1,
+                "locator": "66–67"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The two commanders therefore had unequal reasons to fight.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.66"
+              },
+              {
+                "source": 1,
+                "locator": "67"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "2.66–68"
+            "text": "Appian says Caesar, approving Pompey’s delays and not expecting a change, had sent three legions out to forage, and recalled them with delight when he saw the enemy preparing to fight; Plutarch has him on the point of marching to Scotussa.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.68"
+              },
+              {
+                "source": 1,
+                "locator": "68"
+              },
+              {
+                "source": 4,
+                "locator": "43–44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought near Pharsalus in Thessaly. Caesar says Pompey's right was covered by a river with steep banks. Scholars disagree whether the field lay north-west or north-east of the town; the author of the Livius article favours the north-east.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought near Pharsalus in Thessaly; Appian puts Pompey’s line between the town and the river Enipeus.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.75"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Caesar says Pompey’s right was covered by a river with steep banks, which is why the Pompeian cavalry was massed on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.88"
+              }
+            ]
+          },
+          {
+            "text": "Scholars disagree whether the field lay north-west or north-east of the town; the author of the Livius article favours the north-east.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Caesar's account gives Pompey a much larger army than his own, and Dio says the Pompeians excelled in numbers and in cavalry and archers. Pompey's cavalry, archers and slingers were massed under Labienus. Caesar's veteran legions included the Tenth on his right and the Ninth, weakened at Dyrrhachium, on his left. Caesar's figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.88–89"
+            "text": "Caesar gives Pompey a hundred and ten cohorts, about forty-five thousand men, and himself eighty cohorts, about twenty-two thousand, and Plutarch and Appian give the same proportion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.88–89"
+              },
+              {
+                "source": 4,
+                "locator": "42"
+              },
+              {
+                "source": 3,
+                "locator": "2.70"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "41.52–63"
+            "text": "Plutarch and Appian put Pompey’s cavalry at seven thousand against Caesar’s thousand, and Dio says the Pompeians excelled in numbers, cavalry and archers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "42"
+              },
+              {
+                "source": 3,
+                "locator": "2.70"
+              },
+              {
+                "source": 2,
+                "locator": "41.55"
+              },
+              {
+                "source": 2,
+                "locator": "41.60"
+              }
+            ]
+          },
+          {
+            "text": "Pompey’s cavalry, archers and slingers were massed under Labienus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.88"
+              },
+              {
+                "source": 1,
+                "locator": "68"
+              }
+            ]
+          },
+          {
+            "text": "Caesar’s veteran legions included the Tenth on his right and the Ninth, weakened at Dyrrhachium, on his left, with the Eighth beside it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In Caesar's account Pompey commanded his left with two legions Caesar had returned to the Senate, Scipio the centre, and the Cilician legion with Spanish cohorts the right by the river, with the cavalry massed on the left. Caesar placed Antony on his left, Domitius Calvinus in the centre and Sulla on the right. Expecting the cavalry to ride round his right, he took one cohort from each legion of his third line and formed a fourth line behind the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.88–89"
+            "text": "In Caesar’s account Pompey commanded his left with two legions Caesar had returned to the senate, Scipio the centre, and the Cilician legion with Spanish cohorts the right by the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.88"
+              }
+            ]
+          },
+          {
+            "text": "Caesar placed Antony on his left, Domitius Calvinus in the centre and Sulla on the right, and took his post opposite Pompey.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              }
+            ]
+          },
+          {
+            "text": "Expecting the cavalry to ride round his right, he took one cohort from each legion of his third line and formed a fourth line behind the right, and told the third line not to charge without his order.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Livius dates the battle to 9 August 48 BCE. Pompey ordered his infantry to await the charge; Caesar's men, seeing them stand, halted midway, recovered their breath, then charged. Pompey's cavalry drove back Caesar's horse and began to outflank his line. The fourth line charged the cavalry, which fled, leaving the archers and slingers to be cut down, and then wheeled onto the Pompeian left from behind. Caesar committed his fresh third line, and the Pompeian army broke.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.92–94"
+            "text": "Pompey ordered his infantry to await the charge; Caesar’s men, seeing them stand, halted midway, recovered their breath, then charged.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.92–93"
+              }
+            ]
+          },
+          {
+            "text": "Pompey’s cavalry drove back Caesar’s horse and began to outflank his line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.93"
+              }
+            ]
+          },
+          {
+            "text": "The fourth line charged the cavalry, which fled, leaving the archers and slingers to be cut down, and then wheeled onto the Pompeian left from behind.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.93"
+              }
+            ]
+          },
+          {
+            "text": "Caesar committed his fresh third line, and the Pompeian army broke; Pompey rode back to his camp, which Caesar’s men stormed in the midday heat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.94–95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar's decisive choice was to read Pompey's main effort and post a reserve against it. Pompey's order to stand and receive the charge was, in Caesar's judgement, a mistake that threw away the impetus of a charge. Plutarch says Caesar told the reserve cohorts to strike at the horsemen's faces.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.89, 3.92"
+            "text": "Caesar’s decisive choice was to read Pompey’s main effort and post a reserve against it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              },
+              {
+                "source": 0,
+                "locator": "3.94"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "69, 71"
+            "text": "Pompey’s order to stand and receive the charge, given on the advice of Gaius Triarius, was in Caesar’s judgement a mistake that threw away the impetus of a charge.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.92"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch and Appian say Caesar told the reserve cohorts to strike at the horsemen’s faces, and Appian that he sent heralds to tell his men to spare the citizens and kill the auxiliaries.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "69"
+              },
+              {
+                "source": 1,
+                "locator": "71"
+              },
+              {
+                "source": 3,
+                "locator": "2.76"
+              },
+              {
+                "source": 3,
+                "locator": "2.80"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The rout of the cavalry by the fourth line removed Pompey's main striking force and exposed his left wing to attack from the flank and rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.93–94"
+            "text": "The rout of the cavalry by the fourth line removed Pompey’s main striking force and exposed his left wing to attack from the flank and rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.93–94"
+              }
+            ]
+          },
+          {
+            "text": "Caesar writes that the victory began, as he had foretold, with the cohorts of the fourth line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.94"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Pompey rode back to his camp, which Caesar's men stormed, and escaped to Larisa and the coast. Plutarch, citing Asinius Pollio, who fought for Caesar that day, says Caesar looked on the Pompeian dead and said, “They would have it so”, and that most of those killed at the camp were servants. Pompeian troops who took refuge on a waterless hill surrendered and, in Caesar's account, were pardoned; Plutarch adds that Caesar took most of the captives into his legions and pardoned many prominent men, among them Brutus. Pompey sailed to Egypt, where King Ptolemy's advisers had him killed as he came ashore.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.94–98"
+            "text": "Pompey rode from his camp to Larisa and the coast with about thirty horsemen.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.96"
+              },
+              {
+                "source": 1,
+                "locator": "73"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "72–80"
+            "text": "Plutarch, citing Asinius Pollio, who fought for Caesar that day, says Caesar looked on the Pompeian dead and said, “They would have it so”, and that most of those killed at the camp were servants.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "46"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "46"
+            "text": "Pompeian troops who took refuge on a waterless hill surrendered and, in Caesar’s account, were pardoned; Plutarch adds that Caesar took most of the captives into his legions and pardoned many prominent men, among them Brutus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.97–98"
+              },
+              {
+                "source": 4,
+                "locator": "46"
+              }
+            ]
+          },
+          {
+            "text": "Caesar gives his own loss as two hundred men and about thirty centurions, and the Pompeian as about fifteen thousand dead and more than twenty-four thousand taken, with a hundred and eighty standards and nine eagles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.99"
+              }
+            ]
+          },
+          {
+            "text": "Pompey sailed to Egypt, where King Ptolemy’s advisers had him killed as he came ashore.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "77–79"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Livius calls the battle the end of the Roman Republic and the start of Caesar's autocracy. Dio says Caesar enrolled many captured soldiers in his own legions. Plutarch says Caesar, reaching Egypt after Pompey's death, had his murderers Achillas and Pothinus executed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Livius calls the battle the end of the Roman Republic and the start of Caesar’s autocracy.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "41.52–63"
+            "text": "Dio says Caesar enrolled the captured soldiers of the line in his own legions, but put to death the senators and knights he had captured and spared before.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "41.62"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "80"
+            "text": "Plutarch says Caesar, reaching Egypt after Pompey’s death, turned away from the man who brought him Pompey’s head and had the murderers Achillas and Pothinus executed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "80"
+              }
+            ]
+          },
+          {
+            "text": "Pompey himself, Plutarch says, blamed himself afterwards for fighting on land and leaving his superior fleet unused.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "76"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Anticipating the enemy's main effort and placing a reserve to meet it can defeat superior numbers. Cohorts detached from their legions gave Caesar the flexibility to build a new line during deployment.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "3.89, 3.93"
+            "text": "Anticipating the enemy’s main effort and placing a reserve to meet it can defeat superior numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              },
+              {
+                "source": 0,
+                "locator": "3.93–94"
+              }
+            ]
+          },
+          {
+            "text": "Cohorts detached from their legions gave Caesar the flexibility to build a new line during deployment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.89"
+              }
+            ]
+          },
+          {
+            "text": "A commander who yields his judgement to the impatience of his own camp, as Plutarch and Appian say Pompey did, fights on the enemy’s terms.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "67"
+              },
+              {
+                "source": 3,
+                "locator": "2.67"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar's account is that of a participant defending his cause, and its figures favour him; Plutarch, citing Asinius Pollio, gives far lower Pompeian losses, and Appian too cites Pollio as one of Caesar's officers in the battle against what he calls exaggerating writers. Plutarch places Pompey on the right and Domitius with the cavalry on the left, where Caesar puts Pompey on the left, and he speaks of six reserve cohorts. Dio describes a long, even fight without a reserve and says Caesar executed captured senators, where Caesar stresses his clemency. Appian gives the fullest statement of Pompey's case for delay and blames the pressure of his followers and a divine infatuation for his decision to fight, a judgement as much literary as historical. The site is disputed. The figures in all these accounts are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s account is that of a participant defending his cause, and its figures favour him; Plutarch and Appian, citing Asinius Pollio, give six thousand Pompeian dead, and Appian rejects the exaggerating writers who give twenty-five thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.99"
+              },
+              {
+                "source": 4,
+                "locator": "46"
+              },
+              {
+                "source": 1,
+                "locator": "72"
+              },
+              {
+                "source": 3,
+                "locator": "2.82"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "69, 72"
+            "text": "Plutarch places Pompey on the right and Domitius with the cavalry on the left, where Caesar puts Pompey on the left, and Appian has Domitius on the left and Lentulus on the right.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "69"
+              },
+              {
+                "source": 0,
+                "locator": "3.88"
+              },
+              {
+                "source": 3,
+                "locator": "2.76"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "41.52–63"
+            "text": "Dio describes a long, even fight with no reserve, decided because most of Pompey’s army was Asiatic and untrained, and full of omens.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "41.60–61"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "2.67, 2.82"
+            "text": "Appian gives the fullest statement of Pompey’s case for delay and blames the pressure of his followers and a divine infatuation for his decision to fight, a judgement as much literary as historical.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.66–67"
+              },
+              {
+                "source": 3,
+                "locator": "2.71"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "46"
+            "text": "The number of cohorts in the fourth line is six in Caesar’s text and Plutarch, three thousand men in Appian, and the site is disputed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.93"
+              },
+              {
+                "source": 1,
+                "locator": "69"
+              },
+              {
+                "source": 3,
+                "locator": "2.76"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Civil War 3.88–99, in the translation on Livius, is the main narrative. Plutarch's Life of Pompey draws on it, on Asinius Pollio and on others. Dio's account, also on Livius, is independent but rhetorical, with speeches and omens. Appian's Civil Wars 2 and Plutarch's Life of Caesar, both in the Loeb translations on LacusCurtius, add Pompey's reasoning and the pressure on him, and Pollio's testimony on the end of the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Civil War 3.88–99, in the translation of McDevitte and Bohn on Livius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "3.88–99"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "66–80"
+            "text": "Plutarch’s Life of Pompey draws on it, on Asinius Pollio and on others.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "66–80"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dio’s account, also on Livius, is independent but rhetorical, with speeches and omens.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "41.52–63"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "2.66–82"
-          },
-          {
-            "source": 4,
-            "locator": "46"
+            "text": "Appian’s Civil Wars 2 and Plutarch’s Life of Caesar, both in the Loeb translations on LacusCurtius, add Pompey’s reasoning and the pressure on him, and Pollio’s testimony on the end of the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.65–82"
+              },
+              {
+                "source": 4,
+                "locator": "42–46"
+              }
+            ]
           }
         ]
       }

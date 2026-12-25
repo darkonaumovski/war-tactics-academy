@@ -45,7 +45,7 @@
         "evidence": "fact",
         "sentences": [
           {
-            "text": "Hannibal came down into the plain of the Po in 218 BCE, five months after leaving New Carthage and after fifteen days in the Alps.",
+            "text": "Hannibal came down into the plain of the Po five months after leaving New Carthage and after fifteen days in the Alps.",
             "refs": [
               {
                 "source": 0,
@@ -1674,7 +1674,7 @@
             ]
           },
           {
-            "text": "In the spring of 217 BCE the consuls covered the roads south, Gaius Flaminius at Arretium and Gnaeus Servilius at Ariminum.",
+            "text": "In the following spring the consuls covered the roads south, Gaius Flaminius at Arretium and Gnaeus Servilius at Ariminum.",
             "refs": [
               {
                 "source": 0,
@@ -3237,7 +3237,7 @@
         "evidence": "fact",
         "sentences": [
           {
-            "text": "In 212 or 211 BCE the brothers Publius and Gnaeus Scipio were killed in Spain after their Celtiberian allies deserted them.",
+            "text": "Before he came, the brothers Publius and Gnaeus Scipio had been killed in Spain after their Celtiberian allies deserted them.",
             "refs": [
               {
                 "source": 5
@@ -3277,7 +3277,7 @@
             ]
           },
           {
-            "text": "He arrived when all Spain south of the Ebro was in Carthaginian hands, in 210 or 209 by the Britannica’s dating and in 210 by the notes to Appian on Livius.",
+            "text": "He arrived when all Spain south of the Ebro was in Carthaginian hands; the notes to Appian on Livius date his arrival to 210 BCE.",
             "refs": [
               {
                 "source": 5
@@ -4713,14 +4713,8 @@
             ]
           },
           {
-            "text": "The year is 209 BCE in the eleventh-edition Britannica, which also has Scipio win there in 206, and 209 or 208 in the notes to Appian on Livius.",
+            "text": "The notes to Appian on Livius date the battle to 209 or 208 BCE.",
             "refs": [
-              {
-                "source": 3
-              },
-              {
-                "source": 4
-              },
               {
                 "source": 2,
                 "locator": "25"
@@ -4894,7 +4888,7 @@
         "evidence": "fact",
         "sentences": [
           {
-            "text": "After Baecula Hasdrubal Barca slipped past Scipio by the western end of the Pyrenees, marched through Gaul and crossed the Alps into Italy in 207 BCE, the year of the consuls Marcus Livius and Gaius Claudius Nero.",
+            "text": "After Baecula Hasdrubal Barca slipped past Scipio by the western end of the Pyrenees, marched through Gaul and crossed the Alps into Italy in the year of the consuls Marcus Livius and Gaius Claudius Nero.",
             "refs": [
               {
                 "source": 4
@@ -5622,283 +5616,755 @@
       {
         "title": "Polybius, Histories, Book 11 (Loeb translation by W. R. Paton)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Livy, History of Rome, Book 28 (trans. Canon Roberts, 1905)",
         "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_28",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Appian, The Spanish Wars 5 (trans. Horace White)",
         "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-5/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Appian, The Spanish Wars 6 (trans. Horace White)",
         "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-6/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "“Scipio”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Scipio",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Punic Wars”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Punic_Wars",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Roman Army”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Roman_Army",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "With Hasdrubal Barca gone to Italy, Hasdrubal the son of Gisco gathered the Carthaginian forces from their winter quarters and camped near the town of Ilipa, which Livy calls Silpia; Mago and the Numidian prince Masinissa commanded the cavalry. The 1911 Britannica calls it a last Carthaginian effort to recover what had been lost in Spain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20–21"
+            "text": "With Hasdrubal Barca gone to Italy, Hasdrubal the son of Gisco gathered the Carthaginian forces from their winter quarters and camped near the town of Ilipa, which Livy calls Silpia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.12"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.12"
+            "text": "Mago and the Numidian prince Masinissa commanded the cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.21"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The eleventh-edition Britannica calls it a last Carthaginian effort to recover what had been lost in Spain with a fresh army.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Scipio faced the problem that had destroyed his father and uncle. Without his Spanish allies he was too weak to risk battle, and it was too dangerous to rely on them in a decisive one. Polybius and Livy both say he decided to use them for show and leave the fighting to his legions. Livy sets the moment beside Hannibal's position in Italy, where the Romans now let him be in Bruttium.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20"
+            "text": "Scipio faced the problem that had destroyed his father and uncle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.12–13"
+            "text": "Without his Spanish allies he was too weak to risk battle, and it was too dangerous to rely on them in a decisive one.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
+          },
+          {
+            "text": "Polybius and Livy both say he decided to use them for show and leave the fighting to his legions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
+          },
+          {
+            "text": "Livy sets the moment beside Hannibal’s position in Italy, where after the Metaurus the Romans let him be in Bruttium.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Hasdrubal sought a decisive battle on ground he had chosen, with a level space in front of his camp. Scipio wanted the same battle, but on terms that would put his best troops against the enemy's weakest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20, 11.24"
+            "text": "Hasdrubal sought a decisive battle on ground he had chosen, with a level space in front of his camp; Livy says the Carthaginian commanders were determined to accept battle if offered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.12"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.14"
+            "text": "Scipio wanted the same battle, but on terms that would put his best troops against the enemy’s weakest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "Polybius says both sides knew that everything depended on its result.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Hasdrubal entrenched under hills with a level plain before him; Scipio camped on low hills opposite, and for days the armies formed up on the plain between. Polybius and Livy both bring Scipio past Castulo and Baecula on his way. The 1911 Britannica places Ilipa near Corduba; the exact site is not settled by the sources read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20–21"
+            "text": "Hasdrubal entrenched under hills with a level plain before him; Scipio camped on low hills opposite, and for days the armies formed up on the plain between.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20–21"
+              },
+              {
+                "source": 1,
+                "locator": "28.12–14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.13"
+            "text": "Polybius and Livy both bring Scipio past Castulo and Baecula on his way.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The eleventh-edition Britannica places Ilipa near Corduba; the exact site is not settled by the sources read.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "On the Carthaginian side Hasdrubal commanded, with Mago and Masinissa leading the horse; his Libyans, the best of his troops, stood in the centre, with Spaniards on the wings and elephants before them. Scipio had his Roman and Latin legions and Spanish allies, some raised by a chief Polybius calls Colichas, with Marcus Junius Silanus and Lucius Marcius under him. No figures are given here: those in Polybius and Livy differ and are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20–23"
+            "text": "On the Carthaginian side Hasdrubal commanded, with Mago and Masinissa leading the horse; his Libyans, the best of his troops, stood in the centre, with Spaniards on the wings and elephants before them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.21–22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.13–15"
+            "text": "Polybius gives him about seventy thousand foot, four thousand horse and thirty-two elephants; Livy fifty thousand foot and 4,500 horse, though he notes that some writers put the infantry at seventy thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.12"
+              }
+            ]
+          },
+          {
+            "text": "Scipio had his Roman and Latin legions and Spanish allies, among them three thousand foot and five hundred horse raised by a chief Polybius calls Colichas and Livy Culchas, with Marcus Junius Silanus and Lucius Marcius under him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 0,
+                "locator": "11.23"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
+          },
+          {
+            "text": "Polybius puts Scipio’s whole army at about forty-five thousand foot and three thousand horse, Livy at fifty-five thousand men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "As the Romans made camp Mago and Masinissa charged them, expecting to catch them off guard, but Scipio had hidden cavalry under a hill and drove them off. For several days afterward both armies drew up late in the day in the same order, Romans facing Libyans in the centre and Spaniards on the wings, and skirmished without a decision.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.21–22"
+            "text": "As the Romans made camp Mago and Masinissa charged them, expecting to catch them off guard, but Scipio had hidden cavalry under a hill and drove them off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.21"
+              },
+              {
+                "source": 1,
+                "locator": "28.13"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.13–14"
+            "text": "For several days afterward both armies drew up late in the day in the same order, Romans facing Libyans in the centre and Spaniards on the wings, and skirmished without a decision.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.21–22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "Livy says it was generally supposed in both camps that the battle would be fought in that order.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the chosen day Scipio had his men fed and armed before dawn, sent his cavalry and light infantry against the Carthaginian camp at first light, and formed his line in the plain with the Spaniards in the centre and the Romans on the wings. Hasdrubal had to send out his horse and form his infantry in its usual order, his men unfed. After a long skirmish Scipio took his light troops behind his wings and advanced; at a distance he led the wings outward and then forward against the enemy's flanks, while the Spaniards in the centre came on slowly. The Carthaginian wings broke, the elephants did harm to both sides, and the Libyans in the centre could neither help nor fight. A storm stopped the Romans at the enemy's camp.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.22–24"
+            "text": "On the chosen day Scipio had his men fed and armed before dawn, sent his cavalry and light infantry against the Carthaginian camp at first light, and formed his line in the plain with the Spaniards in the centre and the Romans on the wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.14–15"
+            "text": "Hasdrubal had to send out his horse and form his infantry in its usual order, his men unfed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "After a long skirmish Scipio took his light troops behind his wings and advanced.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "At four stades from the enemy he led the wings outward and then forward against the enemy’s flanks, while the Spaniards in the centre came on slowly.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22–23"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "The Carthaginian wings broke, the elephants did harm to both sides, and the Libyans in the centre could neither help nor fight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
+          },
+          {
+            "text": "A storm stopped the Romans at the enemy’s camp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Scipio reversed both the hour and the order he had shown for days, so that the enemy formed by habit and found his best troops on the wrong part of the field. Livy says he deliberately delayed the main attack until the seventh hour so that hunger, thirst and heat would wear down the Carthaginians. He used his doubtful allies to hold the enemy centre in place without fighting. Polybius notes that the wheeling movement left his wings in an unusual order and says Scipio rightly cared only about outflanking the enemy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.22–23"
+            "text": "Scipio reversed both the hour and the order he had shown for days, so that the enemy formed by habit and found his best troops on the wrong part of the field.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.14–15"
+            "text": "Livy says he deliberately delayed the main attack until the seventh hour so that hunger, thirst and heat would wear down the Carthaginians.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
+          },
+          {
+            "text": "He used his doubtful allies to hold the enemy centre in place without fighting.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
+          },
+          {
+            "text": "Polybius notes that the wheeling movement left his wings in an unusual order and says Scipio rightly cared only about outflanking the enemy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle was decided on the wings, where the Romans met the weakest of the enemy, while the Libyans, the best troops on the field, stood unused because the Spaniards opposite them would not close. By the heat of the day the unfed Carthaginians gave way.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.24"
+            "text": "The battle was decided on the wings, where the Romans met the weakest of the enemy, while the Libyans, the best troops on the field, stood unused because the Spaniards opposite them would not close.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.14–15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.15"
+            "text": "By the heat of the day the unfed Carthaginians gave way, first step by step and then in a body.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
+          },
+          {
+            "text": "Livy adds that the elephants, frightened by the cavalry and light troops, rushed from the wings into the centre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Hasdrubal's army fled to its camp, saved that day by the storm. In the night his Spanish allies began to desert, Livy says, starting with Attenes of the Turdetani. Hasdrubal withdrew; Scipio pursued and caught his column, and Hasdrubal fled to the hills with part of his army and then by sea, leaving it to its fate. Mago sailed to Gades.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.24"
+            "text": "Hasdrubal’s army fled to its camp, saved that day by the storm.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.15–16"
+            "text": "In the night his Spanish allies began to desert, Livy says, starting with Attenes of the Turdetani.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
+          },
+          {
+            "text": "Hasdrubal withdrew; Scipio pursued and caught his column, and Hasdrubal fled to the hills with about six thousand men and then by sea, leaving them to their fate.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.16"
+              }
+            ]
+          },
+          {
+            "text": "Mago sailed to Gades, and the rest of the army broke up.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The 1911 Britannica says the victory drove the Carthaginians out of Spain by the end of 206. Livy says Masinissa came to a secret understanding with Silanus soon after. Polybius has Scipio say that until then Carthage had made war on Rome, and now Rome could make war on Carthage; Scipio then visited Syphax in Africa. The road to Zama began here.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The eleventh-edition Britannica says the victory drove the Carthaginians out of Spain by the end of that year; Livy dates their expulsion to the fourteenth year of the war and the fifth of Scipio’s command.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 1,
+                "locator": "28.16"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Livy says Masinissa came to a secret understanding with Silanus soon after.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.16"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.16"
+            "text": "Polybius has Scipio say that until then Carthage had made war on Rome, and now Rome could make war on Carthage; Scipio then visited Syphax in Africa.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24a"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "11.24a"
+            "text": "The road to Zama began here.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 0,
+                "locator": "11.24a"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A commander can teach the enemy a pattern and then break it on the day that matters, but only with an army disciplined enough to execute an unfamiliar movement under pressure. A fed army against a hungry one decided Ilipa as it had decided the Trebia against Rome twelve years earlier; that comparison is this study's, not Polybius's or Livy's. Allies who cannot be trusted to fight can still be given a part that does not need it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20–24"
+            "text": "A commander can teach the enemy a pattern and then break it on the day that matters, but only with an army disciplined enough to execute an unfamiliar movement under pressure.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.22–23"
+              },
+              {
+                "source": 1,
+                "locator": "28.14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.14–15"
+            "text": "A fed army against a hungry one decided Ilipa as it had decided the Trebia against Rome twelve years earlier; that comparison is this study’s, not Polybius’s or Livy’s.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.24"
+              },
+              {
+                "source": 1,
+                "locator": "28.15"
+              }
+            ]
+          },
+          {
+            "text": "Allies who cannot be trusted to fight can still be given a part that does not need it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 0,
+                "locator": "11.24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The town is Ilipa in Polybius and Silpia in Livy, and the site is disputed. Appian has no battle by either name: his battle at Carmo, which a Livius note identifies with Baecula, has Mago and Masinissa attacking Scipio's camp and an enemy forced to fight before eating, which matches Polybius's Ilipa, and adds a scene of Scipio running alone between the lines that neither Polybius nor Livy has. The 1911 Britannica article on the Roman army cites Ilipa as the case where Scipio put his Spaniards in the centre and attacked with both wings. Livy puts the attack on the wings at the seventh hour; Polybius says only that the Carthaginians tired in the heat of the day.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "11.20–24"
+            "text": "The town is Ilipa in Polybius and Silpia in Livy, and the site is disputed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.12"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "28.12, 28.15"
+            "text": "Appian has no battle by either name: his battle at Carmo, which a Livius note identifies with Baecula, has Mago and Masinissa attacking Scipio’s camp and an enemy forced to fight before eating, which matches Polybius’s Ilipa, and adds a scene of Scipio running alone between the lines that neither Polybius nor Livy has.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25"
+              },
+              {
+                "source": 3,
+                "locator": "27"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "25"
+            "text": "The eleventh-edition Britannica article on the Roman army cites Ilipa as the case where Scipio put his Spaniards in the centre and attacked with both wings.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "26–27"
+            "text": "Livy puts the attack on the wings at the seventh hour; Polybius says only that the Carthaginians tired in the heat of the day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.15"
+              },
+              {
+                "source": 0,
+                "locator": "11.24"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The figures differ by tens of thousands, and Livy himself reports two counts of Hasdrubal’s infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20"
+              },
+              {
+                "source": 1,
+                "locator": "28.12–13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius 11.20–24a, in Paton's Loeb translation on LacusCurtius, is the main narrative; Livy 28.12–16, in Roberts's translation on Wikisource, follows it with details of the pursuit; Appian's Spanish Wars 25–28, in White's translation on Livius, gives a version under another name. The 1911 Britannica articles on Scipio, the Punic Wars and the Roman army give the setting and a tactical summary.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Polybius 11.20–24a, in Paton’s Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "11.20–24a"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livy 28.12–16, in Roberts’s translation on Wikisource, follows it with details of the pursuit.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "28.12–16"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Appian’s Spanish Wars 25–27, in White’s translation on Livius, gives a version under another name.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "25"
+              },
+              {
+                "source": 3,
+                "locator": "26–27"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The eleventh-edition Britannica articles on Scipio, the Punic Wars and the Roman army give the setting and a tactical summary.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       }
@@ -5963,255 +6429,698 @@
       {
         "title": "Polybius, Histories 15.1–16 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Hannibal Barca",
         "url": "https://www.livius.org/articles/person/hannibal-3-barca/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Massinissa",
         "url": "https://www.livius.org/articles/person/massinissa/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Livy, History of Rome 30.29–35 (trans. Cyrus Edmonds), in The History of Rome, Books 27 to 36",
         "url": "https://www.gutenberg.org/ebooks/12582",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "Appian, The Punic Wars 36–48 (trans. Horace White)",
         "url": "https://www.livius.org/sources/content/appian/appian-the-punic-wars/",
-        "publisher": "Livius.org"
+        "publisher": "Livius.org",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After ending the war in Iberia, Scipio crossed to Africa, where the Numidian prince Masinissa joined him. Discouraged by defeats at home, the Carthaginian government recalled Hannibal's army from Italy in 203 BCE.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After ending the war in Iberia, Scipio crossed to Africa, where the Numidian prince Masinissa joined him.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Discouraged by defeats at home, the Carthaginian government recalled Hannibal’s army from Italy, where he had been shut in at the Lacinian promontory.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "15.1"
+              }
+            ]
+          },
+          {
+            "text": "A truce followed, but the Carthaginians seized Roman supply ships and attacked the envoys Scipio sent to protest, and the war began again with more bitterness than before.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.1–3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Masinissa had changed sides after the Carthaginian defeat at Ilipa, in return for Roman support for his claim to the Massylian throne. With Roman help he defeated Syphax and took Cirta, so that Numidian horsemen who had served Carthage now rode with Scipio.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Masinissa had changed sides after the Carthaginian defeat at Ilipa, in return for Roman support for his claim to the Massylian throne.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "With Roman help he defeated Syphax and took him prisoner at Cirta, so that Numidian horsemen who had served Carthage now rode with Scipio.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0,
+                "locator": "15.4–5"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal, short of cavalry, called in a relative of Syphax, Tychaeus, with two thousand horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Polybius has Hannibal ask for a meeting, at which he offered to give up Sicily, Sardinia, Spain and the islands between Italy and Africa; Scipio refused anything but surrender or battle. Livy gives the same meeting and the same offer, but says he cannot tell whether Hannibal sought it on his own initiative or on his government's instructions. Hannibal sought terms that would save Carthage, and failing that a victory; Scipio needed a decisive battle to end the war on Roman terms. Appian, the third ancient account, tells a fuller story of the weeks before the battle: a truce arranged through Masinissa when Hannibal was short of supplies, broken when the Carthaginian people, suspecting their generals, ordered Hannibal to fight; Scipio's showing of the captured spies round his camp; and a parley at which Hannibal offered to give up Sicily, Spain and the islands if the indemnity were remitted, and Scipio refused.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.6–8"
+            "text": "Polybius has Hannibal ask for a meeting, at which he offered to give up Sicily, Sardinia, Spain and the islands between Italy and Africa; Scipio refused anything but surrender or battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.6–8"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.29–31"
+            "text": "Livy gives the same meeting and the same offer, but says he cannot tell whether Hannibal sought it on his own initiative or on his government’s instructions.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "30.29–31"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Hannibal sought terms that would save Carthage, and failing that a victory; Scipio needed a decisive battle to end the war on Roman terms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.7–8"
+              },
+              {
+                "source": 3,
+                "locator": "30.30–31"
+              }
+            ]
+          },
+          {
+            "text": "Appian, the third ancient account, tells a fuller story of the weeks before: a truce arranged through Masinissa when Hannibal was short of supplies, broken when the Carthaginian people, suspecting their generals, ordered him to fight; the captured spies shown round Scipio’s camp; and a parley at which Hannibal offered Sicily, Spain and the islands if the indemnity were remitted, and Scipio refused.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "36–39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Hannibal camped near Zama and then on a hill some way from Scipio's camp, short of water; Scipio camped near a town Polybius calls Naragara. Livy adds that Zama lay five days' journey from Carthage, that Scipio's camp had water within a javelin's throw, and that Hannibal's hill, about four miles off, was safe and convenient except for the distance to water. The exact battlefield is not known. Appian places the battle near a town he calls Cilla: Scipio seized a hill Hannibal had meant to occupy, leaving the Carthaginians on a waterless plain where they spent the night digging for muddy water, and Scipio attacked them the next morning, tired, hungry and thirsty.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.5–6"
+            "text": "Hannibal camped near Zama, five days’ journey west of Carthage, and then on a hill about thirty stades from Scipio’s camp, safe but far from water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.5–6"
+              },
+              {
+                "source": 3,
+                "locator": "30.29"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.29"
+            "text": "Scipio camped near a town Polybius calls Naragara, with water within a javelin’s throw.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.5"
+              },
+              {
+                "source": 3,
+                "locator": "30.29"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The exact battlefield is not known.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Appian places the battle near a town he calls Cilla: Scipio seized a hill Hannibal had meant to occupy, leaving the Carthaginians on a waterless plain where they spent the night digging for muddy water, and attacked them the next morning, tired, hungry and thirsty.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Hannibal had elephants, mercenaries from Liguria, Gaul, the Balearic Islands and Mauretania, Libyan and Carthaginian troops, his veterans from Italy, and Carthaginian and Numidian cavalry. Scipio had the legions in their three lines, the velites, Italian cavalry under Laelius and Masinissa's Numidians. Appian gives figures of his own: about 50,000 men and eighty elephants for Hannibal, and for Scipio about 23,000 foot and 1,500 Italian and Roman horse, with Masinissa's Numidians and 1,600 horse under another prince, Dacamas. He has Laelius on the right and Octavius on the left, where Polybius puts Laelius on the left and Masinissa on the right, and places men with heavy stakes in front of the Roman units against the elephants.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.9, 15.11"
+            "text": "Hannibal had more than eighty elephants, about twelve thousand mercenaries from Liguria, Gaul, the Balearic Islands and Mauretania, Libyan and Carthaginian troops, his veterans from Italy, and Carthaginian and Numidian cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.11"
+              },
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Scipio had the legions in their three lines, the velites, Italian cavalry under Laelius and Masinissa’s Numidians, who had come in with six thousand foot and four thousand horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.5"
+              },
+              {
+                "source": 0,
+                "locator": "15.9"
+              }
+            ]
+          },
+          {
+            "text": "Appian gives figures of his own: about fifty thousand men for Hannibal, and for Scipio about 23,000 foot and 1,500 Italian and Roman horse, with Masinissa’s Numidians and 1,600 horse under another prince, Dacamas.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "40–41"
+              }
+            ]
+          },
+          {
+            "text": "He has Laelius on the right and Octavius on the left, where Polybius puts Laelius on the left and Masinissa on the right, and places men with heavy stakes in front of the Roman units against the elephants.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "41"
+              },
+              {
+                "source": 0,
+                "locator": "15.9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Scipio placed the maniples of each line directly behind one another rather than in the usual staggered pattern, leaving lanes for the elephants that the velites filled until the charge. Laelius held the left with the Italian cavalry and Masinissa the right. Hannibal put the elephants in front, the mercenaries next, then the Libyans and Carthaginians, and his veterans from Italy more than a stade behind, with Numidian horse on his left and Carthaginian horse on his right. Livy describes the same order but adds a Macedonian legion to the second line and says that many of the Italian troops in the rear, mostly Bruttians, had followed Hannibal from Italy under compulsion.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.9, 15.11"
+            "text": "Scipio placed the maniples of each line directly behind one another rather than in the usual staggered pattern, leaving lanes for the elephants that the velites filled until the charge.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.9"
+              },
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.33"
+            "text": "Laelius held the left with the Italian cavalry and Masinissa the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.9"
+              },
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
+          },
+          {
+            "text": "Hannibal put the elephants in front, the mercenaries next, then the Libyans and Carthaginians, and his veterans from Italy more than a stade behind, with Numidian horse on his left and Carthaginian horse on his right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.11"
+              }
+            ]
+          },
+          {
+            "text": "Livy describes the same order but adds a Macedonian legion to the second line and says that many of the Italian troops in the rear, mostly Bruttians, had followed Hannibal from Italy under compulsion.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Skirmishing between the Numidians opened the battle. The elephant charge failed: some animals panicked and turned on Hannibal's own left, some passed through the lanes and others ran off the field; Livy puts the panic down to the blare of the Roman trumpets and horns. Laelius and Masinissa drove the Carthaginian cavalry away. When the infantry met, the mercenaries were not supported by the line behind them and the two fell to fighting each other. Scipio then halted, re-formed his lines across ground covered with the dead and advanced against Hannibal's veterans. In Appian's version the elephants in the centre trampled the Roman infantry until Scipio had the Italian cavalry dismount and stab them, setting the example himself; the infantry battle then turned on single combats between the commanders, Scipio and Hannibal exchanging javelins and Masinissa fighting Hannibal hand to hand, and on Hannibal's last attempt with Spanish and Celtic troops from a nearby hill. He has Hannibal escape with twenty horsemen and ride to Hadrumetum in two days and nights.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.12–14"
+            "text": "Skirmishing between the Numidians opened the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.12"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.33–35"
+            "text": "The elephant charge failed: some animals panicked and turned on Hannibal’s own left, some passed through the lanes and others ran off the field; Livy puts the panic down to the blare of the Roman trumpets and horns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.12"
+              },
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Laelius and Masinissa drove the Carthaginian cavalry away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.12"
+              },
+              {
+                "source": 3,
+                "locator": "30.33–34"
+              }
+            ]
+          },
+          {
+            "text": "When the infantry met, the mercenaries were not supported by the line behind them and the two fell to fighting each other.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.13"
+              },
+              {
+                "source": 3,
+                "locator": "30.34"
+              }
+            ]
+          },
+          {
+            "text": "Scipio then halted, re-formed his lines across ground covered with the dead and advanced against Hannibal’s veterans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.14"
+              },
+              {
+                "source": 3,
+                "locator": "30.34"
+              }
+            ]
+          },
+          {
+            "text": "In Appian’s version the elephants in the centre trampled the Roman infantry until Scipio had the Italian cavalry dismount and stab them, setting the example himself, and the infantry battle turned on single combats between the commanders and on Hannibal’s last attempt with Spanish and Celtic troops from a nearby hill.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "43–47"
+              }
+            ]
+          },
+          {
+            "text": "Appian has Hannibal escape with twenty horsemen and ride to Hadrumetum in two days and nights.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "47"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Scipio's lanes neutralized the elephants, and his decision to re-form his lines before engaging the veterans kept his army in order. Hannibal kept his best troops out of the first clash; Polybius judges that his dispositions were as good as a general could make them, and Livy, who says Scipio himself acknowledged it, explains them: the elephants to break the Roman ranks, the mercenaries in front so that they could not flee and would blunt the Roman weapons, the Carthaginians and Africans fresh behind them, and the Italians kept apart at the rear because he could not be sure of their loyalty.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.14–16"
+            "text": "Scipio’s lanes neutralized the elephants, and his decision to re-form his lines before engaging the veterans kept his army in order.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.9"
+              },
+              {
+                "source": 0,
+                "locator": "15.14"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.35"
+            "text": "Hannibal kept his best troops out of the first clash; Polybius judges that his dispositions were as good as a general could make them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.15–16"
+              }
+            ]
+          },
+          {
+            "text": "Livy, who says Scipio himself acknowledged it, explains them: the elephants to break the Roman ranks, the mercenaries in front so that they could not flee and would blunt the Roman weapons, the Carthaginians and Africans fresh behind them, and the Italians kept apart at the rear because he could not be sure of their loyalty.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "30.35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The two infantry lines fought evenly until Laelius and Masinissa returned from the pursuit and attacked Hannibal's army from the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.14"
+            "text": "The two infantry lines fought evenly, nearly equal in numbers, spirit and arms, until Laelius and Masinissa returned from the pursuit and attacked Hannibal’s army from the rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.14"
+              },
+              {
+                "source": 3,
+                "locator": "30.35"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Polybius says that of those who fled only a few escaped, because the cavalry were close behind them on level ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Hannibal's army was destroyed and its camp plundered. Hannibal escaped with a few horsemen to Hadrumetum and then advised negotiation; Livy has him tell the Carthaginian senate that he had lost not only the battle but the war, and that the only hope lay in peace. Livius dates the battle to 19 October 202 BCE. Appian gives the Roman loss as 2,500, Masinissa's as rather more, and the enemy's as 25,000 killed and 8,500 taken; Scipio sent ten talents of gold, 2,500 of silver and captives to Rome with Laelius.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.15"
+            "text": "Hannibal’s army was destroyed and its camp plundered: Polybius gives twenty thousand killed and nearly as many taken against more than fifteen hundred Romans, and Livy the same twenty thousand with 133 standards and eleven elephants against two thousand Romans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.14–15"
+              },
+              {
+                "source": 3,
+                "locator": "30.35"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hannibal escaped with a few horsemen to Hadrumetum and then advised negotiation; Livy has him tell the Carthaginian senate that he had lost not only the battle but the war, and that the only hope lay in peace.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.15"
+              },
+              {
+                "source": 3,
+                "locator": "30.35"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.35"
-          },
-          {
-            "source": 4
+            "text": "Appian gives the Roman loss as 2,500, Masinissa’s as rather more, and the enemy’s as 25,000 killed and 8,500 taken; Scipio sent ten talents of gold, 2,500 of silver and captives to Rome with Laelius.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In 201 BCE Carthage surrendered its fleet, recognized Roman conquests in Iberia and agreed to pay a large indemnity over fifty years, and Hannibal resigned his command. Masinissa received the throne of all Numidia; his later encroachments on Carthaginian territory led to the war that ended with the sack of Carthage in 146.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By the terms Scipio imposed, Carthage kept its African lands but gave up its warships except ten triremes and all its elephants, promised to make no war without Rome’s consent, and agreed to pay ten thousand talents over fifty years.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.18"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hannibal urged his countrymen to accept the terms, and Livius says that once peace was signed Hannibal was forced to resign his command.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.19"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The treaty bound Carthage to restore to Masinissa all that had belonged to him or his ancestors; Livius says he received the throne of all Numidia, and that his later raids on Carthaginian territory led to the war that ended with the sack of Carthage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.18"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Rome won by changing what had lost it Cannae: an alliance reversed the cavalry balance, and a formation was adapted to the specific threat of elephants. Both commanders held reserves, and the side whose cavalry came back decided the infantry battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.9, 15.14"
+            "text": "Rome won by changing what had lost it Cannae: an alliance reversed the cavalry balance, and a formation was adapted to the specific threat of elephants.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.9"
+              },
+              {
+                "source": 0,
+                "locator": "15.12"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Both commanders held reserves, and the side whose cavalry came back decided the infantry battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.11"
+              },
+              {
+                "source": 0,
+                "locator": "15.14"
+              }
+            ]
+          },
+          {
+            "text": "Polybius’s verdict is that Hannibal did everything a good general could, and met a braver man.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The exact site is unknown. Livius describes Hannibal as trying to repeat the encirclement of Cannae and failing, a reading that Polybius's narrative does not make explicit; Polybius also gives no sign that Hannibal's cavalry withdrew deliberately to draw the Roman horse off the field. Livy follows Polybius closely but records a different version from the annalist Valerius Antias, in which Hannibal came to Scipio's camp to sue for peace only after losing a first battle, and his Macedonian legion in Hannibal's army appears in none of the other sources read. Neither author gives a Carthaginian account, none of which survives. Polybius's and Livy's casualty figures are not repeated here. Appian differs from Polybius and Livy in the placing of the wings, the treatment of the elephants and the course of the infantry battle, and adds single combats between the commanders that neither of the earlier accounts contains; where they disagree this study follows Polybius, the earliest account, and Appian's figures are given only as his.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.12–14"
+            "text": "The exact site is unknown, and neither Polybius nor Livy gives the day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.5–9"
+              },
+              {
+                "source": 3,
+                "locator": "30.29"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius describes Hannibal as trying to repeat the encirclement of Cannae and failing, a reading that Polybius’s narrative does not make explicit; Polybius also gives no sign that Hannibal’s cavalry withdrew deliberately to draw the Roman horse off the field.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "15.12–14"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.29, 30.33"
+            "text": "Livy follows Polybius closely but records a different version from the annalist Valerius Antias, in which Hannibal came to Scipio’s camp to sue for peace only after losing a first battle with twelve thousand killed, and his Macedonian legion appears in none of the other sources read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "30.29"
+              },
+              {
+                "source": 3,
+                "locator": "30.33"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Neither author gives a Carthaginian account, none of which survives.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.15"
+              },
+              {
+                "source": 3,
+                "locator": "30.35"
+              }
+            ]
+          },
+          {
+            "text": "Appian differs from Polybius and Livy in the placing of the wings, the treatment of the elephants and the course of the infantry battle, and adds single combats between the commanders; where they disagree this study follows Polybius, the earliest account, and Appian’s figures are given only as his.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "41–47"
+              },
+              {
+                "source": 0,
+                "locator": "15.9–14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius gives the earliest detailed narrative. Livy's account, in Cyrus Edmonds's nineteenth-century translation on Project Gutenberg, follows him closely while adding details and a variant tradition. Livius's biographies of Hannibal and Masinissa supply the date, context and consequences. Appian's Punic Wars, in Horace White's translation on Livius, gives a third, later narrative of the campaign and battle that diverges from Polybius and Livy in many details.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "15.5–16"
+            "text": "Polybius 15.1–19, in Paton’s Loeb translation on LacusCurtius, gives the earliest detailed narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "15.1–19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livy 30.29–35, in Cyrus Edmonds’s nineteenth-century translation on Project Gutenberg, follows him closely while adding details and a variant tradition.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "30.29–35"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Livius’s biographies of Hannibal and Masinissa supply the context and consequences.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "30.29–35"
-          },
-          {
-            "source": 4
+            "text": "Appian’s Punic Wars 36–48, in Horace White’s translation on Livius, gives a third, later narrative that diverges from Polybius and Livy in many details.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "36–48"
+              }
+            ]
           }
         ]
       }
@@ -6271,241 +7180,668 @@
       {
         "title": "Cynoscephalae (197 BCE)",
         "url": "https://www.livius.org/articles/battle/cynoscephalae-197-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Polybius, Histories 18.18–32 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/18%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Philip V",
         "url": "https://www.livius.org/articles/person/philip-v/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Macedonia (8)",
         "url": "https://www.livius.org/articles/place/macedonia/macedonia-8/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Plutarch, Life of Flamininus (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Flamininus*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the death of Ptolemy IV, Philip V and Antiochus III attacked the Ptolemaic kingdom, and Macedonian power grew in the Aegean. Rome, which had only just ended the war with Hannibal, built an anti-Macedonian coalition in Greece and declared war in 200 BCE.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the death of Ptolemy IV, Philip V and Antiochus III attacked the Ptolemaic kingdom, and Macedonian power grew in the Aegean.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Rome, which had only just ended the war with Hannibal, built an anti-Macedonian coalition in Greece and declared war.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The first Roman commanders, Sulpicius and Villius, made slow progress; Flamininus, elected consul before he was thirty, forced Philip out of the pass of the Apsus in Epirus with the help of local herdsmen.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Philip had allied with Hannibal in 215, beginning the First Macedonian War, which the Peace of Phoenice ended in 205. In 197 Flamininus demanded that Philip evacuate Thessaly, Macedonian since Philip II; Philip refused and the war resumed. The Aetolian League had joined Rome. Plutarch, read directly, adds a personal motive: Flamininus, covetous of honour and afraid that another general would be sent to take the glory, had his friends in Rome secure him an extension of his command, or the power to make peace if the war ended.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Philip had allied with Hannibal during the war in Italy, beginning the First Macedonian War, which the Peace of Phoenice ended.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Flamininus offered peace if Philip would free the Greek cities and withdraw his garrisons, and Livius says he demanded the evacuation of Thessaly, Macedonian since the days of Philip II; Philip refused and the war resumed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "5"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Aetolian League had joined Rome, and the Achaeans went over to it as Flamininus marched through Thessaly sparing the country.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "5"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Plutarch adds a personal motive: Flamininus, covetous of honour and afraid that another general would be sent to take the glory, had his friends in Rome secure him an extension of his command, or the power to make peace if the war ended.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Flamininus sought a decisive battle to force Philip out of Greece. Philip, marching toward Scotussa for supplies, had not chosen to fight in the hills where the battle took place; Polybius says he decided to engage only when told the enemy was in flight.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.20–22"
+            "text": "Flamininus sought a decisive battle to force Philip out of Greece; Plutarch says both armies advanced on Scotussa meaning to decide the issue there.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "5"
+              },
+              {
+                "source": 4,
+                "locator": "7"
+              }
+            ]
+          },
+          {
+            "text": "Philip, marching toward Scotussa for supplies, had not chosen to fight in the hills where the battle took place.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.20"
+              },
+              {
+                "source": 1,
+                "locator": "18.22"
+              }
+            ]
+          },
+          {
+            "text": "Polybius says he decided to engage only when messengers told him the enemy was in flight.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.22"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Cynoscephalae, \"dogs' heads\", was a range of sharp, closely spaced hills north of Pharsalus on the road to Larisa in Thessaly. Livius cites Hammond's identification of the battlefield between the villages of Zoodochos and Chalciades. Polybius stresses how rough the hills were.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Cynoscephalae, “dogs’ heads”, was a range of sharp, closely spaced hills between the camps near Pharsalus and Scotussa in Thessaly, on the road from Pharsalus to Larisa.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.20–22"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18.22"
+            "text": "Polybius stresses how rough and broken the hills were, and Plutarch how the ground broke up the phalanx.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.22"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
+          },
+          {
+            "text": "Livius cites Hammond’s identification of the battlefield between the villages of Zoodochos and Chalciades.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "A thunderstorm in the night left a mist so thick that neither army could see the other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.20"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Flamininus commanded Roman legions, elephants, light troops and allies, including Aetolian cavalry. Philip's army centred on the phalanx, with peltasts, mercenaries and cavalry. The ancient figures for losses are not repeated here. Plutarch gives Flamininus over 26,000 men, of whom the Aetolians supplied 6,000 infantry and 400 cavalry, and says Philip's army was about the same size.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.22–24"
+            "text": "Flamininus commanded Roman legions, elephants, light troops and allies, including Aetolian cavalry, which Polybius praises above all other Greek horse in detached fighting.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.21–23"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Philip’s army centred on the phalanx, with peltasts, Thracian and other mercenaries, and Thessalian and Macedonian cavalry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.22"
+              },
+              {
+                "source": 1,
+                "locator": "18.24"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Plutarch gives Flamininus over twenty-six thousand men, of whom the Aetolians supplied six thousand infantry and four hundred cavalry, and says Philip’s army was about the same size.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Fog hid the armies from each other. Philip sent a covering force to the hills, which met Roman cavalry and light infantry by chance; each side sent reinforcements until both main bodies were committed. Flamininus placed his elephants in front of his right wing and led his left forward. Plutarch adds that on the eve of battle Philip addressed his men from a mound outside his camp that turned out to be a common grave, and that the omen so dismayed them that he put off battle that day; next morning, after a mild and damp night, mist filled the plain, and the parties sent out for ambush and reconnaissance blundered into each other near the hills.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.20–23"
+            "text": "Plutarch says that on the eve of battle Philip addressed his men from a mound outside his camp that turned out to be a common grave, and that the omen so dismayed them that he put off battle that day.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the mist Philip sent a covering force to hold the hills, which met Roman cavalry and light infantry by chance; each side sent reinforcements until both main bodies were committed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.20–22"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Flamininus left his right where it stood with the elephants in front and led his left forward.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.23"
+              }
+            ]
+          },
+          {
+            "text": "Philip took his right wing and peltasts up to the ridge, doubled their depth and charged, while the rest of the phalanx was still on the march.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Livius dates the battle to June 197 BCE. Philip's right wing reached the ridge and charged downhill, driving back the Roman left. His left was still arriving on the ridge when Flamininus, moving to his own right, sent the elephants and legions against it, and it broke. A tribune with about twenty maniples then turned against the rear of the victorious Macedonian right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Philip’s right wing charged downhill and drove back the Roman left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.24–25"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18.24–26"
+            "text": "His left was still arriving on the ridge when Flamininus, moving to his own right, sent the elephants and legions against it, and it broke.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.25"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
+          },
+          {
+            "text": "A tribune with about twenty maniples then turned against the rear of the victorious Macedonian right.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
+          },
+          {
+            "text": "Philip watched the collapse from a little distance and fled with what Thracians and Macedonians he could gather.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Philip committed his army on ground he had not wanted. Flamininus switched to his successful wing while his left was failing. The decisive move came from a tribune, unnamed by Polybius, who on his own judgement took maniples from the pursuit to strike the phalanx from behind.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.22, 18.25–26"
+            "text": "Philip committed his army on ground he had not wanted.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.22"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Flamininus switched to his successful wing while his left was failing.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.25"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
+          },
+          {
+            "text": "The decisive move came from a tribune, unnamed by Polybius, who on his own judgement took maniples from the pursuit to strike the phalanx from behind.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
+          },
+          {
+            "text": "Philip, Polybius adds, had sent orders the night before to burn his royal papers at Larisa, so that the Romans would not find them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The phalanx could not turn to meet an attack from the rear, and its men threw away their shields and fled. When some Macedonians raised their pikes in the customary sign of surrender, Flamininus held back, but some of his soldiers had already attacked and killed them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.26"
+            "text": "The phalanx could not turn to meet an attack from the rear, and its men threw away their shields and fled.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
+          },
+          {
+            "text": "When some Macedonians raised their pikes in the customary sign of surrender, Flamininus held back, but some of his soldiers had already attacked and killed them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Philip escaped toward Tempe. Romans who went to plunder the Macedonian camp found the Aetolians there before them. Under the peace that followed, Philip had to evacuate Greece and Illyria, pay an indemnity and hand over his son Demetrius as a hostage. Plutarch puts the Macedonian losses at no fewer than 8,000 killed and 5,000 taken, and blames the Aetolians, busy plundering the camp, for Philip's escape. The Aetolians then claimed the victory, and an epigram by Alcaeus celebrating it with exaggerated numbers of dead annoyed Flamininus more than it did Philip, who answered it with a mocking couplet of his own. Plutarch gives the peace terms as an indemnity of a thousand talents, the surrender of all but ten ships and Demetrius as hostage.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.27"
+            "text": "Philip escaped through Tempe to Macedonia.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.27"
+              },
+              {
+                "source": 1,
+                "locator": "18.33"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Polybius gives about seven hundred Roman dead and about eight thousand Macedonians killed and five thousand taken; Plutarch gives the same eight thousand and five thousand.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.27"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Romans who went to plunder the Macedonian camp found the Aetolians there before them, and Plutarch blames the plundering for Philip’s escape.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.27"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
+          },
+          {
+            "text": "The Aetolians then claimed the victory, and an epigram by Alcaeus celebrating it with exaggerated numbers of dead annoyed Flamininus more than it did Philip, who answered with a mocking couplet.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "9"
+              }
+            ]
+          },
+          {
+            "text": "Under the peace Philip kept Macedonia but had to keep out of Greece, pay a thousand talents, give up all but ten ships and send his son Demetrius to Rome as a hostage.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "9"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In 196 BCE Flamininus declared the Greek cities free and autonomous. Livius notes that the withdrawal left a power vacuum that drew in Antiochus III, and that Greeks and Romans misread each other's obligations, leading to conflicts that ended with the sack of Corinth and annexation in 146. Plutarch credits Flamininus with making peace in time, before Philip and Antiochus could join forces with Hannibal's advice, and with persuading the senate's commissioners to free Corinth, Chalcis and Demetrias, the cities Philip had called the fetters of Greece, before the proclamation of freedom at the Isthmian games.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "At the Isthmian games Flamininus had the Greek cities proclaimed free, without garrisons or tribute.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "10"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Plutarch credits him with persuading the senate’s commissioners to free Corinth, Chalcis and Demetrias too, the cities Philip had called the fetters of Greece.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "10"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He also credits him with making peace in time, before Philip and Antiochus could join forces with Hannibal’s advice.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "9"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Livius notes that the withdrawal left a power vacuum that drew in Antiochus III, and that Greeks and Romans misread each other’s obligations, leading to the conflicts that ended with the sack of Corinth and the annexation of Greece.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Polybius uses the battle to argue that the phalanx is almost irresistible from the front on level ground but cannot adapt to rough terrain, to attacks from several directions or to a reserve. A subordinate's initiative turned a local success into victory.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.28–32"
+            "text": "Polybius uses the battle to argue that the phalanx is almost irresistible from the front on level ground but cannot adapt to rough ground, to attacks from several directions or to a reserve.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.28–32"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He explains it by the numbers: each phalangite has five pike points before him, while a Roman, needing room for shield and sword, faces two men and ten pikes, so the legion must win by denying the phalanx its one ground and moment.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.29–32"
+              }
+            ]
+          },
+          {
+            "text": "A subordinate’s initiative turned a local success into victory.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Polybius's comparison generalizes from an encounter battle fought in fog on broken ground. The accounts disagree on who led the decisive attack: Polybius names no tribune; Plutarch, read in full, has Flamininus ride across to his successful wing and lead it against the Macedonian left, but says only that some of the Romans then pursued while others fell on the flank of the Macedonians still fighting, without naming who led them. The Aetolians' plundering of the camp angered the Romans, according to Polybius. Plutarch writes as a biographer of Flamininus, stressing his love of honour and of Greek opinion, and his casualty figures are not confirmed by the other sources read.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Polybius’s comparison generalizes from an encounter battle fought in fog on broken ground.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.20–22"
+              },
+              {
+                "source": 1,
+                "locator": "18.28"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18.26–32"
+            "text": "The accounts disagree on who led the decisive attack: Polybius names no tribune; Plutarch has Flamininus ride across to his successful wing, and says only that some Romans then pursued while others fell on the flank of the Macedonians still fighting.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.26"
+              },
+              {
+                "source": 4,
+                "locator": "8"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Polybius records the Romans’ anger at the Aetolians for plundering the camp.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.27"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch writes as a biographer of Flamininus, stressing his love of honour and of Greek opinion.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "1"
+              },
+              {
+                "source": 4,
+                "locator": "9"
+              }
+            ]
+          },
+          {
+            "text": "Livius’s article adds, after Appian, that the dead still lay unburied when the Romans came back to fight Antiochus; Livy’s account was not read for this study.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Polybius is the main narrative and the basis of the legion-versus-phalanx comparison. Livius's article quotes Plutarch's Life of Flamininus and cites Hammond's study of the battlefield; Livy's account was not read. Plutarch's Life of Flamininus, in the Loeb translation on LacusCurtius, gives the political background, the forces, the omen and the fog, the battle in outline, the quarrel with the Aetolians and the peace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "18.18–32"
+            "text": "Polybius 18.18–33, in Paton’s Loeb translation on LacusCurtius, is the main narrative and the basis of the legion-versus-phalanx comparison.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18.18–33"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Plutarch’s Life of Flamininus, in the Loeb translation on LacusCurtius, gives the political background, the forces, the omen and the fog, the battle in outline, the quarrel with the Aetolians and the peace.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "1–10"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Livius’s article quotes Plutarch and cites Hammond’s study of the battlefield, and its articles on Philip V and on Macedonia give the context.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -6565,247 +7901,642 @@
       {
         "title": "Pydna (168 BCE), with Livy 44.40–42 (trans. Canon Roberts)",
         "url": "https://www.livius.org/articles/battle/pydna-168-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Aemilius (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Aemilius%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Macedonia (8)",
         "url": "https://www.livius.org/articles/place/macedonia/macedonia-8/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Pydna",
         "url": "https://www.livius.org/articles/place/pydna/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Polybius, Histories 29 (fragments; Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/29*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Perseus inherited strained relations with Rome from his father Philip V, and war broke out in 171 BCE. In its third year Lucius Aemilius Paullus took command against him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Perseus inherited strained relations with Rome from his father Philip V, and Livius says the Romans decided to isolate and destroy him.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Lucius Aemilius Paullus took the command against him; Plutarch has him say that he brought the war to its end within fifteen days of joining the army.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1,
+                "locator": "36"
+              }
+            ]
+          },
+          {
+            "text": "Perseus had betrayed his own allies, cheating the Illyrian Genthius of the money he had promised him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Perseus held a fortified line by the sea at the foot of Mount Olympus. Plutarch says Aemilius learned of an unguarded pass and sent Scipio Nasica round by night; after Nasica drove off the force sent to stop him, Perseus fell back and chose to fight on the plain near Pydna. The fragments of Polybius's account, preserved in Plutarch and in the Suda, add that Scipio Nasica volunteered first to lead the turning force and Fabius Maximus, Aemilius's eldest son, second; that Perseus learned of the turning movement only from a Cretan deserter; and that he then sent Milo with 10,000 foreign mercenaries and 2,000 Macedonians to hold the heights. Polybius says the Romans surprised this force asleep, while Nasica wrote that there was a sharp fight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "13–16"
+            "text": "Perseus held a fortified line by the sea at the foot of Mount Olympus, hoping to wear Aemilius out by delay.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "13"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Plutarch says Aemilius learned of an unguarded pass and sent Scipio Nasica round by night; after Nasica drove off the force sent to stop him, Perseus fell back and chose to fight on the plain near Pydna.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "15–16"
+              }
+            ]
+          },
+          {
+            "text": "The fragments of Polybius add that Nasica volunteered first to lead the turning force and Fabius Maximus, Aemilius’s eldest son, second, and that Perseus learned of it only from a Cretan deserter.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.14–15"
+              }
+            ]
+          },
+          {
+            "text": "Perseus then sent Milo with ten thousand foreign mercenaries and two thousand Macedonians to hold the heights; Polybius says the Romans surprised this force asleep, while Nasica wrote that there was a sharp fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.15"
+              },
+              {
+                "source": 1,
+                "locator": "16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Perseus sought level ground suited to the phalanx. Aemilius, according to Plutarch, refused Nasica's urging to attack straight from the march, preferring to rest his men and to wait until the sun would not shine in their eyes.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "16–17"
+            "text": "Perseus sought level ground suited to the phalanx, with hills on the flanks for his light troops.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "16"
+              }
+            ]
+          },
+          {
+            "text": "Aemilius, according to Plutarch, refused Nasica’s urging to attack straight from the march, preferring to rest his men and to wait until the sun would not shine in their eyes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch says his omens promised victory only if the Romans stood on the defensive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Pydna was a port in Pieria, north of Mount Olympus. Plutarch describes a plain crossed by the rivers Aeson and Leucus; Livy describes a small river between the camps from which both sides drew water.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Pydna was a port in Pieria, north of Mount Olympus.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "16"
+            "text": "Plutarch describes a plain crossed by the rivers Aeson and Leucus, shallow at the end of summer, with hills around it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "16"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "44.40"
+            "text": "Livy describes a small river between the camps from which both sides drew water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Perseus's army combined the phalanx with Thracians, mercenaries, light troops, elephants and cavalry, among them the Thracian king Cotys and his Odrysians. Aemilius had legions, allied cohorts including Paelignians and Latins, and elephants. Plutarch's army totals are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "44.41–42"
+            "text": "Plutarch gives Perseus about four thousand horse and nearly forty thousand heavy infantry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "13"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "13, 18"
+            "text": "His army combined the phalanx and the Bronze-shields with Thracians, mercenaries, light troops, elephants and cavalry, among them the Thracian king Cotys and his Odrysians.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18"
+              },
+              {
+                "source": 0,
+                "locator": "44.41–42"
+              }
+            ]
+          },
+          {
+            "text": "Aemilius had legions, allied cohorts including Paelignians and Latins, and elephants; Livy says he was more than sixty years old.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.41"
+              },
+              {
+                "source": 1,
+                "locator": "20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In Livy's surviving text a legion was thrown into the gap between the Macedonian light troops and the phalanx, the second legion under Lucius Postumius Albinus faced the phalanx in the centre, and elephants and allied cohorts stood on the Roman right, by the river where the fighting had begun.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "44.41"
+            "text": "In Livy’s surviving text a legion was thrown into the gap between the Macedonian light troops and the phalanx, and the second legion under Lucius Postumius Albinus faced the phalanx in the centre.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.41"
+              }
+            ]
+          },
+          {
+            "text": "Elephants and allied cohorts stood on the Roman right, by the river where the fighting had begun.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.41"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch describes the Macedonian advance: Thracians first, then the mercenaries, then picked Macedonians, then the phalanx of the Bronze-shields.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "A lunar eclipse fell on the night before the battle; Plutarch says the Romans clashed bronze to call back the moon's light while the Macedonians read it as an omen for their king. On the afternoon of 22 June 168 BCE, the conventional date, a skirmish over a loose animal at the river drew in more and more troops. The phalanx advanced and at first pushed the Romans back, and the Paelignians suffered heavily. Then the phalanx lost its alignment and the Romans attacked into the gaps. A fragment of Polybius on the eclipse says that the report spread that it portended the eclipse of a king, which heartened the Romans and discouraged the Macedonians, and adds that there are many empty things in war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "44.40–42"
+            "text": "A lunar eclipse fell on the night before the battle; Plutarch says the Romans clashed bronze to call back the moon’s light while the Macedonians read it as an omen for their king.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17–21"
+            "text": "A fragment of Polybius says that the report that it portended the eclipse of a king heartened the Romans and discouraged the Macedonians, and adds that there are many empty things in war.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.16"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "About three in the afternoon, Livy says, a skirmish over a loose mule at the river drew in more and more troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.40"
+              },
+              {
+                "source": 1,
+                "locator": "22"
+              }
+            ]
+          },
+          {
+            "text": "The phalanx advanced and at first pushed the Romans back, and the Paelignians suffered heavily.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "20"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Then the phalanx lost its alignment on the uneven ground and the Romans attacked into the gaps; Plutarch says the battle was decided within an hour.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "20"
+              },
+              {
+                "source": 1,
+                "locator": "22"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "As Plutarch describes it, Aemilius broke the battle into many separate fights, sending his units into the gaps opening in the phalanx rather than meeting it head-on. Perseus's own conduct is disputed. Polybius records that Aemilius, who had never seen a phalanx before, often said afterwards in Rome that he had never seen anything more terrible, though he had witnessed and directed as many battles as any man. Of Perseus he writes that his courage broke down when the decisive moment came, and that at the very beginning of the battle he rode off to the town on the pretext of sacrificing to Heracles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "19–20"
+            "text": "As Plutarch describes it, Aemilius broke the battle into many separate fights, sending his cohorts into the gaps opening in the phalanx rather than meeting it head-on.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "20"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "44.41"
+            "text": "Polybius records that Aemilius, who had never seen a phalanx before, often said afterwards in Rome that he had never seen anything more terrible, though he had witnessed and directed as many battles as any man.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.17"
+              },
+              {
+                "source": 1,
+                "locator": "19"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Of Perseus Polybius writes that his courage broke down when the decisive moment came, and that at the very beginning of the battle he rode off to the town on the pretext of sacrificing to Heracles.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.17–18"
+              },
+              {
+                "source": 1,
+                "locator": "19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Once Roman units were inside the phalanx, its long pikes were useless at close quarters; Plutarch says the Macedonians had only small daggers against Roman shields. Attacks at several points and on the flanks made the phalanx collapse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "20–21"
+            "text": "Once Roman units were inside the phalanx, its long pikes were useless at close quarters; Plutarch says the Macedonians had only small daggers against Roman shields.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "20"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "44.41"
+            "text": "Attacks at several points and on the flanks made the phalanx collapse, and Livy says the elephants and the Latin allies drove back its left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.41"
+              },
+              {
+                "source": 1,
+                "locator": "20"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch says the three thousand picked Macedonians who kept their order were cut down to a man.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Macedonian infantry was slaughtered, while the cavalry withdrew largely intact. Livy says that men who fled into the sea were killed by crews from the Roman fleet or trampled by elephants as they came ashore. Perseus fled to Pella and then to Samothrace, and Macedonia surrendered within days.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "44.42"
+            "text": "The Macedonian infantry was slaughtered, while the cavalry withdrew largely intact, the king among the first to flee.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.42"
+              },
+              {
+                "source": 1,
+                "locator": "23"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "23–24"
+            "text": "Livy says that men who fled into the sea were killed by crews from the Roman fleet or trampled by elephants as they came ashore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.42"
+              }
+            ]
+          },
+          {
+            "text": "Livy gives twenty thousand Macedonians killed and eleven thousand taken, against not more than a hundred Romans; Plutarch gives more than twenty-five thousand killed, and eighty or a hundred Romans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.42"
+              },
+              {
+                "source": 1,
+                "locator": "21"
+              }
+            ]
+          },
+          {
+            "text": "Perseus fled to Pella and then to Samothrace, and within two days Macedonia surrendered to Aemilius.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "23–24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Antigonid kingdom ended. Macedonia was divided into four republics and annexed as a province in 148 BCE, and Pydna itself was looted. On the Senate's orders Aemilius's army plundered Epirus and enslaved its people. Perseus was led in Aemilius's triumph and died in Roman custody. Polybius preserves Aemilius's speech to his council with the captive Perseus before them, warning that the moments of greatest success are the time to remember the opposite extremes of fortune, and adds his own reflection, as one who says he witnessed the end of the Macedonian monarchy, on Demetrius of Phalerum's prophecy that fortune had only lent Macedon the wealth of Persia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Antigonid kingdom ended, and Livius says Macedonia was divided into republics and later annexed as a province, while Pydna itself was looted.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the senate’s orders Aemilius’s army plundered Epirus, and Plutarch says a hundred and fifty thousand people were enslaved and seventy cities sacked in a single hour.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "29"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "29–34, 37"
+            "text": "Perseus was led in Aemilius’s triumph behind his children and, by most accounts, starved himself to death in Roman custody.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "33–34"
+              },
+              {
+                "source": 1,
+                "locator": "37"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Polybius preserves Aemilius’s speech to his council with the captive Perseus before them, warning that the moments of greatest success are the time to remember the opposite extremes of fortune.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.20"
+              }
+            ]
+          },
+          {
+            "text": "He adds his own reflection, as one who says he witnessed the end of the Macedonian monarchy, on Demetrius of Phalerum’s prophecy that fortune had only lent Macedon the wealth of Persia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A formation built for frontal shock lost its strength once it moved over uneven ground and was attacked at many points. Livy draws the same lesson: the phalanx was irresistible only while it stayed compact.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "44.41"
+            "text": "A formation built for frontal shock lost its strength once it moved over uneven ground and was attacked at many points.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "20"
+              },
+              {
+                "source": 0,
+                "locator": "44.41"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "20"
+            "text": "Livy draws the same lesson: the phalanx was irresistible only while it stayed compact, and a general charge against it unbroken would have been suicide.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.41"
+              }
+            ]
+          },
+          {
+            "text": "Aemilius’s refusal to fight straight from the march shows the value of choosing the hour as well as the place.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The opening differs between the accounts: Livy has a loose mule, Plutarch reports both a horse and an attack on foragers. Livy's text has a large gap in the middle of the narrative. Polybius, as cited by Plutarch, says Perseus left for the city on the pretext of a sacrifice, while Posidonius says he was injured and fought on. The notes to the translation question the traditional date of the eclipse. Ancient casualty figures are not repeated here. Polybius's book 29 survives only in fragments, chiefly quotations in Plutarch and the Suda, so its account of the battle itself is lost; what remains is his judgement on the two commanders, his version of the night march, and his moral reading of the fall of Macedon. He writes as a contemporary who says he saw the end of the Macedonian monarchy.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The opening differs between the accounts: Livy has a loose mule, while Plutarch reports both a horse driven out on purpose and an attack on foragers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.40"
+              },
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17–19"
+            "text": "Livy’s text has a large gap in the middle of the narrative, filled on the Livius page with a summary.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Polybius, as cited by Plutarch, says Perseus left for the city on the pretext of a sacrifice, while Posidonius, who says he took part in the war, says he had been kicked by a horse and fought on bruised.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.18"
+              },
+              {
+                "source": 1,
+                "locator": "19"
+              }
+            ]
+          },
+          {
+            "text": "Polybius’s book 29 survives only in fragments, chiefly quotations in Plutarch and the Suda, so his account of the battle itself is lost; what remains is his judgement on the two commanders, his version of the night march, and his moral reading of the fall of Macedon.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.14–21"
+              }
+            ]
+          },
+          {
+            "text": "The figures for the turning force differ too: Plutarch follows Nasica’s letter, not Polybius, and gives him eight thousand men.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "15"
+              },
+              {
+                "source": 4,
+                "locator": "29.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Livy's account, which drew on Polybius, survives with a lacuna in Canon Roberts's translation on Livius. Plutarch cites Polybius, Posidonius and the letter of Scipio Nasica, who took part in the campaign. Livius's place articles supply the settlement of Macedonia. The fragments of Polybius's book 29, in the Loeb translation on LacusCurtius, give the turning force and its opponents, the eclipse, Aemilius's view of the phalanx, Polybius's verdict on Perseus and Aemilius's speech on fortune.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Livy 44.40–42, which drew on Polybius, survives with a lacuna in Canon Roberts’s translation on Livius.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "44.40–42"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "15–21"
+            "text": "Plutarch’s Aemilius cites Polybius, Posidonius and the letter of Scipio Nasica, who took part in the campaign.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "15–21"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The fragments of Polybius’s book 29, in the Loeb translation on LacusCurtius, give the turning force, the eclipse, Aemilius’s view of the phalanx, Polybius’s verdict on Perseus and Aemilius’s speech on fortune.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "29.14–21"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Livius’s place articles supply the settlement of Macedonia and the fate of Pydna.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -6865,266 +8596,760 @@
       {
         "title": "Caesar, The Gallic War 1.1–29 (Loeb translation by H. J. Edwards)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/1A%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History, Book 38 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/38%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "“Helvetii”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Helvetii",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Bibracte”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bibracte",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Bibracte: the Gallic town on Mount Beuvray and its museum",
         "url": "https://www.bibracte.fr/en",
-        "publisher": "Bibracte"
+        "publisher": "Bibracte",
+        "kind": "reference"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Caesar opens his Commentaries with the Helvetii, a people hemmed in by the Rhine, the Jura and the Lake of Geneva. Their noble Orgetorix persuaded them to leave their land in full force; when his bid for kingship was exposed he died before he could be tried, but the Helvetii went ahead. In 58 BCE they burned their towns, villages and spare corn and set out, with neighbouring peoples and the Boii, to settle in the west near the Santones. The easy road ran through the Roman Province by the bridge at Geneva. Caesar, newly in command of the Gallic provinces, hurried from Rome, broke the bridge and closed the Rhône crossings.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.2–8"
+            "text": "Caesar opens his Commentaries with the Helvetii, a people hemmed in by the Rhine, the Jura and the Lake of Geneva.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.2"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Their noble Orgetorix persuaded them to leave their land in full force; when his bid for kingship was exposed he died before he could be tried, but the Helvetii went ahead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.2–5"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In 58 BCE, by the Loeb editor’s dating of the consuls Caesar names, they burned their twelve towns, four hundred villages and spare corn and set out, with neighbouring peoples and the Boii, to settle in the west near the Santones.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.5–6"
+              },
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
+          },
+          {
+            "text": "The easy road ran through the Roman Province by the bridge at Geneva.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.6"
+              }
+            ]
+          },
+          {
+            "text": "Caesar, newly in command of the Gallic provinces, hurried from Rome, broke the bridge and closed the Rhône crossings with a wall and trench nineteen miles long.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Caesar presents the campaign as the defence of the Province. He recalls that within living memory the Helvetii had killed the consul Lucius Cassius and sent his army under the yoke, and argues that a warlike people near Tolosa would endanger a rich and unprotected district. Dio is less generous: Caesar's wish to be at war for the whole of his command was being granted, and he chose to drive the Helvetii back with Gallic help, fearing for Tolosa, before the tribes could come to terms with each other. The appeals of the Aedui, the Ambarri and the Allobroges, whose lands the migrants were plundering, gave him allies and a cause beyond the Province.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7, 1.10–11"
+            "text": "Caesar presents the campaign as the defence of the Province.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "38.31–32"
+            "text": "He recalls that within living memory the Helvetii had killed the consul Lucius Cassius and sent his army under the yoke, and argues that a warlike people near Tolosa would endanger a rich and unprotected district.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
+          },
+          {
+            "text": "Dio is less generous: Caesar’s wish to be at war for the whole of his command was being granted, and he chose to drive the Helvetii back with Gallic help, fearing for Tolosa, before the tribes could come to terms with each other.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "38.31–32"
+              }
+            ]
+          },
+          {
+            "text": "The appeals of the Aedui, the Ambarri and the Allobroges, whose lands the migrants were plundering, gave him allies and a cause beyond the Province.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.11"
+              },
+              {
+                "source": 2,
+                "locator": "38.32"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Caesar's first object was to keep the Helvetii out of the Province, and his second, once they were in the lands of Rome's allies, to stop the migration. The Helvetii wanted new land. After the defeat at the Saône their envoy Divico offered to settle wherever Caesar chose if he made peace; Caesar demanded hostages and satisfaction for the Aedui and the Allobroges, and Divico answered that the Helvetii were used to receiving hostages, not giving them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "Caesar’s first object was to keep the Helvetii out of the Province, and his second, once they were in the lands of Rome’s allies, to stop the migration.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 0,
+                "locator": "1.11"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "38.32–33"
+            "text": "The Helvetii wanted new land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.2"
+              },
+              {
+                "source": 2,
+                "locator": "38.31"
+              }
+            ]
+          },
+          {
+            "text": "After the defeat at the Saône their envoy Divico offered to settle wherever Caesar chose if he made peace; Caesar demanded hostages and satisfaction for the Aedui and the Allobroges, and Divico answered that the Helvetii were used to receiving hostages, not giving them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13–14"
+              },
+              {
+                "source": 2,
+                "locator": "38.33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The migrants turned from the Rhône narrows through the land of the Sequani and the Aedui, crossed the Saône (the Arar), whose current Caesar calls beyond belief for slowness, and moved north. The battle takes its name from Bibracte, by Caesar's account the largest and best-provided town of the Aedui, toward which he had turned for corn and from which he was then less than a day's march. The 1911 Britannica places Bibracte on Mont Beuvray near Autun, where excavation had found a rampart, houses, a temple and metalworkers' shops; the museum at the foot of the mountain presents it as the Aeduan capital. The battle was fought on hills some distance from the town; the Loeb edition's map follows Colonel Stoffel, who found an entrenchment on the ground, and Colonel Bircher's placing of the troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.12, 1.23–26"
+            "text": "The migrants turned from the Rhône narrows through the land of the Sequani and the Aedui, crossed the Saône (the Arar), whose current Caesar calls beyond belief for slowness, and moved north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              },
+              {
+                "source": 0,
+                "locator": "1.11–12"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The battle takes its name from Bibracte, by Caesar’s account the largest and best-provided town of the Aedui, toward which he had turned for corn and from which he was then eighteen miles away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The eleventh-edition Britannica places Bibracte on Mont Beuvray near Autun, where excavation had found a rampart, houses, a temple and metalworkers’ shops, and calls it the Aeduan capital in Caesar’s time.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "The battle was fought on hills some distance from the town; the Loeb edition’s map follows Colonel Stoffel, who found an entrenchment on the ground, and Colonel Bircher’s placing of the troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Caesar commanded veteran legions, two newly raised in Nearer Gaul and cavalry levied in the Province and among the Aedui and their allies. Titus Labienus, his lieutenant, held the Rhône works and later led the flanking force before the battle. The Helvetii marched as a people, with families and carts; the Boii and Tulingi formed their rearguard, and Divico, who had commanded against Cassius, spoke for them. Inside Caesar's camp the Aeduan Dumnorix, brother of the loyal Diviciacus, was obstructing the corn supply and informing the enemy, according to the Aeduan magistrate Liscus. Caesar's figures for the migrants, which he says came from registers found in their camp, are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.10, 1.13, 1.15–18, 1.24–25, 1.29"
+            "text": "Caesar commanded four veteran legions, two newly raised in Nearer Gaul, and four thousand cavalry levied in the Province and among the Aedui and their allies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              },
+              {
+                "source": 0,
+                "locator": "1.15"
+              },
+              {
+                "source": 0,
+                "locator": "1.24"
+              }
+            ]
+          },
+          {
+            "text": "Titus Labienus, his lieutenant, held the Rhône works and later led the flanking force before the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              },
+              {
+                "source": 0,
+                "locator": "1.21"
+              }
+            ]
+          },
+          {
+            "text": "The Helvetii marched as a people, with families and carts; the Boii and Tulingi, some fifteen thousand men, formed their rearguard, and Divico, who had commanded against Cassius, spoke for them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              },
+              {
+                "source": 0,
+                "locator": "1.25"
+              }
+            ]
+          },
+          {
+            "text": "Inside Caesar’s camp the Aeduan Dumnorix, brother of the loyal Diviciacus, was obstructing the corn supply and informing the enemy, according to the Aeduan magistrate Liscus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.16–18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "When the Helvetii turned to pursue him, Caesar withdrew to the nearest hill and sent his horse to delay them. He drew up the veteran legions in three lines halfway up the slope and posted the new legions and the auxiliaries on the summit, where the packs were gathered and entrenched. The Helvetii parked their carts in one place, threw back the Roman horse and came up the hill in a close mass. Dio describes the same sequence: the cavalry sent forward to buy time while Caesar formed on higher ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.24"
+            "text": "When the Helvetii turned to pursue him, Caesar withdrew to the nearest hill and sent his horse to delay them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24"
+              },
+              {
+                "source": 2,
+                "locator": "38.33"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "38.33"
+            "text": "He drew up the veteran legions in three lines halfway up the slope and posted the new legions and the auxiliaries on the summit, where the packs were gathered and entrenched.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24"
+              }
+            ]
+          },
+          {
+            "text": "The Helvetii parked their carts in one place, threw back the Roman horse and came up the hill in a close mass.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24"
+              }
+            ]
+          },
+          {
+            "text": "Dio describes the same sequence: the cavalry sent forward to buy time while Caesar formed on higher ground.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "38.33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Caesar fell on the canton still on the near bank of the Saône, bridged the river in a day and followed the main body. For about a fortnight the armies marched close together; after a cavalry reverse Caesar refused battle and was content to stop the migrants plundering. A planned dawn attack failed when Publius Considius, sent ahead with the scouts, reported that the height Labienus had been sent to seize was held by the enemy, when Labienus held it. Next day, with the corn ration due, Caesar turned for Bibracte and the Helvetii followed. The battle began after midday: a javelin volley broke the Helvetian mass, which fell back to a height; the Boii and Tulingi struck the Roman flank, and the third line turned to meet them. The fighting around the wagon laager went on far into the night. Plutarch adds that women and children died defending the wagons.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.12–13, 1.15, 1.21–26"
+            "text": "Caesar fell on the canton still on the near bank of the Saône, bridged the river in a day and followed the main body, which had taken twenty days to cross.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.12–13"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18"
+            "text": "For about a fortnight the armies marched close together; after a cavalry reverse Caesar refused battle and was content to stop the migrants plundering.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.15"
+              }
+            ]
+          },
+          {
+            "text": "A planned dawn attack failed when Publius Considius, sent ahead with the scouts, reported that the height Labienus had been sent to seize was held by the enemy, when Labienus held it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.21–22"
+              }
+            ]
+          },
+          {
+            "text": "Next day, with the corn ration due in two days, Caesar turned for Bibracte and the Helvetii followed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
+          },
+          {
+            "text": "The battle began after midday, at the seventh hour: a javelin volley broke the Helvetian mass, which fell back to a height; the Boii and Tulingi struck the Roman flank, and the third line turned to meet them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.25–26"
+              }
+            ]
+          },
+          {
+            "text": "The fighting around the wagon laager went on far into the night, and Plutarch adds that women and children died defending the wagons.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.26"
+              },
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar bought time on the Rhône by asking the Helvetian envoys to come back on a fixed day and used it to build his entrenchment, then refused them passage; Dio says he held out hope of agreement while he made the road impassable. At the Saône he struck the part of the migration that had not crossed. After the cavalry reverse he followed without fighting. When the corn ran short he broke away toward Bibracte, which the Helvetii read as retreat. Attacked, he had his own horse and then every officer's sent out of sight, as he explains, to make the danger equal and remove hope of flight. Plutarch turns this into a saying: the horse would serve for the pursuit after victory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–8, 1.12, 1.15, 1.23, 1.25"
+            "text": "Caesar bought time on the Rhône by asking the Helvetian envoys to come back on a fixed day and used it to build his entrenchment, then refused them passage; Dio says he held out hope of agreement while he made the road impassable.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 2,
+                "locator": "38.31"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "38.31"
+            "text": "At the Saône he struck the part of the migration that had not crossed, and after the cavalry reverse he followed without fighting.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.12"
+              },
+              {
+                "source": 0,
+                "locator": "1.15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18"
+            "text": "When the corn ran short he broke away toward Bibracte, which the Helvetii read as retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 2,
+                "locator": "38.33"
+              }
+            ]
+          },
+          {
+            "text": "Attacked, he had his own horse and then every officer’s sent out of sight, as he explains, to make the danger equal and remove hope of flight; Plutarch turns this into a saying, that the horse would serve for the pursuit after victory.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.25"
+              },
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "When the Boii and Tulingi came onto the Roman flank and the beaten Helvetii turned back from their height, Caesar's third line faced about while the first two held the front, so the two-sided fight did not become an envelopment. The storm of the wagon laager at night ended the migrants' resistance, and lack of every provision brought their envoys to Caesar a few days later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.25–27"
+            "text": "When the Boii and Tulingi came onto the Roman flank and the beaten Helvetii turned back from their height, Caesar’s third line faced about while the first two held the front, so the two-sided fight did not become an envelopment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.25–26"
+              }
+            ]
+          },
+          {
+            "text": "The storm of the wagon laager at night ended the migrants’ resistance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.26"
+              }
+            ]
+          },
+          {
+            "text": "Lack of every provision brought their envoys to Caesar a few days later.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The survivors marched night and day to the Lingones, whom Caesar forbade to help them. When the Helvetii surrendered he demanded hostages, arms and runaway slaves. A canton that slipped away toward the Rhine by night was brought back, and in Caesar's words treated as enemies. The rest were ordered home to rebuild the towns they had burned, with corn from the Allobroges, and the Aedui were allowed to settle the Boii among themselves.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.26–28"
+            "text": "Caesar says some 130,000 survivors marched night and day to the Lingones, whom he forbade to help them, while his army halted three days to tend its wounded and bury the dead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.26"
+              }
+            ]
+          },
+          {
+            "text": "When the Helvetii surrendered he demanded hostages, arms and runaway slaves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.27"
+              }
+            ]
+          },
+          {
+            "text": "A canton of some six thousand men that slipped away toward the Rhine by night was brought back, and in Caesar’s words treated as enemies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.27–28"
+              }
+            ]
+          },
+          {
+            "text": "The rest were ordered home to rebuild the towns they had burned, with corn from the Allobroges, and the Aedui were allowed to settle the Boii among themselves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.28"
+              },
+              {
+                "source": 2,
+                "locator": "38.33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Caesar gives his reason for sending the Helvetii home: he did not want their good land left empty for Germans from across the Rhine to occupy, beside the Province. Plutarch and the 1911 Britannica give the same reason. The Britannica continues that the Gallic chiefs then appealed to Caesar against the German king Ariovistus, whom he defeated that same year. The pattern of the Gallic command was set: an intervention on behalf of allies that ended in Roman control of their country.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.28"
+            "text": "Caesar gives his reason for sending the Helvetii home: he did not want their good land left empty for Germans from across the Rhine to occupy, beside the Province.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.28"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18"
+            "text": "Plutarch gives the same reason.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Britannica continues that the Gallic chiefs then appealed to Caesar against the German king Ariovistus, whom he defeated; Dio says the Sequani and Aedui saw Caesar’s appetite for war and offered him that one.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 2,
+                "locator": "38.34"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The pattern of the Gallic command was set: an intervention on behalf of allies that ended in Roman control of their country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.11"
+              },
+              {
+                "source": 2,
+                "locator": "38.34"
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army that pursues beyond its supply hands the initiative to the pursued: Caesar's turn toward Bibracte, forced by the corn ration and the Aedui's delays, brought on the battle he had failed to force. A line formed on a slope before the attack arrives can absorb a surprise on the march. And a migration is not only an army: the families at the wagons were where the fighting lasted longest.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.16–20, 1.23–26"
+            "text": "An army that pursues beyond its supply hands the initiative to the pursued: Caesar’s turn toward Bibracte, forced by the corn ration and the Aedui’s delays, brought on the battle he had failed to force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.16"
+              },
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18"
+            "text": "A line formed on a slope before the attack arrives can absorb a surprise on the march.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24–26"
+              }
+            ]
+          },
+          {
+            "text": "And a migration is not only an army: the families at the wagons were where the fighting lasted longest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.26"
+              },
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar's narrative is the only full account, written by the commander for readers in Rome. Its figures for the migration, which he says were drawn from registers in Greek letters found in the Helvetian camp, are not used; Plutarch's differ. Plutarch credits the destruction of the Tigurini at the Saône to Labienus, where Caesar says he led the attack himself. Dio has Orgetorix lead the migration, where Caesar says he died before it began. Dio also makes Caesar deceive the envoys with hope; Caesar says only that he took time to consider. Caesar's phrase for the fate of the runaways leaves what happened to them unstated. The exact battlefield is a modern reconstruction.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.4, 1.12, 1.28–29"
+            "text": "Caesar’s narrative is the only full account, written by the commander for readers in Rome.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.1–29"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "18"
+            "text": "His figures for the migration, which he says came from registers in Greek letters found in the Helvetian camp, give 368,000 people, 92,000 of them able to bear arms, and 110,000 returning home; Plutarch gives 300,000, of whom 190,000 were fighting men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.29"
+              },
+              {
+                "source": 1,
+                "locator": "18"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "38.31–32"
+            "text": "Plutarch credits the destruction of the Tigurini at the Saône to Labienus, where Caesar says he led the attack himself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18"
+              },
+              {
+                "source": 0,
+                "locator": "1.12"
+              }
+            ]
+          },
+          {
+            "text": "Dio has Orgetorix lead the migration, where Caesar says he died before it began, and makes Caesar deceive the envoys with hope, where Caesar says only that he took time to consider.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "38.31"
+              },
+              {
+                "source": 0,
+                "locator": "1.4"
+              },
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
+          },
+          {
+            "text": "Caesar’s phrase for the fate of the runaways leaves what happened to them unstated, and the exact battlefield is a modern reconstruction.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.28"
+              },
+              {
+                "source": 0,
+                "locator": "1.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Gallic War 1, in H. J. Edwards's Loeb translation on LacusCurtius, is the main narrative. Plutarch's Life of Caesar and Cassius Dio's Book 38, also in Loeb translations on LacusCurtius, are later Greek retellings that differ on the Saône and on Caesar's dealings with the envoys. The 1911 Britannica's articles on the Helvetii, on Bibracte and on Caesar give a modern frame, and the website of Bibracte presents the Aeduan town on Mount Beuvray and its museum.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Gallic War 1.1–29, in H. J. Edwards’s Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.1–29"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Plutarch’s Life of Caesar and Cassius Dio’s Book 38, also in Loeb translations on LacusCurtius, are later Greek retellings that differ on the Saône and on Caesar’s dealings with the envoys.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "18"
+              },
+              {
+                "source": 2,
+                "locator": "38.31–33"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The eleventh-edition Britannica’s articles on the Helvetii, on Bibracte and on Caesar give a modern frame.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       }
@@ -7189,260 +9414,681 @@
       {
         "title": "Caesar, The Gallic War, Book 2 (Loeb translation by H. J. Edwards)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/2%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Sabis (57 BCE), with Caesar, Gallic War 2.16–28 (trans. Anne and Peter Wiseman)",
         "url": "https://www.livius.org/articles/battle/sabis-57-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History, Book 39 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/39%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the campaigns of 58 against the Helvetii and Ariovistus, the Belgae of north-western Gaul formed a league against Rome; only the Remi stayed friendly and warned Caesar. In the spring of 57 he marched north, checked the Belgic army at the Aisne and watched it break up as it went home, short of food and alarmed by an Aeduan invasion of its lands. The Nervii, with the Atrebates and the Viromandui, stayed in arms. After three days' march through the land of the Ambiani, prisoners told Caesar that they were waiting beyond the river Sabis, that the Atuatuci were on the way, and that their families had been sent into the marshes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "After the campaigns against the Helvetii and Ariovistus, the Belgae of north-western Gaul formed a league against Rome; only the Remi stayed friendly and warned Caesar.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.1–3"
+              },
+              {
+                "source": 3,
+                "locator": "39.1"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "39.1–2"
+            "text": "The next summer Caesar marched north, checked the Belgic army at the Aisne and watched it break up as it went home, short of food and alarmed by an Aeduan invasion of the lands of the Bellovaci.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.2"
+              },
+              {
+                "source": 0,
+                "locator": "2.5"
+              },
+              {
+                "source": 0,
+                "locator": "2.10–11"
+              },
+              {
+                "source": 3,
+                "locator": "39.1–2"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "2.16"
+            "text": "The Nervii, with the Atrebates and the Viromandui, stayed in arms, refusing to send envoys or accept terms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.15–16"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "After three days’ march through their country, prisoners told Caesar that they were waiting beyond the river Sabis, that the Aduatuci were on the way, and that their families had been sent into the marshes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.16"
+              },
+              {
+                "source": 1,
+                "locator": "2.16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The 1911 Britannica says Caesar marched to anticipate a Belgic offensive he understood to be in preparation; Dio says the Belgae, seeing his success, feared that he would come for them next. Either way the war of 57 carried the Gallic command from the defence of the Province, its claim in 58, into the conquest of northern Gaul. Caesar ends his account with praise of the Nervii's courage, which also magnified his victory for readers in Rome.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The eleventh-edition Britannica says Caesar marched to anticipate a Belgic offensive he understood to be in preparation; Dio says the Belgae, seeing his success, feared that he would come for them next.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 3,
+                "locator": "39.1"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "39.1"
+            "text": "Caesar himself gives the Belgae three motives: fear of a Roman army in Gaul, the agitation of other Gauls, and chiefs who could not make themselves kings under Roman rule.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.1"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "2.27"
+            "text": "Either way the war carried the Gallic command from the defence of the Province, its claim the year before, into the conquest of northern Gaul.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.1"
+              },
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "Caesar ends his account with praise of the Nervii’s courage, which also magnified his victory for readers in Rome.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Caesar meant to bring the Nervii to battle and end resistance in the north. The Nervii meant to destroy his army piece by piece: Belgic informers who had marched with the Romans told them that each legion was separated by a long baggage train, so the first legion could be attacked at the camp while the rest were far behind. The sight of the baggage was to be their signal.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.17, 2.19"
+            "text": "Caesar meant to bring the Nervii to battle and end resistance in the north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.15–16"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Nervii meant to destroy his army piece by piece: Belgic informers who had marched with the Romans told them that each legion was separated by a long baggage train, so the first legion could be attacked at the camp while the rest were far behind.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.17"
+              }
+            ]
+          },
+          {
+            "text": "The sight of the baggage was to be their signal.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Caesar's camp was marked out on a hill sloping evenly down to the river. Opposite rose a matching slope, open near the water and so thickly wooded higher up that the enemy could hide in it; the river was about three feet deep. The Nervii, who had almost no cavalry, grew hedges of bent saplings and brambles against raiding horsemen, and these blocked the view across the field. The plan in the Loeb edition, after Colonel Stoffel, and the 1911 Britannica put the battle on the Sambre; the Livius article holds, citing Pierre Turquin's study of 1955, that it was the Selle, and places the Roman slope west of Saulzoir.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.17–18, 2.22"
+            "text": "Caesar’s camp was marked out on a hill sloping evenly down to the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.18"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Opposite rose a matching slope, open for about two hundred paces near the water and so thickly wooded higher up that the enemy could hide in it; the river was about three feet deep.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.18"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Nervii, who had almost no cavalry, grew hedges of bent saplings and brambles against raiding horsemen, and these blocked the view across the field.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.17"
+              },
+              {
+                "source": 0,
+                "locator": "2.22"
+              }
+            ]
+          },
+          {
+            "text": "The plan in the Loeb edition, after Colonel Stoffel, and the eleventh-edition Britannica put the battle on the Sambre; the Livius article holds, citing Pierre Turquin’s study, that it was the Selle, and places the Roman slope west of Saulzoir.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.22"
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Caesar marched with his legions, cavalry, slingers, archers and Numidians, the two newest legions guarding the baggage; Labienus and the legates commanded under him. Treveran horsemen served as auxiliaries. The Nervii relied on infantry and fought under Boduognatus, their commander-in-chief, with the Atrebates and the Viromandui beside them; the Atuatuci had not yet arrived. The figures the Nervian envoys later gave are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.16–17, 2.19, 2.23–24"
+            "text": "Caesar marched with eight legions, cavalry, slingers, archers and Numidians, the two newest legions guarding the baggage; Labienus and the legates commanded under him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              },
+              {
+                "source": 0,
+                "locator": "2.24"
+              },
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Treveran horsemen served as auxiliaries.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.24"
+              }
+            ]
+          },
+          {
+            "text": "The Nervii relied on infantry and fought under Boduognatus, their commander-in-chief, with the Atrebates and the Viromandui beside them; the Aduatuci had not yet arrived.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.16–17"
+              },
+              {
+                "source": 0,
+                "locator": "2.23"
+              }
+            ]
+          },
+          {
+            "text": "The Remi had told Caesar that the Nervii promised fifty thousand men to the Belgic league, the Atrebates fifteen thousand and the Viromandui ten thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Because he was approaching the enemy, Caesar followed his usual practice and changed the order of march: the legions in light order went first, the baggage of the whole army behind them, and the two recently raised legions at the rear. The cavalry, slingers and archers crossed the river and skirmished with the enemy's horse, which kept withdrawing into the wood. The leading legions marked out the camp and set to work.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.19"
+            "text": "Because he was approaching the enemy, Caesar followed his usual practice and changed the order of march: six legions in light order went first, the baggage of the whole army behind them, and the two recently raised legions at the rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The cavalry, slingers and archers crossed the river and skirmished with the enemy’s horse, which kept withdrawing into the wood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
+          },
+          {
+            "text": "The leading legions marked out the camp and set to work.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "When the head of the baggage train came in sight, the Nervii broke from the wood, scattered the cavalry and crossed the river so fast that they seemed at the wood's edge, in the river and on the Romans at once. With no time to form, the soldiers fell in wherever they stood. On the left the Ninth and Tenth drove the Atrebates into the river and pursued them across it; in the centre the Eleventh and Eighth broke the Viromandui and fought on the banks. That left the front of the camp and the Twelfth and Seventh on the right exposed, and the Nervii, in a dense column under Boduognatus, enveloped the right and entered the camp. Cavalry, sutlers and the Treveri fled. Caesar went to the right, then had the two legions there close together. The rear legions appeared on the crest, and Labienus, who had taken the Nervian camp, sent the Tenth back. The Nervii fought on from the heaps of their dead until they were cut down.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.19–27"
+            "text": "When the head of the baggage train came in sight, the Nervii broke from the wood, scattered the cavalry and crossed the river so fast that they seemed at the wood’s edge, in the river and on the Romans at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "With no time to form, the soldiers fell in wherever they stood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.21–22"
+              }
+            ]
+          },
+          {
+            "text": "On the left the Ninth and Tenth drove the Atrebates into the river and pursued them across it; in the centre the Eleventh and Eighth broke the Viromandui and fought on the banks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.23"
+              }
+            ]
+          },
+          {
+            "text": "That left the front of the camp and the Twelfth and Seventh on the right exposed, and the Nervii, in a dense column under Boduognatus, enveloped the right and entered the camp, while cavalry, sutlers and the Treveri fled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.23–24"
+              }
+            ]
+          },
+          {
+            "text": "Caesar went to the right, then had the two legions there close together.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25–26"
+              }
+            ]
+          },
+          {
+            "text": "The rear legions appeared on the crest, and Labienus, who had taken the Nervian camp, sent the Tenth back; the Nervii fought on from the heaps of their dead until they were cut down.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "By Caesar's account two orders given before the attack saved the army: the changed order of march, and the instruction that every legate stay with his legion until the camp was fortified, so that the legates acted without waiting for him. In the crisis he took a shield from a soldier in the rear, went into the front line, called on the centurions by name and ordered the ranks opened so the men could use their swords; he then told the tribunes to join the two hard-pressed legions so that they could face in any direction. He says he gave only the essential orders and that there was time for few of the rest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.19–21, 2.25–26"
+            "text": "By Caesar’s account two things saved the army: his soldiers’ experience, and the instruction that every legate stay with his legion until the camp was fortified, so that the legates acted without waiting for him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The changed order of march had already put six legions, not one, at the camp when the attack came.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "In the crisis he took a shield from a soldier in the rear, went into the front line, called on the centurions by name and ordered the ranks opened so the men could use their swords; he then told the tribunes to join the two hard-pressed legions so that they could face in any direction.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25–26"
+              }
+            ]
+          },
+          {
+            "text": "He says that the shortness of time prevented most of what he had to do.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.20–21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The return of the Tenth from the captured Nervian camp, sent by Labienus when he saw the Roman camp from the higher ground, and the arrival of the rear legions on the crest turned a half-lost camp into a victory. Caesar writes that even the wounded fought again, propped on their shields, and the sutlers attacked the enemy unarmed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26–27"
+            "text": "The return of the Tenth from the captured Nervian camp, sent by Labienus when he saw the Roman camp from the higher ground, and the arrival of the rear legions on the crest turned a half-lost camp into a victory.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26–27"
+              },
+              {
+                "source": 2,
+                "locator": "20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Caesar writes that even the wounded fought again, propped on their shields, and the sutlers attacked the enemy unarmed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "20"
+            "text": "Lendering calls Labienus the hero of the hour, though Caesar does not name him as the Tenth’s commander in the battle.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Nervii were all but destroyed as a fighting people. Their elders in the marshes surrendered, and Caesar, wishing to be seen to show mercy to suppliants, left them their land and towns and ordered their neighbours not to harm them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.28"
+            "text": "The Nervii were all but destroyed as a fighting people; their envoys claimed that of six hundred councillors three were left, and of sixty thousand fighting men barely five hundred.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.28"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Their elders in the marshes surrendered, and Caesar, wishing to be seen to show mercy to suppliants, left them their land and towns and ordered their neighbours not to harm them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.28"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The campaign went on against the Atuatuci, who submitted and were later sold into slavery for what the 1911 Britannica calls treachery, while Caesar's lieutenant Publius Crassus received the submission of other peoples; by the Britannica's account almost all Gaul except Aquitania acknowledged Roman supremacy by the year's end. The battle also fixed a picture of the army and its general: Plutarch makes Caesar's daring the reason his men fought beyond their strength.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The campaign went on against the Aduatuci, who surrendered, attacked by night with hidden weapons, and were sold, fifty-three thousand people by Caesar’s count.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.29–33"
+              },
+              {
+                "source": 3,
+                "locator": "39.4"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "20"
+            "text": "Caesar’s lieutenant Publius Crassus received the submission of the maritime peoples, and by the Britannica’s account almost all Gaul except Aquitania acknowledged Roman supremacy by the year’s end.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.34"
+              },
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "Rome voted a thanksgiving of fifteen days, which Caesar and Dio both say had never been granted before.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.35"
+              },
+              {
+                "source": 3,
+                "locator": "39.5"
+              }
+            ]
+          },
+          {
+            "text": "The battle also fixed a picture of the army and its general: Plutarch makes Caesar’s daring the reason his men fought beyond their strength.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Trained troops can act without orders when there is no time to give them; Caesar credits his soldiers' experience and his standing order to the legates. Reconnaissance was the weak point: informers in his own column betrayed his routine, and the cavalry screen could not see into the wood. A victorious wing that pursues across a river leaves the centre and the camp open.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.17, 2.20, 2.23"
+            "text": "Trained troops can act without orders when there is no time to give them; Caesar credits his soldiers’ experience and his standing order to the legates.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Reconnaissance was the weak point: informers in his own column betrayed his routine, and the cavalry screen could not see into the wood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.17"
+              },
+              {
+                "source": 0,
+                "locator": "2.19"
+              }
+            ]
+          },
+          {
+            "text": "A victorious wing that pursues across a river leaves the centre and the camp open.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Caesar's is the only detailed narrative, and the Livius article notes that he almost admits he was caught off guard. Plutarch has the Seventh and Twelfth surrounded and all their centurions killed, and says the Tenth ran down from the heights when it saw Caesar in danger. Dio, in a passage with a gap in the text, tells a different battle: the Nervii fled where Caesar was, while the larger part took his camp, and he turned back from the pursuit to surround them at their plunder. Lendering points out that the losses the Nervian envoys reported conflict with Caesar's own figures elsewhere and calls them an exaggeration; they are not repeated here. The river is disputed between the Sambre and the Selle.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25–28"
+            "text": "Caesar’s is the only detailed narrative, and the Livius article notes that he almost admits he was caught off guard.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.19–22"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Plutarch has the Seventh and Twelfth surrounded and all their centurions killed, and says the Tenth ran down from the heights when it saw Caesar in danger.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "20"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "20"
+            "text": "Dio, in a passage with a gap in the text, tells a different battle: the Nervii fled where Caesar was, while the larger part took his camp, and he turned back from the pursuit to surround them at their plunder.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "39.3"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "39.3"
+            "text": "Lendering points out that the Nervian losses conflict with Caesar’s own figures elsewhere, fifty thousand promised to the league and an army of five thousand in a later book, and calls them an exaggeration.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "2.4"
+              },
+              {
+                "source": 0,
+                "locator": "2.28"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The river is disputed between the Sambre and the Selle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.16"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Caesar's Gallic War 2, in H. J. Edwards's Loeb translation on LacusCurtius, is the main narrative. The Livius article by Jona Lendering quotes Anne and Peter Wiseman's translation of the battle chapters and adds his own judgements and photographs of the Selle. Plutarch's Life of Caesar and Cassius Dio's Book 39, in Loeb translations on LacusCurtius, are later versions that differ from Caesar and from each other. The 1911 Britannica's article on Caesar sets the battle in the campaign of 57.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Caesar’s Gallic War 2, in H. J. Edwards’s Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.1–35"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Livius article by Jona Lendering quotes Anne and Peter Wiseman’s translation of the battle chapters and adds his own judgements and photographs of the Selle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "2.16–28"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Plutarch’s Life of Caesar and Cassius Dio’s Book 39, in Loeb translations on LacusCurtius, are later versions that differ from Caesar and from each other.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "20"
+              },
+              {
+                "source": 3,
+                "locator": "39.1–5"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The eleventh-edition Britannica’s article on Caesar sets the battle in the campaign of the year.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }

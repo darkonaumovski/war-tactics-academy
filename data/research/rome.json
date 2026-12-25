@@ -14718,275 +14718,640 @@
       {
         "title": "The Spanish War, by an unknown author (Loeb translation by A. G. Way)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Spanish_War/text%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "A. G. Way, Introduction to The Spanish War (Loeb Classical Library, 1955)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Spanish_War/Introduction%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "scholarship"
       },
       {
         "title": "Cassius Dio, Roman History, Book 43 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/43%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Suetonius, Life of Julius Caesar (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "“Caesar, Gaius Julius”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caesar,_Gaius_Julius",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Thapsus in April 46 BCE the Pompeian cause survived in Further Spain, where Gnaeus Pompeius, Pompey's elder son, raised an army and his brother Sextus held Corduba. The 1911 Britannica says Caesar was obliged to sail for Spain in November. The campaign that followed was a winter of sieges and marches around Ategua, Ucubi and Ventipo; as towns fell to Caesar, Dio writes, other communities came over to him, and Pompeius moved from place to place.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "After Thapsus the Pompeian cause survived in Further Spain, where the legions that had mutinied against Cassius chose Pompey’s elder son Gnaeus as their commander, and his brother Sextus, Labienus and Varus joined him with the remnants from Africa.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "introduction"
+              },
+              {
+                "source": 2,
+                "locator": "43.29–30"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "27"
+            "text": "The Loeb editor, A. G. Way, says Gnaeus had thirteen legions by the end of 46, only four of proved worth, and that Caesar left Rome early in November with eight legions and eight thousand cavalry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.35"
-          },
-          {
-            "source": 1
+            "text": "The campaign that followed was a winter of sieges and marches around Ulia, Corduba, Ategua, Ucubi and Ventipo; as towns fell to Caesar, Dio writes, other communities came over to him, and Pompeius moved from place to place.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.31–35"
+              },
+              {
+                "source": 0,
+                "locator": "27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Plutarch says the sons of Pompey were young but had gathered an army of amazing size and showed a boldness that justified their claim to lead. Dio says many of their soldiers had been captured with Afranius and Varro, spared, handed over to Longinus and had then revolted from him, so that they had nothing to hope for if beaten. It was a war of Romans against Romans, with Spanish and Moorish allies on both sides; Plutarch adds that the triumph Caesar celebrated for it vexed the Romans as nothing else had, because it marked the destruction of the family of the greatest Roman.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "56"
+            "text": "Plutarch says the sons of Pompey were young but had gathered an army of amazing size and showed a boldness that justified their claim to lead.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "56"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.36"
+            "text": "Dio says many of their soldiers had been captured with Afranius and Varro, spared, handed over to Longinus and had then revolted from him, so that they had nothing to hope for if beaten.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.36"
+              }
+            ]
+          },
+          {
+            "text": "It was a war of Romans against Romans, with Spanish and Moorish allies on both sides; Plutarch adds that the triumph Caesar celebrated for it vexed the Romans as nothing else had, because it marked the destruction of the family of the greatest Roman.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.36"
+              },
+              {
+                "source": 3,
+                "locator": "56"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Pompeius, by the anonymous author's account, had written to the people of Ursao that Caesar would not come down into the valley because most of his army was inexperienced, and offered battle from ground protected by the hills and by the town. Caesar, about to march on, raised the signal for battle when his scouts reported the enemy in line. Dio says Pompeius chose to risk a battle because he feared that his remaining adherents would desert him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "28"
+            "text": "Pompeius, by the anonymous author’s account, had written to the people of Ursao that Caesar would not come down into the valley because most of his army was inexperienced, and offered battle from ground protected by the hills and by the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "28"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.35"
+            "text": "Caesar, about to march on, raised the signal for battle when his scouts reported the enemy in line since the third watch.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "28"
+              }
+            ]
+          },
+          {
+            "text": "Dio says Pompeius chose to risk a battle because he feared that his remaining adherents would desert him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "A plain ran between the camps. Near the town the ground rose, and a stream crossed the plain with marshy, broken ground on its right, which made the approach awkward for Caesar's troops; the Pompeian line stood on the slope in front of the town wall. The site of Munda is disputed. The Loeb editor, A. G. Way, follows Holmes and Veith in placing it a few miles north-west of Ursao, the modern Osuna; Stoffel and Klotz put it at Montilla, and Hübner at a place known locally as Campo de Munda.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "29 and n. 55"
+            "text": "A plain about five miles wide ran between the camps.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "29"
+              }
+            ]
+          },
+          {
+            "text": "Near the town the ground rose, and a stream crossed the plain with marshy, broken ground on its right, which made the approach awkward for Caesar’s troops; the Pompeian line stood on the slope in front of the town wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "29–30"
+              }
+            ]
+          },
+          {
+            "text": "The site of Munda is disputed: Way follows Holmes and Veith in placing it about six miles north-west of Ursao, the modern Osuna; Stoffel and Klotz put it at Montilla, and Hübner at a place known locally as Campo de Munda.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "27 n. 55"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Both armies had citizen legions with native troops and Moors: the sons of the Moorish king Bocchus fought for Pompeius, and King Bogud with Caesar. Caesar's army mixed veteran and newly raised legions, with the Tenth on the right and the Third and Fifth on the left. Titus Labienus and Attius Varus served Pompeius. The anonymous author gives the strength of both armies; the figures are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "30 and n. 58"
+            "text": "Both armies had citizen legions with native troops and Moors: the sons of the Moorish king Bocchus fought for Pompeius, and King Bogud with Caesar.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.36"
+              },
+              {
+                "source": 0,
+                "locator": "30 n. 58"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.36"
+            "text": "The author gives Pompeius thirteen legions with cavalry, six thousand light troops and nearly as many auxiliaries, and Caesar eighty cohorts and eight thousand cavalry, which Way reads as four veteran legions and four of recruits.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "30"
+              },
+              {
+                "source": 0,
+                "locator": "30 n. 58"
+              }
+            ]
+          },
+          {
+            "text": "Caesar put the Tenth on the right and the Third and Fifth on the left; Titus Labienus and Attius Varus served Pompeius.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "30–31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Pompeius kept his line close to the town and the high ground. Caesar expected him to come down into the plain and advanced; when his men reached the stream and the broken ground at the far edge of the plain, they found the enemy waiting above them. Caesar began to restrict the advance, and his men, the author says, were bitterly disgusted, thinking their chance of victory was being taken from them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "29–30"
+            "text": "Pompeius kept his line close to the town and the high ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "29"
+              }
+            ]
+          },
+          {
+            "text": "Caesar expected him to come down into the plain and advanced; when his men reached the stream and the broken ground at the far edge of the plain, they found the enemy waiting above them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "29–30"
+              }
+            ]
+          },
+          {
+            "text": "Caesar began to restrict the advance, and his men, the author says, were bitterly disgusted, thinking their chance of victory was being taken from them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The battle was joined with shouting and volleys so fierce that, the author admits, Caesar's men nearly lost confidence. The Tenth on the right pressed the enemy back until Pompeius moved a legion from his right to support his left; Caesar's cavalry then attacked so that the line could not be reinforced, and the Pompeians broke and fled to the town and their camp. Dio describes the allies on both sides fleeing early while the legions fought it out, both commanders dismounting to join the fight, and the break coming when Labienus left his post to meet King Bogud's move against the Pompeian camp, and the Pompeians took it for flight. Survivors who reached Munda were blockaded behind a rampart of weapons and bodies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "30–32"
+            "text": "The battle was joined with shouting and volleys so fierce that, the author admits, Caesar’s men nearly lost confidence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.37–38"
+            "text": "The Tenth on the right pressed the enemy back until Pompeius moved a legion from his right to support his left; Caesar’s cavalry then attacked so that the line could not be reinforced, and the Pompeians broke and fled to the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              }
+            ]
+          },
+          {
+            "text": "Dio describes the allies on both sides fleeing early while the legions fought it out, both commanders dismounting to join the fight, and the break coming when Labienus left his post to meet King Bogud’s move against the Pompeian camp, and the Pompeians took it for flight.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.37–38"
+              }
+            ]
+          },
+          {
+            "text": "Survivors who reached Munda were blockaded behind a rampart of weapons and bodies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "32"
+              },
+              {
+                "source": 2,
+                "locator": "43.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Caesar accepted battle on ground his enemy had chosen, then limited the advance up the slope; Way suggests that he did not yet know the strength of the prepared positions. When the fight hung in the balance he went into the ranks. Plutarch has him run through the lines asking his men whether they were not ashamed to hand him over to boys; Dio says both commanders leapt from their horses and fought. On the Pompeian side, the transfer of a legion across the line and Labienus's departure from his station each weakened the front at the moment of greatest pressure.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "30–31 and n. 59"
+            "text": "Caesar accepted battle on ground his enemy had chosen, then limited the advance up the slope; Way suggests that he did not yet know the strength of the prepared positions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "30"
+              },
+              {
+                "source": 0,
+                "locator": "30 n. 59"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "56"
+            "text": "When the fight hung in the balance he went into the ranks: Plutarch has him run through the lines asking his men whether they were not ashamed to hand him over to boys, and Dio says both commanders leapt from their horses and fought.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "56"
+              },
+              {
+                "source": 2,
+                "locator": "43.37"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.37–38"
+            "text": "On the Pompeian side, the transfer of a legion across the line and Labienus’s departure from his station each weakened the front at the moment of greatest pressure.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              },
+              {
+                "source": 2,
+                "locator": "43.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The two narratives explain the collapse differently. The anonymous author makes it the pressure of the Tenth, which forced Pompeius to shift a legion, and the cavalry attack that stopped him reinforcing the line. Dio makes it Labienus's move against Bogud, which the Pompeian ranks read as flight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31"
+            "text": "The two narratives explain the collapse differently.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              },
+              {
+                "source": 2,
+                "locator": "43.38"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.38"
+            "text": "The anonymous author makes it the pressure of the Tenth, which forced Pompeius to shift a legion, and the cavalry attack that stopped him reinforcing the line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              }
+            ]
+          },
+          {
+            "text": "Dio makes it Labienus’s move against Bogud, which the Pompeian ranks read as flight, and says they could not recover even when they learned the truth.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Pompeians were routed on 17 March 45 BCE, the day of the Liberalia; Labienus and Attius Varus were killed. Munda was blockaded and later taken. Sextus Pompeius left Corduba by night; Gnaeus, wounded, was carried to Carteia, failed to escape by sea and was later killed. Plutarch says his head was brought to Caesar by Deidius; Dio that he was defeated by Caesennius Lento and died in a wood.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31–32 and n. 61"
+            "text": "The Pompeians were routed on the day of the Liberalia, which Way’s note puts on 17 March; Labienus and Attius Varus were killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              },
+              {
+                "source": 0,
+                "locator": "31 n. 61"
+              },
+              {
+                "source": 3,
+                "locator": "56"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.39–40"
+            "text": "The author claims some thirty thousand Pompeian dead and thirteen eagles taken for about a thousand Caesarian dead, and Plutarch gives the same figures.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31"
+              },
+              {
+                "source": 3,
+                "locator": "56"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "56"
+            "text": "Sextus Pompeius left Corduba by night, and Gnaeus, wounded, was carried to Carteia, failed to escape by sea and was hunted down; the author says his head was shown at Hispalis on 12 April.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "32"
+              },
+              {
+                "source": 0,
+                "locator": "37–39"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Plutarch says the head was brought to Caesar by Deidius, and Dio that Gnaeus was defeated by Caesennius Lento and died in a wood.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "56"
+              },
+              {
+                "source": 2,
+                "locator": "43.40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Caesar took Corduba and Hispalis; Dio says he killed the armed slaves at Corduba and sold the rest, levied tribute so rigorously that he took the offerings in the temple of Hercules at Gades, and rewarded the cities that had favoured him with land, exemptions and citizenship. The 1911 Britannica records that he returned to Rome in September and was murdered six months later. Plutarch calls Munda the last war Caesar waged.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "43.39"
+            "text": "Caesar took Corduba, where the author says twenty-two thousand were killed, and Hispalis; Dio says he killed the armed slaves at Corduba and sold the rest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "33–34"
+              },
+              {
+                "source": 0,
+                "locator": "36"
+              },
+              {
+                "source": 2,
+                "locator": "43.39"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "He levied tribute so rigorously, Dio says, that he took the offerings in the temple of Hercules at Gades, and rewarded the cities that had favoured him with land, exemptions and citizenship.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.39"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "56"
+            "text": "Dio and Plutarch call Munda the last war Caesar waged, and Dio sets it not long before his murder.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.41"
+              },
+              {
+                "source": 3,
+                "locator": "56"
+              }
+            ]
+          },
+          {
+            "text": "Rome voted a thanksgiving of fifty days, Dio says, and Caesar let his legates Fabius and Pedius triumph too, which drew ridicule.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An attack uphill against a prepared line relied on the quality of the attacking troops, and on this day it nearly failed. Soldiers who expect no mercy fight to the end: Dio connects the Pompeians' resistance to the fate they feared after being spared once already. In a battle this even, a misread movement behind the line could decide it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "30–31"
+            "text": "An attack uphill against a prepared line relied on the quality of the attacking troops, and on this day it nearly failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "30–31"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.36–38"
+            "text": "Soldiers who expect no mercy fight to the end: Dio connects the Pompeians’ resistance to the fate they feared after being spared once already.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.36"
+              }
+            ]
+          },
+          {
+            "text": "In a battle this even, a misread movement behind the line could decide it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Spanish War was attached to Caesar's name but its author is unknown; Way judges him an honest man struggling with an unfamiliar task, whose colloquial grammar and habit of changing the subject without warning cause serious ambiguities, so that even which enemy wing Caesar's cavalry attacked depends on the reading of the manuscripts. Dio's account is rhetorical and opens with omens. Plutarch reports Caesar saying after the battle that he had often fought for victory but now for the first time for his life; Suetonius says that, believing the battle lost, he thought of suicide. Neither names a witness. The casualty figures in the Spanish War and in Plutarch are not repeated, and the site of Munda is still disputed.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Spanish War was attached to Caesar’s name but its author is unknown; Way judges him an honest man struggling with an unfamiliar task, whose colloquial grammar and habit of changing the subject without warning cause serious ambiguities.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "n. 60"
+            "text": "Even which enemy wing Caesar’s cavalry attacked depends on the reading of the manuscripts, Way notes, and he warns that the author’s casualty figures sometimes reflect the partisan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31 n. 60"
+              },
+              {
+                "source": 1,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "43.35–38"
+            "text": "Dio’s account is rhetorical and opens with omens.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.35"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "56"
+            "text": "Plutarch reports Caesar saying after the battle that he had often fought for victory but now for the first time for his life; Suetonius says that, believing the battle lost, he thought of suicide.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "56"
+              },
+              {
+                "source": 4,
+                "locator": "36"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "36"
+            "text": "Neither names a witness, and the site of Munda is still disputed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "56"
+              },
+              {
+                "source": 0,
+                "locator": "27 n. 55"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Spanish War, in A. G. Way's Loeb translation on LacusCurtius with his introduction and notes, is the only detailed narrative. Cassius Dio's Book 43, Plutarch's Life of Caesar and Suetonius's Life of Julius Caesar, also in Loeb translations on LacusCurtius, give later versions. The 1911 Britannica's article on Caesar supplies the frame of the campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Spanish War, in A. G. Way’s Loeb translation on LacusCurtius with his introduction and notes, is the only detailed narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "26–42"
+              },
+              {
+                "source": 1,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cassius Dio’s Book 43, Plutarch’s Life of Caesar and Suetonius’s Life of Julius Caesar, also in Loeb translations on LacusCurtius, give later versions.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "43.28–42"
+              },
+              {
+                "source": 3,
+                "locator": "56"
+              },
+              {
+                "source": 4,
+                "locator": "36"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The eleventh-edition Britannica’s article on Caesar supplies the frame of the campaign.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -15051,260 +15416,691 @@
       {
         "title": "Actium (31 BCE)",
         "url": "https://www.livius.org/articles/battle/actium-31-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Plutarch, Life of Antony (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "M. Vipsanius Agrippa (2)",
         "url": "https://www.livius.org/articles/person/vipsanius-agrippa/vipsanius-agrippa-2/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Cassius Dio, Roman History 50 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/50*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Velleius Paterculus, Roman History 2.84–87 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/2C*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Caesar's murder, Antony and Octavian defeated the assassins at Philippi in 42 BCE and divided the empire. Antony took the East, where he allied with Cleopatra VII of Egypt, and relations with Octavian deteriorated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Caesar’s murder, Antony and Octavian defeated the assassins at Philippi and divided the empire.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "2.86"
+              }
+            ]
+          },
+          {
+            "text": "Antony took the East, where he allied with Cleopatra VII of Egypt, and relations with Octavian deteriorated into an exchange of charges, Plutarch says, over Sicily, ships, Lepidus’s army and lands for the veterans.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "55"
+              }
+            ]
+          },
+          {
+            "text": "Antony sent Octavia away and gathered his forces at Ephesus, where Plutarch says Cleopatra contributed two hundred ships, twenty thousand talents and supplies for the whole war.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "56–57"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Octavian used a document, probably forged in Livius's view, suggesting that Antony meant to give Roman land to Cleopatra. The Senate declared war on Cleopatra and stripped Antony of his powers. Livius notes that Octavian's annexation of Dalmatia gave him a land route to the Balkans.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Octavian read out in the senate Antony’s will, taken from the Vestal Virgins, which directed that he be buried beside Cleopatra in Alexandria; Livius calls a document showing that Antony meant to give her Roman land probably forged.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "58"
+              },
+              {
+                "source": 3,
+                "locator": "50.3"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "60"
+            "text": "Rome declared war on Cleopatra and stripped Antony of his consulship and his powers, a war, Dio says, nominally against Cleopatra but really against Antony.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "60"
+              },
+              {
+                "source": 3,
+                "locator": "50.4"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch says Antony’s greatest mistake was to delay the war, giving Octavian time to collect his unpopular taxes and calm Italy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "58"
+              }
+            ]
+          },
+          {
+            "text": "Livius notes that Octavian’s annexation of Dalmatia gave him a land route to the Balkans.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Antony intended to cross to Italy, but Octavian moved first, landing in Epirus and establishing himself at the Gulf of Ambracia while Agrippa cut Antony's sea communications from the south. Plutarch says Antony, though stronger on land, insisted on a decision at sea to please Cleopatra.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Antony intended to cross to Italy, but turned back from Corcyra and wintered at Patrae; Octavian moved first, crossing the Ionian Gulf and fortifying the height where Nicopolis later stood, while Agrippa cut Antony’s sea communications from the south.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.9"
+              },
+              {
+                "source": 3,
+                "locator": "50.11–12"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Plutarch says Antony, though stronger on land, insisted on a decision at sea to please Cleopatra.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "62"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "62"
+            "text": "Canidius, commanding the land forces, advised him to send Cleopatra away and fight on land in Thrace or Macedonia, and was overruled.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "63"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Antony's fleet lay inside the Ambracian Gulf, whose narrow mouth is flanked by the promontory of Actium to the south. Antony camped on Actium and bridged to the northern promontory; Octavian's camp there later became Nicopolis. The battle was fought off the gulf's mouth in the afternoon, when northerly winds favoured a breakout to the south.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Antony’s fleet lay inside the Ambracian Gulf, whose long, narrow strait opens beside Actium, a place sacred to Apollo.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.12"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Antony’s men camped by the sanctuary on low, level ground that Dio says bred sickness through the winter and summer, while Octavian held the heights to the north with walls down to the outer harbour.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.12"
+              }
+            ]
+          },
+          {
+            "text": "The battle was fought off the mouth of the gulf in the afternoon, when the wind rose from the sea.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "65"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Antony had large, heavy warships carrying soldiers and archers; Plutarch says his crews were short and poorly trained, while Octavian's lighter ships were well manned. Agrippa, whom Octavian regarded as the better commander, led the fleet. The ancient fleet and army sizes are paper strengths and are not repeated here. Velleius Paterculus names the commanders: on Octavian's side Marcus Lurius led the right wing and Arruntius the left, with Agrippa in charge of the whole battle at sea and Taurus commanding the army ashore; Antony's fleet was entrusted to Publicola and Sosius and his army to Canidius.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "62, 64"
+            "text": "Plutarch gives Antony five hundred warships, many of eight and ten banks of oars, a hundred thousand foot and twelve thousand horse, and Octavian two hundred and fifty warships and eighty thousand foot.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "61"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Plutarch says Antony’s crews were short and poorly trained, filled out with wayfarers and harvesters, while Octavian’s lighter ships were well manned.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "62"
+              },
+              {
+                "source": 3,
+                "locator": "50.11"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Agrippa, whom Livius says Octavian knew to be the better soldier, led the fleet.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.85"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Velleius names the commanders: Marcus Lurius on Octavian’s right and Arruntius on his left, Agrippa in charge of the whole battle at sea and Taurus of the army ashore; Antony’s fleet was entrusted to Publicola and Sosius and his army to Canidius.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Octavian and Agrippa strengthened their wings so as not to be outflanked; Antony aimed his main attack through his own centre. Before the battle Antony burned most of the Egyptian ships, keeping sixty, and had sails carried aboard.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Before the battle Antony burned all but sixty of the Egyptian ships, manned the largest with twenty thousand legionaries and two thousand archers, and had sails carried aboard.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "64"
+              },
+              {
+                "source": 3,
+                "locator": "50.15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "64–65"
+            "text": "Plutarch puts Antony with Publicola on the right, Coelius on the left and Octavius and Insteius in the centre, and Octavian on the right with Agrippa on the left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "65"
+              }
+            ]
+          },
+          {
+            "text": "Antony ordered his ships to hold the narrow mouth of the gulf as if at anchor and receive the attack, and Octavian kept his line about eight furlongs off.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "65"
+              },
+              {
+                "source": 3,
+                "locator": "50.31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Agrippa's seizure of bases in the western Peloponnese and at Patras cut Antony's supply lines, and hunger wore down his army; allies such as Domitius, Amyntas and Deiotarus deserted. On 2 September 31 BCE the fleets engaged off the gulf. In Dio's account Antony's fleet drew up in dense array just outside the strait and waited; when Octavian bent his line into a crescent to envelop it, Antony advanced to meet him, and the lighter Caesarian ships fought the heavy Antonian galleys like cavalry against heavy infantry, ramming and backing off under showers of stones and arrows. Antony's centre broke through Agrippa's centre, Cleopatra's sixty ships passed through the gap and sailed south, and Antony followed with his own squadron. Velleius lists the defections before the battle, Amyntas, Dellius and Gnaeus Domitius among them, and Agrippa's storming of Leucas and capture of Patrae and Corinth, with two victories over the enemy fleet before the final battle. He has Cleopatra begin the flight and Antony follow her, and Antony's men fight on long after he had gone until Octavian, shouting that Antony had fled and promising pardon, persuaded them to surrender; the army ashore gave up when Canidius too fled.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Agrippa’s capture of Leucas, Patrae and Corinth, and two victories over Antony’s fleet, cut his supply lines, and hunger and sickness wore down his army.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.84"
+              },
+              {
+                "source": 3,
+                "locator": "50.13–15"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Allies such as Domitius, Amyntas, Deiotarus and Dellius deserted.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "63"
+              },
+              {
+                "source": 4,
+                "locator": "2.84"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "63–66"
+            "text": "In Dio’s account Antony’s fleet drew up in dense array just outside the strait and waited; when Octavian bent his line into a crescent to envelop it, Antony advanced to meet him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.31"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "50.31–34"
+            "text": "The lighter Caesarian ships fought the heavy Antonian galleys like cavalry against heavy infantry, ramming and backing off under showers of stones and arrows.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.32"
+              },
+              {
+                "source": 1,
+                "locator": "66"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "As Agrippa extended his wing and Publicola moved against him, Antony’s centre was thrown into confusion; Cleopatra’s sixty ships hoisted sail and passed through the line toward the Peloponnese, and Antony followed in a small galley.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "66"
+              },
+              {
+                "source": 3,
+                "locator": "50.33"
+              }
+            ]
+          },
+          {
+            "text": "The rest of the fleet fought on until, Plutarch says, the tenth hour.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "68"
+              },
+              {
+                "source": 4,
+                "locator": "2.85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Antony chose to break out by sea rather than retreat overland, as Canidius advised. Octavian refused battle while the blockade did its work. Cassius Dio describes the decision on the Antonian side: after a naval reverse and a defeat of his cavalry, and with provisions failing, Antony held a council, and Cleopatra's advice prevailed, to garrison the strongest positions and take the rest back to Egypt. Not wishing to seem to flee and so frighten their allies, they prepared the breakout as if for a naval battle, burning the ships they could not man and loading their treasure by night. Dio says Octavian at first meant to let them slip past and attack their rear, until Agrippa persuaded him that their sails would outrun him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "63"
+            "text": "Antony chose to break out by sea rather than retreat overland, as Canidius advised.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "63"
+              },
+              {
+                "source": 3,
+                "locator": "50.15"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Octavian refused battle while the blockade did its work.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.13"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "50.14–15, 50.31"
+            "text": "Dio describes the council on the Antonian side: after a naval reverse and a defeat of his cavalry, and with provisions failing, Cleopatra’s advice prevailed, to garrison the strongest positions and take the rest back to Egypt, preparing the breakout as if for a naval battle so as not to frighten their allies.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.14–15"
+              }
+            ]
+          },
+          {
+            "text": "Dio says Octavian at first meant to let them slip past and attack their rear, until Agrippa persuaded him that their sails would outrun him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The departure of Cleopatra and Antony left the remaining fleet without its commander. Plutarch says it fought on until late afternoon before giving up; Dio, whom Livius follows, says that as the fight stayed even Octavian sent to his camp for fire, which he had avoided in the hope of taking the treasure, and that the lighter ships then set the large galleys ablaze with flaming missiles and pots of burning pitch.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "68"
+            "text": "The departure of Cleopatra and Antony left the remaining fleet without its commander.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "66"
+              },
+              {
+                "source": 4,
+                "locator": "2.85"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Plutarch says it fought on until the sea rose against it, and Dio, whom Livius follows, that as the fight stayed even Octavian sent to his camp for fire, which he had avoided in the hope of taking the treasure.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "68"
+              },
+              {
+                "source": 3,
+                "locator": "50.34"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "50.33–35"
+            "text": "The lighter ships then set the large galleys ablaze with flaming missiles and pots of burning pitch.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.34–35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Antony's army waited seven days and then, deserted by Canidius, went over to Octavian, who offered favourable terms. Antony and Cleopatra reached Egypt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "68"
+            "text": "Plutarch, citing Octavian’s own writings, gives not more than five thousand dead and three hundred ships captured.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "68"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Antony’s army of nineteen legions and twelve thousand horse waited seven days and then, deserted by Canidius, went over to Octavian, who offered favourable terms; Velleius says no one was put to death after the victory.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "68"
+              },
+              {
+                "source": 4,
+                "locator": "2.85–86"
+              }
+            ]
+          },
+          {
+            "text": "Antony and Cleopatra reached Egypt, Antony spending three days alone at the prow of her ship.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "67"
+              },
+              {
+                "source": 1,
+                "locator": "69"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In 30 BCE Octavian pursued them to Egypt, and both killed themselves as he besieged Alexandria. Octavian, as Augustus, ruled alone for over forty years. He founded Nicopolis on the site of his camp and commemorated the victory as a war against a foreign queen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The following year Octavian pursued them to Alexandria, and both killed themselves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.87"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Octavian, as Augustus, ruled alone for the rest of his life; Livius says he founded Nicopolis on the site of his camp and commemorated the victory as a war against a foreign queen.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "62"
+              }
+            ]
+          },
+          {
+            "text": "Velleius calls the day one that changed the fortunes of the state and brought great blessings to the world.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.86"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "The battle was largely decided by the blockade that preceded it: supply, morale and the loyalty of allies had collapsed before the fleets met. Livius argues that the breakout was a tactical success that brought strategic ruin, because the army was left behind.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was largely decided by the blockade that preceded it: supply, morale and the loyalty of allies had collapsed before the fleets met.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.13–15"
+              },
+              {
+                "source": 4,
+                "locator": "2.84"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Livius argues that the breakout was a tactical success that brought strategic ruin, because the army was left behind.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Heavy ships that cannot be manned well are a liability, as Plutarch and Dio both show.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "62"
+              },
+              {
+                "source": 3,
+                "locator": "50.32"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether the escape was a planned breakout or a flight is debated: Livius treats it as a breakout that succeeded, while Plutarch presents Cleopatra's flight and Antony's pursuit of her as desertion of his men. Dio's narrative supports both readings: he describes the breakout as planned in council and disguised as preparation for battle, yet says Cleopatra, unable to bear the suspense, fled and that Antony followed believing her ships were beaten, and he explains her flight by her nature “as a woman and an Egyptian”, the hostile tradition at its plainest. Augustan propaganda, visible in Virgil and in monuments such as the Palestrina relief, cast the civil war as a foreign war and shaped later accounts. Plutarch's fleet and army figures are not repeated. Velleius gives the Augustan version at its most explicit: the victory was certain long before the battle, one side all ardour and the other dejection, Antony chose to be the companion of the fleeing queen rather than of his fighting soldiers, and no one was put to death after the victory. Writing as a partisan of Caesar's side, he is a witness to the official tradition rather than an independent account.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Whether the escape was a planned breakout or a flight is debated: Livius treats it as a breakout that succeeded, while Plutarch presents Cleopatra’s flight and Antony’s pursuit of her as desertion of his men.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "66"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "66–67"
+            "text": "Dio’s narrative supports both readings: he describes the breakout as planned in council and disguised as preparation for battle, yet says Cleopatra, unable to bear the suspense, fled and that Antony followed believing her ships were beaten, and he explains her flight by her nature “as a woman and an Egyptian”, the hostile tradition at its plainest.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "50.15"
+              },
+              {
+                "source": 3,
+                "locator": "50.33"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Augustan propaganda, visible in Virgil and in monuments such as the Palestrina relief, cast the civil war as a foreign war and shaped later accounts.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "50.15, 50.33"
+            "text": "Velleius gives the Augustan version at its most explicit: the victory was certain long before the battle, and Antony chose to be the companion of the fleeing queen rather than of his fighting soldiers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.84–85"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Writing as a partisan of Caesar’s side, he is a witness to the official tradition rather than an independent account, and Plutarch’s large fleet and army figures are paper strengths.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.86"
+              },
+              {
+                "source": 1,
+                "locator": "61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Plutarch's Life of Antony and Cassius Dio's Roman History 50, in the Loeb translation on LacusCurtius, are the main narratives; Dio gives the Antonian council, Octavian's plans and the use of fire. Livius summarises Dio 50.32–35 and treats Virgil's Aeneid 8 and the commemorative monuments as evidence of propaganda. Velleius Paterculus's Roman History 2.84–87, in the Loeb translation on LacusCurtius, gives the commanders, the defections, Agrippa's preliminary victories and the Augustan reading of the battle and its aftermath.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Plutarch’s Life of Antony 55–69 and Cassius Dio’s Roman History 50, in the Loeb translations on LacusCurtius, are the main narratives; Dio gives the Antonian council, Octavian’s plans and the use of fire.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "55–69"
+              },
+              {
+                "source": 3,
+                "locator": "50.3–35"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "56–69"
+            "text": "Livius summarises Dio’s account and treats Virgil and the commemorative monuments as evidence of propaganda, and its article on Agrippa sets out his part in the campaign.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "50.14–35"
-          },
-          {
-            "source": 4
+            "text": "Velleius Paterculus’s Roman History 2.84–87, in the Loeb translation on LacusCurtius, gives the commanders, the defections, Agrippa’s preliminary victories and the Augustan reading of the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "2.84–87"
+              }
+            ]
           }
         ]
       }
@@ -15364,278 +16160,615 @@
       {
         "title": "Teutoburg Forest (9 CE)",
         "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Teutoburg Forest (5)",
         "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/teutoburg-forest-5/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Teutoburg Forest (6)",
         "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/teutoburg-forest-6/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Teutoburg Forest (7)",
         "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/teutoburg-forest-7/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Kalkriese",
         "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/kalkriese/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Paterculus on the Battle in the Teutoburg Forest (2.117–120, trans. F. W. Shipley)",
         "url": "https://www.livius.org/sources/content/paterculus-on-the-battle-in-the-teutoburg-forest/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Cassius Dio, Roman History 56.18–24 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/56%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Rome had campaigned east of the Rhine since Drusus reached the Elbe in 9 BCE, and Tiberius renewed the conquest in 4–5 CE. Varus, a senator and friend of Augustus, governed the land between the Lower Rhine and the Lower Elbe with the aim of turning it into a regular province.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rome had campaigned east of the Rhine since Drusus reached the Elbe, and Tiberius had renewed the conquest, marching along the Elbe with the fleet.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Dio says the Romans held districts of Germany, wintered soldiers there and founded cities, and that the people were adapting to Roman ways without forgetting their old independence.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.18"
+              }
+            ]
+          },
+          {
+            "text": "Varus, a senator and friend of Augustus, who had governed Syria, commanded the army in Germany with the aim of turning the land between the Rhine and the Elbe into a regular province.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.117"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Dio says Varus pressed harder to change local customs and demanded tribute as from subjects, which the leaders resented; Velleius portrays a governor who thought Germans could be ruled by law rather than the sword. Arminius, a Cheruscan noble with Roman equestrian rank, was among his trusted companions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 6,
-            "locator": "56.18–19"
+            "text": "Dio says Varus pressed harder to change local customs and demanded tribute as from subjects, which the leaders resented.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.18"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "2.117–118"
+            "text": "Velleius portrays a governor who thought Germans could be ruled by law rather than the sword, and who spent a summer campaign holding court.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.117–118"
+              }
+            ]
+          },
+          {
+            "text": "Arminius, a Cheruscan noble with Roman equestrian rank who had served with Roman armies, was among Varus’s trusted companions, and Dio says he often shared his table.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.118"
+              },
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Arminius aimed to draw the army away from its bases into ground where it could not fight in formation. Varus meant to deal with a reported rising; Livius reconstructs his route north-west toward the Ems and the army's later turn toward the Rhine.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 6,
-            "locator": "56.19"
+            "text": "Arminius aimed to draw the army away from its bases into ground where it could not fight in formation: Dio says a distant tribe rose on purpose so that Varus would march against it through supposedly friendly country.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Varus meant to deal with the reported rising.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.19"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Livius reconstructs his route north-west toward the Ems and the army’s later turn toward the Lippe and the Rhine.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Part of the fighting took place at Kalkriese, north of modern Osnabrück, where a strip of solid ground about 220 metres wide runs between the Kalkrieser Berg and a great bog, and the slope was fortified. Livius argues that the Latin saltus means narrows rather than forest, and treats Dio's steep ravines and dense trees as a literary convention.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Part of the fighting took place at Kalkriese, north of modern Osnabrück, where a narrow strip of solid ground runs between the Kalkrieser Berg and a great bog, and the slope was fortified with a wall.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius argues that the Latin saltus means narrows rather than forest, and treats Dio’s steep ravines and dense trees as a literary convention.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "56.20"
+            "text": "Dio describes mountains broken by ravines and trees so dense that the Romans were felling trees and bridging gaps even before the attack.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Varus led three legions, the Seventeenth, Eighteenth and Nineteenth, with cavalry and auxiliary cohorts, encumbered by wagons, animals, women, children and servants. Arminius's coalition fought with javelins, spears and shields, and grew as wavering groups joined it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Varus led three legions, three divisions of cavalry and six cohorts, by Velleius’s count, encumbered by wagons, animals, women, children and servants.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.117"
+              },
+              {
+                "source": 6,
+                "locator": "56.20"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "2.117"
+            "text": "Arminius’s coalition fought with javelins, spears and shields, and grew as wavering groups joined it in hope of plunder.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "56.21"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "56.20–21"
-          },
-          {
-            "source": 2
+            "text": "Velleius says Arminius first admitted a few to his design and then many, and named a day for the rising.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.118"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Velleius and Dio say Varus was warned of the plot, by Segestes according to Velleius, and refused to believe it. The conspirators asked leave to gather allied forces, then killed the Roman detachments in their communities and attacked the column on the march.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "2.118"
+            "text": "Velleius and Dio say Varus was warned of the plot, by Segestes according to Velleius, and refused to believe it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.118"
+              },
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "56.19"
+            "text": "Dio says Varus had scattered many of his soldiers among communities that asked for guards.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The conspirators asked leave to gather allied forces, then killed the Roman detachments in their communities and attacked the column on the march.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Dio describes several days of fighting. The Romans camped and burned or abandoned their wagons, reached open country with losses, and were attacked again in woods where cavalry and infantry collided; rain and wind soaked their shields and bows. On the fourth day, in Dio's account, Varus and his senior officers killed themselves and resistance collapsed. Livius reconstructs the route from near Minden past Kalkriese toward the Ems.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 6,
-            "locator": "56.20–22"
+            "text": "Dio describes several days of fighting: the Romans camped and burned or abandoned their wagons, reached open country with losses, and were attacked again in woods where cavalry and infantry collided.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.20–21"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Rain and wind soaked their shields and bows, while the lightly armed attackers suffered less from the storm.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.21"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the fourth day, in Dio’s account, Varus and his senior officers killed themselves and resistance collapsed.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.21–22"
+              },
+              {
+                "source": 5,
+                "locator": "2.119"
+              }
+            ]
+          },
+          {
+            "text": "Livius reconstructs the route from near Minden past Kalkriese and over the hills toward the Ems valley, where he thinks Varus died.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "As the sources tell it, Varus's decisive errors were to ignore the warning and to march a column with its baggage into hostile country on the strength of Arminius's report. Velleius says the cavalry commander Vala Numonius abandoned the infantry and the camp prefect Ceionius proposed surrender.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "2.118–119"
+            "text": "As the sources tell it, Varus’s decisive errors were to ignore the warning and to march a column with its baggage into hostile country on the strength of Arminius’s report.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.118"
+              },
+              {
+                "source": 6,
+                "locator": "56.19–20"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "56.19"
+            "text": "Velleius says the cavalry commander Vala Numonius abandoned the infantry and fled for the Rhine, and the camp prefect Ceionius proposed surrender, while the other prefect, Lucius Eggius, set a noble example.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.119"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Livius suggests that Varus had regrouped his legions before marching, which shows him a more capable general than is sometimes assumed.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "At Kalkriese the column, unable to form ranks among its wagons and noncombatants, was attacked from the fortified slope and, on Livius's reading of the finds, cut in two.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "At Kalkriese the column, unable to form ranks among its wagons and noncombatants, was attacked from the fortified slope and, on Livius’s reading of the finds, cut in two.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 6,
+                "locator": "56.20"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 6,
-            "locator": "56.20"
+            "text": "Dio says the Romans, mixed helter-skelter with the wagons and the unarmed and outnumbered at every point, could offer no resistance.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The three legions were destroyed. Captured officers were sacrificed; other captives were enslaved, and some were later ransomed. Varus's body was mutilated and his head sent to Maroboduus and then to Augustus. One fortress, probably Haltern, held out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The three legions were destroyed; Velleius calls it the heaviest calamity on foreign soil since Crassus.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.119"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Captured officers were sacrificed, other captives were enslaved, and some were later ransomed on condition that they stay out of Italy.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "56.22"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "2.119–120"
+            "text": "Varus’s body was mutilated and his head sent to Maroboduus and then to Augustus, who buried it in the family tomb.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.119"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "56.22"
+            "text": "One fortress held out and its garrison broke out by night; Velleius names its commander, Lucius Caedicius, and the place, Aliso, which Livius identifies tentatively with Haltern.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.120"
+              },
+              {
+                "source": 6,
+                "locator": "56.22"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Dio says Augustus feared an invasion of Italy and levied troops. Tiberius secured the Rhine. Germanicus campaigned beyond it from 14 to 16 CE, buried the dead on the battlefield and recovered an eagle, but Tiberius chose not to occupy Germania east of the Rhine.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 6,
-            "locator": "56.23–24"
+            "text": "Dio says Augustus feared an invasion of Italy and levied troops by lot, punishing those who would not serve, and sent away the Gauls and Germans in his bodyguard.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "56.23"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Tiberius secured the Rhine; Velleius says he crossed it and campaigned before returning to winter quarters, while Dio says he did not see fit to cross but watched the river.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.120"
+              },
+              {
+                "source": 6,
+                "locator": "56.24"
+              }
+            ]
+          },
+          {
+            "text": "Germanicus later campaigned beyond the Rhine, buried the dead on the battlefield and recovered an eagle, but Tiberius chose not to occupy Germania east of the Rhine.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Reliance on a trusted informant, combined with a long baggage-laden column in difficult country, turned a political misjudgement into a military disaster. The defeat showed the limits of Roman power rather than ending it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Reliance on a trusted informant, combined with a long baggage-laden column in difficult country, turned a political misjudgement into a military disaster.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.118"
+              },
+              {
+                "source": 6,
+                "locator": "56.20"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "2.118"
+            "text": "Velleius’s own judgement is that Varus lost his army through the commander’s lack of judgement rather than the soldiers’ want of courage.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.120"
+              }
+            ]
+          },
+          {
+            "text": "The defeat showed the limits of Roman power rather than ending it.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether Kalkriese is the main battlefield or one episode is debated; Livius treats it as the scene of the first major attack. Florus has Varus summon Arminius, where Velleius and Dio have him reject the warning. Velleius knew some of those involved and writes with a pro-Roman, pro-Tiberian slant. Livius argues that Rome's decision not to reconquer Germania was a choice that predated the defeat, and that nineteenth-century nationalism inflated the battle's meaning.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Whether Kalkriese is the main battlefield or one episode is debated; Livius treats it as the scene of the first major attack.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Florus has Varus summon Arminius, where Velleius and Dio have him reject the warning, and Livius prefers the latter two as better informed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "2.118"
+              },
+              {
+                "source": 6,
+                "locator": "56.19"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Velleius knew many of those involved and writes with a pro-Roman, pro-Tiberian slant.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.117–120"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Livius argues that Rome’s decision not to reconquer Germania was a choice that predated the defeat, and that nineteenth-century nationalism inflated the battle’s meaning.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The literary sources are Velleius Paterculus, an officer of the period, Cassius Dio 56.18–24, and the passages of Tacitus and Florus discussed by Livius. Livius's multi-part reconstruction combines them with the archaeology at Kalkriese.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The literary sources are Velleius Paterculus 2.117–120, an officer of the period, in Shipley’s translation on Livius, and Cassius Dio 56.18–24 in the Loeb translation on LacusCurtius.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "2.117–120"
+              },
+              {
+                "source": 6,
+                "locator": "56.18–24"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius also discusses the passages of Tacitus and Florus.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6,
-            "locator": "56.18–24"
+            "text": "Livius’s multi-part reconstruction combines the texts with the archaeology at Kalkriese.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -15695,252 +16828,603 @@
       {
         "title": "Tacitus, Annals 14.29–39 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Boudica's Defeat",
         "url": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/romancoventry/resources/boudica/defeat",
-        "publisher": "Warwick Classics Network, University of Warwick"
+        "publisher": "Warwick Classics Network, University of Warwick",
+        "kind": "scholarship"
       },
       {
         "title": "Boudica (Boudicca)",
         "url": "https://penelope.uchicago.edu/encyclopaedia_romana/britannia/boudica/boudicanrevolt.html",
-        "publisher": "Encyclopaedia Romana, University of Chicago"
+        "publisher": "Encyclopaedia Romana, University of Chicago",
+        "kind": "scholarship"
       },
       {
         "title": "Legio XIIII Gemina",
         "url": "https://www.livius.org/articles/legion/legio-xiiii-gemina/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Cassius Dio, Roman History 62.1–12 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Claudius invaded Britain in 43 CE. By about 60 the governor Suetonius Paulinus was campaigning in the west and attacked the island of Mona (Anglesey), where Britons and Druids resisted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Britain had been a province since Claudius’s invasion, and the legions had been pushing into Wales.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "whole article"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "14.29–30"
+            "text": "The governor Suetonius Paulinus, whom Tacitus calls a rival of Corbulo in military skill, attacked the island of Mona (Anglesey), where Britons and Druids resisted, crossing in flat-bottomed boats.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.29–30"
+              }
+            ]
+          },
+          {
+            "text": "While he was destroying the sacred groves there, the revolt of the province was announced to him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "When the Icenian king Prasutagus died, leaving Nero co-heir with his daughters, his kingdom was plundered, his widow Boudica was flogged and his daughters raped, according to Tacitus. The Iceni rose, and the Trinovantes joined them, angry at the veterans of the colony at Camulodunum who had seized their land. Cassius Dio, read directly, gives other causes than Tacitus: the procurator Decianus Catus demanded back the sums Claudius had given to leading Britons, and Seneca, having lent the islanders 40,000,000 sesterces they had not wanted, called in the whole loan at once and exacted it harshly. He describes Boudica, whom he calls Buduica, as a woman of the royal family of more than usual intelligence, and gives her a long speech on Roman taxes and the British way of life, ending with a hare released from her dress as an omen and a prayer to the goddess Andraste.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.31"
+            "text": "When the Icenian king Prasutagus died, leaving the emperor co-heir with his daughters, his kingdom was plundered, his widow Boudica was flogged and his daughters raped, according to Tacitus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.31"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Iceni rose, and the Trinovantes joined them, angry at the veterans of the colony at Camulodunum who had seized their land and at the temple of Claudius, which Tacitus calls the citadel of an eternal tyranny.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.31"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Cassius Dio gives other causes: the procurator Decianus Catus demanded back the sums Claudius had given to leading Britons, and Seneca, having lent the islanders forty million sesterces they had not wanted, called in the whole loan at once.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.2"
+              }
+            ]
+          },
+          {
+            "text": "Dio describes Boudica, whom he calls Buduica, as a woman of the royal family of more than usual intelligence, and gives her a long speech on Roman taxes, ending with a hare released from her dress as an omen and a prayer to the goddess Andraste.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.2–6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The rebels sought revenge and the destruction of Roman power in the province. Paulinus needed to concentrate a force and fight on ground of his own choosing before the revolt spread further.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.33–34"
+            "text": "The rebels sought revenge and the destruction of Roman power in the province; Tacitus says they took no prisoners and sold none, but hurried to kill.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.33"
+              },
+              {
+                "source": 4,
+                "locator": "62.7"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Paulinus needed to concentrate a force and fight on ground of his own choosing before the revolt spread further, and judged that he must save the province at the cost of one town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.33–34"
+              }
+            ]
+          },
+          {
+            "text": "Dio has him unwilling to fight at once, fearing the Britons’ numbers and desperation, until hunger forced his hand.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battlefield is unknown. Proposals include a point on Watling Street near High Cross, Mancetter (Manduessedum), sites nearer Coventry, Arbury Banks and Church Stowe. Tacitus describes a narrow defile with woods behind the Roman line and an open plain in front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The battlefield is unknown.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "whole article"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Proposals include a point on Watling Street near High Cross, Mancetter (Manduessedum), sites nearer Coventry, Arbury Banks and Church Stowe.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "whole article"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "14.34"
+            "text": "Tacitus describes a narrow defile with a wood behind the Roman line and an open plain in front, without cover for an ambush.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Paulinus had the Fourteenth Legion, a detachment of the Twentieth and auxiliaries; the camp prefect of the Second, Poenius Postumus, did not join him. The British host was far larger, armed with long swords, spears and shields and mostly without armour. Tacitus's and Dio's figures are not credible and are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.34, 14.37"
+            "text": "Paulinus had the Fourteenth Legion, a detachment of the Twentieth and auxiliaries from the nearest stations, some ten thousand armed men by Tacitus’s count.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The camp prefect of the Second, Poenius Postumus, ignored his orders and did not join him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
+          },
+          {
+            "text": "The British host was far larger: Tacitus says unprecedented, and Dio gives 230,000, a figure the Warwick page and the Encyclopaedia Romana treat as an exaggeration.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              },
+              {
+                "source": 4,
+                "locator": "62.8"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "whole article"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Paulinus placed the legionaries in close order in the centre, light troops on the flanks and cavalry on the wings. The Britons, confident of victory, brought their families in wagons to watch from the edge of the plain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.34"
+            "text": "Paulinus placed the legionaries in close order in the centre, light troops on the flanks and cavalry on the wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Britons, confident of victory, brought their families in wagons to watch from the edge of the plain.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              }
+            ]
+          },
+          {
+            "text": "Tacitus has Boudica ride from clan to clan in a chariot with her daughters before her, and Paulinus tell his men to keep their order and pile up the dead without thought of plunder.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.35–36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The rebels sacked Camulodunum, whose temple held out for two days, and routed the Ninth Legion under Petilius Cerialis. Paulinus marched to Londinium, judged it indefensible and left it with its people; Londinium and Verulamium were destroyed and their inhabitants killed. In the battle the legionaries held the defile until the Britons had spent their missiles, then advanced in a wedge with the auxiliaries and cavalry. Dio has the revolt break out while Paulinus was away on Mona, and records atrocities against captive Roman women in the grove of Andate, the Britons' goddess of victory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.32–33, 14.37"
+            "text": "The rebels sacked Camulodunum, whose temple held out for two days, and routed the Ninth Legion under Petilius Cerialis, whose cavalry alone escaped.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.32"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Paulinus marched to Londinium, judged it indefensible and left it with those who could not follow; Londinium and Verulamium were destroyed, and Tacitus puts the dead in the towns at close on seventy thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.33"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In the battle the legionaries held the defile until the Britons had spent their missiles, then advanced in a wedge with the auxiliaries and cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
+          },
+          {
+            "text": "Dio has the revolt break out while Paulinus was away on Mona, and records atrocities against captive Roman women in the grove of Andate, the Britons’ goddess of victory.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Paulinus's decisive choices were to abandon Londinium, sacrificing its people to preserve his army, and to accept battle only on ground that narrowed the British front and protected his flanks and rear. Dio gives a different reason for the battle: Paulinus, back from Mona, did not want to risk an engagement at once, fearing the Britons' numbers and desperation, but ran short of food and was pressed so hard that he had to fight against his own judgement. Unable to match the length of the British line, and afraid of being surrounded if he fought in a single body, he divided his army into three strong divisions and addressed each in turn.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.33–34"
+            "text": "Paulinus’s decisive choices were to abandon Londinium, sacrificing its people to preserve his army, and to accept battle only on ground that narrowed the British front and protected his flanks and rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.33–34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dio gives a different reason for the battle: Paulinus ran short of food and was pressed so hard that he had to fight against his own judgement.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.8"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Unable to match the length of the British line, and afraid of being surrounded if he fought in a single body, he divided his army into three strong divisions and addressed each in turn.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.8–11"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Once the British attack was spent, the Roman wedge drove into the crowded host. In the narrow ground the Britons could not use their long swords, and their own wagons blocked their retreat. In Dio's account the Romans advanced in silence to within javelin range, then charged at a run and broke the first ranks, but were surrounded and had to fight everywhere at once, light troops against light troops, archers against chariots, until late in the day they prevailed and killed many beside the wagons and the forest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.37"
+            "text": "Once the British attack was spent, the Roman wedge drove into the crowded host, and the Britons’ own wagons blocked their retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Warwick page, after Gillespie, adds that in the narrow ground the Britons could not use their long swords.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In Dio’s account the Romans advanced in silence to within javelin range, then charged at a run and broke the first ranks, but were surrounded and had to fight everywhere at once until late in the day they prevailed beside the wagons and the forest.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Tacitus says no quarter was given, even to women. Boudica died by poison in Tacitus's account and of illness in Dio's. Poenius Postumus killed himself.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.37"
+            "text": "Tacitus says no quarter was given, even to women or baggage animals, and reports by some accounts nearly eighty thousand Britons killed against about four hundred Romans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Boudica died by poison in Tacitus’s account and of illness in Dio’s, who says the Britons gave her a costly burial and then dispersed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              },
+              {
+                "source": 4,
+                "locator": "62.12"
+              }
+            ]
+          },
+          {
+            "text": "Poenius Postumus, ashamed at having kept his legion out of the battle, killed himself.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Reinforcements came from Germany and the army harried hostile tribes; famine followed because the Britons had not sown their crops. The procurator Classicianus urged a milder policy, and Paulinus was replaced by Petronius Turpilianus, who avoided conflict. The Fourteenth Legion received the title Martia Victrix.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.38–39"
+            "text": "Nero sent two thousand legionaries, eight cohorts and a thousand cavalry from Germany, and the army harried hostile tribes; famine followed because the Britons had not sown their crops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.38"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The procurator Classicianus urged a milder policy, and Paulinus was later replaced by Petronius Turpilianus, whose inaction Tacitus calls peace with honour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.38–39"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Livius says the Fourteenth Legion received the title Martia Victrix.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Terrain that narrows the frontage can let a disciplined smaller force defeat a much larger one, and a crowd without a line of retreat is vulnerable once checked. The revolt's origins show how misgovernment can create a military crisis.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.31, 14.34–37"
+            "text": "Terrain that narrows the frontage can let a disciplined smaller force defeat a much larger one, and a crowd without a line of retreat is vulnerable once checked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.34"
+              },
+              {
+                "source": 0,
+                "locator": "14.37"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The revolt’s origins show how misgovernment can create a military crisis.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.31"
+              },
+              {
+                "source": 4,
+                "locator": "62.2"
+              }
+            ]
+          },
+          {
+            "text": "A commander who gives up a town to save his army must still find a battle he can win, and Paulinus did.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.33–34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The site and the year are uncertain: Tacitus places the revolt in 61 CE, while the Encyclopaedia Romana judges 60 more likely. The ancient figures for the dead in the towns and in the battle are not credible, as the Warwick page notes. Tacitus and Dio disagree on Boudica's death, and Tacitus writes from a Roman perspective that emphasizes Roman superiority. Read in full, Dio's account differs from Tacitus's more than the summary suggested: no defile, but three divisions fighting a long, many-sided battle; Paulinus forced into battle by hunger rather than choosing his ground; Boudica dying of illness after the battle, with a costly burial, while many Britons escaped and only then dispersed. His long speeches for Boudica and Paulinus are literary inventions, and his army figures are no more credible than Tacitus's.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The site is unknown, and the year is uncertain: Tacitus dates the revolt by the consuls Caesennius Paetus and Petronius Turpilianus, while the Encyclopaedia Romana judges that it began a year earlier.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.29"
+              },
+              {
+                "source": 2,
+                "locator": "whole article"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The ancient figures for the dead in the towns and in the battle are not credible, as the Warwick page notes, and Dio’s army of 230,000 is no more so.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "14.33"
+              },
+              {
+                "source": 0,
+                "locator": "14.37"
+              },
+              {
+                "source": 4,
+                "locator": "62.8"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Tacitus and Dio disagree on Boudica’s death, and Tacitus writes from a Roman perspective that emphasizes Roman superiority.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.37"
+              },
+              {
+                "source": 4,
+                "locator": "62.12"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dio’s account differs from Tacitus’s throughout: no defile, but three divisions fighting a long, many-sided battle; Paulinus forced into battle by hunger rather than choosing his ground; and many Britons escaping.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.8–12"
+              },
+              {
+                "source": 0,
+                "locator": "14.34–37"
+              }
+            ]
+          },
+          {
+            "text": "His long speeches for Boudica and Paulinus are literary inventions, as are Tacitus’s shorter ones.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.3–11"
+              },
+              {
+                "source": 0,
+                "locator": "14.35–36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Tacitus's Annals 14.29–39 is the main narrative. The Warwick Classics Network page, adapted from Caitlin Gillespie's study of Boudica, reviews the location debate and the reliability of the figures; the Encyclopaedia Romana summarizes Dio's alternative account, now read directly in the Loeb translation on LacusCurtius.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "14.29–39"
+            "text": "Tacitus’s Annals 14.29–39, in the Loeb translation on LacusCurtius, is the main narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "14.29–39"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cassius Dio’s Roman History 62.1–12, also on LacusCurtius, gives the alternative account.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "62.1–12"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The Warwick Classics Network page, adapted from Caitlin Gillespie’s study of Boudica, reviews the location debate and the reliability of the figures; the Encyclopaedia Romana and Livius’s article on the Fourteenth Legion give the setting.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "whole article"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -16000,250 +17484,582 @@
       {
         "title": "Titus' Siege of Jerusalem",
         "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Chronology 66–74",
         "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-5/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Tacitus, Histories 5.1–13 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/5A%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Tacitus, Histories, fragments (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/Fragments%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Josephus, Jewish War 6.236–243 (trans. W. Whiston)",
         "url": "https://lexundria.com/j_bj/6.236-6.243/wst",
-        "publisher": "Lexundria"
+        "publisher": "Lexundria",
+        "kind": "primary"
       },
       {
         "title": "Josephus, Jewish War 6.249–270 (trans. W. Whiston)",
         "url": "https://lexundria.com/j_bj/6.249-6.270/wst",
-        "publisher": "Lexundria"
+        "publisher": "Lexundria",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "A revolt against Roman rule broke out in Judaea in 66 CE and defeated Legion XII Fulminata that year. Vespasian reduced Galilee in 67, taking Jotapata. In 69 he was proclaimed emperor and left the war to his son Titus, with the former governor Tiberius Julius Alexander as his chief of staff.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "A revolt against Roman rule broke out in Judaea under the procurator Gessius Florus, and the governor of Syria, Cestius Gallus, failed to put it down.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.10"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Nero sent Vespasian, who within two summers took the level country and every city but Jerusalem; the next year passed in civil war.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.10"
+              }
+            ]
+          },
+          {
+            "text": "When Vespasian became emperor he left the war to his son Titus, with the former governor Tiberius Julius Alexander as his chief of staff.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.1"
+              },
+              {
+                "source": 4,
+                "locator": "6.237"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Rival factions held Jerusalem. Eleazar son of Simon's Zealots held the Temple until John of Gischala seized it at Passover; Simon bar Giora held the upper city. Tacitus says the factions fought and betrayed one another and burned large stores of grain, uniting only as the Romans approached, while refugees from captured towns crowded into the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rival factions held Jerusalem: Simon the outer circuit, John of Gischala the middle of the city, and Eleazar the Temple, until John seized it by sending men in under pretence of sacrifice.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.12"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.12"
+            "text": "Tacitus says the factions fought and betrayed one another and burned large stores of grain, uniting only as the Romans approached, while refugees from captured towns crowded into the city.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.12"
+              }
+            ]
+          },
+          {
+            "text": "Livius says John fought only for political freedom and Simon led a messianic movement, as their coins suggest.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Titus needed to take the city and end the revolt; Tacitus says the push for an early assault came partly from the soldiers' hope of plunder and Titus's own ambition. The defenders, divided in their aims, trusted to the city's walls and the fortified Temple. Livius credits Vespasian with a strategy of letting the factions weaken one another first.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "5.11"
+            "text": "Titus needed to take the city and end the revolt; Tacitus says the push for an early assault came partly from the soldiers’ hope of plunder and Titus’s own wish to return to Rome.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.11"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The defenders, divided in their aims, trusted to the city’s walls and the fortified Temple.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.11–12"
+              }
+            ]
+          },
+          {
+            "text": "Livius credits Vespasian with a strategy of letting the factions weaken one another first.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Jerusalem stood on hills above steep valleys, enclosed by successive walls with towers. Herod's palace and the Antonia fortress overlooked the city, and the Temple was itself built like a fortress, with its own walls and colonnades, a spring and cisterns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "5.11–12"
+            "text": "Jerusalem stood on two high hills enclosed by successive walls, the first protecting the city, the next the palace and the innermost the Temple, with towers that Tacitus says rose sixty feet on the heights and a hundred and twenty in the valleys.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.8"
+              },
+              {
+                "source": 2,
+                "locator": "5.11"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Herod’s palace and the Antonia fortress overlooked the city, and the Temple was itself built like a citadel, with its own walls and colonnades, a spring and cisterns.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.11–12"
+              }
+            ]
+          },
+          {
+            "text": "Livius describes the newer quarter of Bezetha to the north, where there was no valley in front of the walls, the logical place to attack.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Titus had the Fifth, Tenth, Twelfth and Fifteenth legions with detachments of others, auxiliaries from client kingdoms, Arab troops and veterans; Josephus served him as adviser and interpreter. The defenders were divided among the followers of John, Simon and Eleazar. Tacitus's figure for the besieged is not credible and is not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Titus had the Fifth, Tenth and Fifteenth legions, the Twelfth from Syria and detachments of the Twenty-second and Third from Alexandria, with twenty cohorts of allied infantry, eight squadrons of cavalry, client kings’ contingents and Arabs.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.1"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.1, 5.12–13"
+            "text": "Josephus names Titus’s council: Tiberius Alexander, the legates of the Fifth, Tenth and Fifteenth, the commander of the Alexandrian detachments and the procurator of Judaea.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "6.237–238"
+              }
+            ]
+          },
+          {
+            "text": "The defenders were divided among the followers of John, Simon and Eleazar; Tacitus says the besieged numbered six hundred thousand, a figure not credible.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.12–13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Titus began the siege at Passover, on 14 April 70 CE. The legions camped north-east of the city and on the Mount of Olives, then moved camps to the west. Because the ground ruled out a quick assault, Titus prepared siege works.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Titus camped before the walls at Passover, Livius says, and drove the defenders back inside after days of skirmishing.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.11"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Because the ground ruled out a quick assault, Titus prepared earthworks and mantlets and every device of siegecraft.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.13"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.13"
+            "text": "Livius places the legions first north-east of the city and on the Mount of Olives and then in new camps to the west.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Rams and siege towers broke the first wall in May and the second soon after. Ramps against the Antonia were undermined and burned, and Titus then enclosed the city with a wall to starve it. The Antonia fell in early July and was demolished; the daily sacrifice ended in mid-July. The Temple burned on 10 August, and the upper city fell on 8 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In Livius’s reconstruction from Josephus, rams and siege towers broke the first wall and then the second.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ramps against the Antonia were undermined and burned, and Titus then enclosed the city with a wall to starve it.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Antonia fell to a night attack and was demolished, and the daily sacrifice ended soon after.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Josephus dates the burning of the Temple to the tenth of the month Lous, the day on which the Babylonians had burned the first Temple, and the upper city fell last.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "6.250"
+              },
+              {
+                "source": 5,
+                "locator": "6.268"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Titus's decisive choice was to turn from assault to blockade, enclosing the city and cutting down the trees for a wide radius, so that famine would do what the rams could not. Josephus has him hold a council on the Temple and argue for sparing it. The factions refused repeated calls to surrender.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Titus’s decisive choice was to turn from assault to blockade, enclosing the city and cutting down the trees around it, so that famine would do what the rams could not.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "6.236–243"
+            "text": "Josephus has him hold a council on the Temple, at which some urged its destruction by the rules of war and Titus argued for sparing so vast a work.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "6.236–243"
+              }
+            ]
+          },
+          {
+            "text": "A fragment printed with Tacitus’s Histories tells the opposite: Titus himself held that the Temple must be destroyed to root out the religion of the Jews and the Christians.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "fr. 2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The fall of the Antonia gave the Romans access to the Temple platform. Once the Temple was burning, organized resistance there collapsed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fall of the Antonia gave the Romans access to the Temple platform.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "6.249"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "6.249–270"
+            "text": "Once the Temple was burning, organized resistance there collapsed: Josephus describes the defenders cut down everywhere and the dead heaped round the altar.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "6.253–259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The city and its Temple were destroyed. The famine was so severe that, in a surviving fragment of Tacitus, the dead lay unburied in the streets and the starving ate whatever they could, including human flesh. Livius reports that people caught outside the walls were crucified in great numbers, that starving people who surrendered died, and that some were cut open by soldiers searching for swallowed coins. After the fall, many inhabitants were killed; survivors were enslaved, executed or sent to forced labour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The city and its Temple were destroyed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "6.266"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The famine was so severe that, in a surviving fragment of Tacitus, the dead lay unburied in the streets and the starving ate whatever they could, including human flesh.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "fr. 1"
+              }
+            ]
+          },
+          {
+            "text": "Livius reports that people caught outside the walls were crucified in great numbers, that starving people who surrendered died, and that some were cut open by soldiers searching for swallowed coins.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "After the fall, many inhabitants were killed, and survivors were enslaved, executed or sent to forced labour.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "6.259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Vespasian and Titus celebrated a triumph in Rome, after which Simon bar Giora was executed; John of Gischala was imprisoned for life. The Temple's treasures paid for coins proclaiming Judaea captured, the Menorah was displayed in Rome, and captives were forced to work on building projects including the Colosseum. Jews throughout the empire had to pay a special tax, the fiscus Judaicus. Masada fell in 73 or 74.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Vespasian and Titus celebrated a triumph in Rome, after which Simon bar Giora was executed and John of Gischala imprisoned for life.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Temple’s treasures paid for coins proclaiming Judaea captured, the Menorah was displayed in Rome, and captives were forced to work on building projects including the Colosseum.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Jews throughout the empire had to pay a special tax, the fiscus Judaicus, and Masada held out for some years more.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Systematic siegecraft, from towers and rams to ramps and finally a blockade, overcame strong fortifications, at the price of deliberately starving a city's population. Internal division weakened the defence long before the Romans arrived.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Systematic siegecraft, from towers and rams to ramps and finally a blockade, overcame strong fortifications, at the price of deliberately starving a city’s population.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.13"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "fr. 1"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.12"
+            "text": "Internal division weakened the defence long before the Romans arrived.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.12"
+              }
+            ]
+          },
+          {
+            "text": "A city built for siege, as Tacitus describes it, still falls if its food is burned by its own defenders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Who decided the Temple's fate is disputed. Josephus, an eyewitness in Titus's service, says a soldier set it alight against Titus's wishes; Livius doubts this and notes that the Christian writer Sulpicius Severus, whose account he traces to Tacitus, has Titus order the destruction, as does a fragment printed with Tacitus's Histories. The figures given by Josephus and Tacitus for the population and the dead are not credible and are not repeated. Tacitus's account of Jewish origins and customs is hostile and inaccurate.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Who decided the Temple’s fate is disputed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "6.252–266"
+              },
+              {
+                "source": 3,
+                "locator": "fr. 2"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Josephus, an eyewitness in Titus’s service, says a soldier set it alight against Titus’s wishes and that Titus tried in vain to have the fire put out.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "6.252–266"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "6.236–243"
+            "text": "Livius doubts this and notes that the Christian writer Sulpicius Severus, whose account he traces to Tacitus, has Titus order the destruction, as does the fragment printed with Tacitus’s Histories.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "fr. 2"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "6.249–270"
+            "text": "The figures for the population and the dead are not credible: a later writer cites Tacitus for six hundred thousand Jews killed, but the Loeb editor notes that Tacitus gave that as the number of the besieged.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "fr. 3"
+              },
+              {
+                "source": 2,
+                "locator": "5.13"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.2–7"
+            "text": "Tacitus’s account of Jewish origins and customs is hostile and inaccurate.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Josephus's Jewish War, in Whiston's translation, is the eyewitness narrative; only the passages on the council and the burning of the Temple were read here. Tacitus's Histories describe the city and the opening of the siege, and the fragments the famine and the council. Livius's articles reconstruct the siege, date its stages and weigh the sources.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Josephus’s Jewish War, in Whiston’s translation on Lexundria, is the eyewitness narrative; only the passages on the council and the burning of the Temple were read here.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "6.236–243"
+              },
+              {
+                "source": 5,
+                "locator": "6.249–270"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Tacitus’s Histories 5.1–13, in the Loeb translation on LacusCurtius, describe the city and the opening of the siege, and the fragments the famine and the council.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5.1–13"
+              },
+              {
+                "source": 3,
+                "locator": "fr. 1–3"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "5.1–13"
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Livius’s articles reconstruct the siege, date its stages and weigh the sources.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }
@@ -16303,254 +18119,645 @@
       {
         "title": "Battle of Milvian Bridge",
         "url": "https://www.britannica.com/topic/Battle-of-the-Milvian-Bridge",
-        "publisher": "Encyclopaedia Britannica (Myles Hudson)"
+        "publisher": "Encyclopaedia Britannica (Myles Hudson)",
+        "kind": "reference"
       },
       {
-        "title": "Lactantius, Of the Manner in Which the Persecutors Died 44 (trans. W. Fletcher)",
+        "title": "Lactantius, Of the Manner in Which the Persecutors Died (trans. W. Fletcher)",
         "url": "https://www.newadvent.org/fathers/0705.htm",
-        "publisher": "New Advent"
+        "publisher": "New Advent",
+        "kind": "primary"
       },
       {
         "title": "Eusebius, Life of Constantine 1.26–40 (trans. E. C. Richardson)",
         "url": "https://www.newadvent.org/fathers/25021.htm",
-        "publisher": "New Advent"
+        "publisher": "New Advent",
+        "kind": "primary"
       },
       {
         "title": "Maxentius",
         "url": "https://www.livius.org/articles/person/maxentius/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Zosimus, New History 2 (London: Green and Chaplin, 1814)",
         "url": "https://www.tertullian.org/fathers/zosimus02_book2.htm",
-        "publisher": "tertullian.org (Roger Pearse)"
+        "publisher": "tertullian.org (Roger Pearse)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Diocletian's Tetrarchy shared rule among two senior and two junior emperors. When Constantius I died in 306, his army proclaimed his son Constantine at York, while in Rome the Senate and the Praetorian Guard proclaimed Maxentius, son of Maximian. The other rulers declared Maxentius a usurper.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rule over the empire was then divided among several emperors, senior and junior.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1,
+                "locator": "26"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "When Constantius died, he commended his son Constantine to the soldiers, who made him emperor.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "24"
+              },
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
+          },
+          {
+            "text": "In Rome a few Praetorians, with the crowd’s consent, clothed Maxentius, son of Maximian, in the purple; Galerius, who hated him, sent Severus against Rome, but Severus’s troops deserted to Maxentius.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "26"
+              },
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
+          },
+          {
+            "text": "The other rulers would not recognize Maxentius.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Maxentius held Italy and Africa. In 311, after Galerius's death, he declared war on Constantine, blaming him for his father's death, and stationed an army at Verona. Constantine allied with Licinius in the East. Zosimus tells the rise of Maxentius in hostile terms for both rivals: Maxentius, unable to bear the honour paid to Constantine, whom Zosimus calls the son of a harlot, was raised by the Praetorians; his rule in Italy and Africa was cruel and licentious, and after crushing the usurper Alexander in Africa he let informers ruin anyone with property there.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Maxentius held Italy, and after crushing the usurper Alexander he held Africa as well.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 42–43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Lactantius says Maxentius had declared war on Constantine as if to avenge his father Maximian’s death, and allied with Daia in the East, while Constantine betrothed his sister to Licinius.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "43"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus tells the rise of Maxentius in hostile terms for both rivals: Maxentius, unable to bear the honour paid to Constantine, whom Zosimus calls the son of a harlot, was raised by the Praetorians; his rule was cruel and licentious, and after the African war he let informers ruin anyone with property there.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Constantine meant to take Italy and Africa. Maxentius at first intended to wait behind Rome's walls and cut the bridges over the Tiber to slow the invader.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Constantine meant to take Italy and Rome; Eusebius makes it a resolve to deliver the city from tyranny.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "1.26"
+              },
+              {
+                "source": 2,
+                "locator": "1.37"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.37"
+            "text": "Maxentius at first stayed within Rome, because, Lactantius says, the soothsayers had foretold that he would perish if he left it, and he fought the war through his generals.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
+          },
+          {
+            "text": "Eusebius says he dared not go outside the gates and garrisoned the places he held with large forces.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "1.37"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Via Flaminia approached Rome from the north and crossed the Tiber at the Milvian Bridge. Maxentius had cut that bridge, then built a pontoon bridge some distance away to bring his army across to the north bank, where it fought with the river behind it. In Zosimus's version Maxentius built a bridge in two parts joined at the centre by iron pins, with orders to pull them out when Constantine's men were on it so that they would fall into the river; Constantine camped on a broad field before the city that suited his cavalry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The armies met north of Rome near the Milvian Bridge over the Tiber, where Lactantius says Constantine camped opposite the bridge.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Maxentius’s army crossed the river to fight with the Tiber behind it, and Lactantius says the bridge in its rear was broken down.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.38"
+            "text": "Eusebius describes a bridge of boats that Maxentius built as a trap; in Zosimus’s version the bridge was in two parts joined at the centre by iron pins, with orders to pull them out when Constantine’s men were on it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Zosimus has Constantine camp on a broad field before the city that suited his cavalry.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Constantine crossed the Alps with his field army. Lactantius says Maxentius had the larger army, drawn from his father's troops and from Mauretania and Italy. Casualties on both sides are unknown. Zosimus says Constantine's army was raised from the Germans and Celts he had conquered and from Britain, and that Maxentius's was far larger, drawn from Romans and Italians, the Tuscan coast, Carthage and Sicily; his totals for both are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lactantius says Maxentius had the larger army, his father’s troops who had deserted Severus and his own levies from Mauretania and Italy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Zosimus says Constantine’s army was raised from the Germans and Celts he had conquered and from Britain, and that Maxentius’s was far larger, drawn from Romans and Italians, the Tuscan coast, Carthage and Sicily; his totals for both are not repeated here.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "No source read here gives the dead on either side.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 28 October 312 Maxentius's army crossed by the pontoon bridge and deployed facing Constantine north of the river. Lactantius says Constantine had camped opposite the Milvian Bridge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The anniversary of Maxentius’s accession, the sixth day before the Kalends of November in Lactantius’s reckoning, was approaching as the fifth year of his reign ended.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "His army crossed the bridge, without him at first, Lactantius says, and stood facing Constantine.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Constantine took Turin and Milan and defeated the army at Verona together with a relief force, then marched on Rome. Unrest grew in the city. Maxentius consulted the Sibylline books, which seemed to promise that the enemy of the Romans would die that day, and marched out on the anniversary of his accession. Constantine's army broke Maxentius's, and the fugitives overloaded the bridge. Zosimus has Maxentius consult the Sibylline books and read a prophecy that whoever meant harm to the Romans would die miserably as referring to Constantine; as his army crossed, owls settled on the walls. Constantine's cavalry charged and broke Maxentius's horse; the Romans and Italians, wishing to be rid of the tyranny, would not risk their lives, while the others were cut down; and when the cavalry gave way Maxentius fled over his own bridge, whose beams broke under the weight. Constantine, Zosimus adds, punished only a few of Maxentius's closest friends but abolished the Praetorian Guard and destroyed its fortress.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Constantine crossed into Italy, sparing towns that surrendered and storming those that resisted, Zosimus says, and Eusebius has him defeat three of Maxentius’s forces in turn.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 43"
+              },
+              {
+                "source": 2,
+                "locator": "1.37"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Lactantius notes that Maxentius’s troops had the better of the first fighting before Constantine marched on Rome.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "As the armies fought, the crowd at Maxentius’s games shouted that Constantine could not be overcome; he had the Sibylline books consulted, read that the enemy of the Romans would perish that day, and went out to the field.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus has owls settle on the walls as Maxentius’s army crossed, and Constantine’s cavalry charge and break Maxentius’s horse; the Romans and Italians, wishing to be rid of the tyranny, would not risk their lives, while the others were cut down.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Maxentius's decision to leave the walls of Rome and fight with a river at his back proved decisive. Lactantius attributes it to unrest in the city and the oracle; Eusebius describes the bridge of boats as a trap Maxentius had set. Both describe a Christian sign adopted by Constantine before the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Maxentius’s decision to leave the walls of Rome and fight with a river at his back proved decisive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.28–31, 1.38"
+            "text": "Lactantius attributes it to unrest in the city and the oracle; Eusebius describes the bridge of boats as a trap Maxentius had set; Zosimus has him read the Sibylline prophecy as referring to Constantine.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Lactantius says that Constantine, directed in a dream, had the sign of Christ marked on his soldiers’ shields; Eusebius has him set the cross-shaped standard at the head of his army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.37"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "When Maxentius's army broke, its only line of retreat was the bridge, and the crush of fugitives brought it down.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "When Maxentius’s army broke, its only line of retreat was the bridge, and the crush of fugitives brought it down.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
-          },
-          {
-            "source": 2,
-            "locator": "1.38"
+            "text": "Zosimus says that while the cavalry held Maxentius kept some hope, but when they gave way he fled over the bridge, whose beams broke under the weight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Maxentius fell into the Tiber and drowned. Constantine entered Rome the next day; Maxentius's body was recovered and his head sent to Carthage, and Africa surrendered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Maxentius was driven into the Tiber and drowned.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.39"
+            "text": "Constantine entered Rome in triumph and was acknowledged by the senate and people, who voted him the title Maximus.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.39"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus says the city did not dare rejoice until Maxentius’s head was carried in on a spear.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Constantine ruled the West. In 313 he and Licinius issued the Edict of Milan, tolerating Christianity, and Constantine favoured the Church. After defeating Licinius in 324 he ruled the whole empire and moved the capital to Constantinople. Maxentius's memory was condemned.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Constantine punished only a few of Maxentius’s closest friends, Zosimus says, but abolished the Praetorian Guard and destroyed its fortress.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Eusebius describes a statue of Constantine in Rome holding a cross, with an inscription crediting that sign with freeing the city.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "1.40"
+              }
+            ]
+          },
+          {
+            "text": "Meeting at Milan, Constantine and Licinius granted Christians and all others the freedom to follow the religion each preferred.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "48"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus goes on to the quarrel between Constantine and Licinius, which he blames on Constantine’s habitual bad faith.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Giving up a fortified position to fight in the open, with a river behind and a single fragile line of retreat, turned defeat into annihilation.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Giving up a fortified position to fight in the open, with a river behind and a single fragile line of retreat, turned defeat into annihilation.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
+          },
+          {
+            "text": "A commander who relies on omens rather than on his position, as all three narratives say Maxentius did, hands the initiative to his enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.36"
+              },
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The religious accounts differ. Lactantius has a dream and a sign painted on shields; Eusebius, writing after Constantine's death, adds a daytime vision and the labarum standard, which he says Constantine confirmed on oath. Some scholars doubt the vision, and the nature and timing of Constantine's conversion are debated. The bridge arrangements differ between accounts, and Eusebius frames the drowning as a re-enactment of Pharaoh's fate. Zosimus is the one surviving non-Christian narrative used here, and it has no vision, sign or Christian standard at all: the omens are the Sibylline books and the owls on the walls. He presents the bridge as a trap that recoiled on its builder, where Eusebius has a bridge of boats set as a trap, and he blames the defeat partly on Maxentius's own Roman and Italian troops' unwillingness to fight. His hostility to Constantine, whom he accuses of habitual bad faith, is as marked as the Christian writers' favour.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The religious accounts differ.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.28–31"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Lactantius has a dream and a sign marked on shields; Eusebius, writing after Constantine’s death, adds a vision of a cross of light at midday and the labarum standard, which he says Constantine himself described to him and confirmed on oath.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.1"
+              },
+              {
+                "source": 2,
+                "locator": "1.28–31"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.28–38"
+            "text": "The bridge arrangements differ between accounts, and Eusebius frames the drowning as a re-enactment of Pharaoh’s fate in the Red Sea.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              },
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Zosimus is the one surviving non-Christian narrative used here, and it has no vision, sign or Christian standard at all: the omens are the Sibylline books and the owls on the walls.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 43–44"
+              }
+            ]
+          },
+          {
+            "text": "He presents the bridge as a trap that recoiled on its builder, as Eusebius does with his bridge of boats, and blames the defeat partly on Maxentius’s own Roman and Italian troops’ unwillingness to fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 43–44"
+              },
+              {
+                "source": 2,
+                "locator": "1.38"
+              }
+            ]
+          },
+          {
+            "text": "His hostility to Constantine is as marked as the Christian writers’ favour.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40, 44"
+              },
+              {
+                "source": 2,
+                "locator": "1.39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The narratives read here are Lactantius's On the Deaths of the Persecutors and Eusebius's Life of Constantine, both Christian works; Britannica's article, read in a browser, compares them. Zosimus's New History, in the 1814 English translation, gives the pagan account. The Latin panegyrics were not read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The narratives read here are Lactantius’s On the Deaths of the Persecutors, in Fletcher’s translation, and Eusebius’s Life of Constantine, both Christian works on New Advent.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "43–44"
+              },
+              {
+                "source": 2,
+                "locator": "1.26–40"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "44"
+            "text": "Zosimus’s New History, in the 1814 English translation cited by its page numbers, gives the pagan account, and Livius’s article on Maxentius gives the outline of his reign.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–44"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1.26–40"
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Latin panegyrics were not read.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }

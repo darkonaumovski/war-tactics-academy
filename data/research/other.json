@@ -37876,280 +37876,616 @@
       {
         "title": "John Kaye and G. B. Malleson, History of the Indian Mutiny of 1857–8, vol. 4 (London: Longmans, Green, 1898)",
         "url": "https://archive.org/details/kayesmallesonshi04kaye_0",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "George Forrest, A History of the Indian Mutiny, vol. 1 (Edinburgh: Blackwood, 1904; reprint)",
         "url": "https://archive.org/details/historyofindianm01geor",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Charles Metcalfe (trans.), Two Native Narratives of the Mutiny in Delhi (Westminster: Constable, 1898)",
         "url": "https://archive.org/details/in.ernet.dli.2015.211113",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Surendra Nath Sen, Eighteen Fifty-Seven (Delhi: Publications Division, 1957)",
         "url": "https://archive.org/details/dli.csl.7286",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "On 10 May 1857 Indian soldiers of the East India Company’s army at Meerut rose against their officers. The new cartridges, said to be greased with cow and pig fat, had brought old grievances to a head. That night they rode to Delhi. On the morning of the 11th they crossed the bridge of boats and called on Bahadur Shah, the last Mughal, to lead them. The regiments in the city joined them. Europeans and Indian Christians were hunted down, and some fifty prisoners, women and children among them, were killed in the palace a few days later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 71–76"
+            "text": "In May 1857 Indian soldiers of the East India Company’s army at Meerut rose against their officers, and the greased cartridge mattered to the Delhi sepoys as much as to them.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 65–67"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 235–236"
+            "text": "They rode to Delhi, called on Bahadur Shah, the last Mughal, to lead them, and at midnight twenty-one salvoes announced that he had assumed the reins of empire.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 147–148"
+            "text": "Europeans were hunted down, and some fifty prisoners were carried to the palace and executed a few days later.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bahadur Shah was an old man, a poet with a pension and no power. The Company meant to end his title at his death. He told the soldiers that he could not pay them, and gave way by nightfall. His name turned a mutiny into a claim to rule India. For the British, Delhi had to be retaken before the Punjab and the princes drew conclusions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 71–76, 79"
+            "text": "Bahadur Shah was an old man without power, and his officers pressed him again and again to find their pay.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 216"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 71–76"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 222–231"
+            "text": "His name turned a mutiny into a claim to rule India.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 67–69"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 411–412"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 22"
+            "text": "For the British, Delhi had to be retaken: Wilson wrote that it was seven miles round and garrisoned by full 40,000 soldiers they had armed and trained themselves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The British wanted the city and the king. They never had enough men to surround it, so the siege was a siege in name only. The aim of the soldiers in Delhi was to drive the small force off the ridge in front of the walls. Among them were men who hoped to restore the Mughals, men who fought for their religion, and men who wanted their pay.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 81–86, 93–94"
+            "text": "The British wanted the city and the king, but they never had enough men to surround it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 81–86"
+              },
+              {
+                "source": 1,
+                "locator": "p. 150"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 58–59"
+            "text": "The aim of the soldiers in Delhi was to drive the small force off the ridge in front of the walls.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 80–81"
+              },
+              {
+                "source": 0,
+                "locator": "p. 21"
+              }
+            ]
+          },
+          {
+            "text": "They had come, Sen writes, to serve their king and fight for their religion, and pay and promotion mattered little.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 83"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Delhi stood on the west bank of the Jumna inside about eleven kilometres of wall, with the palace and the fort of Selimgarh on the river. A low ridge runs up to the north side of the city. The British held it, with Hindu Rao’s house at the right end as the most exposed post. Between ridge and wall lay gardens and old buildings, among them Ludlow Castle and the Kudsia Bagh, which the defenders left empty.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 79–82, 104"
+            "text": "Delhi stood on the Jumna inside walls seven miles round, with the palace and the fort of Selimgarh on the river.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 77"
+              },
+              {
+                "source": 0,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 12–14"
+            "text": "A low ridge runs up to the north side of the city, and the British held it, with Hindu Rao’s house at the right end as the most exposed post.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 79–80"
+              }
+            ]
+          },
+          {
+            "text": "Between ridge and wall lay gardens and old buildings, among them Ludlow Castle, where a breaching battery was traced five hundred yards from the Kashmir Gate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 12"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 101–104"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The field force had four commanders in turn: Anson and Barnard died of cholera, Reed was too ill, and Archdale Wilson took over in July. It never had 10,000 effective men. More than half of the fighting men in September were Indians: Sikhs, Punjabis, Gurkhas and Pathans. The number of the defenders is unknown; Wilson supposed 40,000. A court of soldiers and officials was set up to govern beside the king. The princes and Bakht Khan, an artillery officer from Bareilly who was made commander in July, got in each other’s way.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 77–78, 80–84, 89–90, 98, 104, 108–109"
+            "text": "The field force had several commanders in turn before Archdale Wilson took over.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 77–78"
+              },
+              {
+                "source": 3,
+                "locator": "p. 87"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 150"
+            "text": "Forrest writes that the effective force at Delhi never amounted to 10,000 men.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 150"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 58–59"
+            "text": "The number of the defenders is unknown; Wilson calculated their strength at 40,000 on the eve of the assault.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 108"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 222–224"
+            "text": "The troops, the princes, the commander-in-chief Bakht Khan and the court all raised funds independently of one another, Sen writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 90"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "After a victory at Badli-ki-Serai on 8 June the British occupied the ridge. A plan to rush the gates a few days later was given up. Major Reid held Hindu Rao’s house with the Sirmur Gurkhas, on the side where the attacks came. The defenders still had the southern road, and mutinied regiments marched in from Bareilly, Nimach and Nasirabad through the summer.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 81–85"
+            "text": "On 8 June the British beat the rebel army at Badli-ki-Serai, five miles from Delhi, taking twenty-six guns, and occupied the ridge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 79"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 21"
+            "text": "A plan to rush the gates was prepared and given up.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 80"
+              }
+            ]
+          },
+          {
+            "text": "The next day the defenders attacked Hindu Rao’s house, where Major Reid commanded.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 81"
+              },
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "For three months the defenders attacked the ridge again and again; Reid counted 26 attacks on his post. John Nicholson came from the Punjab in August with a flying column and on the 25th beat a force sent to catch the siege guns, which arrived early in September. Batteries were built within 150 metres of the wall. On 14 September five columns attacked. Two climbed the breaches. An explosion party blew in the Kashmir Gate for the third under fire that killed or wounded most of its leaders. The fourth was thrown back in the suburbs, and Nicholson was mortally wounded in a lane inside the walls. Six days of fighting from house to house followed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 10–33, 40–48"
+            "text": "For three months the defenders attacked the ridge again and again, and Reid repulsed no fewer than twenty-six attacks between 8 June and 14 September.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 21"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 143–147"
+            "text": "John Nicholson came from the Punjab with a movable column, and everything waited for the siege-train, the batteries and a reconnaissance.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 98"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 84–92, 97–108"
+            "text": "Breaching batteries were built close to the wall, and on 14 September the columns attacked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 12"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 21–30"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 225–231"
+            "text": "An explosion party blew in the Kashmir Gate for one column, the fourth was repulsed in the suburbs, and Nicholson was struck down inside the walls.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 22–33"
+              }
+            ]
+          },
+          {
+            "text": "Days of fighting from house to house followed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 37–48"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 106–108"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Barnard and Wilson were both called timid for not attacking sooner. Sen defends them, since a failure would have cost far more than a delay. The engineers Baird Smith and Taylor chose to assault on the left, where the river covered the flank, after silencing the Mori bastion on the right. After the assault Wilson thought of going back to the ridge, and Baird Smith told him that the ground must be held. On the other side no one used the defeat of the fourth column to strike at the nearly empty British camp.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 82–84, 97–98, 104–107"
+            "text": "Barnard and Wilson were both thought slow, and Sen defends caution, since the stake was nothing less than the empire of India.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 77"
+              },
+              {
+                "source": 3,
+                "locator": "p. 105"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 12–18, 38–40"
+            "text": "The plan of assault was prepared by Baird Smith and his staff, and he persuaded a doubtful Wilson to make it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 105–106"
+              },
+              {
+                "source": 0,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 145–147"
+            "text": "Kaye and Malleson write that Baird Smith sustained Wilson in his hours of depression and urged him to see the matter through.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The arrival of the siege train on about 3 September made an assault possible. In the city money and powder had been running out for weeks. Jiwan Lal’s diary for 5–13 September shows the king told of unpaid troops, orders countermanded by a prince, and arrests of bankers. On the 12th the king was to lead a night attack in person. Thousands waited for him at the Kashmir Gate until midnight, and he did not come.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 222–230"
+            "text": "The arrival of the siege-train made an assault possible.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 98"
+              },
+              {
+                "source": 3,
+                "locator": "p. 101"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–92, 101–104"
+            "text": "In the city money and powder had been running out for weeks, and Jiwan Lal’s diary shows the bankers summoned and the troops demanding their pay.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 215–216"
+              },
+              {
+                "source": 2,
+                "locator": "p. 222"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 10–18"
+            "text": "On the night of the 12th, he writes, upwards of ten thousand Muslims gathered near the Kashmir Gate and waited till midnight for the king, who did not come.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 229"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The palace was taken on 20 September. The assault had cost 1,170 men, about two in nine of those engaged, and the whole siege over 3,800 killed, wounded and missing. The dead of the other side were not counted. Bahadur Shah gave himself up on the promise of his life. The next day the cavalry officer William Hodson took three princes prisoner and shot them himself outside the city gate. Kaye and Malleson think this was unnecessary, and Sen calls it cold-blooded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 37–38, 47–49, 56–59"
+            "text": "The palace was taken, and the assault had cost eleven hundred and four men and sixty-six officers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 38"
+              },
+              {
+                "source": 0,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 146–151"
+            "text": "Sen counts 3,837 British killed, wounded and missing from 30 May to 20 September.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 108"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 106–111"
+            "text": "Bahadur Shah surrendered on Hodson’s assurance that his life would be spared.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 53"
+              }
+            ]
+          },
+          {
+            "text": "Hodson then shot three princes with his own hand; Kaye and Malleson record that many thought it a brutal and unnecessary murder, and Sen calls it cold-blooded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 56"
+              },
+              {
+                "source": 3,
+                "locator": "p. 110"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Mughal dynasty ended with a trial and exile. Twenty-one more princes were hanged, and so were the lords of Ballabhgarh and Jhajjar, who had written to both sides. The soldiers looted the city for weeks, bodies lay in the streets, and the people who were left were driven out. The rebellion went on in Oudh and central India into 1858 and beyond, but it had lost its capital and its emperor.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 107–114"
+            "text": "The Mughal dynasty ended with a trial and exile.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 110–111"
+              },
+              {
+                "source": 0,
+                "locator": "p. 57"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 57–58"
+            "text": "Twenty-one more princes were hanged, and a similar fate befell the lords who had dealt with both sides.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 111"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 147–148"
+            "text": "The soldiers looted the city, and Ghalib wrote mournfully of an ocean of blood.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 114–115"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Numbers without command waste themselves: Sen finds courage on the rebel side everywhere and a plan nowhere. A siege needs heavy guns more than haste. The besieger who holds a small gain through one bad night may find the enemy gone in the morning. A victory followed by killing leaves a memory that outlasts it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 81–83, 94, 105–112"
+            "text": "Numbers without command waste themselves.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 90"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 411–412"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 38–43"
+            "text": "A siege needs heavy guns more than haste.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 98"
+              },
+              {
+                "source": 3,
+                "locator": "p. 77"
+              }
+            ]
+          },
+          {
+            "text": "A victory followed by killing leaves a memory that outlasts it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 110–115"
+              },
+              {
+                "source": 0,
+                "locator": "p. 56"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "British writers of the time called it the Mutiny, and Kaye and Malleson and Forrest tell Delhi as a story of endurance by a few. They speak of cruelty mainly on one side, although Kaye and Malleson print the killing of the princes as a stain. Sen wrote the Indian government’s centenary history. He used the papers of the palace. His conclusion is that what began as a fight for religion ended as a war of independence, but that outside Oudh and Shahabad it lacked the general sympathy that makes a national war. The king’s part is still argued over: a willing leader for his judges, a helpless old man for Sen, who also shows that his household was bargaining with the British from June.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 56–59"
+            "text": "Kaye and Malleson and Forrest tell Delhi as a story of endurance by a few, though Kaye and Malleson call the shooting of the princes one of the most painful episodes of the Mutiny.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 57"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 147–150"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 147–150"
+            "text": "Sen wrote the Indian government’s centenary history from the palace papers, and argues that the rising was not a concerted plan.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 411–412"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 73–76, 95–97, 107–111, 411–412"
+            "text": "The king’s part is still argued over: Sen shows that his household was negotiating with the British to restore his old pension and privileges.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 95"
+              },
+              {
+                "source": 3,
+                "locator": "p. 89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kaye and Malleson worked from officers’ letters and journals, and so did Forrest, who also printed the official papers. Munshi Jiwan Lal, whose diary Metcalfe translated, served the British and reported to them from inside the city, so his view of the rebels is hostile. The second narrative in that volume was not used. No account by a soldier who fought for the king was read. Sen quotes many of the palace papers and is the main source here for the defenders.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kaye and Malleson worked from officers’ letters and journals, and so did Forrest, who also printed the official papers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 1–58"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 140–151"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Munshi Jiwan Lal, whose diary Metcalfe translated, served the British and reported to them from inside the city.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 215–236"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "No account by a soldier who fought for the king was read, and Sen, quoting many of the palace papers, is the main source here for the defenders.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 65–115"
+              }
+            ]
           }
         ]
       }
@@ -38219,301 +38555,750 @@
       {
         "title": "Kim Busik, Samguk Sagi (1145), book 44, life of Eulji Mundeok, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B744",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Kim Busik, Samguk Sagi (1145), book 20, annals of King Yeongyang of Goguryeo, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98/%E5%8D%B720",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Book of Sui (seventh century), book 61, life of Yuwen Shu, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B761",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Book of Sui (seventh century), book 60, lives of Yu Zhongwen and Duan Wenzhen, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B760",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Book of Sui (seventh century), book 81, account of Goguryeo, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B781",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Choi Jin Yeoul, “The Recruitment of Soldiers and Transportation of Military Supplies of the Goguryo-Sui War in 612”, International Journal of Glocal Language and Literary Studies 18 (2024), abstract",
         "url": "https://journal.kci.go.kr/glocal/archive/articleView?artiId=ART003156510",
-        "publisher": "Korea Citation Index"
+        "publisher": "Korea Citation Index",
+        "kind": "scholarship"
       },
       {
         "title": "Homer B. Hulbert, History of Korea, vol. 1 (1905), ed. Clarence Norwood Weems",
         "url": "https://archive.org/details/in.ernet.dli.2015.500099",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Goguryeo held the north of Korea and the land east of the Liao river. When the Sui dynasty united China in 589 it became the neighbour of an empire that expected its rulers to pay homage. A Sui expedition in 598 was ruined by floods, hunger and sickness. In 607 Emperor Yang found envoys of Goguryeo in the tent of a Turkic khagan, and he ordered their king to come to his court. The king did not come.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Goguryeo held the north of Korea and the land east of the Liao river, and when the Sui dynasty united China it became the neighbour of an empire that expected its rulers to pay homage.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              },
+              {
+                "source": 6,
+                "locator": "p. 86"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Hulbert writes that the emperor withdrew the king’s title in 598 and sent an army of 300,000 men, which came to grief.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 86"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "pp. 86–88"
+            "text": "Choi writes that in 607 Emperor Yang found envoys of Goguryeo at the camp of the Turkic khagan and decided to invade, and the Book of Sui records his order that the king come to court.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "abstract"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
+          },
+          {
+            "text": "The king did not come.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Yang had dug a canal to the north, bought war horses and gathered grain near the frontier for several years. His edict at the start of 612 accused Goguryeo of raiding with the Khitan and the Mohe and of blocking the envoys of others. South of Goguryeo, Baekje asked him to attack and promised to help. It was meanwhile in touch with Goguryeo and waited to see who would win.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Choi writes that the emperor dug the northern waterway of the Grand Canal in 608 to carry war supplies, and bought war horses and trained his subjects in 610.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "His edict at the start of 612 accused Goguryeo of raiding with the Khitan and the Mohe.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
+          },
+          {
+            "text": "South of Goguryeo, Baekje asked him to attack and promised to help, while keeping in touch with Goguryeo.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The emperor meant to bring the king of Goguryeo to submission and to do it with a display of force that nobody could resist. The columns were to meet at Pyongyang. A dying general, Duan Wenzhen, wrote to him that the capital should be rushed by land and sea before the autumn rains, that offers of surrender should not be trusted, and that the other towns would then fall by themselves. Goguryeo had to hold its fortresses until the invaders ran out of food.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "The emperor meant to bring the king of Goguryeo to submission, and the columns were to meet at Pyongyang.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Duan Wenzhen"
+            "text": "A dying general, Duan Wenzhen, wrote to him that the capital should be rushed by land and sea before the rains, that offers of surrender should not be trusted, and that the other towns would then fall by themselves.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Duan Wenzhen"
+              }
+            ]
+          },
+          {
+            "text": "Goguryeo had to hold its fortresses until the invaders ran out of food.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The invaders had to cross the Liao, pass a belt of walled towns, cross the Yalu and then the Salsu before they came to Pyongyang. The Salsu is identified with the Cheongcheon river. Weems, who edited Hulbert’s history, corrects its distance from Pyongyang to about 200 li, where Hulbert had 30. The rains of summer closed the roads, and there was no grain to be had between the rivers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "The invaders had to cross the Liao, pass a belt of walled towns, cross the Yalu and then the Salsu before they came to Pyongyang.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Duan Wenzhen"
+            "text": "The Sui armies crossed the Salsu and camped thirty li from Pyongyang, against the hills.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "pp. 88–91 and the editor’s note"
+            "text": "There was no food to be had between the rivers, and the soldiers had to carry their own.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              },
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The histories give the Sui host 1,133,800 men in twenty-four armies, called two million, with twice as many carriers. Nine armies of 305,000 men went on to the Yalu. Yuwen Shu was the senior man among them, but the emperor had told the generals to take their orders from Yu Zhongwen, whom he thought a planner. King Yeongyang’s minister Eulji Mundeok led the defence. No source gives his numbers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "The histories give the Sui host 1,133,800 men, called two million, with twice as many carriers.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Nine armies of 305,000 men went on to the Yalu.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Yu Zhongwen"
+            "text": "Yuwen Shu was the senior man among them, but the emperor had told the generals to take their orders from Yu Zhongwen.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Yu Zhongwen"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "King Yeongyang’s minister Eulji Mundeok led the defence, and no source gives his numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The army left the region of modern Beijing one division a day, and the columns stretched for 960 li. At the Liao the first pontoon bridges were too short and the men who jumped ashore were killed. A second attempt succeeded, and Liaodong city was besieged. Lai Huer brought a fleet across the sea to the river below Pyongyang. The nine armies gathered on the west bank of the Yalu.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "The army set out one division a day, and the columns stretched for 960 li.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At the Liao the first bridges were too short, and the men who jumped ashore were killed; a second attempt succeeded, and Liaodong city was besieged.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
+          },
+          {
+            "text": "Lai Huer brought a fleet across the sea towards Pyongyang.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
+          },
+          {
+            "text": "The nine armies gathered on the west bank of the Yalu.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Each man and horse had been given food for a hundred days, together with armour, weapons and tents. The load was too heavy, and although the penalty was death the soldiers buried their grain under the tents. Halfway to the Yalu the food was nearly gone. Eulji came into the camp to offer surrender and to look around. When he had gone back the generals followed him. He met them, lost and drew off, seven times in one day. They crossed the Salsu and camped thirty li from Pyongyang. He offered surrender again; Yuwen Shu took the offer and turned back in a square. At the Salsu, when half the army was over, Goguryeo struck the rear. General Xin Shixiong was killed, and the rest ran.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "Each man and horse had been given food for a hundred days, together with armour, weapons and tents, and Choi stresses that each man was ordered to carry his own.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The load was too heavy, and although the penalty was death the soldiers buried their grain under the tents, so that halfway to the Yalu the food was nearly gone.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Eulji came into the camp to offer surrender and to look around, and when he had gone back the generals followed him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Yu Zhongwen"
+            "text": "He met them, lost and drew off, seven times in one day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
+          },
+          {
+            "text": "They crossed the Salsu and camped thirty li from Pyongyang; he offered surrender again, and Yuwen Shu took the offer and turned back in a square.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              }
+            ]
+          },
+          {
+            "text": "At the Salsu, when half the army was over, Goguryeo struck the rear, General Xin Shixiong was killed, and the rest ran.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yu Zhongwen had a secret order to seize the king or Eulji if either came to him. An official sent to receive surrenders, Liu Shilong, objected, and Eulji was allowed to leave. Yuwen Shu wanted to turn back at the Yalu for lack of food. Yu asked how he would face the emperor if he could not beat a small enemy with a hundred thousand men, and won the argument. Lai Huer had not waited for the land army: against his deputy’s advice he rushed at Pyongyang with his best men and was ambushed inside the outer wall.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "Yu Zhongwen"
+            "text": "Yu Zhongwen had a secret order to seize the king or Eulji if either came to him, but an official sent to receive surrenders, Liu Shilong, objected, and Eulji was allowed to leave.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Yu Zhongwen"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Yuwen Shu wanted to turn back at the Yalu for lack of food, and Yu asked how he would face the emperor if he could not beat a small enemy.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Yu Zhongwen"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
-          },
-          {
-            "source": 0
+            "text": "Lai Huer had not waited for the land army: he rushed at Pyongyang with his best men and was ambushed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Yang had ordered that no general should act without reporting to him and that any offer to surrender must be accepted. Whenever a wall of Liaodong was about to fall the defenders offered to yield, and had repaired it by the time an answer came. The summer passed that way. The campaign was lost in substance when the nine armies went over the Yalu without food; the river crossing turned a retreat into a rout.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Yang had ordered that no general should act without reporting to him and that any offer to surrender must be accepted.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "Whenever a wall of Liaodong was about to fall the defenders offered to yield, and had repaired it by the time an answer came.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The campaign was lost in substance when the nine armies went over the Yalu without food, and the river crossing turned a retreat into a rout.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The fugitives covered 450 li to the Yalu in a day and a night. Wang Rengong held off the pursuit for a time, and one of the nine armies, Wei Wensheng’s, came back whole. The histories say that of 305,000 men 2,700 returned to Liaodong. The stores and engines were lost. The fleet left when it heard the news, and the emperor ordered the retreat the day after the defeat is recorded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "The fugitives covered 450 li to the Yalu in a day and a night.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Wang Rengong held off the pursuit for a time, and Wei Wensheng’s army came back whole.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The histories say that of 305,000 men 2,700 returned to Liaodong.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              }
+            ]
+          },
+          {
+            "text": "The fleet left when it heard the news, and the emperor ordered the retreat.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "All that Sui had to show was a strip of land west of the Liao. Liu Shilong and Yu Zhongwen were blamed; Yu died of it, while Yuwen Shu was forgiven within a year. Yang came again in 613 and had to leave when Yang Xuangan rebelled behind him, and again in 614, when Goguryeo was tired enough to send back a deserter and speak of submission. The king still did not come to court. By then rebellions had broken out all over China, and the dynasty did not survive them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Liu Shilong and Yu Zhongwen were blamed, while Yuwen Shu was forgiven.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Yu Zhongwen"
+              },
+              {
+                "source": 2,
+                "locator": "Yuwen Shu"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Yang came again the next year and had to leave when Yang Xuangan rebelled behind him, and again the year after, when Goguryeo spoke of submission.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang years 24–25"
+              },
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Yu Zhongwen"
-          },
-          {
-            "source": 1,
-            "locator": "Yeongyang years 23–25"
+            "text": "The king still did not come to court, and the dynasty did not survive the rebellions that followed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              },
+              {
+                "source": 3,
+                "locator": "the historians’ comment"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army can carry only what its men can carry, and orders do not change the weight. A commander who must ask permission gives the enemy time. A string of small victories may be the enemy’s plan. A river in the rear is most dangerous when the army is divided by it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "An army can carry only what its men can carry, and orders do not change the weight.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A commander who must ask permission gives the enemy time.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "A string of small victories may be the enemy’s plan, and a river in the rear is most dangerous when the army is divided by it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The number of 1,133,800 is exact and hard to believe, and 2,700 survivors out of 305,000 hardly easier. Choi takes the great host as recorded and asks where the men and food came from; his answer is that the carriers worked mostly inside Sui territory, so that the last stage fell on the soldiers’ backs. Kim Busik gave the credit to one man. The historians of the next dynasty wrote that a great tree was about to fall, and that the generals were not to blame. A popular story that Eulji dammed the river and let the water loose is in none of the texts read here; they speak only of an attack on an army half across.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The number of 1,133,800 is exact and hard to believe, and 2,700 survivors out of 305,000 hardly easier.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "the historian’s comment"
+            "text": "Choi takes the great host as recorded, counts 2,267,600 carriers, and concludes that they worked mostly inside Sui territory, so that the last stage fell on the soldiers’ backs.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "abstract"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "the historians’ comment"
+            "text": "The historians of the Book of Sui wrote that a great tree was about to fall, and that the generals were not to blame.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "the historians’ comment"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Yeongyang year 23 (612)"
+            "text": "A popular story that Eulji dammed the river is in none of the texts read here; they speak only of an attack on an army half across.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              },
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 6,
+                "locator": "p. 91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "No account written in Goguryeo survives. The Book of Sui was compiled in China in the next generation, under the dynasty that replaced the Sui. The Samguk Sagi was written in Korea more than five centuries later. Its story follows the Chinese one almost sentence by sentence and turns “the enemy” into “our army”; it has the poem in which Eulji told Yu to be content with what he had won, which the Chinese history also gives. The two are therefore one tradition and not two witnesses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "No account written in Goguryeo survives: the Book of Sui was compiled in China under the dynasty that replaced the Sui, and the Samguk Sagi in Korea more than five centuries later.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Goguryeo"
+              },
+              {
+                "source": 1,
+                "locator": "Yeongyang year 23 (612)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Korean story follows the Chinese one closely, and gives the poem in which Eulji told Yu to be content with what he had won, which the Chinese history also gives.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 3,
+                "locator": "Yu Zhongwen"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The two are therefore one tradition and not two witnesses, and Hulbert retells it in English.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Eulji Mundeok"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 88–91"
+              }
+            ]
           }
         ]
       }
@@ -38583,320 +39368,692 @@
       {
         "title": "Yuan Shi, the history of the Yuan dynasty (1370), book 208, account of Japan, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7208",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi (1370), book 165, life of Zhang Xi, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7165",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi (1370), book 154, life of Hong Dagu, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7154",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi (1370), book 11, annals of Kublai Khan for 1280–1281, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7011",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Nakaba Yamada, Ghenko, the Mongol Invasion of Japan (London: Smith, Elder, 1916)",
         "url": "https://archive.org/details/ghenkomongolinva00yamarich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "James Murdoch, A History of Japan, vol. 1 (third impression, London: Routledge & Kegan Paul, 1949)",
         "url": "https://archive.org/details/murdoch-a-history-of-japan-v-1",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Thomas D. Conlan, Scrolls of the Mongol Invasions of Japan, with the scrolls of Takezaki Suenaga",
         "url": "https://digital.princeton.edu/mongol-invasions/",
-        "publisher": "Princeton University"
+        "publisher": "Princeton University",
+        "kind": "scholarship"
       },
       {
         "title": "Haruko Wakabayashi, review of Thomas Conlan, In Little Need of Divine Intervention, Japanese Journal of Religious Studies 31/1 (2004)",
         "url": "https://nirc.nanzan-u.ac.jp/journal/6/article/1142/pdf/download",
-        "publisher": "Nanzan Institute for Religion and Culture"
+        "publisher": "Nanzan Institute for Religion and Culture",
+        "kind": "scholarship"
       },
       {
         "title": "Mark Staniforth, “The original kamikaze: Kublai Khan’s invasion shipwreck found?” (4 November 2011)",
         "url": "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
-        "publisher": "The Conversation"
+        "publisher": "The Conversation",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1266 Kublai Khan, ruler of the Mongols and of north China, wrote to the king of Japan to ask for friendly relations and added that nobody would wish to use arms. No answer came from Japan, where the regent Hōjō Tokimune soon led the shogunate at Kamakura. In the autumn of 1274 an army of Mongols, Chinese and Koreans took the islands of Tsushima and Iki, landed at Hakata, fought for a day and sailed away. The Yuan history says that its troops were in disorder and had shot all their arrows.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In 1266 Kublai Khan, ruler of the Mongols and of north China, wrote to the king of Japan to ask for friendly relations and added that nobody would wish to use arms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 507–510"
+            "text": "No answer came from Japan, where the shogunate at Kamakura led the defence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 505–510"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 133–135"
+            "text": "In the autumn of 1274 an army of Mongols, Chinese and Koreans took the islands of Tsushima and Iki, landed at Hakata and sailed away, and the Yuan history says that its troops were in disorder and had shot all their arrows.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 507–512"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Yuan envoys sent in 1275 were put to death in Japan, and the news reached Kublai’s court in 1280. By then he had conquered the Song empire in the south, which gave him its ships and its soldiers. Officers in Korea begged to attack at once; he waited until the southern fleet could be used. Goryeo, the Korean kingdom that had submitted to the Mongols, built ships and gave men and grain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yuan envoys sent to Japan were put to death, and by then Kublai had conquered the Song empire in the south, which gave him its ships and soldiers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 3,
+                "locator": "Zhiyuan 17–18 (1280–1281)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In 1275 the Korean king protested that it was impossible for him to equip another fleet, but by 1279 things in the peninsula had changed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 517"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 515–518"
+            "text": "Goryeo, the Korean kingdom that had submitted to the Mongols, built ships and gave men and grain.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 517"
+              },
+              {
+                "source": 2,
+                "locator": "Hong Dagu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Yuan generals were to land in Kyushu, take the government seat at Dazaifu and make Japan a subject country. Kublai told them before they left that he had heard it said that one takes a country to have its people and land, and that land was useless if the people were all killed. He was worried, he added, that they would not agree among themselves. The Japanese wanted to keep them off the beaches.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Yuan generals were to land in Kyushu and make Japan a subject country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 3,
+                "locator": "Zhiyuan 17–18 (1280–1281)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Kublai told them before they left that one takes a country to have its people and land, and that land was useless if the people were all killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 515–519"
+            "text": "He was worried, he added, that they would not agree among themselves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese wanted to keep them off the beaches.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 133"
+              },
+              {
+                "source": 5,
+                "locator": "p. 519"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Hakata Bay opens to the north-west on the coast of Kyushu, with the spit of Shiga and the island of Noko at its mouth. Along its shore the warriors of the island had built a stone wall after 1275, each landholder answering for a length in proportion to his land. West of the bay the coast is broken into islands and inlets. The Yuan command chose Hirado as an anchorage because a Japanese crew blown ashore had told them that it was not defended. Takashima lies near it, at the entrance of Imari Bay.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 133, 174"
+            "text": "Hakata Bay opens to the north-west on the coast of Kyushu.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–520"
+              },
+              {
+                "source": 4,
+                "locator": "p. 174"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 519–522"
+            "text": "Along its shore the warriors of the island had built a stone wall, each landholder answering for a length in proportion to his land.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 133"
+              },
+              {
+                "source": 5,
+                "locator": "p. 519"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Yuan command chose Hirado as an anchorage on the word of a Japanese crew blown ashore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 5,
+                "locator": "p. 519"
+              }
+            ]
+          },
+          {
+            "text": "Takashima lies near it, at the entrance of Imari Bay.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 521"
+              },
+              {
+                "source": 8
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Two fleets were to act together. The eastern one sailed from Korea with Xindu, Hong Dagu and the Korean general Kim Bang-gyeong: 40,000 men in Hong’s biography, of whom Goryeo gave 10,000 soldiers, 15,000 sailors and 900 ships. The southern fleet under Fan Wenhu brought 100,000 men of the former Song from the ports of China. The Japanese had the vassals of Kyushu under the Shōni, Ōtomo, Shimazu, Kikuchi and other families, with help from farther east. Their number is not known.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Two fleets were to act together: the eastern one sailed from Korea with Xindu, Hong Dagu and the Korean general Kim Bang-gyeong, forty thousand men in the Yuan history, with nine hundred ships.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Hong Dagu"
+              },
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Murdoch counts 15,000 Korean troops and 8,000 Korean sailors for the nine hundred craft.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 507"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 179–182"
+            "text": "The southern fleet under Fan Wenhu brought a hundred thousand men of the former Song from the ports of China.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 3,
+                "locator": "Zhiyuan 17–18 (1280–1281)"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 518–520"
+            "text": "The Japanese had the vassals of Kyushu under their great families, with help from farther east, and their number is not known.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–520"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 179–182"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The two fleets had agreed to meet at Iki. The commander-in-chief, Alaqan, fell ill and was replaced by Atahai just as the southern fleet was due to leave. The eastern fleet did not wait. It attacked Tsushima and Iki and came to the bay in June. The defenders stood behind the wall from Imazu round the bay, and other bands watched the coast on both sides.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The commander-in-chief, Alaqan, fell ill and was replaced by Atahai just as the southern fleet was due to leave.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 3,
+                "locator": "Zhiyuan 17–18 (1280–1281)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The eastern fleet did not wait, attacked Tsushima and Iki, and came to the bay.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 518–520"
+              },
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 518–520"
-          },
-          {
-            "source": 4,
-            "locator": "pp. 179–183"
+            "text": "The defenders stood behind the wall that ran right round the bay.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 519"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 179–183"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The eastern fleet seized Shiga and Noko and could get no farther. Japanese warriors rowed out in small boats, let down their masts as bridges and fought on the decks. Kōno Michiari took a ship in this way with a wounded shoulder. The Mongols chained their ships together and shot from high frames. About fifty days went by. The southern fleet arrived in parts and lay off Hirado and Takashima. In the middle of August a typhoon struck. The Yuan history puts it on the first day of the eighth month, and Murdoch on 14–15 August. Ships were smashed against one another in the mouth of the bay.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 180–194"
+            "text": "The eastern fleet could get no farther than the edge of the bay.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–520"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 518–522"
+            "text": "Japanese warriors went out against the ships, and Kōno Michiari kept on worrying the invaders till the end.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 520"
+              },
+              {
+                "source": 4,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Yamada has the fleet range itself in a cordon, each vessel linked to the next with an iron chain.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 185"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The southern fleet came up and lay off Hirado and Takashima.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–521"
+              }
+            ]
+          },
+          {
+            "text": "Murdoch dates the great storm to 14–15 August, fifty-two days after the landing, while the Yuan history puts it on the first day of the eighth month.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 519"
+              },
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The eastern generals attacked before the other fleet had come and lost surprise and strength. The southern command changed the meeting place on the word of castaways. Zhang Xi, one of its generals, built a camp ashore and anchored his ships fifty paces apart so that they should not strike each other. Most of the others lay close together. After the storm he wanted to fight on with the men who were left. Fan Wenhu said that he would answer for it at court, and left.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The eastern generals attacked before the other fleet had come and lost surprise and strength.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 518–521"
+              },
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Zhang Xi, one of the southern generals, built a camp ashore and anchored his ships fifty paces apart so that they should not strike each other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 518–521"
+            "text": "After the storm he wanted to fight on, and Fan Wenhu refused and left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              },
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The wall and the raids by boat kept the invaders at sea for the whole summer, where the typhoon found them. Without the defence there would have been a camp and a harbour to shelter in. Without the storm there were still two large armies on the coast, and nobody can say what they would have done. When the generals sailed off in the sound ships the campaign was over.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "pp. 519–522"
+            "text": "The wall and the raids kept the invaders at sea for the whole summer, where the typhoon found them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–522"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Without the storm there were still two large armies on the coast, and nobody can say what they would have done.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 521–522"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "When the generals sailed off in the sound ships the campaign was over.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Yuan history says that Fan and the others took the best ships and left more than 100,000 men below the hills. The soldiers chose a centurion named Zhang as their leader and cut wood for boats. On the seventh day of the month the Japanese came. Many were killed, and twenty or thirty thousand were taken to an island and sorted: Mongols, Koreans and northern Chinese were put to death, the southerners were kept as slaves. The story comes from Yu Chang, a soldier who got home. Korean records count about 8,000 men of their own as lost.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Yuan history says that Fan and the others took the best ships and left the soldiers below the hills.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 521–522"
+            "text": "The soldiers chose a centurion named Zhang as their leader and cut wood for boats, but on the seventh day the Japanese came.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
+          },
+          {
+            "text": "Twenty or thirty thousand were taken prisoner: Mongols, Koreans and northern Chinese were put to death, and the southerners were kept as slaves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
+          },
+          {
+            "text": "The story comes from Yu Chang, a soldier who got home.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Kublai ordered new ships and gave the plan up in 1286, when he told his ministers that Japan had never attacked him and that the war in Đại Việt came first. Japan did not know this and kept its guard on the coast into the next century. There was no conquered land from which to reward the warriors. Temples and shrines claimed that their prayers had brought the wind and were paid better than the men who had fought, and Murdoch dates the decline of the Hōjō from that quarrel.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kublai ordered new ships, but when Nayan’s revolt broke out in 1286 his attention was fully engaged at home.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 523"
+              },
+              {
+                "source": 3,
+                "locator": "Zhiyuan 17–18 (1280–1281)"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 523–526"
+            "text": "Murdoch writes that the great wind of August 1281 did more than wreck the armada, and that the question of rewarding services against the invaders shook the Hōjō.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 525–526"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Two forces that must act together should not depend on a meeting place at sea. A coast can be defended by making the landing slow. A fleet that cannot use a harbour is at the mercy of the season. Spacing the ships cost Zhang Xi nothing and saved his division.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Two forces that must act together should not depend on a meeting place at sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 518–521"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A coast can be defended by making the landing slow.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 519–520"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 518–522"
+            "text": "Spacing the ships cost Zhang Xi nothing and saved his division.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "For centuries the story was that the gods had sent the wind. Yamada in 1916 still told it as a “divine tempest”. Conlan argues from the documents and from the scrolls of Takezaki Suenaga that the Japanese had fought the Mongols to a standstill and had little need of it, and that both armies were smaller than the tradition says. Wakabayashi, reviewing him, notes that Sugiyama Masaaki accepts large numbers for 1274 and yet agrees about the hard fighting. The figures for 1281 come from the losing side’s orders. The Yuan history itself contradicts them: it speaks of 100,000 men lost and three who came home, and in another book of 4,000 saved by Zhang Xi from one island.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 6
+            "text": "For centuries the story was that the gods had sent the wind, and Yamada still told it as a divine tempest.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 191–193"
+              }
+            ]
           },
           {
-            "source": 7,
-            "locator": "pp. 211–212"
+            "text": "Conlan argues from the documents and from the scrolls of Takezaki Suenaga that the Japanese had little need of divine intervention.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 7,
+                "locator": "p. 211"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 188–194"
+            "text": "Wakabayashi, reviewing him, notes that Sugiyama Masaaki accepts large numbers for the first invasion and yet agrees about the hard fighting.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The Yuan history itself contradicts its own figures, speaking of a hundred thousand men lost in one place and of four thousand saved by Zhang Xi in another.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Yuan Shi was put together in 1370 under the next dynasty from court records, and it is hard on the generals. Suenaga had scrolls painted of what he did in both invasions; they were seen here through Conlan’s site and Wakabayashi’s review and not read in full. Yamada collected Japanese traditions for English readers during the First World War and does not separate legend from record. Murdoch is more careful and says plainly where the evidence stops. Staniforth reports the wreck found off Takashima in 2011, with its keel, bricks, stone anchors and round shot. Korean accounts were reached through Murdoch.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Yuan Shi was put together under the next dynasty from court records, and it is hard on the generals.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "account of Japan"
+              },
+              {
+                "source": 1,
+                "locator": "Zhang Xi"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Suenaga’s scrolls were seen here through Conlan’s site and Wakabayashi’s review and not read in full.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 7,
+                "locator": "pp. 211–212"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Yamada collected Japanese traditions for English readers and does not separate legend from record, while Murdoch is more careful.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 133–194"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 505–526"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 8
+            "text": "Staniforth reports the wreck found off Takashima by archaeologists of the University of the Ryukyus.",
+            "refs": [
+              {
+                "source": 8
+              }
+            ]
           }
         ]
       }
@@ -38971,309 +40128,671 @@
       {
         "title": "Ngô Sĩ Liên, Đại Việt sử ký toàn thư (1479), basic annals, book 5, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%94",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi, the history of the Yuan dynasty (1370), book 209, account of Annam, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7209",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi (1370), book 166, life of Fan Ji, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7166",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Yuan Shi (1370), book 129, life of Abachi, in classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7129",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Mark Staniforth, “The original kamikaze: Kublai Khan’s invasion shipwreck found?” (4 November 2011), with a report on the survey at the Bạch Đằng",
         "url": "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
-        "publisher": "The Conversation"
+        "publisher": "The Conversation",
+        "kind": "reference"
       },
       {
         "title": "Heather Pringle, “The Khan’s Lost Fleet”, Archaeology 62/4 (July/August 2009)",
         "url": "https://archive.archaeology.org/0907/underwater/vietnam.html",
-        "publisher": "Archaeological Institute of America"
+        "publisher": "Archaeological Institute of America",
+        "kind": "reference"
       },
       {
         "title": "Constantin d’Ohsson, Histoire des Mongols, vol. 2 (The Hague and Amsterdam: Van Cleef, 1834), in French",
         "url": "https://archive.org/details/histoiredesmongo02ohss",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "“Ancient war trap shows great campaign by Trần army in 13th century”, 26 December 2019",
         "url": "https://vietnamnews.vn/life-style/570377/ancient-war-trap-shows-great-campaign-by-tran-army-in-13th-century.html",
-        "publisher": "Viet Nam News"
+        "publisher": "Viet Nam News",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Trần dynasty had ruled Đại Việt, the north of modern Vietnam, since the 1220s. A Mongol army came through from Yunnan in the winter of 1257–1258 and was driven off within weeks. In 1285 Prince Toghan, a son of Kublai Khan, invaded in strength and drove the court from Thăng Long. By summer his army was sick and scattered, one of his generals, Sogetu, was dead, and he got back to China with heavy loss.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1257–1258, 1285"
+            "text": "The Trần dynasty ruled Đại Việt, the north of modern Vietnam, and a Mongol army that came through from Yunnan in the winter of 1257–1258 was driven off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1257–1258"
+              },
+              {
+                "source": 6,
+                "locator": "p. 445"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "pp. 445–447"
+            "text": "In 1285 Prince Toghan, a son of Kublai Khan, invaded in strength and drove the court from Thăng Long.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1285"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 445–447"
+              }
+            ]
+          },
+          {
+            "text": "By summer his army was sick and scattered, and he got back to China with heavy loss.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1285"
+              },
+              {
+                "source": 6,
+                "locator": "p. 447"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Kublai gave up a new attack on Japan in order to punish Đại Việt. He proclaimed Trần Ích Tắc, a prince who had surrendered to the Mongols, king of the country. Emperor Trần Nhân Tông and his father, who had retired in his favour, asked their kinsman Trần Quốc Tuấn, known as Trần Hưng Đạo, what to expect. The country had been at peace for a long time before 1285, he answered; now the soldiers knew war and the enemy feared the journey.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1286"
+            "text": "Kublai gave up a new attack on Japan in order to punish Đại Việt, and proclaimed a Trần prince who had surrendered to the Mongols king of the country.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1286"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 6,
-            "locator": "pp. 447–448"
+            "text": "The emperor and his father asked their kinsman Trần Hưng Đạo what to expect, and he answered that the country had been at peace too long before 1285, but that now the soldiers knew war and the enemy feared the journey.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1286"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Toghan was to take the capital, capture the ruler and set up an obedient king. A grain fleet was to feed him, so that he would not depend on the country as in 1285. The Vietnamese plan was to keep the court and the army out of reach, take away the food and catch the invaders when they left.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Toghan was to take the capital and set up an obedient king, and a grain fleet was to feed his army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1286–1288"
-          },
-          {
-            "source": 3
+            "text": "The Vietnamese plan was to keep the court and the army out of reach, take away the food and catch the invaders when they left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287–1288"
+              },
+              {
+                "source": 3,
+                "locator": "Abachi"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Bạch Đằng was one of the mouths of the Red River system, near the present Hải Phòng and Quảng Yên. It was the way from the delta to the sea and to China. The tide there runs far up the river and falls fast. Archaeologists who surveyed it from 2008 found that the estuary was larger in the thirteenth century, with islands that could serve as part of a barrier. Fields now cover some of the stakes. More were dug up in 2019 at Cao Quỳ, on the Hải Phòng side, and radiocarbon puts them between 1270 and 1430.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The Bạch Đằng was one of the mouths of the Red River system, near the present Hải Phòng and Quảng Yên, and the way from the delta to the sea and to China.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The tide there runs far up the river and falls fast, and the annals say the ebb was very swift.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Archaeologists mapping the stake field found that the Vietnamese had used islands and other natural obstacles as part of the barrier, and that some of the stakes now lie under rice fields.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1288"
+            "text": "More stakes have since been dug up at Cao Quỳ, on the Hải Phòng side, Vietnam News reports.",
+            "refs": [
+              {
+                "source": 7
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Yuan history gives Toghan 70,000 men of three Chinese provinces, 500 ships, 6,000 men from Yunnan and 15,000 Li from Hainan. The Vietnamese annals speak of 500,000 ordered and 300,000 who came. Omar and Fan Ji commanded the fleet, and Zhang Wenhu the transports. Trần Hưng Đạo had the supreme command over the princes and their troops. When ministers wanted a larger levy he replied that quality counted and not numbers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Yuan history gives Toghan seventy thousand men of three provinces, five hundred ships, six thousand men from Yunnan and Li troops from Hainan.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1286–1287"
+            "text": "The Vietnamese annals speak of a far larger host, in the hundreds of thousands.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Omar and Fan Ji commanded the fleet, and Zhang Wenhu the transports carrying grain.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
+          },
+          {
+            "text": "Trần Hưng Đạo had the supreme command over the princes and their troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287–1288"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Toghan crossed the border late in 1287 in two columns. The fleet came along the coast and beat a Vietnamese squadron. Everyone met at Vạn Kiếp, east of the capital. Zhang Wenhu’s grain ships followed behind the war fleet, out of its protection. Trần Khánh Dư, who had just been beaten at Vân Đồn and was about to be arrested for it, asked for two or three days’ grace and waited for them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Toghan crossed the border late in 1287, and his columns and fleet met at Vạn Kiếp, east of the capital.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              },
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1287"
+            "text": "Zhang Wenhu’s grain ships followed behind the war fleet, out of its protection.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Trần Khánh Dư, who had just been beaten at Vân Đồn, waited for them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Khánh Dư destroyed the convoy. The Yuan history says that Zhang Wenhu threw his grain into the sea and escaped to Hainan. Toghan took the capital in the first weeks of 1288 and found the ruler gone. His columns seized rice in the country, but not enough to stay. Omar searched the coast for the grain ships in vain. In the second month the generals decided to go home, the army by land and the fleet by the Bạch Đằng. Hưng Đạo had stakes driven into the river bed and hid them under brushwood. On the eighth day of the third lunar month small boats challenged the fleet at high water and fled. It followed. The water fell, and the ships stuck fast.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1287–1288"
+            "text": "Khánh Dư destroyed the convoy, and the Yuan history says that Zhang Wenhu lost his grain and escaped to Hainan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287"
+              },
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Toghan took the capital and found the ruler gone, and his columns could not find enough rice to stay.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The generals decided to go home, the army by land and the fleet by the Bạch Đằng.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Hưng Đạo had stakes driven into the river bed and hid them under brushwood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
+          },
+          {
+            "text": "Small boats challenged the fleet at high water and fled, the fleet followed, and when the water fell the ships stuck fast.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Abachi, one of Toghan’s generals, warned him early that the enemy had left his nest in order to wait until they were tired, and that northern soldiers would fall sick in spring. The others trusted the offers of surrender that kept coming, and time was lost. Khánh Dư let some prisoners go so that they should tell the Yuan camp about the lost grain. Hưng Đạo chose a place and an hour at which the tide would do half the work.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Abachi, one of Toghan’s generals, warned him that the enemy had left his nest to wait until they were tired, and that northern soldiers would fall sick in spring.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Abachi"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1287–1288"
+            "text": "Khánh Dư let some prisoners go so that they should tell the Yuan camp about the lost grain.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Hưng Đạo chose a place and an hour at which the tide would do half the work.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of the grain fleet ended the invasion before the battle: without it Toghan could not stay. On the river the turn came with the tide. Fan Ji’s ship was aground, enemy boats closed in, and arrows fell like rain. He fought from about six in the morning to about six in the evening.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The loss of the grain fleet ended the invasion before the battle: without it Toghan could not stay.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1287–1288"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0,
-            "locator": "1288"
+            "text": "On the river the turn came with the tide: Fan Ji’s ship was aground, enemy boats closed in, and he fought from dawn until dusk, from the hour mao to the hour you.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The fleet was destroyed or taken. The annals count more than 400 ships captured and say that the river ran red. Fan Ji was wounded, jumped into the water, was pulled out with hooks and killed. Omar was taken alive to the retired emperor, who gave him wine and talked with him. Toghan’s army fought its way out by land through mountain passes held against it. Abachi died of three poisoned arrows.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1288"
+            "text": "The annals count more than four hundred ships captured and say that the river ran red.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Fan Ji was wounded, jumped into the water, was pulled out with hooks and killed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Omar was taken alive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Toghan’s army fought its way out by land, and Abachi died of three poisoned arrows.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Abachi"
+              },
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Trần Nhân Tông sent an envoy with excuses and a golden statue in his place, and prisoners were sent back. Omar’s ship sank on the way: on Hưng Đạo’s advice divers had been put among the crew and bored through its hull. Kublai banished Toghan from court. He was preparing another expedition when he died in 1294, and his successor called it off. In Đại Việt famine came in 1290 and 1291, two hungry years in which people sold their children.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1288–1294"
+            "text": "Trần Nhân Tông sent an envoy with excuses and a golden statue in his place, and prisoners were sent back.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1289"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The annals tell how Omar’s ship sank on the way, its hull bored through by divers put among the crew.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1289"
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "pp. 448–449"
+            "text": "Kublai planned another expedition, which ended with his death.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 448–449"
+              }
+            ]
+          },
+          {
+            "text": "In Đại Việt famine followed, and people sold their children.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1290–1291"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Supplies that travel alone are the enemy’s best target. Taking a capital means little when the government can move. A retreat has to be protected at the places where the army is tied to one road or one channel. Local knowledge of water and season can outweigh numbers.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Supplies that travel alone are the enemy’s best target.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1287"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1287–1288"
+            "text": "Taking a capital means little when the government can move.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Local knowledge of water and season can outweigh numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 3,
+                "locator": "Abachi"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The two sides do not tell the same battle. In the Vietnamese annals the fleet was looking for the grain ships, and Zhang Wenhu then came up the river himself and lost his cargo on the stakes. The Yuan history has him in Hainan by that time and his losses at 11 ships and 220 men. The annals say that the general Auruqchi was captured there; the Yuan history has him lead the army home. The Yuan annals do not say how many ships were lost. Pringle’s report dates the defeat to 1287, a year too early. Vietnamese researchers now think of several stake fields along the river and a wider campaign, which rests on the finds of 2019 and is not settled. Ngô Sĩ Liên himself condemned the murder of Omar: a king’s word, he wrote, was worth more than one success by cunning.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1288–1289"
+            "text": "The two sides do not tell the same battle: in the Vietnamese annals Zhang Wenhu came up the river and lost his cargo on the stakes, while the Yuan history has him elsewhere and his losses at eleven ships and 220 men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The annals say that the Yuan minister Auruqchi was captured on the river; the Yuan history has him lead the army home.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              },
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Pringle’s report dates the defeat to the year before it happened.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 7
+            "text": "Ngô Sĩ Liên himself condemned the murder of Omar, writing that good faith is the treasure of a state and that Hưng Đạo had sought one success by cunning at the cost of trust for all time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1289"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Ngô Sĩ Liên completed his annals in 1479, almost two centuries after the battle, from older chronicles that are mostly lost. They are the Vietnamese side and an official one. The Yuan Shi was compiled in 1370; its account of Annam covers the campaign in detail and leaves the defeat on the river out, which appears only in the life of Fan Ji. Staniforth and Pringle report on the survey of the stake fields; Staniforth took part in it. The finds of 2019 are known here from a newspaper. D’Ohsson used eighteenth-century French translations of Chinese histories and does not mention the river at all.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ngô Sĩ Liên completed his annals almost two centuries after the battle, from older chronicles that are mostly lost.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1288"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Yuan Shi’s account of Annam covers the campaign in detail and leaves the defeat on the river out, which appears in the life of Fan Ji.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "account of Annam"
+              },
+              {
+                "source": 2,
+                "locator": "Fan Ji"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Staniforth and Pringle report on the survey of the stake fields, and the later finds are known here from a newspaper.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              },
+              {
+                "source": 7
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
+            "text": "D’Ohsson used French translations of Chinese histories and does not describe the river battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 445–449"
+              }
+            ]
           }
         ]
       }
@@ -39343,264 +40862,622 @@
       {
         "title": "Committee of Imperial Defence, Official History of the Russo-Japanese War, part 3: The Siege of Port Arthur (London: HMSO, 1909)",
         "url": "https://archive.org/details/russo-japanese-war-pt3",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "official"
       },
       {
         "title": "N. A. Tretyakov, My Experiences at Nan Shan and Port Arthur with the Fifth East Siberian Rifles, trans. A. C. Alford (London: Hugh Rees, 1911)",
         "url": "https://archive.org/details/myexperiencesatn01tret_0",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Tadayoshi Sakurai, Human Bullets: A Soldier’s Story of Port Arthur, trans. Masujiro Honda (Boston: Houghton Mifflin, 1907)",
         "url": "https://archive.org/details/humanbulletssold00sakuiala",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "E. K. Nozhin, The Truth about Port Arthur, trans. A. B. Lindsay (London: John Murray, 1908)",
         "url": "https://archive.org/details/truthaboutportar00nozh",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "B. W. Nørregaard, The Great Siege: The Investment and Fall of Port Arthur (London: Methuen, 1906)",
         "url": "https://archive.org/details/greatsiegeinvest01norr_0",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Port Arthur, now Lüshunkou, lies at the southern end of the Liaodong peninsula in China. Russia made it the base of its Pacific fleet. The Japanese attacked the ships there in February 1904 and tried three times to block the harbour with sunken vessels. Early in May their Second Army landed to the north, and at the end of the month it beat the Russians at Nanshan, on the neck of the peninsula. The fortress was cut off.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 11–12"
+            "text": "Port Arthur, now Lüshunkou, lies at the southern end of the Liaodong peninsula, and Russia made it the base of its Pacific fleet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 11–12"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 55–58"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 55–58"
+            "text": "The Japanese attacked the ships there in February 1904, and General Stessel, appointed to command a corps that month, delayed leaving the fortress.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 10–12"
+              }
+            ]
+          },
+          {
+            "text": "In May the Japanese landed to the north and cut the fortress off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 11–12"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 55–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Japanese armies in Manchuria needed the sea, and the Russian squadron at Port Arthur threatened it. When the Baltic Fleet sailed from Russia in October the two could have joined. Every division in front of the fortress was also one fewer in the north. A siege had not been part of the plan: the Japanese hoped to take the place quickly and send the army to Marshal Ōyama.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 52–53, 98"
+            "text": "The Japanese armies in Manchuria needed the sea, and the Russian squadron at Port Arthur threatened it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 52–53"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 190–191"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 190–191"
+            "text": "Every division in front of the fortress was also one fewer in the north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 52–53"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 190–191"
+              }
+            ]
+          },
+          {
+            "text": "A long siege had not been part of the plan: the Japanese hoped to take the place quickly.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 52–53"
+              },
+              {
+                "source": 0,
+                "locator": "p. 98"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "General Maresuke Nogi’s Third Army was to take Port Arthur or at least destroy the ships in it. The garrison had to protect the fleet and hold as many Japanese as it could for as long as it could. General Smirnov, the commandant of the fortress, said so at the last council of war: the first task had ended with the fleet, and the second had not.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 52–53, 91–98"
+            "text": "General Maresuke Nogi’s Third Army was to take Port Arthur or at least destroy the ships in it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 52–53"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 91–98"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 307–309"
+            "text": "The garrison had to protect the fleet and hold as many Japanese as it could for as long as it could.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 307–309"
+              },
+              {
+                "source": 0,
+                "locator": "p. 102"
+              }
+            ]
+          },
+          {
+            "text": "When the fleet was gone, the official history notes, the main reason for holding the fortress had ceased to weigh, and a council of war considered whether resistance should go on.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 102"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The town and the harbour were ringed by hills. In the north-east stood the permanent forts Chi-kuan, Erh-lung and Sung-shu, joined by an old Chinese wall. In the north-west the ground was higher and less strongly fortified. From 203 Metre Hill an observer could see the harbour and the ships at anchor. The hills were bare and rocky, and the sea closed both flanks, so that every attack had to come from the front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 91–93"
+            "text": "The town and the harbour were ringed by hills, with the permanent forts of the north-east front joined by an old Chinese wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 91–93"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 247–249"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 247–249, 295–296"
+            "text": "From 203 Metre Hill an observer could see the harbour and the ships at anchor.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 91–93"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 295–296"
+              }
+            ]
+          },
+          {
+            "text": "The sea closed both flanks, so that every attack had to come from the front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 91–93"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The British history counts about 47,000 Russian combatants on the peninsula at the start, sailors and town guard included, with some 280 heavy guns. Command was divided. General Stessel had been ordered to hand over to Smirnov and leave, and stayed. General Kondratenko led the defence on the front. Nogi had three divisions and reserve brigades with a naval brigade and siege guns; the 7th Division joined him in November.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 12, 54, 95, 130–131, 141"
+            "text": "The British history counts approximately 47,000 Russian combatants on the peninsula, with heavy guns on the coast and land fronts.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 131"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 292–293"
+            "text": "Command was divided: Stessel stayed in the fortress, and General Kondratenko led the defence on the front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 10"
+              },
+              {
+                "source": 0,
+                "locator": "p. 102"
+              }
+            ]
+          },
+          {
+            "text": "Nogi had three divisions with reserve brigades, a naval brigade and siege guns, and a fourth division joined him later.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 12"
+              },
+              {
+                "source": 0,
+                "locator": "p. 54"
+              },
+              {
+                "source": 0,
+                "locator": "p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "At the end of July the Russians were driven back into the ring of forts, and early in August they lost two hills east of it. On 10 August their squadron put to sea, and most of it was driven back into the harbour. On the 16th Nogi invited the garrison to surrender. The answer was no. The 11th and 9th Divisions stood before the eastern forts and the 1st Division in the west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 41–53"
+            "text": "At the end of July the Russians were driven back into the ring of forts.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 41–43"
+              }
+            ]
+          },
+          {
+            "text": "On 10 August the Russian fleet put to sea, and the greater part of it was driven back into harbour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 41"
+              }
+            ]
+          },
+          {
+            "text": "Nogi invited the garrison to surrender and was refused, and his divisions stood before the eastern forts and in the west.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 43–53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "From 19 to 24 August the Japanese tried to storm the eastern front, lost more than 15,000 men and kept two small redoubts. They then began to dig. In September they took the waterworks and some outworks, in October more trenches and no fort. On 26 November a third general assault failed. Nogi turned to 203 Metre Hill and took it on 5 December after eight days. His howitzers sank or crippled the ships below in the next few days. Mines destroyed the three eastern forts between 18 and 31 December. On 1 January Stessel asked for terms, and the surrender was agreed on the 2nd.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 43–53, 65–104, 121–123, 133"
+            "text": "The first general assault cost the Japanese over 15,000 officers and men and gained them only two small redoubts.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 50"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 246–267"
+            "text": "They then began to dig, and another general assault was fixed for 26 November.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 65–84"
+              }
+            ]
+          },
+          {
+            "text": "The final assault on 203 Metre Hill was fixed for 5 December, after a tremendous bombardment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 97"
+              }
+            ]
+          },
+          {
+            "text": "The howitzers then sank or crippled the ships below, and mines destroyed the eastern forts during December.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–104"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 110–121"
+              }
+            ]
+          },
+          {
+            "text": "On 1 January 1905 the fighting went on all morning, and the surrender was agreed the next day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 121–123"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Nogi’s August assault rested on the belief that courage could carry field works before a siege became necessary. Its repetition in November had other reasons, among them orders from Tokyo as the Baltic Fleet came nearer. Kondratenko guessed on 27 November that the next blow would fall in the west and stripped the eastern front to meet it. Stessel sent his message to Nogi three days after a council of war had voted by a large majority to go on, and did not tell Smirnov.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 52–53, 89–90, 121–122, 142"
+            "text": "Nogi’s first assault rested on the belief that courage could carry field works before a siege became necessary.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 52–53"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 190–191"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 190–191, 246–247"
+            "text": "The official history writes that nobody, before or after his death, found fault with Kondratenko amid the jealousy of the Russian commanders.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 102"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 303–309, 325–330"
+            "text": "Stessel opened negotiations after a council of war, and Nozhin, who admired Smirnov, makes the surrender the centre of his case against him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 121–123"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 303–309"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 325–330"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Nørregaard calls the capture of 203 Metre Hill the turning point. The fleet was gone within days, and with it a main reason to hold the fortress. The second blow was the death of Kondratenko, killed on 15 December by an 11-inch shell in Fort Chi-kuan. Tretyakov, a colonel who had defended 203 Metre Hill, writes that everyone lost heart.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 258–259, 292"
+            "text": "Nørregaard calls the capture of 203 the real turning point of the siege, after which the Japanese advance was irresistible.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–259"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 98–103"
+            "text": "The fleet was gone within days, and with it a main reason to hold the fortress.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–103"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 287–288"
+            "text": "Tretyakov, who had defended 203 Metre Hill, writes that the death of Kondratenko made everyone lose heart.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 288"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese lost 57,780 killed, wounded and missing by the British count, and almost 34,000 sick, most of them with beriberi. The Russians had perhaps 7,000 dead. More than 24,000 men marched out, twice as many as the victors expected, and about 15,000 sick and wounded lay in the hospitals. Some soldiers threw their rifles away and looted the shops for drink. Twenty European and 38 Chinese civilians are recorded as killed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 123–124, 133–134"
+            "text": "The Japanese lost 57,780 killed, wounded and missing by the British count, and more than 33,000 sick, most of them with beriberi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 133"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 388–389"
+            "text": "Russian losses were not known in detail.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 134"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 286–288"
+            "text": "About 15,000 sick and wounded were left in the hospitals.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 123"
+              }
+            ]
+          },
+          {
+            "text": "When the news spread many Russian soldiers flung away their arms and looted the town, and the streets filled with drunken men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 123"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Nogi’s army went north, and Nørregaard thought that its arrival hastened the Russian defeat at Mukden. The Baltic Fleet had lost the squadron it was coming to join. In Russia a court martial convicted Stessel on ten counts, among them that he had planned the surrender against the council’s vote and had reported to the tsar that there was hardly any ammunition left. Tretyakov’s men asked him whether they really had to give up. He told them that they had been ordered to.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 290–291"
+            "text": "Nogi’s army went north, and Nørregaard thought the surrender precipitated, if it did not cause, the Russian collapse at Mukden.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 290"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 141–143"
+            "text": "The Russian squadron that the Baltic Fleet was coming to join no longer existed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–103"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 290–291"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 298–301"
+            "text": "Tretyakov’s men asked whether they really had to give up.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 298–301"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A prepared position with machine guns could not be rushed; it had to be reached by digging. Observation was worth more than ground: one hill opened the harbour to every gun. Lines of command that overlap in peace break in a crisis. Morale can fail before food and shells do.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 266–267, 290–293"
+            "text": "A prepared position could not be rushed; it had to be reached by digging.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 50"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 266–267"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 52–53, 91–99"
+            "text": "Observation was worth more than ground: one hill opened the harbour to every gun.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 91–99"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 258–259"
+              }
+            ]
+          },
+          {
+            "text": "Morale can fail before food and shells do.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 288"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 287–289"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether the surrender was necessary has been argued since the week it happened. Stessel’s side spoke of scurvy, exhaustion and empty magazines. The Japanese found flour for months and more than 80,000 shells, but a Russian artillery officer told Nørregaard that only about 5,000 were large and usable. Nørregaard’s verdict is that the capitulation was not necessary and yet excusable. The British history defends the August assault as a reasonable gamble; he thinks the October one was made to please opinion at home. Estimates of the dead at 203 Metre Hill vary from 9,000 to 14,000 Japanese casualties.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 190–191, 266–267, 284–293"
+            "text": "Whether the surrender was necessary has been argued since the week it happened.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 284–293"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 305–309"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 52–53, 98"
+            "text": "The Japanese found more than 80,000 shells, but Nørregaard was told that of larger shells ready for use only about 5,000 remained.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 287"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 286, 293–294"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 305–309"
+            "text": "His verdict is that the surrender was at least excusable for humanity’s sake.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 289"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The British official history was written from observers’ reports within five years; it admits that Russian losses were not known. Tretyakov commanded a regiment, Sakurai was a lieutenant whose war ended in the August assault, and each describes what he saw. Nozhin was a Russian correspondent who admired Smirnov and hated Stessel, and his book is a prosecution. Nørregaard watched from the Japanese side as a correspondent. No Chinese account was found, although the siege was fought on Chinese land and Chinese labourers built the defences.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The British official history was written from observers’ reports and admits that few details of the Russian losses were known.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 134"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Tretyakov commanded a regiment, and Sakurai was a lieutenant whose war ended in the August assault.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 280–301"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 204–244"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Nozhin was a Russian correspondent who admired Smirnov and hated Stessel, and Nørregaard watched from the Japanese side as a correspondent.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 303–389"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 180–296"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "No Chinese account was found, although the siege was fought on Chinese land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 11–12"
+              }
+            ]
           }
         ]
       }
@@ -39675,276 +41552,629 @@
       {
         "title": "Florentine Codex, book 12, compiled by Bernardino de Sahagún with Nahua authors (finished 1577), trans. from the Nahuatl by James Lockhart, Digital Florentine Codex (2023)",
         "url": "https://florentinecodex.getty.edu/en/book/12/folio/54r",
-        "publisher": "Getty Research Institute"
+        "publisher": "Getty Research Institute",
+        "kind": "primary"
       },
       {
         "title": "Hernán Cortés, Letters of Cortes, trans. and ed. Francis Augustus MacNutt, vol. 2 (New York and London: G. P. Putnam’s Sons, 1908)",
         "url": "https://archive.org/details/lettersofcorts02cortuoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. Alfred Percival Maudslay, vol. 4 (London: Hakluyt Society, 1912)",
         "url": "https://archive.org/details/in.ernet.dli.2015.181593",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Fernando de Alva Ixtlilxóchitl, Cruautés horribles des conquérants du Mexique, trans. Henri Ternaux-Compans (Paris: A. Bertrand, 1838), in French",
         "url": "https://archive.org/details/cruauteshorribles00alva",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In June 1520 the Mexica drove Hernán Cortés and his allies out of Tenochtitlan, their island capital, with heavy loss. He went back to Tlaxcala, whose people were old enemies of the city and stayed with him. While he was away smallpox reached the valley. The Nahua authors of the Florentine Codex say that it lasted sixty days, that people starved because nobody was left to feed them, and that the warriors were greatly weakened by it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ff. 53r–53v"
+            "text": "In 1520 the Mexica drove Hernán Cortés and his allies out of Tenochtitlan, their island capital, with heavy loss, and he went back to Tlaxcala, whose people were old enemies of the city.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 4–5"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 53r–53v"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 4–5"
+            "text": "Smallpox reached the valley, and the Nahua authors of the Florentine Codex describe how it lasted for many days, how people starved because nobody was left to feed them, and how the warriors were weakened by it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ff. 53r–53v"
+              }
+            ]
+          },
+          {
+            "text": "Cortés writes that he had begun to build thirteen brigantines, with which to do the city all the damage he could from the lake.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Tenochtitlan ruled its neighbours by war and tribute, and many of them had scores to settle. Cortés spent the first months of 1521 going round the lakes and took towns into alliance or burned them. Texcoco, the second city of the valley, came over to him under a new ruler. The Tlaxcalans had chosen their side in 1519. The new Mexica ruler, Cuauhtemoc, sent to the towns for help and received less and less of it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 10–53, 77–78"
+            "text": "Tenochtitlan ruled its neighbours by war and tribute, and many of them had scores to settle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 10–53"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 43–44"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 43–44"
+            "text": "Cortés spent the first months of 1521 going round the lakes, taking towns into alliance or burning them, and Texcoco, the second city of the valley, came over to him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 10–53"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 43–44"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 152–153"
+            "text": "The new Mexica ruler, Cuauhtemoc, sent to the towns for help and received less and less of it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 77–78"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 152–153"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Cortés wanted the city for his king, and wanted it whole. He asked for its surrender again and again. The Mexica wanted to keep it. Tlaxcala and Texcoco wanted an enemy brought down and a share of what he left. Cortés himself writes that his allies did things that he could not prevent.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 107–108, 124–129"
+            "text": "Cortés wanted the city for his king, and wanted it whole, and he asked for its surrender again and again.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 107–108"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 124–129"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 103–107"
+            "text": "The Mexica wanted to keep it, and Tlaxcala and Texcoco wanted an enemy brought down and a share of what he left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 103–107"
+              }
+            ]
+          },
+          {
+            "text": "Cortés writes that his allies took very great plunder, which he could not prevent.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The city stood in a shallow salt lake and was joined to the shore by causeways cut with gaps, over which bridges lay. Canals ran between its houses. Sweet water came along an aqueduct from the west. Tlatelolco, with the great market, formed the northern part. Whoever held the lake could feed the city or starve it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 64–70"
+            "text": "The city stood in a shallow lake and was joined to the shore by causeways cut with gaps, over which bridges lay.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 64–70"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 54v–57r"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ff. 54v–57r"
+            "text": "A causeway like a dyke divided the fresh-water lake from the salt.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 18"
+              }
+            ]
+          },
+          {
+            "text": "Canals ran between the houses, and whoever held the lake could feed the city or starve it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 64–70"
+              },
+              {
+                "source": 1,
+                "locator": "p. 68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Cortés had about 900 Spaniards: some 84 horsemen, 500 foot in three camps and 300 men on thirteen brigantines. His allies were many times that number. He writes of more than 50,000 Tlaxcalans at the start and 150,000 allies at the end; Ixtlilxochitl, a descendant of the kings of Texcoco, has 200,000 and 50,000 labourers. Nobody counted the defenders. They fought under Cuauhtemoc and the war leaders of Tenochtitlan and Tlatelolco, on foot and in canoes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 60–62, 108, 124"
+            "text": "Cortés had about nine hundred Spaniards, with three hundred men, nearly all sailors, on the thirteen brigantines.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              },
+              {
+                "source": 1,
+                "locator": "p. 62"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 43–44"
+            "text": "He writes of more than fifty thousand Tlaxcalan warriors at the start and more than a hundred and fifty thousand allies at the end.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 60"
+              },
+              {
+                "source": 1,
+                "locator": "p. 124"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 100–101"
+            "text": "Ixtlilxochitl, a descendant of the kings of Texcoco, has two hundred thousand warriors and fifty thousand labourers for the bridges and other works.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 43"
+              }
+            ]
+          },
+          {
+            "text": "Nobody counted the defenders, who fought under Cuauhtemoc on foot and in canoes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 60–62"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 100–101"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Eight thousand men had carried the timbers of the brigantines from Tlaxcala to Texcoco, where they were put together and launched on 28 April 1521. Pedro de Alvarado went to Tacuba in the west, Cristóbal de Olid to Coyoacan in the south-west and Gonzalo de Sandoval to Iztapalapa in the south-east. Alvarado and Olid broke the aqueduct first. The Mexica had cleared the causeways of bridges and planted stakes in the lake.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 31, 59–68"
+            "text": "Eight thousand men carried the planks and timbers of the brigantines from Tlaxcala to Texcoco, where they were put together and launched.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 31"
+              },
+              {
+                "source": 1,
+                "locator": "p. 59"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 100–101"
+            "text": "Pedro de Alvarado went to Tacuba, Cristóbal de Olid to Coyoacan and Gonzalo de Sandoval to Iztapalapa, each with horsemen, crossbowmen and foot.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 61–62"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 100–101"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "f. 54r"
+            "text": "The Mexica planted stakes in the lake where the ships came.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 71"
+              },
+              {
+                "source": 0,
+                "locator": "f. 54r"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The brigantines scattered a great fleet of canoes on the first day and then cut the city’s supply. For weeks the Spaniards fought their way in by day, and the Mexica reopened the canals by night. On 30 June an attack towards the market of Tlatelolco was drawn on, turned and broken. From then on the attackers pulled down every house they took and filled the canals with the rubble. The defenders were pressed into a corner of Tlatelolco. On 13 August Cuauhtemoc was taken in a canoe, and the fighting stopped.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 66–70, 87–98, 107–129"
+            "text": "The brigantines scattered a great fleet of canoes and then cut the city’s supply.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 66–70"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 54v–57r"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ff. 54v–81r"
+            "text": "For weeks the Spaniards fought their way in by day, and the Mexica reopened the canals by night.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 87–98"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 137–141"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 137–141, 179–184"
+            "text": "At the end of June an attack towards the market of Tlatelolco was drawn on, turned and broken.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 89–98"
+              },
+              {
+                "source": 2,
+                "locator": "p. 141"
+              }
+            ]
+          },
+          {
+            "text": "From then on the attackers pulled down every house they took and filled the canals with the rubble, and the defenders were pressed into a corner of Tlatelolco.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 107–129"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 65v–81r"
+              }
+            ]
+          },
+          {
+            "text": "Cuauhtemoc was taken in a canoe, and the fighting stopped.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 127–129"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 179–184"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Cortés had begun to build his fleet before he marched, since the causeways had been a trap in 1520. In June he asked his captains whether to rush for the market. Some, Díaz among them, thought it madness, since the Mexica would close the causeway behind them. He went, and nearly lost his life. The Mexica changed too. They learned to run in zigzags and drop flat when the guns fired, and put stakes in the water where the ships came.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 3–5, 59–68"
+            "text": "Cortés had begun to build his fleet before he marched, since the causeways had been a trap in 1520.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 3–5"
+              },
+              {
+                "source": 1,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 137–141"
+            "text": "He calls the brigantines the key of the whole war, for both sides were exposed to the greatest damage on the water.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 68"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ff. 56r–58v"
+            "text": "The Mexica learned to plant stakes and seek out the shallows where the ships could not follow.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 71"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 137–141"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Cortés says that the brigantines held the key of the whole war. The defeat at the end of June was the best chance of the defence: prisoners were sacrificed in sight of their comrades, and most of the allies went home. They came back when the days passed and the city did not win. After that it was hunger that decided. The Codex says that people drank salt water and ate lizards, straw and leather.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 66–68, 96–98"
+            "text": "The defeat at the end of June was the best chance of the defence, and many of the allies went home.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 96–98"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 141–160"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 141–160"
-          },
-          {
-            "source": 0,
-            "locator": "ff. 65v–68r"
+            "text": "They came back when the days passed and the city did not win, and after that it was hunger that decided.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 96–98"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 65v–68r"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The city was destroyed and its ruler was a prisoner. No figure for the dead can be trusted. Cortés claims 40,000 killed or taken on one day and more than 50,000 dead from salt water, hunger and disease; Ixtlilxochitl says more than 240,000 Mexica and 30,000 men of Texcoco’s side. The heaviest Spanish loss fell on one day, 30 June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 96–97, 124–129"
+            "text": "The city was destroyed and its ruler was a prisoner.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 124–129"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 106–107"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 106–107"
+            "text": "No figure for the dead can be trusted, and Cortés and Ixtlilxochitl give very large ones.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 124–129"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 106–107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The survivors walked out along the causeways, and the Codex remembers that Spaniards searched them for gold on the way. Cortés settled at Coyoacan. Within months he had a new city begun on the ruins, to be the capital of New Spain. His allies’ labour raised it. The allies had fought for their own ends and found themselves subjects of the same king; Ixtlilxochitl wrote his history to ask that the service of Texcoco be remembered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ff. 81v–83r"
+            "text": "The survivors walked out along the causeways, and the Codex remembers that the Spaniards searched them for gold on the way.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ff. 81v–83r"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 114, 135–136"
+            "text": "Cortés settled at Coyoacan, and within months a new city was begun on the ruins.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 114"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 135–136"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 103–107"
+            "text": "The allies had fought for their own ends and found themselves subjects of the same king, and Ixtlilxochitl wrote his history to ask that the service of Texcoco be remembered.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 103–107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A blockade needs control of the water as well as of the roads. An attack that leaves its line of retreat unfilled invites a counter-stroke. A small foreign force can bring down a great power when that power’s neighbours want it brought down. And disease can do more than any weapon.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 66–70, 96–98"
+            "text": "A blockade needs control of the water as well as of the roads.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 68"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 66–70"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 137–141"
+            "text": "A small foreign force can bring down a great power when that power’s neighbours want it brought down.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 137–141"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ff. 53r–53v"
+            "text": "Disease can do more than any weapon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ff. 53r–53v"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree about the end. Cortés and Díaz write that Cuauhtemoc was caught in flight across the lake. The Codex says that the rulers had met and decided what to do, and that he was then taken by boat to Cortés while the people wept. Díaz and Cortés both tell of the dagger with which he asked to be killed; the Codex does not. Cortés admits 35 to 40 Spaniards lost on 30 June, Díaz says 66, and the Codex 53. Ixtlilxochitl has the city fall on 12 August and gives most of the credit to his own ancestor. How much the allies and smallpox count beside Spanish arms is the main question now, and the Spanish letters are where it is answered worst.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ff. 65v–67v, 80r–81r"
+            "text": "The sources disagree about the end: Cortés and Díaz write that Cuauhtemoc was caught in flight across the lake, while the Codex has the rulers decide what to do before he was taken to Cortés.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 128–129"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 179–183"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 80r–81r"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 96–97, 128–129"
+            "text": "Díaz tells of the dagger with which Cuauhtemoc asked Cortés to kill him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 182"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 141, 179–183"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 77–79, 103–107"
+            "text": "How much the allies and smallpox count beside Spanish arms is the main question now, and the Spanish letters are where it is answered worst.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              },
+              {
+                "source": 0,
+                "locator": "ff. 53r–53v"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 103–107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Book 12 of the Florentine Codex was written in Nahuatl under the direction of a Franciscan, decades after the siege. It is the fullest account from inside the city, and its heroes are the people of Tlatelolco. Cortés wrote to the emperor in 1522 to justify what he had done. Díaz was a soldier in Alvarado’s camp and wrote many years later. Ixtlilxochitl, an interpreter to the viceroys, wrote about 1608 and pleads for Texcoco. No Tlaxcalan account was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Book 12 of the Florentine Codex was written in Nahuatl under the direction of a Franciscan, decades after the siege, and is the fullest account from inside the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ff. 53r–83r"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cortés wrote to the emperor to justify what he had done, and Díaz was a soldier in Alvarado’s camp who wrote many years later.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 3–136"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 100–184"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Ixtlilxochitl, an interpreter to the viceroys, pleads for Texcoco, and no Tlaxcalan account was read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 43–107"
+              }
+            ]
           }
         ]
       }

@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C16 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C17 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
@@ -30,6 +30,7 @@ it("converts the studies of batches C0 to C16 to sentence-level citations", () =
     "arsuf",
     "assaye-1803",
     "atlanta-campaign",
+    "bach-dang-1288",
     "baecula",
     "bibracte",
     "blenheim",
@@ -44,6 +45,7 @@ it("converts the studies of batches C0 to C16 to sentence-level citations", () =
     "cynoscephalae",
     "danghangpo",
     "dara",
+    "delhi-1857",
     "dien-bien-phu",
     "dyrrhachium",
     "fort-donelson",
@@ -52,6 +54,7 @@ it("converts the studies of batches C0 to C16 to sentence-level citations", () =
     "gergovia",
     "gettysburg",
     "granicus",
+    "hakata-bay-1281",
     "haldighati",
     "halicarnassus-334-bce",
     "hansan-island",
@@ -86,12 +89,14 @@ it("converts the studies of batches C0 to C16 to sentence-level citations", () =
     "persian-gate",
     "petersburg",
     "pharsalus",
+    "port-arthur",
     "pratapgad",
     "pydna",
     "red-cliffs",
     "rymnik",
     "sabis",
     "sacheon-1592",
+    "salsu",
     "saratoga",
     "sedan",
     "sekigahara",
@@ -99,6 +104,7 @@ it("converts the studies of batches C0 to C16 to sentence-level citations", () =
     "sogdian-rock",
     "spotsylvania",
     "talikota",
+    "tenochtitlan-1521",
     "teutoburg",
     "thebes-335-bce",
     "ticinus",

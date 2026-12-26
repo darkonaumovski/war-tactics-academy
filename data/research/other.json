@@ -33557,296 +33557,680 @@
       {
         "title": "Bar Hebraeus, The Chronography of Gregory Abû’l Faraj, trans. E. A. Wallis Budge, vol. 1 (London: Oxford University Press, 1932)",
         "url": "https://archive.org/details/b31365334",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Matthew of Edessa, Chronique, trans. Édouard Dulaurier (Paris: Durand, 1858), in French",
         "url": "https://archive.org/details/bub_gb_YlkuAAAAQAAJ",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
-        "title": "Michael Psellus, Chronographia, trans. E. R. A. Sewter",
-        "url": "https://archive.org/details/michael-psellus-chronographia",
-        "publisher": "Internet Archive"
+        "title": "Michael Psellus, Chronographia, trans. E. R. A. Sewter, book 7",
+        "url": "https://sourcebooks.fordham.edu/basis/psellus-chrono07.asp",
+        "publisher": "Internet Medieval Sourcebook, Fordham University",
+        "kind": "primary"
       },
       {
         "title": "John Haldon, Vince Gaffney, Georgios Theodoropoulos and Phil Murgatroyd, “Marching across Anatolia: Medieval Logistics and Modeling the Mantzikert Campaign”, Dumbarton Oaks Papers 65–66 (2011)",
         "url": "https://archive.org/details/DOP65-66_10_Haldon_Gaffney_Theodoropoulos_and_Murgatroyd",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Speros Vryonis, “The Greek and Arabic Sources on the Battle of Mantzikert, 1071 A.D.” (1992), trans. into Turkish by Sedat Kekeç, Ortaçağ Araştırmaları Dergisi 4/1 (2021)",
         "url": "https://dergipark.org.tr/en/download/article-file/1754149",
-        "publisher": "DergiPark"
+        "publisher": "DergiPark",
+        "kind": "scholarship"
       },
       {
         "title": "Joseph Laurent, Byzance et les Turcs seldjoucides dans l’Asie occidentale jusqu’en 1081 (Nancy, 1919), in French",
         "url": "https://archive.org/details/LaurentByzanceTurcs",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In the middle of the eleventh century Turkish raiders under the Seljuk sultans crossed Armenia and entered Byzantine Asia Minor year after year. Romanus IV Diogenes, a general whom the widowed empress Eudocia made emperor by marriage in 1068, campaigned against them in person. His position in Constantinople was weak: the philosopher and courtier Michael Psellus, who stayed close to the Ducas family, writes of him with open hostility.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 10–22"
+            "text": "In the middle of the eleventh century Turkish raiders under the Seljuk sultans crossed Armenia and entered Byzantine Asia Minor year after year.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 50–61"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 218–220"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 58–61"
+            "text": "Romanus IV Diogenes, a general whom the widowed empress Eudocia married on 1 January 1068, campaigned against them in person.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, n. 257 (p. 267)"
+              },
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 13 (p. 269)"
+              }
+            ]
+          },
+          {
+            "text": "His position in Constantinople was weak: Psellus, who stayed close to the Ducas family, calls him for the most part a hypocrite and a braggart.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 10 (p. 267)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Sultan Alp Arslan was not aiming at the empire in 1071. He was besieging Aleppo when he heard that the emperor was marching east, and turned back past Edessa in such haste that he lost many of his mules and camels. Matthew of Edessa, an Armenian who had no love for Romanus, says the emperor sacked Sebastea on the way and that letters from traitors in the Roman camp reached the sultan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "Sultan Alp Arslan was not aiming at the empire in 1071: Matthew of Edessa has him before Aleppo when he heard of the emperor’s march.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 167"
+              }
+            ]
+          },
+          {
+            "text": "He turned back past Edessa in such haste that the forced march cost him many mules and camels.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 167–168"
+              },
+              {
+                "source": 0,
+                "locator": "p. 220"
+              }
+            ]
+          },
+          {
+            "text": "Matthew, an Armenian who had no love for Romanus, says the emperor plunged Sebastea into mourning on the way and that letters from traitors in the Roman camp reached the sultan.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 166–168"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Romanus wanted to recover the fortresses of Mantzikert and Khliat, north and west of Lake Van, which guarded the roads by which the raiders came. The authors of the Dumbarton Oaks study think he also sought a decisive battle. Alp Arslan offered peace before the fight, which suggests that he would have been content with the old frontier.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "Romanus wanted to recover the fortresses of Mantzikert and Khliat, which the Seljuks had garrisoned, and to re-establish the frontier defences.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 220–223"
+            "text": "The authors of the Dumbarton Oaks study think he also sought a decisive battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 224"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "Alp Arslan offered peace before the fight, which suggests that he would have been content with the old frontier.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              },
+              {
+                "source": 1,
+                "locator": "p. 168"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought on the open ground between Mantzikert (Malazgirt) and Khliat, near Lake Van, with hills at its edge. It suited mounted archers. According to Vryonis’s reading of Attaleiates, the sultan’s camp stood on higher ground and controlled the only good water, which is why Romanus demanded that he leave it. The emperor’s army had marched about 1,100 kilometres to get there.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "The battle was fought on the open ground between Mantzikert (Malazgirt) and Khliat, near Lake Van.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              },
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 212–215, 224"
+            "text": "It suited mounted archers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 19 (p. 271)"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 212–215"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 220–223"
+            "text": "According to Vryonis’s reading of the sources, the sultan controlled the only water the army needed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 156"
+              }
+            ]
+          },
+          {
+            "text": "The emperor’s army had been moved well over 1,100 kilometres through the Anatolian summer to get there.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Romanus led in person an army of Byzantine regiments, Armenians, Normans, and Turkic Uzes and Pechenegs. Haldon and his colleagues call the 100,000 to 300,000 men of the Islamic writers preposterous. They reckon with perhaps 30,000 to 40,000 at first and about 20,000 after detachments; 60,000 would have been more than the country could feed. Alp Arslan’s horsemen are put at up to 30,000 in some modern estimates, while Bar Hebraeus says he had few men with him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 212–215, 224"
+            "text": "Romanus led in person an army of Byzantine regiments, Armenians, Franks, and Turkic Uzes and Pechenegs.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 212"
+              },
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, n. 260 (p. 269)"
+              },
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 220–223"
+            "text": "Haldon and his colleagues call the 100,000 to 300,000 men of the Islamic writers preposterous.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "Their own estimates range from fewer than 20,000 to as many as 60,000.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 213"
+              }
+            ]
+          },
+          {
+            "text": "Bar Hebraeus says the sultan had few Turks with him and was afraid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Romanus divided his army. He sent Tarchaneiotes, with the Norman Roussel, to Khliat with a large corps, 30,000 men in Matthew’s count, and took Mantzikert himself without difficulty. The detached corps never fought: on hearing of the sultan it marched off to Melitene and sent no report. In the line of battle Matthew places the Uzes on the right and the Pechenegs on the left.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "Romanus divided his army: he sent a large corps to Khliat, 30,000 men in Matthew’s count, and took Mantzikert himself without difficulty.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 167–168"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 212–214"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "The detached corps never fought: Haldon writes that it marched off towards Melitene and took no further part in the campaign.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 214"
+              }
+            ]
+          },
+          {
+            "text": "In the line of battle Matthew places the Uzes on the right and the Pechenegs on the left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "A first clash went badly for a Byzantine detachment under Basilakes. The sultan then sent envoys, and Romanus turned them away. On Friday 26 August Alp Arslan put aside his bow for close weapons, tied up his horse’s tail and charged about noon, Bar Hebraeus says, after the hour of prayer. Matthew says that the Uzes and the Pechenegs went over to the Turks. Andronicus Ducas ran from the field, Scylitzes says, and spread word that the day was lost. Romanus fought on until he was wounded and taken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "A first clash went badly for a Byzantine force under Basilakes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 169"
+              },
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 19 (p. 271)"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 220–223"
+            "text": "The sultan then sent envoys, and Romanus turned them away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              },
+              {
+                "source": 1,
+                "locator": "p. 168"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 18–27 and translator’s notes"
+            "text": "Alp Arslan put on his armour, tied up his horse’s tail and charged on the Friday at noon, Bar Hebraeus says, between Khliat and Mantzikert.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "Matthew says that the Uzes and the Pechenegs went over to the enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
+          },
+          {
+            "text": "Sewter’s note cites Scylitzes for Andronicus Ducas running from the field and spreading word that the battle was lost.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, n. 269 (p. 271)"
+              }
+            ]
+          },
+          {
+            "text": "Romanus fought on until he was wounded and taken.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 22 (p. 272)"
+              },
+              {
+                "source": 0,
+                "locator": "p. 221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Romanus split his force before he knew where the sultan was. Psellus says he ignored advice, had fewer than half his men with him in the battle and did not know that Alp Arslan was there in person. He also refused terms while his strongest corps was away. Alp Arslan moved fast, kept the water and the high ground, and offered peace without giving up his position.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 18–27 and translator’s notes"
+            "text": "Romanus split his force before he knew where the sultan was.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 20 (p. 271)"
+              },
+              {
+                "source": 1,
+                "locator": "p. 168"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "Psellus says he ignored advice, did not know that Alp Arslan was there in person and had less than half his army with him in the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, chs. 19–20 (p. 271)"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "He also refused terms while his detached corps was away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              },
+              {
+                "source": 1,
+                "locator": "p. 168"
+              }
+            ]
+          },
+          {
+            "text": "Alp Arslan moved fast, kept the water and offered peace without giving up his position.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 167–168"
+              },
+              {
+                "source": 4,
+                "locator": "p. 156"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The corps sent to Khliat was lost to the army before a blow was struck. On the day itself the withdrawal of the rear mattered most. The translator of Psellus notes that Scylitzes blames Andronicus Ducas for the flight and the false report, and that Psellus, a friend of the family, leaves this out.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "The corps sent to Khliat was lost to the army before a blow was struck.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 214"
+              },
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 18–27 and translator’s notes"
-          },
-          {
-            "source": 5,
-            "locator": "pp. 58–61"
+            "text": "On the day itself the withdrawal of the rear mattered most: Sewter notes that Scylitzes blames Andronicus Ducas for the flight and the false report, and that Psellus conveniently ignores it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, n. 269 (p. 271)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The emperor was captured. The sultan treated him with honour and after about eight days released him for a ransom, a yearly payment and, in Bar Hebraeus, the promise of cities, among them Antioch and Edessa. None of the accounts read here gives a credible figure for losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 220–223"
+            "text": "The emperor was captured.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 221"
+              },
+              {
+                "source": 1,
+                "locator": "p. 169"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "The sultan treated him with honour and released him for a ransom of a thousand thousand dinars and a yearly tribute, and in Bar Hebraeus asked for cities, among them Antioch and Edessa.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 222"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "None of the accounts read here gives a credible figure for losses.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 212"
+              },
+              {
+                "source": 4,
+                "locator": "p. 155"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In Constantinople Romanus had been declared deposed, which Psellus says he himself had urged, and Michael VII Ducas was made sole emperor. Romanus fought, surrendered, was blinded in June 1072 and died that August. The treaty died with him: Matthew has Alp Arslan mourn him and declare the peace at an end. Laurent argues that the civil wars of the next ten years, more than the battle, opened Asia Minor to Turkish settlement.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 18–27 and translator’s notes"
+            "text": "In Constantinople Psellus advised that Romanus should no longer be received and that his reign should be declared over, and Michael VII Ducas ruled alone.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 27 (p. 274)"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. CIII, pp. 166–170"
+            "text": "Romanus fought, surrendered at Adana, was blinded and died.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 170"
+              },
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, chs. 41–43 (p. 278–279)"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 58–61"
+            "text": "The treaty died with him: Matthew has Alp Arslan mourn him and declare the peace at an end.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 170"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "Laurent argues that the frequent civil wars, more than the battle, opened Asia Minor to Turkish settlement.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 50"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 58–61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army divided without contact between its parts can be beaten one part at a time, or not be present at all. Loyalty in the high command is a military fact. And the political handling of a defeat can cost more than the defeat: a released emperor and a signed peace were worth more than what replaced them.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "An army divided without contact between its parts can be beaten one part at a time, or not be present at all.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 214"
+              },
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, ch. 20 (p. 271)"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 58–61"
+            "text": "Loyalty in the high command is a military fact.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, n. 269 (p. 271)"
+              },
+              {
+                "source": 1,
+                "locator": "p. 168"
+              }
+            ]
+          },
+          {
+            "text": "The political handling of a defeat can cost more than the defeat: a released emperor and a signed peace were worth more than what replaced them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 170"
+              },
+              {
+                "source": 0,
+                "locator": "p. 222"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Only one writer, the army judge Michael Attaleiates, saw the battle, and Vryonis thinks him the most trustworthy; Psellus says little of the fighting, and Bryennius writes for his family. The Islamic accounts are later, from the twelfth century on, and full of legend about numbers and speeches, but better on the emperor’s captivity. Vryonis fixes the day as 26 August; Laurent prints the 19th. Writers have blamed treachery, the desertion of the Turkic troops and the emperor’s rashness, and they still differ on whether the battle was a military disaster or mainly a political one.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 150–157"
+            "text": "Vryonis thinks the account of Michael Attaleiates, who was present, the longest, most detailed and most trustworthy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 153–154"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Romanus IV, chs. 18–27 and translator’s notes"
+            "text": "The Islamic accounts are later, from the middle of the twelfth century on, and full of legend about numbers and speeches.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 155"
+              },
+              {
+                "source": 3,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 58–61"
+            "text": "Vryonis fixes the day as Friday 26 August, while Laurent prints the 19th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 156"
+              },
+              {
+                "source": 5,
+                "locator": "p. 59"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 212–215"
+            "text": "Bar Hebraeus says he took his account from an Arabic and a Persian manuscript, and rejects a story told by Michael the Syrian as unworthy of a king.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 222"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Bar Hebraeus, a Syriac bishop of the thirteenth century, took his account from an Arabic and a Persian manuscript and stands here for the Seljuk tradition. Matthew wrote in Edessa in the twelfth century. Psellus knew everyone at court and was not at the battle. Haldon and his colleagues examine what the army could have carried and eaten. Vryonis compares the Greek and Arabic texts and is read in a Turkish translation. Attaleiates was not read directly, and no Seljuk source of the time survives.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bar Hebraeus, a Syriac bishop of the thirteenth century, stands here for the Seljuk tradition, and Matthew wrote in Edessa in the twelfth century.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 220–222"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 166–170"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Psellus knew everyone at court and was not at the battle; his Chronographia is read in Sewter’s translation on the Internet Medieval Sourcebook, with Sewter’s notes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "VII, Romanus IV, chs. 10–43 (p. 267–279)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Haldon and his colleagues examine what the army could have carried and eaten, and Vryonis compares the Greek and Arabic texts, read in a Turkish translation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 212–224"
+              },
+              {
+                "source": 4,
+                "locator": "p. 150–157"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Attaleiates was not read directly, and no Seljuk source of the time survives.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 153–155"
+              }
+            ]
           }
         ]
       }
@@ -33911,280 +34295,638 @@
       {
         "title": "Ahmad ibn Arabshah, Tamerlane, or Timur the Great Amir, trans. J. H. Sanders (London: Luzac, 1936)",
         "url": "https://archive.org/details/dli.pahar.2650",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Sharaf al-Din Ali Yazdi, Histoire de Timur-Bec, trans. François Pétis de la Croix, vol. 4 (Paris, 1722), in French",
         "url": "https://archive.org/details/histoiredetimur00yazdgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Johannes Schiltberger, The Bondage and Travels, trans. J. Buchan Telfer (London: Hakluyt Society, 1879)",
         "url": "https://archive.org/details/bondagetravelsof00schirich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Ruy González de Clavijo, Narrative of the Embassy to the Court of Timour, trans. Clements R. Markham (London: Hakluyt Society, 1859)",
         "url": "https://archive.org/details/narrativeembass00markgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Herbert Adams Gibbons, The Foundation of the Ottoman Empire (New York: Century, 1916)",
         "url": "https://archive.org/details/foundationofotto00gibb",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By 1400 Sultan Bayezid I ruled the Balkans south of the Danube and most of Anatolia, where he had driven out the Turkish princes one after another. Timur, who had built an empire from Samarkand to Mesopotamia, took in some of those princes. Each man sheltered the other’s enemies, and their letters grew more insulting. In August 1400 Timur took the Ottoman city of Sivas after a siege of eighteen days and then turned to Syria.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 243–250"
+            "text": "By 1400 Sultan Bayezid I ruled the Balkans south of the Danube and most of Anatolia, where he had driven out the Turkish princes one after another.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 243–247"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XIX–XX, pp. 175–177"
+            "text": "Timur, who had built an empire from Samarkand to Mesopotamia, took in some of those princes, and each man sheltered the other’s enemies.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 243–247"
+              },
+              {
+                "source": 2,
+                "locator": "p. 20"
+              }
+            ]
+          },
+          {
+            "text": "Gibbons writes that Timur needed eighteen days of incessant attack to take the Ottoman city of Sivas, which Schiltberger puts at twenty-one, before he turned to Syria.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 248"
+              },
+              {
+                "source": 2,
+                "locator": "p. 20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bayezid was blockading Constantinople and expected it to fall. Clavijo heard that the regent of the city had agreed to hand it over if the sultan defeated Timur. When Timur came back in 1402, Bayezid gathered his whole strength: household troops, Anatolian cavalry, Serbian and other European vassals and the Tatars of the plains, whom Ibn Arabshah calls a wealthy and numerous people.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 4, 23–25"
+            "text": "Bayezid was blockading Constantinople and expected it to fall.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 247–249"
+              },
+              {
+                "source": 3,
+                "locator": "p. 24"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XX–XXI, pp. 176–179"
+            "text": "Clavijo heard that the regent of the city had agreed to hand it over and pay tribute if the sultan defeated Timur.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 24"
+              }
+            ]
+          },
+          {
+            "text": "When Timur came back, Bayezid gathered his whole strength, and Ibn Arabshah says he called to his aid the Tatars, a people of strength and wealth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 177"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 250–252"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Timur’s stated aim was to punish Bayezid and restore the Anatolian princes; he did not try to hold the country afterwards. Bayezid wanted to keep the war away from his own harvests, so he marched east towards Sivas to meet the invader there.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 247–259"
+            "text": "Timur’s stated aim was to punish Bayezid and restore the Anatolian princes; he did not try to hold the country afterwards.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 250"
+              },
+              {
+                "source": 4,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXI–XXII, pp. 178–180"
+            "text": "Bayezid marched east towards Sivas to meet the invader there, while Timur followed the valley of the Halys to Caesarea, living off the land at harvest time.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 250"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 2–4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies met north of Ankara, in July, in great heat. Water decided where men could stand. Yazdi says that Timur camped with a stream behind him and that the one spring near the Ottoman approach was ruined and fouled on his order. Bayezid later held out on a hill.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, chs. XLVII–XLIX"
+            "text": "The armies met near Ankara in July, in great heat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 184"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIII, pp. 180–183"
+            "text": "Water decided where men could stand: Yazdi says that Timur camped with the river behind him and that the one small spring on the Ottoman line of march was spoiled on his order.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 7"
+              }
+            ]
+          },
+          {
+            "text": "Bayezid later held out on a hill.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 13–15"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Timur’s princes led his wings: Shahrukh and Khalil Sultan the left, Miranshah the right with his son Abu Bakr in the van, Muhammad Sultan the centre. Timur kept forty companies in reserve and placed elephants in front. Bayezid stood in the centre with the janissaries and three of his sons; his son Suleiman led the left with Anatolian troops and Stefan Lazarević of Serbia the right with European horse in dark armour. The numbers given by the chronicles, up to 1,600,000 in Schiltberger, are absurd. Gibbons thinks them exaggerated at least tenfold.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, ch. XLVIII"
+            "text": "Timur’s princes led his wings: Shahrukh and Khalil Sultan the left, Miranshah the right and Muhammad Sultan the centre, with Timur keeping forty companies in reserve and placing elephants in front.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 8–9"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. 12, pp. 20–21"
+            "text": "Bayezid stood in the centre with three of his sons; his son Suleiman (Musulman Chelebi) led the left with Anatolian troops, and his brother-in-law, the Serbian prince, the right with European horse clad in black armour.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 10"
+              },
+              {
+                "source": 4,
+                "locator": "p. 252"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 250–255"
+            "text": "The numbers given by the chronicles, sixteen hundred thousand for Timur in Schiltberger, are absurd, and Gibbons thinks oriental figures exaggerated at least tenfold.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 21"
+              },
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "While Bayezid waited in the east, Timur went round him by Kayseri and Kirşehir, through cultivated country, and sat down before Ankara. Yazdi describes a council in which Timur chose to move through the country and make the enemy, strong in infantry, follow him. Men went ahead to dig wells. The sultan had to march back at speed, and his army arrived tired and thirsty to find its own camping ground taken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, chs. XLVI–XLVII"
+            "text": "While Bayezid waited in the east, Timur went round him by Kayseri and Kirşehir and sat down before Ankara.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 2–4"
+              },
+              {
+                "source": 4,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXII–XXIII, pp. 179–183"
+            "text": "Yazdi describes a council in which Timur chose to move through the country and make the enemy, strong in infantry, follow him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 4"
+              }
+            ]
+          },
+          {
+            "text": "Infantry went ahead to dig wells along the route.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 4–6"
+              }
+            ]
+          },
+          {
+            "text": "The sultan had to march back at speed, and Gibbons judges his decision to attack at once a mistake.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The battle began in the morning, at about ten by Yazdi’s account. The Tatars in Bayezid’s army, won over by Timur’s letters beforehand, changed sides; Schiltberger, who was there, says 30,000 did so. Men of the Anatolian princes also went over, seeing their old lords with Timur. Suleiman left the field with a large part of the army. The Serbian horse on the other wing fought well enough to impress even Timur’s historian. Bayezid held a hill with his foot soldiers all day against the whole army, tried to break out at nightfall and was captured.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXIII–XXIV, pp. 180–185"
+            "text": "The battle began in the morning, at about ten by Yazdi’s account.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 11"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "book V, ch. XLIX"
+            "text": "The Tatars in Bayezid’s van went over to Timur; Schiltberger, who was there, says thirty thousand did so.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 21"
+              },
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. 12, pp. 20–21"
+            "text": "Gibbons writes that fifteen thousand men fell on the Ottoman left in a vain effort to pierce the Tatar lines.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 250–255"
+            "text": "Yazdi says the European horse fought hard, and that their prince was killed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 13"
+              }
+            ]
+          },
+          {
+            "text": "Bayezid held a hill with his foot soldiers, tried to break out at nightfall and was captured.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 13–16"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bayezid’s choice to take the offensive and then to hurry back wore out his army before the fight; Gibbons adds that he put the Tatars, whom he had reason to doubt, in his first line. Timur used movement to choose the ground and the water, and letters to weaken the enemy before battle. Suleiman’s withdrawal saved a prince and an army for the dynasty and left his father to his fate.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 250–255"
+            "text": "Gibbons calls Bayezid’s second mistake putting his Tatar allies in the first line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "book V, chs. XLVI–XLIX"
+            "text": "Timur used movement to choose the ground and the water.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 4–7"
+              },
+              {
+                "source": 4,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXI–XXIV, pp. 178–185"
+            "text": "Suleiman’s withdrawal saved a prince and an army for the dynasty and left his father to his fate.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 253–256"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Timur’s arrival before Ankara, behind the Ottoman army, turned Bayezid’s offensive into a forced march. In the battle the desertion of the Tatars broke the left and showed the rest that the day was lost.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, ch. XLVII"
+            "text": "Timur’s arrival before Ankara, behind the Ottoman army, turned Bayezid’s offensive into a forced march.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 250–251"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 4–7"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXII–XXIII, pp. 179–183"
-          },
-          {
-            "source": 2,
-            "locator": "ch. 12, pp. 20–21"
+            "text": "In the battle the desertion of the Tatars broke the left and showed the rest that the day was lost.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 21"
+              },
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Ottoman army broke up, and many men died of thirst and heat rather than wounds. Gibbons cites a figure of 15,000 dead on the left, and a Dominican friar’s estimate of 40,000 Ottoman losses. Bayezid died in captivity in March 1403. Schiltberger, a Bavarian captured at Nicopolis in 1396, passed from one master to the other.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXIII–XXIV, pp. 180–185"
+            "text": "The Ottoman army broke up, and Yazdi and Ibn Arabshah write that many of the fugitives died of thirst and heat.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 15"
+              },
+              {
+                "source": 0,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 252–259"
+            "text": "Gibbons cites a Dominican friar’s estimate of forty thousand Ottoman losses.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "chs. 12–13, pp. 20–21"
+            "text": "Bayezid died in captivity at Akşehir in March 1403.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 260"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
+          },
+          {
+            "text": "Schiltberger, captured at Nicopolis, passed from one master to the other.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Timur’s troops plundered Bursa and western Anatolia, Smyrna was taken from the Knights of Rhodes, and the old princes returned to their lands. Timur then went home. Bayezid’s sons fought one another for about ten years. Constantinople, which had been close to surrender, was left alone for a time. The Ottoman state survived because its European lands had not been touched.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 255–259"
+            "text": "Timur’s troops plundered Bursa and western Anatolia, Smyrna was taken from the Knights, and the old princes returned to their lands.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 255–256"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 21–27"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXIV–XXVII, pp. 184–189"
+            "text": "Timur then left Asia Minor.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 4, 23–25"
+            "text": "Bayezid’s sons fought one another for years, and Constantinople, which had been close to surrender, was left alone for a time.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 256–260"
+              },
+              {
+                "source": 3,
+                "locator": "p. 24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "The side that chooses the route may choose the battlefield. Water and rest are part of the order of battle in a hot country. An army built from newly conquered peoples can come apart when their former lords appear on the other side.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, chs. XLVI–XLIX"
+            "text": "The side that chooses the route may choose the battlefield.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 4"
+              },
+              {
+                "source": 4,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 250–255"
+            "text": "Water and rest are part of the order of battle in a hot country.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 7"
+              },
+              {
+                "source": 0,
+                "locator": "p. 184"
+              }
+            ]
+          },
+          {
+            "text": "An army built from newly conquered peoples can come apart when their former lords appear on the other side.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 251–253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The date varies: Yazdi’s corresponds to about 20 July and Ibn Arabshah’s to about 28 July; 20 July is used here, as by Schiltberger’s editor. Yazdi says that the Serbian prince was killed, which is wrong. The story of the iron cage in which Bayezid was carried goes back to Ibn Arabshah; Hammer rejected it, and Gibbons weighs the case at length. Gibbons also finds that no Ottoman chronicle was written near the time. His view that the battle had no lasting effect on Ottoman growth is his own, and others set more weight on the ten years of civil war.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "book V, ch. XLIX"
+            "text": "The date varies: Gibbons finds the latter part of July 1402 fixed by all contemporary authorities, Schiltberger’s editor gives 20 July, and Ibn Arabshah’s 27th of Zulhaj falls later in the month.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              },
+              {
+                "source": 0,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "chs. XXIII–XXVII, pp. 180–189"
+            "text": "Yazdi says that the Serbian prince was killed, which is wrong.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 13"
+              },
+              {
+                "source": 4,
+                "locator": "p. 252"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 250–259"
+            "text": "The story of the iron cage is weighed at length by Gibbons, and Schiltberger’s editor, following Hammer, rejects it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 255–256"
+              },
+              {
+                "source": 2,
+                "locator": "p. 21"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. 12, pp. 20–21"
+            "text": "Gibbons notes that Pétis de la Croix, the translator of Yazdi, is a decade too late in all his dates.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Ibn Arabshah wrote in Arabic after Timur’s death and is openly hostile to him. Yazdi wrote for Timur’s family and praises him throughout. Schiltberger fought in Bayezid’s army and dictated his memories many years later. Clavijo, sent from Castile to Timur in 1403, reports that two earlier Castilian envoys were present. Gibbons compares the Ottoman and Western accounts. The Ottoman side is known here only through others, since its chronicles are later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ibn Arabshah wrote in Arabic after Timur’s death and is openly hostile to him, and Yazdi wrote for Timur’s family and praises him throughout.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 176–184"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 1–20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Schiltberger fought in Bayezid’s army and dictated his memories many years later.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 20–21"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Clavijo, sent from Castile to Timur in 1403, reports that two earlier Castilian envoys, Pelayo de Sotomayor and Fernando de Palazuelos, had gone east before him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 11"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Gibbons compares the Ottoman and Western accounts, and the Ottoman side is known here only through others.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 243–262"
+              }
+            ]
           }
         ]
       }
@@ -34249,288 +34991,708 @@
       {
         "title": "Ibn Iyas, An Account of the Ottoman Conquest of Egypt in the Year A.H. 922 (A.D. 1516), trans. W. H. Salmon (London: Royal Asiatic Society, 1921)",
         "url": "https://archive.org/details/39020024827787-anaccountoftheo",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Joseph von Hammer-Purgstall, Histoire de l’empire ottoman, trans. Dochez (Paris: Parent-Desbarres, 1840), in French",
         "url": "https://archive.org/details/bub_gb_DQspAAAAYAAJ",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "William Muir, The Mameluke or Slave Dynasty of Egypt, 1260–1517 A.D. (London: Smith, Elder, 1896)",
         "url": "https://archive.org/details/mamelukeorslaved00sirw",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Stanley Lane-Poole, A History of Egypt in the Middle Ages (New York: Scribner, 1901)",
         "url": "https://archive.org/details/historyofegyptin00lane",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Edward S. Creasy, History of the Ottoman Turks (New York: Holt, 1878)",
         "url": "https://archive.org/details/historyofottoman00creauoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Mamluk sultans had ruled Egypt and Syria since the thirteenth century through an army of horsemen bought as slaves and trained as soldiers. By 1500 Portuguese fleets were cutting into the Red Sea trade that paid for it. In the north the Ottoman sultan Selim I beat the Safavid shah Ismail at Chaldiran in 1514, seized the border principality of Dulkadir, an Egyptian dependency, and sent its ruler’s head to Cairo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 352–353"
+            "text": "The Mamluk sultans had ruled Egypt and Syria since the thirteenth century through an army of horsemen bought as slaves and trained as soldiers.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 352–353"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 196–199"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 196–199"
+            "text": "Lane-Poole writes that after the Portuguese rounded the Cape and settled at Calicut in 1500, the trade that had enriched Egypt began to go elsewhere.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 350"
+              }
+            ]
+          },
+          {
+            "text": "In the north the Ottoman sultan Selim I beat the Safavid shah Ismail at Chaldiran in 1514, then attacked the chief of Dulkadir, Egypt’s vassal, and sent his head to Cairo.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 352"
+              },
+              {
+                "source": 2,
+                "locator": "p. 195"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The old sultan Qansuh al-Ghuri feared both his neighbours. He was suspected of secret dealings with Ismail and had sheltered Ottoman princes. In May 1516 he led his army to Syria to watch the frontier. Selim’s envoys told him that the war was against Persia, while the governor of Aleppo, Khayrbak, was already in touch with the Ottomans. Others warned al-Ghuri of it, and he did not act.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 352–353"
+            "text": "The old sultan Qansuh al-Ghuri feared both his neighbours, and Muir lists the grievances between the two courts, among them the refuge Egypt had given to Ottoman princes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 196"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 196–199"
+            "text": "He left Cairo with a large army in May 1516 to watch the frontier.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 196"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 440–441"
+            "text": "The governor of Aleppo, Khayrbak, was secretly with the Ottomans, and Muir writes that the sultan, though warned of it, failed to act.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 198–199"
+              },
+              {
+                "source": 1,
+                "locator": "p. 441"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Selim turned south because he could not march on Persia with a Mamluk army on his flank. After the first victory his aim grew to the whole Mamluk state. Al-Ghuri wanted to deter him and to keep Syria. His successor Tuman Bay had to stop the Ottomans at the edge of the Nile valley.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 141–143"
+            "text": "Creasy writes that Selim could not march towards the Euphrates while the Mamluks threatened his flank and rear.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 142"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 352–354"
+            "text": "After the first victory his aim grew to the whole Mamluk state.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 353–354"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 446–447"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 440–447"
+            "text": "Al-Ghuri wanted to deter him and to keep Syria, and his successor Tuman Bay had to stop the Ottomans before they reached Cairo.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 196–199"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 107–109"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Marj Dabiq is an open plain a day’s march north of Aleppo, good cavalry ground with no obstacle for a defender to use. Raydaniyya lay on the road into Cairo from the north-east. There Tuman Bay’s trench ran from the Red Mountain, the edge of the Muqattam hills, to Matariyya. Between the two lay Syria and the Sinai desert, which winter rain made easier to cross.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 199, 204–205"
+            "text": "Marj Dabiq is an open plain a day’s journey north of Aleppo, good cavalry ground.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 199"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 108–117"
+            "text": "Raydaniyya lay on the road into Cairo from the north-east, where Tuman Bay’s trench ran from the Red Mountain to the fields of Matariyya.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 107"
+              },
+              {
+                "source": 0,
+                "locator": "p. 111"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 446–447"
+            "text": "Between the two lay Syria and the Sinai desert, and Hammer writes that abundant water and double teams for the wagons helped the Ottoman army across.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 447"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "At Marj Dabiq Selim had his Anatolian troops on the right, those of the eastern frontier under Bıyıklı Mehmed Pasha on the left, and his guns in front behind a barrier of wagons. Ibn Zunbul and Suhayli, quoted by Hammer, count up to 500 guns, large and small. Al-Ghuri’s army was made up of the great amirs’ men, the veteran Mamluks of earlier reigns and his own recruits, with Syrian governors on the wings. No reliable total exists for either side. At Raydaniyya Ibn Iyas gives Tuman Bay about 20,000 horsemen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 440–441"
+            "text": "At Marj Dabiq Selim’s left wing was under Bıyıklı Mehmed Pasha, governor of Diyarbekir, and Hammer’s Ottoman and Egyptian sources count five hundred guns, large and small.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 441"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "Al-Ghuri’s army was made up of the great amirs’ men, the veteran Mamluks of earlier reigns and his own recruits, with Syrian governors on the wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              },
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 353"
+            "text": "No reliable total exists for either side.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              },
+              {
+                "source": 0,
+                "locator": "p. 42"
+              }
+            ]
+          },
+          {
+            "text": "At Raydaniyya Ibn Iyas gives Tuman Bay some 20,000 horsemen, with about thirty standards.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 111"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 24 August 1516 al-Ghuri stood in the centre with the caliph beside him and forty men carrying copies of the Quran. Sibay, governor of Damascus, and Khayrbak held the wings; Ibn Iyas puts Khayrbak on the left and Hammer’s sources put him on the right. In January 1517 Tuman Bay wanted to go out and meet the Ottomans as they came tired out of the desert. His amirs preferred to wait behind a trench with guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "Al-Ghuri stood in the centre under the caliph’s banner, surrounded by forty copies of the Quran carried by nobles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 41"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 440–441"
+            "text": "Sibay, governor of Damascus, fought with the veterans, and Ibn Iyas and Lane-Poole put Khayrbak on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              },
+              {
+                "source": 0,
+                "locator": "p. 49"
+              },
+              {
+                "source": 3,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 204–205"
+            "text": "At Raydaniyya Tuman Bay wanted to go out and meet the Ottomans while their horses were exhausted from the desert, but his amirs prevented him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 108–109"
+              }
+            ]
+          },
+          {
+            "text": "Instead he dug a trench and placed guns behind shields and wooden carriages.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 107"
+              },
+              {
+                "source": 0,
+                "locator": "p. 111"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At Marj Dabiq the veterans charged first and took standards and some guns; Ibn Iyas says that Selim thought of retreat. Then the word went round that the sultan was sparing his own recruits and letting the veterans die. Khayrbak’s wing left the field, Sibay was killed, and the Ottoman guns broke the rest. Al-Ghuri, an old man, had a stroke and died; his body was not found. Aleppo shut its gates on the beaten army. On 22 January 1517 at Raydaniyya part of the Ottoman army held the trench in front while another crossed the edge of the hills and came in behind the guns. Tuman Bay charged with a picked band and killed the grand vizier Sinan Pasha, whom he took for Selim, but his army broke within about an hour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "At Marj Dabiq the Egyptian army was at first victorious, and Ibn Iyas says that Selim thought seriously of retreat or surrender.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 440–442, 446–447"
+            "text": "The veterans fought desperately while the imported Mamluks held back, Khayrbak deserted with the left flank, and the army broke.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              },
+              {
+                "source": 0,
+                "locator": "p. 49"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 199–205"
+            "text": "Al-Ghuri, an old man, was struck by a paralysis that affected one side, and his body was never found.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 43–44"
+              }
+            ]
+          },
+          {
+            "text": "The gates of Aleppo were closed against the beaten army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 199"
+              }
+            ]
+          },
+          {
+            "text": "On 22 January 1517 at Raydaniyya the Ottoman army attacked the entrenchment in front while a party crossed the Muqattam hills and took it in the flank.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 205"
+              },
+              {
+                "source": 0,
+                "locator": "p. 112"
+              }
+            ]
+          },
+          {
+            "text": "Sinan Pasha, Selim’s grand vizier, was among the Ottoman dead, but the Egyptian army was routed in about sixty minutes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 112"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Al-Ghuri kept Khayrbak in command after he had been warned about him. By sending the veterans in alone he turned a rivalry between two parts of his army into a disaster. The amirs overruled Tuman Bay’s plan to strike at the desert’s edge, and fixed guns behind a trench could then be turned. Selim protected his guns with wagons in the first battle and went round the enemy’s in the second.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 440–441, 446–447"
+            "text": "Al-Ghuri kept Khayrbak in command after he had been warned about him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 198–199"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "The quarrel between the veterans and the sultan’s own Mamluks turned a promising attack into a disaster.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              },
+              {
+                "source": 3,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 204–205"
+            "text": "The amirs overruled Tuman Bay’s plan to strike before the Ottomans reached the camp, and fixed guns behind a trench could then be turned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 108–109"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 112–113"
+              }
+            ]
+          },
+          {
+            "text": "Selim crossed the desert with his guns and went round the Egyptian entrenchment in the second battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 447"
+              },
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "In the first battle the flight of Khayrbak’s wing, with the rumour that ran before it, turned a promising attack into a rout. In the second the flank march made the trench and the guns useless before the fighting became general.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 41–51"
+            "text": "In the first battle the flight of Khayrbak’s wing, after he had spread a rumour, turned the battle into a rout.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 354"
+              },
+              {
+                "source": 0,
+                "locator": "p. 49"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 353–354"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 446–447"
+            "text": "In the second the flank march by the Red Mountain made the trench and the guns useless, and the camp and its guns were plundered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 112–113"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Marj Dabiq gave Selim Aleppo, Damascus and all Syria, with the sultan’s treasure. Raydaniyya opened Cairo, which was sacked for three days. Tuman Bay came back by night on 27 January, held parts of the city for two days and was driven out in street fighting. He fought once more near Giza, was betrayed by a Bedouin chief and was hanged at the Zuwayla gate in April 1517.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 199–209"
+            "text": "Marj Dabiq gave Selim Aleppo, Damascus and all Syria.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 199–203"
+              },
+              {
+                "source": 3,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "Raydaniyya opened Cairo, where the plunder went on for days.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 113"
+              },
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 354–355"
+            "text": "Tuman Bay came back by night on the 27th and took the weakly held city with his Bedouin allies, but was driven out.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 206"
+              }
+            ]
+          },
+          {
+            "text": "He was later betrayed and hanged at the Zuwayla gate on 14 April 1517.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Mamluk state ended. Egypt and Syria became Ottoman provinces and Khayrbak was made the first governor of Egypt. The caliph was taken to Constantinople. Mamluk households kept much of their local power, and by the eighteenth century their leaders again ruled Egypt in all but name. Lane-Poole tells of the caliph leaving his title to the Ottoman sultans, and adds that most learned Sunnis denied that it could be inherited.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 354–355"
+            "text": "The Mamluk state ended: Egypt became an Ottoman province, and Khayrbak was made its governor.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              },
+              {
+                "source": 2,
+                "locator": "p. 203"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 205–209"
+            "text": "The caliph was carried off to Constantinople, and Lane-Poole tells how he bequeathed his title to the Ottoman sultan before he died in 1538.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              }
+            ]
+          },
+          {
+            "text": "Lane-Poole adds that most learned Sunnis repudiated the inheritance, since a caliph must belong to the Prophet’s tribe of Quraysh.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              }
+            ]
+          },
+          {
+            "text": "Mamluk households kept much of their local power, and in the eighteenth century their leaders again ruled Egypt in all but name.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A proud fighting tradition was no protection against field guns used with infantry and wagons. But the guns do not explain everything: an army whose parts distrust each other can lose a battle it has begun well. A fixed defence needs a watch on its flanks.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 440–441, 446–447"
+            "text": "A proud fighting tradition was no protection against field guns used with infantry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 446"
+              },
+              {
+                "source": 0,
+                "locator": "p. 112"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "But the guns do not explain everything: an army whose parts distrust each other can lose a battle it has begun well.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 42"
+              },
+              {
+                "source": 3,
+                "locator": "p. 354"
+              }
+            ]
+          },
+          {
+            "text": "A fixed defence needs a watch on its flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 112–113"
+              },
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The question of guns against sabres goes back to the sources: Hammer repeats a speech in which the amir Kurtbay scorns firearms as unworthy of brave men. Yet Tuman Bay had guns of his own at Raydaniyya. Mamluk and later writers blame treason. How far Janbirdi al-Ghazali was in Khayrbak’s plot is disputed; Hammer has him betray the battery at Raydaniyya, while Muir finds him loyal until then. Hammer dates Raydaniyya 23 January, but Ibn Iyas’s Thursday was the 22nd, the date of Muir and Lane-Poole. An Ottoman account quoted by Muir has a soldier cut off al-Ghuri’s head, where Ibn Iyas knows only of a stroke.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 440–442, 446–448"
+            "text": "The question of guns against sabres goes back to the sources: Hammer has the Egyptian amirs say that the Ottomans, far inferior in courage, owed their triumph only to artillery.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 446"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 199–209"
+            "text": "Yet Tuman Bay had guns of his own at Raydaniyya.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 107"
+              },
+              {
+                "source": 0,
+                "locator": "p. 111"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 41–51, 108–117"
+            "text": "How far Janbirdi al-Ghazali was in Khayrbak’s plot is disputed; Hammer has him defend Khayrbak, his accomplice, and then command the army sent against the Ottomans.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 441"
+              },
+              {
+                "source": 1,
+                "locator": "p. 446"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 353–354"
+            "text": "Hammer dates Raydaniyya 23 January, but Muir gives the 22nd.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 447"
+              },
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
+          },
+          {
+            "text": "Muir writes that al-Ghuri fell on the field and his head was carried to the conqueror, where Ibn Iyas says his body was never found.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 199"
+              },
+              {
+                "source": 0,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Ibn Iyas kept his chronicle in Cairo through these months. He saw the sack but not the battles and hated the conquerors. The Ottoman side is known here through Hammer, who used the Selim histories of Şükri and Keşfi with later Ottoman historians, and the Egyptian Ibn Zunbul. Muir and Lane-Poole wrote short British histories that rest mostly on Arabic writers, and Creasy condenses Hammer in English. No Ottoman text was read in the original.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ibn Iyas kept his chronicle in Cairo through these months; he saw the sack but not the battles and hated the conquerors.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 41–51"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 107–117"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Ottoman side is known here through Hammer, who used the Selim histories of Şükri and Keşfi and the Egyptian Ibn Zunbul.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 441"
+              },
+              {
+                "source": 1,
+                "locator": "p. 447"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Muir and Lane-Poole wrote short British histories that rest mostly on Arabic writers, and Creasy condenses Hammer in English.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 196–209"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 352–355"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 141–143"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "No Ottoman text was read in the original.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 440–449"
+              }
+            ]
           }
         ]
       }
@@ -34600,296 +35762,641 @@
       {
         "title": "Firishta, History of the Rise of the Mahomedan Power in India, trans. John Briggs, vol. 3 (Calcutta: R. Cambray, 1910 reprint)",
         "url": "https://archive.org/details/historyofriseofm03feri",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Robert Sewell, A Forgotten Empire (Vijayanagar) (London: Swan Sonnenschein, 1900)",
         "url": "https://archive.org/details/aforgottenempir00paesgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Henry Heras, The Aravidu Dynasty of Vijayanagara, vol. 1 (Madras: B. G. Paul, 1927)",
         "url": "https://archive.org/details/india.history.resource.106169",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Jadunath Sarkar, Military History of India (Orient Longmans, 1960; 1969 impression)",
         "url": "https://archive.org/details/dli.ernet.505817",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Vijayanagara had held the south of India since the fourteenth century. North of it five sultanates had grown out of the Bahmani kingdom, and they fought one another as often as they fought their Hindu neighbour. In the middle of the sixteenth century Rama Raya ruled Vijayanagara as regent, with the emperor Sadasiva kept as a figurehead. He sold his alliance to one sultan after another and took land for it each time.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 196–198"
+            "text": "Vijayanagara had held the south of India since the fourteenth century, and north of it the sultanates that had grown out of the Bahmani kingdom fought one another as often as they fought their Hindu neighbour.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 190–198"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 200–205"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 200–205"
+            "text": "In the middle of the sixteenth century Rama Raya ruled Vijayanagara as regent for the emperor Sadasiva.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 196–198"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 200–205"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 124–126"
+            "text": "He sold his alliance to one sultan after another, and Firishta describes his armies besieging their towns and destroying mosques.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 120–122"
+              },
+              {
+                "source": 1,
+                "locator": "p. 190"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In 1564 the sultans of Bijapur, Ahmadnagar, Golkonda and Bidar put their quarrels aside. Firishta says that Rama Raya’s soldiers had insulted mosques in the sultans’ lands and that he had humiliated their envoys. Marriages sealed the league: Husain Nizam Shah’s daughter Chand Bibi went to Ali Adil Shah of Bijapur with the fortress of Sholapur as her dowry, and Ali’s sister married Husain’s son.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 124–126, 246–247"
+            "text": "The sultans of Bijapur, Ahmadnagar, Golkonda and Bidar put their quarrels aside, and an envoy was sent to sound Ibrahim Qutb Shah about a general league.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 124–126"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 198–199"
+            "text": "Firishta says that Rama Raya treated the sultans’ envoys with scorn, and Sewell quotes the insult he gave to one of them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 127"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 196–197"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 200–205"
+            "text": "The four princes met with their armies on the plains of Bijapur, Firishta writes, in the last days of 1564.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 126"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Ali Adil Shah first sent to demand the return of Yadgir, Bagalkot, Raichur and Mudgal, and expected the refusal he got. The allies wanted these districts back and wanted to break a neighbour stronger than any one of them. Rama Raya meant to hold the line of the Krishna and beat the league there, once and for all.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 126–127"
+            "text": "The allies wanted back the districts Rama Raya had taken, and to break a neighbour stronger than any one of them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 126–127"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 91–96"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 199–200"
+            "text": "Firishta writes that the kings of the Deccan offered him the restitution of the disputed districts, and he refused.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 247"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–96"
+            "text": "Rama Raya meant to hold the line of the Krishna and beat the league there.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 127"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 94–96"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies gathered at Talikota, a town about 40 kilometres north of the Krishna, but they fought south of the river. The Krishna can be forded there in only a few places, and Rama Raya’s brothers held the best ford with earthworks and guns. The field lay on the plain beyond it. Sarkar calls it Raksas-Tagdi, and the battle is known in India by both names.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 127–128"
+            "text": "The armies gathered near Talikota, north of the Krishna, but they fought south of the river.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 94–96"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 200–202"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 200–202"
+            "text": "Rama Raya’s brothers held the passages of the river, and the only safe crossing lay in their front, fortified with earthworks and guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 127"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–97"
+            "text": "The field lay on the plain beyond it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 96–98"
+              },
+              {
+                "source": 1,
+                "locator": "p. 202"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Husain Nizam Shah commanded the allied centre, Ali Adil Shah the right, Ibrahim Qutb Shah and Ali Barid the left. Rama Raya, a very old man in all the accounts, commanded his own centre, with his brothers Tirumala and Venkatadri on the wings. Firishta gives him 70,000 horse and 90,000 foot in one place and 100,000 and 300,000 in another; the Portuguese Couto has 600,000 foot. Sarkar’s estimate is 60,000 horse and a little over 100,000 foot against about 50,000 allied horse with their infantry and guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 127–129, 247"
+            "text": "Husain Nizam Shah commanded the allied centre, Ali Adil Shah the right, Ibrahim Qutb Shah and Ali Barid the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 247–248"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 200–203"
+            "text": "Rama Raya, an old man in all the accounts, commanded his own centre, with his brothers Tirumala and Venkatadri on the wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 127–128"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 201–202"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 94–99"
+            "text": "Firishta gives him seventy thousand horse and ninety thousand foot, and Couto, in Sewell, 600,000 foot and 100,000 horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 247"
+              },
+              {
+                "source": 1,
+                "locator": "p. 201"
+              }
+            ]
+          },
+          {
+            "text": "Sarkar’s sober estimate is 60,000 horsemen and a little over a lakh of footmen, against a Muslim army reported at 50,000 cavalry with 600 guns.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 97–98"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Ahmadnagar artillery stood in front of the allied centre under Chelebi Rumi Khan: 600 guns in three rows of 200, heavy pieces first, then lighter ones, then swivel guns, all chained together. A screen of 2,000 archers hid them. Rama Raya had placed guns and elephants along his line. The sources disagree on which of his brothers faced which sultan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 247–248"
+            "text": "The Ahmadnagar artillery stood in front of the allied centre under Chelebi Rumi Khan: six hundred pieces in three lines of two hundred, heavy guns first, then lighter ones, then swivels.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 97–100"
+            "text": "Two thousand foreign archers were thrown out in front to mask them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 202–203"
+            "text": "The sources disagree on which of Rama Raya’s brothers faced which sultan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 127–128"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 202–203"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 97–100"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "To get across, the allies marched along the river for three days as if they had found another ford. Rama Raya’s men followed on the far bank. The allies then turned back in a night and crossed at the first ford before it was manned again. In the battle itself both allied wings were pushed back. In the centre the archers drew the Vijayanagara mass on and slipped away through gaps between the guns, which fired at close range. Horsemen from Bijapur rode through the smoke. Rama Raya was caught on foot or in his litter, brought to Husain and beheaded, and his army broke.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 127–130, 247–249"
+            "text": "To get across, the allies marched along the river for three days as if they had found another ford, and Rama Raya’s men followed on the far bank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 127"
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 200–204"
+            "text": "The allies then turned back and crossed at the ford before it was manned again.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 127–128"
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 96–102"
+            "text": "In the battle both allied flanks fell back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
+          },
+          {
+            "text": "In the centre the archers fell back as the Vijayanagara troops advanced until they were close to the heavy battery, which opened on them with dreadful effect.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
+          },
+          {
+            "text": "Kishwar Khan charged through the intervals of the guns with Bijapur cavalry, Rama Raya was caught as he tried to escape on foot, brought to Husain and beheaded, and his army fled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 249"
+              },
+              {
+                "source": 0,
+                "locator": "p. 130"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The feint at the river gave the allies a crossing without a fight. Rama Raya chose to be carried into battle in a litter, against the advice of his officers in Firishta’s telling, and then sat on a throne handing out money to encourage his men. Husain held his centre when both wings gave way. Rumi Khan had bags of copper coins ready to load as shot, and Firishta says that 5,000 men fell before the muzzles.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 127–130, 247–249"
+            "text": "The feint at the river gave the allies a crossing without a fight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 127–128"
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 99–102"
+            "text": "Rama Raya chose to be carried into battle in a litter, against the remonstrances of his officers in Firishta’s telling, and then sat on a jewelled throne with heaps of money around him to reward his men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 128–129"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 202–204"
+            "text": "Husain held his centre when both wings gave way.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
+          },
+          {
+            "text": "Rumi Khan had bags of copper money ready to load as shot, and Firishta says that more than five thousand men were left dead close to the muzzles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The close-range salvo and the cavalry charge after it decided the battle in the centre while Vijayanagara was winning on the flanks. The sight of Rama Raya’s head on a spear did the rest: no one else could command the army. Heras adds treason. A Venetian merchant, Cesare Federici, who was in the ruined city two years later, was told that two Muslim captains in Rama Raya’s service changed sides with their men.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 129–130, 248–249"
+            "text": "Firishta writes that the repulse of this charge decided the fate of the day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 100–102"
+            "text": "The sight of Rama Raya’s head on a spear did the rest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 130"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 205–213"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 203–204"
+            "text": "Briggs notes that the traveller Caesar Frederick, whom Heras also uses, says the battle was lost through the treachery of two Muslim chiefs in Rama Raya’s army, which Firishta omits.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 130"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 205–213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Vijayanagara army ceased to exist as a force. Firishta counts 100,000 dead in the battle and the pursuit. Another chronicle from Ahmadnagar, the Burhan-i Maasir, gives 9,000, and Sarkar prefers 16,000. Venkatadri was killed or disappeared. Tirumala, who had lost an eye, reached the capital and left it with the emperor and the treasury on hundreds of elephants.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 130"
+            "text": "The Vijayanagara army ceased to exist as a force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 130"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 204–206"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 101–102"
+            "text": "Firishta computes above a hundred thousand slain in the action and the pursuit, and Sarkar thinks 16,000 dead and three times as many wounded the best estimate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 130"
+              },
+              {
+                "source": 3,
+                "locator": "p. 102"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 204–206"
-          },
-          {
-            "source": 2,
-            "locator": "pp. 213–223"
+            "text": "The royal family fled south towards the fortress of Penukonda, and panic seized the city.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 206"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The undefended city of Vijayanagara was robbed first by people of the country around and then by the allied armies, which stayed for months. It never recovered. The empire did not end that day: Tirumala’s family, the Aravidu, ruled a smaller state from Penukonda, and local chiefs grew independent. The sultans soon quarrelled over the gains, and Husain Nizam Shah died within the year.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 204–208"
+            "text": "The undefended city of Vijayanagara was plundered and never recovered.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 206–208"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 213–223"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 213–223"
+            "text": "The empire did not end that day: Tirumala’s family, the Aravidu, ruled a smaller state from Penukonda.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 206"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 213–223"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 130, 249"
+            "text": "Husain Nizam Shah returned to Ahmadnagar and died shortly after.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 249"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army that depends on one man should not put him where he can be captured. Guns massed in one place, hidden and fired late, can stop an attack that is winning elsewhere. A river line is only as good as the watch kept on every ford. And a policy of setting neighbours against each other works until they compare notes.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 96–102"
+            "text": "An army that depends on one man should not put him where he can be captured.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 128–130"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 124–130"
+            "text": "Guns massed in one place, hidden and fired late, can stop an attack that is winning elsewhere.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 248"
+              }
+            ]
+          },
+          {
+            "text": "A river line is only as good as the watch kept on every ford, and a policy of setting neighbours against each other works until they compare notes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 124–128"
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The date is disputed. Sewell works Firishta’s day out as Tuesday 23 January 1565, though Firishta calls it a Friday; Heras follows Briggs with 25 January; Sarkar, after the Burhan-i Maasir, has Friday 5 January. The site keeps 23 January. Treason appears in Federici and not in the Muslim chronicles, and writers divide over it. Sewell and Heras saw a clash of Hinduism and Islam and the end of a civilisation. Their own evidence is less simple: Rama Raya had Muslim captains and Muslim allies, and some years before the war his wife had adopted Ali Adil Shah as a son. Numbers in all the chronicles are unreliable.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 200–208"
+            "text": "The date is disputed: Sewell works Firishta’s day out as Tuesday 23 January 1565, noting that Firishta calls it a Friday, while Sarkar has the allies cross on 2 January.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 202"
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 87, 205–217"
+            "text": "Treason appears in Caesar Frederick and not in the Muslim chronicles.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 130"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–102"
+            "text": "Sewell and Heras saw a clash of Hinduism and Islam, yet Rama Raya had Muslim allies, and Sewell tells, from Firishta, how Ali Adil Shah once made a visit of friendship to Vijayanagara.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 192–193"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 200–205"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 124–130"
+            "text": "Numbers in all the chronicles are unreliable.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 98"
+              },
+              {
+                "source": 1,
+                "locator": "p. 202"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Firishta lived at the Bijapur court a generation later and writes from the victors’ side; his volume also holds the Golkonda and Ahmadnagar versions. For Vijayanagara no chronicle of the battle was read. Its side is heard through Sewell, who uses Couto and the Portuguese, and through Heras, a Jesuit historian who worked from inscriptions, Telugu poems and European letters. Sarkar compares the Persian accounts, among them the Burhan-i Maasir, which was not read directly.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Firishta lived at the Bijapur court a generation later and writes from the victors’ side; his volume also holds the Ahmadnagar version.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 124–130"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 246–249"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "For Vijayanagara no chronicle of the battle was read: its side is heard through Sewell, who uses Couto and the Portuguese, and through Heras, a Jesuit historian.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 196–208"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 200–223"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Sarkar compares the Persian accounts, among them the Burhan-i Maasir, which was not read directly.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 91–102"
+              }
+            ]
           }
         ]
       }
@@ -34959,320 +36466,669 @@
       {
         "title": "Abd al-Qadir Badauni, Muntakhab ut-Tawarikh, vol. 2, trans. W. H. Lowe (Calcutta: Asiatic Society of Bengal, 1884)",
         "url": "https://archive.org/details/in.ernet.dli.2015.196147",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Abu’l-Fazl, The Akbarnama, vol. 3, trans. H. Beveridge (Calcutta: Asiatic Society of Bengal, from 1907)",
         "url": "https://archive.org/details/in.ernet.dli.2015.55650",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Nizamuddin Ahmad, Tabakat-i Akbari, extracts trans. in Elliot and Dowson, The History of India (reprint; first published 1871–1877)",
         "url": "https://archive.org/details/in.ernet.dli.2015.115998",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "James Tod, Annals and Antiquities of Rajasthan, ed. William Crooke, vol. 1 (London: Oxford University Press, 1920)",
         "url": "https://archive.org/details/annalsantiquitie01todj",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "reference"
       },
       {
         "title": "Vincent A. Smith, Akbar the Great Mogul, 1542–1605 (Oxford: Clarendon Press, 1917)",
         "url": "https://archive.org/details/cu31924024056503",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Jadunath Sarkar, Military History of India (Orient Longmans, 1960; 1969 impression)",
         "url": "https://archive.org/details/dli.ernet.505817",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Akbar had taken Chitor, the capital of Mewar, in February 1568 after a siege that ended in a massacre of the garrison and the country people inside. Most of the Rajput houses came to terms, served in his army and married into his family. Mewar did not. Its ruler since 1572, Rana Pratap Singh, held the hill country in the west of the kingdom. The Mughal writers call him Rana Kika.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 89–90, 148, 151–154"
+            "text": "Akbar had taken Chitor, the capital of Mewar, after a siege, and most of the Rajput houses came to terms, served in his army and married into his family.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 89–90"
+              },
+              {
+                "source": 4,
+                "locator": "p. 151"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 390–393"
+            "text": "Mewar did not: its ruler, Rana Pratap Singh, held the hill country in the west of the kingdom.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 148–151"
+              },
+              {
+                "source": 5,
+                "locator": "p. 75"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 75–76"
+            "text": "The Mughal writers call him Rana Kika, as Smith notes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 148"
+              },
+              {
+                "source": 0,
+                "locator": "p. 236"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Abu’l-Fazl blames the war on the Rana’s pride and disobedience. Smith answers that Pratap’s patriotism was his offence. Sarkar adds that Akbar wanted a safe road past Mewar to Gujarat. The emperor gave the command to Man Singh of Amber, a Rajput prince of the Kachhwaha house, and some Muslim officers were unwilling to serve under a Hindu.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 244–245"
+            "text": "Smith writes that the Mughal histories charge the Rana with arrogance, presumption and disobedience, and answers that his patriotism was his offence.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 151"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 151–152"
+            "text": "Sarkar writes that Akbar had to drive the Rana out of Gogunda to secure his hold on the region.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 75"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 233–235"
-          },
-          {
-            "source": 5,
-            "locator": "pp. 75–76"
+            "text": "The emperor gave the command to Man Singh of Amber, a Rajput prince of the Kachhwaha house, with Asaf Khan beside him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 77–78"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Man Singh was to enter the hills, take Gogunda, where the Rana lived, and capture or kill him. Pratap had to keep his freedom of action and the loyalty of the hill people. He could wait in the passes, or come out and beat the army before it reached Gogunda.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 244–245"
+            "text": "Man Singh was to enter the hills, take Gogunda, where the Rana had his base, and capture or kill him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 75–78"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 244–245"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 235–236"
+            "text": "Pratap had to keep his freedom of action and the loyalty of the hill people.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 75–79"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 75–78"
+            "text": "He chose to come out and attack the army before it reached Gogunda.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              },
+              {
+                "source": 5,
+                "locator": "p. 79"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Haldighati is a narrow pass through the Aravalli hills between Khamnor and Gogunda, named after its yellow earth. The fighting took place at the mouth of the pass, on broken ground near Khamnor and the Banas river, about 20 kilometres from Gogunda. Badauni remembers thorn bushes and crooked, stony ground on which the front line was thrown into confusion, and a heat in which the brain boiled in the skull.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "pp. 76–79"
+            "text": "Gogunda lay sixteen miles north-west of Udaipur, Sarkar writes, and Badauni has the Rana come out to meet the army at Darah, seven kos from it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 75"
+              },
+              {
+                "source": 0,
+                "locator": "p. 236"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 236–239"
+            "text": "Badauni remembers the broken and uneven ground, the thorns and the twisting road, which threw the skirmishers and the van into confusion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 236–237"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 393–394"
+            "text": "He also remembers a heat so great that the very brain boiled in the skull, from early morning till midday.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Pratap had about 3,000 horsemen according to Badauni, who was there, with Bhil archers in the hills. His van was led by Hakim Khan Sur, an Afghan, and by Rajput lords. Ram Sah of Gwalior had the right with his sons, and the Jhala chief the left. Sarkar guesses 10,000 men for Man Singh: 4,000 of his own clan, 1,000 other Hindus and 5,000 Muslims. Rajputs and Muslims fought on both sides.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 236–238"
+            "text": "Pratap had a force of three thousand horse according to Badauni, who was there, and divided it into two bodies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 76–79"
+            "text": "One was led by Hakim Sur, an Afghan, and Ram Sah of Gwalior always kept in front of the Rana.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              },
+              {
+                "source": 0,
+                "locator": "p. 238"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 244–245"
+            "text": "Sarkar guesses about ten thousand men for Man Singh: some four thousand of his own clan, a thousand other Hindus and five thousand or a little more Muslims.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
+          },
+          {
+            "text": "Rajputs and Muslims fought on both sides.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 237"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Man Singh stood in the centre on an elephant. A few dozen skirmishers under Sayyid Hashim of Barha went in front. Then came the van with Rajputs under Jagannath and horsemen under Asaf Khan, among whom Badauni rode. The Sayyids of Barha held the right, Ghazi Khan and a body of sheikhs from Sikri the left, Madho Singh the advanced reserve, and Mihtar Khan the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 236–237"
+            "text": "Man Singh stood in the centre on an elephant.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, p. 245"
+            "text": "Some eighty picked men of Barha went in front as skirmishers, ahead of the van in which Badauni rode with Asaf Khan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 236–237"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 77–79"
+            "text": "The Sayyids of Barha held the right, Ghazi Khan and a body of sheikhs from Sikri the left, and Mihtar Khan the rear, with Madho Singh in the advanced reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              },
+              {
+                "source": 5,
+                "locator": "p. 78"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the morning of 18 June 1576 the Rana’s men came out of the pass in two bodies. Hakim Khan’s charge scattered the skirmishers and the van. The left ran, Badauni says, like a flock of sheep, and some did not stop for ten or twelve miles. The Sayyids of Barha on the right stood. Man Singh’s centre and the reserve closed in, and the fight became a crowd of horsemen with elephants butting each other between them. Then the rearguard came up beating drums, and a cry went round that the emperor himself had arrived. The Rana, wounded, was got away.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 236–239"
+            "text": "The Rana’s men came out in two bodies, and Hakim Sur’s charge threw the skirmishers and the van into complete defeat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 236–237"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 245–247"
+            "text": "The Rajputs of the imperial van ran, Badauni says, like a flock of sheep, and fled to the right wing; the left broke too, and the fugitives did not draw rein until they were five or six kos beyond the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 237–238"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 78–80"
+            "text": "The Sayyids of Barha on the right stood their ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 237–238"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 79–82"
+            "text": "Man Singh’s centre closed in, and the elephants of the two sides fought each other.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 238"
+              },
+              {
+                "source": 1,
+                "locator": "p. 245"
+              }
+            ]
+          },
+          {
+            "text": "Mihtar Khan came up from the rear beating his kettle-drums and called on the troops to rally, and Badauni says this shout did much to make the fugitives stand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 238"
+              }
+            ]
+          },
+          {
+            "text": "The Rana, under a shower of arrows, turned and fled to the hills.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Pratap attacked with everything at once and kept no reserve. Sarkar thinks that his numbers left him no choice: a reserve would have taken the weight out of the charge, and without one he could not follow up its success. Man Singh held the centre in person when his van had gone. Mihtar Khan’s use of the emperor’s name was a trick that worked. After the fight Man Singh did not pursue, because of the heat and the fear of an ambush in the hills.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "pp. 79–83"
+            "text": "Pratap staked all on a frontal charge and kept no reserve, which Sarkar thinks his small numbers forced on him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 79"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 238–240"
+            "text": "Man Singh held the centre in person when his van had gone.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 238"
+              },
+              {
+                "source": 1,
+                "locator": "p. 245"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 246–247"
+            "text": "After the fight the imperial commanders did not pursue, Badauni writes, because of the heat and the fear that the Rana lay hidden in the hills.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              },
+              {
+                "source": 1,
+                "locator": "p. 247"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The first charge had beaten half the imperial army by mid-morning. The stand of the Barha Sayyids gave the rest time, and the drums of the rearguard turned the feeling of the field. The loss of the war elephant Ram Prasad, whose driver was shot, took away the Rana’s last means of breaking the centre.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 237–240"
+            "text": "The first charge beat half the imperial army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 237–238"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 245–247"
+            "text": "The stand of the Barha Sayyids gave the rest time, and Badauni says that without it the affair would have been a disgraceful defeat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 238"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 80–82"
+            "text": "The Rana’s elephant Ram Prasad lost its driver to an arrow and was taken, and the Rana could no longer hold his ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 238"
+              },
+              {
+                "source": 5,
+                "locator": "p. 81"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The imperial army kept the field. Badauni gives nearly 500 dead on the ground and more than 300 Muslims wounded; Abu’l-Fazl gives 150 imperial dead and over 500 of the enemy. Ram Sah of Gwalior died with his sons, and so did the Jhala chief, who had drawn the attack upon himself under the royal umbrella. Pratap escaped.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 238–240"
+            "text": "The imperial army kept the field.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              },
+              {
+                "source": 1,
+                "locator": "p. 247"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXII, pp. 246–247"
+            "text": "Badauni gives nearly five hundred dead, a hundred and twenty of them Muslims, and more than three hundred Muslims wounded; Abu’l-Fazl gives about 150 imperial dead and more than 500 of the enemy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              },
+              {
+                "source": 1,
+                "locator": "p. 247"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 81–83"
+            "text": "Ram Sah of Gwalior died with his son.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 393–395"
+            "text": "Pratap escaped.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 239"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 82–83"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Gogunda was empty except for about twenty guards of the palace and temples, who came out to die. The victors barricaded the streets against a night attack and lived on meat and mangoes, for no grain came in. Akbar was displeased that the Rana had not been followed and that the country had been spared, and kept Man Singh away from court for a time. The emperor came to Mewar himself that autumn. Shahbaz Khan took Kumbhalgarh in 1578. Pratap went on fighting from the hills, won back most of his land except Chitor and a few places, and died in 1597. His son made peace with Jahangir.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 240–243"
+            "text": "Gogunda was empty except for about twenty guardians of the palace and temples, who came out to die.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 240"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 152–154"
+            "text": "The victors barricaded the streets and dug a trench against a night attack, and corn was scarce in the hill country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 240"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 82–83"
+            "text": "Sarkar calls Haldighati a barren victory: the Mughals occupied Gogunda but could not drive the Rana from the hills.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 83"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 396–400"
+            "text": "Pratap went on fighting and died in 1597, worn out in body and mind.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 153"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Holding the battlefield is worth little if the enemy’s commander and his country remain. Sarkar calls it a barren victory. A small army that attacks without a reserve must win at the first blow. A hill country can starve an army that has beaten its defenders.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5,
-            "locator": "pp. 79–83"
+            "text": "Holding the battlefield is worth little if the enemy’s commander and his country remain.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 83"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 240–243"
+            "text": "A small army that attacks without a reserve must win at the first blow.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 79"
+              }
+            ]
+          },
+          {
+            "text": "A hill country can starve an army that has beaten its defenders.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 240"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Tod, writing from Mewar’s bards in the 1820s, compared the pass with Thermopylae. He has 22,000 Rajputs, of whom 8,000 survived, and puts Prince Salim in command, who was a child of six at the time. The horse Chetak, who carried Pratap out and died, and the brother Sakta who came over to save him are in Tod and not in the three Mughal accounts. Since then the battle has been told as a national or a religious struggle. The armies do not fit: an Afghan led the Rana’s van, and a Rajput led the emperor’s army. When Badauni asked how to tell friendly from hostile Rajputs, Asaf Khan told him to shoot, for on whichever side they fell it was a gain to Islam.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 390–407"
+            "text": "Tod, writing from Mewar’s traditions, calls Haldighat the Thermopylae of Mewar.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 407"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 237–238"
+            "text": "He has twenty-two thousand Rajputs, of whom only eight thousand left the field alive, and puts Prince Salim in command.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 392–394"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 151–153"
+            "text": "The horse Chetak, who carried Pratap out, and the brother Sakta who came to save him are in Tod and not in the Mughal accounts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 394–395"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 236–240"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "pp. 75–83"
+            "text": "The armies do not fit a national or religious story: an Afghan led the Rana’s van, and a Rajput led the emperor’s army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 236"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
+          },
+          {
+            "text": "When Badauni asked how to tell friendly from hostile Rajputs, Asaf Khan told him that on whichever side they were killed it would be a gain to Islam.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 237"
+              },
+              {
+                "source": 5,
+                "locator": "p. 80"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Badauni asked leave to join the campaign to win merit in a holy war, and his is the only eyewitness account. It is vivid and full of contempt for Hindus. Abu’l-Fazl wrote the official history, and Nizamuddin a shorter one. All three stood on the emperor’s side. No account written in Mewar at the time was found. Tod preserves its later tradition, and his editor Crooke corrects him in the notes. Smith and Sarkar compare the texts, and Sarkar’s order of battle and numbers are partly his own estimates.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Badauni asked leave to join the campaign out of a desire to take part in a holy war, and his is the only eyewitness account.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 231"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Abu’l-Fazl wrote the official history, and Nizamuddin a shorter one.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 244–247"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 78–80"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "No account written in Mewar at the time was found; Tod preserves its later tradition, and his editor Crooke corrects him in the notes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 390–407"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Smith and Sarkar compare the texts, and Sarkar’s order of battle and numbers are partly his own estimates.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 148–154"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 75–83"
+              }
+            ]
           }
         ]
       }
@@ -35337,300 +37193,620 @@
       {
         "title": "Kashi Raj, An Account of the Last Battle of Panipat, trans. James Browne, ed. H. G. Rawlinson (London: Oxford University Press for the University of Bombay, 1926)",
         "url": "https://archive.org/details/dli.csl.6002",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Muhammad Jafar Shamlu, Manazilu-l Futuh, trans. Major Fuller, in Elliot and Dowson, The History of India as Told by Its Own Historians, vol. 8 (London: Trübner, 1877)",
         "url": "https://archive.org/details/in.ernet.dli.2015.22817",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Jadunath Sarkar, Fall of the Mughal Empire, vol. 2 (Calcutta: M. C. Sarkar, 1934)",
         "url": "https://archive.org/details/fall-of-the-mughal-empire-02",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "James Grant Duff, A History of the Mahrattas, vol. 2 (London: Longman, Rees, Orme, Brown and Green, 1826)",
         "url": "https://archive.org/details/ahistorymahratt06duffgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By the 1750s the Marathas collected tribute across much of India, and the Mughal emperor in Delhi depended on them. In April 1758 they took Lahore, which Ahmad Shah Durrani, the ruler of the Afghans, regarded as his. He came back in 1759. In January 1760 his men killed Dattaji Sindia near Delhi, and then they routed Holkar. The Peshwa in Poona sent a great army north under his cousin Sadashivrao, known as the Bhau, with his own son Vishwasrao at its nominal head.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 76, 221–223, 272–274"
+            "text": "By the 1750s the Marathas collected tribute across much of India, and the Mughal emperor in Delhi depended on them.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 76"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 138–142"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 138–142"
+            "text": "They took Lahore, which Ahmad Shah Durrani, the ruler of the Afghans, regarded as his, and he came back in force.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 221–223"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 138–142"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 11–14"
+            "text": "Dattaji Sindia was killed near Delhi at Barari-ghat, and the Peshwa in Poona sent a great army north under his cousin Sadashivrao, the Bhau, with his own son Vishwasrao at its head.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 271–274"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 140–142"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Ahmad Shah’s Indian ally Najib-ud-daula, a Rohilla chief, persuaded him to stay through the summer and brought in Shuja-ud-daula, the Nawab of Oudh. Shuja was a Shia among Sunnis and hesitated for weeks. Sarkar explains his choice: the Afghan would go home after the war, and the Marathas would not. The Bhau, for his part, lost the Jat raja Suraj Mal. Years of tribute-taking had left the Marathas without a single friend among the great lords of the north.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 274–279"
+            "text": "Ahmad Shah’s Indian ally Najib-ud-daula, a Rohilla chief, worked to bring in Shuja-ud-daula, the Nawab of Oudh, who possessed by far the strongest army of the northern princes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 274–279"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 142–147"
+            "text": "Shuja hesitated, and the Bhau appealed to Shuja’s mother in the name of old friendship, but she could not forget what the Marathas had done.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 275–276"
+              },
+              {
+                "source": 0,
+                "locator": "p. 11"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 13–18"
+            "text": "Years of tribute-taking had left the Marathas without allies among the great lords of the north.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 274–279"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 142–147"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Ahmad Shah wanted to break the Maratha army and be paid for the campaign; he had no wish to rule Hindustan. The Bhau wanted to drive him out and restore Maratha control of Delhi. At Panipat each planned to starve the other. The Bhau’s idea was to sit behind his guns while Govind Ballal raided the Afghans’ supply country beyond the Jumna. Sarkar thinks the plan sound and the instruments poor.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 279–282, 298–301"
+            "text": "Ahmad Shah wanted to break the Maratha army; the Bhau wanted to drive him out and restore Maratha control of Delhi.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 279–282"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 146–150"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 18–24"
+            "text": "At Panipat the Bhau entrenched his position and wrote to Govind Ballal to harry the upper Doab, beyond the Jumna, and cut off the Afghans’ supplies.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 300"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 146–150"
+            "text": "Sarkar thinks the plan eminently sound in theory, needing only able instruments and food and munitions to carry it out.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 300"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Panipat lies on the road from Delhi to the north-west, on a flat plain west of the Jumna. The Bhau enclosed the town in a camp about ten kilometres long, with a ditch sixty feet wide and guns along the rampart. The Afghans camped some five kilometres to the south, across his road to Delhi and the Deccan. The townspeople were mostly Muslim and hostile to him, and he had their trees cut down for the works.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 300–302, 308–310"
+            "text": "Panipat lies on the road from Delhi to the north-west, on a flat plain west of the Jumna.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 300–302"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 147–149"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 20–22"
+            "text": "The Bhau included the town within his lines and dug a trench sixty feet wide and twelve deep round his camp, with a high rampart for his cannon.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 301"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 147–149"
+            "text": "Rawlinson’s plan puts the two camps about eight miles apart.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              }
+            ]
+          },
+          {
+            "text": "The townspeople suffered from the siege, their houses ruined and the marble of their tombs burnt for lime.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 309"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Kashi Raj counts 41,800 horse, 38,000 foot and 70 or 80 guns for Ahmad Shah and his allies, and 55,000 horse, 15,000 foot and 200 guns for the Bhau, besides 15,000 Pindaris. Sarkar reduces these to about 60,000 against 45,000 on the day. A crowd of families, servants and traders, several times larger than the army, had come with the Marathas. The Bhau’s best infantry were 8,000 or 9,000 sepoys drilled in the French way under Ibrahim Khan Gardi. The Afghans had 2,000 camels with swivel guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 18–20, 31–33"
+            "text": "Sarkar quotes Kashi Raj’s figures for the musters of October 1760: 41,800 horse and 38,000 foot under the Shah, and 55,000 horse and 15,000 foot, including 9,000 disciplined sepoys, under the Bhau.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 285–286"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 285–289, 319–324"
+            "text": "Sarkar reckons the forces in the field on the day at about 60,000 Afghans and allies against 45,000 Marathas.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 289"
+              },
+              {
+                "source": 2,
+                "locator": "p. 287"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 148, 152"
+            "text": "A crowd of camp-followers had come with the Marathas, which Rawlinson’s note puts at nearly 300,000 in all.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              },
+              {
+                "source": 2,
+                "locator": "p. 307"
+              }
+            ]
+          },
+          {
+            "text": "The Bhau’s best infantry were the 8,000 foot musketeers of Ibrahim Khan Gardi, and Sarkar gives the Afghan centre a thousand camel-swivels.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 289"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Ahmad Shah put his vizier Shah Wali Khan with the Afghan heavy cavalry in the centre, the Rohillas of Hafiz Rahmat and Dundi Khan on the right, and Shuja, Najib and Shah Pasand Khan on the left. He himself watched from a red tent behind the line. The Marathas marched out before dawn. Ibrahim Khan Gardi was on their left, the Bhau and Vishwasrao in the centre under the great standard, and Jankoji Sindia and Malhar Holkar on the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 31–34"
+            "text": "Sarkar’s order of battle puts the vizier Shah Wali Khan in the Afghan centre, Hafiz Rahmat and Dundi Khan on the right, and Shuja, Najib and Shah Pasand Khan on the left.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 289"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 319–331"
+            "text": "Ahmad Shah inspected the divisions and then fell back to his customary post in a red tent just behind the fighting troops.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 328"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 152–153"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 151–152"
+            "text": "Ibrahim Khan Gardi was on the Maratha left, the Bhau and Vishwasrao in the centre with the household troops, and Jankoji Sindia and Malhar Holkar on the right.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 289"
+              },
+              {
+                "source": 0,
+                "locator": "p. 33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The siege of the camp lasted two and a half months. In December a Rohilla attack reached the trenches and cost the Bhau his best lieutenant; Govind Ballal was surprised and killed on the 17th; and night patrols of 5,000 horse cut off food and killed the foragers. On 14 January the starving army came out to fight. Ibrahim Khan’s battalions broke the Rohillas with the bayonet, and the Bhau’s cavalry broke the vizier’s line. Soon after noon Ahmad Shah drove his fugitives back into battle and sent in his reserve. Vishwasrao was shot between two and three. Within the hour the Maratha army had gone from the field.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 22–38"
+            "text": "The siege of the camp lasted two and a half months, with daily skirmishes between patrols and foraging parties.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 287"
+              },
+              {
+                "source": 2,
+                "locator": "p. 300"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 301–317, 328–346"
+            "text": "Govind Ballal, moving north with fewer than ten thousand men, was cut off by a detachment the Shah sent across the Jumna, killed and beheaded.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 310–312"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 149–153"
+            "text": "The Afghan patrols cut off every convoy that tried to reach the Bhau’s camp and every party that went out for firewood and fodder.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 307"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 149–154"
+            "text": "On 14 January 1761 the starving army came out to fight.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 286"
+              },
+              {
+                "source": 2,
+                "locator": "p. 328"
+              }
+            ]
+          },
+          {
+            "text": "The Maratha leaders and household cavalry pressed into the thick of the fight, and Vishwasrao fell.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 338–341"
+              },
+              {
+                "source": 3,
+                "locator": "p. 153"
+              }
+            ]
+          },
+          {
+            "text": "The Bhau got down from his elephant, mounted his horse and disappeared in the fight, and the Maratha army broke.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 153"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 341–345"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Since the autumn the Bhau had let himself be cut off from Delhi with thousands of people who could not fight. He put drilled infantry and light horse in one line without a plan to support the one with the other, and he kept no reserve. When Vishwasrao fell he got down from his elephant, took a horse and rode into the fight, and after that nobody commanded. Ahmad Shah stayed where he could see, held back his household troops, and used them once, at the right hour.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 324–327, 335–342"
+            "text": "Since the autumn the Bhau had let himself be cut off from Delhi with thousands of people who could not fight.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 307"
+              },
+              {
+                "source": 0,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 34–38"
+            "text": "The Maratha right under Holkar and Sindia, about 10,000 men, did little while the centre fought.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 326–327"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 150–153"
+            "text": "Ahmad Shah reserved his fire while the Marathas wasted their powder, and stayed where he could watch the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 328"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Hunger decided the time and place of the battle. On the day itself the turning point was the reserve: some 3,000 men to the right, about 10,000 to the centre, and flank attacks by Najib and Shah Pasand each time the vizier charged. The Maratha right under Holkar and Sindia had hardly fought while the centre was winning.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 335–345"
+            "text": "Hunger decided the time and place of the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 307"
+              },
+              {
+                "source": 3,
+                "locator": "p. 148"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 35–38"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 151–153"
+            "text": "On the day itself the Shah’s use of his reserves and fresh troops wore down an army fighting on famished horses.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 287"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 335–345"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Sarkar puts the Maratha dead on the field at about 28,000, and thinks that as many again were killed in the flight. The next morning the Afghan soldiers beheaded their prisoners in front of their tents. Kashi Raj reports them as saying, half in jest, that their mothers and wives had asked it of them. Women and children were taken as slaves. Vishwasrao’s body and, after some days, the Bhau’s were found and burned with the proper rites through Shuja’s help. Jankoji Sindia and Ibrahim Khan were put to death.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 346–351"
+            "text": "Sarkar counts some 28,000 Maratha dead in the heaps on the field, besides the bodies that filled the ditch round the camp.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 346"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 38–48"
+            "text": "Kashi Raj reports the Afghan soldiers saying, in jest, that their mothers, sisters and wives had asked them to kill unbelievers when they won.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 153–155"
+            "text": "Women and children were taken as slaves, and the bodies of Vishwasrao and the Bhau were sought among the dead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 38–48"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 346–351"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ahmad Shah’s troops wanted their pay and their homes, and he left Delhi in March. The Peshwa, already ill, died in June. The Punjab went neither to the Afghans nor to the Marathas but to the Sikhs. Maratha armies were back in Delhi within eleven years, but by then the British held Bengal and Bihar and stood behind Oudh.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 354–360"
+            "text": "Ahmad Shah’s troops wanted their pay and their homes, and he went back.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 354–360"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 153–157"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 48–52"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 153–157"
+            "text": "Sarkar argues that the Sikhs would otherwise have hunted the broken Durrani army out of the Punjab, and that by the time the Marathas returned to Delhi, eleven years later, Bihar and Bengal were closed to them for good.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 355–356"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A fortified camp protects an army only while food can reach it. An army that takes its families to war cannot retreat. New troops and old ones need a common method; guns and drilled foot that win ground must have cavalry ready to use the gap. A general who keeps a reserve can still be beaten in the morning and win in the afternoon.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 323–327, 335–340"
+            "text": "A fortified camp protects an army only while food can reach it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 307"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 35–38"
+            "text": "An army that takes its families to war cannot retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              },
+              {
+                "source": 2,
+                "locator": "p. 307"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 146–153"
+            "text": "A general who keeps a reserve can still be beaten in the morning and win in the afternoon.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 328"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 335–345"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Kashi Raj and Grant Duff date the battle 7 January; the correct day, 14 January, was settled later from the lunar date. Maratha writers of Sarkar’s time played the defeat down as a loss of men without lasting effect. He answers that it closed the north-west and the east to the Marathas and left the Peshwa’s house to weaker hands. Survivors blamed the Bhau’s pride, and Kashi Raj repeats that he had refused Holkar’s advice to fight in the old light-cavalry way. Holkar left the field early. By his own account the Bhau had sent him word to go, and Grant Duff doubts whether that message was ever sent. Shamlu’s figure of 350,000 for the Bhau’s army is fantasy.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 15–17, 37–38"
+            "text": "Grant Duff dates the battle 7 January, while Sarkar has 14 January.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 148"
+              },
+              {
+                "source": 2,
+                "locator": "p. 286"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 324–327, 343–345, 351–358"
+            "text": "Survivors blamed the Bhau’s pride: Grant Duff says he haughtily rejected the only advice that might have ensured success.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 141"
+              },
+              {
+                "source": 0,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 150–153"
+            "text": "The Bhau is said to have sent Holkar a message to do as he had directed, and Grant Duff reports it only as hearsay.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 153"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 147–155"
+            "text": "Shamlu’s figure of three and a half lakhs for the Bhau’s army is fantasy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 147"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kashi Raj was a Deccani in Shuja’s service. He carried letters between the camps, watched the battle, and wrote it down from memory years later. Browne’s English version is old, and Sarkar checked the Persian. The same volume prints the memoir of Nana Phadnis, who escaped from the Maratha camp as a young man (pp. 56–57). Shamlu served in the Afghan vanguard and boasts freely. Grant Duff wrote sixty years later from Maratha papers. Sarkar adds letters from the Bhau’s camp and other Persian accounts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kashi Raj was a Deccani in Shuja’s service who carried letters between the camps, watched the battle and wrote it down years later; Rawlinson’s edition adds notes and a plan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 1–52"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Shamlu served in the Afghan vanguard and boasts freely.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 147–155"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Grant Duff wrote sixty years later from Maratha papers, and Sarkar adds letters from the Bhau’s camp and other Persian accounts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 138–157"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 270–360"
+              }
+            ]
           }
         ]
       }

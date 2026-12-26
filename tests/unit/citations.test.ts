@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C6 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C7 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
@@ -28,23 +28,29 @@ it("converts the studies of batches C0 to C6 to sentence-level citations", () =>
     "catalaunian-plains",
     "cynoscephalae",
     "dyrrhachium",
+    "gaugamela",
     "gaza-332-bce",
     "gergovia",
     "granicus",
     "halicarnassus-334-bce",
+    "hydaspes",
     "ilerda",
     "ilipa",
     "issus",
+    "jaxartes",
     "jerusalem-70",
     "lake-trasimene",
+    "malli-town-325-bce",
     "marengo",
     "metaurus",
     "milvian-bridge",
     "munda",
     "new-carthage",
+    "persian-gate",
     "pharsalus",
     "pydna",
     "sabis",
+    "sogdian-rock",
     "teutoburg",
     "thebes-335-bce",
     "ticinus",

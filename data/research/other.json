@@ -12890,267 +12890,715 @@
       {
         "title": "Yi Sun-sin, report on the battle of Okpo (玉浦破倭兵狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0070",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, report on going to the aid of Gyeongsang (赴援慶尙道狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 5th month of 1592 (壬辰五月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sujeong sillok (revised Annals of King Seonjo), 25th year, 5th month, 1st day: Yi Sun-sin defeats the Japanese off Geoje, Korean translation with the original",
         "url": "https://sillok.history.go.kr/id/knb_12505001_020",
-        "publisher": "Veritable Records of the Joseon Dynasty, National Institute of Korean History"
+        "publisher": "Veritable Records of the Joseon Dynasty, National Institute of Korean History",
+        "kind": "official"
       },
       {
         "title": "옥포해전 (The battle of Okpo) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0038825",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "Kawaguchi Chōju, Seikan iryaku (征韓偉略, 1831), vol. 1, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E4%B8%80",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "W. G. Aston, “Hideyoshi's Invasion of Korea”, chapter I, Transactions of the Asiatic Society of Japan, vol. 6, part 1 (1878)",
         "url": "https://archive.org/details/in.gov.ignca.26012",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Japanese invasion began at Busan in the 4th lunar month of 1592 and moved quickly north. Won Gyun, commander of the Right Gyeongsang fleet, wrote to Yi Sun-sin, commander of the Left Jeolla fleet, that the Japanese had landed at Busan, Gimhae and other places, that the coastal forts were falling and his own headquarters was lost, and asked the Jeolla fleet to come to Dangpo. The revised Annals of King Seonjo say that Won Gyun had first sunk his ships and dispersed his men, and that his officer Yi Un-ryong talked him out of seeking safety ashore.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Japanese invasion began at Busan in the 4th lunar month of 1592 and moved quickly north.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Won Gyun, commander of the Right Gyeongsang fleet, wrote to Yi Sun-sin, commander of the Left Jeolla fleet, that the Japanese had landed at Busan, Gimhae and other places, that the coastal forts were falling and his own headquarters was lost, and asked the Jeolla fleet to come to Dangpo.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The revised Annals of King Seonjo say that Won Gyun had first sunk his ships and dispersed his men, and that his officer Yi Un-ryong talked him out of seeking safety ashore.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Yi was a provincial commander who could not take his fleet out of his own province without orders. He reported the appeal to the court and waited for its order to join the Gyeongsang fleet. His report argues that the invasion had gone so far because the coastal commanders had not fought at sea and had let the enemy land at will. While he was at sea, news reached him that the king had left the capital for the northwest. The Japanese compilation Seikan iryaku, following the Korean minister Ryu Seong-ryong's Jingbirok, says that Yi at first declined, citing the boundary of his command, and sailed only after Won Gyun's messenger Yi Yeong-nam had come back several times.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi was a provincial commander who could not take his fleet out of his own province without orders, and he reported the appeal to the court and waited for its order to join the Gyeongsang fleet.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His report argues that the invasion had gone so far because the coastal commanders had not fought at sea and had let the enemy land at will.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "While he was at sea, news reached him that the king had left the capital for the north-west.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese compilation Seikan iryaku, following the Korean minister Ryu Seong-ryong’s Jingbirok, says that Yi at first declined, citing the boundary of his command, and sailed only after Won Gyun’s messenger Yi Yeong-nam had come back several times.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Yi's aim, as his reports set it out, was to join the Gyeongsang fleet and destroy the Japanese ships, so that the troops already ashore would have to fear for their rear, and then to press on towards Cheonseong, Gadeok and Busan. The Japanese ships at Okpo were not looking for battle: when the Korean fleet found them, their crews were ashore burning and plundering the harbour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s aim, as his reports set it out, was to join the Gyeongsang fleet and destroy the Japanese ships, so that the troops already ashore would have to fear for their rear.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He then meant to press on towards Cheonseong, Gadeok and Busan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese ships at Okpo were not looking for battle: when the Korean fleet found them, their crews were ashore burning and plundering the harbour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Okpo is a harbour on the east coast of Geoje Island. The Japanese ships lay in the harbour while their crews were ashore, and when attacked they rowed out along the shore rather than across open water. Geoje's steep, wooded hills gave the survivors a refuge and made a pursuit ashore dangerous. The fleets fought again the same evening at Happo, near Ungcheon, and the next morning at Jeokjinpo, near Goseong.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Okpo is a harbour on the east coast of Geoje Island.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "When attacked, the Japanese ships rowed out along the shore rather than across open water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "Geoje’s steep, wooded hills gave the survivors a refuge and made a pursuit ashore dangerous, Yi wrote.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "The fleets fought again the same evening at Happo, near Ungcheon, and the next morning at Jeokjinpo, near Goseong.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Yi commanded the Left Jeolla fleet: panokseon warships with smaller escorts and fishing boats taken into service. His reports name each commander and his post in the fleet, among them Jeong Un of Nokdo and Eo Yeong-dam of Gwangyang. The Right Jeolla fleet under Yi Eok-gi was to follow but did not arrive in time. Won Gyun brought what was left of the Right Gyeongsang fleet; Yi's report says he came with almost nothing, while the encyclopedia credits him with a few more ships. The encyclopedia names Tōdō Takatora as the commander of the Japanese ships at Okpo, and the Seikan iryaku records Tōdō's defeat at Karashima, its name for Geoje.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi commanded the Left Jeolla fleet: panokseon warships with smaller escorts and fishing boats taken into service.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 4th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His reports name each commander and his post in the fleet, among them Jeong Un of Nokdo and Eo Yeong-dam of Gwangyang.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Right Jeolla fleet under Yi Eok-gi was to follow but did not arrive in time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 4th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Won Gyun brought what was left of the Right Gyeongsang fleet; Yi’s report says he came in a single warship and had only three ships with him, while the encyclopedia credits him with a few more.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 6th day"
+              },
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "The encyclopedia names Tōdō Takatora as the commander of the Japanese ships at Okpo, and the Seikan iryaku records Tōdō’s defeat at Karashima, its name for Geoje.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Yi's diary for the first days of the 5th month records the commanders' resolve, except one magistrate who seemed to want to avoid the expedition, and the beheading of a sailor who had deserted. His report records that deserters were executed and displayed to steady the men. The fleet sailed on the 4th day and reached the rendezvous off Dangpo, where Won Gyun was not waiting; he arrived on the 6th. The commanders of both provinces were given their orders together, and the fleet spent the night off Songmipo on Geoje.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s diary for the first days of the 5th month records the commanders’ resolve, except one magistrate who seemed to want to avoid the expedition, and the beheading of a sailor who had deserted.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5th month, 1st day"
+              },
+              {
+                "source": 2,
+                "locator": "5th month, 2nd day"
+              },
+              {
+                "source": 2,
+                "locator": "5th month, 3rd day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His earlier report records that deserters were executed and displayed to steady the men.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The fleet sailed on the 4th day and reached the rendezvous off Dangpo, where Won Gyun was not waiting; he arrived on the 6th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 4th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 6th day"
+              },
+              {
+                "source": 2,
+                "locator": "5th month, 4th day"
+              }
+            ]
+          },
+          {
+            "text": "The commanders of both provinces were given their orders together, and the fleet spent the night off Songmipo on Geoje.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 6th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At noon on the 7th day the scouts signalled the enemy. Yi ordered his commanders not to move rashly but to hold steady, and the fleet advanced in line into the harbour of Okpo, where the Japanese were ashore burning the village. They ran back to their ships and rowed out along the shore. The Korean ships closed and attacked with guns and arrows; the Japanese threw their cargo overboard, and many abandoned their ships and climbed the cliffs. Yi wanted to land archers to pursue them, but the forest was thick, the enemy might come round behind, and night was falling, so he withdrew to Yeongdeungpo. That evening ships sighted passing were chased to Happo and destroyed there, and on the morning of the 8th more were burned at Jeokjinpo. A refugee on the shore told Yi what the raiders had done. Before the fleet could go further, word came that the king had left the capital, and the fleets turned home, reaching Yi's base on the 9th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At noon on the 7th day the scouts signalled the enemy, and Yi ordered his commanders not to move rashly but to hold steady as a mountain.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The fleet advanced in line into the harbour of Okpo, where the Japanese were ashore burning the village; they ran back to their ships and rowed out along the shore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Korean ships closed and attacked with guns and arrows; the Japanese threw their cargo overboard, and many abandoned their ships and climbed the cliffs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "Yi wanted to land archers to pursue them, but the forest was thick, the enemy might come round behind, and night was falling, so he withdrew to Yeongdeungpo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "That evening ships sighted passing were chased to Happo and destroyed there, and on the morning of the 8th more were burned at Jeokjinpo, where a refugee on the shore told Yi what the raiders had done.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "Before the fleet could go further, word came that the king had left the capital, and the fleets turned home, reaching Yi’s base on the 9th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 9th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The first decision was to go at all. The revised Annals say that most of Yi's commanders thought they could barely hold their own province, and that Jeong Un and the officer Song Hui-rip urged him to go, while Eo Yeong-dam offered to act as pilot. Yi's report shows the risks he weighed: unfamiliar waters, no pilots, no support from the Gyeongsang commanders who had fled, and the hope of waiting for the Right Jeolla fleet. At Okpo he insisted on a steady advance, and afterwards he refused to send men ashore into Geoje's forests. On the news of the king's flight he chose to return to base rather than press on to Busan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first decision was to go at all: the revised Annals say that most of Yi’s commanders thought they could barely hold their own province, and that Jeong Un and the officer Song Hui-rip urged him to go, while Eo Yeong-dam offered to act as pilot.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Yi’s earlier report shows the risks he weighed: unfamiliar waters, no pilots, no support from the Gyeongsang commanders who had fled, and the hope of waiting for the Right Jeolla fleet.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At Okpo he insisted on a steady advance, and afterwards he refused to send men ashore into Geoje’s forests.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "On the news of the king’s flight he chose to return to base rather than press on to Busan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 8th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle was decided by surprise. The Japanese were caught with their crews ashore and could not form; their ships fled along the shore and their men took to the land. Yi's own explanation for how few enemy dead he could count is the same: the Japanese ships, he wrote, always hugged the shore and their crews escaped to land when cornered.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was decided by surprise: the Japanese were caught with their crews ashore and could not form, and their ships fled along the shore while their men took to the land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Yi’s own explanation for how few enemy heads he could take is the same: the Japanese ships, he wrote, always hugged the shore and their crews escaped to land when cornered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Korean fleets destroyed most of the Japanese ships they found at Okpo, Happo and Jeokjinpo, and freed Koreans held aboard them, among them a boy whose account of his capture Yi recorded in his report. The king rewarded Yi with promotion to the rank of gaseon daebu. Yi's report also complained that Won Gyun's men had shot at his own while trying to take a prize, and that a Gyeongsang magistrate had never come despite repeated summons.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Korean fleets destroyed most of the Japanese ships they found at Okpo, Happo and Jeokjinpo, and freed Koreans held aboard them, among them a boy whose account of his capture Yi recorded in his report.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 9th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The king rewarded Yi with promotion to the rank of gaseon daebu.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Yi’s report also complained that Won Gyun’s men had shot at his own while trying to take a prize, and that the magistrate of Geoje had never come despite repeated summons.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Okpo was the first Korean victory at sea of the war, and Yi sailed again at the end of the month. His report describes the refugees who waved from the hills as his ships passed, and his promise to take them off on the way back, which the news of the king's flight prevented. The complaints about Won Gyun's men in this first report foreshadow the quarrel between the two admirals that grew over the next sorties.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Okpo was the first Korean victory at sea of the war, and Yi sailed again at the end of the month.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 2,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "His report describes the refugees who waved from the hills as his ships passed, and his promise to take them off on the way back, which the news of the king’s flight prevented.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 9th day"
+              }
+            ]
+          },
+          {
+            "text": "The complaints about Won Gyun’s men in this first report foreshadow the quarrel between the two admirals that grew over the next sorties.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Okpo suggests that a commander who prepared his own force can act when the system around him has collapsed, but it also shows the limits: Yi would not move without orders, and his success depended on finding an enemy dispersed and unready. His refusal to chase the enemy into unknown, wooded country shows a commander measuring success by what he could keep rather than by heads taken.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Okpo suggests that a commander who prepared his own force can act when the system around him has collapsed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "But it also shows the limits: Yi would not move without orders, and his success depended on finding an enemy dispersed and unready.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "His refusal to chase the enemy into unknown, wooded country shows a commander measuring success by what he could keep rather than by heads taken.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree about Won Gyun. The revised Annals, compiled decades later, and the Seikan iryaku, following Jingbirok, say he sank his own fleet and had to be persuaded to fight; Yi's report says he came with almost nothing; the encyclopedia credits him with more ships than Yi does. All of these accounts come from Yi's side or from writers who admired him. The dates also differ: the Seikan iryaku puts Tōdō's defeat at Karashima on the 7th day by the Japanese calendar, which it equates with the 6th in Korea, while Yi's report puts Okpo on the 7th. The Japanese record says only that Tōdō fought at Karashima and lost. Aston, writing in 1878 from Japanese and Korean records, judged that a decisive Korean victory at sea that summer probably checked the Japanese advance and preserved China from invasion; the battle he describes, won by a feigned retreat, matches Hansan rather than Okpo.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources disagree about Won Gyun: the revised Annals, compiled decades later, and the Seikan iryaku, following Jingbirok, say he sank his own fleet and had to be persuaded to fight, Yi’s report says he came with almost nothing, and the encyclopedia credits him with more ships than Yi does.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 6th day"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "All of these accounts come from Yi’s side or from writers who admired him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The dates also differ: the Seikan iryaku puts Tōdō’s defeat at Karashima on the 7th day by the Japanese calendar, which it equates with the 6th in Korea, while Yi’s report puts Okpo on the 7th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The revised Annals also attach to this battle the wound Yi took in his left shoulder, which his diary records at Sacheon at the end of the month.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 2,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Aston, writing from Japanese and Korean records, judged that a decisive Korean victory at sea that summer probably checked the Japanese advance and preserved China from invasion; the battle he describes, won by a feigned retreat, matches Hansan rather than Okpo.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 242–243"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's report on Okpo and his report on going to Gyeongsang's aid, read in the original in the 1795 Complete Works, give the decision to sail, the battle and its aftermath in his own words. His diary for the 5th month records the preparations, but its entries from the 5th to the 28th day are missing, so the diary does not cover the battle itself. The revised Annals give the court's later account. The Encyclopedia of Korean Culture gives a modern synthesis by a naval historian, and the Seikan iryaku and Aston give the Japanese side as far as it is recorded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s report on Okpo and his report on going to Gyeongsang’s aid, read in the original in the Complete Works, give the decision to sail, the battle and its aftermath in his own words.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 4th day"
+              },
+              {
+                "source": 1,
+                "locator": "report of the 4th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His diary for the 5th month records the preparations, but its entries from the 5th to the 28th day are missing, so the diary does not cover the battle itself.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "5th month, 4th day"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The revised Annals give the court’s later account, the Encyclopedia of Korean Culture gives a modern synthesis by a naval historian, and the Seikan iryaku and Aston give the Japanese side as far as it is recorded.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "vol. 1"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 242–243"
+              }
+            ]
           }
         ]
       }
@@ -13210,246 +13658,609 @@
       {
         "title": "Yi Sun-sin, report on the second sortie, from Sacheon to Yulpo (唐浦破倭兵狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0080",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 5th month of 1592 (壬辰五月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 6th month of 1592 (壬辰六月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0060",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sujeong sillok (revised Annals of King Seonjo), 25th year, 5th month, 1st day: Yi Sun-sin defeats the Japanese off Geoje, Korean translation with the original",
         "url": "https://sillok.history.go.kr/id/knb_12505001_020",
-        "publisher": "Veritable Records of the Joseon Dynasty, National Institute of Korean History"
+        "publisher": "Veritable Records of the Joseon Dynasty, National Institute of Korean History",
+        "kind": "official"
       },
       {
         "title": "Seonjo sujeong sillok, 25th year, 6th month, 1st day [2]: Yi Sun-sin defeats the Japanese in succession, Korean translation (Jo Myeong-geun, 1989) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N1_A25_06A_01A_00020",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Seonjo sujeong sillok, 25th year, 6th month, 1st day [3]: Won Gyun proposes a joint report, and Yi Sun-sin reports alone, Korean translation (Jo Myeong-geun, 1989) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N1_A25_06A_01A_00030",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "사천해전 (The battle of Sacheon) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0026034",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Okpo, Japanese ships moved west of Geoje, burning coastal villages. Yi had agreed with Yi Eok-gi, commander of the Right Jeolla fleet, to assemble on the 3rd day of the 6th month, but on the 27th day of the 5th month Won Gyun reported Japanese ships near Sacheon and Gonyang, and Yi sailed alone on the 29th rather than wait.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Okpo, Japanese ships moved west of Geoje, burning coastal villages.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Yi had agreed with Yi Eok-gi, commander of the Right Jeolla fleet, to assemble on the 3rd day of the 6th month, but on the 27th day of the 5th month Won Gyun reported Japanese ships near Sacheon and Gonyang.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              }
+            ]
+          },
+          {
+            "text": "Yi sailed alone on the 29th rather than wait.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 1,
+                "locator": "5th month, 29th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The king had fled north, and the Japanese held the coast east of Geoje. Yi's report on this sortie sets out his reasons for sailing early: if he waited for the agreed day, the Japanese might gather and grow stronger. It also records a rule he made for his fleet: men who fought to the death would be rewarded first even if they took no heads, because the race for heads had got men killed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The king had fled north, and the Japanese held the coast east of Geoje.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report sets out his reason for sailing early: if he waited for the agreed day, the Japanese might gather and grow stronger in the meantime.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              }
+            ]
+          },
+          {
+            "text": "It also records a rule he made for his fleet: men who fought to the death would be rewarded first even if they took no heads, because the race for heads had got men killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Yi meant to find and destroy the Japanese ships west of Geoje before they could gather. The Japanese at Sacheon had camped on a ridge above their ships, apparently to raid inland from a secure anchorage.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi meant to find and destroy the Japanese ships west of Geoje before they could gather.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese at Sacheon had camped on a ridge above their ships, apparently to raid inland from a secure anchorage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "At Sacheon the Japanese held a steep ridge stretching along the shore, with a command tent on the summit, and moored their ships below it. The tide was out, so the heavy panokseon could not close with the ships, and arrows shot from below could not reach the camp. At Dangpo, three days later, the Japanese ships lay in the anchorage below the fort, with many men in the town.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At Sacheon the Japanese held a steep ridge stretching along the shore, with a command tent on the summit, and moored their ships below it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The tide was out, so the heavy panokseon could not close with the ships, and arrows shot from below could not reach the camp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
+          },
+          {
+            "text": "At Dangpo, three days later, the Japanese ships lay in the anchorage below the fort, with many men in the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Yi led the Left Jeolla fleet, with the turtle ship as the assault ship under its own commander, and joined Won Gyun, who had a few ships left. His report describes the turtle ship, which he says he had built in case of invasion: a dragon's head at the bow with a cannon in its mouth, iron spikes on its back, and a hull from which the crew could see out but the enemy could not see in, so that it could charge among the enemy and fire. The revised Annals add that its back was planked like a turtle's shell, with blades set in it and covered with matting, and that it could fire in all directions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi led the Left Jeolla fleet, with the turtle ship as the assault ship under its own commander, and joined Won Gyun, who had only a few ships left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "His report describes the turtle ship, which he says he had built in case of invasion: a dragon’s head at the bow with a cannon in its mouth, iron spikes on its back, and a hull from which the crew could see out but the enemy could not see in, so that it could charge among the enemy and fire.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
+          },
+          {
+            "text": "The revised Annals add that its back was planked like a turtle’s shell, with blades set in it and covered with matting, and that it could fire in all directions.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Yi met Won Gyun at Noryang and asked him where the enemy was. A Japanese ship coming from Gonyang fled towards Sacheon along the shore and was chased and burned, and the fleet followed it to the anchorage at Sacheon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi met Won Gyun at Noryang and asked him where the enemy was.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 6
+            "text": "A Japanese ship coming from Gonyang fled towards Sacheon along the shore and was chased and burned, and the fleet followed it to the anchorage at Sacheon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At Sacheon the Japanese on the ridge brandished their swords at the Korean ships below. Yi told his commanders that the enemy was overconfident and that if the fleet pretended to withdraw they would come down to their ships and follow. The fleet turned away; part of the Japanese force came down, some to the ships and some to the shore, firing as they came. As the tide rose, the turtle ship charged among the Japanese ships and fired its cannon, Yi pressed in behind, and the whole fleet attacked with guns and arrows until the Japanese ships were destroyed. The survivors fell back up the hill. Yi would not land in the thick woods at dusk, and left a few of the enemy's boats unburned to lure the survivors back to the shore. During the fight a bullet struck him in the left shoulder and passed out through his back, without serious injury. On the 2nd day of the 6th month the fleet attacked the Japanese at Dangpo, where the turtle ship rammed the great towered ship and the Japanese commander on its tower was shot and fell; more Japanese ships arriving from Geoje fled when they saw the fleet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At Sacheon the Japanese on the ridge brandished their swords at the Korean ships below.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Yi told his commanders that the enemy was overconfident and that if the fleet pretended to withdraw they would come down to their ships and follow.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The fleet turned away, and part of the Japanese force came down, some to the ships and some to the shore, firing as they came.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "As the tide rose, the turtle ship charged among the Japanese ships and fired its cannon, Yi pressed in behind, and the whole fleet attacked with guns and arrows until the Japanese ships were destroyed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The survivors fell back up the hill; Yi would not land in the thick woods at dusk, and left a few of the enemy’s boats unburned to lure them back to the shore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
+          },
+          {
+            "text": "During the fight a bullet struck him in the left shoulder and passed out through his back, without serious injury.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 1,
+                "locator": "5th month, 29th day"
+              }
+            ]
+          },
+          {
+            "text": "On the 2nd day of the 6th month the fleet attacked the Japanese at Dangpo, where the turtle ship rammed the great towered ship and the Japanese commander on its tower was shot and fell.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              },
+              {
+                "source": 2,
+                "locator": "6th month, 2nd day"
+              }
+            ]
+          },
+          {
+            "text": "More Japanese ships arriving from Geoje fled when they saw the fleet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              },
+              {
+                "source": 2,
+                "locator": "6th month, 2nd day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi made four choices on this sortie that his report explains. He sailed early without Yi Eok-gi, judging delay more dangerous than going alone. At Sacheon he feigned a withdrawal to draw the Japanese off their ridge and waited for the tide before closing. He used the turtle ship as the spearhead of the attack. And he refused to land in the woods at dusk. After the battle he refused heads collected by Gyeongsang fishermen, sending them to Won Gyun rather than taking credit for another province's men. The revised Annals add that he directed the fighting all day after being wounded and had the bullet cut out only afterwards.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi made four choices on this sortie that his report explains: he sailed early without Yi Eok-gi, judging delay more dangerous than going alone; at Sacheon he feigned a withdrawal to draw the Japanese off their ridge and waited for the tide before closing; he used the turtle ship as the spearhead; and he refused to land in the woods at dusk.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 27th day"
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "After the fighting he refused heads collected by Gyeongsang fishermen, sending them to Won Gyun rather than taking credit for another province’s men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
+          },
+          {
+            "text": "The revised Annals add that he directed the fighting all day after being wounded and had the bullet cut out only afterwards.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle turned when the feigned withdrawal brought the Japanese down from the ridge and the rising tide let the Korean ships close; the turtle ship's charge opened the attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle turned when the feigned withdrawal brought the Japanese down from the ridge and the rising tide let the Korean ships close.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The turtle ship’s charge opened the attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese ships at Sacheon and Dangpo were destroyed, and Yi was wounded. The sortie went on to Danghangpo and Yulpo. After it the king promoted Yi again, to the rank of jaheon daebu.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese ships at Sacheon and Dangpo were destroyed, and Yi was wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              },
+              {
+                "source": 1,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The sortie went on to Danghangpo and Yulpo.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 2,
+                "locator": "6th month, 7th day"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "After it the king promoted Yi again, to the rank of jaheon daebu.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The sortie confirmed the pattern of Okpo, and began the quarrel between Yi and Won Gyun. The revised Annals say that Won Gyun proposed a joint report of their victories; Yi suggested waiting, then sent his own report by night, describing Won Gyun as a commander who had lost his fleet and had no merit in the fighting. When Won Gyun learned of it, the Annals say, he resented it deeply, and from then on each reported separately; the rift between them dates from this.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The sortie confirmed the pattern of Okpo, and began the quarrel between Yi and Won Gyun.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The revised Annals say that Won Gyun proposed a joint report of their victories; Yi suggested waiting, then sent his own report by night, describing Won Gyun as a commander who had lost his fleet and had no merit in the fighting.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
+          },
+          {
+            "text": "When Won Gyun learned of it, the Annals say, he resented it deeply, and from then on each reported separately; the rift between them dates from this.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Sacheon suggests that a commander can draw a defended enemy off strong ground if he reads the enemy's mood and the tide together, and that a new weapon is most useful as the point of a familiar formation rather than on its own. It also shows the price of leading from the front: Yi was wounded in the first battle of the sortie.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sacheon suggests that a commander can draw a defended enemy off strong ground if he reads the enemy’s mood and the tide together.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "A new weapon proved most useful as the point of a familiar formation rather than on its own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              }
+            ]
+          },
+          {
+            "text": "It also shows the price of leading from the front: Yi was wounded in the first battle of the sortie.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The encyclopedia calls Sacheon the turtle ship's first battle, and Yi's report is the first to describe it in action. Neither his report nor the Annals say that the ship was armoured with iron plates; they describe iron spikes and a planked roof. The later claim that it was the first ironclad rests on other descriptions. The revised Annals compress the first two sorties into one account and place Yi's wound there. At Dangpo, Yi's officers found a gilded fan inscribed with Hideyoshi's name and the title of the Lord of Chikuzen; Yi concluded that the commander killed there was that lord, but the fan names another man as its recipient, so the identification is Yi's inference.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia calls Sacheon the turtle ship’s first battle, and Yi’s report is the first to describe it in action.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Neither his report nor the Annals say that the ship was armoured with iron plates; they describe iron spikes and a planked roof, and the later claim that it was the first ironclad rests on other descriptions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The revised Annals compress the first two sorties into one account and place Yi’s wound there.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              }
+            ]
+          },
+          {
+            "text": "At Dangpo, Yi’s officers found a gilded fan inscribed with Hideyoshi’s name and the title of the Lord of Chikuzen; Yi concluded that the commander killed there was that lord, but the fan names another man, the Lord of Ryūkyū, as its recipient, so the identification is Yi’s inference.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's report on the second sortie, read in the original, is the fullest source, with his diary entries for the 29th day of the 5th month and the 6th month. The revised Annals give the court's later summary and the story of the joint report, and the Encyclopedia of Korean Culture a modern synthesis. No Japanese account of Sacheon was found in the sources read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s report on the second sortie, read in the original, is the fullest source, with his diary entries for the 29th day of the 5th month and for the 6th month.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 1,
+                "locator": "5th month, 29th day"
+              },
+              {
+                "source": 2,
+                "locator": "6th month, 1st–10th days"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The revised Annals give the court’s later summary and the story of the joint report, and the Encyclopedia of Korean Culture a modern synthesis.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 25, p. 615"
+              },
+              {
+                "source": 5,
+                "locator": "Sillok 25, p. 617"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "No Japanese account of Sacheon was found in the sources read.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       }
@@ -13509,207 +14320,501 @@
       {
         "title": "Yi Sun-sin, report on the second sortie, from Sacheon to Yulpo (唐浦破倭兵狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0080",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 6th month of 1592 (壬辰六月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0060",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sujeong sillok, 25th year, 6th month, 1st day [2]: Yi Sun-sin defeats the Japanese in succession, Korean translation (Jo Myeong-geun, 1989) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N1_A25_06A_01A_00020",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "당항포해전 (The battles of Danghangpo) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0013958",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Japanese ships that escaped the fight at Dangpo on the 2nd day of the 6th month of 1592 fled towards Geoje. On the 4th day Yi Eok-gi arrived with the Right Jeolla fleet, which, Yi wrote, lifted the spirits of crews who had been fighting alone. On the 5th, naturalised residents of Geoje told the admirals that the ships had moved to Danghangpo, an inlet in Goseong.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Japanese ships that escaped the fight at Dangpo on the 2nd day of the 6th month of 1592 fled towards Geoje.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 2nd day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 2nd day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the 4th day Yi Eok-gi arrived with the Right Jeolla fleet, which, Yi wrote, lifted the spirits of crews who had been fighting alone.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 4th day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 4th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the 5th, naturalised residents of Geoje told the admirals that the ships had moved to Danghangpo, an inlet in Goseong.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The joint fleets of Jeolla, with Won Gyun, now held the waters west of Geoje. Ashore, Korean troops under the magistrate of Haman were following the Japanese, and Yi saw them in camp near Jinhae as he approached the inlet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The joint fleets of Jeolla, with Won Gyun, now held the waters west of Geoje.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 4th day"
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 10th day"
+              }
+            ]
+          },
+          {
+            "text": "Ashore, Korean troops under the magistrate of Haman were following the Japanese, and Yi saw them in camp near Jinhae as he approached the inlet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Yi meant to destroy the ships that had escaped Dangpo before they could rejoin the main Japanese force. His particular concern, his report says, was that if the Japanese were cornered they would abandon their ships and escape ashore, as at Okpo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi meant to destroy the ships that had escaped Dangpo before they could rejoin the main Japanese force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 4th day"
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
+          },
+          {
+            "text": "His particular concern, his report says, was that if the Japanese were cornered they would abandon their ships and escape ashore, as at Okpo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Danghangpo is a long inlet between hills, which Yi was told ran some way inland and was wide enough for ships to fight in. Its mouth could be closed by a few ships, and the Japanese ships lay against the western shore near its head.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Danghangpo is a long inlet between hills, which Yi was told ran some way inland and was wide enough for ships to fight in.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Its mouth could be closed by a few ships, and the Japanese ships lay against the western shore near its head.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The combined fleet was led by Yi and Yi Eok-gi, with Won Gyun. Yi's report describes the Japanese ships at Danghangpo: black-hulled, with a great flagship carrying a painted three-storey tower like a temple hall, and black banners inscribed with the invocation of the Lotus Sutra.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The combined fleet was led by Yi and Yi Eok-gi, with Won Gyun.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Yi’s report describes the Japanese ships at Danghangpo: black-hulled, with a great flagship carrying a painted three-storey tower like a temple hall, and black banners inscribed with the invocation of the Lotus Sutra.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Yi first sent a few warships to inspect the inlet, with orders to feign a retreat if chased, and kept the rest of the fleet hidden. When the scouts signalled that the enemy was there, he left ships at the mouth as a guard and led the fleet in, in line ahead.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi first sent a few warships to inspect the inlet, with orders to feign a retreat if chased, and kept the rest of the fleet hidden.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
+          },
+          {
+            "text": "When the scouts signalled that the enemy was there, he left ships at the mouth as a guard and led the fleet in, in line ahead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The fleet surrounded the Japanese ships and the turtle ship charged in, firing. After a long exchange Yi judged that if the Japanese lost hope they would take to the land, so he ordered the fleet to open one side and pretend to fall back. The towered flagship and the ships around it took the opening and made for the middle of the inlet, where the Korean ships closed round them, the turtle ship rammed the tower, and fire arrows set the curtains and sails alight; the Japanese commander on the tower was shot and fell. A few ships fled, but the Korean ships pursued and destroyed the rest, while many Japanese escaped into the hills. Yi deliberately left one ship as a way out. At dawn on the 6th day, Yi Sun-sin of Bangdap, an officer of similar name, waited at the mouth, caught the ship as the survivors came out in it, and killed their young commander. Among the papers in it was a muster list signed in blood. On the 7th day the fleet caught and destroyed more ships off Yulpo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleet surrounded the Japanese ships and the turtle ship charged in, firing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 5th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "After a long exchange Yi judged that if the Japanese lost hope they would take to the land, so he ordered the fleet to open one side and pretend to fall back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The towered flagship and the ships around it took the opening and made for the middle of the inlet, where the Korean ships closed round them, the turtle ship rammed the tower, and fire arrows set the curtains and sails alight; the Japanese commander on the tower was shot and fell.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "A few ships fled, but the Korean ships pursued and destroyed the rest, while many Japanese escaped into the hills.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 5th day"
+              }
+            ]
+          },
+          {
+            "text": "Yi deliberately left one ship as a way out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
+          },
+          {
+            "text": "At dawn on the 6th day Yi Sun-sin of Bangdap, an officer of similar name, waited at the mouth, caught the ship as the survivors came out in it, and killed their young commander.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 6th day"
+              }
+            ]
+          },
+          {
+            "text": "Among the papers in it was a muster list signed in blood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 6th day"
+              }
+            ]
+          },
+          {
+            "text": "On the 7th day the fleet caught and destroyed more ships off Yulpo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 7th day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 7th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi's key decisions were to reconnoitre before entering, to use a feigned retreat to bring the Japanese into the middle of the inlet, and to leave the enemy a way out twice, once to draw their ships into the open and once to catch the survivors. After Yulpo he decided against going on to Busan: his report lists his supplies exhausted, his men tired and many wounded, the narrow river at Yangsan where the Japanese held the banks, and the danger of being caught between Busan and Yangsan far from his own province.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s key decisions were to reconnoitre before entering, to use a feigned retreat to bring the Japanese into the middle of the inlet, and to leave the enemy a way out twice, once to draw their ships into the open and once to catch the survivors.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 6th day"
+              }
+            ]
+          },
+          {
+            "text": "After Yulpo he decided against going on to Busan: his report lists his supplies exhausted, his men tired and many wounded, the narrow river at Yangsan where the Japanese held the banks, and the danger of being caught between Busan and Yangsan far from his own province.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 10th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle turned when the Japanese ships took the opening Yi had made and left the shore, where they could be surrounded in open water rather than abandoned.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle turned when the Japanese ships took the opening Yi had made and left the shore, where they could be surrounded in open water rather than abandoned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese ships at Danghangpo were destroyed, and the king promoted Yi. The revised Annals say that after Danghangpo and Yeongdeungpo the navy's reputation was greatly raised.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese ships at Danghangpo were destroyed, and the king promoted Yi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The revised Annals say that after Danghangpo and Yeongdeungpo the navy’s reputation was greatly raised.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The fleets dispersed on the 10th day of the 6th month. Yi's report describes refugees from the coastal districts coming to his base and being settled near it, and his orders that Koreans found aboard Japanese ships were to be rescued, not killed. A month later the fleets fought again at Hansan Island. The encyclopedia records a second battle at Danghangpo in 1594, when Yi again trapped Japanese ships in the inlet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleets dispersed on the 10th day of the 6th month.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 10th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Yi’s report describes refugees from the coastal districts coming to his base and being settled near it, and his orders that Koreans found aboard Japanese ships were to be rescued.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
+          },
+          {
+            "text": "A month later the fleets fought again at Hansan Island.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The encyclopedia records a second battle at Danghangpo later in the war, when Yi, by then commander of the fleets of all three provinces, again trapped Japanese ships in the inlet.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Danghangpo suggests that an enemy who can escape ashore is better offered a way out to sea, where he can be destroyed, than cornered against the land; it also shows the value of reconnaissance before committing to a confined water.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Danghangpo suggests that an enemy who can escape ashore is better offered a way out to sea, where he can be destroyed, than cornered against the land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
+          },
+          {
+            "text": "It also shows the value of reconnaissance before committing to a confined water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The encyclopedia presents Danghangpo as the product of Yi's careful planning, an account that rests largely on his own report. The revised Annals compress the second sortie into a few lines. Yi noted that the Japanese flew red flags at Okpo, white at Sacheon, yellow at Dangpo and black at Danghangpo, and inferred that each belonged to a different command; that is his reading, not a fact from Japanese records. No Japanese account of Danghangpo was found in the sources read.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia presents Danghangpo as the product of Yi’s careful planning, an account that rests largely on his own report.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The revised Annals compress the second sortie into a few lines.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 617"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Yi noted that the Japanese flew red flags at Okpo, white at Sacheon, yellow at Dangpo and black at Danghangpo, and inferred that each belonged to a different command; that is his reading, not a fact from Japanese records.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 6th day"
+              }
+            ]
+          },
+          {
+            "text": "No Japanese account of Danghangpo was found in the sources read.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's report on the second sortie and his diary entry for the 5th day of the 6th month, read in the original, give the battle in his words. The revised Annals give the court's summary and the encyclopedia a modern account, including the second battle of 1594.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s report on the second sortie and his diary entry for the 5th day of the 6th month, read in the original, give the battle in his words.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6th month, 5th day"
+              },
+              {
+                "source": 1,
+                "locator": "6th month, 5th day"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The revised Annals give the court’s summary and the encyclopedia a modern account, including the second battle in the inlet.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 617"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -13769,221 +14874,630 @@
       {
         "title": "한산도대첩 (The great victory at Hansan Island) — Jo Seong-do",
         "url": "https://encykorea.aks.ac.kr/Article/E0061676",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "Yi Sun-shin",
         "url": "https://www.britannica.com/biography/Yi-Sun-shin",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Siege of Busanjin",
         "url": "https://www.britannica.com/event/Siege-of-Busanjin",
-        "publisher": "Encyclopaedia Britannica (Stephen Turnbull)"
+        "publisher": "Encyclopaedia Britannica (Stephen Turnbull)",
+        "kind": "reference"
       },
       {
         "title": "Kawaguchi Chōju, Seikan iryaku (征韓偉略), vol. 2, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E4%BA%8C",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, report on the defeat of the Japanese at Gyeonnaeryang (見乃梁破倭兵狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0090",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Toyotomi Hideyoshi, who had reunited Japan by 1591, ordered an invasion of Ming China through Korea in 1592. Busan, Korea's most important port, fell on 24 May 1592, and the invasion began from there. The Encyclopedia of Korean Culture describes the Japanese plan as a combined advance by land and sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The encyclopedia describes the Japanese plan for the invasion of Korea as a combined advance by land and sea.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Japanese fleets moving along the south coast were defeated at Okpo, Dangpo, Danghangpo and Yulpo.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "opening"
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report on the next sortie opens with the Japanese in Gyeongsang still raiding the coast in groups of ships and a Japanese army in Geumsan, in his own province of Jeolla, advancing unopposed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "opening"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Most of the Korean military was unprepared, but Yi Sun-sin, appointed commander of the Left Jeolla naval forces in 1591, had trained his men, stocked equipment and supplies and developed the turtle ship (kŏbuksŏn). Japanese fleets moving along the south coast were defeated at Okpo, Dangpo, Danghangpo and Yulpo. In response Wakisaka Yasuharu, an able naval commander, reinforced his fleet with picked troops and moved against Geoje, with Kuki Yoshitaka following with a second squadron.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In answer to the earlier defeats, the encyclopedia says, Wakisaka Yasuharu, an able naval commander, reinforced his fleet with picked troops and moved against Geoje, with Kuki Yoshitaka following with a second squadron.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Seikan iryaku has Wakisaka, as vanguard by sea, first fighting off Korean troops on the road to the capital before he took his ships to Gyeonnaeryang.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
+          },
+          {
+            "text": "Yi agreed with Yi Eok-gi that the two Jeolla fleets would sail together this time.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 4th–6th days"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Japanese aimed to push their fleets along the south coast in support of the advance by land; the encyclopedia presents Wakisaka's sortie as an answer to the earlier defeats. Yi aimed to find and destroy the main Japanese fleet. Britannica judges that the effect of his victories was to cut the Japanese in Korea off from supplies and reinforcements.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese aimed to push their fleets along the south coast in support of the advance by land, and the encyclopedia presents Wakisaka’s sortie as an answer to the earlier defeats.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Yi aimed to find and destroy the main Japanese fleet, and his report shows him choosing ground on which it could be destroyed whole.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Japanese fleet lay in Gyeonnaeryang, a strait off Geoje Island. Yi judged it too narrow and too full of reefs for his panokseon warships to move freely, and chose instead the open water off Hansan Island.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese fleet lay in Gyeonnaeryang, a strait between Geoje Island and Goseong.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 7th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Yi judged it too narrow and too full of hidden rocks for his panokseon warships to move freely, and chose instead the open water off Hansan Island.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Yi Sun-sin, commander of the Left Jeolla fleet, sailed with Yi Eok-gi, commander of the Right Jeolla fleet, and joined Won Gyun, commander of the Right Gyeongsang fleet, to form a combined fleet of the three provinces. Its main warships were panokseon, which fought with cannon such as the Ji- and Hyeon-ja chongtong; Britannica describes Yi's armoured turtle ships, with cannon at bow, stern and sides. Wakisaka Yasuharu commanded the Japanese fleet at Gyeonnaeryang. Yi's own report to the throne counts the Japanese fleet in Gyeonnaeryang as 36 large, 24 medium and 13 small ships, and says Won Gyun joined at Noryang with seven warships he had repaired.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi Sun-sin, commander of the Left Jeolla fleet, sailed with Yi Eok-gi, commander of the Right Jeolla fleet, and joined Won Gyun, commander of the Right Gyeongsang fleet, to form a combined fleet of the three provinces.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 4th–6th days"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Its main warships were panokseon, which fought with cannon such as the Ji-, Hyeon- and Seung-ja guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The encyclopedia names Wakisaka Yasuharu as commander of the Japanese fleet at Gyeonnaeryang.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report counts the Japanese fleet there as 36 large, 24 medium and 13 small ships, and says Won Gyun joined at Noryang with seven warships he had repaired.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 4th–6th days"
+              },
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the 5th day of the 7th lunar month Yi Sun-sin and Yi Eok-gi assembled the Jeolla fleets off Yeosu for joint training. They sailed the next day and joined Won Gyun's ships at Noryang. On the evening of the 7th, off Dangpo, a herdboy, Kim Cheon-son, told them that a Japanese fleet was anchored in Gyeonnaeryang, and on the 8th, off Hansan Island, they confirmed it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the 5th day of the 7th lunar month Yi Sun-sin and Yi Eok-gi agreed their orders, and they sailed the next day and joined Won Gyun’s ships at Noryang.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 4th–6th days"
+              }
+            ]
+          },
+          {
+            "text": "On the evening of the 7th, off Dangpo, a herdboy, Kim Cheon-son, told them that a Japanese fleet was anchored in Gyeonnaeryang, and on the 8th they confirmed it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 7th day"
+              },
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Five or six panokseon attacked the Japanese fleet and, when it counter-attacked, fell back toward Hansan Island, drawing it out of the strait. The encyclopedia describes the Japanese as coming on in high spirits, as if to avenge their earlier defeats. In the open water Yi had the whole fleet form the crane-wing formation (hagikjin) and attack, firing cannon as they closed. Most of the Japanese ships were burned or captured, and survivors abandoned their ships and fled ashore. The Japanese compilation Seikan iryaku, quoting the Korean minister Ryu Seong-ryong's Jingbirok, describes the same feigned withdrawal, the Korean ships turning together at a drumbeat once the Japanese were clear of the narrows, turtle ships firing on every side, and the tall turreted Japanese flagships broken by cannon; Wakisaka barely escaped to Gimhae. The next day the combined fleet won again at Angolpo; the Seikan iryaku has Kuki's and Katō's squadron attacked by a large Korean fleet and fighting from morning to evening. In Yi's report two Japanese ships came out to scout and went back; five or six panokseon then made a show of attacking, the whole Japanese fleet hoisted sail in pursuit, and once it was in open water the fleet formed the crane wing and fired its Ji-, Hyeon- and Seung-ja guns together, breaking two or three ships, after which the Japanese lost heart. He names the captains who broke or took large turreted ships, among them Gwon Jun, magistrate of Suncheon, who broke the first. By his count most of the fleet was burned or taken, some 400 Japanese abandoned their ships and fled onto Hansan Island, and one large, seven medium and six small ships at the rear escaped. At Angolpo on the 10th he found 42 ships in a harbour too shallow for his panokseon; when they would not be drawn out, his ships went in by turns firing, while Yi Eok-gi's fleet, held back in ambush, came up to join the attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In Yi’s report two Japanese ships came out to scout and went back; five or six panokseon then made a show of attacking, and the whole Japanese fleet hoisted sail in pursuit.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The encyclopedia describes the Japanese as coming on in high spirits, as if to avenge their earlier defeats.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Once the Japanese were in open water, the fleet formed the crane-wing formation (hagikjin) and fired its guns together, breaking two or three ships, after which the Japanese lost heart.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Yi names the captains who broke or took large turreted ships, among them Gwon Jun, magistrate of Suncheon, who broke the first.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "By his count most of the fleet was burned or taken, some 400 Japanese abandoned their ships and fled onto Hansan Island, and one large, seven medium and six small ships at the rear escaped.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku, quoting the Korean minister Ryu Seong-ryong’s Jingbirok, describes the same feigned withdrawal, the Korean ships turning together at a drumbeat once the Japanese were clear of the narrows, turtle ships firing on every side, and the tall turreted Japanese ships broken by cannon; Wakisaka barely escaped to Gimhae.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
+          },
+          {
+            "text": "At Angolpo on the 10th Yi found 42 ships in a harbour too shallow for his panokseon; when they would not be drawn out, his ships went in by turns firing, while Yi Eok-gi’s fleet, held back in ambush, came up to join the attack.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 10th day"
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku has Kuki’s and Katō’s squadron attacked by a large Korean fleet and fighting from morning to evening.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi's first decision was not to fight in Gyeonnaeryang, where the strait limited his ships, but to lure the enemy into open water with a small decoy force. His second was to turn the whole fleet into the crane-wing formation once the Japanese had followed, and to close with cannon fire. Yi's report gives his reasons: Gyeonnaeryang was narrow and full of hidden rocks, so that his panokseon would foul one another, and if hard pressed the Japanese would simply go ashore; Hansan Island, lying between Geoje and Goseong, offered no escape by swimming, so that any who landed there would starve. Before the fighting he also ordered that credit go to those who fought hardest rather than to those who took heads, because men seeking heads had been killed doing so.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s first decision was not to fight in Gyeonnaeryang but to lure the enemy into open water with a small decoy force, and his second was to turn the whole fleet into the crane-wing formation once the Japanese had followed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "His report gives his reasons: Gyeonnaeryang was narrow and full of hidden rocks, so that his panokseon would foul one another, and if hard pressed the Japanese would simply go ashore.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "Hansan Island, lying between Geoje and Goseong, offered no escape by swimming, so that any who landed there would starve.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
+          },
+          {
+            "text": "He had also ordered that credit go to those who fought hardest rather than to those who took heads, because men seeking heads had been killed doing so.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle was decided when the Japanese fleet followed the decoy out of the strait: in the open water the Joseon fleet could deploy in formation and use its guns, which the narrow, reef-filled strait would not have allowed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was decided when the Japanese fleet followed the decoy out of the strait: in the open water the Joseon fleet could deploy in formation and use its guns, which the narrow, reef-filled strait would not have allowed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The battle was a major Joseon victory. Most of the Japanese fleet was burned or captured, and some of its men escaped ashore. The Joseon fleet suffered casualties but lost no ships. For Hansan and Angolpo Yi Sun-sin was promoted to the senior second rank, and Yi Eok-gi and Won Gyun were also promoted. Yi's report records that he deliberately left some ships at Angolpo unburned, so that the surviving Japanese would not be cornered ashore among villagers hiding in the hills, and that they slipped away in the night. The Japanese stranded on Hansan were starving and, he wrote, like birds in a cage, but with his provisions exhausted and news that the enemy at Geumsan had reached Jeonju, he left them to Won Gyun and the people of Geoje and returned to base on the 13th. He reckons the heads taken by all three fleets at nearly 250, only 90 by his own captains, and says the Gyeongsang captains, in some thirty small boats, hung back to collect heads after ships were broken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was a major Joseon victory: most of the Japanese fleet was burned or captured, and some of its men escaped ashore.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The encyclopedia says the Joseon fleet suffered casualties but lost no ships, and Yi’s report lists his dead and wounded by name.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
+          },
+          {
+            "text": "For Hansan and Angolpo Yi Sun-sin was promoted to the senior second rank, and Yi Eok-gi and Won Gyun were also promoted.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report records that at Angolpo he drew off rather than burn every ship, so that the surviving Japanese would not be cornered ashore among villagers hiding in the hills, and that they slipped away in the night.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 10th day"
+              },
+              {
+                "source": 4,
+                "locator": "7th month, 11th day"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese stranded on Hansan were starving and, he wrote, like birds in a cage, but with his provisions exhausted and news that the enemy at Geumsan had reached Jeonju, he left them to Won Gyun and the people of Geoje and returned to base on the 13th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 12th–13th days"
+              }
+            ]
+          },
+          {
+            "text": "He reckons the heads taken by all three fleets at nearly 250, only 90 by his own captains, and says the Gyeongsang captains, in some thirty small boats, hung back to collect heads after ships were broken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The encyclopedia counts Hansan, with the defence of Jinju in 1592 and the victory at Haengju in 1593, among the three great victories of the Imjin War. By destroying most of the main Japanese fleet it frustrated the combined land and sea plan, lifted the morale of Korean forces beaten on land and secured Joseon control of the waters along the south coast, a threat to the Japanese already ashore. Britannica concludes that Yi's victories off the southern coast cut the Japanese in Korea off from supplies and reinforcements and kept them from pressing their initial advantage. In 1593 Yi was given command of the entire Korean fleet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia counts Hansan, with the defence of Jinju and the victory at Haengju, among the three great victories of the Imjin War.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By destroying most of the main Japanese fleet it frustrated the combined land and sea plan, lifted the morale of Korean forces beaten on land and secured Joseon control of the waters along the south coast.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku, following Jingbirok, says that after this battle Konishi, though he held Pyongyang, was isolated and could not advance, and that Yi, with the fleets of three provinces based at Hansan, blocked the Japanese route west.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Choosing where to fight can matter more than numbers: Yi declined battle in waters that suited the enemy and created one in waters that suited his ships. Preparation before the war, in training, supplies and ships, made that choice possible.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Choosing where to fight can matter more than numbers: Yi declined battle in waters that suited the enemy and created one in waters that suited his ships.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Preparation made that choice possible: the two Jeolla fleets trained and agreed their orders together before they sailed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 4th–6th days"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The encyclopedia's narrative rests on Korean records, among them the Annals of King Seonjo and Yi Sun-sin's collected works and reports, with a 1924 Japanese General Staff history among its references. The Japanese side is read here in Kawaguchi Chōju's Seikan iryaku, a nineteenth-century Japanese history of the invasions written in Classical Chinese, which calls the Japanese “our troops” and draws both on Japanese family records and on Ryu's Jingbirok. From the Japanese records it adds that Wakisaka, angered by the defeat, attacked Yi again and took his ships, a claim it takes from Wakisaka's epitaph and a genealogy and which the Korean sources read here do not mention; it also has some Korean ships at the next day's fighting clad in iron that Japanese shot could not harm. The date is given in the lunar calendar of the Korean sources; it is not the same day in the Western calendar, and no source read gives the converted date. Hulbert's comparison with Salamis, quoted in the encyclopedia, and his view that the battle sealed the fate of Hideyoshi's invasion are retrospective judgements. Britannica writes that the turtle ship is thought to have been the first ironclad. The encyclopedia's account of Hansan names the panokseon and does not mention turtle ships, but Ryu's account, as the Seikan iryaku quotes it, places them in this battle, and Yi's own report settles the point: it names Yi Gi-nam as captain of the left assault turtle ship and lists turtle-ship crewmen among the dead and wounded. Yi's report names no Japanese commander and says nothing of a Japanese counter-attack after the battle.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia’s narrative rests on Korean records, among them Yi Sun-sin’s collected reports, with a Japanese General Staff history among its references.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Japanese side is read here in Kawaguchi Chōju’s Seikan iryaku, a nineteenth-century Japanese history of the invasions in Classical Chinese, which calls the Japanese “our troops” and draws both on Japanese family records and on Ryu’s Jingbirok.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "From the Japanese records it adds that Wakisaka, angered by the defeat, attacked Yi again and took his ships, a claim it takes from Wakisaka’s epitaph and a genealogy and which the Korean sources read here do not mention.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "It also has some Korean ships at the next day’s fighting clad entirely in iron that Japanese shot could not harm.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
+          },
+          {
+            "text": "The date is given in the lunar calendar of the Korean sources; it is not the same day in the Western calendar, and no source read gives the converted date.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Hulbert’s comparison with Salamis, quoted in the encyclopedia, and his view that the battle sealed the fate of Hideyoshi’s invasion are retrospective judgements.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The encyclopedia’s account of Hansan names the panokseon and does not mention turtle ships, but Ryu’s account, as the Seikan iryaku quotes it, places them in this battle, and Yi’s own report settles the point: it names Yi Gi-nam as captain of the left assault turtle ship and lists turtle-ship crewmen among the dead and wounded.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              },
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report names no Japanese commander and says nothing of a Japanese counter-attack after the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Jo Seong-do's entry in the Encyclopedia of Korean Culture, published by the Academy of Korean Studies, gives the day-by-day narrative from Korean records. Britannica's biography of Yi Sun-sin gives his preparations and the strategic effect of his victories, and Stephen Turnbull's Britannica article on the siege of Busanjin gives the opening of the invasion. Kawaguchi Chōju's Seikan iryaku, in Classical Chinese on Wikisource, gives the Japanese account, combining Japanese family records with the Korean Jingbirok. Yi Sun-sin's own report to the throne on Gyeonnaeryang and Angolpo, in Classical Chinese in the Korean Classics Database, gives the commander's account: his reasons for choosing the ground, the conduct of each captain, his counts of ships and heads, and his casualty list.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Jo Seong-do’s entry in the Encyclopedia of Korean Culture, published by the Academy of Korean Studies, gives the day-by-day narrative from Korean records.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kawaguchi Chōju’s Seikan iryaku, in Classical Chinese on Wikisource, gives the Japanese account, combining Japanese family records with the Korean Jingbirok.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Yi Sun-sin’s own report to the throne on Gyeonnaeryang and Angolpo, in Classical Chinese in the Korean Classics Database, gives the commander’s account: his reasons for choosing the ground, the conduct of each captain, his counts of ships and heads, and his casualty list.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7th month, 8th day"
+              },
+              {
+                "source": 4,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       }
@@ -14048,227 +15562,556 @@
       {
         "title": "Yi Sun-sin, report on the attack on Busan (釜山破倭兵狀, 1592), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 2, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0050_010_0110",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 8th month of 1592 (壬辰八月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 5, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0080_010_0070",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sujeong sillok, 25th year, 8th month, 1st day [2]: Yi Sun-sin and others attack the enemy at Busan but cannot defeat them, Korean translation (Jo Myeong-geun, 1989) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N1_A25_08A_01A_00020",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "부산포해전 (The battle of Busanpo) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0024286",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "이순신 (Yi Sun-sin) — Lee Jang-hee, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0044900",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the summer battles, Yi reported that the waters west of Gadeok were clear of Japanese ships. The Japanese armies inland were seen moving down the rivers towards the coast with loaded boats, apparently withdrawing, and Yi planned to strike as they withdrew, by land and sea together. The fleets of Left and Right Jeolla sailed on the 24th day of the 8th month of 1592 and met Won Gyun off Saryang.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the summer battles, Yi reported that the waters west of Gadeok were clear of Japanese ships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "opening"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Japanese armies inland were seen moving down the rivers towards the coast with loaded boats, apparently withdrawing, and Yi planned to strike as they withdrew, by land and sea together.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "opening"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The fleets of Left and Right Jeolla sailed on the 24th day of the 8th month and met Won Gyun off Saryang.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "8th month, 24th–25th days"
+              },
+              {
+                "source": 1,
+                "locator": "8th month, 24th day"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Busan was the Japanese army's port and main base in Korea. Yi's report says the Japanese had pulled down the official buildings in the town and built their own houses inside and outside the walls, making it a lair for a long stay. The governor of Gyeongsang had reported that the Japanese inland were withdrawing by night towards the coast.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Busan was the Japanese army’s port and main base in Korea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Yi’s report says the Japanese had pulled down the official buildings in the town and built their own houses inside and outside the walls, making it a lair for a long stay.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
+          },
+          {
+            "text": "The governor of Gyeongsang had reported that the Japanese inland were withdrawing by night towards the coast.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "opening"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Yi aimed to destroy the Japanese ships gathered at Busan and the shipping that supplied their army, and if possible to clear the base itself in a combined attack with the land forces. The Japanese aim was to hold their base and keep their ships safe under the guns ashore.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi aimed to destroy the Japanese ships gathered at Busan and the shipping that supplied their army, and if possible to clear the base itself in a combined attack with the land forces.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "opening"
+              },
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Japanese aim was to hold their base and keep their ships safe under the guns ashore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fleet approached along the coast past the mouths of the rivers at Yangsan and Gimhae, which Yi found too narrow for his warships. At Busan the Japanese ships lay in three groups under the hills east of the fort, and their troops held the heights and the town, from which they could fire down on the harbour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleet approached along the coast past the mouths of the rivers at Yangsan and Gimhae, which Yi found too narrow for his warships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "8th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At Busan the Japanese ships lay in three groups under the hills east of the fort, and their troops held the heights and the town, from which they could fire down on the harbour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The combined fleet of the three provinces was led by Yi with Yi Eok-gi and Won Gyun. Yi's report names the commanders who led the attack, among them Jeong Un of Nokdo, Yi Eon-ryang commanding the turtle ship, and Yi Sun-sin of Bangdap. The Japanese held Busan with ships, a garrison in the town and troops in positions on the hills, some of them mounted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The combined fleet of the three provinces was led by Yi with Yi Eok-gi and Won Gyun.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Yi’s report names the commanders who led the attack, among them Jeong Un of Nokdo, Yi Eon-ryang commanding the turtle ship, and Yi Sun-sin of Bangdap.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The Japanese held Busan with ships, a garrison in the town and troops in positions on the hills, some of them mounted.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The fleet moved slowly along the coast from the 24th to the 29th day of the 8th month, as Yi's diary records, and on the 29th destroyed a few ships coming out of the Yangsan river. On the morning of the 1st day of the 9th month it passed Molundae and destroyed Japanese ships moored along the shore at Hwajun-gumi, Dadaepo, Seopyeongpo and Jeolyeongdo, burning them with their cargo. Scouts sent ahead reported the main Japanese anchorage at Busan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleet moved slowly along the coast from the 24th to the 28th day of the 8th month, as Yi’s diary records, and on the 29th destroyed a few ships coming out of the Yangsan river.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "8th month, 24th–28th days"
+              },
+              {
+                "source": 0,
+                "locator": "8th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the morning of the 1st day of the 9th month it passed Molundae and destroyed Japanese ships moored along the shore at Hwajun-gumi, Dadaepo, Seopyeongpo and Jeolyeongdo, burning them with their cargo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Scouts sent ahead reported the main Japanese anchorage at Busan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Yi told the other admirals that if they turned back now the enemy would despise them, and gave the signal to advance. The leading ships, among them the turtle ship, destroyed the Japanese advance guard off Choryang, and the fleet went in. The Japanese did not come out; their men took to the hills and fired down with guns and arrows, large iron shot and stones, and some of the shots struck the Korean ships. The fleet fought all day and destroyed many of the ships moored under the hills. Yi wanted to land his best men, but the Japanese held several positions ashore and had horsemen, and his fleet had none; with night falling, and fearing an attack from front and rear, he withdrew to Gadeok. Jeong Un was killed in the attack, struck in the head by a large iron ball.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi told the other admirals that if they turned back now the enemy would despise them, and gave the signal to advance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The leading ships, among them the turtle ship, destroyed the Japanese advance guard off Choryang, and the fleet went in.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Japanese did not come out; their men took to the hills and fired down with guns and arrows, large iron shot and stones, and some of the shots struck the Korean ships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
+          },
+          {
+            "text": "The fleet fought all day and destroyed many of the ships moored under the hills.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Yi wanted to land his best men, but the Japanese held several positions ashore and had horsemen, and his fleet had none; with night falling, and fearing an attack from front and rear, he withdrew to Gadeok.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
+          },
+          {
+            "text": "Jeong Un was killed in the attack, struck in the head by a large iron ball.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi decided to attack despite the strength of the base, so as not to show weakness, and then decided not to land. The next day he decided against attacking again: his report says that burning the base and the remaining ships while the Japanese armies were still spread inland might leave them with no way home and make them desperate, and that it was better to wait until the land forces could attack together. Wind and waves had also damaged his ships. He ranked this as the hardest-fought of his battles that year, although it brought no heads, and asked that the men be rewarded for the fighting.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi decided to attack despite the strength of the base, so as not to show weakness, and then decided not to land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
+          },
+          {
+            "text": "The next day he decided against attacking again: his report says that burning the base and the remaining ships while the Japanese armies were still spread inland might leave them with no way home and make them desperate, and that it was better to wait until the land forces could attack together.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              }
+            ]
+          },
+          {
+            "text": "Wind and waves had also damaged his ships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              }
+            ]
+          },
+          {
+            "text": "He ranked this as the hardest-fought of his battles that year, although it brought no heads, and asked that the men be rewarded for the fighting.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Japanese refusal to fight at sea decided the day: by staying ashore under their guns, they kept the Korean fleet from closing on their base, and the fleet could do no more than burn ships at their moorings.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "The Japanese refusal to fight at sea decided the day: by staying ashore under their guns, they kept the Korean fleet from closing on their base, and the fleet could do no more than burn ships at their moorings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Korean fleet burned a large part of the Japanese shipping at Busan and withdrew on the 2nd day of the 9th month; Busan remained in Japanese hands. Jeong Un, who had led the fleet's attacks since the first sortie, was killed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Korean fleet burned a large part of the Japanese shipping at Busan and broke up on the 2nd day of the 9th month; Busan remained in Japanese hands.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Jeong Un, who had led the fleet’s attacks since the first sortie, was killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Busan was the last of Yi's sorties of 1592. The Japanese held the port for the rest of the war, and a combined attack by land and sea never came. The encyclopedia's entry on Yi records that in 1593 he attacked Busan and Ungcheon again, moved his base to Hansan Island, and was made the first commander of the navies of all three southern provinces.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Busan was the last of Yi’s sorties of the year.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Japanese held the port, and the combined attack by land and sea Yi had hoped for did not come.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
+          },
+          {
+            "text": "The encyclopedia’s entry on Yi records that he later attacked Busan and Ungcheon again, moved his base to Hansan Island, and was made the first commander of the navies of all three southern provinces.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Busan suggests the limits of sea power against an enemy that holds the shore: a fleet can burn ships at anchor but cannot take a port without troops to land. It also shows a commander choosing not to drive a beaten enemy to desperation while his own side could not finish the work.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Busan suggests the limits of sea power against an enemy that holds the shore: a fleet can burn ships at anchor but cannot take a port without troops to land.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              }
+            ]
+          },
+          {
+            "text": "It also shows a commander choosing not to drive a beaten enemy to desperation while his own side could not finish the work.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 2nd day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree on what Busan was. Yi called it the hardest fight and the greatest achievement of the year; the encyclopedia's entries describe a great victory; the revised Annals say that Yi and the others attacked but could not win, burning empty ships before withdrawing. The difference lies partly in what each counts: ships destroyed, or the base left untouched. No Japanese account of the attack was found in the sources read; the Seikan iryaku does not record it.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources disagree on what Busan was: Yi called it the hardest fight and the greatest achievement of the year, and the encyclopedia’s entries describe a great victory.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The revised Annals say that Yi and the others attacked but could not win, burning empty ships before withdrawing.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The difference lies partly in what each counts: ships destroyed, or the base left untouched.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "closing remarks"
+              },
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "No Japanese account of the attack was found in the sources read.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's report on the attack, read in the original, gives the plan, the battle and his reasons for withdrawing; his diary for the 8th month covers the approach but stops before the battle. The revised Annals give the court's later verdict. The encyclopedia's entries on the battle and on Yi give modern accounts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s report on the attack, read in the original, gives the plan, the battle and his reasons for withdrawing; his diary for the 8th month covers the approach but stops before the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "9th month, 1st day"
+              },
+              {
+                "source": 1,
+                "locator": "8th month, 28th day"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The revised Annals give the court’s later verdict, and the encyclopedia’s entries on the battle and on Yi give modern accounts.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Sillok 25, p. 624"
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -14328,286 +16171,661 @@
       {
         "title": "칠천량해전 (The battle of Chilcheollyang) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0058551",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "원균 (Won Gyun) — Lee Jeong-il, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0040619",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "이순신 (Yi Sun-sin) — Lee Jang-hee, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0044900",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "Seonjo sillok (Annals of King Seonjo), 30th year, 3rd month, 13th day [2]: the ministers to discuss Yi Sun-sin's punishment, Korean translation (Bak Chan-su, 1987) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N0_A30_03A_13A_00020",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Seonjo sillok, 30th year, 7th month, 22nd day [3]: the king and the Border Defence Council discuss the defeat of Won Gyun's fleet, Korean translation (Maeng Cheon-sul, 1988) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N0_A30_07A_22A_00030",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 4th month of 1597 (丁酉四月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0010",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 7th month of 1597 (丁酉七月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0040",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Kawaguchi Chōju, Seikan iryaku (征韓偉略, 1831), vol. 4, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E5%9B%9B",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "W. G. Aston, “Hideyoshi's Invasion of Korea”, chapter IV, Transactions of the Asiatic Society of Japan, vol. 11 (1883)",
         "url": "https://archive.org/details/in.gov.ignca.26017",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Peace talks between Ming China and Japan broke down, and Japan invaded Korea again in 1597. Before the second invasion, according to the encyclopedia's entry on Yi and the Seikan iryaku, a Japanese double agent named Yoshira, serving Konishi Yukinaga, told the Korean commander Kim Eung-seo that Katō Kiyomasa would cross to Korea on a given day and could be caught at sea. The court ordered Yi to intercept him; Yi suspected a trap and delayed, and Katō landed. The Seikan iryaku says that Konishi had set out to divide the Korean commanders, knowing of the quarrel between Yi and Won Gyun.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Peace talks between Ming China and Japan broke down, and Japan invaded Korea again.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Before the second invasion, according to the encyclopedia’s entry on Yi and the Seikan iryaku, a Japanese double agent named Yoshira, serving Konishi Yukinaga, told the Korean side that Katō Kiyomasa would cross to Korea on a given day and could be caught at sea.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The court ordered Yi to intercept him; Yi suspected a trap and delayed, and Katō landed.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku says that Konishi had set out to divide the Korean commanders, knowing of the quarrel between Yi and Won Gyun.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "On the 13th day of the 3rd month of 1597 the king sent his ministers a memorandum listing Yi's crimes: deceiving the court, which was disrespect to the king; letting the enemy go without attacking, which was betraying the country; taking others' merit and slandering them; and acting without restraint. Such crimes, the king wrote, deserved death under the law, and he asked the ministers how to proceed. The encyclopedia's entry on Yi, by Lee Jang-hee, ties the charges to factional attacks on Yi's patron Ryu Seong-ryong and to Won Gyun's accusations, and records that Yi was interrogated and, through the minister Jeong Tak's defence, spared and sent to serve without rank under the commander-in-chief Gwon Yul. The entry on Won Gyun, by Lee Jeong-il, records that Won had been moved to land commands after Yi was made commander of the three provinces' navies in 1593, and was given Yi's command in the 2nd month of 1597. Yi's diary takes up on the 1st day of the 4th month, the day he left prison; on the road south he learned of his mother's death.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the 13th day of the 3rd month of the king’s 30th year, 1597, the king sent his ministers a memorandum listing Yi’s crimes: deceiving the court, which was disrespect to the king; letting the enemy go without attacking, which was betraying the country; taking others’ merit and slandering them; and acting without restraint.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 178"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Such crimes, the king wrote, deserved death under the law, and he asked the ministers how to proceed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 178"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The encyclopedia’s entry on Yi, by Lee Jang-hee, ties the charges to Won Gyun’s accusations and the enemy’s scheme, and records that Yi was interrogated and, through the minister Jeong Tak’s defence, spared and sent to serve without rank under the commander-in-chief Gwon Yul.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The entry on Won Gyun, by Lee Jeong-il, records that Won had been moved to a land command after Yi was made commander of the three provinces’ navies, and was given Yi’s command after Yi’s arrest.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Yi’s diary takes up on the 1st day of the 4th month, the day he left prison; on the road south he learned of his mother’s death.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "4th month, 1st day"
+              },
+              {
+                "source": 5,
+                "locator": "4th month, 13th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The court and Gwon Yul wanted the fleet to strike at the Japanese crossing near Busan. The encyclopedia says the Japanese, judging that their first invasion had failed for lack of command of the sea, aimed to lure the Korean fleet towards Busan and destroy it first; in the Annals the king recalls Hideyoshi's saying that the navy must be broken before the army could be taken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The court and Gwon Yul wanted the fleet to strike at the Japanese crossing near Busan.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The encyclopedia says the Japanese, judging that their first invasion had failed for lack of command of the sea, aimed to remove Yi and destroy the Korean fleet first.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "In the Annals the king recalls Hideyoshi’s saying that the navy must be broken before the army could be taken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fleet was based at Hansan Island. The approaches to Busan were exposed and far from the base; the king recalled after the defeat that Won Gyun had once said the waters off Jeolyeongdo were hard to operate in. Chilcheollyang, off Geoje, is where the fleet anchored on its way back towards Hansan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleet was based at Hansan Island.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The approaches to Busan were exposed and far from the base; the king recalled after the defeat that Won Gyun had once said the waters off Jeolyeongdo were hard to operate in.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
+          },
+          {
+            "text": "Chilcheollyang, off Geoje, is where the fleet anchored on its way back towards Hansan.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Won Gyun commanded the navies of the three provinces, with Yi Eok-gi of Right Jeolla, Choe Ho of Chungcheong and Bae Seol of Right Gyeongsang. The Japanese fleet was led by Tōdō Takatora, Wakisaka Yasuharu and Katō Yoshiaki, with Shimazu troops on Geoje ready to attack from the land.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Won Gyun commanded the navies of the three provinces, with Yi Eok-gi of Right Jeolla, Choe Ho of Chungcheong and Bae Seol of Right Gyeongsang.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The Japanese fleet was led by Tōdō Takatora, Wakisaka Yasuharu and Katō Yoshiaki, with Shimazu troops on Geoje ready to attack from the land.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The encyclopedia records that Won Gyun's first sorties cost men and ships, that Gwon Yul had him flogged and ordered him out again, and that he then sailed from Hansan with the whole fleet towards Busan. Near Busan the fleet was scattered by wind and by the Japanese; at Gadeok, crews who went ashore for water were attacked; and the fleet fell back to anchor at Chilcheollyang. Aston, from the Japanese side, gives the same sequence.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia records that Won Gyun’s first sorties cost men and ships, that Gwon Yul had him flogged and ordered him out again, and that he then sailed from Hansan with the whole fleet towards Busan.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Near Busan the fleet was scattered by wind and by the Japanese; at Gadeok, crews who went ashore for water were attacked; and the fleet fell back to anchor at Chilcheollyang.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 8,
+                "locator": "pp. 118–120"
+              }
+            ]
           },
           {
-            "source": 8
+            "text": "Aston, from the Japanese side, gives the same sequence.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 118–120"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the night of the 15th day of the 7th month the Japanese attacked by sea and by land. By morning the Korean ships were surrounded; most were burned or broken, Yi Eok-gi and Choe Ho were killed, and Won Gyun escaped ashore, where he was killed. Bae Seol got away with a few ships. Yi's diary records the news as it reached him: on the 14th, reports of fighting off Jeolyeongdo; on the 16th, a sailor who had walked back from the coast; and on the 18th, word that the fleet had been routed on the 16th, with Won Gyun and the other admirals killed. Gwon Yul came to him and said nothing could be done; Yi offered to go to the coast and see for himself, and on the 21st, at Noryang, survivors told him that their commander had fled first on seeing the enemy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ryu Seong-ryong told the king that the fleet reached Chilcheon island at the second watch of the night, that the Japanese crept up in the dark and burned some ships, and that by morning the Korean ships were surrounded.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Most were burned or broken, Yi Eok-gi and Choe Ho were killed, and Won Gyun escaped ashore, where he was killed; Bae Seol got away with a few ships.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 22nd day"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Yi’s diary records the news as it reached him: on the 14th, reports of fighting off Jeolyeongdo; on the 16th, a sailor who had walked back from the coast; and on the 18th, word that the fleet had been routed at dawn on the 16th, with Won Gyun and the other admirals killed.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "7th month, 14th day"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 16th day"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
+          },
+          {
+            "text": "Gwon Yul came to him and said nothing could be done; Yi offered to go to the coast and see for himself, and on the 21st, at Noryang, survivors told him that their commander had fled first on seeing the enemy.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 21st day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The decisions that led to the defeat were the court's and Gwon Yul's: to remove Yi on the strength of the double agent's story and the charges against him, and then to press Won Gyun into an attack he had warned against. The Seikan iryaku, following Jingbirok, says Won Gyun could not refuse because he had himself accused Yi of not attacking; the Won Gyun entry says he lost following the court's unreasonable orders. In the Annals the king blamed heaven, then said the defeat came because the commander-in-chief pressed Won Gyun, who had not wanted to go, and quoted Bae Seol's refusal to send his men to certain death. Yi's own decision, without command or ships, was to go to the coast and learn what was left.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The decisions that led to the defeat were the court’s and Gwon Yul’s: to remove Yi on the strength of the double agent’s story and the charges against him, and then to press Won Gyun into an attack he had warned against.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 178"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Seikan iryaku, following Jingbirok, says Won Gyun could not refuse because he had himself accused Yi of not attacking, and Aston says the same.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              },
+              {
+                "source": 8,
+                "locator": "pp. 118–120"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Won Gyun entry says he lost following the court’s unreasonable orders.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "In the Annals the king blamed heaven, then said the defeat came because the commander-in-chief pressed Won Gyun, who had not wanted to go, and quoted Bae Seol’s refusal to send his men to certain death.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
+          },
+          {
+            "text": "Yi’s own decision, without command or ships, was to go to the coast and learn what was left.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The fleet was caught at night in a narrow anchorage by an attack from sea and land. In the Annals the minister Yi Hang-bok explains why so few escaped: in open water some could have got away, but anchored in a confined place and surprised, they were driven ashore and almost all were lost.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleet was caught at night in a narrow anchorage by an attack from sea and land.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In the Annals the minister Yi Hang-bok explains why so few escaped: in open water some could have got away, but anchored in a confined place and surprised, they were driven ashore and almost all were lost.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The navies of the three provinces were destroyed, with most of their commanders. The Japanese gained control of the south coast and could move west by sea and land, and Namwon soon fell. Tōdō Takatora was rewarded, the Seikan iryaku says, with authority over the Japanese ships.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The navies of the three provinces were destroyed, with most of their commanders.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The Japanese gained control of the south coast and could move west by sea and land, and Namwon and Jinju were soon invaded.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Tōdō Takatora was rewarded, the Seikan iryaku says, with authority over all Japanese shipping.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "At court, the ministers agreed that a new naval commander must be appointed to gather what remained; the encyclopedia records that after hearing the report of the defeat the court reappointed Yi as commander of the three provinces' navies. In 1604 Won Gyun was enrolled with Yi and Gwon Yul among the first-class merit subjects of the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At court, the minister Yi Hang-bok said that a new naval commander must be appointed to gather what remained, and the king agreed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The encyclopedia records that after hearing the report of the defeat the court reappointed Yi as commander of the three provinces’ navies.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "After the war Won Gyun was enrolled with Yi and Gwon Yul among the first-class merit subjects.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Chilcheollyang suggests what can follow when a government removes a proven commander on a deception and drives his successor into an attack he had advised against. Responsibility here was shared between the court, the commander-in-chief and the admiral, and the sources do not allow it to be placed on one of them alone.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Chilcheollyang suggests what can follow when a government removes a proven commander on a deception and drives his successor into an attack he had advised against.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 178"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 1
+            "text": "Responsibility here was shared between the court, the commander-in-chief and the admiral, and the sources do not allow it to be placed on one of them alone.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Won Gyun's reputation is the volume's central dispute. The Seikan iryaku, following Jingbirok, and Aston portray him as an intriguer who undid Yi's arrangements, drank and punished without measure; Yi's diary records what others told him of Won Gyun's misconduct, and Yi was his rival. The Won Gyun entry presents a commander who fought on with scattered forces, quarrelled with Yi over credit, and lost following the court's orders, and notes that he has long been recorded as the typical cowardly commander. The dates also differ: the Seikan iryaku sets the attack on the night of the 15th, rejecting dates in Jingbirok and other Japanese records, while Yi's diary has the fleet routed on the 16th.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Won Gyun’s reputation is the volume’s central dispute.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Seikan iryaku, following Jingbirok, and Aston portray him as an intriguer who undid Yi’s arrangements, drank and punished without measure; Yi’s diary records what others told him of Won Gyun’s misconduct, and Yi was his rival.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              },
+              {
+                "source": 8,
+                "locator": "pp. 118–120"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 22nd day"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The Won Gyun entry presents a commander who fought on with scattered forces, quarrelled with Yi over credit, and lost following the court’s orders, and notes that he has long been recorded as the typical cowardly commander.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 8
-          },
-          {
-            "source": 0
+            "text": "The dates also differ: the Seikan iryaku sets the attack on the night of the 15th, rejecting dates in Jingbirok and other Japanese records, while Yi’s diary has the fleet routed at dawn on the 16th.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The encyclopedia's entries on the battle, on Won Gyun and on Yi give modern Korean accounts from different standpoints. The Annals give the king's charges against Yi and the court's discussion of the defeat in the words recorded at the time. Yi's diary, read in the original, gives his journey south and the news as it reached him. The Seikan iryaku gives the Japanese side from family records and Jingbirok, and Aston an early Western account.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia’s entries on the battle, on Won Gyun and on Yi give modern Korean accounts from different standpoints.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Annals give the king’s charges against Yi and the court’s discussion of the defeat in the words recorded at the time.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 178"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 267"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Yi’s diary, read in the original, gives his journey south and the news as it reached him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "4th month, 1st day"
+              },
+              {
+                "source": 6,
+                "locator": "7th month, 18th day"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 8
+            "text": "The Seikan iryaku gives the Japanese side from family records and Jingbirok, and Aston an early Western account.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 4"
+              },
+              {
+                "source": 8,
+                "locator": "pp. 118–120"
+              }
+            ]
           }
         ]
       }

@@ -16885,260 +16885,626 @@
       {
         "title": "명량대첩 (The great victory at Myeongnyang) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0018250",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 8th month of 1597 (丁酉八月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 9th month of 1597 (丁酉九月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0060",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sillok, 30th year, 11th month, 10th day [5]: a dispatch to the Ming commander's headquarters on the enemy and on Korean successes, Korean translation (Kim Neung-ha, 1988) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N0_A30_11A_10A_00050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Seonjo sujeong sillok, 30th year, 9th month, 1st day [3]: Yi Sun-sin defeats the enemy below Byeokpajeong on Jindo, Korean translation (Jo Su-ik, 1989) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N1_A30_09A_01A_00030",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Ogawa Takaaki, “Toward better understanding of the battle of Myeongnyang: Review of Literature”, Bulletin of International Pacific University, no. 19, English abstract only (the article is in Japanese)",
         "url": "https://ipu.repo.nii.ac.jp/record/792/files/11_%E5%B0%8F%E5%B7%9D%E9%9A%86%E7%AB%A0_19%E5%8F%B7.pdf",
-        "publisher": "International Pacific University repository"
+        "publisher": "International Pacific University repository",
+        "kind": "scholarship"
       },
       {
         "title": "Kawaguchi Chōju, Seikan iryaku (征韓偉略, 1831), vol. 5, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E4%BA%94",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "W. G. Aston, “Hideyoshi's Invasion of Korea”, chapter IV, Transactions of the Asiatic Society of Japan, vol. 11 (1883)",
         "url": "https://archive.org/details/in.gov.ignca.26017",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the fleet was destroyed at Chilcheollyang, Yi was reappointed by a royal letter that reached him on the 3rd day of the 8th month of 1597. He set out at once for the coast, gathering men and weapons on the way; his diary records towns and granaries abandoned or burned by retreating officials. On land the Japanese took Namwon and advanced into Jeolla.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the fleet was destroyed at Chilcheollyang, Yi was reappointed by a royal letter that reached him on the 3rd day of the 8th month of 1597.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "8th month, 3rd day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He set out at once for the coast, gathering men and weapons on the way, and his diary records towns and granaries abandoned or burned by retreating officials.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "8th month, 3rd day"
+              },
+              {
+                "source": 1,
+                "locator": "8th month, 8th day"
+              },
+              {
+                "source": 1,
+                "locator": "8th month, 9th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On land the Japanese took Namwon and advanced into Jeolla and towards Chungcheong.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The court reported to the Ming headquarters that since the loss of Hansan the Japanese had overrun the south. It forwarded Yi's report of the battle and described the result as a small victory that had blunted the enemy, so that Japanese ships would not enter the western sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The court reported to the Ming headquarters that since the loss of Hansan the Japanese had overrun the south.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
+          },
+          {
+            "text": "It forwarded Yi’s report of the battle and described the result as a small victory that had blunted the enemy, so that Japanese ships would not enter the western sea.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The encyclopedia says the Japanese fleet meant to pass along the south coast into the western sea in step with the army. Yi aimed to stop it at Myeongnyang, the passage into the western sea. A captive who escaped told Yi that the Japanese meant to destroy the remnant of his fleet and then sail up to the river at the capital.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia says the Japanese fleet meant to pass along the south coast into the western sea in step with the army.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Yi aimed to stop it at Myeongnyang, the passage into the western sea.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              }
+            ]
+          },
+          {
+            "text": "A captive who escaped told Yi that the Japanese meant to destroy the remnant of his fleet and then sail up to the river at the capital.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 14th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Myeongnyang is the narrow strait between Jindo and the mainland, with strong tidal currents. On the 15th day of the 9th month Yi judged that with so few ships he could not fight with the strait behind him, and moved to the anchorage in front of the Right Jeolla naval base. The encyclopedia records that the current turned during the battle, to the disadvantage of the larger fleet in the narrows.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Myeongnyang is the narrow strait between Jindo and the mainland, with strong tidal currents.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the 15th day of the 9th month Yi judged that with so few ships he could not fight with the strait behind him, and moved to the anchorage in front of the Right Jeolla naval base.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The encyclopedia records that the current turned during the battle, to the disadvantage of the larger fleet in the narrows.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Yi had only the handful of warships that Bae Seol had brought away from Chilcheollyang, with scout boats; refugees' boats gathered behind the fleet. His commanders included Kim Eok-chu of Right Jeolla, whose appointment Yi thought undeserved, An Wi of Geoje, Kim Eung-ham, and Song Yeo-jong of Nokdo. Bae Seol, who had joined Yi, deserted on the 2nd day of the 9th month. The Japanese fleet was much larger; a Japanese who had surrendered to Yi, named Junsa, identified one of its commanders as Madashi.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi had only the handful of warships that Bae Seol had brought away from Chilcheollyang, with scout boats, and refugees’ boats gathered behind the fleet.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 25, p. 663"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "His commanders included Kim Eok-chu of Right Jeolla, whose appointment Yi thought undeserved, An Wi of Geoje, Kim Eung-ham, and Song Yeo-jong of Nokdo.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 8th day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Bae Seol, who had joined Yi, deserted on the 2nd day of the 9th month.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 2nd day"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Japanese fleet was much larger; a Japanese who had surrendered to Yi, named Junsa, identified one of its commanders as Madashi.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the 28th day of the 8th month a few Japanese ships appeared, and the Gyeongsang commander wanted to retreat; Yi held and chased them off, then moved to Byeokpajin. A night attack on the 7th day of the 9th month was beaten off. After the intelligence of the 14th, Yi moved back to the Right Jeolla base on the 15th, assembled his commanders and told them, citing the military classics, that those who resolve to die live and those who seek to live die, and that one man holding a narrow path can frighten a thousand. He warned that any breach of orders would be punished under military law. That night, his diary says, he dreamed that a spirit told him how to win and how to lose.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the 28th day of the 8th month a few Japanese ships appeared and the Gyeongsang commander wanted to retreat, but Yi held and chased them off, then moved to Byeokpajin.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "8th month, 28th day"
+              },
+              {
+                "source": 1,
+                "locator": "8th month, 29th day"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A night attack on the 7th day of the 9th month was beaten off.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 7th day"
+              }
+            ]
+          },
+          {
+            "text": "After the intelligence of the 14th, Yi moved back to the Right Jeolla base on the 15th, assembled his commanders and told them, citing the military classics, that those who resolve to die live and those who seek to live die, and that one man holding a narrow path can frighten a thousand.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              }
+            ]
+          },
+          {
+            "text": "He warned that any breach of orders would be punished under military law, and that night, his diary says, he dreamed that a spirit told him how to win and how to lose.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the morning of the 16th the Japanese fleet entered the strait and surrounded Yi's ships. His commanders, judging the odds hopeless, hung back; Kim Eok-chu withdrew far off. Yi's ship advanced alone, firing its guns, with his officers shooting from the deck, and he told his frightened crew that however many ships the enemy had, they could not overcome his. When the other ships still held back, he signalled Kim Eung-ham, the commander of his centre, and An Wi, and called out to An Wi to ask whether he wanted to die under military law. An Wi charged into the enemy, and Japanese ships closed on his and their men tried to board; Yi came to his aid. Junsa, looking down into the water, identified a man in a patterned red robe as Madashi, and Yi had him hauled aboard and cut to pieces, which, the diary says, broke the enemy's spirit. The Korean ships attacked together and the Japanese withdrew. Yi called it truly heaven's luck, and, the waters being dangerous and his position isolated, moved his fleet away that night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On the morning of the 16th the Japanese fleet entered the strait and surrounded Yi’s ships.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "His commanders, judging the odds hopeless, hung back, and Kim Eok-chu withdrew far off.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
+          },
+          {
+            "text": "Yi’s ship advanced alone, firing its guns, with his officers shooting from the deck, and he told his frightened crew that however many ships the enemy had, they could not overcome his.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
+          },
+          {
+            "text": "When the other ships still held back, he signalled Kim Eung-ham, the commander of his centre, and An Wi, and called out to An Wi to ask whether he wanted to die under military law.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "An Wi charged into the enemy, and Japanese ships closed on his and their men tried to board; Yi came to his aid.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
+          },
+          {
+            "text": "Junsa, looking down into the water, identified a man in a patterned red robe as Madashi, and Yi had him hauled aboard and cut to pieces, which, the diary says, broke the enemy’s spirit.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Korean ships attacked together and the Japanese withdrew; Yi called it truly heaven’s luck, and, the waters being dangerous and his position isolated, moved his fleet away that night.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi made four choices that the diary records. He moved off the strait to fight at its mouth rather than with it at his back. He led from the front when his commanders hung back. He used the threat of military law to bring them into the fight, then held off punishing them because the battle was still in the balance. And after the battle he withdrew north rather than hold the strait.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Yi made four choices that the diary records: he moved off the strait to fight at its mouth rather than with it at his back; he led from the front when his commanders hung back; he used the threat of military law to bring them into the fight, then held off punishing them because the battle was still in the balance; and after the battle he withdrew north rather than hold the strait.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 19th–21st days"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "In Yi's diary the killing of Madashi broke the Japanese spirit; in the encyclopedia the turning tide disordered the larger fleet in the narrows. The two explanations are not exclusive.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In Yi’s diary the killing of Madashi broke the Japanese spirit; in the encyclopedia the turning tide disordered the larger fleet in the narrows.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The two explanations are not exclusive.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese vanguard was driven back. Over the next days Yi's fleet withdrew north along the coast of Jeolla to Gogunsan, where refugees' boats gathered and officials came to see him; he sent his report of the battle from there. The court described the result to the Ming as a small victory that kept the Japanese out of the western sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Japanese vanguard was driven back.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              },
+              {
+                "source": 5,
+                "locator": "p. 89"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Over the next days Yi’s fleet withdrew north along the coast of Jeolla to Gogunsan, where refugees’ boats gathered and officials came to see him, and he sent his report of the battle from there.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 17th day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 21st day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 27th day"
+              }
+            ]
+          },
+          {
+            "text": "The court described the result to the Ming as a small victory that kept the Japanese out of the western sea.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The encyclopedia judges that the victory turned the course of the second invasion in Korea's favour by blocking the western sea. The court, writing to the Ming, hoped that with Ming ships the navy could gather its strength again and recover the route to Hansan.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The encyclopedia judges that the victory turned the course of the second invasion in Korea’s favour by blocking the western sea.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The court, writing to the Ming, hoped that with Ming ships the navy could gather its strength again and recover the route to Hansan.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Myeongnyang suggests that a commander with almost nothing left can still choose the ground and the moment, and that his own example and the threat of punishment may hold a frightened force together for one battle. It does not show that such a battle wins a campaign by itself.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Myeongnyang suggests that a commander with almost nothing left can still choose the ground and the moment, and that his own example and the threat of punishment may hold a frightened force together for one battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "9th month, 15th day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "It does not show that such a battle wins a campaign by itself.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The battle's scale and meaning are disputed. The encyclopedia and Korean tradition present a great victory that blocked the western sea; the court in 1597 called it a small victory. Ogawa Takaaki, reviewing the literature, argues from the accounts of two Koreans captured by the Japanese fleet just after the battle, and from Yi's withdrawal north, that the Koreans won a tactical victory over the vanguard while the Japanese navy won the campaign. The Seikan iryaku records only Jingbirok's statement that Yi defeated a Japanese force off Jindo and killed a commander named Mada, whom Japanese scholars could not identify, and Aston reduced the fighting to slight engagements. The revised Annals say Yi attacked riding the current. The encyclopedia reports that an iron chain laid across the strait and refugees' boats disguised as warships appear only in some records.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle’s scale and meaning are disputed: the encyclopedia and Korean tradition present a great victory that blocked the western sea, while the court at the time called it a small victory.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ogawa Takaaki, reviewing the literature, argues from the accounts of two Koreans captured by the Japanese fleet just after the battle, and from Yi’s withdrawal north, that the Koreans won a tactical victory over the vanguard while the Japanese navy won the campaign.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Seikan iryaku records only Jingbirok’s statement that Yi defeated a Japanese force off Jindo and killed a commander named Mada, whom Japanese scholars could not identify, and Aston reduced the fighting to slight engagements.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 7,
+                "locator": "p. 121"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The revised Annals say Yi attacked riding the current.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 25, p. 663"
+              }
+            ]
           },
           {
-            "source": 6
-          },
-          {
-            "source": 7
+            "text": "The encyclopedia reports that an iron chain laid across the strait and refugees’ boats disguised as warships appear only in some records.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's diary for the 8th and 9th months of 1597, read in the original, is the fullest source. The Annals give the court's report of Yi's dispatch to the Ming, and the revised Annals a later summary. The encyclopedia gives a modern Korean account, Ogawa's abstract a dissenting reading, and the Seikan iryaku and Aston what the Japanese records preserved.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s diary for the 8th and 9th months of 1597, read in the original, is the fullest source.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "8th month, 3rd day"
+              },
+              {
+                "source": 2,
+                "locator": "9th month, 16th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Annals give the court’s report of Yi’s dispatch to the Ming, and the revised Annals a later summary.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sillok 23, p. 337"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 25, p. 663"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
+            "text": "The encyclopedia gives a modern Korean account, Ogawa’s abstract a dissenting reading, and the Seikan iryaku and Aston what the Japanese records preserved.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 89"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 7,
+                "locator": "p. 121"
+              }
+            ]
           }
         ]
       }
@@ -17198,294 +17564,673 @@
       {
         "title": "노량해전 (The battle of Noryang) — Jo Seong-do, in Korean",
         "url": "https://encykorea.aks.ac.kr/Article/E0012716",
-        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies"
+        "publisher": "Encyclopedia of Korean Culture, Academy of Korean Studies",
+        "kind": "reference"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 9th month of 1598 (戊戌九月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0110",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 10th month of 1598 (戊戌十月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0120",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Yi Sun-sin, Nanjung ilgi (war diary), 11th month of 1598 (戊戌十一月), in Yi chungmugong jeonseo (Complete Works of Yi Sun-sin, 1795), vol. 8, in Classical Chinese",
         "url": "https://db.itkc.or.kr/dir/item?itemId=MO#/dir/node?dataId=ITKC_MO_0232A_0110_010_0130",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "primary"
       },
       {
         "title": "Seonjo sillok, 31st year, 11th month, 27th day [5]: Yi Deok-hyeong's report on the navy, with the historians' comment, Korean translation (Yi Hae-gwon, 1988) with the original",
         "url": "https://db.itkc.or.kr/dir/item?itemId=JT#/dir/node?dataId=ITKC_JT_N0_A31_11A_27A_00050",
-        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)"
+        "publisher": "Korean Classics Database (Institute for the Translation of Korean Classics)",
+        "kind": "official"
       },
       {
         "title": "Zhang Tingyu and others, Ming shi (History of the Ming, 1739), vol. 247, biographies of Chen Lin and Deng Zilong, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7247",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "official"
       },
       {
         "title": "Kawaguchi Chōju, Seikan iryaku (征韓偉略, 1831), vol. 5, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E5%BE%81%E9%9F%93%E5%81%89%E7%95%A5/%E5%8D%B7%E4%B9%8B%E4%BA%94",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "“露粱海戰과 이순신 戰死 狀況에 관한 고찰” (The sea battle of Noryang and the circumstances of Yi Sun-sin's death), Military History (Institute for Military History, Ministry of National Defense), 2011, English abstract only",
         "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001535993",
-        "publisher": "Korea Citation Index"
+        "publisher": "Korea Citation Index",
+        "kind": "scholarship"
       },
       {
         "title": "W. G. Aston, “Hideyoshi's Invasion of Korea”, chapter IV, Transactions of the Asiatic Society of Japan, vol. 11 (1883)",
         "url": "https://archive.org/details/in.gov.ignca.26017",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "G. A. Ballard, The Influence of the Sea on the Political History of Japan (London: John Murray, 1921), ch. II",
         "url": "https://archive.org/details/influenceofseaon00balluoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Hideyoshi died in 1598, the Japanese armies in Korea gathered on the south coast to withdraw; his dying orders, the Seikan iryaku says, were to bring the troops home. Konishi Yukinaga held a fortress near Suncheon, which the Koreans called Waegyo. Yi and the Ming admiral Chen Lin left their base on Gogeumdo to blockade it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Hideyoshi died, the Japanese armies in Korea gathered on the south coast to withdraw; his dying orders, the Seikan iryaku says, were to bring the troops home.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Konishi Yukinaga held a fortress near Suncheon, which the Koreans called Waegyo.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 1,
+                "locator": "9th month, 20th day"
+              }
+            ]
+          },
+          {
+            "text": "Yi and the Ming admiral Chen Lin sailed together to blockade it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "9th month, 15th day"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The war was now a coalition. Yi's diary for the 9th and 10th months records joint attacks on the Suncheon fortress with Chen Lin's fleet and the Ming general Liu Ting's army; Liu Ting withdrew his troops, to Yi's anger, and a night attack by Chen Lin cost Ming ships, which Yi called the admiral's confusion. In the 11th month the diary records Japanese envoys coming to Chen Lin's headquarters with gifts to discuss peace, and Ming soldiers seizing a supply ship that Korean officers had captured. The Ming shi records that Chen Lin commanded the Ming fleet, with Deng Zilong among his subordinates.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The war was now a coalition: Yi’s diary for the 9th and 10th months records joint attacks on the Suncheon fortress with Chen Lin’s fleet and the Ming general Liu Ting’s army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "9th month, 20th–22nd days"
+              },
+              {
+                "source": 2,
+                "locator": "10th month, 2nd–4th days"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Liu Ting withdrew his troops, to Yi’s anger, and a night attack by Chen Lin cost Ming ships, which Yi called the admiral’s confusion.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "10th month, 3rd day"
+              },
+              {
+                "source": 2,
+                "locator": "10th month, 6th–9th days"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In the 11th month the diary records Japanese envoys coming to Chen Lin’s headquarters with gifts to discuss peace, and Ming soldiers seizing a supply ship that Korean officers had captured.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "11th month, 15th–16th days"
+              },
+              {
+                "source": 3,
+                "locator": "11th month, 17th day"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The Ming shi records that Chen Lin commanded the Ming fleet, with Deng Zilong among his subordinates.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Japanese aimed to bring Konishi's garrison out and home. The encyclopedia says Konishi bribed Chen Lin to let a boat through, which summoned Shimazu Yoshihiro and other commanders to relieve him. The Seikan iryaku says Chen Lin, on learning that the Japanese were withdrawing, broke off the peace and sent Deng Zilong and Yi to intercept them. Yi aimed to destroy the relief fleet and the withdrawing armies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese aimed to bring Konishi’s garrison out and home.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The encyclopedia says Konishi bribed Chen Lin to let a boat through, which summoned Shimazu Yoshihiro and other commanders to relieve him.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku says Chen Lin, on learning that the Japanese were withdrawing, broke off the peace and sent Deng Zilong and Yi to intercept them.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
+          },
+          {
+            "text": "Yi aimed to destroy the relief fleet and the withdrawing armies.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Noryang is the strait between Namhae Island and the mainland, on the route from Sacheon and Goseong to Suncheon. The Japanese ships that escaped fled into Gwaneumpo bay on Namhae, where, according to the encyclopedia and the Military History article, Yi was shot.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Noryang is the strait between Namhae Island and the mainland, on the route from Sacheon and Goseong to Suncheon.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "The Japanese ships that escaped fled into Gwaneumpo bay on Namhae, where, according to the encyclopedia and the military-history article, Yi was shot.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "English abstract"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Yi led the Korean fleet and Chen Lin the Ming fleet, with Deng Zilong in the van. The Seikan iryaku, comparing Japanese family records with Chinese accounts, concludes that the Japanese fleet that met them was Shimazu Yoshihiro's, not Konishi's as some accounts say; the Ming shi has Shimazu killed, while the Seikan iryaku has him escape and return to Japan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi led the Korean fleet and Chen Lin the Ming fleet, with Deng Zilong in the van.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The Seikan iryaku, comparing Japanese family records with Chinese accounts, concludes that the Japanese fleet that met them was Shimazu Yoshihiro’s, not Konishi’s as some accounts say.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Ming shi has Shimazu, whom it calls Shi Manzi, killed, while the Seikan iryaku has him escape and return to Japan.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Annals' historians record that Yi saw Japanese boats leaving the fortress, told Chen Lin that a relief force would come within a day or so, and urged him to go out and meet it; Chen Lin at first refused and agreed only when Yi pleaded with tears. The two fleets rowed through the night and reached Noryang before dawn.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The Annals’ historians record that Yi saw Japanese boats leaving the fortress, told Chen Lin that a relief force would come within a day or so, and urged him to go out and meet it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
+          },
+          {
+            "text": "Chen Lin at first refused and agreed only when Yi pleaded with tears, and the two fleets rowed through the night and reached Noryang before dawn.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The fleets met the Japanese at dawn on the 19th day of the 11th month. The Seikan iryaku, which dates the battle to the 18th by the Japanese calendar, describes a fog in which the two sides came upon each other suddenly; Deng Zilong, over seventy, boarded a Korean ship with his men and was killed when fire missiles thrown from another ship set it alight; Yi came to his aid and was shot through the chest. In the Annals, Yi Deok-hyeong's report says the Japanese were routed, many ships broken and many men drowned, and that Yi and several commanders were killed by gunfire; the surviving ships fled to Namhae, and Konishi, seeing the defeat, escaped by the open sea. The Seikan iryaku says Shimazu barely escaped to Karashima, and Konishi got away round the south of Namhae.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fleets met the Japanese at dawn on the 19th day of the 11th month.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Seikan iryaku, which dates the battle to the 18th by the Japanese calendar, describes a fog in which the two sides came upon each other suddenly.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Deng Zilong, over seventy, boarded a Korean ship with his men and was killed when fire missiles thrown from another ship set it alight; Yi came to his aid and was shot through the chest.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Deng Zilong"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "In the Annals, Yi Deok-hyeong’s report says the Japanese were routed, many ships broken and many men drowned, and that Yi and several commanders were killed by gunfire.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
+          },
+          {
+            "text": "The surviving ships fled to Namhae, and Konishi, seeing the defeat, escaped by the open sea.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
+          },
+          {
+            "text": "The Seikan iryaku says Shimazu barely escaped to Karashima.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yi pressed an unwilling ally into battle and fought at the front. Accounts of his death agree that it was concealed so that the fighting would go on, but differ on who concealed it. The encyclopedia gives his last words as an order not to announce his death while the battle was at its height; the Annals' historians say his son began to weep and Yi Mun-uk stopped him, covered the body and beat the drum; the Seikan iryaku, following Jingbirok, says his nephew hid his death and urged on the fighting.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi pressed an unwilling ally into battle and fought at the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Accounts of his death agree that it was concealed so that the fighting would go on, but differ on who concealed it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "English abstract"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The encyclopedia gives his last words as an order not to announce his death while the battle was at its height; the Annals’ historians say his son began to weep and Yi Mun-uk stopped him, covered the body and beat the drum; the Seikan iryaku, following Jingbirok, says his nephew hid his death and urged on the fighting; and the military-history article names the captain Song Hui-rip.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 7,
+                "locator": "English abstract"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The allied fleets caught the relief force in the narrows at night and dawn, before it could join Konishi, and drove its survivors into Gwaneumpo.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "The allied fleets caught the relief force in the narrows at night and dawn, before it could join Konishi, and drove its survivors into Gwaneumpo.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese relief fleet was heavily defeated, but Konishi's garrison escaped, and the Japanese armies left Korea. Yi was killed, with Deng Zilong and several Korean commanders. Noryang was the last great battle of the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese relief fleet was heavily defeated, but Konishi’s garrison escaped, and the Japanese armies left Korea.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Yi was killed, with Deng Zilong and several Korean commanders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Deng Zilong"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "Noryang was the last great battle of the war.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Annals' historians praised Yi as loyal, brave and able, strict in discipline and loved by his soldiers, and lamented that the court had misused him: had he not been removed in 1596 and 1597, they wrote, Hansan would not have been lost. The Ming shi credits the victory to Chen Lin, who was ranked first in merit.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The Annals’ historians praised Yi as loyal, brave and able, strict in discipline and loved by his soldiers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "They lamented that the court had misused him: had he not been removed from command in 1596 and 1597, they wrote, Hansan would not have been lost.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
+          },
+          {
+            "text": "The Ming shi credits the victory to Chen Lin.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Noryang suggests that a commander in a coalition may have to drive an ally to fight when the ally's interest lies in letting the enemy go, and that a war's end can depend on whether the allies want the same thing. It also shows the cost of command from the front.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Noryang suggests that a commander in a coalition may have to drive an ally to fight when the ally’s interest lies in letting the enemy go, and that a war’s end can depend on whether the allies want the same thing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 3,
+                "locator": "11th month, 15th–16th days"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "It also shows the cost of command from the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Almost everything about Noryang is disputed. The Japanese commander was Shimazu in the Seikan iryaku and Konishi in other accounts; the Ming shi gives the victory to Chen Lin and has Yi die trying to rescue Deng Zilong, while the Korean sources put Yi at its centre. Who hid his death differs between the sources. The theory that Yi took his own life in the battle is examined and doubted in the Military History article, whose abstract places his death near Gwaneumpo at dawn, from a stray bullet. Ballard, a British admiral writing in 1921, called Yi the equal of Nelson, but placed his removal from command in 1593 and gave Konishi command of the Japanese fleet, and he noted that Korean and Japanese accounts disagreed about how many Japanese ships escaped. Aston records only that the Chinese and Korean fleet attacked one division of the withdrawing Japanese.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Almost everything about Noryang is disputed: the Japanese commander was Shimazu in the Seikan iryaku and Konishi in other accounts, and the Ming shi gives the victory to Chen Lin and has Yi die trying to rescue Deng Zilong, while the Korean sources put Yi at its centre.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 9,
+                "locator": "p. 66"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              },
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Who hid his death differs between the sources.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              },
+              {
+                "source": 7,
+                "locator": "English abstract"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The theory that Yi took his own life in the battle is examined and doubted in the military-history article, whose abstract places his death near Gwaneumpo at dawn, from a stray bullet.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "English abstract"
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Ballard, a British admiral writing in 1921, called Yi the equal of Nelson, but placed his removal from command before three years of armed peace, and gave Konishi command of the Japanese fleet at the end; he noted that Korean and Japanese accounts disagreed about how many Japanese ships escaped.",
+            "refs": [
+              {
+                "source": 9,
+                "locator": "pp. 59–60"
+              },
+              {
+                "source": 9,
+                "locator": "p. 66"
+              }
+            ]
           },
           {
-            "source": 8
-          },
-          {
-            "source": 9
-          },
-          {
-            "source": 0
+            "text": "Aston records only that the Chinese and Korean fleet attacked one division of the withdrawing Japanese.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 123"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Yi's diary for the 9th to 11th months of 1598, read in the original, ends on the 17th day of the 11th month, two days before the battle. The Annals give Yi Deok-hyeong's report and the historians' judgement; the Ming shi the Ming view; the Seikan iryaku the Japanese view, with its own weighing of the sources. The encyclopedia and the abstract of the Military History article give modern Korean accounts, and Ballard and Aston early Western ones.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yi’s diary for the 9th to 11th months of 1598, read in the original, ends on the 17th day of the 11th month, two days before the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "11th month, 17th day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Annals give Yi Deok-hyeong’s report and the historians’ judgement, the Ming shi the Ming view, and the Seikan iryaku the Japanese view, with its own weighing of the sources.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "Sillok 23, p. 536"
+              },
+              {
+                "source": 5,
+                "locator": "vol. 247, Chen Lin"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 5"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 8
-          },
-          {
-            "source": 9
+            "text": "The encyclopedia and the abstract of the military-history article give modern Korean accounts, and Ballard and Aston early Western ones.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "English abstract"
+              },
+              {
+                "source": 9,
+                "locator": "p. 66"
+              },
+              {
+                "source": 8,
+                "locator": "p. 123"
+              }
+            ]
           }
         ]
       }
@@ -17545,245 +18290,611 @@
       {
         "title": "Battle of Nagashino",
         "url": "https://www.britannica.com/event/Battle-of-Nagashino",
-        "publisher": "Encyclopaedia Britannica (Stephen Turnbull)"
+        "publisher": "Encyclopaedia Britannica (Stephen Turnbull)",
+        "kind": "reference"
       },
       {
         "title": "戦国時代屈指の戦いを描いた「長篠合戦図屏風」 (The Nagashino battle screen) — Kobayashi Akira",
         "url": "https://www.nippon.com/ja/articles/-/3243",
-        "publisher": "nippon.com, 10 June 2023"
+        "publisher": "nippon.com, 10 June 2023",
+        "kind": "reference"
       },
       {
         "title": "設楽原の馬防柵と河岸段丘 (The Shitaragahara stockade and river terraces)",
         "url": "https://www.pref.aichi.jp/shinshiroshitara/nature/geo/data/1-10_landform.html",
-        "publisher": "Aichi Prefecture, Shinshiro-Shitara regional office"
+        "publisher": "Aichi Prefecture, Shinshiro-Shitara regional office",
+        "kind": "reference"
       },
       {
         "title": "Kōyō gunkan (甲陽軍鑑), chapter 52, attributed to Kōsaka Danjō, in Japanese",
         "url": "https://ja.wikisource.org/wiki/%E7%94%B2%E9%99%BD%E8%BB%8D%E9%91%91/%E5%93%81%E7%AC%AC%E4%BA%94%E5%8D%81%E4%BA%8C",
-        "publisher": "Wikisource (Japanese)"
+        "publisher": "Wikisource (Japanese)",
+        "kind": "primary"
       },
       {
         "title": "Nagashino kassen monogatari (長篠合戦物語), memorandum of Obata Kagenori, in Japanese",
         "url": "https://ja.wikisource.org/wiki/%E9%95%B7%E7%AF%A0%E5%90%88%E6%88%A6%E7%89%A9%E8%AA%9E",
-        "publisher": "Wikisource (Japanese)"
+        "publisher": "Wikisource (Japanese)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1575, during Japan's Age of Warring States, Takeda Katsuyori besieged Nagashino castle in Mikawa, held for Tokugawa Ieyasu. The small garrison held out, Kobayashi writes, for nearly twenty days. Two years earlier the Takeda had soundly defeated the Tokugawa at Mikatagahara.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "During Japan’s Age of Warring States, Takeda Katsuyori besieged Nagashino castle in Mikawa, held for Tokugawa Ieyasu by Okudaira, who had deserted the Takeda for the Tokugawa.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Obata’s memorandum says Katsuyori, angered by the defection, had the hostages Okudaira had left behind put to death near Nagashino and came to take the castle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              }
+            ]
+          },
+          {
+            "text": "The small garrison held out, Kobayashi writes, against the Takeda siege until help came.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Oda Nobunaga, Ieyasu's ally, marched to relieve the castle. The Takeda-side chronicles say he came only reluctantly: twice he refused Ieyasu's appeals, and moved only when Ieyasu's third envoy, Oguri Dairoku, warned that Ieyasu would otherwise make peace with Katsuyori and join him against Nobunaga's province of Owari. Kobayashi notes that Nobunaga controlled Sakai, a centre of the matchlock trade. Citing the historian Hirayama Yū, he adds that Sakai, a hub of foreign trade, gave Nobunaga ready access to the lead and saltpetre needed for shot and powder, which the inland Takeda of Kai lacked, and that Nobunaga may have imposed an economic blockade.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Oda Nobunaga, Ieyasu’s ally, marched to relieve the castle.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 228"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Takeda-side chronicles say he came only reluctantly: twice he refused Ieyasu’s appeals, and moved only when Ieyasu’s third envoy, Oguri Dairoku, warned that Ieyasu would otherwise make peace with Katsuyori and join him against Nobunaga’s province of Owari.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 228"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Kobayashi notes that Nobunaga controlled Sakai, a centre of the matchlock trade.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Citing the historian Hirayama Yū, he adds that Sakai, a hub of foreign trade, gave Nobunaga ready access to the lead and saltpetre needed for shot and powder, which the inland Takeda of Kai lacked, and that Nobunaga may have imposed an economic blockade.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Katsuyori sought to take Nagashino from the Tokugawa. Nobunaga aimed to relieve it and to defeat the army that had beaten the Tokugawa two years before, on ground he had prepared; Kobayashi describes the Takeda as drawn out to Shitaragahara to meet him.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Katsuyori sought to take Nagashino from the Tokugawa.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 228"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nobunaga aimed to relieve it and to defeat the Takeda army on ground he had prepared, and Kobayashi describes the Takeda as drawn out to Shitaragahara to meet him.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
+          },
+          {
+            "text": "In Obata’s memorandum Nobunaga, viewing the Takeda camp, at first doubted that Katsuyori would come out to attack, and Ieyasu assured him that he would.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The allies took position at Shitaragahara, which Kobayashi describes as a long north–south hollow. The Aichi Prefecture account places the stockade along the foot of the escarpment of a middle river terrace of the Toyokawa, where it meets the alluvial flat of the Rengo stream; a reconstruction stands on the original line. The Takeda deployed on an older, higher terrace across the stream. It was the rainy season, and the Takeda had to descend the escarpment and cross the muddy flat under fire from the stockade. Britannica places the palisade between the forested edge of the hills and the river.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The allies took position at Shitaragahara, which Kobayashi describes as a long north–south hollow.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Aichi Prefecture account places the stockade along the foot of the escarpment of a middle river terrace of the Toyokawa, where it meets the alluvial flat of the Rengo stream; a reconstruction stands on the original line.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Takeda deployed on an older, higher terrace across the stream.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "It was the rainy season, and the Takeda had to descend the escarpment and cross the muddy flat under fire from the stockade.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Takeda Katsuyori led the Takeda army, whose commanders included senior retainers from Takeda Shingen's time such as Yamagata Masakage, whose unit wore red armour, and Baba Nobuharu. Oda Nobunaga and Tokugawa Ieyasu commanded the allied army, which included a large body of matchlock musketeers; Britannica describes it as vastly outnumbering the Takeda. Hirayama, as Kobayashi reports, finds that the Takeda also had many guns but lacked shot and powder. Army sizes and the number of guns are disputed and are not used here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Takeda Katsuyori led the Takeda army, whose commanders included senior retainers from Takeda Shingen’s time such as Yamagata Masakage, whose unit wore red armour, and Baba Nobuharu.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Oda Nobunaga and Tokugawa Ieyasu commanded the allied army, which included a large body of matchlock musketeers.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
+          },
+          {
+            "text": "Hirayama, as Kobayashi reports, finds that the Takeda also had many guns but lacked shot and powder.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Army sizes and the number of guns are disputed, and the chronicles’ figures are not used here.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Nobunaga had a palisade built to protect his musketeers: Britannica describes a loose fence of stakes in three staggered layers, with gaps for counter-attacks, along a front of about two kilometres. Kobayashi notes that the Naruse version of the Nagashino battle screen shows the fence as hastily built and flimsy, with many soldiers outside it. The Tokugawa held the right, northern wing, facing the main Takeda force; Kobayashi suggests the Takeda aimed first to break the Tokugawa.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nobunaga had a fence of stakes built to protect his musketeers, and both Takeda-side texts describe it as three rows deep.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kobayashi notes that the Naruse version of the Nagashino battle screen shows the fence as hastily built and flimsy, with many soldiers outside it.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The Tokugawa held the right, northern wing, facing the main Takeda force, and Kobayashi suggests the Takeda aimed first to break the Tokugawa.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "During the siege the besiegers tried attacks by river, mining and assault. Britannica tells how Torii Suneemon, a junior samurai, slipped out to reach Ieyasu's army at Okazaki; captured on his way back, he shouted to the garrison that help was coming before he was killed. The allied army took position at Shitaragahara, and the Takeda moved out to face it. In the battle Nobunaga's musketeers fired volleys as the Takeda approached and broke the charge, but the Takeda fought on until mid-afternoon, when they began to retreat and were pursued. The Kōyō gunkan describes each Takeda corps driving its opponents back behind the stockade, Yamagata Masakage trying to work round the Tokugawa flank before he was shot, and the Sanada brothers killed trying to break through one line of the fence. Kobayashi names senior Takeda commanders killed while covering Katsuyori's retreat: Yamagata Masakage, Hara Masatane, Tsuchiya Masatsugu and Baba Nobuharu, who commanded the rearguard.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Both Takeda-side texts date the battle to the 21st day of the 5th month of Tenshō 3, the year 1575.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The allied army took position at Shitaragahara, and the Takeda moved out to face it.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In the battle Nobunaga’s musketeers fired on the Takeda as they came against the fence, and the Takeda attacks broke down.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The Kōyō gunkan describes each Takeda corps driving its opponents back behind the stockade, Yamagata Masakage trying to work round the Tokugawa flank before he was shot, and the Sanada brothers killed trying to break through one line of the fence.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              }
+            ]
+          },
+          {
+            "text": "Kobayashi names senior Takeda commanders killed while covering Katsuyori’s retreat: Yamagata Masakage, Hara Masatane, Tsuchiya Masatsugu and Baba Nobuharu, who commanded the rearguard.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Nobunaga chose to meet the Takeda from a fortified line, with a palisade and massed matchlocks; Obata's memorandum credits the idea of ditches, a stockade and massed guns to a retainer named Saitō, and says the triple stockade was put up overnight. It also has Sakai Tadatsugu propose a night attack on the Takeda fort at Tobinosu; Nobunaga rebuked him in council, then privately sent him to carry it out. On the Takeda side, both chronicles say the senior retainers, Baba, Naitō and Yamagata among them, urged Katsuyori not to fight, proposing a withdrawal to fight on home ground or a quick storm of the castle instead. Katsuyori, backed by Nagasaka Chōkan and Atobe Katsusuke, decided to attack and swore on the house's sacred banner and armour, after which no one could object. He later withdrew when his army was overwhelmed. Kobayashi reports a theory that the flimsy fence was a deliberate trap, made to look weak to invite a Takeda charge; it remains a theory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nobunaga chose to meet the Takeda from a fortified line, with a fence and massed matchlocks; Obata’s memorandum credits the idea of ditches, a stockade and massed guns to a retainer named Saitō, and says the triple stockade was put up overnight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "It also has Sakai Tadatsugu propose a night attack on the Takeda fort at Tobinosu; Nobunaga rebuked him in council, then privately sent him to carry it out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the Takeda side, both chronicles say the senior retainers, Baba, Naitō and Yamagata among them, urged Katsuyori not to fight.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 228"
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 344"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Katsuyori, backed by Nagasaka Chōkan and Atobe Katsusuke, decided to attack and swore on the house’s sacred banner and armour, after which no one could object.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 344"
+              }
+            ]
+          },
+          {
+            "text": "He withdrew when his army was overwhelmed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 235"
+              }
+            ]
+          },
+          {
+            "text": "Kobayashi reports a theory that the flimsy fence was a deliberate trap, made to look weak to invite a Takeda charge; it remains a theory.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Takeda attacks broke down at the fence line, where the muddy flat of the stream slowed them under fire. The deaths of senior commanders while covering the retreat turned a repulse into a disaster for the Takeda house.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Takeda attacks broke down at the fence line, where the muddy flat of the stream slowed them under fire.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The deaths of senior commanders while covering the retreat turned a repulse into a disaster for the Takeda house.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The battle ended, in Kobayashi's words, in the destruction of the Takeda army. Katsuyori withdrew. Britannica records very heavy Takeda losses, including many senior leaders, and comparatively few on the allied side.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle ended, in Kobayashi’s words, in the destruction of the Takeda army.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Katsuyori withdrew, and the Kōyō gunkan lists the Takeda commanders who fell.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Katsuyori survived, but seven years later, cornered by Nobunaga, he killed himself and the Takeda house was destroyed. Britannica calls Nagashino the first modern Japanese battle because of Nobunaga's use of firearms and says it revolutionised Japanese warfare. Its further claim, that the battle signalled the last days of the Ashikaga shogunate, is a long-range judgement.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Katsuyori survived, but some years later, cornered by Nobunaga, he killed himself and the Takeda house was destroyed.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nagashino has been taken as the battle in which Nobunaga’s firearms decided the day, though how they were used is disputed.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Firepower depends on supply: Nobunaga's hold on the trade in guns, lead and saltpetre mattered as much as the guns on the field. Simple field fortifications, sited where the ground slowed the attacker, multiplied the effect of fire.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Firepower depends on supply: Nobunaga’s hold on the trade in guns, lead and saltpetre mattered as much as the guns on the field.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Simple field fortifications, sited where the ground slowed the attacker, multiplied the effect of fire.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 343"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The traditional picture of massed musketeers firing in three alternating ranks against a Takeda cavalry charge is contested. Kobayashi notes that the number of guns differs between manuscripts of the Shinchō kōki, the primary-source chronicle of Nobunaga's life, and that a later account, the Tōdaiki, has mercenaries from Negoro and Saiga bring guns of their own, so the real number is unclear. The Naruse screen shows no three-rank formation, and the ground is said not to allow one; a newer view holds that gunners worked in groups of three so that one was always ready to fire. Britannica, written by Stephen Turnbull, keeps the volley account. Hirayama's argument that the Takeda lacked shot and powder rather than guns moves the explanation from tactics to supply. The battle screens were made decades later and are depictions, not eyewitness evidence. The two Takeda-side texts read here are house tradition: the Kōyō gunkan claims that the Takeda won every individual clash at the fence and lays the decision to fight on Katsuyori's favourites Nagasaka and Atobe, and both give figures that are not used. Their triple stockade matches Britannica's three layers. The Western date, 28 June, is Britannica's; Kobayashi and the Kōyō gunkan give the 21st day of the 5th month in the Japanese calendar.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The traditional picture of massed musketeers firing in alternating ranks against a Takeda cavalry charge is contested.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kobayashi notes that the number of guns differs between manuscripts of the Shinchō kōki, the primary-source chronicle of Nobunaga’s life, and that a later account, the Tōdaiki, has mercenaries from Negoro and Saiga bring guns of their own, so the real number is unclear.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Naruse screen shows no such ranked formation, and the ground is said not to allow one; a newer view holds that gunners worked in small teams so that one was always ready to fire.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Hirayama’s argument that the Takeda lacked shot and powder rather than guns moves the explanation from tactics to supply.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The battle screens were made decades later and are depictions, not eyewitness evidence.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The two Takeda-side texts read here are house tradition: the Kōyō gunkan claims that the Takeda won every individual clash at the fence and lays the decision to fight on Katsuyori’s favourites Nagasaka and Atobe, and both give figures that are not used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 233"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 344"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Stephen Turnbull's Britannica article gives the siege and the standard account of the battle. Kobayashi Akira's article for nippon.com, built around the Naruse battle screen and Hirayama Yū's work, gives the Japanese debate on the guns, the fence and supply. The Aichi Prefecture page on the battlefield describes the terrain and the rebuilt stockade. The Takeda side is read in chapter 52 of the Kōyō gunkan and in Obata Kagenori's memorandum on the battle, both in Japanese on Wikisource. The Shinchō kōki itself was not read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kobayashi Akira’s article for nippon.com, built around the Naruse battle screen and Hirayama Yū’s work, gives the Japanese debate on the guns, the fence and supply.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Aichi Prefecture page on the battlefield describes the terrain and the rebuilt stockade.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Takeda side is read in chapter 52 of the Kōyō gunkan and in Obata Kagenori’s memorandum on the battle, both in Japanese on Wikisource and cited by the page markers of their printed editions.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. 52, NDLJP 228"
+              },
+              {
+                "source": 4,
+                "locator": "NDLJP 342"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Shinchō kōki itself was not read.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }
@@ -17843,250 +18954,693 @@
       {
         "title": "Battle of Karnal",
         "url": "https://www.britannica.com/event/Battle-of-Karnal",
-        "publisher": "Encyclopaedia Britannica (Jacob F. Field)"
+        "publisher": "Encyclopaedia Britannica (Jacob F. Field)",
+        "kind": "reference"
       },
       {
         "title": "Nāder Shah — Ernest Tucker",
         "url": "https://www.iranicaonline.org/articles/nader-shah/",
-        "publisher": "Encyclopaedia Iranica"
+        "publisher": "Encyclopaedia Iranica",
+        "kind": "reference"
       },
       {
         "title": "Muhammad Shah",
         "url": "https://www.britannica.com/biography/Muhammad-Shah",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Jadunath Sarkar, Nadir Shah in India (1925; 1973 reprint)",
         "url": "https://archive.org/details/in.ernet.dli.2015.107791",
-        "publisher": "Internet Archive (Digital Library of India copy)"
+        "publisher": "Internet Archive (Digital Library of India copy)",
+        "kind": "scholarship"
       },
       {
         "title": "James Fraser, The History of Nadir Shah, formerly called Thamas Kuli Khan (London, 1742)",
         "url": "https://archive.org/details/b30502214",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Nader's victory at Damghan in 1729 consolidated his control of Iran, and he became shah in 1736. In 1738 he destroyed Qandahar, the last stronghold of the Ghilzai Afghans who had ended Safavid rule, completing the recovery of lost territory. Tucker writes that his pursuit of Afghans who had fled across the Mughal frontier grew into an invasion of India when he accused the Mughals of sheltering and aiding them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nader rose to power by defeating the Afghans who had ended Safavid rule in Iran, and Tucker records his coronation as shah, citing Astarābādi, on 8 March 1736.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "citing Astarābādi, p. 286"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The destruction of Qandahar, the last Ghilzai stronghold, completed the recovery of the territory Iran had lost.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 129"
+              }
+            ]
+          },
+          {
+            "text": "Tucker writes that his pursuit of Afghans who had fled across the Mughal frontier grew into an invasion of India when he accused the Mughals of sheltering and aiding them.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Mughal Empire had been weakened by wars and internal strife since Aurangzeb's death in 1707. Under Muhammad Shah, emperor from 1719, the provinces slipped out of imperial control: Saadat Khan made himself practically independent in Oudh, Bengal paid only an annual tribute, and the Marathas raided Delhi in 1737. Britannica's biography of the emperor says Nader took advantage of Mughal neglect of the North-West Frontier. James Fraser's history of Nader Shah of 1742, which translates a Persian manuscript on Mughal affairs, letters from Delhi and a journal of the campaign kept by Mirza Zaman, secretary to Sarbuland Khan, carries a contemporary accusation: that the Nizam and Saadat Khan invited Nader to India and secretly smoothed his way, writing to the governors of Kabul and Lahore that no one at court was fit to take the field against him. The charge is the manuscript's and is not proved by the other sources read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Mughal emperor Muhammad Shah ruled a weakened state whose great nobles pursued their own interests at court.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 49"
+              },
+              {
+                "source": 4,
+                "locator": "p. 129"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "James Fraser’s history of Nader Shah, which translates a Persian manuscript on Mughal affairs, letters from Delhi and a journal of the campaign kept by Mirza Zaman, secretary to Sarbuland Khan, carries a contemporary accusation: that the Nizam and Saadat Khan wrote inviting Nader to march on India.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 129"
+              },
+              {
+                "source": 4,
+                "locator": "p. 152"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The charge is the manuscript’s and is not proved by the other sources read.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 129"
+              },
+              {
+                "source": 3,
+                "locator": "p. 49"
+              }
+            ]
+          },
+          {
+            "text": "Sarkar records that the Mughal court learned of the fall of Lahore too late to save it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 37"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Tucker presents the invasion as the start of a new phase in Nader's career, the pursuit of a world empire on the model of Genghis Khan and Timur, as well as a punitive pursuit. The Mughal aim was to stop the invader north of Delhi, where the army lay encamped near Karnal.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Tucker presents the invasion as the start of a new phase in Nader’s career, the pursuit of a world empire on the model of Genghis Khan and Timur, as well as a punitive pursuit.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Mughal aim was to stop the invader north of Delhi, where the army lay encamped near Karnal.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 37"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Sarkar writes that Nader’s aim was to force Muhammad Shah out of his lines to fight on ground of Nader’s choosing, or to leave him shut up in Karnal while the Persians marched on Delhi.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Karnal lies in northern India, north of Delhi, on the old highway from the Punjab. Jadunath Sarkar, drawing on the Mughal and Persian chronicles, explains why the Mughal army stopped there: Ali Mardan's canal gave abundant water and the plain around offered room for large bodies of cavalry. The Jamuna ran a few miles to the east. Britannica describes a Mughal front more than 3 km long and as deep.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Karnal lies in northern India, north of Delhi, on the old highway from the Punjab.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 38–41"
+            "text": "Jadunath Sarkar, drawing on the Mughal and Persian chronicles, explains why the Mughal army stopped there: Ali Mardan’s canal gave abundant water and the plain around offered room for large bodies of cavalry.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 37"
+              },
+              {
+                "source": 3,
+                "locator": "p. 40"
+              }
+            ]
+          },
+          {
+            "text": "The canal skirted the east side of the town, and between it and the Jamuna, a few miles further east, lay a plain fit for cavalry on a large scale.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Nader led a disciplined army that, Tucker notes, included many Afghans who had joined him after Qandahar. Muhammad Shah's army included war elephants; its chief commanders included Khan Dauran and Saadat Khan. Britannica describes the Mughal army as the larger; army sizes vary between accounts and are not used here. Fraser's journal describes the Mughal camp at Karnal as about seven kos round, entrenched and mounted with nearly 5,000 guns of the emperor and his nobles, with 200,000 horse and foot; it gives Nader 40,000 horse, each man with two or three armed and mounted attendants, so that his whole host, all mounted, numbered nearly 160,000. These are the journal's figures and are not adopted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nader led a disciplined army that, Tucker notes, included many Afghans who had joined him.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Sarkar writes that the Persian army was entirely cavalry, with swivel-guns and long muskets carried on camels.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 47"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Muhammad Shah’s army included war elephants, and its chief commanders included Khan Dauran and Saadat Khan.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 46"
+              },
+              {
+                "source": 4,
+                "locator": "p. 152"
+              }
+            ]
+          },
+          {
+            "text": "Fraser’s journal describes the Mughal camp at Karnal as about seven kos round, entrenched and mounted with nearly 5,000 guns of the emperor and his nobles, with 200,000 horse and foot.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 152–153"
+              }
+            ]
+          },
+          {
+            "text": "It gives Nader’s whole host, all mounted, as nearly 160,000; these are the journal’s figures and are not adopted.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 154"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Sarkar writes that the emperor's advisers, above all the Nizam, decided to entrench at Karnal rather than risk a battle, enclosing the camp with a mud wall many miles round and lining it with guns, while they waited for Saadat Khan's contingent from Oudh. Nader avoided a frontal attack: he marched round to the east, keeping to the Jamuna's water and threatening Panipat in the Mughal rear, so as to force the emperor out of his lines or march on Delhi past him. On 24 February, in Britannica's dating, the Persians advanced toward Karnal, and the Mughals sent a huge force, including war elephants, to meet them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sarkar writes that the emperor’s advisers, above all the Nizam, decided to entrench at Karnal rather than risk a battle, while they waited for Saadat Khan’s contingent from Oudh.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 37"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 38–42"
+            "text": "The camp’s wall was too long to hold against a mobile enemy, and the army, he says, lost its mobility from the start.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 39"
+              }
+            ]
+          },
+          {
+            "text": "Nader avoided a frontal attack: he marched round to the east, keeping to the Jamuna’s water and threatening Panipat in the Mughal rear.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 41"
+              }
+            ]
+          },
+          {
+            "text": "Learning that Saadat Khan had joined the emperor at midnight, he pitched his camp three miles east of the Mughal lines.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In Sarkar's account Saadat Khan reached the camp at midnight, and the next morning, while a council of war sat with the emperor, news came that Persian skirmishers had fallen on his baggage. Against the advice of the Nizam and Khan Dauran, who urged waiting a day, he rode out with only part of his men; Khan Dauran followed to support him, and the emperor drew up beside the canal more as a spectator than a combatant, so that the three Mughal divisions stood more than a mile apart. The Persians waited until the Mughal force came within close range and then fired devastating volleys, the elephants making especially easy targets: Persian skirmishers feigned flight and drew Saadat Khan onto massed swivel-guns. Khan Dauran was seriously wounded and forced to retire, dying the next day, and Saadat Khan was pulled from his elephant and captured. After two hours the Mughal lines began to fall apart and the soldiers fled back to their camp. The battle swiftly became a rout; Nader did not assault the fortified camp itself. In the journal's account Nader, needing water, moved on the 15th of Dhu al-Qada to a camp flanking Khan Dauran's rear, and about nine that morning his vanguard fell on Saadat Khan's baggage outside the lines; Saadat Khan left the emperor's audience to help it, and Khan Dauran and some twenty-two nobles joined him. Nader detached 4,000 horse, Kurds, Qajars, Bakhtiaris and musketeers, put 3,000 in ambush in three places and sent 500 musketeers toward each Mughal commander to draw them into the field; the rest of his army stood drawn up and was not needed. The fight lasted until near evening. A letter from the Mughal camp the next day, also printed by Fraser, adds that Saadat Khan's and Sher Jang's elephants fouled each other before the two were surrounded and taken. Back in the camp the defeated men plundered their own commanders' tents, and only nightfall, the journal says, saved the emperor's line drawn up outside the entrenchments.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In Sarkar’s account Saadat Khan reached the camp at midnight on 12 February, and the next morning, while a council of war sat with the emperor, news came that Persian skirmishers had fallen on his baggage.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 42–50"
+            "text": "Against the advice of the Nizam and Khan Dauran, who urged waiting a day, he rode out with only part of his men.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 44"
+              },
+              {
+                "source": 3,
+                "locator": "p. 45"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Khan Dauran followed to support him, and the emperor drew up beside the canal more as a spectator than a combatant, so that the three Mughal divisions stood more than a mile apart.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 46"
+              }
+            ]
+          },
+          {
+            "text": "Persian skirmishers feigned flight and drew Saadat Khan onto massed swivel-guns, and the murderous fire continued for two hours.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 48"
+              },
+              {
+                "source": 3,
+                "locator": "p. 49"
+              }
+            ]
+          },
+          {
+            "text": "Khan Dauran was mortally wounded, and Saadat Khan was taken.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 49"
+              },
+              {
+                "source": 4,
+                "locator": "p. 157"
+              }
+            ]
+          },
+          {
+            "text": "In the journal’s account Nader’s vanguard fell on Saadat Khan’s baggage outside the lines about nine in the morning, and Saadat Khan left the emperor’s audience to help it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 155–156"
+              }
+            ]
+          },
+          {
+            "text": "Nader detached 4,000 horse, put 3,000 of them in ambush in three places and sent 500 musketeers toward each Mughal commander to draw them into the field; the rest of his army stood drawn up and was not needed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 157"
+              }
+            ]
+          },
+          {
+            "text": "The fight lasted until near evening, and a letter from the Mughal camp the next day, printed by Fraser in a note, adds that Saadat Khan’s and Sher Jang’s elephants fouled each other before the two were surrounded and taken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 157"
+              },
+              {
+                "source": 4,
+                "locator": "p. 158"
+              }
+            ]
+          },
+          {
+            "text": "Back in the camp the defeated men plundered their own commanders’ tents, and only nightfall, the journal says, saved the emperor’s line drawn up outside the entrenchments.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 159"
+              },
+              {
+                "source": 3,
+                "locator": "p. 52"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Britannica describes Nader's troops as holding their fire until the Mughal force was at close range. Sarkar adds the manoeuvre that made the battle possible, Nader's march round the camp, and the Mughal decisions that lost it: Saadat Khan's rush to save his baggage, the piecemeal commitment of Khan Dauran's division, and the inaction of the Nizam, the ablest Mughal general, who gave no help, perhaps, as one chronicler suggested, hoping to take his rivals' places at court. After the battle Nader chose to keep Muhammad Shah on the throne as his vassal rather than depose him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sarkar shows the manoeuvre that made the battle possible, Nader’s march round the camp.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 41"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He also shows the Mughal decisions that lost it: Saadat Khan’s rush to save his baggage, the piecemeal commitment of Khan Dauran’s division, and the inaction of the Nizam, the ablest Mughal general, who gave no help, perhaps, as one chronicler suggested, hoping to take his rivals’ places at court.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 43–49"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 43–50"
+            "text": "After the battle Nader chose to keep Muhammad Shah on the throne as his vassal rather than depose him.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of two chief commanders early in the fighting, one wounded and one captured, weakened the Mughal army just as its lines came under fire, and the break after two hours became a rout.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The loss of two chief commanders, one mortally wounded and one captured, broke the Mughal army in the field, and the separated divisions could not help one another.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 46"
+              },
+              {
+                "source": 3,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Mughal army was routed. Britannica says the Persians captured Muhammad Shah; Tucker writes that Nader made him his vassal. Persian troops occupied Delhi. When a rumour spread that Nader had been assassinated, inhabitants attacked and killed his soldiers, and in retaliation he gave his army permission to plunder the city and massacre its people. The journal then follows the emperor's submission. The camp, its circuit shrunk to what the remaining troops could hold, stood under arms for days, cut off from supplies, with grain at famine prices. Khan Dauran died of his wounds; the Nizam negotiated in Nader's camp and was then appointed Mir Bakhshi and Amir al-Umara; on the 20th Muhammad Shah himself visited Nader, who reproached him for shutting himself up in entrenchments he could not supply and promised not to take his empire, but said he must go to Delhi until the agreed payment was made. A few days later the Nizam was detained in Nader's camp, the emperor's council weighed a last attack, poison or submission, and on the 26th Muhammad Shah went to Nader's camp, where he was lodged under a guard of 1,000 horsemen while Nader's officers took over his artillery and treasury.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Mughal army was routed, and Tucker writes that Nader made Muhammad Shah his vassal.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 49–52"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Persian troops occupied Delhi, and when a rumour spread that Nader had been assassinated, inhabitants attacked and killed his soldiers; in retaliation he gave his army permission to plunder the city and massacre its people.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The journal follows the emperor’s submission: the camp, cut off from supplies, stood under arms for days with grain at famine prices.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 168–169"
+              }
+            ]
+          },
+          {
+            "text": "Muhammad Shah visited Nader, who reproached him for shutting himself up in entrenchments he could not supply and promised not to take his empire, but said he must go to Delhi until the agreed payment was made.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 163–167"
+              }
+            ]
+          },
+          {
+            "text": "On the 26th, the journal says, Muhammad Shah went to Nader’s camp, where he was held under guard while Nader’s officers took over his artillery and treasury.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Nader took much of the Mughal treasury, including the Peacock Throne and the Koh-i-Noor diamond, with horses, elephants and skilled artisans. The peace treaty restored Muhammad Shah under Nader's distant suzerainty; Nader placed the crown back on his head and took the title shahanshah. The wealth let Nader cancel all taxes in Iran for three years, though he later had to reinstate them, and the heavy levies sparked rebellions. Britannica judges that Karnal marked the effective end of the Mughal Empire, whose decline became terminal; Muhammad Shah reigned until 1748 and that year defeated Ahmad Shah Durrani at Sirhind.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nader took much of the Mughal treasury, including the Peacock Throne and the Koh-i-Noor diamond.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 220"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The peace treaty, Tucker says, citing Astarābādi, restored Muhammad Shah under Nader’s distant suzerainty and proclaimed his legitimacy through their shared Turkmen lineage; Nader placed the crown back on his head and took the title shahanshah.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "citing Astarābādi, p. 327"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The wealth let Nader cancel all taxes in Iran for a time.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Fire discipline can outweigh numbers: an army that held its fire until the enemy was close broke a larger one. A state whose provinces have slipped from its control may still field a large army, but a single defeat can expose how little lies behind it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Fire discipline and mobility can outweigh numbers: a smaller, all-mounted army broke a larger one that had shut itself up in a camp it could not supply.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 39"
+              },
+              {
+                "source": 3,
+                "locator": "p. 49"
+              },
+              {
+                "source": 4,
+                "locator": "p. 164"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A state whose great nobles pursue their own interests may still field a large army, but a single defeat can expose how little lies behind it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 49"
+              },
+              {
+                "source": 4,
+                "locator": "p. 129"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica says the Persians captured Muhammad Shah; Tucker writes only that Nader made him his vassal. Fraser's journal describes no capture in battle: the emperor stayed in his besieged camp, visited Nader, and then went to his camp, where he was held under guard. Britannica's statement that Karnal marked the effective end of the Mughal Empire is a strong retrospective judgement: in its own account the emperor kept his throne, and its biography of him records a victory at Sirhind in 1748. Tucker notes that Nader's chroniclers presented the victory as another sign of his likeness to Timur, which is the court's view of it. Tucker gives both the pursuit of Afghan fugitives and wider imperial ambition as motives for the invasion. Sarkar dates the battle to 13 February 1739 and Britannica to 24 February, eleven days apart, which matches the difference between the Old Style and New Style calendars. Britannica has the Mughals send a huge force out to meet the Persians; Sarkar describes a battle the Mughal commanders did not plan, brought on by Saadat Khan's sortie, and notes that his own sources disagree on whether the emperor ordered it. Sarkar, writing in the 1920s, explains the defeat by weapons and tactics, Persian firearms and mobility against Indian swordsmen and elephants, as well as by generalship; his sweeping generalisations about peoples are of his time and are not adopted here. Army sizes and losses vary between accounts and are not used. Fraser's sources disagree with each other on the losses: the journal reports 17,000 Mughal dead buried and 400 of Nader's men killed and 700 wounded, while the camp letter puts Nader's losses at 2,500 killed and 5,000 wounded. The journal's account of the battle, with only some 4,000 Persians engaged, is far from Britannica's picture of a huge Mughal force sent out to meet the Persian advance and close to Sarkar's of an unplanned fight. Fraser's notes convert the battle day to 14 February 1738–9, a day from Sarkar's date.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Fraser’s journal describes no capture in battle: the emperor stayed in his besieged camp, visited Nader, and then went to his camp, where he was held under guard.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 160–172"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Tucker gives both the pursuit of Afghan fugitives and wider imperial ambition as motives for the invasion, and notes that Nader’s chroniclers presented his career as like Timur’s.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Sarkar describes a battle the Mughal commanders did not plan, brought on by Saadat Khan’s sortie.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 43–45"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 42–55"
+            "text": "Sarkar, writing in the 1920s, explains the defeat by weapons and tactics, Persian firearms and mobility against Indian swordsmen and elephants, as well as by generalship; his sweeping generalisations about peoples are of his time and are not adopted here.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 54–55"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Fraser’s sources disagree on the losses: the journal reports 17,000 Mughal dead buried and 400 of Nader’s men killed and 700 wounded, while the camp letter puts Nader’s losses at 2,500 killed and 5,000 wounded.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 167–168"
+              },
+              {
+                "source": 4,
+                "locator": "p. 158"
+              }
+            ]
+          },
+          {
+            "text": "The journal’s account of the battle, with only some 4,000 Persians engaged, is close to Sarkar’s of an unplanned fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 157"
+              },
+              {
+                "source": 3,
+                "locator": "p. 47"
+              }
+            ]
+          },
+          {
+            "text": "Fraser’s notes convert the battle day to 14 February 1738–9, a day from Sarkar’s 13 February.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 155"
+              },
+              {
+                "source": 3,
+                "locator": "p. 43"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Jacob F. Field's Britannica article gives the narrative of the battle. Ernest Tucker's Encyclopaedia Iranica article on Nader Shah gives the Iranian side: the road to the invasion, the settlement with Muhammad Shah and its effects in Iran. Britannica's biography of Muhammad Shah gives the state of the Mughal Empire. Jadunath Sarkar's study of Nader Shah in India, based on the Persian and Mughal chronicles, which he cites, gives the Mughal side of the campaign and the battle. James Fraser's history of Nader Shah (1742) translates contemporary Persian material, chiefly the journal of Mirza Zaman, secretary to Sarbuland Khan, written at Delhi, and letters from the Mughal camp. The chronicles Sarkar used were not otherwise read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ernest Tucker’s Encyclopaedia Iranica article on Nader Shah gives the Iranian side: the road to the invasion, the settlement with Muhammad Shah and its effects in Iran.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Jadunath Sarkar’s study of Nader Shah in India, based on the Persian and Mughal chronicles, which he cites, gives the Mughal side of the campaign and the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 37–56"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "James Fraser’s history of Nader Shah translates contemporary Persian material, chiefly the journal of Mirza Zaman, written at Delhi, and letters from the Mughal camp.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 152"
+              },
+              {
+                "source": 4,
+                "locator": "p. 158"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The chronicles Sarkar used were not otherwise read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 37–56"
+              }
+            ]
           }
         ]
       }
@@ -18151,220 +19705,589 @@
       {
         "title": "Procopius, History of the Wars, Books I and II, trans. H. B. Dewing",
         "url": "https://www.gutenberg.org/ebooks/16764",
-        "publisher": "Project Gutenberg (Loeb Classical Library translation)"
+        "publisher": "Project Gutenberg (Loeb Classical Library translation)",
+        "kind": "primary"
       },
       {
         "title": "Belisarius",
         "url": "https://www.britannica.com/biography/Belisarius",
-        "publisher": "Encyclopaedia Britannica (John Walton Barker)"
+        "publisher": "Encyclopaedia Britannica (John Walton Barker)",
+        "kind": "reference"
       },
       {
         "title": "Byzantine-Iranian relations",
         "url": "https://www.iranicaonline.org/articles/byzantine-iranian-relations/",
-        "publisher": "Encyclopaedia Iranica (A. Shapur Shahbazi)"
+        "publisher": "Encyclopaedia Iranica (A. Shapur Shahbazi)",
+        "kind": "reference"
       },
       {
         "title": "The Syriac Chronicle known as that of Zachariah of Mitylene, trans. F. J. Hamilton and E. W. Brooks (London: Methuen, 1899)",
         "url": "https://archive.org/details/syriacchroniclek00zachuoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Rome and Sasanian Iran had contested the Middle East for centuries. Procopius describes renewed fighting in the 520s: Roman raids into Persarmenia under Sittas and Belisarius, then young bodyguards of Justinian, and a failed advance near Nisibis, after which Belisarius was given command of the troops at Dara. When Belisarius began a fort at Mindouos on the frontier, the Persians forbade the work, defeated the Romans sent to protect it and razed what had been built. The Syriac chronicle attributed to Zachariah of Mitylene gives a local version of that defeat: in the desert of Thannuris the Persians dug concealed pits around their entrenchment, Roman generals rode into them and were captured, and Belisarius fled to Dara with the cavalry while the infantry was killed or taken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.12–13"
+            "text": "Rome and Sasanian Iran had contested the Middle East for centuries.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Procopius describes renewed fighting in the 520s: Roman raids into Persarmenia under Sittas and Belisarius, then young bodyguards of Justinian, and a failed advance near Nisibis, after which Belisarius was given command of the troops at Dara.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.12"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "9.2"
+            "text": "When Belisarius began a fort at Mindouos on the frontier, the Persians forbade the work, defeated the Romans sent to protect it and razed what had been built.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "The Syriac chronicle attributed to Zachariah of Mitylene gives a local version of that defeat: in the desert of Thannuris the Persians dug concealed pits around their entrenchment, Roman generals rode into them and were captured, and the mounted men fled while the infantry was killed or taken.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 222–223"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Justinian, sole emperor from 527, made Belisarius General of the East. Hermogenes, holding the office of magister, came to help him set the army in order, and the envoy Rufinus waited at Hierapolis on the Euphrates, for, Procopius writes, there was already much talk of peace on both sides. Iranica places the battle within an indecisive war fought in Lazica, Armenia, northern Mesopotamia and Syria.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13"
+            "text": "Justinian became sole emperor, Dewing’s margin dates show, in 527, and made Belisarius General of the East.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hermogenes, holding the office of magister, came to help him set the army in order, and the envoy Rufinus waited at Hierapolis on the Euphrates, for, Procopius writes, there was already much talk of peace on both sides.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "Iranica places the battle within an indecisive war fought in Lazica, Armenia, northern Mesopotamia and Syria.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Warned that the Persians meant to take Dara, Belisarius and Hermogenes chose to fight before the city rather than wait behind its walls. The Persian commander, whose title Procopius gives as mirranes and whose name as Perozes, aimed to take the city; Procopius has him send word that Belisarius should prepare a bath for him in it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "Warned that the Persians meant to take Dara, Belisarius and Hermogenes chose to fight before the city rather than wait behind its walls.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "The Persian commander, whose title Procopius gives as mirranes and whose name as Perozes, aimed to take the city; Procopius has him send word that Belisarius should prepare a bath for him in it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              },
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "About a stone's throw from the gate facing Nisibis, the Romans dug a deep trench with many crossings: a short straight centre section, cross trenches at right angles from each end, and from those two long straight trenches continuing in the original direction. A hill rose at the left end of the line. The Persians camped at Ammodios, twenty stades from Dara.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13"
+            "text": "About a stone’s throw from the gate facing Nisibis, the Romans dug a deep trench with many crossings: a short straight centre section, cross trenches at right angles from each end, and from those two long straight trenches continuing in the original direction.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "A hill rose at the left end of the line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "The Persians camped at Ammodios, twenty stades from Dara.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Belisarius and Hermogenes stood behind the centre of the trench. On the left Bouzes held the end of the trench with cavalry, together with Pharas and his Heruli, and at the left angle stood the Massagetae horsemen of Sunicas and Aigan. On the right were John son of Nicetas with Cyril, Marcellus, Germanus and Dorotheus, and at the right angle the horsemen of Simmas and Ascan. The mirranes commanded the Persians, with Pityaxes and Baresmanas leading the wings and the so-called Immortals in reserve. Britannica notes that Belisarius had been given a command at about the age of 25. Procopius gives figures for both armies, with the Persians the larger; they are not used here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "Belisarius and Hermogenes stood behind the centre of the trench.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the left Bouzes held the end of the trench with cavalry, together with Pharas and his Heruli, and at the left angle stood the Massagetae horsemen of Sunicas and Aigan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "On the right were John son of Nicetas with Cyril, Marcellus, Germanus and Dorotheus, and at the right angle the horsemen of Simmas and Ascan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "The mirranes commanded the Persians, with Pityaxes and Baresmanas leading the wings and the so-called Immortals in reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Procopius gives figures for both armies, with the Persians the larger; they are not used here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the first day the armies faced each other until late afternoon, when a Persian detachment attacked Bouzes and Pharas, who fell back and then drove it off. Andreas, a wrestling trainer attending Bouzes, killed two Persian champions in single combat, the second against Hermogenes' orders, and the Persians withdrew to Ammodios. The next day Persian reinforcements arrived from Nisibis, and the commanders exchanged letters, the Romans urging withdrawal and peace and the mirranes refusing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "On the first day the armies faced each other until late afternoon, when a Persian detachment attacked Bouzes and Pharas, who fell back and then drove it off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "Andreas, a wrestling trainer attending Bouzes, killed two Persian champions in single combat, the second against Hermogenes’ orders, and the Persians withdrew to Ammodios.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "The next day Persian reinforcements arrived from Nisibis, and the commanders exchanged letters, the Romans urging withdrawal and peace and the mirranes refusing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the day of battle the mirranes put only half his army in line, so that the rest could relieve the fighters in turn, and held the Immortals back; he stood in the centre, with Pityaxes on the right and Baresmanas on the left. Pharas proposed hiding the Heruli behind the hill to fall on the Persian rear, and Belisarius agreed. The Persians attacked after midday. Arrows flew thickly, a steady wind blunting the Persian volleys, until the armies closed with spears. On the Roman left the Cadiseni under Pityaxes broke through, but the Heruli struck them from the hill behind and Sunicas and Aigan charged their flank, and the Persian right fled. The mirranes then sent many men and the Immortals to his left. Belisarius and Hermogenes moved Sunicas and Aigan to the right angle with many of Belisarius's own men behind them, and when Baresmanas and the Immortals drove back the Roman right, the men at the angle charged into their flank and cut them in two. Sunicas killed Baresmanas, the Persian left broke, and the Persian infantry threw down their shields and were cut down. Zachariah's chronicle tells the battle more briefly: the Persians came up on the south side of the city to blockade it, and Sunicas, a baptized Hun, and a tribune it names Simuth, probably Procopius's Simmas as the translators suggest, each with a few followers, drove them from the walls several times, while the Heruli under Bouzes threw back the Persian infantry east of the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.14"
+            "text": "Dewing’s margin dates the battle to July 530.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "9.3"
+            "text": "On the day of battle the mirranes put only half his army in line, so that the rest could relieve the fighters in turn, and held the Immortals back; he stood in the centre, with Pityaxes on the right and Baresmanas on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Pharas proposed hiding the Heruli behind the hill to fall on the Persian rear, and Belisarius agreed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "The Persians attacked after midday, and arrows flew thickly, a steady wind blunting the Persian volleys, until the armies closed with spears.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "On the Roman left the Cadiseni under Pityaxes broke through, but the Heruli struck them from the hill behind and Sunicas and Aigan charged their flank, and the Persian right fled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "The mirranes then sent many men and the Immortals to his left, and Belisarius and Hermogenes moved Sunicas and Aigan to the right angle with many of Belisarius’s own men behind them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "When Baresmanas and the Immortals drove back the Roman right, the men at the angle charged into their flank and cut them in two; Sunicas killed Baresmanas, the Persian left broke, and the Persian infantry threw down their shields and were cut down.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Zachariah’s chronicle tells the battle more briefly: the Persians came up to blockade the city, and Sunicas, a baptized Hun, and a tribune it names Simuth, each with a few followers, drove them from the walls several times.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The trench, shaped so that the wings could give ground while the angles struck from the side, was prepared before the Persians arrived. During the battle Belisarius and Hermogenes accepted Pharas's plan for an ambush from the hill and moved their reserve from the left angle to the right when they saw the Persians shifting troops. They then stopped the pursuit after a short distance, fearing that the Persians might turn on men pursuing recklessly and judging it enough to keep the victory intact.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "The trench, shaped so that the wings could give ground while the angles struck from the side, was prepared before the Persians arrived.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
+          },
+          {
+            "text": "During the battle Belisarius and Hermogenes accepted Pharas’s plan for an ambush from the hill and moved their reserve from the left angle to the right when they saw the Persians shifting troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "They then stopped the pursuit after a short distance, fearing that the Persians might turn on men pursuing recklessly and judging it enough to keep the victory intact.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The two flank counter-attacks decided the battle: the Heruli and Sunicas's horsemen broke the Persian right, and the reserve moved to the right angle cut through the attack of the Immortals. The death of Baresmanas and the fall of his standard broke the Persian left.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.14"
+            "text": "The two flank counter-attacks decided the battle: the Heruli and Sunicas’s horsemen broke the Persian right, and the reserve moved to the right angle cut through the attack of the Immortals.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "The death of Baresmanas and the fall of his standard broke the Persian left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Persian army was routed with heavy losses. Procopius writes that the Persians had been defeated in battle by the Romans, a thing which had not happened for a long time, and that afterwards they were no longer willing to fight a pitched battle there, though sudden attacks continued on both sides. Zachariah adds that the Persians sent to Nisibis for pack animals to carry away their dead, and that the rest of their army went on to burn Roman territory in Arabia. Britannica calls it a brilliant victory, Belisarius's first as a commander.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.14"
+            "text": "The Persian army was routed with heavy losses.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Procopius writes that the Persians had been defeated in battle by the Romans, a thing which had not happened for a long time, and that afterwards they were no longer willing to fight a pitched battle there, though sudden attacks continued on both sides.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "9.3"
+            "text": "Zachariah adds that the Persians sent to Nisibis for transport to carry away their dead.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 224–225"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Belisarius was defeated the following year at Sura (Callinicum) but, Britannica writes, emerged as the hero of the war by the time Justinian negotiated its end. In 532 Khosrow I and Justinian agreed an unlimited peace: Dara stayed Roman, though no longer as the military headquarters for Mesopotamia, and Byzantium agreed to pay toward the Persian defence of the Caucasus. Belisarius was sent against the Vandals in 533. When war resumed in 540, Khosrow extorted ransom from Dara among other towns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Belisarius was defeated the following spring by the Euphrates near Callinicum, in April 531 by Dewing’s margin.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.18"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In 532 Khosrow I and Justinian agreed an unlimited peace, Iranica writes, citing Procopius: Dara stayed Roman, though no longer as the military headquarters for Mesopotamia, and Byzantium agreed to pay toward the Persian defence of the Caucasus.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              },
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
+          },
+          {
+            "text": "When war resumed, Khosrow besieged Dara and extorted ransom from it among other towns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.13"
+              },
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A prepared position can shape an enemy's attack: the trench fixed where the Persians could press, and its angles let reserves strike from the side. Reserves are most useful when they can be moved to where the enemy commits his own.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.13–14"
+            "text": "A prepared position can shape an enemy’s attack: the trench fixed where the Persians could press, and its angles let reserves strike from the side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              },
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Reserves are most useful when they can be moved to where the enemy commits his own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Procopius was chosen as Belisarius's adviser at Dara, and Britannica notes that he served on the general's staff for the first fifteen years of his campaigns and observed them himself; that gives his account authority but also a reason to favour his general. The speeches and letters he gives the commanders are his compositions, and his explanation of the Persians' timing, attacking after noon because the Romans ate earlier, is his own. Zachariah's Syriac chronicle, an independent account, gives the credit to Sunicas and Simuth rather than to the general's plan and does not mention the trench, the ambush from the hill or the reserve moved between the angles; it ascribes the deliverance to God and calls the Persians boastful. Procopius's numbers for both armies and for the Persian dead are not used. Britannica calls Dara a brilliant victory, while Iranica treats the whole war as indecisive, since the peace of 532 left the frontier much as it had been. The month is given in the margin of Dewing's translation, not in Procopius's text.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.12–14"
+            "text": "Procopius was chosen as Belisarius’s adviser at Dara, which gives his account authority but also a reason to favour his general.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.12"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The speeches and letters he gives the commanders are his compositions, and his explanation of the Persians’ timing, attacking after noon because the Romans ate earlier, is his own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Zachariah’s Syriac chronicle, an independent account, gives the credit to Sunicas and Simuth rather than to the general’s plan and does not mention the trench, the ambush from the hill or the reserve moved between the angles; it ascribes the deliverance to God.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 224"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "9.2–4"
+            "text": "Procopius’s numbers for both armies and for the Persian dead are not used.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              },
+              {
+                "source": 0,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Iranica treats the whole war as indecisive, since the peace left the frontier much as it had been.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
+          },
+          {
+            "text": "The month is given in the margin of Dewing’s translation, not in Procopius’s text.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Procopius's History of the Wars, in H. B. Dewing's Loeb translation on Project Gutenberg, gives the narrative this study follows. The Syriac chronicle attributed to Zachariah of Mitylene, in Hamilton and Brooks's translation of 1899 on the Internet Archive, gives a briefer, independent account. John Walton Barker's Britannica biography gives Belisarius's career, and A. Shapur Shahbazi's article on Byzantine–Iranian relations in Encyclopaedia Iranica places the war in the long rivalry of the two empires. No Persian account was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Procopius’s History of the Wars, in H. B. Dewing’s Loeb translation on Project Gutenberg, gives the narrative this study follows.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.12–14"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Syriac chronicle attributed to Zachariah of Mitylene, in Hamilton and Brooks’s translation on the Internet Archive, gives a briefer, independent account.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 218"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A. Shapur Shahbazi’s article on Byzantine–Iranian relations in Encyclopaedia Iranica places the war in the long rivalry of the two empires.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "No Persian account was read.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Vol. IV, pp. 588–599"
+              }
+            ]
           }
         ]
       }
@@ -18429,281 +20352,627 @@
       {
         "title": "Battle of Arsūf",
         "url": "https://www.britannica.com/event/Battle-of-Arsuf",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Battle of Arsuf",
         "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-arsuf",
-        "publisher": "EBSCO Research Starters (Christopher G. Libertini)"
+        "publisher": "EBSCO Research Starters (Christopher G. Libertini)",
+        "kind": "reference"
       },
       {
         "title": "Behâ ed-Dîn, The Life of Saladin",
         "url": "https://archive.org/details/lifesaladin00condgoog",
-        "publisher": "Palestine Pilgrims' Text Society, 1897 (Internet Archive)"
+        "publisher": "Palestine Pilgrims' Text Society, 1897 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Itinerary of Richard I, attributed to Geoffrey de Vinsauf, in Chronicles of the Crusades (London: Bohn, 1848)",
         "url": "https://archive.org/details/chroniclesofcrus00join",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Charles Oman, A History of the Art of War in the Middle Ages, 2nd ed., vol. 1 (London: Methuen, 1924; reprint New York: Burt Franklin, 1959)",
         "url": "https://archive.org/details/historyofartofwa0001char",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Richard I took Acre in July 1191 and marched south along the coast toward Jaffa. Ibn Shaddad, who was with Saladin, writes that the sultan was enraged by the massacre of the Muslim prisoners at Acre, which a captured knight blamed on the king alone; during the march Saladin had Frankish prisoners put to death.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After taking Acre in the summer of 1191, Richard I marched south along the coast toward Jaffa.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 305–306"
+              },
+              {
+                "source": 3,
+                "locator": "p. 227"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXVII"
+            "text": "Ibn Shaddad, who was with Saladin, writes that the sultan was enraged by the massacre of the Muslim prisoners at Acre, which a captured knight blamed on the king alone, and that during the march Saladin had Frankish prisoners put to death.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 274–276"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Saladin's army shadowed the crusaders and slowed them with attacks on their flanks. Ibn Shaddad records that the Franks made short marches because the infantry not fighting carried the baggage and tents, that their ships followed along the coast, and that they halted to await the fleet with men and supplies. Before the battle Richard met Saladin's brother al-Adil and demanded the return of all the territory; al-Adil refused, and Saladin told his brother to draw out the talks until Turkoman reinforcements arrived. Charles Oman's reconstruction, from the Itinerary, Ibn Shaddad and Richard's letter to the Abbot of Clairvaux, stresses the logistics: Saladin had dismantled Haifa, Caesarea and Arsuf, beasts of burden were so few that nearly half the infantry carried baggage, and Richard took nineteen days over the eighty miles from Acre to Jaffa, marching in the early morning, rarely more than eight or ten miles, and resting every other day while the fleet landed stores.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Saladin’s army shadowed the crusaders and slowed them with attacks on their flanks.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 274–288"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "chs. CXVII–CXX"
+            "text": "Ibn Shaddad records that the Franks made short marches because the infantry not fighting carried the baggage and tents, that their ships followed along the coast, and that they halted to await the fleet with men and supplies.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 282–284"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Before the battle Richard met Saladin’s brother al-Adil and demanded the return of all the territory; al-Adil refused, and Saladin told his brother to draw out the talks until Turkoman reinforcements arrived.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 285–288"
+              }
+            ]
+          },
+          {
+            "text": "Charles Oman’s reconstruction, from the Itinerary, Ibn Shaddad and Richard’s letter to the Abbot of Clairvaux, stresses the logistics: Saladin had dismantled Haifa, Caesarea and Arsuf, beasts of burden were so few that nearly half the infantry carried baggage, and Richard took nineteen days over the eighty miles from Acre to Jaffa, resting every other day while the fleet landed stores.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 306–308"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Richard aimed to reach Jaffa as a base for an advance on Jerusalem. Saladin aimed to wear the army down on the march and, as Ibn Shaddad writes, to provoke its knights into charging so that his men could attack them.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Richard aimed to reach Jaffa as a base for an advance on Jerusalem.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 306"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "chs. CXVII–CXXI"
+            "text": "Saladin aimed to wear the army down on the march and, as Ibn Shaddad writes, to provoke its knights into charging so that his men could attack them.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 282–284"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The road ran south along the coast between the sea and wooded country. Ibn Shaddad names the river camps of the march and the wood of Arsuf, where Saladin's troops once lost their way at night; the battle came as the crusaders approached the thickets and gardens of Arsuf. Britannica describes the attacks growing heavier after the crusaders left the forest of Arsuf. Oman describes the Wood of Arsuf as an oak forest on the lower spurs of the hills, running parallel to the sea for more than twelve miles and in places within 3,000 yards of the beach, with an open valley one to two miles wide between it and the road. He rejects Benedict of Peterborough's version, which puts the battle at a river crossing on 16 September, as impossible on the ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The road ran south along the coast between the sea and wooded country.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 309–310"
+              },
+              {
+                "source": 2,
+                "locator": "p. 287"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "chs. CXVII–CXXI"
+            "text": "Ibn Shaddad names the river camps of the march and the wood of Arsuf, where Saladin’s troops once lost their way at night, and the battle came as the crusaders approached the thickets and gardens of Arsuf.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 287–289"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman describes the Wood of Arsuf as an oak forest on the lower spurs of the hills, running parallel to the sea for more than twelve miles, with an open valley between it and the road.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 309–310"
+              }
+            ]
+          },
+          {
+            "text": "He rejects Benedict of Peterborough’s version, which puts the battle at a river crossing on 16 September, as impossible on the ground.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 308"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Ibn Shaddad, who watched the march, describes the crusader infantry drawn up in front of the cavalry, “firm as a wall”, in thick felt and mail that arrows could not pierce, with crossbows that wounded Muslim horses and riders. One division of infantry fought while the other rested along the shore, and the cavalry, in three divisions, kept to the centre and left it only to charge. Libertini likewise describes the cavalry kept between columns of infantry to shield the horses. The crusader Itinerary gives the order of march on the day: Templars in front, then the Bretons and Angevins, King Guy with the Poitevins, the Normans and English guarding the royal standard, and the Hospitallers in the rear, with bowmen and crossbowmen on the outside and the baggage between the army and the sea. Saladin's army relied on mounted archers and attacks from every side, with the sultan riding among his squadrons. Figures for the two armies, modern and medieval, vary and are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "ch. CXVII"
+            "text": "Ibn Shaddad, who watched the march, describes the crusader infantry drawn up in front of the cavalry, “firm as a wall”, in thick felt and mail that arrows could not pierce, with crossbows that wounded Muslim horses and riders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 282"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "One division of infantry fought while the other rested along the shore, and the cavalry kept to the centre and left it only to charge.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 282–284"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "4.17"
+            "text": "Libertini likewise describes the cavalry kept between columns of infantry to shield the horses.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The crusader Itinerary gives the order of march on the day: Templars in front, then the Bretons and Angevins, King Guy with the Poitevins, the Normans and English guarding the royal standard, and the Hospitallers in the rear, with the baggage between the army and the sea.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 233–234"
+              }
+            ]
+          },
+          {
+            "text": "Saladin’s army relied on mounted archers and attacks from every side, with the sultan riding among his squadrons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 289–291"
+              }
+            ]
+          },
+          {
+            "text": "Figures for the two armies, modern and medieval, vary and are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 311"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 7 September the crusaders marched toward Arsuf. Saladin drew up his army for battle, resolved, Ibn Shaddad writes, to come to close quarters that day; his archers advanced and attacked the column on every side, some divisions led by the sultan while others stood in reserve. Britannica says the attacks were concentrated against the Hospitallers in the rear guard. In Oman's reading Henry of Champagne was posted out on the left to watch the woods, the Duke of Burgundy rode with Richard along the line, and Saladin meant to throw his main weight on the rear, so that the Hospitallers would be forced to halt or charge while the van marched on, opening a gap in the wall of infantry into which he could send his reserves.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Oman’s plan of the battle dates it to 7 September 1191, as the crusaders marched toward Arsuf.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 313"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "Saladin drew up his army for battle, resolved, Ibn Shaddad writes, to come to close quarters that day; his archers advanced and attacked the column on every side, some divisions led by the sultan while others stood in reserve.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 289–290"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In Oman’s reading Henry of Champagne was posted out on the left to watch the woods, and Saladin meant to throw his main weight on the rear, so that the Hospitallers would be forced to halt or charge while the van marched on, opening a gap into which he could send his reserves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 311–313"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Under the arrows the crusaders hurried on toward their halting place, and the Muslims began to think the victory would be easy. The Itinerary describes the crossbowmen giving way under the pressure, knights who had lost their horses fighting on foot, and the Hospitallers in the rear so hard pressed that their master twice asked Richard for leave to charge; Richard told him to hold. When the crusader infantry reached the gardens of Arsuf, the knights gathered within the infantry, which opened to let them through, and charged; Ibn Shaddad saw the charge strike the Muslim right, left and centre, which all fled. Britannica has the Hospitallers, who had lost many horses, break ranks and counter-attack, and Richard reinforce them with a general charge. Saladin rallied his men around his own squadron and drums; the crusaders charged three times, halted on the high ground and fell back toward their camp, fearing an ambush in the woods. Oman reconstructs the charge as delivered in echelon, the rear first, then the centre, then the van, so that the slaughter was heaviest at the northern end, where the Hospitallers were already in contact; he cites Richard's own letter that only four of his twelve divisions were seriously engaged. After each charge Richard halted and re-formed rather than pursue, and the third charge drove the last Muslim bodies into the forest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Under the arrows the crusaders hurried on toward their halting place, and the Muslims began to think the victory would be easy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 290"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "The Itinerary describes knights who had lost their horses fighting on foot, and the Hospitallers in the rear so hard pressed that their master asked Richard for leave to charge, and Richard told him to hold.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 234–236"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "4.18–19"
+            "text": "When the crusader infantry reached the gardens of Arsuf, the knights gathered within the infantry, which opened to let them through, and charged; Ibn Shaddad saw the charge strike the Muslim right, left and centre, which all fled.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 290–291"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Saladin rallied his men around his own squadron and drums; the crusaders charged three times, halted on the high ground and fell back toward their camp, fearing an ambush in the woods.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 291–292"
+              }
+            ]
+          },
+          {
+            "text": "Oman reconstructs the charge as delivered in echelon, the rear first, then the centre, then the van, so that the slaughter was heaviest at the northern end, and he cites Richard’s own letter that only four of his twelve divisions were seriously engaged.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 315–316"
+              }
+            ]
+          },
+          {
+            "text": "After each charge Richard halted and re-formed rather than pursue.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 316–317"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 240–242"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Richard held his cavalry back under prolonged attack, Britannica says in the hope of drawing out the main Muslim army; the Itinerary says a charge had been agreed for a signal of six trumpets in the van, centre and rear. When the Hospitallers broke ranks, he committed the whole army behind them, and he did not pursue far for fear of ambush. Saladin chose to attack the column as it neared Arsuf and, when his army broke, stood with his own squadron and kept the drums beating to rally the fugitives. Oman argues that Richard's design was to get the whole Muslim army committed to close combat before he charged, and to wait until his van reached the gardens of Arsuf, which would cover its flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Richard held his cavalry back under prolonged attack, and the Itinerary says a charge had been agreed for a signal of trumpets in the van, centre and rear.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 237"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "When the Hospitallers broke ranks, he committed the army behind them, and he did not pursue far for fear of ambush.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 238–240"
+              },
+              {
+                "source": 2,
+                "locator": "p. 292"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "Saladin chose to attack the column as it neared Arsuf and, when his army broke, stood with his own squadron and kept the drums beating to rally the fugitives.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 289–292"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "4.19"
-          },
-          {
-            "source": 4
+            "text": "Oman argues that Richard’s design was to get the whole Muslim army committed to close combat before he charged, and to wait until his van reached the gardens of Arsuf, which would cover its flank.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 314–315"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The charge, once launched, broke all three parts of Saladin's army at once. The sultan's stand with his squadron and the crusaders' halt for fear of ambush kept the defeat from becoming the destruction of his army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The charge, once launched, broke all three parts of Saladin’s army at once.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 291"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "The sultan’s stand with his squadron and the crusaders’ halt for fear of ambush kept the defeat from becoming the destruction of his army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 291–292"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The crusaders held the field and went on to Jaffa. Ibn Shaddad calls the battle a blow to all Muslim hearts and describes Saladin overwhelmed by the day; both sides had many killed and wounded, several of Saladin's emirs were among the dead, and Arabs who went over the field counted more than a hundred dead crusader horses. The Itinerary mourns the death of James d'Avesnes, killed when his companions failed to support him, and says the Turks' line of flight could be traced by abandoned baggage and dead horses and camels. Casualty figures in the modern and medieval accounts are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The crusaders held the field and went on to Jaffa.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 246–247"
+              },
+              {
+                "source": 2,
+                "locator": "p. 295"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "Ibn Shaddad calls the battle a blow to all Muslim hearts and describes Saladin overwhelmed by the day; both sides had many killed and wounded, and several of Saladin’s emirs were among the dead.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 292–295"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "4.20–21"
+            "text": "The Itinerary mourns the death of James d’Avesnes, killed when his companions failed to support him, and says the Turks’ line of flight could be traced by abandoned baggage and dead horses and camels.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 243–244"
+              }
+            ]
+          },
+          {
+            "text": "Casualty figures in the modern and medieval accounts are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 317"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Saladin regrouped and in the next days offered battle again near Arsuf and harassed the march, but the crusaders would not charge and continued to the river 'Auja and to Jaffa, which, prisoners told Saladin, they meant to fortify. Britannica judges the victory no crushing blow: from 9 September the harassment resumed and Richard did not dare push on to Jerusalem. Libertini links the battle to Saladin's later acceptance of a truce that secured crusader control of the coast. Oman judges the effect greater than the casualties suggest: Saladin never again dared close with the crusaders and, unable to trust garrisons, dismantled the fortresses of southern Palestine, among them Ascalon, Gaza and Lydda, so that Arsuf gave the Franks the coast.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Saladin regrouped and offered battle again near Arsuf and harassed the march, but the crusaders would not charge and continued to Jaffa, which, prisoners told Saladin, they meant to fortify.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 295"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Libertini links the battle to Saladin’s later acceptance of a truce that secured crusader control of the coast.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
-          },
-          {
-            "source": 4
+            "text": "Oman judges the effect greater than the casualties suggest: Saladin never again dared close with the crusaders and dismantled the fortresses of southern Palestine, among them Ascalon, Gaza and Lydda.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 317–318"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Discipline on the march can defeat an army built to break it: the crusader column absorbed days of archery because its infantry shielded the horses. A counter-stroke works best when the enemy has committed to close action, and at Arsuf the charge, planned or not, came at that moment.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "chs. CXVII–CXXI"
+            "text": "Discipline on the march can defeat an army built to break it: the crusader column absorbed days of archery because its infantry shielded the horses.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 282"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A counter-stroke works best when the enemy has committed to close action, and at Arsuf the charge, planned or not, came at that moment.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 314–315"
+              },
+              {
+                "source": 3,
+                "locator": "p. 237"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree on how the charge began. Britannica has the Hospitallers break ranks and Richard follow with a general charge, Libertini presents a charge that Richard held back until conditions favoured it, and Ibn Shaddad, who saw it from the Muslim centre, describes the knights forming within the infantry and charging together; his 1897 editor notes that the charge began with the Hospitallers in the rear. The crusader Itinerary settles part of the question from the other side: it says the leaders had agreed on a charge at a trumpet signal, but that two knights, the marshal of the Hospitallers and Baldwin de Carreo, rode out before it, so that the charge came early and in disorder; it judges that the Turks would otherwise have been utterly defeated. It also gives Saladin a speech reproaching his emirs, which the chronicler cannot have heard. Ibn Shaddad writes that the knights resolved to charge knowing that only a supreme effort could save them, which is his reading of their situation, and his editor notes that he minimises Muslim losses; the Itinerary, for its part, magnifies the enemy and the Christian heroism. Britannica's and Libertini's figures for armies and losses differ widely and are not used. Oman, writing in 1924, makes the strongest case for Arsuf as Richard's planned victory: he calls it the most complete and typical of the Franks' victories and credits Richard's self-restraint and generalship, while accepting the Itinerary's judgement that the Hospitallers' early charge spoiled a more decisive result. His verdict on the consequences stands against Britannica's that it was no crushing blow. He also thinks Ibn Shaddad's account of the Frankish order of march, which does not tally with the Itinerary, is probably wrong. He repeats the Itinerary's count of the Muslim dead, which this study does not use.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources disagree on how the charge began: Libertini presents a charge that Richard held back until conditions favoured it, and Ibn Shaddad, who saw it from the Muslim centre, describes the knights forming within the infantry and charging together.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "pp. 290–291"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The crusader Itinerary settles part of the question from the other side: it says the leaders had agreed on a charge at a trumpet signal, but that two knights, the marshal of the Hospitallers and Baldwin de Carreo, rode out before it, so that the charge came early and in disorder; it judges that the Turks would otherwise have been utterly defeated.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 237–239"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. CXXI"
+            "text": "It also gives Saladin a speech reproaching his emirs, which the chronicler cannot have heard.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 245"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "4.19, 4.22"
+            "text": "Ibn Shaddad writes that the knights resolved to charge knowing that only a supreme effort could save them, which is his reading of their situation; the Itinerary, for its part, magnifies the enemy and the Christian heroism.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 290–291"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 235–236"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman, writing in 1924, makes the strongest case for Arsuf as Richard’s planned victory: he credits Richard’s self-restraint and generalship, while accepting the Itinerary’s judgement that the Hospitallers’ early charge spoiled a more decisive result.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 315–318"
+              }
+            ]
+          },
+          {
+            "text": "He repeats the Itinerary’s count of the Muslim dead, which this study does not use.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 317"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Ibn Shaddad's Life of Saladin, in the Palestine Pilgrims' Text Society translation of 1897, is an eyewitness account from Saladin's side; its editor's notes add place identifications and the Frankish order of march from the Itinerarium. The Itinerary of Richard I, the crusaders' own chronicle of the march, is read in the English translation published in Bohn's Chronicles of the Crusades (1848), which attributes it to Geoffrey de Vinsauf. Britannica's article and Christopher G. Libertini's EBSCO research starter give modern summaries. Charles Oman's History of the Art of War in the Middle Ages (2nd edition, 1924) gives a classic reconstruction of the march and battle from the Itinerary, Ibn Shaddad and Richard's letter, with a march itinerary and a topographical argument.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ibn Shaddad’s Life of Saladin, in the Palestine Pilgrims’ Text Society translation, is an eyewitness account from Saladin’s side, with its editor’s notes on places.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 274"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Itinerary of Richard I, the crusaders’ own chronicle of the march, is read in the English translation in Bohn’s Chronicles of the Crusades, which attributes it to Geoffrey de Vinsauf.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 233"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Christopher G. Libertini’s EBSCO research starter gives a modern summary.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Charles Oman’s History of the Art of War in the Middle Ages gives a classic reconstruction of the march and battle from the Itinerary, Ibn Shaddad and Richard’s letter.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 305–318"
+              }
+            ]
           }
         ]
       }

@@ -16,10 +16,11 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C7 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C8 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
+    "agincourt",
     "alesia",
     "baecula",
     "bibracte",
@@ -27,12 +28,15 @@ it("converts the studies of batches C0 to C7 to sentence-level citations", () =>
     "carrhae",
     "catalaunian-plains",
     "cynoscephalae",
+    "dien-bien-phu",
     "dyrrhachium",
     "gaugamela",
     "gaza-332-bce",
     "gergovia",
+    "gettysburg",
     "granicus",
     "halicarnassus-334-bce",
+    "hastings",
     "hydaspes",
     "ilerda",
     "ilipa",
@@ -41,6 +45,7 @@ it("converts the studies of batches C0 to C7 to sentence-level citations", () =>
     "jerusalem-70",
     "lake-trasimene",
     "malli-town-325-bce",
+    "marathon",
     "marengo",
     "metaurus",
     "milvian-bridge",
@@ -49,6 +54,7 @@ it("converts the studies of batches C0 to C7 to sentence-level citations", () =>
     "persian-gate",
     "pharsalus",
     "pydna",
+    "red-cliffs",
     "sabis",
     "sogdian-rock",
     "teutoburg",
@@ -82,7 +88,8 @@ it("leaves every other study's sections as they were", () => {
 });
 
 it("rejects a section with both text and sentences, and one with neither", () => {
-  const study = research.find((r) => r.slug === "marathon")!;
+  // Any study whose first section is still a block of text will do.
+  const study = research.find((r) => "text" in r.sections[0])!;
   const section = study.sections[0];
   const bad = (s: object) =>
     researchSchema.safeParse([

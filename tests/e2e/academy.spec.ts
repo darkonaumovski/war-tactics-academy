@@ -1371,13 +1371,14 @@ test("a converted study cites each sentence and its notes lead to the sources", 
 test("study sections link to their sources and perspectives show every field", async ({
   page,
 }) => {
-  await page.goto("/battles/marathon");
+  // A study still cited section by section; the World War II studies are converted last.
+  await page.goto("/battles/admin-box");
   const terrain = page.locator(".analysis-section").filter({
     has: page.getByRole("heading", { name: "Geography and terrain" }),
   });
-  await terrain.getByRole("link", { name: /\[1\].*6\.102/ }).click();
+  await terrain.getByRole("link", { name: /\[1\].*ch\. X\b/ }).click();
   await expect(page).toHaveURL(/#source-1$/);
-  await expect(page.locator("#source-1")).toContainText("Herodotus");
+  await expect(page.locator("#source-1")).toContainText("Kirby");
   await page.goto("/battles/austerlitz");
   const perspectives = page.locator(".perspective-grid > article");
   await expect(perspectives).toHaveCount(2);

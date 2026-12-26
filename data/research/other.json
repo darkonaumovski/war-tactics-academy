@@ -5,206 +5,573 @@
       {
         "title": "Herodotus, Histories 6.94–120",
         "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D6",
-        "publisher": "Perseus Digital Library, Tufts University"
+        "publisher": "Perseus Digital Library, Tufts University",
+        "kind": "primary"
       },
       {
         "title": "Datis",
         "url": "https://www.iranicaonline.org/articles/datis/",
-        "publisher": "Encyclopaedia Iranica"
+        "publisher": "Encyclopaedia Iranica",
+        "kind": "reference"
       },
       {
         "title": "Archaeological Museum of Marathon",
         "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c18a/archaeological-museum-of-marathon",
-        "publisher": "Hellenic Ministry of Culture"
+        "publisher": "Hellenic Ministry of Culture",
+        "kind": "reference"
       },
       {
         "title": "Pausanias, Description of Greece 1.32.3–7, trans. W. H. S. Jones",
         "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=32",
-        "publisher": "Perseus Digital Library, Tufts University"
+        "publisher": "Perseus Digital Library, Tufts University",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 490 BCE an Achaemenid expedition under Datis and Artaphernes crossed the Aegean and reached Attica.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.94–102"
+            "text": "Darius dismissed Mardonius after his failed expedition and sent Datis, a Mede, and his own nephew Artaphrenes against Athens and Eretria, with orders to enslave both cities.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.94"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The army gathered in the Aleian plain in Cilicia and sailed with six hundred triremes and horse transports by way of Samos and the islands, avoiding the voyage round Athos where the earlier fleet had come to grief.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.95"
+              }
+            ]
+          },
+          {
+            "text": "It burned Naxos, spared Delos, forced Carystus to join it and took Eretria on the seventh day of the siege through betrayal.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.96–101"
+              }
+            ]
+          },
+          {
+            "text": "Jones’s note to Pausanias dates the landing and the battle to 490 BC.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.3 n. 2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The expedition sought to subdue Athens and Eretria. These were imperial objectives, wider than a single battlefield.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.94"
+            "text": "Herodotus says Darius wanted a pretext for subduing all the Greeks who had not given him earth and water, and that the exiled Pisistratids urged him on against Athens.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.94"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Schmitt describes Datis as a kind of specialist on Greek affairs and probably the real commander, since he alone is named in the narrative.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The old tyrant Hippias came with the expedition and guided it to Marathon, the place in Attica best suited to cavalry and nearest Eretria.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.102"
+              },
+              {
+                "source": 0,
+                "locator": "6.107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Athens needed to preserve its independence; the expedition needed political submission as well as military success.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Persians sailed to Attica expecting to do to Athens what they had done to Eretria.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.102"
+              }
+            ]
+          },
+          {
+            "text": "Athens needed to preserve its independence, and Miltiades told the polemarch that defeat would mean being handed over to Hippias.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.109"
+              }
+            ]
+          },
+          {
+            "text": "The Athenians asked Sparta for help, sending the runner Philippides, who Herodotus says reached Sparta the day after leaving Athens; the Spartans would not march until the full moon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.105–106"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Marathon was a coastal plain in northeastern Attica. Herodotus describes it as suitable for cavalry. Pausanias, who visited in the second century CE, describes a lake, mostly marsh, into which the fleeing Persians fell through ignorance of the roads, and says this was held to be the cause of their great losses; above it he was shown stone stables said to be Artaphernes' and marks of his tent on the rocks.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.102"
+            "text": "Marathon was a coastal plain in north-eastern Attica, equally distant, Pausanias says, from Athens and from Carystus in Euboea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.102"
+              },
+              {
+                "source": 3,
+                "locator": "1.32.3"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "1.32.7"
+            "text": "Herodotus describes it as the place in Attica most suitable for horses.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.102"
+              }
+            ]
+          },
+          {
+            "text": "Pausanias, who visited in the second century CE, describes a lake, mostly marsh, into which the fleeing Persians fell through ignorance of the roads, and says this was held to be the cause of their great losses; above it he was shown stone stables said to be Artaphernes’ and marks of his tent on the rocks.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.7"
+              }
+            ]
+          },
+          {
+            "text": "The Athenians camped in the precinct of Heracles, and the armies stood eight stades apart when the Athenians charged.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.108"
+              },
+              {
+                "source": 0,
+                "locator": "6.112"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Athenian and Plataean infantry opposed the Persian expedition. Athenian command included Miltiades and the polemarch Callimachus. Pausanias adds that slaves fought at Marathon beside their masters, for the first time, and were buried with the Plataeans.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.103–111"
+            "text": "Athenian and Plataean infantry, the Plataeans in full force, opposed the Persian expedition.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.108"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "1.32.3"
+            "text": "Athenian command was shared by ten generals, among them Miltiades, and the polemarch Callimachus, whose vote counted equally with theirs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.103"
+              },
+              {
+                "source": 0,
+                "locator": "6.109"
+              }
+            ]
+          },
+          {
+            "text": "Pausanias adds that slaves fought at Marathon beside their masters, for the first time, and were buried with the Plataeans.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.3"
+              }
+            ]
+          },
+          {
+            "text": "The Persians and Sacae held the centre of the Persian line; Herodotus gives no figure for the Persian army at Marathon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.113"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Herodotus describes stronger Greek wings and a shallower center. This is a literary account, not a surveyed deployment.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.111"
+            "text": "Callimachus held the right wing, as Athenian custom required, the tribes stood in order beside him, and the Plataeans held the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.111"
+              }
+            ]
+          },
+          {
+            "text": "To match the length of the Persian line, the centre was only a few ranks deep while each wing was strong in numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.111"
+              }
+            ]
+          },
+          {
+            "text": "This is a literary account, not a surveyed deployment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.111"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The narrative moves from an advance to fighting in the center, success on the wings, and a struggle near the ships.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.112–115"
+            "text": "When the sacrifices were favourable the Athenians charged at a run; Herodotus says they were the first Greeks known to do so.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.112"
+              }
+            ]
+          },
+          {
+            "text": "They fought a long time: the Persians and Sacae broke the Greek centre and pursued inland, but the Athenians and Plataeans won on both wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.113"
+              }
+            ]
+          },
+          {
+            "text": "The wings then closed on those who had broken through, routed them and pursued them to the sea, where the Greeks called for fire and seized the ships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.113"
+              }
+            ]
+          },
+          {
+            "text": "Callimachus was killed there, and Cynegirus, brother of Aeschylus as Godley’s note says, had his hand cut off with an axe as he grasped a ship’s figurehead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.114"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Herodotus describes the ten Athenian generals divided over whether to fight, with Miltiades winning the deciding vote of the polemarch Callimachus; Miltiades then attacked only when his own day of command came round. Committing to battle meant accepting risk without certainty about Persian intentions, and Herodotus reports Miltiades' argument as a speech. The surviving narrative cannot recover a commander's private reasoning.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.109–110"
+            "text": "Herodotus describes the ten Athenian generals divided over whether to fight, with Miltiades winning the deciding vote of the polemarch Callimachus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.109–110"
+              }
+            ]
+          },
+          {
+            "text": "The generals who had voted to fight gave Miltiades their days of command, but he attacked only when his own day came round.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.110"
+              }
+            ]
+          },
+          {
+            "text": "Committing to battle meant accepting risk without certainty about Persian intentions, and Herodotus reports Miltiades’ argument as a speech; the surviving narrative cannot recover a commander’s private reasoning.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.109"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Greek wings prevailed while their center gave ground; the wings then converged against the remaining Persian troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.113"
+            "text": "The Greek wings prevailed while their centre gave ground; the wings then converged against the Persian troops who had broken through.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.113"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Persian force withdrew by sea. The Athenians returned to protect Athens.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.115–116"
+            "text": "The Athenians took seven ships; the Persians embarked with the rest, picked up the Eretrian captives and sailed round Sunium to reach Athens first.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.115"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Athenians marched back to defend the city and arrived before them, and the Persian fleet, after lying off Phalerum, sailed back to Asia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.116"
+              }
+            ]
+          },
+          {
+            "text": "Herodotus gives about six thousand four hundred Persian dead and a hundred and ninety-two Athenians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.117"
+              }
+            ]
+          },
+          {
+            "text": "Two thousand Spartans arrived after the full moon, on the third day after leaving Sparta, too late for the battle, and went to Marathon to see the dead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.120"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The battle became a durable civic memory: the Marathon museum preserves finds associated with the Athenian and Plataean burial mounds. Pausanias saw the grave of the Athenians with slabs naming the dead by tribe, a second grave for the Plataeans and the slaves, a monument to Miltiades and a trophy of white marble. The Marathonians worshipped the dead as heroes, told of a countryman who fought with a plough and was honoured as Echetlaeus, and said that the sounds of battle could be heard there at night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Datis returned to Asia, and the Eretrian captives were settled by Darius at Ardericca near Susa, where Herodotus says they still kept their language.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.118–119"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "1.32.3–5"
+            "text": "The battle became a durable civic memory: the Marathon museum preserves finds from the tombs of the Athenians and the Plataeans who fought there.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Pausanias saw the grave of the Athenians with slabs naming the dead by tribe, a second grave for the Plataeans and the slaves, a monument to Miltiades and a trophy of white marble.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.3–5"
+              }
+            ]
+          },
+          {
+            "text": "The Marathonians worshipped the dead as heroes, told of a countryman who fought with a plough and was honoured as Echetlaeus, and said that the sounds of battle could be heard there at night.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.4–5"
+              }
+            ]
+          },
+          {
+            "text": "Herodotus records that at every festival the Athenian herald has since prayed for the Plataeans together with the Athenians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.111"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Compare battlefield success with the continuing task of defending the city. A successful engagement does not remove every operational threat.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "6.116"
+            "text": "Battlefield success did not end the danger: the Persian fleet sailed for Athens, and the army had to march back at once to defend the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.115–116"
+              }
+            ]
+          },
+          {
+            "text": "A thin centre and strong wings let the Greeks lose ground in the middle and still win the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.111"
+              },
+              {
+                "source": 0,
+                "locator": "6.113"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Persian cavalry activity and exact troop positions are unresolved here, and Iranica notes that it is unclear whether Datis made the first decisive move. Accounts of Datis's fate conflict; a schematic must not imply certainty. Pausanias, writing more than six centuries later, preserves local tradition rather than evidence: the Athenians claimed to have buried the Persian dead, but he could find no grave and was told they had been thrown into a trench. The marsh and the stables he describes cannot be tied securely to the battle.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Persian cavalry activity and exact troop positions are unresolved, and Schmitt notes that Herodotus’s details are vague and that it is unclear whether Datis made the first decisive move.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "1.32.5"
+            "text": "Accounts of Datis’s fate conflict: Herodotus has him sail home, while Ctesias said he fell at Marathon, a story Schmitt finds unsupported.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.118"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Herodotus reports a charge that the Alcmaeonidae signalled to the Persians with a shield, an accusation he records without deciding.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.115"
+              }
+            ]
+          },
+          {
+            "text": "Pausanias, writing more than six centuries later, preserves local tradition rather than evidence: the Athenians claimed to have buried the Persian dead, but he could find no grave and was told they had been thrown into a trench.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.5"
+              }
+            ]
+          },
+          {
+            "text": "The marsh and the stables he describes cannot be tied securely to the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Read Herodotus as a later Greek narrative, Iranica for Datis and source criticism, and the archaeological museum for material context. Pausanias's description of Marathon, in W. H. S. Jones's translation on the Perseus Digital Library, records the monuments and local traditions as they stood in the second century CE.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Herodotus 6.94–120, in Godley’s translation on the Perseus Digital Library, is the only full narrative of the campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "6.94–120"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Schmitt’s article on Datis in the Encyclopaedia Iranica gives the Persian side and the source criticism, and the archaeological museum the material context.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Pausanias’s description of Marathon, in W. H. S. Jones’s translation on the Perseus Digital Library, records the monuments and local traditions as they stood in the second century CE.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "1.32.3–7"
+              }
+            ]
           }
         ]
       }
@@ -264,224 +631,579 @@
       {
         "title": "History of Battle Abbey and Battlefield",
         "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
-        "publisher": "English Heritage"
+        "publisher": "English Heritage",
+        "kind": "reference"
       },
       {
         "title": "Battle of Hastings 1066: registered battlefield",
         "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000013?section=official-list-entry",
-        "publisher": "Historic England"
+        "publisher": "Historic England",
+        "kind": "reference"
       },
       {
         "title": "Hastings battlefield report",
         "url": "https://historicengland.org.uk/content/docs/listing/battlefields/hastings/",
-        "publisher": "Historic England"
+        "publisher": "Historic England",
+        "kind": "scholarship"
       },
       {
         "title": "William of Malmesbury: The Battle of Hastings, 1066 (from J. H. Robinson, Readings in European History, 1904)",
         "url": "https://sourcebooks.fordham.edu/source/1066malmesbury.asp",
-        "publisher": "Internet Medieval Sourcebook, Fordham University"
+        "publisher": "Internet Medieval Sourcebook, Fordham University",
+        "kind": "primary"
       },
       {
         "title": "What is the Bayeux Tapestry about? The story of the Tapestry",
         "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/what-is-the-bayeux-tapestry-about/",
-        "publisher": "Bayeux Museum (City of Bayeux)"
+        "publisher": "Bayeux Museum (City of Bayeux)",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Edward the Confessor's death opened a disputed succession. Harold became king; William of Normandy claimed the crown. The Norman version is told by the Bayeux Tapestry, probably commissioned by William's half-brother Bishop Odo for his new cathedral at Bayeux: as the Bayeux Museum summarises it, Edward sent Harold to Normandy in 1064 to offer William the succession, and on the old king's death Harold had himself crowned instead, so that William crossed the Channel to reclaim his throne.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Edward the Confessor died without a direct heir, and Harold, earl of Wessex, his brother-in-law, was consecrated king the next day; two rivals claimed the throne, Harald Hardrada of Norway and William of Normandy.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Norman version is told by the Bayeux Tapestry, probably commissioned by William’s half-brother Bishop Odo for his new cathedral at Bayeux.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "As the Bayeux Museum summarises it, Edward sent Harold to Normandy to offer William the succession, and on the old king’s death Harold had himself crowned instead, so that William crossed the Channel to reclaim his throne.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Harold defeated the Norwegian invasion at Stamford Bridge before returning south to face William's landing in Sussex.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Harold defeated the Norwegian invasion at Stamford Bridge and then marched south to meet William, who had landed at Pevensey.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The battlefield report notes that he must have left much of his infantry and archers in the north, and that the Anglo-Saxon Chronicle supports the view that he was taken by surprise.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 2–4"
+              }
+            ]
+          },
+          {
+            "text": "William of Poitiers says Harold meant to surprise the Normans, perhaps by night, and sent a fleet of seven hundred ships to cut off their retreat.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "William needed to defeat the reigning king to advance his claim. Harold needed to contain an invader while preserving royal authority.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "William needed to defeat the reigning king to make good his claim, and the report says he was determined to force a battle at the first chance.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Harold needed to contain an invader while preserving royal authority, and was forced, the report argues, to fight on the defensive throughout.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The English held a ridge near the modern town of Battle. The battlefield's exact extent remains uncertain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The English held Senlac Ridge, where Battle Abbey now stands; the Normans formed up in the valley at the foot of its southern slope after coming over Telham Hill.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 1–4"
+              }
+            ]
+          },
+          {
+            "text": "In 1066 the slopes were probably uncultivated heathland and the clay valley between them swampy, with the forest of the Weald behind the ridge.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
+          },
+          {
+            "text": "William later had the top of the ridge levelled for his abbey, whose high altar was placed where Harold fell.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "English Heritage says the precise extent of the battlefield is not known.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Harold's army fought on foot, including household warriors. William's army used infantry, archers and mounted troops. William of Malmesbury, writing in the twelfth century, describes the English armed with battle-axes and covering themselves with joined shields, with Harold on foot beside his brothers near the standard, and the Normans with archers in the vanguard and the cavalry in wings behind them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The report dismisses chronicle figures of up to 1.2 million English and 60,000 Normans and thinks neither side exceeded about eight thousand fighting men, Harold perhaps five to seven thousand.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Harold’s army fought on foot, with the housecarls, the king’s retainers, at its centre; William’s combined archers, infantry and mounted knights.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
+          },
+          {
+            "text": "William of Malmesbury describes the English armed with battle-axes and covering themselves with joined shields, with Harold on foot beside his brothers near the standard, and the Normans with archers in the vanguard and the cavalry in wings behind them.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The English occupied the ridge in a defensive formation; William's forces approached from rising ground to the south. The Normans had crossed the Channel by night in September, landed at Pevensey in Sussex and moved toward Hastings, where they took up their positions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The report puts the English front rank, perhaps a thousand men with five or six ranks behind, along barely seven hundred yards of the ridge crest.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "William sent his light infantry and archers forward, with the main army behind in three groups: Bretons on the left, Normans under William in the centre and French on the right.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The report rejects Freeman’s palisade: there was no time to build one, and the only reliable evidence is William of Poitiers’ statement that the English stood on foot in very close order.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 4, 8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Repeated assaults lasted throughout 14 October 1066. In the Tapestry's telling the archers went first, then the cavalry charged the English shield wall; Malmesbury says neither side gave ground for most of the day. A Norman retreat and rally preceded renewed attacks. Malmesbury describes the English breaking ranks to pursue, English counter-attacks from a height and across a ditch, and fighting that swung back and forth while Harold lived; when he fell, struck by an arrow, the English fled until night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought on 14 October and lasted all day.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 1, 4"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In the Tapestry’s telling the archers went first, then the cavalry charged the English shield wall; Malmesbury says neither side gave ground for most of the day.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Breton and other troops on the left broke at a rumour that William was dead, and he rallied them bareheaded, as William of Poitiers tells it, while the English who followed them down the slope were cut down.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 5"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Two feigned flights then drew more of the English out, and a battle of attrition followed, with archers shooting high over the shields.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 5–6"
+              }
+            ]
+          },
+          {
+            "text": "Malmesbury describes English counter-attacks from a height and across a ditch, and fighting that swung back and forth while Harold lived; when he fell, struck by an arrow, the English fled until night.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "William rallied his troops after a report that he had died. English pursuit during retreats exposed parts of their formation. Malmesbury presents the retreat as a deliberate stratagem: seeing the battle at a standstill, William signalled his troops to feign flight, and the English opened their ranks to cut them down. He also has William fighting at the front, with three horses killed under him, and expelling from the army a knight who had struck Harold as he lay on the ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "William advanced from Hastings early on the morning of the battle rather than wait to be attacked, after his scouts reported the English approach the day before.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He rallied his troops after the report of his death.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 5"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Malmesbury presents the retreat as a deliberate stratagem: seeing the battle at a standstill, William signalled his troops to feign flight, and the English opened their ranks to cut them down.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
+          },
+          {
+            "text": "He also has William fighting at the front, with three horses killed under him, and expelling from the army a knight who had struck Harold as he lay on the ground.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The interaction of lost cohesion and repeated pressure matters more than explaining the result through a single weapon.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The report holds that Harold’s death was the immediate cause of the collapse, but that the English had already been weakened by groups following the Normans down the slope, where horsemen could ride them down.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "The interaction of lost cohesion and repeated pressure matters more than any single weapon.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Harold was killed and his army broken; Malmesbury says the English fled until night. William was crowned on Christmas Day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Harold was killed with two of his brothers and his army broken; William of Poitiers describes the English fleeing at evening, many through the forest.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 6–7"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Poitiers says Harold could be identified only by marks on his body, and that William gave the body to William Malet for burial, refusing his mother’s offer of its weight in gold.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 7"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "William was crowned king on Christmas Day.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The victory opened the Norman conquest and transformed England's political relationship with continental Europe.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Historic England calls Hastings the last English battle that led to the conquest of the nation, opening a new phase in domestic politics and in England’s relationship with Europe.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The report adds that the loss of English lives at Hastings and in the later revolts eased the Norman settlement, that many surviving thegns went into exile, and that the conquest brought feudalism, the castle and the mounted knight.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "William founded Battle Abbey on the site as atonement for the bloodshed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Distinguish an army's tactical position from the wider demands of defending a kingdom against successive invasions. A formation that is strong while it holds together can be undone if it is drawn out of it, as the narratives of the Norman retreats suggest.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Distinguish an army’s tactical position from the wider demands of defending a kingdom against successive invasions: the report judges that Harold may have acted unwisely in rushing south after Stamford Bridge.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 9–10"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A formation that is strong while it holds together can be undone if it is drawn out of it, as the narratives of the Norman retreats suggest.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              },
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "The report concludes that Harold lost because he had to stay on the defensive, and that battles are seldom won by defensive action alone.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Bayeux Tapestry and written narratives leave details unresolved. This account does not specify Harold's exact fatal wound or precise unit positions: the Bayeux Museum describes him hit in the eye by an arrow, while Malmesbury writes that the arrow pierced his brain. Malmesbury presents the Norman retreat as a feint ordered by William, a view the study treats as one interpretation among others. Both Norman-side sources frame the outcome morally: the museum calls the Tapestry also a spiritual work about how perjury is punished, and Malmesbury, writing in the twelfth century, blames English drunkenness and neglect of religion and calls their attack rash, while praising Harold's personal courage.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "There is no eyewitness account; the report names six leading sources and treats William of Poitiers, William’s chaplain, as the main authority, though biased toward the Normans.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Harold’s wound is disputed: Malmesbury says an arrow pierced his brain, William of Jumièges that he fell covered with wounds, and the Tapestry’s scene may show him or a housecarl with the arrow, which nineteenth-century restorers moved to strike the eye.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 8"
+              },
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Whether the feigned flights were a deliberate tactic is debated: Freeman and Round thought so, Spatz thought command too weak for it, and the report thinks small groups could have managed it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "The site of the Malfosse, where Norman horsemen fell into a ditch, is unknown, and the battlefield boundary leaves it out.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 2, 10"
+              }
+            ]
+          },
+          {
+            "text": "Both Norman-side sources frame the outcome morally: the museum calls the Tapestry also a spiritual work about how perjury is punished, and Malmesbury, writing in the twelfth century, blames English drunkenness and neglect of religion and calls their attack rash, while praising Harold’s personal courage.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "English Heritage summarizes the narrative and material setting. Historic England documents the registered battlefield and surviving source problems. William of Malmesbury's twelfth-century account, in the Internet Medieval Sourcebook, gives the two armies' formations, the feigned flight and the deaths of the day. The Bayeux Museum's account of the Tapestry gives the Norman version of the succession and the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "English Heritage summarises the narrative and the history of Battle Abbey, and Historic England’s list entry registers the battlefield.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The English Heritage Battlefield Report of 1995 discusses the sources, quoting William of Poitiers at length, and the problems of the battlefield, and is cited here by its page numbers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 1–12"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "William of Malmesbury’s twelfth-century account, in the Internet Medieval Sourcebook, gives the two armies’ formations, the feigned flight and the deaths of the day, and the Bayeux Museum’s account of the Tapestry gives the Norman version of the succession and the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Sourcebook excerpt"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -541,219 +1263,620 @@
       {
         "title": "The Chronicles of Enguerrand de Monstrelet, vol. 4 (trans. Thomas Johnes)",
         "url": "https://www.gutenberg.org/cache/epub/52889/pg52889-images.html",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "The truth about Agincourt",
         "url": "https://www.southampton.ac.uk/news/2016/05/the-truth-about-agincourt.page",
-        "publisher": "University of Southampton"
+        "publisher": "University of Southampton",
+        "kind": "scholarship"
       },
       {
         "title": "The soldier in later medieval England and the battle of Agincourt",
         "url": "https://www.southampton.ac.uk/humanities/research/impact/the_soldier_in_later_medieval_england_and_the_battle_of_agincourt.page",
-        "publisher": "University of Southampton"
+        "publisher": "University of Southampton",
+        "kind": "scholarship"
       },
       {
         "title": "Craig Taylor, “La maleureuse bataille: Fifteenth-Century French Reactions to Agincourt”, French History (2019), accepted version",
         "url": "https://eprints.whiterose.ac.uk/id/eprint/150856/",
-        "publisher": "White Rose Research Online, University of York"
+        "publisher": "White Rose Research Online, University of York",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1415 Henry V of England invaded Normandy and besieged and took Harfleur. He then resolved to march through northern France to English-held Calais.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. 26, 29"
+            "text": "Henry V of England, after putting down a plot against him at Southampton, landed at the mouth of the Seine and besieged and took Harfleur.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 26"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 29"
+              }
+            ]
+          },
+          {
+            "text": "Monstrelet gives him about sixteen hundred vessels, six thousand men-at-arms and twenty-three thousand archers; Southampton research by Craig Lambert puts the fleet at well under half that, mostly English ships.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 26"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "After the town fell Henry sent much of his army home and resolved to march through northern France to English-held Calais.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 29"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Henry pressed a claim to the French throne, which the victory later strengthened. The French king summoned men-at-arms from across the kingdom, and a royal council resolved to give battle, while France's princes remained divided by their own conflicts. Craig Taylor describes the feud between the Armagnac and Burgundian parties: in 1414 the royal army had sacked the Burgundian town of Soissons, John the Fearless, duke of Burgundy, had discussed an alliance with Henry V, and neither the duke nor his son Philip took the field at Agincourt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. 28, 30, 35–39"
+            "text": "Henry pressed a claim to the French throne, which the victory was later used to support.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French king summoned men-at-arms from across the kingdom, and a royal council at Rouen voted, thirty to five, to give battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. 28, 30"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "France’s princes remained divided by their own conflicts: Taylor describes how in 1414 the royal army sacked the Burgundian town of Soissons and Burgundy discussed a marriage alliance and English military support with Henry V.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "Neither John the Fearless, duke of Burgundy, nor his son Philip took the field; Monstrelet says the son’s ministers kept him away on his father’s orders.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 9"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Henry needed to bring his army safely to Calais. The French aimed to intercept and destroy it before it got there.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. 29–30"
+            "text": "Henry needed to bring his army safely to Calais; he left Harfleur, Monstrelet says, with two thousand men-at-arms and about thirteen thousand archers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 29"
+              }
+            ]
+          },
+          {
+            "text": "The French aimed to intercept and destroy it before it got there.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Barred from the Somme ford at Blanchetaque, the English crossed further upstream and were met near Azincourt. They advanced from Maisoncelles over fields recently sown with corn, with Tramecourt to one side. Record-based research argues the ground could not have held the very large French army of popular accounts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. 29, 31"
+            "text": "Barred from the Somme ford at Blanchetaque, the English crossed further upstream between Betencourt and Voyenne and were met near Azincourt.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 29"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 30"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "They camped at Maisoncelles, three bow-shots from the French, and advanced over fields recently sown with corn, with Tramecourt to one side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 30"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Taylor notes that French writers complained of ground made soft by October rain, and modern historians ask whether the French erred in fighting in the narrow field between Azincourt and Tramecourt.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 13"
+              }
+            ]
+          },
+          {
+            "text": "Anne Curry argues that the ground could not have held the very large French army of popular accounts.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Anne Curry's study of English and French financial records suggests roughly 8,500–9,000 English and about 12,000 French, a much smaller gap than the chronicles imply. Most of Henry's army were archers, and Welsh soldiers were a small share. The French command was shared among the constable, the marshal and several great princes. Taylor notes that the constable and the marshal had drawn up a battle plan giving the crossbowmen a prominent place on the wings, but that they were withdrawn when the battle came, and that several chroniclers say the men-at-arms pushed the common soldiers to the rear or sent them away.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "Curry’s study of the English and French financial records suggests a French army only somewhat larger than the English, a much smaller gap than the chronicles imply.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Most of Henry’s army were archers, and the muster rolls show that the Welsh were only a small share of it.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The French command was shared among the constable, the marshal and several great princes; Taylor notes that the chroniclers were careful not to say whether the constable had given way to the princes of the blood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              },
+              {
+                "source": 3,
+                "locator": "p. 13"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The constable and the marshal had drawn up a plan giving the crossbowmen a prominent place on the wings, but they were withdrawn when the battle came, and several chroniclers say the men-at-arms pushed the common soldiers to the rear or sent them away.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Monstrelet describes the French in a vanguard, main body and rearguard, with mounted wings to strike the English flanks. The vanguard was led by the constable with the dukes of Orléans and Bourbon and Marshal Boucicaut. The English placed archers in front, each with a sharpened stake, men-at-arms behind and horses and baggage to the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "Monstrelet describes the French in a vanguard, main body and rearguard, with mounted wings to strike the English flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "The vanguard, about eight thousand men-at-arms with four thousand archers and fifteen hundred crossbowmen in his figures, was led by the constable with the dukes of Orléans and Bourbon and Marshal Boucicaut.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "The English, drawn up by Sir Thomas Erpingham, placed archers in front, each with a sharpened stake, men-at-arms behind and horses and baggage to the rear, and sent about two hundred archers to hide near Tramecourt.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On Friday 25 October the French waited by their banners. The English advanced and opened with heavy archery. A French mounted attack on the flanks failed, and wounded horses recoiled into the vanguard. Close fighting followed, then a raid on the English baggage, the killing of prisoners and the withdrawal of the French rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "On Friday 25 October 1415 the French waited by their banners until between nine and ten in the morning.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "The English advanced and opened with heavy archery.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "A French mounted attack on the flanks failed, and wounded horses recoiled into the vanguard and threw it into confusion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Close fighting followed, then a raid on the English baggage, the killing of prisoners and the withdrawal of the French rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The French chose to wait for an attack, confident in their numbers, although Monstrelet says some leaders privately feared an open battle. Henry advanced to bring on the fight. When the baggage was attacked and a renewed assault seemed possible, he ordered the prisoners killed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "The French chose to wait for an attack, confident in their numbers, although Monstrelet says some of the wisest privately feared an open battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Henry advanced to bring on the fight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "When the baggage was attacked and the French seemed to be gathering again, he ordered the prisoners killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Taylor notes that Marshal Boucicaut had planned to advance on foot with crossbowmen and varlets in front against the English wings, a plan the French did not follow on the day.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 12–13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The failed mounted attack disordered the French vanguard. Pressed together, it could fight only with its front rank, while English archers and men-at-arms struck it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "The failed mounted attack disordered the French vanguard.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Pressed together, it could fight only with its front rank, while English archers and men-at-arms struck it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The English won. Monstrelet lists many French princes and lords among the dead and captured. Henry withdrew to Maisoncelles, then marched to Calais and embarked for England.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. 31–34"
+            "text": "The English won.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Monstrelet lists many French princes and lords among the dead and about fifteen hundred knights and gentlemen captured, among them the dukes of Orléans and Bourbon, and gives the English loss as about sixteen hundred.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. 31–32"
+              }
+            ]
+          },
+          {
+            "text": "He says the heralds put the French dead at over ten thousand, and that five thousand eight hundred were buried in three trenches; Taylor puts the nobles killed or captured at around five hundred and notes that the heralds counted only noble casualties.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 32"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 2, 6"
+              }
+            ]
+          },
+          {
+            "text": "Henry withdrew to Maisoncelles, then marched to Calais and embarked for Dover.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. 31–33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The victory supported Henry's claim to the French throne. In England it was presented as proof of God's favour for Henry V, from the chancellor's address to parliament to the king's return through London. It was not decisive, however: Henry had to fight on, invading Normandy in 1417, and only with the Burgundian alliance did he win the treaty of Troyes in 1420. In France there was no official response, Taylor writes, because of Charles VI's incapacity, the loss of so many leading noblemen and the death of the Dauphin in December 1415. The battle later became central to English and British national memory, shaped above all by Shakespeare's Henry V.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "In England the victory was presented as proof of God’s favour for Henry V, from the chancellor’s address to parliament twelve days later to the king’s return through London.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "It was not decisive, however: Henry had to fight on, invading Normandy in 1417, and only with the Burgundian alliance did he win the treaty of Troyes in 1420.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In France there was no official response, Taylor writes, because of Charles VI’s incapacity, the loss of so many leading noblemen and the death of the Dauphin in December 1415.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 3"
+              }
+            ]
+          },
+          {
+            "text": "The battle later became central to English and British national memory, shaped above all by Shakespeare’s Henry V.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Archery from a protected position mattered most against an enemy that was crowded and disordered. The size of an army counted for less than whether it could use its numbers. The French writers who drew lessons from the defeat mostly repeated the traditional ones, blaming rash youth and cowardice; Alain Chartier urged careful planning and deployment, diligence, patience and moderation.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Archery from a protected position mattered most against an enemy that was crowded and disordered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The size of an army counted for less than whether it could use its numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The French writers who drew lessons from the defeat mostly repeated the traditional ones, blaming rash youth and cowardice; Alain Chartier urged careful planning and deployment, diligence, patience and moderation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 4, 11–12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Army sizes remain debated: chronicles give far larger French totals than the administrative records, and Taylor notes that the heralds counted only noble casualties and prisoners, so there was no full tally. Ransom contracts suggest the killing of prisoners did not spare men by rank. The archers' V sign has no contemporary record, and the Welsh did not form most of the army. French writers saw the defeat as divine punishment for French sins rather than as a sign of God's favour for Henry, and argued over whose sins: civilians blamed soldiers, soldiers their noble leaders, and partisans of each faction the other. Michel Pintoin, the monk of Saint-Denis, blamed young knights who demanded places at the front and attacked against the advice of experienced soldiers, a view that sits uneasily with Monstrelet's French army waiting in position. Even the name was unsettled: early French texts avoided naming the battle or called it Blangy or Ruisseauville.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "Army sizes remain debated: chronicles give far larger French totals than the administrative records, Monstrelet a hundred and fifty thousand, and Taylor notes that the heralds counted only noble casualties and prisoners, so there was no full tally.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. 30"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 6"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ransom contracts studied by Rémy Ambühl suggest the killing of prisoners did not spare men by rank.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The archers’ V sign has no contemporary record, and the Welsh did not form most of the army.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "French writers saw the defeat as divine punishment for French sins rather than as a sign of God’s favour for Henry, and argued over whose sins: civilians blamed soldiers, soldiers their noble leaders, and partisans of each faction the other.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 3–4"
+              }
+            ]
+          },
+          {
+            "text": "Michel Pintoin, the monk of Saint-Denis, blamed young knights who demanded places at the front and attacked against the advice of experienced soldiers, a view that sits uneasily with Monstrelet’s French army waiting in position.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 11"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
+          },
+          {
+            "text": "Even the name was unsettled: early French texts avoided naming the battle or called it Blangy or Ruisseauville, while Monstrelet has Henry name it after the nearby castle of Azincourt.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 6"
+              },
+              {
+                "source": 0,
+                "locator": "ch. 31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Monstrelet gives a detailed French narrative, but figures such as his 13,000 English archers conflict with record evidence. University of Southampton research uses muster rolls, pay records and ransom contracts to test the chronicles. Craig Taylor's article in French History, in its accepted version, surveys how the defeat was understood in France until the end of the Hundred Years War, from Pintoin, Christine de Pizan and Alain Chartier to the Armagnac and Burgundian partisans.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. 31"
+            "text": "Monstrelet’s chronicle, in Thomas Johnes’s translation on Project Gutenberg, gives a detailed French narrative, but figures such as his thirteen thousand English archers conflict with record evidence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. 26–33"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "University of Southampton research uses muster rolls, pay records and ransom contracts to test the chronicles.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Craig Taylor’s article in French History, in its accepted version, surveys how the defeat was understood in France until the end of the Hundred Years War, from Pintoin, Christine de Pizan and Alain Chartier to the Armagnac and Burgundian partisans.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1–16"
+              }
+            ]
           }
         ]
       }
@@ -813,259 +1936,648 @@
       {
         "title": "Gettysburg Overview",
         "url": "https://www.nps.gov/gett/learn/historyculture/gettysburg-overview.htm",
-        "publisher": "National Park Service, Gettysburg National Military Park"
+        "publisher": "National Park Service, Gettysburg National Military Park",
+        "kind": "reference"
       },
       {
         "title": "Essential Background: The Battle of Gettysburg",
         "url": "https://www.nps.gov/gett/learn/education/classrooms/essential-background-the-battle-of-gettysburg.htm",
-        "publisher": "National Park Service, Gettysburg National Military Park"
+        "publisher": "National Park Service, Gettysburg National Military Park",
+        "kind": "reference"
       },
       {
         "title": "Gettysburg National Military Park, Historical Handbook No. 9 (Frederick Tilberg)",
         "url": "https://npshistory.com/handbooks/historical/9/index.htm",
-        "publisher": "National Park Service (hosted by NPS History)"
+        "publisher": "National Park Service (hosted by NPS History)",
+        "kind": "scholarship"
       },
       {
         "title": "Robert E. Lee's Report of the Gettysburg Campaign, January 20, 1864 (from the Official Records)",
         "url": "https://explorepahistory.com/odocument.php?docId=1-4-F4",
-        "publisher": "ExplorePAhistory.com (WITF)"
+        "publisher": "ExplorePAhistory.com (WITF)",
+        "kind": "primary"
       },
       {
         "title": "Letter from Gen. Robert E. Lee to Confederate President, Jefferson Davis, 8 July 1863",
         "url": "https://www.battlefields.org/learn/primary-sources/letter-gen-robert-e-lee-confederate-president-jefferson-davis",
-        "publisher": "American Battlefield Trust"
+        "publisher": "American Battlefield Trust",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By 1863 the Union had gained ground on most fronts: Grant was besieging Vicksburg and the navy was blockading Southern ports. The Eastern Theater remained the Confederacy's main success, and after victory at Chancellorsville in May Lee decided to invade the North.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By the spring of 1863 the Union had gained ground on most fronts: Grant was besieging Vicksburg and the navy was blockading Southern ports.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "The Situation, Spring 1863"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Eastern Theater remained the Confederacy’s main success: Lee had beaten the Union army at Fredericksburg and again at Chancellorsville, but the ground there gave him little chance to follow up his victories.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "The Situation, Spring 1863"
+              }
+            ]
+          },
+          {
+            "text": "The handbook says Confederate strategists considered sending help from Lee’s army to Vicksburg or to Bragg in Tennessee, but judged the eastern campaign more important.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Situation, Spring 1863"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The National Park Service describes Lee's aims as raising Confederate morale, easing pressure on Vicksburg, drawing the Union army onto better ground, gathering supplies from Pennsylvania farms and winning victories that might push the Union toward peace. Lee's own report of January 1864 is narrower: to draw the Union army from its position opposite Fredericksburg, where it could not be attacked except at a disadvantage, to transfer the war north of the Potomac, to clear Union troops from the lower Shenandoah Valley and, failing a decisive success, at least to disrupt the Union's plans for the summer.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Park Service describes Lee’s aims as raising Confederate morale, easing pressure on Vicksburg, drawing the Union army onto better ground, gathering supplies from Pennsylvania farms and winning victories that might push the Union toward peace.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lee’s own report is narrower: to draw the Union army from its position opposite Fredericksburg, where it could not be attacked except at a disadvantage, to transfer the war north of the Potomac, to clear Union troops from the lower Shenandoah Valley and, failing a decisive success, at least to disrupt the Union’s plans for the summer.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, opening"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The handbook adds that Southern generals, reading Northern calls for peace, believed Union morale was failing, though the invasion in fact rallied support for the Union government.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Situation, Spring 1863"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Lee's plan included destroying the Susquehanna bridge at Harrisburg and disabling the Pennsylvania Railroad. Lincoln and Halleck ordered the Army of the Potomac to stay between Lee and Washington; on 28 June George Meade replaced Joseph Hooker in command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "The Plan of Campaign"
+            "text": "Lee’s plan, like that of his invasion of 1862, included destroying the Susquehanna bridge at Harrisburg and disabling the Pennsylvania Railroad.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Lincoln and Halleck ordered the Army of the Potomac to stay between Lee and Washington, and on 28 June George Meade replaced Joseph Hooker in command at Frederick.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "After 1 July the Union held high ground south of the town in a fishhook-shaped line from Culp's Hill through Cemetery Hill and Cemetery Ridge to Little Round Top. The Confederates formed a longer, outer arc along Seminary Ridge about a mile away, with open fields between.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the first day the Union held high ground south of the town in a fishhook-shaped line from Culp’s Hill through Cemetery Hill and Cemetery Ridge to Little Round Top.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Confederates formed a longer, outer arc along Seminary Ridge, which the handbook puts on average two-thirds of a mile west of Cemetery Ridge, with open fields between.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Second Day"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Lee’s report describes the Union position as strong, its slopes difficult and lined with stone and rail fences, with open, undulating ground in front for about three-quarters of a mile.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 2 July"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Lee commanded the Army of Northern Virginia, with corps under Longstreet, Ewell and Hill. Meade commanded the Army of the Potomac, which he had led for only a few days. Stuart's cavalry was out of contact with Lee as the armies converged: Lee's report says Stuart, given discretion to pass around the rear of the Union army, was forced into a wide detour, found the Union army between him and the Confederates, and reached Gettysburg only on the afternoon of 2 July.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The handbook gives about seventy-five thousand Confederates and ninety-seven thousand Union troops.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Plan of Campaign"
+            "text": "Lee commanded the Army of Northern Virginia, reorganized after Jackson’s death into three corps under Longstreet, Hill and Ewell and a cavalry division under Stuart; Meade had led the Army of the Potomac for only a few days.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Stuart’s cavalry was out of contact with Lee as the armies converged: Lee’s report says Stuart, given discretion to pass around the rear of the Union army, was forced into a wide detour, found the Union army between him and the Confederates, and reached Gettysburg only on the afternoon of 2 July.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, Stuart’s march"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Learning that Union forces had crossed the Potomac, Lee concentrated near Cashtown, west of Gettysburg. Hearing nothing from Stuart, he had inferred that the Union army was still in Virginia and ordered an advance on Harrisburg, which a scout's report on the night of 28 June stopped. Heth's division approached along the Chambersburg Pike while Buford's Union cavalry approached from the south; on 30 June a Confederate brigade sent for supplies found the town occupied. Neither commander expected to fight at Gettysburg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hearing nothing from Stuart, Lee had inferred that the Union army was still in Virginia and ordered an advance on Harrisburg, which a scout’s report on the night of 28 June stopped.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 28 June"
+              },
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He then concentrated near Cashtown, eight miles from Gettysburg.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              },
+              {
+                "source": 3,
+                "locator": "report, 29 June"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Plan of Campaign"
+            "text": "On 30 June Pettigrew’s brigade, sent to Gettysburg for supplies, found Union cavalry there and withdrew; neither Lee nor Meade yet expected to fight at Gettysburg.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The First Day"
+              },
+              {
+                "source": 3,
+                "locator": "report, 29 June"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Meade meanwhile had a defensive position surveyed at Pipe Creek in Maryland.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The First Day"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 1 July Confederates attacked on McPherson Ridge and drove Union troops through the town to Cemetery Hill. On 2 July Lee attacked both Union flanks. On 3 July Union troops retook works on Culp's Hill, a two-hour bombardment preceded an assault on the Union centre, and that assault failed. Lee withdrew from 4 July.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At about eight on the morning of 1 July Heth’s brigades attacked Buford’s dismounted cavalry west of the town; Reynolds’s corps arrived and Reynolds was killed, and in the afternoon the Union troops were driven through the town to Cemetery Hill.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The First Day"
+              },
+              {
+                "source": 3,
+                "locator": "report, 1 July"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Third Day; End of Invasion"
+            "text": "On 2 July Lee attacked both Union flanks: Longstreet’s corps on the Union left and Ewell’s on the right, at Culp’s Hill and East Cemetery Hill.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 2 July"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "On 3 July Union troops retook their works on Culp’s Hill, and after a cannonade of about two hours Pickett’s and Heth’s divisions attacked the Union centre and were driven back.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Third Day"
+              },
+              {
+                "source": 3,
+                "locator": "report, 3 July"
+              }
+            ]
+          },
+          {
+            "text": "Late on 4 July Lee began his retreat.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              },
+              {
+                "source": 3,
+                "locator": "report, 4 July"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "At midnight on 2 July Meade's corps commanders advised holding their positions, and he did. Lee's report explains his own choices: he had not intended a general battle so far from his base unless attacked, but withdrawing through the mountains with his long trains would have been dangerous, and he could not wait to be attacked in country where foraging was difficult, so that a battle had become in a measure unavoidable. On 1 July he told Ewell to take the hill held by the Union troops if practicable but to avoid a general engagement. After 2 July he judged that with better coordination the attack would succeed. Having found the Union flanks strong, Lee attacked the centre on 3 July with about 12,000 men in what became known as Pickett's Charge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At midnight on 2 July Meade’s corps commanders advised holding their positions, and he did, telling Gibbon that if Lee attacked it would be on his front.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Third Day"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lee’s report explains his own choices: he had not intended a general battle so far from his base unless attacked, but withdrawing through the mountains with his long trains would have been dangerous, and he could not wait to be attacked in country where foraging was difficult, so that a battle had become in a measure unavoidable.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 1 July"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Third Day"
+            "text": "On 1 July he told Ewell to take the hill held by the Union troops if practicable but to avoid a general engagement.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 1 July"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The handbook says Longstreet urged Lee to swing round the Union left and fight on the defensive, and that Lee chose to attack while Meade’s army was still concentrating.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Second Day"
+              }
+            ]
+          },
+          {
+            "text": "After 2 July Lee judged that with better coordination the attack would succeed, and having found the flanks strong he attacked the centre on 3 July in what became known as Pickett’s Charge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 3 July"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "On the high ground, the Union's shorter interior line let Meade shift troops to threatened points, while Confederate attacks from the outer arc were harder to coordinate. The failure of the 3 July assault ended Lee's hope of victory on this field. Lee's report attributes the failure to his artillery, which had nearly exhausted its ammunition in the long bombardment and could not support the infantry, a fact unknown to him when the assault began: the left of the attack gave way under fire, and the right, after breaking into the Union lines, was struck in front and on both flanks.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the high ground, the Union’s shorter interior line let Meade shift troops to threatened points, while Confederate attacks from the outer arc were harder to coordinate.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "The Second Day"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The failure of the assault on 3 July ended Lee’s hope of victory on this field.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "report, 3 July"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Lee’s report attributes the failure to his artillery, which had nearly exhausted its ammunition in the long bombardment and could not support the infantry, a fact unknown to him when the assault began: the left of the attack gave way under fire, and the right, after breaking into the Union lines, was struck in front and on both flanks.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, 3 July"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Lee began an orderly retreat late on 4 July, with a long train of wounded. Heavy rain slowed both armies, and the swollen Potomac trapped Lee until the river fell and he crossed into Virginia. Writing to Jefferson Davis from near Hagerstown on 8 July, Lee called his army reduced in numbers but in good condition, its confidence unimpaired, and said that with the river unfordable he would have to accept battle if offered. His report dates the crossing to the night of 13 July and the following morning. Critics charged that Meade had let the Confederate army slip away.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "End of Invasion"
+            "text": "Lee began an orderly retreat late on 4 July, with a wagon train of wounded seventeen miles long.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Heavy rain slowed both armies, and the swollen Potomac trapped Lee until the river fell and he crossed into Virginia on the night of 13 July and the following morning.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              },
+              {
+                "source": 3,
+                "locator": "report, 13–14 July"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Writing to Jefferson Davis from near Hagerstown, Lee called his army reduced in numbers but in good condition, its confidence unimpaired, and said that with the river unfordable he would have to accept battle if offered.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "letter of 8 July 1863"
+              }
+            ]
+          },
+          {
+            "text": "Critics charged that Meade had let the Confederate army slip away.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Gettysburg's churches, public buildings and homes became hospitals. A Soldiers' National Cemetery was established, and Lincoln spoke at its dedication on 19 November 1863. The war continued until Lee surrendered at Appomattox in April 1865.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The handbook puts the casualties at fifty-one thousand, with nearly six thousand killed and twenty-one thousand wounded left behind in a town of twenty-four hundred people.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "introduction"
+              },
+              {
+                "source": 2,
+                "locator": "Lincoln and Gettysburg"
+              }
+            ]
+          },
+          {
+            "text": "Gettysburg’s churches, public buildings and homes became hospitals.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Lincoln and Gettysburg"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "David Wills, acting for Governor Curtin, bought seventeen acres on Cemetery Hill for a Soldiers’ National Cemetery, where close to thirty-five hundred Union dead were reburied, and Lincoln spoke at its dedication.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Lincoln and Gettysburg"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The war continued until Lee surrendered at Appomattox.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An unplanned meeting engagement can commit whole armies to ground neither commander chose. Lee's loss of cavalry reconnaissance shows how gaps in information shape decisions before the fighting starts; his own report says the army's movements before the battle had been much embarrassed by the absence of the cavalry.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "An unplanned meeting engagement can commit whole armies to ground neither commander chose; the handbook says subordinate commanders chose the field.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "The First Day"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Plan of Campaign"
-          },
-          {
-            "source": 3
+            "text": "Lee’s loss of cavalry reconnaissance shows how gaps in information shape decisions before the fighting starts; his own report says the army’s movements before the battle had been much embarrassed by the absence of the cavalry.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, Stuart’s march"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Park Service pages describe Lee's aims with different emphases, and their figures are approximations. Meade's pursuit remains debated; Lee's report says the Union army offered no serious interruption to the retreat and did not attack at the Potomac. Lee's report is the defeated commander's account, written six months later: it explains the battle through the absence of the cavalry and the exhausted artillery ammunition, and its figures for prisoners and losses are not used. His letter of 8 July insists that he was not in the least discouraged, while admitting that the Union army could be reinforced and his could not. This study does not adopt labels such as \"high-water mark\" or repeat casualty totals.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Park Service pages describe Lee’s aims with different emphases, and their figures are approximations.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Meade’s pursuit remains debated; Lee’s report says the Union army offered no serious interruption to the retreat and did not attack at the Potomac.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              },
+              {
+                "source": 3,
+                "locator": "report, 4–14 July"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "End of Invasion"
+            "text": "Lee’s report is the defeated commander’s account, written six months later: it explains the battle through the absence of the cavalry and the exhausted artillery ammunition.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, Stuart’s march"
+              },
+              {
+                "source": 3,
+                "locator": "report, 3 July"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "His letter of 8 July insists that he was not in the least discouraged, while admitting that the Union army could be reinforced and his could not.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "letter of 8 July 1863"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The handbook calls Gettysburg one of the great decisive battles of American history, a judgement this study reports rather than adopts.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "introduction"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National Park Service overview and teaching background give the campaign and the three days. The park's historical handbook adds the plan of campaign, Meade's council of war and the retreat. Lee's report of January 1864, from the Official Records as transcribed by ExplorePAhistory.com, gives the Confederate commander's account of his aims, his reasons for fighting, Stuart's ride and the failure of 3 July, and his letter to Jefferson Davis of 8 July 1863, published by the American Battlefield Trust, his view during the retreat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Park Service overview and teaching background give the campaign and the three days.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Frederick Tilberg’s park historical handbook adds the plan of campaign, Meade’s council of war, the retreat and the cemetery.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Plan of Campaign"
+              },
+              {
+                "source": 2,
+                "locator": "End of Invasion"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Lee’s report of January 1864, from the Official Records as transcribed by ExplorePAhistory.com, gives the Confederate commander’s account, and his letter to Jefferson Davis of 8 July 1863, published by the American Battlefield Trust, his view during the retreat.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "report, whole"
+              },
+              {
+                "source": 4,
+                "locator": "letter of 8 July 1863"
+              }
+            ]
           }
         ]
       }
@@ -1125,242 +2637,639 @@
       {
         "title": "Indochine 1954",
         "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/guerre-dindochine/indochine-1954",
-        "publisher": "French Ministry of the Armed Forces (Chemins de mémoire)"
+        "publisher": "French Ministry of the Armed Forces (Chemins de mémoire)",
+        "kind": "scholarship"
       },
       {
         "title": "Dien Bien Phu & the Fall of French Indochina, 1954",
         "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
-        "publisher": "Office of the Historian, U.S. Department of State"
+        "publisher": "Office of the Historian, U.S. Department of State",
+        "kind": "reference"
       },
       {
         "title": "The causes of the French Army defeat at Dien Bien Phu: the perspective from the artillery (in Vietnamese)",
         "url": "https://ssh.vnuhcmjournal.com.vn/index.php/ssh/article/view/1104",
-        "publisher": "VNUHCM Journal of Social Sciences and Humanities 9:4 (Nguyễn Trọng Minh, 2025)"
+        "publisher": "VNUHCM Journal of Social Sciences and Humanities 9:4 (Nguyễn Trọng Minh, 2025)",
+        "kind": "scholarship"
       },
       {
         "title": "Võ Nguyên Giáp, Dien Bien Phu, 3rd edition (Hanoi: Foreign Languages Publishing House, 1964)",
         "url": "https://archive.org/details/dien-bien-phu-vo-nguyen-giap",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Foreign Relations of the United States, 1952–1954, Indochina, Volume XIII, Part 1, documents 499, 626, 686, 691, 705 and 789",
         "url": "https://history.state.gov/historicaldocuments/frus1952-54v13p1",
-        "publisher": "Office of the Historian, U.S. Department of State"
+        "publisher": "Office of the Historian, U.S. Department of State",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Viet Minh had fought French forces in northern Vietnam since 1946. The United States, alarmed by communist movements in Asia after 1949, funded the French war. In May 1953 General Henri Navarre took command in Indochina, charged with finding an honourable way out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Viet Minh had fought French forces in northern Vietnam for years, and Cadeau writes that the French had gradually lost the initiative.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The United States, alarmed by communist movements in Asia and the communist victory in China, funded the French war.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
+          },
+          {
+            "text": "General Henri Navarre took command in Indochina charged, Cadeau writes, with finding an honourable way out of the war by weakening the Viet Minh before negotiations.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Navarre's two-year plan was discussed in Paris but never formally approved, and he received no clear answer on what to do if Laos were threatened. The announcement in February 1954 of a Geneva conference raised the stakes, and Chinese aid to the Viet Minh increased sharply. The American records in Foreign Relations of the United States show Washington watching the base from the start. At the National Security Council on 8 January 1954, Admiral Radford reported Navarre's view that the Viet Minh might take Dien Bien Phu if they committed three full divisions and accepted heavy losses, but thought they would probably avoid an all-out assault; Eisenhower said he could not imagine putting American ground forces anywhere in Southeast Asia except possibly Malaya, warning that the war would absorb American troops by divisions, though planes and maintenance men could be sent.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Navarre’s plan was discussed in Paris but never formally approved, and he received no clear answer on what to do if Laos were threatened.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The announcement of a Geneva conference raised the stakes, and Chinese aid to the Viet Minh increased sharply.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "At the National Security Council on 8 January 1954, Admiral Radford reported Navarre’s view that the Viet Minh might take Dien Bien Phu if they committed three full divisions and accepted heavy losses, but thought they would probably avoid an all-out assault.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 499"
+              }
+            ]
+          },
+          {
+            "text": "Eisenhower said at the same meeting that he was bitterly opposed to putting American ground forces into the war, which would absorb American troops by divisions.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 499"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Navarre meant the base to protect Laos, draw Viet Minh forces away from the Tonkin delta and support operations. The Viet Minh concentrated to destroy the garrison. General Ely, the French chief of staff, set out Navarre's purpose to Radford, Vice President Nixon and others on 20 March: a strong air-ground base at a road junction chosen to protect Laos, which forced the Viet Minh to concentrate their battle corps against it and relieved the delta. Ely judged that even if it fell the French Union would lose only about five per cent of its combat forces while the Viet Minh would wreck their own, but he put the chance of holding at fifty-fifty, named air power as the worst French deficiency, asked urgently for 800 parachutes and 40 more B-26s, and estimated Chinese aid at nearly 4,000 tons a month.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Navarre meant the base to protect Laos, draw Viet Minh forces away from the Tonkin delta and serve as a base for operations against their rear.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Viet Minh concentrated to destroy the garrison, and Giáp writes that the campaign became the central target of the winter and spring offensive.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 100"
+              }
+            ]
+          },
+          {
+            "text": "General Ely set out Navarre’s purpose to Radford, Vice President Nixon and others on 20 March: a strong air-ground base at a road junction chosen to protect Laos, which forced the Viet Minh to concentrate their battle corps against it and relieved the delta.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 626"
+              }
+            ]
+          },
+          {
+            "text": "Ely judged that even if it fell the French Union would lose only about five per cent of its combat forces while the Viet Minh would wreck their own, but he put the chance of holding at fifty-fifty, named air power as the worst French deficiency, asked urgently for 800 parachutes and 40 more B-26s, and estimated Chinese aid at nearly 4,000 tons a month.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 626"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The base lay in a valley near the Laotian border. Its key element was the airfield, surrounded by strongpoints with women's names such as Béatrice, Gabrielle, Anne-Marie and Huguette.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The base lay in a valley near the Laotian border, the only large rice plain of the region.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Its key element was the airfield, surrounded by strongpoints with women’s names; Giáp gives their Vietnamese names, Him Lam for Béatrice, Doc Lap for Gabrielle and Ban Keo for Anne-Marie.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 7"
+              }
+            ]
+          },
+          {
+            "text": "The Viet Minh supply line ran over four hundred kilometres from their rear, and the track from Tuan Giao, nearly a hundred kilometres long, had to be made into a motor road.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 95, 100"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Colonel de Castries commanded a garrison of twelve battalions, whose artillery was commanded by Lieutenant-Colonel Piroth. General Giáp concentrated several Viet Minh divisions, with artillery and anti-aircraft regiments, around the valley; Nguyễn Trọng Minh notes that the 105 mm howitzer regiment had been equipped and trained in China.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Colonel de Castries commanded the garrison, which Giáp’s communiqué puts at twelve battalions of infantry and paratroops and three of artillery and mortars at the start, rising to twenty-one battalions with reinforcements.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 236"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Its artillery was commanded by Lieutenant-Colonel Piroth.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3186"
+              }
+            ]
+          },
+          {
+            "text": "General Giáp concentrated several Viet Minh divisions, with artillery and anti-aircraft regiments, around the valley.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Nguyễn Trọng Minh notes that the 105 mm howitzer regiment had spent nearly two years being formed and trained in China.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3186"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "French and Vietnamese paratroopers dropped into the valley on 20–22 November 1953 in Operation Castor and built an air-ground base. By the end of December the garrison was encircled, while Viet Minh troops dug trenches and tunnels toward its positions. They also dug their guns into the slopes facing the valley, under thick cover and camouflage, while the French guns stood in open emplacements. Giáp writes that for the first plan the guns were dragged into position by the troops over seven days and nights, then hauled out again when the plan changed, and brought back in by trucks along five new roads cut across the slopes within range of the French guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "French and Vietnamese paratroopers dropped into the valley on 20 November 1953 in Operation Castor and built an air-ground base.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 40, 63"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By the end of December the garrison was encircled, while Viet Minh troops dug trenches and tunnels toward its positions.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 100–101"
+            "text": "They also dug their guns into the slopes facing the valley, under thick cover and camouflage, while the French guns stood in open emplacements.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 3187–3189"
+              }
+            ]
+          },
+          {
+            "text": "Giáp writes that for the first plan the guns were dragged into position by the troops over seven days and nights, then hauled out again when the plan changed, and brought back in along five new roads.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 101"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Viet Minh artillery opened fire on 13 March 1954. Béatrice and Gabrielle fell within two days, and the airstrip could not be used after 26 March. Fighting for the eastern hills lasted from 30 March to 10 April. The final offensive began on 1 May, and resistance ended on 7 May.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Viet Minh artillery opened fire at five in the afternoon on 13 March 1954, and Him Lam, the French Béatrice, fell that night.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 112–113"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Doc Lap, the French Gabrielle, fell early on 15 March, and soon afterwards the airstrip could no longer be used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 113"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The second phase, against the eastern hills, began on the night of 30 March and turned into a long struggle for positions taken and retaken.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 120–121"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The third phase began on the night of 1 May, the general attack followed on 7 May, and by evening de Castries and his staff had been captured.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 133, 135–136"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "At a meeting on 26 January 1954, about ten hours before an attack already put back from 20 January was due to open, Giáp postponed it, withdrew the guns and changed the plan from “fast attack, fast victory” to “steady attack, steady advance”; Nguyễn Trọng Minh attributes the first plan to the Chinese advisers, and Giáp called the change the hardest decision of his career. In his 1964 account Giáp gives his reasons: his troops had never attacked a fortified entrenched camp, the French had strengthened theirs, and a rapid attack could not guarantee success, so the campaign became a series of siege battles fought sector by sector with overwhelming local superiority. He accepted the risks of a longer campaign, French reinforcement, fatigue, supply and the coming rains, in exchange for the initiative. France reinforced the shrinking garrison by parachuting in volunteers, many of them not trained parachutists. Washington would intervene only as part of a coalition, and Britain and other NATO members declined to join. The records trace the American decision. On 3 April congressional leaders told Dulles and Radford there should be no congressional action until allies had made political and material commitments, wanting \"no more Koreas\"; asked whether air power could still save Dien Bien Phu, Radford said it was too late, though three weeks earlier it would probably have defeated the attackers. That night Bidault and Laniel asked the American ambassador for immediate intervention by U.S. carrier aircraft, citing Radford's personal assurance to Ely and reporting Chinese advisers at Giáp's headquarters and Chinese crews on radar-controlled 37 mm anti-aircraft guns at the valley. On 6 April Eisenhower told the National Security Council there was no possibility of unilateral American intervention; Dulles reported the congressional leaders' three conditions, a coalition with Britain and the region, faster independence for the Associated States and a French pledge to stay in the war, and the Council chose to work for a regional grouping before Geneva.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At a meeting on 26 January 1954, shortly before an attack already put back from 20 January was due to open, Giáp postponed it, withdrew the guns and changed the plan from “fast attack, fast victory” to “steady attack, steady advance”; Nguyễn Trọng Minh attributes the first plan to the Chinese advisers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3190"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In his 1964 account Giáp gives his reasons: his troops had never attacked a fortified entrenched camp, the French had strengthened theirs, and a rapid attack could not guarantee success, so the campaign became a series of siege battles fought sector by sector with overwhelming local superiority.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 91–94"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He accepted the risks of a longer campaign, French reinforcement, fatigue, supply and the coming rains, in exchange for the initiative.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 92–96"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–95"
+            "text": "Washington would intervene only as part of a coalition, and Britain and other NATO members declined to join.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 3 April congressional leaders told Dulles and Radford there should be no congressional action until allies had made commitments, wanting “no more Koreas”; asked whether air power could still save Dien Bien Phu, Radford said it was too late, though three weeks earlier it would probably have defeated the attackers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 686"
+              }
+            ]
+          },
+          {
+            "text": "That night Bidault and Laniel asked the American ambassador for immediate intervention by U.S. carrier aircraft, reporting Chinese advisers with the Viet Minh and Chinese crews on radar-controlled 37 mm anti-aircraft guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 691"
+              }
+            ]
+          },
+          {
+            "text": "On 6 April Eisenhower told the National Security Council there was no possibility of unilateral American intervention; Dulles reported the congressional leaders’ three conditions, and the Council chose to work for a regional grouping before Geneva.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 705"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of the airfield left a garrison designed around air supply dependent on parachute drops, while the Viet Minh tightened the ring. In the Vietnamese study, French artillery observers and reconnaissance aircraft were lost within the first two days, and anti-aircraft fire forced supply aircraft to drop from high altitude, so that much of the supply fell to the besiegers.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The loss of the airfield left a garrison designed around air supply dependent on parachute drops, while the Viet Minh tightened the ring.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 93"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In the Vietnamese study, anti-aircraft fire forced supply aircraft to drop from two to seven thousand metres, so that much of the supply fell to the besiegers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3189"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Late on 7 May, de Castries ordered the fighting to stop. About 10,000 men were taken prisoner; the French ministry states that around 60 per cent of them died in Viet Minh camps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Late on 7 May, de Castries ordered the fighting to stop; Giáp says about ten thousand men surrendered and that the southern sub-sector was taken by midnight.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "pp. 135–136"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French ministry states that a majority of the prisoners died in Viet Minh camps of malnutrition and disease.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Giáp counts fifty-five days and nights of fighting.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 136"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Geneva agreements of July 1954 brought a ceasefire and a temporary division of Vietnam at the 17th parallel, with elections planned for 1956. The United States did not sign the second agreement and backed Ngo Dinh Diem in the South. French rule in Indochina ended.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Geneva agreements brought a ceasefire and a temporary division of Vietnam along a parallel, with elections planned for later.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The United States did not sign the second agreement and backed Ngo Dinh Diem in the South.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
+          },
+          {
+            "text": "French rule in Indochina ended, and Cadeau writes that the shock hastened the political decision to end the war.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A base that depends on a single airfield is only as secure as that airfield. An opponent who can bring supplies to a remote place should not be underestimated, and a commander who sees that his plan is not ready may do better to call off the attack than to keep to the timetable.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A base that depends on a single airfield is only as secure as that airfield.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 93"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "An opponent who can bring supplies to a remote place should not be underestimated, and a commander who sees that his plan is not ready may do better to call off the attack than to keep to the timetable.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3190"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 91–95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The U.S. Office of the Historian counts a four-month siege, from the encirclement; the French ministry dates the battle from the 13 March attack. Navarre's unapproved plan leaves responsibility for the decision open, and Viet Minh losses are historians' estimates. Vietnamese scholarship, represented here by Nguyễn Trọng Minh, explains the defeat through French overconfidence, above all Piroth's belief that Viet Minh guns could not be brought to the valley or survive his counter-battery fire, and credits the Vietnamese artillery; the role of the Chinese advisers in the first plan remains a point of interpretation. Giáp's own account, published in Hanoi for the tenth anniversary by the state Foreign Languages Publishing House, presents the change of plan as his command's judgement and does not mention Chinese advisers; it is the victor's narrative, written in the language of the party and the army, and its figures are not used. The American documents show how fully Dien Bien Phu became a test of alliance politics. By 24 April Bidault told Dulles and Eden in Paris that the base had been a mistake, held for political reasons rather than solid military ones, and that Navarre now saw no alternative to a ceasefire except immediate massive American air support; Eden said Britain was not committed to intervene. The French reports of Chinese advisers and gun crews, passed to Washington on 4 April, are the French government's claims, but they bear on the role of Chinese advisers that Giáp's account leaves out.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The U.S. Office of the Historian counts the siege from the encirclement, while Giáp and the French ministry date the battle from the attack of 13 March.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              },
+              {
+                "source": 3,
+                "locator": "p. 237"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Navarre’s unapproved plan leaves responsibility for the decision open, and Navarre himself argued that Dien Bien Phu was a tactical defeat but a strategic success because it saved Laos and bled the Viet Minh battle corps.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Vietnamese scholarship, represented here by Nguyễn Trọng Minh, explains the defeat through French overconfidence, above all Piroth’s belief that Viet Minh guns could not be brought to the valley or survive his counter-battery fire, and credits the Vietnamese artillery.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 3186–3187"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 91–95"
+            "text": "Giáp’s own account, published in Hanoi for the tenth anniversary by the state Foreign Languages Publishing House, presents the change of plan as his command’s judgement and does not mention Chinese advisers; it is the victor’s narrative, written in the language of the party and the army.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 91–95"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By 24 April Bidault told Dulles and Eden in Paris that the base had been a mistake, held for political rather than solid military reasons, and Eden said Britain was not committed to intervene.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 789"
+              }
+            ]
+          },
+          {
+            "text": "The French reports of Chinese advisers and gun crews, passed to Washington on 4 April, are the French government’s claims, but they bear on the role of Chinese advisers that Giáp’s account leaves out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "doc. 691"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 91–95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The French Ministry of the Armed Forces gives the plan, the course of the siege and its human cost. The U.S. Office of the Historian gives American deliberations and the Geneva settlement. Nguyễn Trọng Minh's article, in Vietnamese, gives the Vietnamese view of the artillery battle, drawing on Giáp's memoirs and on French memoirs and histories; its equipment figures are not used. Giáp's own Dien Bien Phu, in the Hanoi English edition of 1964 on the Internet Archive, gives his reasoning for the change of plan and his account of supply. The documents in Foreign Relations of the United States, 1952–1954, volume XIII, part 1, read in the Office of the Historian's edition, give the American record: National Security Council discussions, Ely's briefing, the meeting with congressional leaders, the French request for air intervention and Dulles's report from Paris.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ivan Cadeau’s article for the French Ministry of the Armed Forces gives the plan, the course of the siege and its human cost, and the U.S. Office of the Historian the American deliberations and the Geneva settlement.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nguyễn Trọng Minh’s article, in Vietnamese, gives the Vietnamese view of the artillery battle, drawing on Giáp’s memoirs and on French memoirs and histories.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 3185–3194"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Giáp’s own Dien Bien Phu, in the Hanoi English edition of 1964 on the Internet Archive, gives his reasoning for the change of plan, his account of the three phases and his communiqués.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 91–136, 236–237"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The documents in Foreign Relations of the United States, 1952–1954, volume XIII, part 1, give the American record: National Security Council discussions, Ely’s briefing, the meeting with congressional leaders, the French request for air intervention and Dulles’s report from Paris.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "docs. 499, 626, 686, 691, 705, 789"
+              }
+            ]
           }
         ]
       }
@@ -1420,230 +3329,571 @@
       {
         "title": "The Three Kingdoms and Western Jin: A History of China in the Third Century AD – I (East Asian History 1, 1991)",
         "url": "https://openresearch-repository.anu.edu.au/items/d3215751-4afb-433d-a4c3-f47885ec894c",
-        "publisher": "Australian National University (Rafe de Crespigny)"
+        "publisher": "Australian National University (Rafe de Crespigny)",
+        "kind": "scholarship"
       },
       {
         "title": "Battle of Red Cliffs",
         "url": "https://www.worldhistory.org/Battle_of_Red_Cliffs/",
-        "publisher": "World History Encyclopedia (Joshua J. Mark)"
+        "publisher": "World History Encyclopedia (Joshua J. Mark)",
+        "kind": "reference"
       },
       {
         "title": "Excerpts from The Red Cliff, Part I, by Su Shi",
         "url": "https://afe.easia.columbia.edu/ps/china/sushi_redcliff.pdf",
-        "publisher": "Asia for Educators, Columbia University"
+        "publisher": "Asia for Educators, Columbia University",
+        "kind": "primary"
       },
       {
         "title": "Chen Shou, Records of the Three Kingdoms (Sanguozhi) 1, Annals of Emperor Wu (Cao Cao), with Pei Songzhi's commentary, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       },
       {
         "title": "Chen Shou, Records of the Three Kingdoms (Sanguozhi) 54, Biography of Zhou Yu, with Pei Songzhi's commentary, in Classical Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B754",
-        "publisher": "Wikisource (Chinese)"
+        "publisher": "Wikisource (Chinese)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "As Han authority collapsed, regional warlords fought for control. By 208 Cao Cao held the North China plain and turned south against Liu Biao, Governor of Jing province, and Sun Quan, who controlled the lower Yangzi.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 7–8"
+            "text": "As Han authority collapsed, regional warlords fought for control, and Cao Cao, holding the emperor at his court, defeated his rivals one by one until he held the North China plain.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "p. 7"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "De Crespigny dates the campaign to 208, when Cao Cao turned south against Liu Biao, Governor of Jing province, and Sun Quan, who controlled the lower Yangzi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 7"
+              }
+            ]
+          },
+          {
+            "text": "Sun Quan had succeeded his brother Sun Ce at eighteen, and early in 208 destroyed Liu Biao’s commander Huang Zu near present-day Wuhan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "De Crespigny notes that when the Later Han was founded, control of the North China plain had decided the civil war, and in 208 most people, including Cao Cao's opponents, expected the pattern to repeat. When Liu Biao died that autumn, his successor Liu Zong surrendered Jing province.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 7–8"
+            "text": "De Crespigny notes that when the Later Han was founded, control of the North China plain had decided the civil war, and in 208 most people, including Cao Cao’s opponents, expected the pattern to repeat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 7"
+              }
+            ]
+          },
+          {
+            "text": "When Liu Biao died that autumn, his successor Liu Zong surrendered Jing province, and Cao Cao took over its government.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
+          },
+          {
+            "text": "Zhou Yu’s biography says that at Sun Quan’s court most advisers urged submission, arguing that Cao Cao now shared the Yangzi defences with them after taking Liu Biao’s fleet.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Cao Cao occupied the naval base at Jiangling and called on Sun Quan to surrender. De Crespigny suggests he probably saw the advance as an armed reconnaissance that he could abandon if it failed. Sun Quan sent troops forward to test Cao Cao's strength while keeping a reserve with which to negotiate.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 8–9"
+            "text": "Cao Cao occupied the naval base at Jiangling and called on Sun Quan to surrender.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 8–9"
+              }
+            ]
+          },
+          {
+            "text": "De Crespigny suggests he probably saw the advance as an armed reconnaissance that he could abandon if it failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "Sun Quan sent troops forward under Zhou Yu to test Cao Cao’s strength while keeping a reserve with which to negotiate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies met at the Red Cliffs on the Yangzi, between present-day Wuhan and Yueyang. The northern troops were unused to southern waterways and marshland. The precise site remains debated; the cliff where Su Shi's boat party of 1082 took place was only traditionally identified with the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "The armies met at the Red Cliffs on the Yangzi, between present-day Wuhan and Yueyang.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The northern troops were unused to southern waterways and marshland.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "The precise site remains debated; the cliff where Su Shi’s boat party of 1082 took place was only traditionally identified with the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sun Quan's power was a fraction of what Cao Cao could mobilize, but his Yangzi navy was experienced and locally superior. Zhou Yu commanded Sun Quan's forces alongside Liu Bei. Much of Cao Cao's fleet had served Liu Biao, and its loyalty was uncertain. Cao Cao's claim of about 800,000 men is not credible.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 8–9"
+            "text": "Sun Quan’s power was a fraction of what Cao Cao could mobilize, but his Yangzi navy was experienced and had established its local superiority.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Zhou Yu and Cheng Pu commanded Sun Quan’s forces alongside Liu Bei.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "Much of Cao Cao’s army and all of his fleet had served Liu Biao, and their loyalty was uncertain.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "Cao Cao’s letter spoke of eight hundred thousand men by water and land; Zhou Yu, in a speech quoted from the Jiangbiao zhuan, reckoned his northerners at no more than a hundred and fifty or sixty thousand, with seventy or eighty thousand of Liu Biao’s men.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "commentary, Jiangbiao zhuan"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Liu Bei tried to hold a line on the Yangzi but was caught and heavily defeated, and turned to Sun Quan. His lieutenant Guan Yu had saved much of the Jing fleet. The allies and Cao Cao's forces then faced each other across the river for several days.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 8–9"
+            "text": "Liu Bei tried to hold a line on the Yangzi but was caught and heavily defeated, and turned to Sun Quan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
+          },
+          {
+            "text": "His lieutenant Guan Yu had saved much of the Jing fleet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
+          },
+          {
+            "text": "The allies and Cao Cao’s forces then faced each other across the river for a few days.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Cao Cao took over Jing province in autumn 208 and pursued Liu Bei eastward with his army and new fleet. At the Red Cliffs his first attack was driven back. Zhou Yu's biography in the Records of the Three Kingdoms says Cao Cao's army was already sick, fell back to the north bank after the first clash and lay with its ships bow to stern, while Zhou Yu held the south bank. His officer Huang Gai proposed burning them: warships were packed with brushwood soaked in oil, covered with curtains and flagged, and Huang Gai wrote to Cao Cao offering to surrender. With light boats tied behind, the fireships sailed across as Cao Cao's men watched for the defectors, were set alight together, and in a strong wind the fire spread to the camps on the shore; many men and horses were burned or drowned. Cao Cao abandoned his position and retreated, leaving garrisons. The following year Zhou Yu captured Jiangling.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 8–9"
+            "text": "Zhou Yu’s biography dates Cao Cao’s entry into Jing province to the ninth month, and he pursued Liu Bei eastward with his army and new fleet.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At the Red Cliffs his first attack was driven back, and the biography says his army, already sick, fell back to the north bank and lay with its ships bow to stern, while Zhou Yu held the south bank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "His officer Huang Gai proposed burning them: several dozen warships were packed with brushwood soaked in oil, covered with curtains and flagged, and Huang Gai wrote to Cao Cao offering to surrender.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
+          },
+          {
+            "text": "With light boats tied behind, the fireships sailed across as Cao Cao’s men watched for the defectors, were set alight together, and in a strong wind the fire spread to the camps on the shore; many men and horses were burned or drowned.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
+          },
+          {
+            "text": "Cao Cao abandoned his position and retreated, leaving Cao Ren to hold Jiangling, which Zhou Yu captured the following year.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "After debate at his headquarters, Sun Quan chose to fight rather than surrender; a speech quoted in Pei Songzhi's commentary to Zhou Yu's biography has him tell Zhou Yu that if things went badly he should fall back and Sun Quan would fight Cao Cao himself. Zhou Yu used the wind for a fire attack, a common weapon of the time, and accepted Huang Gai's plan of a feigned surrender to bring the fireships close. Cao Cao chose to withdraw rather than fight on.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "After debate at his headquarters, Sun Quan chose to fight rather than surrender; a speech quoted in Pei Songzhi’s commentary has him tell Zhou Yu that if things went badly he should fall back and Sun Quan would fight Cao Cao himself.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 4,
+                "locator": "commentary, Jiangbiao zhuan"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "commentary"
+            "text": "Zhou Yu used the wind for a fire attack, a common weapon of the time, and accepted Huang Gai’s plan of a feigned surrender to bring the fireships close.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
+          },
+          {
+            "text": "Cao Cao chose to withdraw rather than fight on.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 3,
+                "locator": "annals, Jian’an 13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The fire attack struck an army already worn by forced marches, sickness and uncertain loyalties. A setback became a retreat because Cao Cao's force was not fit for a prolonged river campaign.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "The fire attack struck an army already worn by forced marches, sickness and uncertain loyalties.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "A setback became a retreat because Cao Cao’s force was not fit for a prolonged river campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Cao Cao retreated north. The allies, in de Crespigny's words, enhanced their victory with tales of slaughter, and Zhou Yu took Jiangling the next year. Cao Cao's own annals record only that he fought Liu Bei at the Red Cliffs without success, that a great plague killed many of his officers and men, and that he withdrew; Pei Songzhi's commentary quotes a later account of the retreat by the Huarong road, where weakened soldiers laying brushwood across the mud were trampled by the horsemen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "Cao Cao retreated north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The allies, in de Crespigny’s words, enhanced their victory with tales of slaughter.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Cao Cao’s own annals record only that he fought Liu Bei at the Red Cliffs without success, that a great plague killed many of his officers and men, and that he withdrew.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "annals, Jian’an 13"
+              }
+            ]
+          },
+          {
+            "text": "Pei Songzhi’s commentary quotes a later account of the retreat by the Huarong road, where weakened soldiers laying brushwood across the mud were trampled by the horsemen.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "commentary, Shanyang gong zaiji"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The south kept naval control of the middle Yangzi, and later northern attempts to break the river defences failed. De Crespigny judges that the campaign proved to be the last chance for many years to reunite the empire, opening the way to the Three Kingdoms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "The south kept naval control of the middle Yangzi, and later northern attempts to break the river defences failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "De Crespigny judges that the campaign proved to be the last chance for many years to reunite the empire, opening the way to the Three Kingdoms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Control of a great river and skill on it could offset a large difference in overall strength. An advance meant as a probe can still decide a war if it fails.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "Control of a great river and skill on it could offset a large difference in overall strength.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 8–9"
+              }
+            ]
+          },
+          {
+            "text": "An advance meant as a probe can still decide a war if it fails.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "De Crespigny considers Cao Cao's defeat probably exaggerated and the story embellished by later literature, above all the Romance of the Three Kingdoms (chapters 43–50). The two sides' records already differ. The Wei annals credit Liu Bei, blame plague and do not mention fire; Zhou Yu's biography in the Wu records gives the victory to Zhou Yu and Huang Gai's fireships. Pei Songzhi's fifth-century commentary adds a letter in which Cao Cao told Sun Quan that, with plague in his army, he had burned his own ships and withdrawn, leaving Zhou Yu an undeserved reputation, and notes that the plan to resist began with Lu Su rather than Zhou Yu. Huang Gai's feigned surrender is therefore in the earliest history, not only in later fiction, while the chained fleet of the Romance goes beyond the biography's ships lying bow to stern. The commentary's anecdotes come from later works and are treated as tradition.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9 n. 24"
+            "text": "De Crespigny considers Cao Cao’s defeat probably exaggerated and the story embellished by later literature, above all the Romance of the Three Kingdoms, chapters 43–50.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9 n. 24"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The two sides’ records already differ: the Wei annals credit Liu Bei, blame plague and do not mention fire, while Zhou Yu’s biography in the Wu records gives the victory to Zhou Yu and Huang Gai’s fireships.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "annals, Jian’an 13"
+              },
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Pei Songzhi’s fifth-century commentary adds a letter in which Cao Cao told Sun Quan that, with plague in his army, he had burned his own ships and withdrawn, leaving Zhou Yu an undeserved reputation, and notes that the plan to resist began with Lu Su rather than Zhou Yu.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "commentary"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Huang Gai’s feigned surrender is therefore in the earliest history, not only in later fiction, while the lashed-together fleet of popular accounts goes beyond the biography’s ships lying bow to stern.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "biography"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The commentary’s anecdotes come from later works and are treated as tradition.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "commentary"
+              },
+              {
+                "source": 3,
+                "locator": "commentary, Shanyang gong zaiji"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The main historical accounts are the annals of Cao Cao and the biography of Zhou Yu in Chen Shou's Records of the Three Kingdoms (Sanguozhi), with Pei Songzhi's commentary, read in the Classical Chinese text on Wikisource. De Crespigny's history is the principal modern source; World History Encyclopedia reflects the popular tradition, and Su Shi's essay shows how the battle was remembered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9 n. 24"
+            "text": "The main historical accounts are the annals of Cao Cao and the biography of Zhou Yu in Chen Shou’s Records of the Three Kingdoms (Sanguozhi), with Pei Songzhi’s commentary, read in the Classical Chinese text on Wikisource.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "annals, Jian’an 13"
+              },
+              {
+                "source": 4,
+                "locator": "biography"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "De Crespigny’s history is the principal modern source; World History Encyclopedia reflects the popular tradition, and Su Shi’s essay shows how the battle was remembered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 7–9"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       }

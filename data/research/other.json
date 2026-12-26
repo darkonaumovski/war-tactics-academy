@@ -8538,248 +8538,691 @@
       {
         "title": "Battle of Breitenfeld",
         "url": "https://www.britannica.com/event/Battle-of-Breitenfeld",
-        "publisher": "Encyclopaedia Britannica (Jacob F. Field)"
+        "publisher": "Encyclopaedia Britannica (Jacob F. Field)",
+        "kind": "reference"
       },
       {
         "title": "History of Europe: The crisis of the war, 1629–35",
         "url": "https://www.britannica.com/topic/history-of-Europe/The-crisis-of-the-war-1629-35",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Breitenfeld (Encyclopædia Britannica, 1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Breitenfeld",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Battle of Breitenfeld, 17 September 1631",
         "url": "https://www.historyofwar.org/articles/battles_breitenfeld.html",
-        "publisher": "History of War (J. Rickard)"
+        "publisher": "History of War (J. Rickard)",
+        "kind": "reference"
       },
       {
         "title": "Theodore Ayrault Dodge, Gustavus Adolphus (Boston and New York: Houghton, Mifflin, 1895)",
         "url": "https://archive.org/details/gustavusadolphu00dodggoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Gustav II Adolf of Sweden fought Poland through the 1620s for land on the Baltic. After the Truce of Altmark in 1629 he landed near Stralsund on 6 July 1630. That summer the emperor's Catholic allies forced the dismissal of Wallenstein and the reduction of his army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Gustav II Adolf of Sweden had fought Poland before he landed in Pomerania and began his German war.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              },
+              {
+                "source": 4,
+                "locator": "p. 168"
+              }
+            ]
+          },
+          {
+            "text": "Dodge notes that the emperor’s princes, meeting at Ratisbon, forced the dismissal of Wallenstein, whose troops had plundered friend and foe alike.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 179–180"
+              }
+            ]
+          },
+          {
+            "text": "Through the winter and spring of 1631 Gustavus manoeuvred against Tilly while Magdeburg held out, until its fall.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The emperor and his allies refused concessions on the Edict of Restitution, which drove reluctant German Protestants towards Sweden, whose army grew with French and Dutch subsidies. The sack of Magdeburg in May 1631 had dashed Protestant hopes. On 15 September the Swedish army joined that of the Electorate of Saxony.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Tilly invaded Saxony and took Leipzig, the elector John George, driven to desperation, made an offensive and defensive treaty with Gustavus and put the Saxon army at his disposal.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 244"
+              },
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The king agreed to drive the imperialists from Saxony, and the Swedish army crossed the Elbe at Wittenberg to join the Saxons.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
+          },
+          {
+            "text": "Dodge remarks that had Brandenburg and Saxony joined him a year earlier, much more might have been accomplished.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 251"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Gustavus wanted a victory that would persuade other Protestant states to join him. Tilly, who had just taken Leipzig, intended according to Rickard to wait for reinforcements, but his deputy Pappenheim pressed for battle. Dodge, in his military history of Gustavus, likewise has Tilly meaning to wait behind the Elster and the Saale for reinforcements, and Pappenheim and most of the generals urging battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Gustavus wanted a victory that would bring the hesitant Protestant states over to him, and a council of war determined on attack.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 244"
+              },
+              {
+                "source": 4,
+                "locator": "p. 270"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Tilly, who had just taken Leipzig, meant to wait for reinforcements, Rickard writes, but his deputy Pappenheim pressed for battle.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge likewise says Tilly’s original intention was to stand on the defensive behind the Elster and the Saale until his lieutenants arrived, while Pappenheim urged him to crush the Protestants’ spirit by beating them in battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 257"
+              },
+              {
+                "source": 4,
+                "locator": "p. 258"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies met on a plain near the village of Breitenfeld, north of Leipzig. The 1911 Britannica describes a low east–west ridge between Göbschelwitz and Breitenfeld, held by the imperialists, with the allies opposite beyond villages along the Loberbach stream.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battlefield, north of Leipzig, is a low ridge running east and west between Göbschelwitz and Breitenfeld, and the imperialists held its crest.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Opposite them, behind a group of villages on the Loberbach stream, lay the Swedes, with the Saxons on their left.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
+          },
+          {
+            "text": "The gentle slope between the Loberbach and Tilly’s line had no obstacle but the villages, through which the Swedes defiled slowly before forming up beyond them.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
+          },
+          {
+            "text": "Dodge says a south-west wind blew dust over a plain parched by long drought.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Britannica gives 23,000 Swedes and 16,000 Saxons against Tilly's 35,000, and Swedish guns outnumbering imperial guns 51 to 27. The 1911 edition gives about 22,000 Swedes, 15,000 Saxons and at least 32,000 imperialists; Rickard gives 42,000 allies against 36,000. The Saxons were commanded by their elector with Arnim; Pappenheim and Fürstenberg led Tilly's cavalry wings. Dodge gives Tilly 32,000 to 40,000 men in seventeen large battalia of 1,500 to 2,000 men, a quarter of the army cavalry, and credits him with 26 guns; he describes Tilly, aged 72, cheered by his men as \"Father Tilly\". Leaving out the Saxons, whom he counts only a source of weakness, Dodge judges the king heavily outnumbered.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The eleventh-edition Britannica gives at least 32,000 imperialists against 22,000 Swedes and 15,000 Saxons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge says the Swedish official list had 26,800 men in line, that the joint forces may have been 45,000, and that Tilly had from 32,000 to 40,000 men, a quarter of them cavalry.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 253"
+              },
+              {
+                "source": 4,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Rickard gives the allies the larger army; Dodge, counting out the Saxons as a source of weakness, judges the king heavily outnumbered.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Saxons were commanded by their elector with Arnim, and Pappenheim and Fürstenberg led Tilly’s cavalry wings.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 259"
+              }
+            ]
+          },
+          {
+            "text": "Dodge describes Tilly, aged seventy-two, cheered by his men as “Father Tilly”, and credits him with only twenty-six guns, the number the Swedes reported capturing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 258"
+              },
+              {
+                "source": 4,
+                "locator": "p. 259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Tilly drew up his infantry in large blocks with cavalry on the wings and artillery in front. Gustavus formed two lines with a reserve, mixing pikemen and musketeers in smaller units and attaching musketeers to his cavalry. The raw Saxon army, formed like Tilly's, stood separately on the Swedish left. Dodge describes the Swedish infantry firing three ranks deep, small bodies of \"commanded musketeers\" posted between the cavalry squadrons, Torstenson's reserve artillery on the left centre, and the brigades of Hepburn, Vitzthum and Thurn in the second line. After crossing the Loberbach, he says, Gustavus moved well to his right so that the dust, blown by a south-west wind over a plain parched by drought, would hamper him less.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Tilly drew up his army in a continuous line, with the infantry in heavy battalions in the centre, the cavalry on the wings and the heavy artillery massed in front.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Gustavus formed two lines and a reserve, with each brigade divided into small handy bodies of pikemen and musketeers and parties of musketeers attached to the cavalry.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Saxons, ranged like Tilly’s army in heavy masses, stood on the Swedish left.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 261"
+              }
+            ]
+          },
+          {
+            "text": "Dodge describes the Swedish infantry firing three ranks deep, the commanded musketeers between the cavalry squadrons, Torstenson’s reserve artillery on the left centre, and the brigades of Hepburn, Vitzthum and Thurn in the second line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 256"
+              },
+              {
+                "source": 4,
+                "locator": "p. 260"
+              },
+              {
+                "source": 4,
+                "locator": "p. 261"
+              },
+              {
+                "source": 4,
+                "locator": "p. 264"
+              }
+            ]
+          },
+          {
+            "text": "After crossing the Loberbach, he says, Gustavus moved well to his right so that the dust would hamper him less.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "An artillery exchange ran from noon to about 2 p.m. Pappenheim's cavalry then attacked the Swedish right and was driven off. The imperial right broke the Saxons, who fled the field. Tilly's infantry turned on the exposed Swedish left, which re-formed to meet it. About 5 p.m. Gustavus counterattacked, and imperial resistance ended at dusk. In Dodge's account Pappenheim, impatient after hours under the Swedish guns, led his 5,000 horse against Banér without orders, trying to edge round the Swedish right; the musketeers among the Swedish cavalry broke the charges, seven of them by Dodge's count, and Tilly is said to have cried out at once that Pappenheim had robbed him of his honour and his glory. Fürstenberg and Isolani routed the Saxons within half an hour, the elector fled to Eilenburg and the Swedish baggage train panicked. As Tilly's infantry obliqued to its right, Horn wheeled the Swedish left with Vitzthum's and Hepburn's brigades to face it, Gustavus led four cavalry regiments to take the imperial guns, and Torstenson turned his own artillery on the imperial mass; the fighting along the Düben road lasted until the rout at nightfall.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle opened with artillery, and Dodge has Pappenheim, impatient after hours under the Swedish guns, lead his five thousand horse against Banér on the Swedish right without orders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 257"
+              },
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The eleventh-edition Britannica puts Pappenheim’s charge at 2 p.m. and has him swing round against the Swedish right flank, where the Swedes of both lines wheeled up and drove his horse off the field.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dodge says the commanded musketeers broke the charges, seven of them by his count, and that Tilly cried out that Pappenheim had robbed him of his honour and his glory.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 263"
+              },
+              {
+                "source": 4,
+                "locator": "p. 264"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Fürstenberg routed the Saxons within half an hour, and the elector fled to Eilenburg.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 265"
+              }
+            ]
+          },
+          {
+            "text": "As Tilly’s infantry obliqued to its right against the open Swedish left, Horn wheeled his wing to meet it, and the king drew Vitzthum’s and Hepburn’s brigades from the second line to sustain it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 266"
+              }
+            ]
+          },
+          {
+            "text": "Gustavus then led four cavalry regiments up the slope to take the imperial guns, Torstenson swung his reserve artillery round, and Tilly was in full retreat before sunset.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 267"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Gustavus kept his lines apart from the Saxons and held a second line and reserve. When the Saxons fled, he used them to form a new left flank instead of retreating. His right wing then wheeled, captured Tilly's guns and turned them on the imperial infantry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Gustavus kept a second line and a reserve, which let him form a new left flank when the Saxons fled instead of retreating.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 266"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "His right wing, having disposed of Pappenheim, wheeled round on to the ground the imperial infantry had left, seized Tilly’s guns and enfiladed the new imperial line.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dodge credits the king’s eye for the moment to order the manoeuvre needed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 270"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Saxon collapse seemed to open the Swedish flank, but the Swedish formation could change front quickly while Tilly's large blocks could not. The loss of the imperial artillery to the counterattack turned a stalemate into a rout.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Saxon collapse seemed to open the Swedish flank, but the Swedes in their light formation changed front quickly and easily to meet Tilly.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The capture of the imperial artillery, turned against Tilly’s infantry, ended its attack.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 267"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dodge’s verdict is that activity had proved superior to weight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 257"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The imperial army fled at dusk, with Tilly badly wounded; Rickard credits Pappenheim's cavalry with covering the retreat. Many of the imperial troops who surrendered, mostly mercenaries, enlisted with the Swedes. Dodge puts the imperial losses at 7,000 killed and 6,000 wounded or captured, with all the artillery, 90 colours and the baggage, and the Swedish at no more than 2,100. Tilly, three times wounded, escaped to Halle and then Halberstadt; in the pursuit, Dodge says, 3,000 prisoners were taken at Merseburg, Halle was occupied, and the imperial garrison of Leipzig surrendered on 23 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The imperial army fled at dusk, with Tilly thrice wounded, and Rickard credits Pappenheim’s cavalry with covering the retreat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 257"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The eleventh-edition Britannica estimates Tilly’s losses at 7,000 killed and wounded and almost as many prisoners, the Swedes’ at about 2,000 and the Saxons’ at over 4,000.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge puts the imperial losses at 7,000 killed and 6,000 wounded and captured, with all the artillery, ninety flags and the whole train, and the Swedish at no more than 2,100 killed and wounded.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 268"
+              },
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
+          },
+          {
+            "text": "Tilly escaped to Halle and then Halberstadt; in the pursuit, Dodge says, three thousand prisoners were taken at Merseburg on 19 September, Halle was occupied on the 21st and the imperial garrison of Leipzig surrendered on the 23rd.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "It was the first major Protestant victory of the war. The Swedes overran much of central Germany and Bohemia over the winter of 1631–32 and occupied Bavaria the next summer. Gustavus was hailed as the Lion of the North and drew several Protestant states into alliance, before dying at Lützen in November 1632.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Gustavus was at once recognised as the Protestant hero, and those who had looked askance at him were loud in his praise.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 270"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Rickard writes that Tilly was soon to lose his command, with the recall of Wallenstein.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "After the battle Tilly withdrew to the Weser, where he recovered his strength rapidly by recruiting.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A coalition army is only as strong as its least reliable part, but reserves and flexible formations can absorb the loss of a wing. Artillery placed forward can be captured and used against its owners.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A coalition army is only as strong as its least reliable part, but reserves and flexible formations can absorb the loss of a wing.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Artillery placed forward can be captured and used against its owners.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
+          },
+          {
+            "text": "Dodge calls Breitenfeld the first great battle of the modern era.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 269"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Force figures vary by several thousand between sources. They also differ on the opening: Britannica says a Swedish outflanking move provoked Pappenheim's charge, while the 1911 edition and Rickard simply have Pappenheim open the fighting. Britannica's verdict that the battle proved linear tactics superior is an interpretation. Dodge partly bridges the two versions of the opening: Gustavus's shift to the right came first, and Pappenheim, without orders, tried to outflank it. He blames Pappenheim for taking control of the battle out of Tilly's hands and notes that Pappenheim afterwards complained he had not been supported, but he credits the result to Swedish mobility and Gustavus's eye for the moment rather than to Tilly's errors, arguing that against a slow line like his own Tilly would probably have won. His figures differ again from the other sources'.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Force figures vary by several thousand between sources, and Dodge notes that even the Swedish records disagree about the Saxons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 4,
+                "locator": "p. 253"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The sources differ on the opening: the eleventh-edition Britannica and Rickard simply have Pappenheim open the fighting, while Dodge puts Gustavus’s shift to the right first and has Pappenheim try, without orders, to outflank it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dodge blames Pappenheim for taking control of the battle out of Tilly’s hands and notes that Pappenheim afterwards complained he had not been supported.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 270"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "But he credits the result to Swedish mobility rather than to Tilly’s errors, arguing that against a heavy line like his own Tilly would doubtless have won.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 270"
+              }
+            ]
+          },
+          {
+            "text": "The eleventh-edition Britannica suggests that Tilly’s centre, despite its depth, must have possessed great manoeuvring power.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's battle article and its history of Europe give the narrative and context, the 1911 Britannica the fullest account of the deployments, and Rickard a concise summary. Theodore Ayrault Dodge's Gustavus Adolphus of 1895 gives the fullest narrative used, with figures and timings attributed to him. No contemporary account was read for this study.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The eleventh-edition Britannica gives a full account of the deployments, and Rickard a concise summary.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Theodore Ayrault Dodge’s Gustavus Adolphus gives the fullest narrative used, with figures and timings attributed to him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 250–271"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "No contemporary account was read for this study.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 4, pp. 492–493"
+              }
+            ]
           }
         ]
       }
@@ -8839,236 +9282,653 @@
       {
         "title": "Battle of Blenheim",
         "url": "https://www.britannica.com/event/Battle-of-Blenheim",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Blenheim (Encyclopædia Britannica, 1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blenheim",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "The Battle of Blenheim, 13 August 1704",
         "url": "https://www.nam.ac.uk/explore/battle-blenheim-13-august-1704",
-        "publisher": "National Army Museum"
+        "publisher": "National Army Museum",
+        "kind": "reference"
       },
       {
         "title": "The Electorate of Bavaria (1623–1806)",
         "url": "https://hdbg.de/geschichte-bayerns/en-02-die-geschichte-04.php",
-        "publisher": "Haus der Bayerischen Geschichte (House of Bavarian History)"
+        "publisher": "Haus der Bayerischen Geschichte (House of Bavarian History)",
+        "kind": "reference"
       },
       {
         "title": "Maximilian II. Emanuel (Ludwig Hüttl, NDB 16, 1990; Karl Theodor von Heigel, ADB 21, 1885)",
         "url": "https://www.deutsche-biographie.de/sfz59368.html",
-        "publisher": "Neue Deutsche Biographie and Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+        "publisher": "Neue Deutsche Biographie and Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In the War of the Spanish Succession (1702–13) a Franco-Bavarian army threatened Vienna and the Austrian position in Germany. To prevent an Austrian collapse, the Duke of Marlborough marched an army from the Low Countries to the Danube, unnoticed by the French, and joined Prince Eugene of Savoy's Austrian army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In the War of the Spanish Succession a Franco-Bavarian army threatened Vienna, and with it the Austrian position in Germany.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "To prevent an Austrian collapse, the Duke of Marlborough marched an army from the Low Countries to the Danube, unnoticed by the French, and joined Prince Eugene of Savoy’s Austrian army.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The Allgemeine Deutsche Biographie judges that the elector of Bavaria had missed his chance the year before, when a quick thrust with Villars’s French army would probably have taken Vienna.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "England, Austria and the Dutch Republic were allied against Louis XIV, while the elector of Bavaria fought on the French side. Losing Vienna would have threatened the alliance itself. The Bavarian side is given by the Neue Deutsche Biographie's article on the elector, Max Emanuel: hoping still for a share of the Spanish inheritance, he allied with France in 1701 and 1702, sought a royal title and sovereign territory, and was told by Louis XIV to win them by conquest within the Empire. He seized the imperial city of Ulm in 1702 to open a link with France, invaded Tyrol in 1703 and was driven out by its militia, and even negotiated for a royal title from the Emperor as the price of changing sides, which Leopold I refused. For France, the alliance was meant to keep the fighting away from its own frontiers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "England, Austria and the Dutch Republic were allied against Louis XIV, while the elector of Bavaria, Max Emanuel, fought on the French side.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Neue Deutsche Biographie says he made a pact with France at Brussels on 9 March 1701, sought a royal title and sovereign territory from the Spanish inheritance, and was told by Louis XIV to win them by conquest within the Empire.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He seized the imperial city of Ulm on 8 September 1702 to open a link with France, invaded Tyrol in June 1703 and was driven out by its militia in July.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
+          },
+          {
+            "text": "He even negotiated for a royal title from the Emperor as the price of changing sides, which Leopold I refused.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
+          },
+          {
+            "text": "For France, the same article says, the alliance with Bavaria was meant to keep the fighting away from its own frontiers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Marlborough and Eugene aimed to save Vienna by defeating the Franco-Bavarian army. Marshal Tallard, expecting them to stay on the defensive to protect Vienna, did not think their slightly smaller army would attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Marlborough and Eugene aimed to save Vienna by defeating the Franco-Bavarian army.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The French and Bavarians, the eleventh-edition Britannica says, were taken somewhat by surprise when the allies came on to attack them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Max Emanuel meant to hold Bavaria and win his royal crown with French help.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Blenheim (now Blindheim) lies on the Danube about 16 km south-west of Donauwörth, where the road to Ulm passes between hills and the marshy river valley. The French front ran along the Nebel stream, covered by the villages of Blenheim, Unterglau and Oberglau, with its left in the hills near Lutzingen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Blenheim (Blindheim) is a village on the left bank of the Danube a few miles below Höchstädt.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The ground between the hills and the marshy valley of the Danube forms a defile through which the main road from Donauwörth led to Ulm, and parallel streams divide the narrow plain into strips.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "The French and Bavarians faced east behind one of these streams, the Nebel, with their right on the Danube, their left in the hills and their front covered by the villages of Oberglau, Unterglau and Blenheim.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "The only good ground for cavalry lay in the centre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Britannica gives about 52,000 British, Dutch and Austrian troops under Marlborough and Eugene against about 60,000 French and Bavarians. The French army was in two nearly independent parts: Tallard commanded the right, and Marshal Marsin and the elector the left, where, the Allgemeine Deutsche Biographie notes, the Bavarians formed the left wing. The elector had won on the same field before, beating an Austrian army at Höchstädt on 20 September 1703.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The eleventh-edition Britannica gives the allied army as 52,000 strong and calls the French and Bavarians somewhat superior in numbers.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French and Bavarians were arrayed in two separate armies: Tallard commanded one and Marsin the other, with the elector commanding his own troops in person on the left.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Allgemeine Deutsche Biographie notes that the elector had won on the same field the year before, beating an Austrian army under Styrum at Höchstädt on 20 September 1703.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Marlborough and Eugene were to attack Tallard and Marsin respectively.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Tallard placed a large force of his best infantry in Blenheim and his cavalry on the wings. The junction between his army and Marsin's was held by cavalry with little infantry support. Marlborough faced Tallard, and Eugene faced Marsin and the elector.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Tallard garrisoned Blenheim with a large force of his best infantry, aided by a battery of 24-pounders.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Each French army had its cavalry on the wings and its foot in the centre, so the centre of the combined line was cavalry from Marsin’s right and Tallard’s left, with only a few battalions in support.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Marsin’s army held Oberglau strongly, with the Bavarian infantry and then the Bavarian cavalry on the extreme left in the hills.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Marlborough formed between Unterglau and Blenheim and waited while Eugene made a difficult march over broken ground on the right.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Marlborough and Eugene joined on 12 August and advanced next morning over broken ground cut by streams. The battle opened about 12:30 p.m. Lord Cutts made two failed assaults on Blenheim while Eugene kept Marsin engaged; the Allgemeine Deutsche Biographie writes that the elector beat off three attacks by Eugene's imperial troops and threw back the Brandenburgers. Marlborough then crossed the Nebel, his cavalry broke the French centre and wheeled against Tallard's wing, and the troops in Blenheim were surrounded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The allies moved off from their camp on 13 August and, after crossing several streams, deployed opposite Blenheim about seven o’clock.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At 12.30 the battle opened: Lord Cutts attacked Blenheim twice, losing a third of his leading British brigade in the first attempt, and both attacks failed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Marlborough then ordered Cutts to watch the village, and an attack on Oberglau failed until he led fresh battalions against it himself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Meanwhile Eugene was closely engaged with the elector; the Allgemeine Deutsche Biographie says the elector beat off three attacks of Eugene’s imperial troops and threw back the Brandenburgers.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
+          },
+          {
+            "text": "Once his whole force was across the Nebel, Marlborough led the cavalry against the French squadrons, which received the charge at the halt and broke.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The allies chose to attack a larger army in a strong position. Cutts's attacks drew more French reserves into Blenheim than Tallard intended. Marlborough made his main effort against the weak centre, helped by a cavalry corps that Eugene lent him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The allies chose to attack an army somewhat larger than their own in a strong position.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Marlborough stopped the costly attacks on Blenheim and concentrated on the centre, while Eugene carried out a holding attack that kept Marsin from reinforcing Tallard.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "For the decisive attack Marlborough formed his force in several lines with the cavalry in front.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The allied cavalry broke through at the junction of the two French armies, separating Marsin from Tallard. With Tallard's infantry packed into Blenheim, his centre had too little to stop the attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The weak junction of the two French armies was exactly where the decision was to be expected, and when the French centre broke a great gap opened through which the allied squadrons poured.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Wheeling to their left, they drove hundreds of fugitives into the Danube, while the infantry packed into Blenheim was cut off.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Tallard was captured and his army almost destroyed, many of its men driven into the Danube. The infantry and dragoons trapped in Blenheim surrendered, while Marsin and the elector withdrew in the dusk. The Bavarian biography credits the elector's composure with keeping the retreat in tolerable order, gathering the scattered troops into a fighting force again and bringing them through the defiles of the Black Forest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Tallard was captured and his army almost annihilated; Marsin’s, though it lost heavily, slipped away in the dusk between Marlborough and Eugene.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Marlborough’s brother, General Churchill, surrounded Blenheim, and twenty-four battalions of infantry and four regiments of dragoons, many of them the finest of the French army, surrendered.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The eleventh-edition Britannica gives the allied losses as 4,500 killed and 7,500 wounded, and says 11,000 French and Bavarians, 100 guns and 200 colours and standards were taken.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "The Allgemeine Deutsche Biographie credits the elector with gathering the scattered remnants into a fighting force again and bringing them through the defiles of the Black Forest.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The battle saved Vienna, preserved the alliance and knocked Bavaria out of the war. Britannica calls it the first major defeat of a French army in over 50 years. It began a lasting partnership between Marlborough and Eugene, and Queen Anne rewarded Marlborough with the manor of Woodstock and funds for Blenheim Palace. For Bavaria, the House of Bavarian History records, the elector fled into exile in the Netherlands, the country was occupied by Austrian troops, many Bavarians died in an abortive uprising, and Max Emanuel recovered his electorate only in 1714; the Neue Deutsche Biographie adds that he was placed under the ban of the Empire in 1706.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle saved Vienna, and the National Army Museum says it began a partnership between Marlborough and Eugene that resisted Louis XIV’s attempts to extend his claims.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Queen Anne granted Marlborough the royal manor of Woodstock and funds for Blenheim Palace, which the eleventh-edition Britannica says was erected by Parliament.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Max Emanuel fled by way of Strasbourg to the Netherlands, and the Neue Deutsche Biographie says Bavaria remained under imperial administration for ten years.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The House of Bavarian History adds that many Bavarians died in an abortive uprising against the Austrian occupation.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The Emperor Joseph I placed the elector under the ban of the Empire on 29 April 1706.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Allied commanders who coordinated closely could defeat a larger army whose two halves fought almost separately. Attacks that pin an enemy's strongpoints can draw away the reserves needed elsewhere.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Allied commanders who coordinated closely could defeat an army whose two halves fought almost separately.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "Attacks that pin an enemy’s strongpoints can draw away the reserves needed elsewhere.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
+          },
+          {
+            "text": "The French war plan, to fight in Germany rather than on France’s frontiers, failed with the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Figures differ: the 1911 Britannica calls the French only somewhat superior in numbers, and the battalions trapped in Blenheim are given as about 23 or 24. The National Army Museum lists Prussians in the alliance, while Britannica names British, Dutch and Austrian troops; the House of Bavarian History names troops from Britain, Holland, Denmark, Prussia, Hanover and Hesse. In German the battle is the (second) battle of Höchstädt. The Allgemeine Deutsche Biographie, written in 1885, says Marlborough's storming of Blindheim decided the defeat of the French centre, whereas Britannica describes the village holding out until it was surrounded and the decision falling in the centre beside it; the same article quotes a historian's praise of the elector's leadership in the retreat, an admiring judgement. Verdicts such as ending the illusion of French invincibility are judgments.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Figures differ: the eleventh-edition Britannica calls the French only somewhat superior in numbers, and no French total is given in the sources read.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The National Army Museum lists the British, Austrians, Dutch and Prussians in the alliance, while the House of Bavarian History names troops from Britain, Holland, Denmark, Prussia, Hanover and Hesse.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In German the battle is the (second) battle of Höchstädt, and the eleventh-edition Britannica notes that the English name distinguishes it from the battle on the same ground the year before.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Allgemeine Deutsche Biographie says Marlborough’s storming of Blindheim decided the defeat of the French centre, whereas the eleventh-edition Britannica has the village holding out until it was surrounded and the decision falling in the centre beside it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The same biography quotes a historian’s praise of the elector’s leadership in the retreat, an admiring judgement.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
+          },
+          {
+            "text": "The National Army Museum’s view that Blenheim destroyed the illusion of French invincibility is a judgement.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the main narrative and the 1911 edition the timings and deployments. The National Army Museum's page interprets John Wootton's painting, made about 40 years after the battle. The House of Bavarian History and the Neue Deutsche Biographie and Allgemeine Deutsche Biographie articles on Max Emanuel, in German, give the Bavarian side: the elector's aims, his part in the battle and the occupation of Bavaria. No contemporary account was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The eleventh-edition Britannica gives the fullest narrative used, with the timings and deployments.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The National Army Museum’s page interprets John Wootton’s painting of the battle, made decades afterwards.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The House of Bavarian History and the Neue Deutsche Biographie and Allgemeine Deutsche Biographie articles on Max Emanuel, in German, give the Bavarian side: the elector’s aims, his part in the battle and the occupation of Bavaria.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "NDB 16, pp. 480–485"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 21, pp. 22–27"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "No contemporary account was read.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 4, pp. 57–58"
+              }
+            ]
           }
         ]
       }
@@ -9128,240 +9988,756 @@
       {
         "title": "Saratoga National Historical Park (NPS Historical Handbook No. 4, 1950, revised 1959)",
         "url": "https://www.npshistory.com/handbooks/historical/4/hh4toc.htm",
-        "publisher": "National Park Service (via NPS History)"
+        "publisher": "National Park Service (via NPS History)",
+        "kind": "official"
       },
       {
         "title": "French Alliance, French Assistance, and European Diplomacy during the American Revolution, 1778–1782",
         "url": "https://history.state.gov/milestones/1776-1783/french-alliance",
-        "publisher": "Office of the Historian, U.S. Department of State"
+        "publisher": "Office of the Historian, U.S. Department of State",
+        "kind": "official"
       },
       {
         "title": "A State of the Expedition from Canada, as Laid before the House of Commons (1780)",
         "url": "https://archive.org/details/stateofexpeditio00burg",
-        "publisher": "Internet Archive (John Burgoyne; University of Pittsburgh copy)"
+        "publisher": "Internet Archive (John Burgoyne; University of Pittsburgh copy)",
+        "kind": "primary"
       },
       {
         "title": "The Saratoga Campaign",
         "url": "https://www.battlefields.org/learn/articles/saratoga-campaign",
-        "publisher": "American Battlefield Trust (Mark Maloy, 2021)"
+        "publisher": "American Battlefield Trust (Mark Maloy, 2021)",
+        "kind": "reference"
       },
       {
         "title": "Max von Eelking, Memoirs, and Letters and Journals, of Major General Riedesel during his Residence in America, trans. William L. Stone, vol. 1 (Albany: J. Munsell, 1868)",
         "url": "https://archive.org/details/memoirslettersjo01eelkuoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "John Burgoyne proposed, and the King and Cabinet approved, a plan for 1777: Burgoyne would march south from Canada and Sir William Howe north from New York to meet at Albany, while Barry St. Leger moved east along the Mohawk from Oswego.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The British Plan of 1777"
+            "text": "The Hudson–Champlain valley, the handbook explains, had long been a strategic highway between Canada and New York.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The British Plan of 1777"
+              }
+            ]
+          },
+          {
+            "text": "John Burgoyne proposed, and the King and Cabinet approved, a plan for 1777: Burgoyne would march south from Canada and Sir William Howe north from New York to meet at Albany, while Barry St. Leger moved east along the Mohawk from Oswego.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The British Plan of 1777"
+              }
+            ]
+          },
+          {
+            "text": "Control of that route would cut New England off from the other colonies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The British Plan of 1777"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Control of the Hudson–Champlain route would cut New England off from the other colonies. But Howe moved against Philadelphia instead. Maloy writes that Germain approved both Burgoyne's plan and Howe's and communicated them poorly, and the handbook says the order for Howe to cooperate was apparently never sent. Burgoyne himself, as he later told the House of Commons, understood his orders as precise: to force a junction with Howe.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The British Plan of 1777; Retreat and Surrender"
+            "text": "But Howe moved against Philadelphia instead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The British Plan of 1777"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Narrative"
+            "text": "Maloy writes that Germain approved both Burgoyne’s plan and Howe’s and communicated them poorly, and the handbook says the order for Howe to cooperate, though prepared, was apparently never mailed.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Burgoyne himself told the House of Commons that his orders were precise: to force a junction with Howe.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Burgoyne aimed to reach Albany. The Americans aimed to stop him at Bemis Heights, where their line blocked the river road south.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Battle of Bennington; The American Line"
+            "text": "Burgoyne was directed, the handbook quotes, to proceed with all expedition to Albany and put himself under Howe’s command.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Burgoyne Campaign"
+              }
+            ]
+          },
+          {
+            "text": "The Americans aimed to stop him at Bemis Heights, where their line blocked the river road south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The American Line"
+              }
+            ]
+          },
+          {
+            "text": "Burgoyne later argued that once Clinton moved against the Highlands, Gates would be dislodged or weakened and his own way to Albany would open.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Bluffs, ravines and heavy forest covered the ground in 1777. The American line, designed by Thaddeus Kościuszko, was anchored on the river bluffs and left only a narrow corridor along the river. The woods north of it hindered coordinated attacks and the use of artillery.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The American Line; Guide to the Park"
+            "text": "Bluffs, ravines and heavy forest covered the ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The American Line"
+              }
+            ]
+          },
+          {
+            "text": "The American line, laid out by the Polish engineer Thaddeus Kościuszko, was anchored on the river bluffs and left only a narrow corridor along the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The American Line"
+              }
+            ]
+          },
+          {
+            "text": "Arnold argued that the forest north of it would hinder coordinated British attacks and the use of artillery.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              }
+            ]
+          },
+          {
+            "text": "Burgoyne said that after the first battle the thickness of the woods made it impossible to see any part of the American position.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 16"
+              },
+              {
+                "source": 2,
+                "locator": "p. 17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The handbook gives Burgoyne about 9,400 men at the start, about half British and half German with several hundred Canadians, Loyalists and Native allies, but elsewhere about 8,500. Horatio Gates replaced Philip Schuyler on 19 August, and his army grew from about 3,000 to 9,000 at Bemis Heights, with Daniel Morgan's riflemen in Benedict Arnold's division.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Burgoyne Campaign; Retreat of the Americans; The American Line"
+            "text": "The handbook says Burgoyne embarked from St. Johns on 17 June 1777 with about 9,400 men, about half British and half German with several hundred Canadians, Loyalists and Native allies, but elsewhere gives him about 8,500.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Burgoyne Campaign"
+              },
+              {
+                "source": 0,
+                "locator": "Retreat of the Americans"
+              }
+            ]
+          },
+          {
+            "text": "Burgoyne’s own state of the army on 1 July gives 3,724 British and 3,016 German rank and file.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 8"
+              }
+            ]
+          },
+          {
+            "text": "Horatio Gates replaced Philip Schuyler on 19 August, and the American army grew from about 3,000 men to 9,000 at Bemis Heights.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The American Line"
+              }
+            ]
+          },
+          {
+            "text": "Daniel Morgan’s riflemen and Dearborn’s light infantry served in Benedict Arnold’s wing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The American Line"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Burgoyne crossed the Hudson at Saratoga on 13 September, cutting his communications with Canada. On 19 September he advanced in three columns: Simon Fraser on the right, Burgoyne in the centre and Friedrich Riedesel on the river road with the artillery and baggage. Max von Eelking's life of Riedesel, built on the general's journal and that of the Brunswick officers, gives the columns of 19 September: Brigadier Hamilton's centre of the 9th, 20th, 21st and 62nd, with Burgoyne; Fraser's right with Breymann's grenadiers and light infantry; and Riedesel's left, with the Germans, the heavy artillery and the baggage, on the river road, where bridges had to be built as the column went. The advance began at eleven at a signal gun.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Battle of Bennington; The Battle of September 19"
+            "text": "Burgoyne crossed the Hudson at Saratoga on 13 September, cutting his communications with Canada.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of Bennington"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 19 September he advanced in three columns: Simon Fraser on the right, Burgoyne in the centre and Friedrich Riedesel on the river road with the artillery and baggage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              },
+              {
+                "source": 4,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "Eelking’s life of Riedesel gives Brigadier Hamilton’s centre as the 9th, 20th, 21st and 62nd Regiments with six six-pounders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 144"
+              }
+            ]
+          },
+          {
+            "text": "The advance began at eleven at a signal gun, and on the river road Riedesel’s column had to build bridges as it went.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 145"
+              },
+              {
+                "source": 4,
+                "locator": "p. 146"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Burgoyne took Ticonderoga in early July, struck the American rear guard at Hubbardton and fought a sharp action at Fort Anne, but needed until 30 July to reach Fort Edward. In the west, St. Leger besieged Fort Stanwix and, after the fight at Oriskany, withdrew when his Native allies left him. A raid for supplies was defeated at Bennington on 16 August. On 19 September the British held the field at Freeman's Farm at heavy cost. On 7 October a British reconnaissance in force was defeated, and on 17 October Burgoyne surrendered. In Eelking's account the 7 October attack fell first on Acland's grenadiers on the British left at about four, then on Specht's 300 Germans in the centre, whose right was exposed when Lord Balcarres's light infantry was ordered elsewhere by a misunderstanding; Burgoyne then ordered a retreat to the great redoubt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Burgoyne Campaign to Retreat and Surrender"
+            "text": "Burgoyne took Ticonderoga, struck the American rear guard at Hubbardton on 7 July and needed until 30 July to reach Fort Edward, an average of about a mile a day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat of the Americans"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In the west, St. Leger besieged Fort Stanwix and, after the fight at Oriskany, withdrew when his Native allies left him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The St. Leger Expedition"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "A raid for supplies under Baum was crushed at Bennington on 16 August.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of Bennington"
+              }
+            ]
+          },
+          {
+            "text": "On 19 September the British held the field at Freeman’s Farm at heavy cost; Burgoyne says one of his three regiments was left with fewer than sixty men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              },
+              {
+                "source": 2,
+                "locator": "p. 16"
+              }
+            ]
+          },
+          {
+            "text": "On 7 October a British reconnaissance in force was defeated: Eelking’s account has the Americans fall first on Ackland’s grenadiers on the British left at four, then on Specht’s three hundred Germans in the centre, whose right was exposed when Balcarres’s light infantry was called away through a misunderstanding.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of October 7"
+              },
+              {
+                "source": 4,
+                "locator": "p. 163"
+              },
+              {
+                "source": 4,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "Burgoyne then ordered a retreat to the great redoubt, fell back to Saratoga and surrendered on 17 October.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 164"
+              },
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Schuyler slowed the British by felling trees across the roads and stripping the country. Burgoyne crossed the Hudson having, in his words, read his orders “for an hundredth time”; he argued that nothing could have justified him had he not advanced and tried a battle. On 19 September Gates accepted Arnold's argument for fighting in the woods and sent out Morgan, but held about 5,000 men back. Afterwards Burgoyne neither retreated nor attacked: Clinton had sent word of an attack on the Highlands below, and the woods hid the American position. On 7 October Burgoyne sent about 1,500 men to probe the American left, and Gates ordered Morgan, Poor and Learned to attack. The Riedesel papers record the councils that followed. On 4 October Burgoyne proposed to turn the American left, leaving 800 men to hold the bridges behind him; Riedesel proposed instead to recross the Hudson to the Battenkill and wait for Clinton, and the other generals agreed, but Burgoyne thought retreat disgraceful and settled on a reconnaissance on the 7th, to be followed by an attack on the 8th or a march back on the 11th. After the defeat, a council of war on the heights of Saratoga accepted Riedesel's plan to leave the baggage and retreat up the west bank, crossing above Fort Edward; at ten that night, with the troops formed, Burgoyne sent word that it was too late to start.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Retreat of the Americans; The Battle of September 19; The Battle of October 7"
+            "text": "Schuyler slowed the British by sending axmen to fell trees across the roads, destroying bridges and stripping the country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat of the Americans"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Narrative"
+            "text": "Burgoyne crossed the Hudson having, in his words, read his orders “for an hundredth time”; he argued that nothing could have justified him had he not advanced and tried a battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 15"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 19 September Gates accepted Arnold’s argument for fighting in the woods and sent out Morgan, but held about 5,000 men back behind his lines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              }
+            ]
+          },
+          {
+            "text": "Afterwards Burgoyne neither retreated nor attacked, because, he said, Clinton had sent word of an attack on the Highlands and the woods hid the American position.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 16"
+              },
+              {
+                "source": 2,
+                "locator": "p. 17"
+              },
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              }
+            ]
+          },
+          {
+            "text": "Eelking records Burgoyne’s proposal of early October to turn the American left, leaving eight hundred men to hold the ground behind him; Riedesel proposed instead to recross the Hudson to the Battenkill and wait for Clinton, and the other generals agreed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 161"
+              },
+              {
+                "source": 4,
+                "locator": "p. 162"
+              }
+            ]
+          },
+          {
+            "text": "Burgoyne thought retreat disgraceful and settled on a reconnaissance on the 7th, to be followed by an attack on the 8th or a march back on the 11th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 162"
+              }
+            ]
+          },
+          {
+            "text": "On the 7th he led fifteen hundred picked men to probe the American left, and Gates ordered Morgan, Poor and Learned to attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of October 7"
+              },
+              {
+                "source": 4,
+                "locator": "p. 162"
+              }
+            ]
+          },
+          {
+            "text": "At Saratoga a council of war accepted Riedesel’s plan to leave the baggage and retreat on the west bank, but at ten that night, with the troops formed, Burgoyne sent word that it was too late to start.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 173"
+              },
+              {
+                "source": 4,
+                "locator": "p. 175"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The handbook judges that Riedesel's arrival late on 19 September saved the British line. On 7 October the capture of the Breymann Redoubt, which covered the right and rear of Burgoyne's camp, forced a general retreat; Burgoyne conceded that once Breymann was killed and the Americans had broken in there, the camp could no longer be held. Arnold was wounded in the leg in the assault. Eelking's account explains how Riedesel saved the line on 19 September: at five in the afternoon Burgoyne ordered him to attack the American flank at Freeman's Farm, and he arrived with his own regiment and two companies of the Rhetz regiment to find the 20th, 21st and 62nd reduced to half their strength and their guns silent for want of ammunition and gunners. He attacked at once; a volley into the American flank, Pausch's guns firing grapeshot, and the Brunswickers' crossing of the ditch turned the fight. On 7 October, in the same account, General Fraser was mortally wounded by a rifle ball, and Breymann's redoubt fell after Breymann was shot dead, partly because the Canadian companies that should have covered its flank were away from their posts.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Battle of September 19; The Battle of October 7"
+            "text": "The handbook judges that Riedesel’s arrival late on 19 September saved the British line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of September 19"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Narrative"
+            "text": "Eelking explains how: at five in the afternoon Burgoyne ordered Riedesel to attack the American flank at Freeman’s Farm, and he came up with his own regiment and two companies of the Rhetz regiment.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 148"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He found the 20th, 21st and 62nd reduced to half their strength and their guns silent for want of ammunition and gunners, and his volley, with Pausch’s guns firing grapeshot, turned the fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 149"
+              },
+              {
+                "source": 4,
+                "locator": "p. 150"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 7 October General Fraser was mortally wounded by a rifle ball; the handbook says perhaps by a marksman Morgan had detailed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 164"
+              },
+              {
+                "source": 0,
+                "locator": "The Battle of October 7"
+              }
+            ]
+          },
+          {
+            "text": "The fall of the Breymann redoubt, which covered the right and rear of Burgoyne’s camp, forced a general retreat; Burgoyne conceded that where Breymann was killed and the Americans broke in, the camp could no longer be held.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The Battle of October 7"
+              },
+              {
+                "source": 2,
+                "locator": "p. 18"
+              }
+            ]
+          },
+          {
+            "text": "Eelking adds that the Canadian companies that should have covered the redoubt’s flank were away from their posts, and the handbook records Arnold wounded in the leg in the assault.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 165"
+              },
+              {
+                "source": 0,
+                "locator": "The Battle of October 7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Burgoyne retreated to Saratoga, where an American force grown to about 20,000 surrounded him. With provisions nearly gone, he surrendered on 17 October under a convention that his troops would be shipped to England. Congress did not keep the terms, and the prisoners were held in America.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Retreat and Surrender"
+            "text": "Burgoyne was surrounded on the heights of Saratoga by an American force that had grown to about 20,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "With provisions nearly gone and no hope of help from the south, he surrendered on 17 October under a convention that his troops would be shipped to England.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
+          },
+          {
+            "text": "Congress did not keep the terms, and the prisoners were held in America.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "News of the surrender reached France's foreign minister, Vergennes, in December 1777. Hearing of possible British peace offers, he decided not to wait for Spain, and on 6 February 1778 France signed treaties of alliance and of commerce with the United States. Maloy adds that French entry forced Britain to spread its forces across the world.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Office of the Historian writes that news of the surrender reached France’s foreign minister, Vergennes, in December 1777.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Hearing of possible British peace offers, he decided not to wait for Spain, and on 6 February 1778 France signed treaties of alliance and of commerce with the United States.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
+          },
+          {
+            "text": "Maloy adds that French entry forced Britain to spread its forces across the world.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A plan of converging columns failed when one column went elsewhere and another was turned back. An invading army far from its supplies, in country stripped before it, steadily weakened while its opponent grew.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Retreat and Surrender"
+            "text": "A plan of converging columns failed when one column went elsewhere and another was turned back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              },
+              {
+                "source": 0,
+                "locator": "The St. Leger Expedition"
+              }
+            ]
+          },
+          {
+            "text": "An invading army far from its supplies, in country stripped before it, steadily weakened while its opponent grew.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat of the Americans"
+              },
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
+          },
+          {
+            "text": "Delay at a moment of decision, as on the night of the retreat, could close the last way out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 175"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The handbook, written in 1950, spreads the blame across Germain, Howe, Clinton, St. Leger and Burgoyne's lack of drive. It credits Arnold, Morgan and militia mobilisation, and says Fraser was perhaps shot by a marksman Morgan assigned. Its own figures for Burgoyne's army do not agree. Accounts of Arnold on 7 October differ: Burgoyne heard that he attacked without consulting Gates, while Maloy has him pressing a reluctant Gates for permission, after Gates had left him out of his report on the first battle. Burgoyne's narrative is a defence of his conduct before Parliament and argues that, had Clinton's attack come in time, he would have broken through. Eelking's account, from the German journals, credits the Brunswickers with saving the British on 19 September and accuses Burgoyne and some English officers of envying Riedesel, citing Stedman's history for leaving his flank attack out; it is a partisan account from the other side of the alliance. Its translator, William L. Stone, argues in his notes from the journals and the British engineer's maps that the second battle was fought around Freeman's Farm, not on Bemis Heights, which were Gates's headquarters. The account also bears out the handbook's judgement of Riedesel's arrival and its picture of Fraser struck by a rifleman.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "The Battle of October 7; Retreat and Surrender"
+            "text": "The handbook spreads the blame across Germain, Howe, Clinton, St. Leger and Burgoyne’s lack of drive, and credits Arnold, Morgan and the rising of the militia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Retreat and Surrender"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Narrative"
+            "text": "Accounts of Arnold on 7 October differ: Burgoyne heard that he attacked without consulting Gates, while Maloy has him pressing a reluctant Gates for permission after Gates had left him out of his report on the first battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 17"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Burgoyne’s narrative is a defence of his conduct before Parliament, and it argues that had Clinton’s attack on the Highlands come in time, he would have made his way.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 17"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Eelking’s account, from the German journals, credits the Brunswickers with saving the British on 19 September and accuses English commanders of secret envy of Riedesel, citing Stedman’s history for leaving out his flank attack; it is a partisan account from the other side of the alliance.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 150"
+              },
+              {
+                "source": 4,
+                "locator": "p. 151"
+              }
+            ]
+          },
+          {
+            "text": "Its translator, William L. Stone, argues in his notes that the second battle was fought around Freeman’s Farm, and that Bemis Heights, more than a mile to the south, was only Gates’s headquarters.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The main source is an older National Park Service handbook, read section by section. Burgoyne's State of the Expedition, his narrative and evidence laid before the House of Commons and published in 1780, gives the British commander's own reasoning; it was read in a scanned copy whose machine-read text is imperfect. Maloy's article for the American Battlefield Trust gives a modern account of the whole campaign. The Office of the Historian essay, from a series no longer maintained, covers the French alliance. Max von Eelking's life of Riedesel, based on the general's journals and the Brunswick officers' journal and translated by William L. Stone (1868), gives the German side, including the record of the council of war held at Saratoga after the defeat. No American participant accounts were read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The main source is an older National Park Service handbook, read section by section.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "The British Plan of 1777"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Burgoyne’s State of the Expedition, his narrative and evidence laid before the House of Commons, gives the British commander’s own reasoning; it was read in a scanned copy whose machine-read text is imperfect.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 6"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Maloy’s article for the American Battlefield Trust gives a modern account of the whole campaign, and the Office of the Historian essay, from a series no longer maintained, covers the French alliance.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1,
+                "locator": "milestone essay"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Max von Eelking’s life of Riedesel, based on the general’s journals and the Brunswick officers’ journal and translated by William L. Stone, gives the German side, including the record of the council of war held at Saratoga after the defeat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "title page"
+              },
+              {
+                "source": 4,
+                "locator": "p. 175"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "No American participant accounts were read.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -9421,264 +10797,667 @@
       {
         "title": "Battle of Sedan",
         "url": "https://www.britannica.com/event/Battle-of-Sedan",
-        "publisher": "Encyclopaedia Britannica (John Swift)"
+        "publisher": "Encyclopaedia Britannica (John Swift)",
+        "kind": "reference"
       },
       {
         "title": "The Battle of Sedan",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-battle-of-sedan/",
-        "publisher": "Fondation Napoléon (Eymeric Job)"
+        "publisher": "Fondation Napoléon (Eymeric Job)",
+        "kind": "reference"
       },
       {
         "title": "The Franco-German War of 1870–71, translation revised by Archibald Forbes (1893)",
         "url": "https://www.gutenberg.org/ebooks/36209",
-        "publisher": "Project Gutenberg (Helmuth von Moltke)"
+        "publisher": "Project Gutenberg (Helmuth von Moltke)",
+        "kind": "primary"
       },
       {
         "title": "Emmanuel-Félix de Wimpffen, Sedan (Paris: Librairie internationale, 1871), in French",
         "url": "https://archive.org/details/sedan00wimp",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Auguste Ducrot, La journée de Sedan (Paris: Dentu, 1871), in French",
         "url": "https://archive.org/details/lajournedesedan00ducrgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After defeats at Mars-la-Tour and Gravelotte in August 1870, Marshal Bazaine's army was besieged in Metz. Marshal MacMahon's Army of Châlons was the only French army left in the field.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the defeats of August 1870 around Metz, Marshal Bazaine’s army was shut up in the fortress, and a new army was formed at Châlons under Marshal MacMahon.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Moltke gives it 166 battalions, 100 squadrons and 380 guns, in the 1st, 5th, 7th and 12th Corps, with a division of marines.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              }
+            ]
+          },
+          {
+            "text": "The emperor accompanied the army, but MacMahon held command.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Britannica says Napoleon III, ill and in severe pain, could not fall back on Paris because such an admission of failure would doom his dynasty. The emperor accompanied the army but MacMahon held command. Moltke records that MacMahon first resolved to fall back on Paris against the wishes of the Empress and the ministry, turned east only on news that Bazaine might break out, and was overruled when he ordered a retreat on 27 August: the minister of war warned that if he left Bazaine in the lurch, revolution would break out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Moltke records that MacMahon first stood out against the Empress and the ministry and resolved to march to Paris, where under the walls he could fight with a safe retreat behind him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He turned east on reports that Bazaine might break out, and when he later reported his intention of falling back, the minister of war telegraphed that if he left Bazaine in the lurch, the revolution would break out.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Army of Châlons"
+            "text": "Moltke concludes that military considerations had given way to political ones.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "MacMahon advanced north towards the Belgian border, intending to turn south-east and relieve Metz. The Germans under Helmuth von Moltke knew of his intentions and moved to intercept him: Moltke writes that speeches in Paris and a telegram quoting Le Temps gave the march away, and that he had that day worked out a march table to wheel his armies to the right if it came.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "MacMahon marched north-east, close to the Belgian border, to join Bazaine by way of Montmédy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Army of Châlons"
+            "text": "Moltke writes that speeches in the National Assembly and a London telegram quoting the Paris Temps gave the march away, and that a march table already drawn up allowed the German armies to wheel to the right to meet it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              }
+            ]
+          },
+          {
+            "text": "The German aim became to catch the French army against the Meuse and the frontier.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Sedan was a small fortress town on the Meuse that could neither feed nor hold the army. Heights surrounded it, from Frénois, where King Wilhelm and Bismarck watched, to the Plateau d'Illy in the north; Bazeilles lay to the south-east. Moltke calls the height of Illy a very important point, since the road to neutral Belgium ran through it, and Bazeilles an exposed salient once the Meuse bridges were lost.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sedan was a small fortress town on the Meuse, dominated by the heights around it.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 163"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "King Wilhelm and Bismarck watched the battle from the heights of Frénois, south of the town.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Army of Châlons"
+            "text": "Moltke calls the Calvary height of Illy a very important point, since in the last extremity the road into neutral territory ran through it, and Bazeilles an acute salient open to attack on two sides once the Meuse bridges were lost.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "Wimpffen describes the French line on the morning of 1 September running in a curve of five or six kilometres from the heights above Bazeilles to Givonne and Illy.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 154"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "About 120,000 French troops faced more than 200,000 Germans; the Fondation Napoléon gives nearly 600 French and 800 German guns. Two German armies, under the Crown Prince of Prussia and Prince Albert of Saxony, closed on the town.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon describes a French army far smaller than the German forces closing on it, with fewer guns.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Two German armies, under the Crown Prince of Prussia and Prince Albert of Saxony, closed on the town, with Moltke directing them for the king.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "Ducrot commanded the 1st Corps and Lebrun the 12th, and the minister of war had just appointed Wimpffen to the 5th.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              },
+              {
+                "source": 3,
+                "locator": "p. 154"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "MacMahon's corps gathered around the citadel. Marine infantry held Bazeilles, and General Margueritte's reserve cavalry stood on the Plateau d'Illy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "MacMahon’s corps gathered around the citadel, with the 12th Corps above Bazeilles and Balan and the 1st above the Givonne valley.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 154"
+              }
+            ]
+          },
+          {
+            "text": "Marine infantry held Bazeilles, and General Margueritte’s reserve cavalry stood on the plateau of Illy.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "After clashes at Nouart, Beaumont and Bazeilles on 29–31 August, MacMahon fell back into Sedan. Early on 1 September, in thick mist, Bavarian troops attacked Bazeilles, where inhabitants joined the street fighting, and MacMahon was badly wounded. Command passed in confusion between Ducrot and Wimpffen while German armies closed the ring, nearly complete by ten o'clock in Moltke's account, and French cavalry charged in vain to break it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the defeat at Beaumont on 30 August, MacMahon fell back into Sedan.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Beaumont"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At four on the morning of 1 September, in a thick mist, von der Tann’s Bavarians attacked Bazeilles, where the streets were barricaded and the inhabitants took part in the fighting.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Battle of Sedan"
+            "text": "MacMahon was struck by a shell splinter near Moncelle at six and named Ducrot his successor, passing over two senior corps commanders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "Ducrot, told at seven, ordered the army to assemble at Illy for a retreat on Mézières, but Wimpffen produced his commission and took command.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              },
+              {
+                "source": 3,
+                "locator": "p. 162"
+              }
+            ]
+          },
+          {
+            "text": "About ten the Prussian Guard reached the upper Givonne, and by noon its hussars were in touch with the Third Army coming round from the west.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "Margueritte’s cavalry charged in vain to break the closing ring, and the French were driven back into the town under the fire of the German guns.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "MacMahon named Ducrot his successor, passing over two senior corps commanders. Ducrot ordered a retreat westward towards Mézières. Wimpffen, claiming authority from the war minister, countermanded him and attacked towards Bazeilles to open a road east to Carignan; Moltke notes that Ducrot submitted without protest. In his own account Wimpffen writes that at half past eight he sent Ducrot a note saying the enemy was weakening on the right, that there was no question of retreat and that he held a letter from the minister naming him commander; his plan was to throw the Bavarians back into the Meuse and then turn the whole army on the Germans' other wing. Late in the day Napoleon refused to lead a final breakout, judging that it would only bring pointless slaughter, and ordered negotiations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Ducrot ordered a retreat westward towards Mézières; Moltke notes that the minister of war had given Wimpffen a commission to take command of the army if MacMahon fell.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Wimpffen writes that at half past eight he sent Ducrot a note saying the enemy was weakening on the right, that there was no question of retreat and that he held a letter from the minister naming him commander.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 162"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Battle of Sedan"
+            "text": "His plan, he says, was to throw the Bavarians back into the Meuse and then turn the whole army on the Germans’ other wing.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 163"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 159–165"
+            "text": "Moltke says Ducrot submitted without any remonstrance, perhaps not sorry to be relieved of so heavy a responsibility.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Late in the day Napoleon declined to follow Wimpffen in a final breakout and ordered negotiations.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "MacMahon's wound left the army under three commanders in a few hours, with conflicting orders and few maps, while German artillery ringed the town. The Fondation Napoléon attributes the disaster largely to this breakdown in communication. Moltke judges that the exhausted French army could no longer manage a disciplined march under fire and could only fight where it stood. Wimpffen writes that the retreat Ducrot had begun made the 12th Corps give up the heights of Bazeilles and the 1st Corps the heights above Givonne, which could not be retaken, and that by mid-morning General Douay told him they were fighting only for the honour of their arms.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "MacMahon’s wound left the army under three commanders in a few hours, with conflicting orders and few maps, while German artillery ringed the town.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Fondation Napoléon attributes much of the disaster to this breakdown in communication.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "The Army of Châlons"
+            "text": "Wimpffen writes that the retreat Ducrot had begun made the 12th Corps give up the heights of Bazeilles and the 1st Corps the heights above Givonne, which could not be retaken.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 163"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 160–166"
+            "text": "When he reached General Douay, he says, Douay told him they were fighting only for the honour of their arms.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 166"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "A white flag was raised and Napoleon offered his sword to King Wilhelm, which the Germans treated as a personal surrender only. Moltke and Bismarck demanded unconditional surrender: in Moltke's account, the disarmament and captivity of the whole army, with officers free on parole, under threat of renewed bombardment. Wimpffen signed on 2 September. The army went into captivity and the emperor was held at Wilhelmshöhe.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Moltke puts the white flags on the towers at about half past four, as Bavarian riflemen prepared to climb the palisades at the gate.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "General Reille brought the king a letter from the emperor, whose presence in Sedan had until then been unknown.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Battle of Sedan"
+            "text": "Moltke and Bismarck demanded the disarmament and captivity of the whole army, with officers free on parole, under threat of renewed bombardment, and Wimpffen signed on the morning of 2 September.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "Moltke gives the German losses as 460 officers and 8,500 men and the French as 17,000, with 21,000 taken in the battle and 83,000 by the capitulation.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
+          },
+          {
+            "text": "The army went into captivity, and the emperor was held at Wilhelmshöhe.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "When the news reached Paris, a popular uprising overthrew the Second Empire, and the Republic was proclaimed on 4 September. The new government would not accept German terms, and the war went on for five more months.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "When the news of the disaster and the emperor’s surrender reached Paris on the night of 4 September, a mob broke into the Legislative Body, and the Second Empire fell.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Change of Government in Paris"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Fondation Napoléon notes that the Republic was proclaimed the same day.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Battle of Sedan"
+            "text": "The new government would not accept German terms, and the war went on.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Change of Government in Paris"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An operation driven by dynastic politics led an army into a place it could not supply or hold. A command that changed hands mid-battle could not carry out any single plan.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "An operation driven by dynastic politics led an army into a place it could not supply or hold.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A command that changed hands mid-battle could not carry out any single plan.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The two modern accounts disagree on the timing of the white flag: Britannica says early on 2 September, the Fondation Napoléon on the afternoon of 1 September, and Moltke puts the white flags on the towers at about half past four that afternoon. They name different breakout routes and describe the emperor's surrender differently. Their figures for prisoners also differ. Moltke, the victor's chief of staff, judges that Wimpffen was not to blame for the army's plight and that MacMahon was fortunate to be wounded before he had to sign. The two French generals published opposing books in 1871. Wimpffen argues that the road to Mézières was already blocked by German corps on the right bank, that a retreat by Illy would have been caught in the open and that escape into Belgium would have meant laying down arms without a fight; he accuses Ducrot of compromising the day. Ducrot, answering what he lists as Wimpffen's accusations, including desertion of the field and disobedience, argues that a retreat north by Illy towards Mézières would have reached supplies and reinforcements and kept contact with Paris, while a breakout east by Carignan would have run into the German army before Metz. Each book is a defence of its author, and their figures are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources disagree on the timing of the white flag and the surrender: Moltke puts the flags at about half past four on 1 September, while the Fondation Napoléon describes the emperor’s flag pulled down and raised again before his letter that evening.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Moltke, the victor’s chief of staff, judges that MacMahon was fortunate to be wounded before he had to sign, since he had only carried out orders forced on him by Paris.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Battle of Sedan"
+            "text": "He also writes that Wimpffen, on whom the duty of negotiating the surrender fell, was in no way responsible for the desperate straits into which the army had been brought.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 147–166"
+            "text": "The two French generals published opposing books.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 147"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 5–6"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "preface"
+            "text": "Wimpffen argues that a retreat by Illy would have meant a quick defeat, and rejects Ducrot’s charge that he took command out of ambition.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 147"
+              },
+              {
+                "source": 3,
+                "locator": "p. 163"
+              }
+            ]
+          },
+          {
+            "text": "Ducrot, answering what he lists as Wimpffen’s accusations, including deserting the field and refusing orders, argues that a retreat by Illy towards Mézières would have reached supplies and Vinoy’s corps and kept contact with Paris, while a breakout east by Carignan would have been crushed between two German armies.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 5–6"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 8–9"
+              }
+            ]
+          },
+          {
+            "text": "Each book is a defence of its author, and their figures are not used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 147"
+              },
+              {
+                "source": 4,
+                "locator": "p. 8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article and the Fondation Napoléon's account, which draws on French and German scholarship, are the modern sources read. Moltke's own history of the war, in the revised English translation of 1893, gives the German chief of staff's account of the march and the battle. The rival books of the French generals Wimpffen and Ducrot, both of 1871 and in French, on the Internet Archive, give the French command's own accounts of the dispute over retreat or breakout.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s account, which draws on French and German scholarship, is the modern source read.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Moltke’s own history of the war, in the revised English translation, gives the German chief of staff’s account of the march and the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "The Army of Chalons"
+              },
+              {
+                "source": 2,
+                "locator": "Battle of Sedan"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The rival books of the French generals Wimpffen and Ducrot, in French, on the Internet Archive, give the French command’s own accounts of the dispute over retreat or breakout.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 147"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 5–6"
+              }
+            ]
           }
         ]
       }
@@ -9750,225 +11529,583 @@
       {
         "title": "Battle of Tsushima",
         "url": "https://www.britannica.com/event/Battle-of-Tsushima",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Voyage to Tsushima",
         "url": "https://www.usni.org/magazines/naval-history-magazine/2012/may/voyage-tsushima",
-        "publisher": "U.S. Naval Institute, Naval History (Capt. Shannon R. Butler)"
+        "publisher": "U.S. Naval Institute, Naval History (Capt. Shannon R. Butler)",
+        "kind": "scholarship"
       },
       {
         "title": "The “Skirmishing” Ahead of the Battle of Tsushima: The Efforts by Diplomatic Officials to Gather Information about the Baltic Fleet",
         "url": "https://www.jacar.go.jp/wp/newsletter_en/newsletter_047e/newsletter_etc1_047e/",
-        "publisher": "JACAR Newsletter 47, Japan Center for Asian Historical Records (Okabe Katsuya, 2025)"
+        "publisher": "JACAR Newsletter 47, Japan Center for Asian Historical Records (Okabe Katsuya, 2025)",
+        "kind": "reference"
       },
       {
         "title": "The Battle of Tsushima and Okinoshima",
         "url": "https://www.jacar.go.jp/wp/newsletter_en/newsletter_047e/newsletter_etc2_047e/",
-        "publisher": "JACAR Newsletter 47, Japan Center for Asian Historical Records (Kawano Yasuhiro, 2025)"
+        "publisher": "JACAR Newsletter 47, Japan Center for Asian Historical Records (Kawano Yasuhiro, 2025)",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Russia and Japan both sought dominance in Manchuria and Korea. On 8 February 1904 Admiral Heihachirō Tōgō's ships attacked the Russian squadron at Port Arthur before Japan's declaration of war, then blockaded the port. The able Russian commander, Admiral Makarov, was killed in April.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Russia and Japan both sought dominance in Manchuria and Korea.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Admiral Heihachirō Tōgō’s ships opened the war with torpedo attacks on the Russian squadron outside Port Arthur hours before Japan’s declaration of war, and then blockaded the port.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The able Russian commander there, Admiral Makarov, was killed when his flagship was lost in a sortie, a blow to the Pacific squadron and to Russia.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Japan had not secured complete command of the sea. In 1904 the tsar decided to send much of the Baltic Fleet, renamed the Second Pacific Squadron, to break the blockade; Okabe shows Japan learning of the plan by late May 1904 from reports that often contradicted each other about whether it would sail. Port Arthur fell on 2 January 1905, before it arrived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Okabe writes that Russia’s naval power in the Far East was inferior to Japan’s, so Russia at once looked into sending a reinforcement fleet from the Baltic, renamed the Second Pacific Squadron, under Admiral Zinovy Rozhestvensky.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Japan’s diplomats tracked the plan from abroad, and their reports often contradicted each other about whether and when the fleet would sail.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090609000"
+              },
+              {
+                "source": 2,
+                "locator": "Ref. B07090609100"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Some doubted it could be sent at all, since Russia had no bases of its own on the route; the King of Italy told the Japanese minister he expected it to be recalled before it reached Asia.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090609900"
+              }
+            ]
+          },
+          {
+            "text": "Port Arthur fell before the squadron arrived, and the First Pacific Squadron in its harbour was destroyed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090610100"
+              },
+              {
+                "source": 1,
+                "locator": "n. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The squadron was first meant to join the Port Arthur squadron and overwhelm the Japanese navy; after Port Arthur fell, its aim became to reach Vladivostok. Tōgō aimed to intercept and destroy it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The squadron was first meant to break the blockade of Port Arthur and reinforce the first squadron; after Port Arthur fell, its destination became Vladivostok.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 1"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Okabe writes that, exhausted and outnumbered, it aimed above all to avoid Japanese attacks and reach Vladivostok.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090610800"
+              }
+            ]
+          },
+          {
+            "text": "Tōgō aimed to intercept and destroy it.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The voyage covered about 18,000 miles with no Russian bases on the way, and French and Portuguese ports turned the squadron away. From Indochina it could reach Vladivostok by the Soya or Tsugaru straits or through the Tsushima Strait; Admiral Zinovy Rozhestvensky chose Tsushima, where Tōgō waited near Busan on the Korean coast. Japan had covered the approaches with observation towers linked to headquarters by cable and wireless, including one on the island of Okinoshima.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The voyage ran halfway round the world with no Russian bases on the way, and French and Portuguese ports turned the squadron away under British pressure.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 9"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "From Indochina it could reach Vladivostok round the Pacific side of Japan by the Soya or Tsugaru straits, or by the shortest route, through the Tsushima Strait, which Rozhestvensky chose.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090610800"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Japan had covered the approaches with observation towers linked to headquarters by cable and wireless, including one on the island of Okinoshima, which a naval record called a key point in the Korean Strait.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Ref. C05110109600"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Okinoshima, Kawano notes, was the island closest to the main scene of the battle.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Butler counts 38 Russian combatants, including 12 battleships, ranging from very old ships to the newest; many crews had little ocean-going experience. Britannica calls many of the ships old and unserviceable and the Japanese ships superior in speed and armament.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Butler counts 38 Russian combatants, ranging from some of the oldest ships in the fleet to the newest Suvorov-class battleships, with supply, repair and refrigeration ships and colliers.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 1"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Most of the crews and officers, he says, had little or no ocean-going experience, and Rozhestvensky had never commanded even a small flotilla before.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The Japanese ships were superior in speed, armour, rate of fire and technology, as most analyses note.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Before dawn on 27 May the auxiliary cruiser Shinano Maru sighted the Russian fleet and reported it by wireless, and the Combined Fleet sailed from Jinhae Bay, led by the Mikasa, to intercept it near Okinoshima. Japanese cruisers shadowed the Russians from early on 27 May. Rozhestvensky tried to form line abreast, but only three battleships managed it, so he reverted to two columns with his four newest battleships on the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Before dawn on 27 May the auxiliary cruiser Shinano Maru sighted the Russian fleet and reported it by wireless, and the Combined Fleet sailed from Jinhae Bay, led by the Mikasa, to intercept it near Okinoshima.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Ref. C09050405600"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Japanese cruisers shadowed the Russians from early that morning.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Rozhestvensky tried to form his battleships in line abreast, but only the Borodino, the Orel and the flagship Suvorov managed it, so he went back to line ahead in a double column, with his newest battleships on the right.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The squadron left the Baltic in October 1904 and fired on British trawlers off the Dogger Bank; Japanese diplomats and their informants followed it through Vigo, Madagascar and the bays of Indochina, from which its departure on 14 May was confirmed. At Nossi-Bé off Madagascar it learned that Port Arthur had fallen, and off Indochina it waited for reinforcements. On 27 May, in fog that a shrine log on Okinoshima says limited visibility to about five nautical miles, Tōgō's fleet crossed ahead of it and turned, and the leading Russian battleships were quickly disabled. Night torpedo attacks followed, and on 28 May Rear Admiral Nebogatov surrendered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The squadron left the Baltic in October 1904; Okabe cites a cable reporting that the tsar would inspect it before it sailed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090609100"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the night of 22–23 October it fired on British trawlers off the Dogger Bank, and it was held at Vigo while London and St. Petersburg sought a settlement.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 8"
+              },
+              {
+                "source": 2,
+                "locator": "Ref. B07090609900"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Japanese diplomats and their informants followed it through Madagascar and the bays of Indochina, from which its departure was confirmed by a German vessel’s report.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090610700"
+              },
+              {
+                "source": 2,
+                "locator": "Ref. B07090610800"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Okitsu-miya shrine log on Okinoshima records gunfire to the north-west from about noon on 27 May, with fog limiting visibility to five nautical miles.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "shrine log, 27 May"
+              }
+            ]
+          },
+          {
+            "text": "Tōgō’s fleet passed ahead of the Russian columns and turned, and the leading Russian battleships were quickly disabled.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Night torpedo attacks followed, and the next day Rear Admiral Nebogatov, surrounded with the few ships still with him, surrendered.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "After Nossi-Bé, Rozhestvensky proposed returning but went on, expecting reinforcements. He opened fire at 13:49 while the Japanese fleet was turning. Wounded, he was moved to a destroyer; Nebogatov led the remnant north-east, and Rear Admiral Enkvist took his cruisers south to Manila.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rozhestvensky, Butler writes, kept his own counsel, never held a full conference with his commanders and left them without combat instructions.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 6"
+              },
+              {
+                "source": 1,
+                "locator": "n. 7"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He ordered fire opened while the Japanese fleet was turning, a moment of vulnerability his gunners could not exploit.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Wounded, he was moved to a destroyer; Nebogatov led the remnant north-east, and Rear Admiral Enkvist took his cruisers south to Manila.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Russian gunners missed during the Japanese turn, and Japanese fire soon disabled the leading battleships, including the flagship. With its commander wounded, the battle became a melee that the Russians could not control.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Russian gunners missed during the Japanese turn, and Japanese fire soon disabled the leading battleships, including the flagship.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "With its commander wounded, the battle became a melee that the Russians could not control.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The shrine log describes the Russian formation broken and each ship fleeing on its own by the afternoon.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "shrine log, 27 May"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Most of the Russian fleet was sunk, captured or interned, and Rozhestvensky, wounded, was taken prisoner. Britannica says four ships reached Vladivostok; Butler says three of 38 combatants eventually did, and Okabe names them as the cruiser Almaz and two destroyers. Nebogatov surrendered the ships still with him.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Most of the Russian fleet was sunk, captured or interned, and Rozhestvensky, wounded, was taken prisoner.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 1"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Butler says three of the 38 combatants eventually reached Vladivostok, and gives nearly 5,000 Russian dead against 110 Japanese.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 1"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Okabe names the ships that reached Vladivostok as the cruiser Almaz and some destroyers, and quotes Nicholas II’s diary on the conflicting reports that reached him.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Nebogatov surrendered the ships still with him, though the crew of the Orel tried to scuttle her.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Within a few hundred miles of its destination, the Baltic Fleet was shattered, and with it Russia's hope of regaining command of the sea. The war ended in disaster for imperial Russia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Within reach of its destination, the Baltic Fleet was shattered, and with it Russia’s hope of regaining command of the sea.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The war ended in disaster for imperial Russia.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "After the war the Okinoshima tower was commended for its swift and accurate reporting and then shut down.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Ref. C05110109900"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A fleet sent across the world without bases arrived worn down before it fought. Butler applies Clausewitz's idea of friction: heat, disease, spoiled food, lack of mail and leave, and exhausting coaling at sea all lowered readiness.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "A fleet sent across the world without bases arrived worn down before it fought.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Butler applies Clausewitz’s idea of friction: heat, disease, spoiled food, lack of mail and leave, and exhausting coaling at sea all lowered readiness.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 2"
+              },
+              {
+                "source": 1,
+                "locator": "n. 10"
+              },
+              {
+                "source": 1,
+                "locator": "n. 12"
+              },
+              {
+                "source": 1,
+                "locator": "n. 15"
+              }
+            ]
+          },
+          {
+            "text": "Okabe’s account shows how an information network built from diplomats, journalists and friendly foreigners kept Japan informed of the fleet’s movements.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Ref. B07090610600"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Butler argues that most analyses stress material weaknesses and underrate the human friction of the voyage and Rozhestvensky's leadership. The sources differ on details: the battle is dated 27–28 or 27–29 May, the Dogger Bank incident 21 October or the night of 22–23 October, and the ships reaching Vladivostok as three or four. Even the weather is reported differently: Kawano sets the Mikasa's telegram that the weather was fine but the waves high against the fog recorded on Okinoshima.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Butler argues that most analyses stress material weaknesses and underrate the human friction of the voyage and Rozhestvensky’s leadership.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Okabe notes that the diplomats’ reports usually reached Tokyo days late and often lost track of the fleet.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Even the weather is reported differently: Kawano sets the Mikasa’s famous telegram that the weather was fine but the waves high against the fog recorded on Okinoshima.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Ref. C09050518500"
+              },
+              {
+                "source": 3,
+                "locator": "shrine log, 27 May"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Butler draws on Russian participant memoirs and on Westwood, Hough and Pleshakov. Britannica gives a concise summary. The two Japan Center for Asian Historical Records articles draw on Japanese archives: Foreign Ministry telegrams on tracking the fleet, and the records of the observation network and a shrine log from Okinoshima. Butler places Vladivostok on Kamchatka, an error not followed here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Butler draws on Russian participant memoirs, including Novikoff-Priboy, Politovsky and Semenoff, and on Westwood, Hough and Pleshakov.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "n. 5"
+              },
+              {
+                "source": 1,
+                "locator": "n. 9"
+              },
+              {
+                "source": 1,
+                "locator": "n. 10"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The two Japan Center for Asian Historical Records articles draw on Japanese archives: Foreign Ministry telegrams on tracking the fleet, and the records of the observation network and a shrine log from Okinoshima.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Butler places Vladivostok on Kamchatka, an error not followed here.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }
@@ -10028,260 +12165,667 @@
       {
         "title": "The Mongols in the West",
         "url": "https://deremilitari.org/2014/07/the-mongols-in-the-west/",
-        "publisher": "De Re Militari (Denis Sinor, Journal of Asian History 33:1, 1999)"
+        "publisher": "De Re Militari (Denis Sinor, Journal of Asian History 33:1, 1999)",
+        "kind": "scholarship"
       },
       {
         "title": "Battle of Mohi",
         "url": "https://www.britannica.com/event/Battle-of-Mohi",
-        "publisher": "Encyclopaedia Britannica (Charles Phillips)"
+        "publisher": "Encyclopaedia Britannica (Charles Phillips)",
+        "kind": "reference"
       },
       {
         "title": "Béla IV",
         "url": "https://www.britannica.com/biography/Bela-IV",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Stephen Pow and József Laszlovszky, “Finding Batu's Hill at Muhi”, Hungarian Historical Review 8:2 (2019)",
         "url": "https://hunghist.org/83-articles/564-2019-2-laszlovszky",
-        "publisher": "Institute of History, Research Centre for the Humanities, Hungarian Academy of Sciences"
+        "publisher": "Institute of History, Research Centre for the Humanities, Hungarian Academy of Sciences",
+        "kind": "scholarship"
       },
       {
         "title": "Master Roger, Carmen miserabile, in Chronica minora, ed. M. Florianus, Historiae Hungaricae fontes domestici 4 (Budapest, 1885), in Latin",
         "url": "https://archive.org/details/ChronicaMinora",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Sinor dates the first episode of the Mongol western campaign to the taking of Bulghar on the Volga in the autumn of 1237. Ryazan fell on 21 December 1237, followed by Kolomna, Vladimir, Suzdal and Moscow, and Kiev fell on 6 December 1240 after a siege of nine days. With Kievan Rus' subjugated, Britannica writes, the Mongols turned to Hungary.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor dates the first episode of the Mongol western campaign to the taking of Bulghar on the Volga in the autumn of 1237.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 16"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ryazan fell on 21 December 1237, followed by Kolomna, Vladimir, Suzdal and Moscow, and Kiev fell on 6 December 1240 after a siege of only nine days.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "nn. 17–19"
+              },
+              {
+                "source": 0,
+                "locator": "n. 25"
+              }
+            ]
+          },
+          {
+            "text": "Sinor calls Hungary the strategic objective of the whole campaign, and the fall of other towns in Halich and Volhynia only a preparation for the attack on it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Béla IV, king of Hungary from 1235, had admitted the Cuman leader Koten and his people: Sinor has him receive Koten at the frontier on Easter Day 1239 and stand godfather at his baptism. After Mongol units had reached Pest, suspicion of Cuman treachery turned to violence: Koten and his entourage were killed by a mob, and his people left the kingdom in a mass exodus. Duke Frederick of Austria promised help against the Mongols, which Britannica says he never delivered, and seized western parts of the kingdom as its price. Master Roger's Carmen miserabile, the lament of a cleric who was at Várad when it fell and lived under Mongol rule, describes the weeks at Pest: the king forbade sorties against Mongol parties burning the villages, and when Ugrin, archbishop of Kalocsa, rode out against his orders he was drawn into a marsh and lost almost all his men, angry that the king sent no help. Duke Frederick, who had come with only a few men, unhorsed one Mongol and killed another, and the Hungarians praised him and reproached the king. Roger says a mob of Hungarians and Germans beheaded Köten and his followers and threw their heads from the windows; some blamed the duke, others the king, and Roger declines to decide. The Cumans then ravaged their way out of the kingdom, telling their victims to take each blow for Köten.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Béla IV had admitted the Cuman leader Koten and his people: Sinor has him receive Koten at the frontier on Easter Day 1239 and stand godfather at his baptism, which alienated many of his own subjects.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 19"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Master Roger, a cleric who was at Várad when it fell and lived under Mongol rule, describes the weeks at Pest: Ugrin, archbishop of Kalocsa, rode out after a Mongol party and, pursuing it into a marsh, lost almost all his men.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Duke Frederick of Austria unhorsed one Mongol and struck down another, and the Hungarians praised the duke and reproached the king.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 61"
+              }
+            ]
+          },
+          {
+            "text": "Roger says a mob of Hungarians and Germans beheaded Kuthen (Koten) and his followers and threw their heads from the palace windows; some blamed the duke, others the king.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 62"
+              }
+            ]
+          },
+          {
+            "text": "The Cumans then turned on the Hungarians, ravaging their way out of the kingdom.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 63"
+              },
+              {
+                "source": 0,
+                "locator": "after n. 26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Britannica credits Subutai with planning a three-pronged assault on Hungary supported by a campaign in Poland. Sinor treats the operation as one planned campaign carried out by separate corps, with Batu's main body entering Hungary from the north. Stephen Pow and József Laszlovszky, using both the European chronicles and the Asian sources, argue that a vanguard under Batu's brother Shiban went far ahead to provoke the Hungarian army near Pest and lure it to a site chosen in advance, while Batu and the main body stayed in north-eastern Hungary. The sources read do not say what the Mongol leaders intended beyond the defeat of Hungary.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor calls the invasion a classic example of long-range strategic planning: a triple drive in which the right and left wings each made a three-pronged attack while the centre, the main force, advanced undivided.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He says Batu advanced slowly so that his wings could reach Pest at the same time, since the plan foresaw a decisive battle after the junction of the three corps.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Stephen Pow and József Laszlovszky, using both the European chronicles and the Asian sources, argue that a vanguard went far ahead to provoke the Hungarian army near Pest and lure it to a site chosen in advance, while Batu and the main body stayed in north-eastern Hungary.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 42"
+              },
+              {
+                "source": 3,
+                "locator": "n. 45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Sinor places the contact a little less than halfway between Pest and the Verecke pass, near the river Sajó. The Mongols halted on one bank and Béla encamped on the other, so the battle turned on crossing the river; Britannica has Subutai ride north in search of a ford. Recent research on the battlefield, Pow and Laszlovszky report, has located the medieval village of Hídvég, “end of the bridge”, away from the present-day village of the name, and shown that the confluence of the Sajó and the Hernád then lay elsewhere; the Chinese–Mongolian biography of Sübe'etei names the river of the battle as one that was probably the Hernád. Gallery forest along the river could hide the Mongols' movements, and no hills stand near the battlefield today. Roger names the river as the Sayo, flowing near Eger into the Tisza: the Hungarians crossed it by a bridge, camped and set guards on the bridge, while the Mongols lay on the plain beyond, and the river was so deep and muddy that the Hungarians believed it could not be crossed without the bridge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor places the contact a little less than halfway between Pest and the Verecke pass, near the river Sajó.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Roger names the river as the Sayo, which flows not far from Eger into the Tisza: the Hungarians crossed it by a bridge, camped and set guards on the bridge, while the Mongols lay on the plain beyond.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Pow and Laszlovszky report that recent research has located the medieval village of Hídvég, “end of the bridge”, away from the present-day village of the name, and shown that the confluence of the Sajó and the Hernád then lay elsewhere.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 47"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Chinese–Mongolian biography of Sübe’etei names the river of the battle as one that was probably the Hernád, and gallery forest along the Sajó could hide the Mongols’ movements.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 9"
+              },
+              {
+                "source": 3,
+                "locator": "n. 45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sinor sets out the Mongol command: on the right, facing west, Batu's brother Orda, seconded by Baidar and Qaidan, sons of Chagadai; Batu in the centre, seconded by Subutai and Shiban; and a corps under Qadan, son of the Great Khan Ögedei, assisted by Bori, a grandson of Chagadai. Command was shared among princes of the ruling house, with Subutai as the senior general. Béla commanded the Hungarian army in person; Britannica notes its reputation for having the best cavalry in Europe. Sinor judges an accurate estimate of the Mongol army impossible, and no army sizes are used here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor sets out the Mongol command: on the right, facing west, Batu’s brother Orda, seconded by Baidar and Qaidan, sons of Chagadai; and a corps under Qadan, son of the Great Khan Ögedei, assisted by Bori, a grandson of Chagadai.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Batu, commander-in-chief of all the Mongol forces in the west, led the centre, seconded by Subutai and Shiban.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 26"
+              }
+            ]
+          },
+          {
+            "text": "Béla commanded the Hungarian army in person.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              },
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
+          },
+          {
+            "text": "Sinor judges an accurate estimate of the Mongol army impossible, and no army sizes are used here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The right wing campaigned in Poland and on 9 April 1241 destroyed the army of Henry II, duke of Silesia, at Liegnitz (Legnica). Sinor names the Carpathian passes used, among them Borgo, Oituz, the Olt defile and Verecke; Batu chose to enter Hungary from the north, through the “Russian gate”. Britannica has the main force destroy the Hungarian defences in the Carpathians and sweep across Hungary to the Sajó, where Béla encamped on the opposite bank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The right wing campaigned in Poland and on 9 April destroyed the army of Henry II, duke of Silesia, at Liegnitz.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Sinor names the Carpathian passes used by the left wing, among them Borgo, Oituz and the Olt defile, and has Batu enter Hungary from the north through the “Russian gate”, the pass of Verecke.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              },
+              {
+                "source": 0,
+                "locator": "n. 26"
+              }
+            ]
+          },
+          {
+            "text": "Pow and Laszlovszky cite Thomas of Split for a Mongol body that fell back slowly before the Hungarians to the Sajó and camped beyond it, hidden in thick woods along the bank.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 11"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Britannica places the attack on 10 April. Batu and his brother Shiban attacked frontally across the river while Subutai rode north to find a ford. They made little headway until catapult-fired projectiles drove the Hungarians back; once across, they turned the Hungarian position and drew up in single file. Subutai's troops then appeared behind the Hungarians, who charged out to regain their camp. Subutai bombarded the camp and sent in his heavy cavalry, and a column fleeing toward Pest was pursued and shot down by mounted archers. Sinor dates the decisive action to 11 April and describes it as a night attack by Batu's forces on the Hungarian camp. Pow and Laszlovszky note that several sources agree that some of the heaviest fighting took place as the Mongols struggled to force the bridge over the Sajó, and that the Mongols sought to conceal their crossing in order to encircle the camp before dawn. Roger's narrative differs: the Mongols found a ford far from the camp, crossed in one night, and at dawn surrounded the whole army and shot arrows into it like hail. Taken by surprise, knights could not find their lords nor lords their knights; men driven back into the ring of the camp could not be formed into lines, and from dawn to noon neither threats nor pleas could send them out. Coloman, the king's brother, fought hard on one side expecting support that never came. The Mongols then opened a way through their ranks and let the Hungarians stream out without shooting, so that what the king took for an attack was a flight, and the slaughter along the road to Pest, Roger writes, covered two days' march.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor dates the decisive action to 11 April and describes it as a night attack by Batu’s forces on the Hungarian camp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Pow and Laszlovszky note that several sources agree that some of the heaviest fighting took place as the Mongols struggled to force the bridge over the Sajó, and that the Mongols sought to conceal their crossing in order to encircle the camp before dawn.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 47"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Roger has the Mongols find a ford far from the camp, cross in one night, and at dawn surround the whole army and shoot arrows into it like hail.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Taken by surprise, knights could not find their lords nor lords their knights, and the arrows fell so thick that they nearly darkened the field.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 66"
+              }
+            ]
+          },
+          {
+            "text": "The Mongols then let the Hungarians stream out by the gaps without moving against them, and the king escaped toward the woods with a few men while his brother Coloman rode for Pest.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 66"
+              },
+              {
+                "source": 4,
+                "locator": "p. 67"
+              }
+            ]
+          },
+          {
+            "text": "The flight along the road to Pest became a slaughter, Roger writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 67"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "In Britannica's account the Mongol plan divided the attack: a frontal crossing to hold the Hungarians in place and a flank crossing to strike them from behind. Two unrelated thirteenth-century sources, Thomas of Split and the Persian historian Juvayni, describe Batu climbing a hill before the battle: for Thomas to view the Hungarian camp, for Juvayni to pray, after Shiban's reconnaissance had reported the Hungarian army much larger than his own. Béla's choices before the battle shaped his position: he had admitted the Cumans, whom he lost just as the Mongols arrived, and he relied on help from Frederick of Austria that never came.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Two unrelated thirteenth-century sources, Thomas of Split and the Persian historian Juvayni, describe Batu climbing a hill before the battle: for Thomas to view the Hungarian camp, for Juvayni to pray, after Shiban’s reconnaissance had reported the Hungarian army much larger than his own.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 12"
+              },
+              {
+                "source": 3,
+                "locator": "n. 41"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Mongols chose a battlefield behind a river barrier, Pow and Laszlovszky argue, from which they could pick the time and place to attack.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 45"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Béla’s choices before the battle shaped his position: he had admitted the Cumans, whom he lost just as the Mongols arrived, and he relied on help from Frederick of Austria.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 26"
+              },
+              {
+                "source": 4,
+                "locator": "p. 62"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Two moments decided the battle in Britannica's account: the use of projectiles to force the river crossing, and the arrival of Subutai's force behind the Hungarian camp, which turned a defence of the river line into an attempt to break out. The pursuit toward Pest then turned defeat into the destruction of the army. Roger explains the collapse by the Hungarians' state of mind as much as by the Mongol manoeuvre: confident in their numbers, the nobles mocked the king's exhortations, had no heart for the fight, and some wished him to lose so that they would be valued more afterwards, expecting no more than a local raid such as the Cumans had made before.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The crossing of the river unseen and the encirclement of the camp at dawn turned a defence of the river line into an attempt to break out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              },
+              {
+                "source": 3,
+                "locator": "n. 47"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Roger explains the collapse by the Hungarians’ state of mind as much as by the Mongol manoeuvre: confident in their numbers, the nobles mocked the king’s exhortations, had no heart for the fight, and some wished him to lose so that they would be valued more afterwards.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
+          },
+          {
+            "text": "They expected, he says, no more than a local raid such as the Cumans had made before.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Hungarian army was destroyed, with heavy losses among the nobility; Sinor notes that some call it a massacre rather than a battle. Béla escaped with great difficulty. Britannica's battle article says he took refuge in Croatia and its biography of him says Dalmatia; Sinor has him find shelter on an island facing Trogir. The Mongols burned Pest and massacred its inhabitants. Roger names the churchmen killed, among them Matthias, archbishop of Esztergom, Ugrin of Kalocsa, George, bishop of Győr, and Reynold, bishop of Transylvania. Béla escaped through the woods with a few men; Coloman rode to Pest and crossed the Danube alone, refusing to wait for the townspeople, many of whom were killed or drowned. On the chancellor's body the Mongols found the royal seal and, Roger says, had Hungarian clerics write letters in the king's name telling the people to stay in their homes. When Béla reached Duke Frederick, the duke extorted money from him and the pledge of three counties.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Hungarian army was destroyed, with heavy losses among the nobility; Sinor notes that some call it a massacre rather than a battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Roger names the churchmen killed, among them Matthias, archbishop of Esztergom, Ugrin of Kalocsa, George, bishop of Győr, and Reynold, bishop of Transylvania.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 68"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Coloman crossed the Danube and would not wait for the townspeople of Pest, many of whom were killed or drowned.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the body of the vice-chancellor the Mongols found the royal seal and, Roger says, used it to write false letters.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 68"
+              },
+              {
+                "source": 4,
+                "locator": "p. 70"
+              }
+            ]
+          },
+          {
+            "text": "When Béla reached Duke Frederick, the duke extorted money from him and the pledge of three counties.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 72"
+              },
+              {
+                "source": 0,
+                "locator": "n. 30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "For about a year, Britannica's biography of Béla says, the kingdom of Hungary did not exist; Hungarians still use the word tatárjárás, Tatar invasion, for total calamity. Mongol detachments pursued Béla into Dalmatia and Croatia, in raids that Sinor finds hampered by poor pasture, and the withdrawal from Hungary was complete by May 1242. Béla rebuilt his kingdom, including a network of fortifications, fought to recover the western lands Frederick of Austria had seized, and turned back a second Mongol invasion in 1261.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sinor has the Mongols occupy the lands north and east of the Danube by the autumn, cross the frozen river early in 1242 and pursue Béla, who found shelter on an island facing Trogir.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 27"
+              },
+              {
+                "source": 0,
+                "locator": "n. 33"
+              },
+              {
+                "source": 0,
+                "locator": "after n. 34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The pursuers, hampered by poor pasture, raided Dalmatia and Croatia, and the evacuation of Hungary was complete by May 1242.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 34"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Béla, Sinor writes, did his utmost to build fortifications, which at least gave the population shelter.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 28"
+              },
+              {
+                "source": 0,
+                "locator": "n. 32"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Widely separated forces can act as one plan when their timing is coordinated: the Polish thrust and the invasion of Hungary struck within days of each other. A river line protects a camp only while every crossing is watched. A defender's internal divisions, here between the kingdom and the Cumans it had sheltered, can open before the enemy arrives.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Widely separated forces can act as one plan when their timing is coordinated: the Polish thrust and the invasion of Hungary struck within days of each other.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 25"
+              },
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A river line protects a camp only while every crossing is watched.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
+          },
+          {
+            "text": "A defender’s internal divisions, here between the kingdom and the Cumans it had sheltered, can open before the enemy arrives.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 19"
+              },
+              {
+                "source": 4,
+                "locator": "p. 62"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree on the date (10 April in Britannica, 11 April in Sinor) and on the form of the attack: Britannica describes a frontal crossing with “catapult-fired explosives” and a flank attack, Sinor a night attack on the camp; the weapons Britannica names are not described in the other sources read. The main debate concerns the withdrawal of 1242. Britannica's battle article attributes it to the death of the Great Khan Ögedei and the need to choose a successor, and its biography of Béla to dynastic troubles. Sinor, noting that Ögedei died on 11 December 1241, calls this explanation, which goes back to Carpini, a mistake and argues that the withdrawal was caused by logistical imperatives, above all the limited pasture of the Hungarian plain for the Mongols' horses. Hungarian research has turned to the ground itself: Pow and Laszlovszky combine the chronicles of Thomas of Split and Master Roger with Asian sources, which they judge more reliable for the Mongol side, and with battlefield archaeology, and offer a reconstruction they themselves call hypothetical, in which Batu may have watched the Hungarian camp from a burial mound some distance from the bridge and prayed on the hills near Szerencs. Figures for both armies vary widely and are not used. Master Roger, the one contemporary chronicle read for this study, describes no fight for the bridge and no catapults: in his account the Mongols cross unseen at a ford and surround the camp at dawn, and the defeat is explained by Hungarian discord and loss of nerve, which serves his purpose as a lament. He records the king's guards on the bridge, but not the struggle there that, Pow and Laszlovszky note, several sources describe.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The main debate concerns the withdrawal of 1242: Sinor, noting that Ögedei died on 11 December 1241, calls the explanation by his death, which goes back to Carpini, a mistake, and argues that the withdrawal was caused by logistical imperatives, above all the limited pasture of the Hungarian plain.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "after n. 34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hungarian research has turned to the ground itself: Pow and Laszlovszky combine Thomas of Split and Master Roger with Asian sources, which they judge more reliable for the Mongol side, and with battlefield archaeology.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "n. 45"
+              },
+              {
+                "source": 3,
+                "locator": "n. 47"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "They offer a reconstruction they themselves call speculative, in which Batu may have watched the Hungarian camp from a burial mound some distance from the bridge and prayed on the hills near Szerencs.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Figures for both armies vary widely and are not used.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 35"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Master Roger, the one contemporary chronicle read for this study, describes no fight for the bridge: in his account the Mongols cross unseen at a ford and surround the camp at dawn, and the defeat is explained by Hungarian discord and loss of nerve, which serves his purpose as a lament.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              },
+              {
+                "source": 4,
+                "locator": "p. 66"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Denis Sinor's article, published in the Journal of Asian History and reproduced by De Re Militari, gives the Mongol command structure, the chronology of the western campaign and the argument about pasture and withdrawal. Charles Phillips's Britannica article gives the most detailed tactical narrative but does not cite its sources. Britannica's biography of Béla IV covers the aftermath in Hungary. Stephen Pow and József Laszlovszky's article in the Hungarian Historical Review, part of a Hungarian research project on the battle, brings together the European and Asian sources and recent archaeological work on the battlefield. Master Roger's Carmen miserabile was read in Latin in Florianus's edition of 1885; the other contemporary chronicles, including Thomas of Split's, were not read for this study.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Denis Sinor’s article, published in the Journal of Asian History and reproduced by De Re Militari, gives the Mongol command structure, the chronology of the western campaign and the argument about pasture and withdrawal.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "n. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Stephen Pow and József Laszlovszky’s article in the Hungarian Historical Review, part of a Hungarian research project on the battle, brings together the European and Asian sources and recent archaeological work on the battlefield.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Master Roger’s Carmen miserabile was read in Latin in Florianus’s edition; the other contemporary chronicles, including Thomas of Split’s, were not read for this study.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              }
+            ]
           }
         ]
       }

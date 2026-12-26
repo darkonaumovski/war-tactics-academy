@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C17 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C18 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
@@ -30,10 +30,12 @@ it("converts the studies of batches C0 to C17 to sentence-level citations", () =
     "arsuf",
     "assaye-1803",
     "atlanta-campaign",
+    "ayacucho",
     "bach-dang-1288",
     "baecula",
     "bibracte",
     "blenheim",
+    "boyaca",
     "breitenfeld",
     "busanpo",
     "cannae",
@@ -42,6 +44,7 @@ it("converts the studies of batches C0 to C17 to sentence-level citations", () =
     "chancellorsville",
     "chilcheollyang",
     "constantinople",
+    "crete-a-pierrot",
     "cynoscephalae",
     "danghangpo",
     "dara",
@@ -63,6 +66,7 @@ it("converts the studies of batches C0 to C17 to sentence-level citations", () =
     "hydaspes",
     "ilerda",
     "ilipa",
+    "imjin-river-1951",
     "isandlwana",
     "issus",
     "jaxartes",
@@ -76,6 +80,7 @@ it("converts the studies of batches C0 to C17 to sentence-level citations", () =
     "marengo",
     "marj-dabiq-raydaniyya",
     "metaurus",
+    "mexico-city-1847",
     "milvian-bridge",
     "mohi",
     "munda",
@@ -84,6 +89,7 @@ it("converts the studies of batches C0 to C17 to sentence-level citations", () =
     "new-carthage",
     "noryang",
     "okpo",
+    "orakau",
     "panipat",
     "panipat-1761",
     "persian-gate",

@@ -42249,264 +42249,580 @@
       {
         "title": "Pamphile de Lacroix, Mémoires pour servir à l’histoire de la révolution de Saint-Domingue, vol. 2 (Paris: Pillet aîné, 1819), in French",
         "url": "https://archive.org/details/mmoirespourser02lacr",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Thomas Madiou, Histoire d’Haïti, vol. 2 (Port-au-Prince: J. Courtois, 1847), in French",
         "url": "https://archive.org/details/histoiredhaiti02madi",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Michel Étienne Descourtilz, Voyages d’un naturaliste, vol. 3 (Paris: Dufart père, 1809), in French",
         "url": "https://archive.org/details/voyagesdunnatura03desc",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Antoine Métral, Histoire de l’expédition des Français à Saint-Domingue, with the memoirs of Isaac Louverture (Paris: Fanjat aîné and A.-A. Renouard, 1825), in French",
         "url": "https://archive.org/details/histoiredelexpdi00mtra_0",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Saint-Domingue had been the richest colony of France, worked by more than five hundred thousand slaves. They rose in the years after the French Revolution. A British army that tried to take the colony was worn out there. Out of these wars came Toussaint Louverture, born a slave, who by 1801 governed the whole island for France in name and for himself in fact.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 18–21"
+            "text": "Saint-Domingue had been the richest colony of France, worked by hundreds of thousands of slaves, who rose in the years after the French Revolution.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 18–21"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 210–211"
+            "text": "Out of these wars came Toussaint Louverture, born a slave, who governed the colony for France in name and for himself in fact.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 18–21"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 206–208"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bonaparte sent his brother-in-law, General Leclerc, to take the colony back. Leclerc brought promises of liberty that the black generals did not trust. The fleet arrived early in 1802. Christophe burned Le Cap rather than hand it over. Many planters, and many black and coloured soldiers too, went over to the French, and Madiou admits that a good part of the population saw Toussaint as the rebel.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 62–64, 76–88, 98–112"
+            "text": "Bonaparte sent his brother-in-law, General Leclerc, to take the colony back, and the fleet arrived early in 1802.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 62–64"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 206–208"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 221"
+            "text": "Christophe burned Le Cap rather than hand it over.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–88"
+              }
+            ]
+          },
+          {
+            "text": "Many planters, and many black and coloured soldiers too, went over to the French, and Madiou admits that a good part of the population held aloof from the rising.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–112"
+              },
+              {
+                "source": 1,
+                "locator": "p. 221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The French wanted to catch Toussaint and break his army before the season of fevers. Toussaint wanted to hold the way into the mountains of the Cahos, where his stores were, and to keep his army alive until sickness did its work. Dessalines, who held the fort for him, told the garrison that the French would march well at first and then die like flies.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 149–150"
+            "text": "The French wanted to catch Toussaint and break his army, and the way into the mountains of the Cahos was covered by the Crête-à-Pierrot.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 149"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 359–360"
+            "text": "Toussaint wanted to hold that way into the mountains and keep his army alive until sickness did its work.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 149–150"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 253–261"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 253–261"
+            "text": "Descourtilz, held in the fort, records Dessalines telling the garrison that the French would march well at first and then fall sick and die like flies.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fort stood on a low hill on the right bank of the Artibonite, near the small town of Petite-Rivière, where the road from the plain goes up into the Cahos. It was a rectangular earthwork, about a hundred feet long by Madiou’s account, with a deep ditch and a hedge of campeachy wood. The ground rises so gently that he says one notices the height only on arriving. The river ran some two hundred feet away, and once the fort was surrounded its garrison could not reach it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 210–211"
+            "text": "The fort stood on a low rise near the Artibonite, where the road from the plain goes up into the Cahos.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 210"
+              },
+              {
+                "source": 3,
+                "locator": "p. 81"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 81–85"
+            "text": "Madiou describes a rectangular earthwork about a hundred feet long, with a broad, deep ditch, and says that one notices the height of the ground only on arriving.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 210"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 360"
+            "text": "The river ran some two hundred feet from the rise.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 210"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The garrison was between 900 and 1,200 men, from several colonial regiments and Toussaint’s guard, with about a dozen guns. Magny and Lamartinière commanded it once Dessalines had gone. Leclerc brought up four divisions one after another, under Debelle, Boudet, Dugua and Rochambeau, with Hardy’s troops. Lacroix, who served with Boudet and held part of the siege line, says that more than 12,000 men besieged the place in the end. Madiou says 18,000, of whom 2,000 were colonial troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 150–151, 165, 170"
+            "text": "Lacroix puts the garrison at no more than a thousand to twelve hundred men, and Madiou says nine hundred defended it at the end.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165"
+              },
+              {
+                "source": 1,
+                "locator": "p. 221"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 211–212, 221"
+            "text": "Madiou names its officers, among them Magny and Lamartinière.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 208"
+              },
+              {
+                "source": 1,
+                "locator": "p. 212"
+              }
+            ]
+          },
+          {
+            "text": "Leclerc brought up division after division, and Lacroix, who served in the siege, says that more than twelve thousand men surrounded the place in the end.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 149–150"
+              },
+              {
+                "source": 0,
+                "locator": "p. 170"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 2 March Hardy and Rochambeau entered the Cahos from the north. Debelle’s division came up the plain and followed Dessalines’s outposts towards the river. Its officers did not know how strong the fort was. The outposts ran for the ditch, and the French ran after them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 149–151"
+            "text": "On 2 March the divisions of Hardy and Rochambeau marched to enter the Cahos.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 149"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 211–213"
+            "text": "Debelle, with a division of two thousand men, came up from Gonaïves towards the river.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 150"
+              }
+            ]
+          },
+          {
+            "text": "His men followed the defenders’ outposts towards the fort.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 150–151"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 211–213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 4 March the running men dropped into the ditch and the guns behind them opened with grape. Debelle was wounded. On 12 March Boudet’s and Dugua’s men made the same attack and met the same fire, and Leclerc himself was hit. A siege followed. The defenders added a small redoubt, which threw back Rochambeau’s troops. From 22 to 24 March the French bombarded the fort. At eight in the evening of the 24th the garrison came out, was turned back in one place, found a thinner one and got away.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 150–170"
+            "text": "The first attack ran into a discharge of grape and musketry that struck down three or four hundred of the French, and Debelle was badly wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 150"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 212–224"
+            "text": "A second assault met the same fire, and a siege followed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 160–165"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 216–221"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 360–368"
+            "text": "The French bombarded the large and the small fort from 22 to 24 March, Madiou writes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 228"
+              }
+            ]
+          },
+          {
+            "text": "The garrison then broke out and got away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 170"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 223–225"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Dessalines stood by the powder with a burning brand before the second attack and told those who wished to leave to go. The garrison had been taught to clear the front of the guns in an instant. The French sent in one division after another without artillery and without looking at the ground. Toussaint used the time to march north against Leclerc’s communications.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 216–218"
+            "text": "Dessalines prepared the garrison to fight to the end and to let the French come close before firing.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 216–218"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 359–360"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 150–161, 171"
+            "text": "The French sent in one division after another without artillery and without looking at the ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 150–161"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 253–261"
+            "text": "Toussaint used the time to strike north against Leclerc’s communications.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 253–261"
+              },
+              {
+                "source": 0,
+                "locator": "p. 171"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The failure of 12 March turned an incident on the road into a siege that tied up most of the French field army. Lacroix writes that from then on his men no longer inspired any fear. For the garrison it was the lack of water, and then of food and shot, that ended the defence. Lacroix’s own line was too well blocked to break. Rochambeau’s left was not.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 160–170"
+            "text": "The failed assaults turned an incident on the road into a siege that tied up most of the French field army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 160–170"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 360–366"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 223–224"
+            "text": "For the garrison it was the lack of water, food and shot that ended the defence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 165–170"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 360–366"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French took the fort, its guns and the wounded, whom they killed. Lacroix puts their own loss at more than 1,500, Métral at nearly 2,000. The garrison lost about half its number. Lacroix calls its retreat a remarkable feat of arms. Leclerc asked his officers to make the losses look smaller in their reports, as he had done himself.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 165, 170–171"
+            "text": "The French took the fort.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 170"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 223–225"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 223–225"
+            "text": "Lacroix writes that the fort had already cost them more than fifteen hundred men to no purpose, and Métral speaks of nearly two thousand French dead.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165"
+              },
+              {
+                "source": 3,
+                "locator": "p. 85"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 81–85"
+            "text": "Lacroix calls the retreat a remarkable feat of arms: they surrounded the post with more than twelve thousand men, and the garrison escaped without losing half its number.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 170"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Toussaint was not caught, but his generals gave up one by one. Christophe submitted in April, and Toussaint and Dessalines made peace soon afterwards. Leclerc then had him seized at a meeting and shipped to France, where he died in a fortress in the Jura in April 1803. Fever killed 20,000 soldiers of the expedition by Métral’s count. When news came that slavery was being restored elsewhere the war began again, with Dessalines as its leader. The last French garrisons left in November 1803, and Haiti was proclaimed on 1 January 1804.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 122–134, 212–216"
+            "text": "Toussaint was not caught, but his generals gave up one by one, and he was later seized and shipped to France, where he died in prison.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 122–134"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 212–216"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 249–251 and close of the volume"
+            "text": "When the war began again, Dessalines led it, and the last French garrisons left the island.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 212–216"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 249–251"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A small work can stop a large army that will not look at it first. Repeating a failed assault with fresh troops only adds to the loss. A garrison that means to break out must do it while it still has the strength. And a tactical defeat can serve a cause when it costs the winner time and confidence.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 150–171"
+            "text": "A small work can stop a large army that will not look at it first.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 150–161"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 216–225"
+            "text": "Repeating a failed assault with fresh troops only adds to the loss.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 150–165"
+              }
+            ]
+          },
+          {
+            "text": "A tactical defeat can serve a cause when it costs the winner time and confidence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 165–171"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 216–225"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Lacroix and Métral say that the British had built the fort. Madiou insists that two men of colour had, in the local wars before. Lacroix counts 300 to 400 lost in the first attack, Madiou 100. Isaac Louverture names a Colonel Laurent as commander of the large fort, against every other account. Both sides murdered prisoners and civilians that month. Lacroix describes 800 whites killed by Dessalines’s order at Verrettes, and also a French general who put 200 prisoners to the sword. Lacroix and Madiou both tell that the French heard the garrison’s band play the songs of the Republic and asked themselves whether they were still its soldiers. Whether the siege was a French victory at all has been doubted since the week it ended.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 149–153, 162–165"
+            "text": "Lacroix and Métral say that the British had built the fort during their war in the colony.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 149"
+              },
+              {
+                "source": 3,
+                "locator": "p. 81"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 210–215, 221"
+            "text": "Both sides murdered prisoners and civilians that month: Lacroix describes eight hundred whites killed by Dessalines’s order, and Descourtilz the torture of French prisoners he witnessed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 153"
+              },
+              {
+                "source": 2,
+                "locator": "p. 355"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 81–85, 253–261"
+            "text": "Lacroix tells that while the French invested the fort they heard the garrison’s band play the patriotic songs of France.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "Whether the siege was a French victory at all has been doubted since the week it ended.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 170"
+              },
+              {
+                "source": 3,
+                "locator": "p. 85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Lacroix took part, and is frank about French mistakes. Madiou, the first historian of independent Haiti, published in 1847 and used what old fighters had told him. Descourtilz was a French naturalist held in the fort as a doctor; he saw it from inside and loathed the people he describes, so his account needs care. Métral wrote in Paris and printed the memoir of Toussaint’s son Isaac, who was not in the fort. No letter or report from the garrison itself was found.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lacroix took part, and is frank about French mistakes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 149–171"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Madiou, the first historian of independent Haiti, used what old fighters had told him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 206–228"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Descourtilz was a French naturalist held in the fort; he saw it from inside and loathed the people he describes, so his account needs care.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 355–368"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Métral wrote in Paris, and no letter or report from the garrison itself was found.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 81–85"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 253–261"
+              }
+            ]
           }
         ]
       }
@@ -42581,288 +42897,617 @@
       {
         "title": "John Miller, Memoirs of General Miller, in the Service of the Republic of Peru, vol. 2, 2nd edn (London: Longman, Rees, Orme, Brown, and Green, 1829)",
         "url": "https://archive.org/details/memoirsofgeneral02milliala",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Antonio José de Sucre, report on the battle of Ayacucho, 11 December 1824, printed as document 31 in the appendix to García Camba’s Memorias, vol. 2, in Spanish",
         "url": "https://archive.org/details/memoriasdelgener02garc/page/488",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Andrés García Camba, Memorias del general García Camba para la historia de las armas españolas en el Perú, vol. 2 (Madrid: Editorial-América, 1916), in Spanish",
         "url": "https://archive.org/details/memoriasdelgener02garc",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Jerónimo Valdés, reply to the critics of the campaign, in Conde de Torata, Documentos para la historia de la guerra separatista del Perú, vol. 3 (Madrid: Viuda de M. Minuesa de los Ríos, 1896), in Spanish",
         "url": "https://archive.org/details/bub_gb_6zsTAAAAYAAJ",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By 1824 most of Spanish South America had broken away from the crown. Peru was the last great stronghold. The viceroy, José de La Serna, had given up Lima and ruled from the highlands with a good army. Early in the year the royalists got back the fortress of Callao through a mutiny. Then General Olañeta, who commanded in Upper Peru, now Bolivia, refused to obey the viceroy, and part of the army had to march south against him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 186–203"
+            "text": "By 1824 Peru was the last great stronghold of the Spanish crown in South America, and the viceroy, José de La Serna, ruled from the highlands with a good army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 186–203"
+              },
+              {
+                "source": 0,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 158–172"
+            "text": "General Olañeta, who commanded in Upper Peru, refused to obey the viceroy, and Valdés had to be sent south against him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 157"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 186–203"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Peru had called in Simón Bolívar and his Colombian troops and made him dictator. He used the royalist quarrel. In August he crossed the Andes and beat the royalist cavalry on the plain of Junín in a fight with lance and sabre. General Canterac’s army fell back hundreds of kilometres and lost heavily by desertion. In October Bolívar went down to the coast and left the army to Antonio José de Sucre.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 112, 158–170"
+            "text": "Peru had called in Simón Bolívar and his Colombian troops, and he used the royalist quarrel.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 112"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 158–170"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 186–203"
+            "text": "He crossed the Andes and beat the royalist cavalry on the plain of Junín, where the Spaniards lost nineteen officers and three hundred and forty-five rank and file killed in about three quarters of an hour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "Bolívar later left the army to Antonio José de Sucre.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 172–187"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 186–203"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "La Serna had called Valdés back from the south and gathered his forces at Cuzco. He wanted to cut the independent army off from the coast and from Bolívar and destroy it. Sucre wanted to keep his army whole until he could fight on good ground. He writes that he feared only one thing, that the Spaniards would go on manœuvring, because they marched faster.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 172–187"
+            "text": "La Serna gathered his forces and set out to cut the independent army off and destroy it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 172–187"
+              },
+              {
+                "source": 2,
+                "locator": "p. 298"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 488–491"
+            "text": "Sucre wanted to keep his army whole until he could fight on good ground.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 488–491"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 298"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "He writes that the enemy wanted to manoeuvre and not to fight, and that this was the only system he feared, because the Spaniards marched faster.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 490"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The field is a small plain near the village of Quinua, high in the Andes. On the east rises the steep hill of Condorcanqui, where the royalists camped. Ravines closed the plain on both sides. Troops who came down the hill had to form up under fire on ground that García Camba puts at 400 toises by 600, some 800 metres by 1,200.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "p. 299"
+            "text": "The field is a small plain near the village of Quinua, high in the Andes, below the hill of Condorcanqui, where the royalists camped.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 299"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 192–197"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 192–197"
+            "text": "García Camba gives the plain a width of about four hundred toises and a length of something over six hundred from south to north.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 299"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "Troops who came down the hill had to form up under fire.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 301–306"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 192–197"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sucre reported 5,780 men, Colombians and Peruvians with some from Chile and the Río de la Plata, and one gun. He gave the enemy 9,310. Valdés answers that this was a muster of 24 October, and that about 6,000 royalists were fit to fight on the day. Only some 500 of them were Europeans. Most were men from the highlands, and many had been prisoners or conscripts. Canterac was chief of staff; Valdés, Monet and Villalobos led the divisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 490–493"
+            "text": "Valdés writes that the viceroy’s army of fourteen battalions, twelve squadrons and sixteen mountain guns had 9,310 effectives at Acha on 24 October.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "Sucre’s army was made up of Colombians and Peruvians with men from Chile and the Río de la Plata.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 490–493"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 192–204"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 300–307"
+            "text": "Most of the royalist soldiers were men from the highlands, while Valdés notes that most of Sucre’s men came from Colombia, hundreds of leagues from home.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 55"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 300–307"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 192–204"
+            "text": "Canterac was chief of staff, and Valdés, Monet and Villalobos led the divisions.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 300–307"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 192–204"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "For weeks the armies marched side by side through the gorges. La Serna got round Sucre’s rear at Huamanga. On 3 December he caught the end of his column at Corpahuaico, killed or scattered some 300 men and took one of its two guns. Both armies were starving. The royalists ate their horses and mules and posted sentries round their own camp to stop desertion. On the 8th they stood on Condorcanqui above Sucre’s camp.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 184–193"
+            "text": "For weeks the armies marched side by side through the gorges.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 184–193"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 298–299"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 489–491"
+            "text": "At Corpahuaico the royalists caught the end of Sucre’s column, and he reports the loss of more than three hundred men, the whole of his park and one of his two guns.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 490"
+              },
+              {
+                "source": 2,
+                "locator": "p. 290"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 298–299"
+            "text": "Both armies were short of food, and the royalists took precautions to prevent desertion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 186"
+              },
+              {
+                "source": 2,
+                "locator": "p. 298"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the morning of 9 December officers from both sides, some of them brothers, met between the lines and embraced. Then the royalists came down. Valdés on their right drove back La Mar’s Peruvians. In the centre and on the left the columns were still forming when Sucre sent in Córdova’s division. It broke them with the bayonet, and the cavalry finished the work. The viceroy was wounded and taken. Reserves stopped Valdés. By early afternoon it was over.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 192–200"
+            "text": "On the morning of 9 December officers from both sides met between the lines, and Miller tells of a Spanish general sending a message to his brother in Sucre’s army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 193"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 491–493"
+            "text": "Then the royalists came down, and Valdés on their right drove back La Mar’s Peruvians.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 302–307"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 192–200"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 302–307"
+            "text": "In the centre and on the left the columns were still forming when Sucre sent in Córdova’s division, which broke them, and the cavalry finished the work.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 196–200"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 491–493"
+              }
+            ]
+          },
+          {
+            "text": "The viceroy was wounded and taken, and by the afternoon it was over.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 491–493"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 302–307"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "La Serna gave up a strong hill to attack. Valdés gives the reasons: no food, 3,000 fresh troops on their way to Sucre, and Olañeta in their rear. Sucre let the enemy come down and struck when little more than half of them were on the plain. Miller tells how Córdova killed his own horse in front of his men, so that they should see he did not mean to run, and ordered them forward at the step of conquerors.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "La Serna gave up a strong hill to attack, and Valdés writes that a council of generals was called to decide whether to attack the enemy.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 63"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 61–69"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 491–492"
+            "text": "Sucre let the enemy come down and struck while they were still forming.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 491–492"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 196–198"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 196–198"
+            "text": "Miller tells how Córdova led his men forward with the words onwards with the step of conquerors.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 198"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The royalist plan needed Valdés’s attack to bite before the centre moved. One colonel, Rubín de Celis, rushed forward alone with his battalion and was cut to pieces, and Monet crossed the ravine too soon to help him. Sucre saw the disorder and ordered the charge. The royalist horse had to come down the hill one by one and was beaten as it formed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 303–306"
+            "text": "The royalist plan needed Valdés’s attack to bite before the centre moved.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 301–306"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 61–69"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "García Camba writes that Colonel Rubín de Celis was to advance along the edge of the ravine to cover the movement, and the battalion pushed forward and was cut to pieces.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 301"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 303–306"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 492"
+            "text": "Sucre saw the disorder and ordered the charge.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 492"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Miller counts 1,400 royalists killed and 700 wounded, with 370 killed and 609 wounded on his own side. Sucre’s report gives 1,800, 700, 309 and 670. Canterac signed a capitulation that evening. It gave up the army and all Peru to the Desaguadero, and offered every Spaniard a passage home. The viceroy, the generals and nearly 500 officers became prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 200–201"
+            "text": "Sucre’s report gives 1,800 enemy dead and 700 wounded, against 309 killed and 670 wounded of his own.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 493"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 493"
+            "text": "Miller’s table counts 370 killed and 609 wounded on the patriot side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 200"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 309–311"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 86–89"
+            "text": "Canterac signed a capitulation that evening, which gave up the army and the country, and the viceroy and the generals became prisoners.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 200–201"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 309–311"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 86–89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ayacucho ended the main war for South America. Olañeta fought on in Upper Peru until his own men rose against him in April 1825. Sucre’s march brought independence to what became Bolivia. General Rodil held out in the castles of Callao until 19 January 1826, when his garrison had eaten its horses, asses and dogs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 231–247"
+            "text": "Ayacucho ended the main war for South America.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 212"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 231–247"
+              }
+            ]
+          },
+          {
+            "text": "Olañeta still refused to come to terms in Upper Peru, and Sucre entered Potosí in April 1825.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 231"
+              },
+              {
+                "source": 0,
+                "locator": "p. 241"
+              }
+            ]
+          },
+          {
+            "text": "Rodil held out in the castles of Callao until famine forced him to capitulate, his garrison having eaten its horses, asses and dogs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 247"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army divided by a quarrel between its generals loses twice, in strength and in time. Coming down from a height in sight of a formed enemy gives him the choice of moment. Hunger can force a commander to fight on the wrong day. Moderate terms can finish a war that a victory alone would not.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 186–203, 303–306"
+            "text": "An army divided by a quarrel between its generals loses twice, in strength and in time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 157"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 186–203"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "Coming down from a height in sight of a formed enemy gives him the choice of moment.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 303–306"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 491–492"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 491–493"
+            "text": "Moderate terms can finish a war that a victory alone would not.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 200–201"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 86–89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The numbers were disputed at once. In Spain the officers who came home were accused of treachery, and Valdés wrote to defend them. He says that a council of generals had agreed to attack. García Camba, who was there with the cavalry, says that they were called together only to hear their orders. Sucre and Miller say that Canterac asked for terms; García Camba says that La Mar came to offer them. Miller hints that many royalist soldiers no longer wished to fight. The soldiers themselves, mostly highland conscripts, left no account that was found.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 61–69"
+            "text": "The numbers were disputed at once, and in Spain the officers who came home were accused of treachery; Valdés wrote to defend them.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 61–69"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 300–309"
+            "text": "Valdés gives the muster of 24 October, while Sucre’s report compares the armies at the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 490–493"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 189–204"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 490–493"
+            "text": "The soldiers themselves, mostly highland conscripts, left no account that was found.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 300–309"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 189–204"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "John Miller wrote from the letters and papers of his brother William, an Englishman who led cavalry in Sucre’s army. Sucre wrote his report two days after the battle for the minister of war. García Camba was a royalist officer who had a horse killed under him that day and later wrote a history of the war in Peru. Valdés commanded the royalist right. All four took part and all had a name to defend. The figures should be read with that in mind.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "John Miller wrote from the letters and papers of his brother William, who led cavalry in Sucre’s army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 155–247"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Sucre wrote his report two days after the battle for the minister of war.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 488–493"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "García Camba was a royalist officer who later wrote a history of the war in Peru, and Valdés commanded the royalist right; all four had a name to defend.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 290–311"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 55–89"
+              }
+            ]
           }
         ]
       }
@@ -42937,288 +43582,605 @@
       {
         "title": "Ramón Alcaraz and others, The Other Side: or, Notes for the History of the War between Mexico and the United States, trans. Albert C. Ramsey (New York: John Wiley, 1850)",
         "url": "https://archive.org/details/othersideornotes00alca",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Winfield Scott, Memoirs of Lieut.-General Scott, written by himself, vol. 2 (New York: Sheldon, 1864)",
         "url": "https://archive.org/details/memlieutgen02scotrich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "José María Roa Bárcena, Obras, vol. 3: Recuerdos de la invasión norteamericana (Mexico: V. Agüeros, 1897), in Spanish",
         "url": "https://archive.org/details/obrasroa03roab",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Justin H. Smith, The War with Mexico, vol. 2 (New York: Macmillan, 1919)",
         "url": "https://archive.org/details/warwithmexico02smituoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The United States annexed Texas in 1845. Mexico had never accepted its loss, and the two states also disagreed about where Texas ended. Fighting began on the Rio Bravo, or Rio Grande, in the spring of 1846. American armies took northern Mexico and won their battles there, and Mexico did not make peace. In March 1847 Winfield Scott landed an army near Veracruz to march on the capital.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 17–36"
+            "text": "The United States annexed Texas, which Mexico had never accepted losing, and the two states disagreed about where Texas ended.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 17–36"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 41–42"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 414–421"
+            "text": "Fighting began on the Rio Grande, American armies took northern Mexico, and Mexico did not make peace.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 17–36"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 414–421"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 41–42"
+            "text": "In March 1847 Winfield Scott landed an army near Veracruz to march on the capital.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 414–421"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Mexico was divided and poor. Governments followed each other, and some states sent little help. Antonio López de Santa Anna, president and general in one, had come back from exile, raised one army after another and been beaten at Cerro Gordo in April. Many of his generals were his political rivals. Scott had his own trouble with Washington. He had a peace commissioner, Nicholas Trist, with him, and hoped that a victory outside the city would bring a treaty.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 238–246, 268–277"
+            "text": "Mexico was divided and poor, and the Mexican authors describe a government that called any opposition treason.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 238–246"
+              },
+              {
+                "source": 0,
+                "locator": "p. 245"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 437–443, 498–499"
+            "text": "Antonio López de Santa Anna, president and general in one, had raised one army after another, and many of his generals were his rivals.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 268–277"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 41–42"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 41–42, 120–121"
+            "text": "Scott had a peace commissioner, Nicholas Trist, with him, and hoped that a victory outside the city would bring a treaty.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 498–499"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 120–121"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Scott’s phrase was to conquer a peace. He wanted the capital in his power, and preferred not to storm it, because a government that had fled could sign nothing. Santa Anna wanted to stop him in the lakes and lava fields outside the city, and failing that to gain time.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 498–499"
+            "text": "Scott’s phrase was the army’s mission, to conquer a peace.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 498"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 92–121"
+            "text": "He wanted the capital in his power, and preferred not to storm it, because a government that had fled could sign nothing.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 498–499"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 120–121"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 238–258"
+            "text": "Santa Anna wanted to stop him in the lakes and lava fields outside the city, and failing that to gain time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 238–258"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 92–121"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The city lay in a basin among shallow lakes and marshes, and one could come near it only on raised roads that ended at fortified gates. El Peñón barred the road from Puebla. To the south lay a field of broken lava, the Pedregal, between Padierna and San Ángel. Churubusco guarded a river crossing with a bridgehead and a convent. In the west stood the old mill of Molino del Rey and the hill of Chapultepec, crowned by a palace that housed the Military College.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 92–110, 154–160"
+            "text": "The city lay in a basin among shallow lakes and marshes, approached only on raised roads that ended at fortified gates.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 92–110"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 246–299"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 246–299"
+            "text": "The Peñón, eight miles from the city, was an isolated mound of great height, fortified to the top, that barred the road from Puebla.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 468"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 468–469"
+            "text": "To the south lay a field of broken lava, the Pedregal, and in the west the mill of Molino del Rey and the hill of Chapultepec.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 92–110"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 154–160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Scott left Puebla with 10,738 men in four divisions under Worth, Twiggs, Pillow and Quitman. The Mexican army in the valley is put at more than 30,000 by Scott, a figure that the Mexican authors reject. Smith thinks that Santa Anna still had about 20,000 after the defeats of August. They were regulars, the Army of the North, National Guards from the city, and a company of deserters from the American army, mostly Irish, called San Patricio. They had 104 guns of many calibres.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 497, 530"
+            "text": "Scott marched from Puebla with four divisions under Worth, Twiggs, Pillow and Quitman.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 92–93"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 468–469"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 242, 289–299"
+            "text": "Smith writes that Santa Anna was believed to have some 20,000 men after the defeats of August.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 120"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 92–93, 117–120"
+            "text": "They were regulars, National Guards from the city, and the San Patricio contingent of American deserters.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 111"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 289–299"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Scott cut himself loose from the coast. He looked at El Peñón, left it alone and marched round Lakes Chalco and Xochimilco to San Agustín, south of the city. Santa Anna had to turn his front. General Valencia took the Army of the North forward to Padierna without orders and refused to come back when he was told to.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 468–469"
+            "text": "Scott reconnoitred the Peñón, left it alone and marched round the lakes to the south of the city.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 468–469"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 92–110"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 92–110"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 268–281"
+            "text": "General Valencia took the Army of the North forward to Padierna, which the Mexican authors say overthrew the government’s plans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 237"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 268–281"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At dawn on 20 August American troops who had crossed the lava in the night broke Valencia’s army from behind in minutes. The same day they stormed the bridge and convent of Churubusco. An armistice failed. On 8 September Worth’s division took Molino del Rey at a heavy price. On the 13th, after a day’s bombardment, Chapultepec was stormed, and by evening the gates of Belén and San Cosme were lost. Santa Anna left in the night. On the 14th the Americans marched in, and people fired on them from the roofs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 277–299, 335–376"
+            "text": "On 20 August American troops broke Valencia’s army from behind, and the same day they stormed the convent and works of Churubusco.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 487"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 99–112"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 490–530"
+            "text": "An armistice failed, and on 8 September Worth’s division took Molino del Rey at a heavy price.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 505"
+              },
+              {
+                "source": 1,
+                "locator": "p. 531"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 99–164"
+            "text": "Chapultepec was stormed on 13 September, and the city gates were lost the same evening.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 531"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 146–160"
+              }
+            ]
+          },
+          {
+            "text": "The next day the Americans marched in, and were fired on from the roofs and windows.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 528"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 355–376"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Scott stopped on 20 August when the road lay open. He explains that he did not want to scatter the Mexican government. He attacked Molino del Rey to destroy a cannon foundry, and found a few moulds. Santa Anna did not support Valencia, and part of the good line at Molino del Rey was taken down the night before the battle. In September he kept his reserves at the southern gates, where Scott was only pretending to attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 498–511"
+            "text": "Scott stopped after Churubusco when the road lay open, and explains that the army sacrificed the chance of entering the city to the wish for peace.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 498–499"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 120–121, 146–147"
+            "text": "He attacked Molino del Rey because he had heard that it held a cannon foundry, with powder stored near it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 505"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 277–281, 335–346, 358–360"
+            "text": "Santa Anna did not support Valencia in time, Smith writes, setting out only after raising his force to at least 7,000.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 110"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The march round the lakes turned the strongest Mexican works before a shot was fired. Padierna cost Mexico its best troops. At Molino del Rey 4,000 cavalry under Juan Álvarez stood by and never charged, and the best chance of beating a tired American division passed. When the walls of Chapultepec fell the western gates could not be held for more than a few hours.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 92–110, 146–160"
+            "text": "The march round the lakes turned the strongest Mexican works before a shot was fired.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 468–469"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 92–110"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 277–281, 335–346, 362–370"
+            "text": "At Molino del Rey the Mexican cavalry stood by, and the translator of The Other Side reckons it at four thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 347"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 146–147"
+              }
+            ]
+          },
+          {
+            "text": "When Chapultepec fell the western gates could not be held for more than a few hours.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 154–160"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 362–370"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Americans held the capital. Scott reports 2,703 killed, wounded and missing in the valley, about a quarter of those he had brought: 1,052 in August, 789 at Molino del Rey, 862 in the last three days. Mexican losses were higher and were never fully counted. Smith gives about 2,000 killed and wounded and 700 prisoners at Molino del Rey, and at most 1,800 on 13 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 530–531"
+            "text": "The Americans held the capital.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 530–531"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 160–164"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 146–160"
+            "text": "Scott reports losses of 1,052 in August, 789 at Molino del Rey and 862 in the last three days, a grand total of 2,703.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 531"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 249, 263–265"
+            "text": "Roa Bárcena puts the Mexican troops at and near Chapultepec at fewer than 4,500.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 249"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Santa Anna gave up the presidency, and a new government negotiated. Trist had been recalled, and stayed. By the treaty of Guadalupe Hidalgo, signed on 2 February 1848, Mexico recognised the loss of Texas and gave up California and New Mexico. It received fifteen million dollars. Six young men of the Military College who died at Chapultepec are remembered in Mexico by name.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 240–242"
+            "text": "Santa Anna gave up the presidency, and a new government negotiated with Trist, who had been recalled and stayed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 240–242"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 576–579"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 576–579"
+            "text": "By the treaty of Guadalupe Hidalgo Mexico gave up extensive lands and received fifteen million dollars.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 241"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 263–265"
+            "text": "The young men of the Military College who died at Chapultepec are remembered in Mexico.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 263–265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A turning march can be worth more than an assault on a strong front. Generals who will not support each other give up the advantage of numbers. A target taken on a rumour can cost more than it is worth. A victor who wants a treaty must leave someone with whom he can sign it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 468–469, 498–499"
+            "text": "A turning march can be worth more than an assault on a strong front.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 468–469"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 92–110"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 92–110, 146–147"
+            "text": "Generals who will not support each other give up the advantage of numbers.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 110"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 277–281"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 277–281, 335–346"
+            "text": "A victor who wants a treaty must leave someone with whom he can sign it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 498–499"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Numbers divide the two sides. General Pillow wrote of 6,000 defenders at Chapultepec. The garrison return printed by Roa Bárcena shows 832 men, and he puts all the troops there and near by at less than 4,500. Scott blamed the street fighting of 14 September on convicts and disbanded soldiers; the Mexican authors describe citizens rising against an invader. Many Mexicans at the time accused Santa Anna of treason; Roa Bárcena points to the American losses as proof that the defence was honourable. Smith, writing in Washington’s favour, calls the terms magnanimous. Roa Bárcena’s title calls the war the North American invasion.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 249, 263–265"
+            "text": "Scott blamed the street fighting of 14 September on some two thousand convicts set free by the flying government, while the Mexican authors describe citizens resisting an invader.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 528"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 355–376"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 355–376"
+            "text": "Many Mexicans at the time accused Santa Anna of treason, and Roa Bárcena defends the honour of the defence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 245"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 249–265"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 528–529"
+            "text": "Scott complained that Washington supposed he had more than thirty thousand men under his command.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 570"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 146–164, 240–242"
+            "text": "Roa Bárcena’s title calls the war the North American invasion.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 241"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Other Side was written soon after the war by a group of Mexican authors, who discussed each chapter together and used the notes of witnesses; its American translator adds notes. Scott’s memoirs reprint his dispatches and defend his conduct. Roa Bárcena wrote a generation later, compared the reports of both armies and printed returns. Smith worked through the archives of both countries and is the fullest account here. He is also a partisan of the American case. The San Patricio soldiers are known only from what others wrote of them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Other Side was written soon after the war by a group of Mexican authors, and its American translator adds notes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 236–376"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Scott’s memoirs reprint his dispatches and defend his conduct, and Roa Bárcena wrote a generation later from the reports of both armies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 468–579"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 241–265"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Smith worked through the archives of both countries and is a partisan of the American case.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 90–242"
+              }
+            ]
           }
         ]
       }
@@ -43293,312 +44255,639 @@
       {
         "title": "Daniel Florencio O’Leary, Bolívar y la emancipación de Sur América: memorias del general O’Leary, vol. 1, ed. R. Blanco-Fombona (Madrid: Sociedad Española de Librería, 1915), in Spanish",
         "url": "https://archive.org/details/bolvarylaemanc01olea",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Mariano Torrente, Historia de la revolución hispano-americana, vol. 2 (Madrid: León Amarita, 1830), in Spanish",
         "url": "https://archive.org/details/bub_gb_5-d5Gkwp1_4C",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "El general Simón Bolívar en la campaña de la Nueva Granada de 1819, a letter by a New Granadan attached to the staff, published by General Santander (Santa Fe: Nicomedes Lora, 1820), in Spanish",
         "url": "https://archive.org/details/elgeneralsimonbo00sant",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "[Richard Longeville Vowell], Campaigns and Cruises, in Venezuela and New Grenada, and in the Pacific Ocean, from 1817 to 1830 (London: Longman, 1831)",
         "url": "https://archive.org/details/campaignsandcru00vowegoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "José Manuel Restrepo, Historia de la revolución de la República de Colombia, vol. 2 (Besançon: José Jacquin, 1858), in Spanish",
         "url": "https://archive.org/details/historiadelarevo02rest",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By 1816 Spanish troops under Pablo Morillo had taken back New Granada, now Colombia, and its patriot leaders had been shot or hanged. The fight for independence went on in the plains of Venezuela, where Simón Bolívar held out with the cavalry of the llanos. Viceroy Sámano ruled New Granada from Santa Fe, today Bogotá. The executions of those years were remembered by name on the patriot side when the war returned.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 11–12"
+            "text": "By 1816 Spanish troops under Pablo Morillo had taken back New Granada, now Colombia, and its patriot leaders had been executed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–665"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 11–12"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 664–665, 691"
+            "text": "The fight for independence went on in the plains of Venezuela, where Simón Bolívar held out with the cavalry of the llanos.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–665"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 167–172"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 171–172"
+            "text": "Viceroy Sámano ruled New Granada from Santa Fe, today Bogotá.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 686"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 537–539"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Morillo’s main army faced Bolívar in Venezuela. Bolívar decided to strike behind it, at New Granada, where the people were tired of royal rule and the royal troops were spread out. He kept the plan secret. O’Leary writes that the royalists could not believe anyone would march in that season, and the staff letter that they waited for him on easier roads.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 7–9"
+            "text": "Morillo’s main army faced Bolívar in Venezuela, and O’Leary’s editor counts the seventeen thousand four hundred men of that army that Bolívar left behind him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 665"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 664–665, 672"
+            "text": "Bolívar decided to strike behind it, at New Granada, where the royal troops were spread out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–665"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 7–9"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 168"
+            "text": "The staff letter describes the llanero, a man who had never known a cold climate, crossing to the frozen heights of Tunja half naked.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bolívar wanted to reach the populous highlands round Tunja, raise recruits there and destroy the royalist army before help came from Venezuela, then take the capital. Colonel José María Barreiro, who commanded the royalist Third Division, had to keep him out of the highlands, or at least away from Santa Fe, until reinforcements arrived.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 8–10"
+            "text": "Bolívar wanted to reach the populous highlands round Tunja, raise recruits there and destroy the royalist army before help came.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 672–681"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 8–10"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 672–681"
+            "text": "Colonel José María Barreiro, who commanded the royalist division, had to keep him away from Santa Fe until reinforcements arrived.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 533–534"
+              },
+              {
+                "source": 0,
+                "locator": "p. 674"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 533–534"
+            "text": "O’Leary writes that the royalist commander was resolved neither to offer nor to accept battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 674"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "From the flooded plains of Casanare the army climbed the eastern Cordillera by the Páramo de Pisba, a route thought impassable in the wet season. On the far side lay the valleys of Sogamoso and Cerinza and the road to Tunja and Santa Fe. At Boyacá the road crossed a small river by a bridge, below a slope that commanded it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 666–668, 672"
+            "text": "From the plains of Casanare the army climbed the eastern Cordillera by the Páramo de Pisba, and O’Leary describes the gigantic Andes that faced it from 22 June.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 666–668"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 167–169"
+            "text": "The staff letter records that many soldiers died of the cold on the Páramo de Pisba.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 537–538"
+            "text": "At Boyacá the road crossed a small river by a bridge, and Restrepo puts Barreiro’s main body in the low ground a quarter of a league from it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 537"
+              },
+              {
+                "source": 0,
+                "locator": "p. 682"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "O’Leary puts the royal troops in New Granada at 7,000; his editor counts 9,880, of whom about 8,200 were in the theatre of war. Barreiro had about 1,600 men at Sogamoso when Bolívar appeared and gathered more. At Boyacá Restrepo gives him 2,500, 400 of them horse, and the patriot report 3,000. Bolívar had about 2,000, many of them men of the Venezuelan plains, with a British legion under Colonel James Rooke, the division of Francisco de Paula Santander, and recruits who had been drilled for twelve days. Torrente, the royalist historian, says that Barreiro was a young artillery officer who had never commanded infantry or horse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 664–665, 673, 680–683"
+            "text": "O’Leary put the royal troops in New Granada at 7,000, and his editor counts 9,880, of whom 8,200 were in the theatre of war.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–665"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 537–539"
+            "text": "At Boyacá Restrepo gives Barreiro two thousand five hundred men, four hundred of them horse, and the patriot report speaks of 2,000 republicans beating 3,000 royalists.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 537"
+              },
+              {
+                "source": 0,
+                "locator": "p. 683"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 533–534"
+            "text": "Bolívar’s army included men of the Venezuelan plains, a British legion and the division of Francisco de Paula Santander.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 673"
+              },
+              {
+                "source": 3,
+                "locator": "p. 168"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 6–7"
+            "text": "Torrente, the royalist historian, says that Barreiro had commanded nothing before but a light company of artillery.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 533"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The patriots crossed the Andes from 22 June. Men deserted, horses and pack mules died, and Rooke’s British lost a quarter of their number. On 27 June the vanguard drove 300 royalists from Paya. When the army came down at Socha it had to rest and find horses. Barreiro concentrated his forces round Sogamoso and held the heights.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 666–673, 676"
+            "text": "The patriots crossed the Andes from 22 June, and men and animals died in the cold.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 666"
+              },
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 533–534"
+            "text": "On 27 June the vanguard drove three hundred royalists from Paya.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 530"
+              }
+            ]
+          },
+          {
+            "text": "When the army came down it had to rest and find horses, and Barreiro concentrated his forces round Sogamoso.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 666–673"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 533–534"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Barreiro checked the patriots at Gámeza in July and stood on strong ground. On 25 July Bolívar tried to march round him, and Barreiro caught him at the Pantano de Vargas. The patriots were twice close to defeat; Rondón’s llanero charge and Rooke’s British restored the day. Early in August a feint and a night march took Bolívar past the royalists into Tunja. On 7 August Barreiro tried to reach Santa Fe by the bridge of Boyacá. At two in the afternoon the patriots caught his column astride the river. Santander forced the bridge, Anzoátegui broke the main body on the slope, and the royal army surrendered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 673–685"
+            "text": "Barreiro checked the patriots at Gámeza and stood on strong ground.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 535"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 673–674"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 5, 9–10"
+            "text": "At the Pantano de Vargas the patriots came close to defeat until Rondón, at the head of a squadron of llaneros, appeared at the critical moment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 678"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 534–536"
+            "text": "Early in August a night march took Bolívar into Tunja, which he occupied at eleven in the morning, taking the few soldiers of the garrison prisoner.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 681"
+              }
+            ]
+          },
+          {
+            "text": "At two in the afternoon the first royalist column was crossing the bridge of Boyacá when the patriot vanguard appeared.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 682"
+              }
+            ]
+          },
+          {
+            "text": "A column of royalist light infantry under Colonel Jiménez got across, but Barreiro could not form the main body, which was broken and surrendered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 682–684"
+              },
+              {
+                "source": 4,
+                "locator": "p. 538"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The march over the Pisba was the decisive choice. So was the turn on Tunja: by placing himself between Barreiro and the capital Bolívar forced the royalists to march past him. Before that he declared martial law, which brought in recruits. Barreiro chose to wait for reinforcements in strong positions rather than fight. Torrente says that his success at Gámeza made him overconfident.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 664–668, 680–681"
+            "text": "The march over the Pisba was the decisive choice, and the turn on Tunja placed Bolívar between Barreiro and the capital.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–668"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 680–681"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 6–10"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 6–10"
+            "text": "Bolívar proclaimed martial law, O’Leary writes, a bold measure at a time when the people had to be won over.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 680"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 534–535"
+            "text": "Torrente says that Barreiro’s success at Gámeza made him think that Bolívar and his generals would not dare to face his troops again.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 535"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Vargas left both armies weak. The staff letter admits that the royalists made good their losses with new columns, but the march on Tunja then cut them off from the capital. At Boyacá the royal vanguard had already crossed the river when the patriot infantry appeared on the height above the main body. Restrepo and the patriot bulletin say that the royal horse grenadiers, all Spaniards, were the first to run.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 679–684"
+            "text": "Vargas left both armies weak, but the march on Tunja then cut the royalists off from the capital.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 679–681"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 5–6"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 5–6"
+            "text": "At Boyacá the royal vanguard had already crossed the river when the patriot infantry fell on the main body.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 682"
+              },
+              {
+                "source": 4,
+                "locator": "p. 538"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 538–539"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 535–536"
+            "text": "Restrepo says that the company of horse grenadiers, all European Spaniards, was the first to abandon the field.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 538"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "About 1,600 royalists surrendered, with Barreiro, his second-in-command Jiménez and most of their officers. Restrepo counts about a hundred royalist dead. The patriot bulletin gives its own losses as 13 killed and 53 wounded. All the artillery, arms and baggage were taken. A soldier of the Rifles, Pedro Martínez, took Barreiro prisoner. Vowell says that Barreiro threw his sword away rather than give it up.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 682–685"
+            "text": "Restrepo counts about a hundred royalists killed and more than sixteen hundred prisoners, with much arms, the artillery and the munitions.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 539"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 538–539"
+            "text": "The patriot report gives its own losses as 13 killed and 53 wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 685"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 170"
+            "text": "A soldier of the 1st Rifles, Pedro Martínez, took Barreiro prisoner, and his second, Colonel Jiménez, and most of his officers were taken too.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 684"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 536"
+            "text": "Vowell says that Barreiro threw away his sword rather than surrender it to Bolívar.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 170"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Viceroy Sámano fled the capital on 9 August, and Bolívar entered Santa Fe the next afternoon. He found half a million pesos in the treasury. Most of New Granada declared for the republic within weeks and became the base for the liberation of Venezuela and the south. On 11 October, in Bolívar’s absence, Santander had Barreiro and 38 other officers shot in the main square of the capital.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 686–693"
+            "text": "Viceroy Sámano fled the capital on the morning of 9 August.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 686"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 10–12"
+            "text": "Most of New Granada declared for the republic and became the base for the liberation of Venezuela and the south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 686–693"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 10–12"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 536–539"
+            "text": "Barreiro and thirty-eight of his officers were later shot in the main square of the capital; Torrente makes the shooting Bolívar’s, and O’Leary describes the prisoners led out in irons on the night of 10 October.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 536"
+              },
+              {
+                "source": 0,
+                "locator": "p. 691"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A small army can win a campaign by going where it is not expected and by taking the enemy’s line of retreat. Recruits can stand in battle if they are mixed with veterans. A commander who waits in strong positions for help that cannot arrive gives his enemy time.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 8–10"
+            "text": "A small army can win a campaign by going where it is not expected and by taking the enemy’s line of retreat.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 8–10"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 680–681"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 680–681"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 533–536"
+            "text": "A commander who waits in strong positions for help that cannot arrive gives his enemy time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 674"
+              },
+              {
+                "source": 1,
+                "locator": "p. 535"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Patriot writers counted the royalists high and their own army low; Restrepo, who saw the papers, gives smaller figures than the bulletin. Vowell, an Englishman, gives the British legion the credit for Vargas; O’Leary gives it to Rondón’s charge as well. The pamphlet published by Santander says that the general never heard Bolívar pronounce a death sentence; O’Leary tells that Bolívar had a traitor of 1812 hanged the day after the battle. The two sides blame different men for the shooting of the prisoners in October: O’Leary condemns Santander, and Torrente blames Bolívar, who was not in the capital. Torrente sees the defeat as the fault of one young commander; the patriot accounts make it the work of Bolívar’s genius. No account by Barreiro himself was read; O’Leary quotes a few lines of his report on Vargas.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "pp. 537–539"
+            "text": "Patriot writers counted the royalists high and their own army low, and Restrepo gives smaller figures than the bulletin.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 537–539"
+              },
+              {
+                "source": 0,
+                "locator": "p. 683"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 168–169"
+            "text": "Vowell gives the British credit for turning the day at Vargas, and O’Leary gives it to Rondón’s charge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 168"
+              },
+              {
+                "source": 0,
+                "locator": "p. 678"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 664–665, 678, 682, 691–693"
+            "text": "The two sides blame different men for the shooting of the prisoners: Torrente blames Bolívar.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 536"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 691–693"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 13–14"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 533–536"
+            "text": "No account by Barreiro himself was read.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 674–684"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "O’Leary took part in the campaign, and his memoirs rest on documents he collected; the 1915 edition adds notes by its editor. Torrente wrote in Madrid in 1830 and takes the king’s side. The letter published by Santander was written in October 1819 by a civilian who followed the staff, and praises Bolívar without reserve. Vowell served with the British volunteers in the patriot army and tells this campaign in the third person. Restrepo follows the patriot bulletin closely and adds figures of his own.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "O’Leary took part in the campaign, and the edition read adds notes by its editor.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 664–693"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Torrente wrote in Madrid and takes the king’s side.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 533–536"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The letter published by Santander was written by a civilian who followed the staff, and Vowell served with the British volunteers in the patriot army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 1–14"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 167–172"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Restrepo follows the patriot bulletin closely and adds figures of his own.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 530–539"
+              }
+            ]
           }
         ]
       }
@@ -43668,288 +44957,620 @@
       {
         "title": "James Cowan, The New Zealand Wars: A History of the Maori Campaigns and the Pioneering Period, vol. 1 (Wellington: Government Printer, 1922)",
         "url": "https://archive.org/details/newzealandwarshi01cowa",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "James Edward Alexander, Bush Fighting: Illustrated by Remarkable Actions and Incidents of the Maori War in New Zealand (London: Sampson Low, 1873)",
         "url": "https://archive.org/details/bushfightingill01alexgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "George William Rusden, History of New Zealand, vol. 2 (London: Chapman and Hall, 1883)",
         "url": "https://archive.org/details/historyofnewzeal02rusdiala",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "John Eldon Gorst, The Maori King; or, The Story of Our Quarrel with the Natives of New Zealand (London: Macmillan, 1864)",
         "url": "https://archive.org/details/maorikingorstor00gorsgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Thomas Wayth Gudgeon, Reminiscences of the War in New Zealand (London: Sampson Low, 1879)",
         "url": "https://archive.org/details/reminiscenceswa00gudggoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1857 tribes of the North Island chose Pōtatau te Wherowhero, a Waikato chief, as Māori King, to unite them under one authority. A disputed land purchase at Waitara in Taranaki led to war in 1860. In March 1863 Rewi Maniapoto’s men drove the government’s commissioner, John Gorst, out of Te Awamutu and carried off his printing press.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 145–147, 150"
+            "text": "Tribes of the North Island chose a Waikato chief, Pōtatau te Wherowhero, as Māori King, to unite them under one authority.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 145–150"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 336–341"
+            "text": "A disputed land purchase at Waitara in Taranaki led to war in 1860.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 143–150"
+              }
+            ]
+          },
+          {
+            "text": "Rewi Maniapoto’s men drove the government’s commissioner, John Gorst, out of Te Awamutu and carried off his printing press.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 336–341"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "On 11 July 1863 Governor Grey proclaimed his terms to the Waikato tribes, and the next day General Cameron’s troops crossed the Mangatāwhiri, the stream that had served as the King’s frontier. They took Rangiriri in November. In February 1864 they fell on Rangiaowhia, behind the Māori lines at Paterangi. The tribes fell back towards the Pūniu River.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 228–229, 245, 317, 341–345"
+            "text": "In July 1863 the government ordered the natives of the Manukau district to submit or leave, and General Cameron’s troops crossed into the Waikato.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 244–245"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 204"
+            "text": "They took Rangiriri, and then fell on Rangiaowhia, behind the Māori lines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 317"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 341–345"
+              }
+            ]
+          },
+          {
+            "text": "The tribes fell back towards the Pūniu River.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 341–345"
+              },
+              {
+                "source": 2,
+                "locator": "p. 204"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "After Rangiaowhia the chiefs met and decided to fight on north of the Pūniu. Rewi doubted that a new fort could hold and wanted to consult the kingmaker Wiremu Tamehana first. The Tūhoe warriors, whom Cowan calls Urewera, and the Ngāti Raukawa and Ngāti te Kohera insisted on building a pā as a challenge near the British post at Kihikihi. Brigadier-General Carey, at Te Awamutu, meant to surround it before it was finished.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 358–363"
+            "text": "After Rangiaowhia the chiefs met and decided to fight on, and Rewi gave way to the tribes who insisted on building a pā near the British post at Kihikihi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 358–363"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 204"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 160–161"
+            "text": "Brigadier-General Carey, at Te Awamutu, meant to surround it before it was finished.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 160–161"
+              },
+              {
+                "source": 2,
+                "locator": "p. 204"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fort stood on a gentle slope among peach groves at Ōrākau, three miles east of Kihikihi. It was an earthwork of about 80 feet by 40, with a ditch, a parapet bound with fern, covered pits inside and a post-and-rail fence outside. It was close to a spring and to food gardens, but in the open; Rewi had wanted it nearer the forest, which would have given a way out. South of the ridge lay a swamp, and beyond it the Pūniu.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 355–363"
+            "text": "The fort stood among the peach groves and wheat fields of Ōrākau, east of Kihikihi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–363"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 204"
+            "text": "Cowan describes an oblong earthwork about 80 feet long by 40 wide, with its long axis north and south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 163–164"
+            "text": "It was in the open, and south of the ridge lay a swamp, and beyond it the Pūniu.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–363"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 163–164"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Cowan counts about 310 defenders, among them about twenty women and some children: Tūhoe and their allies 140, Ngāti Raukawa and Ngāti te Kohera about 100, Ngāti Maniapoto 50, Waikato 20. Rusden gives 300 to 400. Rewi had overall command and consulted the other chiefs. They had double-barrelled guns, flintlocks and a few rifles, and little powder or lead. Carey brought more than 1,200 men in three columns, by Rusden’s count, with two Armstrong guns; by the third day 1,800 British and colonial troops surrounded the pā.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 364–369, 374, 378"
+            "text": "Cowan calls the garrison the heroic three hundred, and Rusden says the Māori have been reckoned at three to four hundred, women and children included.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 377"
+              },
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 205"
+            "text": "Rewi had overall command and consulted the other chiefs in council.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 374–378"
+              },
+              {
+                "source": 0,
+                "locator": "p. 384"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 161–163"
+            "text": "They had little powder or lead, and Cowan writes that they ran short of water and ammunition.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 377"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 364–369"
+              }
+            ]
+          },
+          {
+            "text": "Rusden puts the combined British forces at more than 1,250.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 205"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Surveyors at Kihikihi saw the work going on through a theodolite on 30 March. That night three columns marched: Major Blyth by a long detour across the Pūniu to the rear, Carey by the cart road, and Captain Blewitt from Rangiaowhia. The defenders were at morning prayers when the main body appeared at dawn on 31 March. The parapets on the east side and the north-west outwork were still unfinished.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 368–370"
+            "text": "Surveyors on the eastern hill of Kihikihi saw a large number of Māori working at the entrenchments through a theodolite telescope.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 367"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 160–162"
+            "text": "That night three columns marched against the pā.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 368–370"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 160–162"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 204–205"
+            "text": "The Brigadier was in front of Ōrākau at dawn, Rusden writes, and the works were not finished.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 205"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 368–370"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Two bayonet charges on 31 March were stopped by volleys at fifty yards, and Captain Ring was mortally wounded. Carey then surrounded the pā and began a sap. A relief force danced and fired from across the swamp but could not get through. On 1 April the garrison made a sally and was driven back; that night they fired wooden bullets and peach stones. On 2 April hand grenades and an Armstrong gun in the sap breached the outwork. Cameron offered terms, and the garrison refused. Between half past three and four in the afternoon the defenders came out in a body to the south, broke through the 40th Regiment and ran for the swamp and the Pūniu under fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 369–390"
+            "text": "The first assaults were met by withering volleys, and a party under Captain Harford that followed a private into the ditch was driven back.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 168"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 369–375"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 162–170"
+            "text": "Carey then surrounded the pā and began a sap, and a relief force across the swamp could not get through.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 374–378"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 163–166"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 205–208"
+            "text": "The garrison ran short of ammunition, and the sap and hand grenades broke into the outwork.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 377–384"
+              }
+            ]
+          },
+          {
+            "text": "Cameron offered terms, and the garrison refused.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 381"
+              },
+              {
+                "source": 2,
+                "locator": "p. 206"
+              }
+            ]
+          },
+          {
+            "text": "At half past three in the afternoon the defenders came out of their entrenchments into the open in a body and broke through towards the swamp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 384"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "After the first morning Carey chose to sap rather than storm. The council refused to abandon the pā on the second morning, the second night and at dawn on the third day; Rewi bowed to it. When the end came they went out where, Rusden says, the cordon had been thinned to give the gun a field of fire, and kept the women and children in the middle of the column.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 371, 374–378, 384"
+            "text": "After the first assaults Carey chose to sap rather than storm.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 163–164"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 374–378"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 163–164"
+            "text": "The council rejected the proposal to abandon the pā, and Rewi bowed to it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 377"
+              },
+              {
+                "source": 0,
+                "locator": "p. 384"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 207"
+            "text": "When the end came they went out with the women and children in the middle of the column.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 384"
+              },
+              {
+                "source": 2,
+                "locator": "p. 207"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Thirst decided the siege. The water on the east side was cut off early, and by the third morning the garrison could not swallow raw potatoes. The sap and the grenades made the outwork untenable. In the breakout the hesitation of troops on both sides to fire, for fear of hitting each other, saved many fugitives.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 368, 376–378, 384–385"
+            "text": "Thirst decided the siege: the water was cut off early.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 376–378"
+              },
+              {
+                "source": 0,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 166–169"
+            "text": "The sap and the grenades made the outwork untenable.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 377–384"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 166–169"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Cowan reckons that about 160 of the garrison were killed and that half the survivors were wounded. Carey reported 101 bodies found, besides 18 to 20 that prisoners said were buried in the pā, and 26 wounded prisoners. The British lost 16 or 17 killed and 52 wounded. Several women were killed, among them Hine-i-turama, bayoneted by soldiers as she lay wounded in the pā. Rewi escaped unwounded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 389–392"
+            "text": "Cowan writes that half the garrison was killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 377"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 389–392"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 170–171"
+            "text": "Carey reported 101 killed, besides eighteen to twenty the prisoners said had been buried in the pā.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 392"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 209"
+            "text": "Rusden gives the British loss as 16 killed and 52 wounded.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 209"
+              }
+            ]
+          },
+          {
+            "text": "Carey wrote that some three or four women were killed, unavoidably, owing to the likeness of dress, and Cowan tells of the bayoneting of Hine-i-turama.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 170"
+              },
+              {
+                "source": 0,
+                "locator": "p. 377"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ōrākau was the last battle of the Waikato campaign. The army stopped at the Pūniu, which became the line of the land confiscations. The Waikato tribes lost their land east of the river and lived for a generation among Ngāti Maniapoto, while military settlers took up farms behind the frontier. Rewi would not accept the terms offered, Rusden says because the Rangiriri prisoners had not been released. The fighting moved to Tauranga. When the Pai Mārire missionaries reached the Urewera country, one of them called on the widows of Ōrākau to vent their grief on two European captives.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 397–402"
+            "text": "Ōrākau was the last battle of the Waikato campaign, and the army stopped at the Pūniu.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 397–402"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 209–210"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 209–210"
+            "text": "Rusden tells that the General vainly hoped to find Rewi’s body.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 209"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "p. 41"
-          },
-          {
-            "source": 1,
-            "locator": "p. 175"
+            "text": "When the Pai Mārire missionaries reached the Urewera country, one of them called on the widows of those who fell at Ōrākau to vent their grief on two European captives, Gudgeon writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Field fortification can hold a much larger force, but a fort with no water and no way out cannot hold for long. Sapping cost the attackers fewer lives than storming. A council of chiefs could decide to fight on against the judgment of its leader. Courage made an impression on the enemy that outlasted the battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 360–361, 374–378"
+            "text": "Field fortification can hold a much larger force, but a fort with no water and no way out cannot hold for long.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 360–361"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 374–378"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 163–174"
+            "text": "Sapping cost the attackers fewer lives than storming.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 163–174"
+              }
+            ]
+          },
+          {
+            "text": "A council of chiefs could decide to fight on against the judgment of its leader.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 358–363"
+              },
+              {
+                "source": 0,
+                "locator": "p. 377"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The famous reply has several versions. The interpreter William Mair recorded ‘I shall fight against you for ever, for ever’; Ngāti Maniapoto say that the words were ‘Peace shall never be made’ and that Raureti Paiaka spoke them; Alexander and Rusden print ‘We will fight for ever and ever and ever’. Cowan insists that Rewi himself did not stand on the parapet, as painters later showed him. Carey wrote that three or four women were killed ‘unavoidably’, and Rusden thinks he understated it. Alexander calls the captain shot through the eye at the sap Harford, Cowan Herford. The colonial minister William Fox asked whether any history recorded anything more heroic; Rusden, a critic of the ministry, quotes him against itself.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 379–384, 390–391"
+            "text": "The famous reply has several versions: Cowan prints the interpreter Mair’s ‘I shall fight against you for ever, for ever’, and Rusden ‘We will fight to the bitter end, for ever and ever’.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 381"
+              },
+              {
+                "source": 2,
+                "locator": "p. 206"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 168–171"
+            "text": "Carey wrote that the women were killed unavoidably, and Rusden thinks the account understated.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 170"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 206–210"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 206–210"
-          },
-          {
-            "source": 4,
-            "locator": "p. 17"
+            "text": "Alexander calls the captain at the ditch Harford, and Gudgeon mentions a Major Harford of the militia at the storming.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 168"
+              },
+              {
+                "source": 4,
+                "locator": "p. 17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Cowan grew up on the battlefield, where his father farmed after the war, and gathered the testimony of Māori survivors such as Te Huia Raureti, Tupotahi and Paitini as well as of British officers. Alexander, a British general, follows Carey’s report closely. Rusden used the parliamentary papers and an English soldier’s memories, and blames the colonial ministry for the war. Gorst was the government’s commissioner in the Waikato until Rewi drove him out. Gudgeon writes mainly about the colonial forces and the later wars.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Cowan gathered the testimony of Māori survivors as well as of British officers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–402"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Alexander, a British general, follows Carey’s report closely, and Rusden used the parliamentary papers and blames the colonial ministry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 160–175"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 200–210"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Gorst was the government’s commissioner in the Waikato until Rewi drove him out, and Gudgeon writes mainly about the colonial forces.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 336–341"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 17–41"
+              }
+            ]
           }
         ]
       }
@@ -44888,267 +46509,586 @@
       {
         "title": "Billy C. Mossman, Ebb and Flow, November 1950 – July 1951, United States Army in the Korean War (Washington: Center of Military History, 1990)",
         "url": "https://archive.org/details/DTIC_ADA232745",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "official"
       },
       {
         "title": "John J. McGrath, The Korean War: Restoring the Balance, 25 January – 8 July 1951, CMH Pub 19-9 (Washington: Center of Military History, 2001)",
         "url": "https://archive.org/details/CMHPub19-9",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "official"
       },
       {
         "title": "Emanuel Shinwell, Minister of Defence, statement on operations in Korea, House of Commons, 2 May 1951 (HC Deb vol. 487, cols 1189–1198)",
         "url": "https://api.parliament.uk/historic-hansard/commons/1951/may/02/korea-operations-1",
-        "publisher": "UK Parliament, Hansard 1803–2005"
+        "publisher": "UK Parliament, Hansard 1803–2005",
+        "kind": "official"
       },
       {
         "title": "People’s Daily, 1 May 1951, front page: Xinhua communiqué from the Korean front of 30 April, in Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E5%A0%B1/1951/05/01",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "People’s Daily, 3 May 1951: Xinhua article on the spring offensive, in Chinese",
         "url": "https://zh.wikisource.org/wiki/%E4%BA%BA%E6%B0%91%E6%97%A5%E5%A0%B1/1951/05/03",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Peng Dehuai, report on the work of the Chinese People’s Volunteers, 12 September 1953, in Chinese",
         "url": "https://zh.wikisource.org/wiki/%E9%97%9C%E6%96%BC%E4%B8%AD%E5%9C%8B%E4%BA%BA%E6%B0%91%E5%BF%97%E9%A1%98%E8%BB%8D%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E5%B7%A5%E4%BD%9C%E5%A0%B1%E5%91%8A",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "North Korea invaded the South on 25 June 1950 and drove the United Nations forces back to Busan. A landing at Inchon in mid-September broke the North Korean army. Then the Chinese People’s Volunteers entered the war, on 25 October by Peng Dehuai’s account, and drove the UN armies back into South Korea. Early in 1951 General Ridgway halted them, and by the end of March the Eighth Army was back near the 38th parallel.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 3–5, 16–17"
+            "text": "North Korea invaded the South in June 1950, and the United Nations forces were driven far south before a landing at Inchon broke the North Korean army.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 3–5"
+              },
+              {
+                "source": 0,
+                "locator": "p. 10"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 10"
+            "text": "The Chinese People’s Volunteers entered the war on 25 October 1950 by Peng Dehuai’s account, and drove the UN armies back into South Korea.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "opening section"
+              },
+              {
+                "source": 1,
+                "locator": "p. 5"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Early in 1951 the Eighth Army halted them, and by the spring it was back near the 38th parallel.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 13–17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "By April 1951 both sides were preparing a new blow. Mossman reports that Peng had promised Seoul to Mao as a gift for May Day. Ridgway had been made supreme commander after MacArthur’s dismissal, and General Van Fleet had taken over the Eighth Army. The British government told Parliament that the UN line was advancing and that the Chinese were massing reserves.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 378–382"
+            "text": "By April 1951 both sides were preparing a new blow, and Mossman reports that Peng had promised Seoul to Mao as a May Day gift.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 379"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 17–18"
+            "text": "General Van Fleet had taken over the Eighth Army, and Shinwell told Parliament that he estimated some 300,000 Chinese had been committed to the offensive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 17–18"
+              },
+              {
+                "source": 2,
+                "locator": "col. 1192"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "cols 1189–1190"
+            "text": "The British government told Parliament that the Glosters had held their position in isolation, greatly outnumbered, for three days and nights.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1190"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Peng’s fifth offensive was to destroy UN divisions north of Seoul and take the city, with three army groups converging on it. On the western flank the XIX Army Group under Yang Dezhi was to cross the Imjin with two armies: the 64th against the South Korean 1st Division and the 63rd against the British 29th Brigade. The UN plan, if attacked, was a fighting withdrawal to line Kansas and the main defensive battle there.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 379–381"
+            "text": "Peng’s fifth offensive was to take Seoul, with his fresh army groups converging on the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 379"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 16–18"
+            "text": "On the western flank Yang’s XIX Army Group was to cross the Imjin, pitting the 64th Army against the South Korean 1st Division and the 63rd Army against the British 29th Brigade.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 379"
+              }
+            ]
+          },
+          {
+            "text": "The UN plan, if attacked, was a fighting withdrawal to line Kansas.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 384"
+              },
+              {
+                "source": 0,
+                "locator": "p. 389"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Imjin flows into the Han estuary north of Seoul, and in April it could be forded in places. The British held its south bank on a long front with gaps between battalion positions; Route 11, their supply road, and the minor Route 5Y ran south through the hills behind them. The dominant height, Kamak-san (Gamaksan, Hill 675), stood behind the brigade between its battalions, and Hill 235 near Solma-ri (Seolma-ri) was the Glosters’ last position.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 385–388, 416"
+            "text": "The Imjin flows into the Han estuary north of Seoul, and in April it could be forded in places.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 385"
+              },
+              {
+                "source": 0,
+                "locator": "p. 388"
+              }
+            ]
+          },
+          {
+            "text": "The British held its south bank on a long front, with the Glosters anchoring the brigade’s left astride minor Route 5Y near Choksong and Solma-ri.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 385"
+              }
+            ]
+          },
+          {
+            "text": "Kamak Mountain (Hill 675), behind the brigade, was easily the dominant height in its area.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 388"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The 29th Brigade under Brigadier Brodie had three British battalions, the 1st Gloucestershire, the 1st Royal Northumberland Fusiliers and the 1st Royal Ulster Rifles, with a Belgian battalion, Centurion tanks of the 8th Hussars and the 45th Field Regiment. The Glosters had 28 officers and 671 men. They were part of the US 3rd Division under General Soule, in General Milburn’s I Corps. Against them came the 187th, 188th and 189th Divisions of the Chinese 63rd Army. Peng’s whole offensive used about 270,000 men; Van Fleet thought 300,000.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 380, 385–386, 428"
+            "text": "The 29th Brigade under Brigadier Brodie had the 1st Gloucestershire, the 1st Royal Northumberland Fusiliers and the 1st Royal Ulster Rifles, with a Belgian battalion, tanks of the 8th Hussars and field artillery.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 385–388"
+              },
+              {
+                "source": 2,
+                "locator": "cols 1190–1191"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "col. 1191"
+            "text": "At the start of the Chinese offensive the Gloster battalion numbered 28 officers and 671 men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 428"
+              }
+            ]
+          },
+          {
+            "text": "They were part of the US 3rd Division under General Soule, in General Milburn’s I Corps.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 385"
+              },
+              {
+                "source": 0,
+                "locator": "p. 434"
+              }
+            ]
+          },
+          {
+            "text": "Against them came divisions of the Chinese 63rd Army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 373"
+              },
+              {
+                "source": 0,
+                "locator": "p. 379"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 22 April the Glosters held the left of the brigade astride Route 5Y, the Fusiliers the centre two miles to their east, and the Belgians a hill north of the river on the right. Colonel James Carne put sixteen men in ambush at the ford straight ahead of his battalion, which his men called Gloster Crossing. The brigade had only the Ulster battalion and the tanks in reserve.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 385–388"
+            "text": "The Glosters held the left of the brigade, the Fusiliers the centre, and the Belgians a position on the right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 385–388"
+              }
+            ]
+          },
+          {
+            "text": "Colonel James Carne concealed sixteen men of Company C in ambush at the near end of the ford in front of his battalion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 388"
+              }
+            ]
+          },
+          {
+            "text": "The brigade had little in reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 385–388"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Chinese crossed the Imjin on the night of 22–23 April. The ambush at Gloster Crossing killed about seventy before it ran out of ammunition, but a Chinese battalion forded there and another crossed a mile and a half to the west. On the 23rd the Glosters were pressed back towards Solma-ri, and the Chinese filled the gap between them and the Fusiliers. A relief column of Filipinos and British tanks was stopped on the 24th in a narrow defile. That night the Glosters moved to Hill 235. On 25 April Brodie ordered the brigade out. The Fusiliers and Ulster Rifles fought their way south along Route 11; the Glosters tried to break out to the south-west, and most of them were captured in a valley. About forty men under Captain Harvey reached the South Korean lines.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 386–389, 411–428"
+            "text": "The Chinese crossed the Imjin on the night of 22–23 April, and the ambush at the crossing fought until it ran short of ammunition.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 388–389"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "cols 1190–1191"
+            "text": "The Glosters were pressed back towards Solma-ri, and the Chinese filled the gap between them and the Fusiliers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 389–413"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 19"
+            "text": "Shinwell told Parliament that the attack on the Glosters began at 1.20 a.m. on 24 April, and that a relief force with tanks tried to break through and was forced to withdraw.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1190"
+              }
+            ]
+          },
+          {
+            "text": "The brigade was ordered out on 25 April: the Fusiliers and Ulster Rifles fought their way south, and the Glosters tried to break out through a valley that Captain Harvey thought risky, and most were captured.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 422–428"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Brodie placed his battalions far apart to cover a long front. Soule kept back his reserves and delayed a counter-attack to the morning of the 25th, believing from Brodie’s reports that the Glosters could hold. Brodie stopped the relief column short and later let it withdraw, and Carne chose to stay on Hill 235 rather than come out towards it. On the morning of the 25th Brodie ordered the Glosters to fight their way back.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 411–416, 421–426"
+            "text": "Brodie placed his battalions far apart to cover a long front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 385–388"
+              }
+            ]
+          },
+          {
+            "text": "Soule had no reason to believe the Glosters could not hold, Mossman writes, for he had Brodie’s assurance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 413"
+              }
+            ]
+          },
+          {
+            "text": "Ridgway later assessed the operation as an example of failure, noting that Brodie had not asked for more help.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 429"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The crossing on the first night opened gaps that the brigade could not close. The failure of the relief column on 24 April left the Glosters alone, as Brodie himself later said. On the Chinese side, the 189th Division’s advance through the gap between the South Koreans and the Glosters closed the way out to the south-west.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 412–417, 428–429"
+            "text": "The crossing on the first night opened gaps that the brigade could not close.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 388–389"
+              }
+            ]
+          },
+          {
+            "text": "The failure of the relief force left the Glosters alone.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1190"
+              },
+              {
+                "source": 0,
+                "locator": "p. 429"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Chinese did not reach Seoul. The Eighth Army fell back to a new line north of the city, and the attack died out by the end of April. The Glosters were destroyed as a battalion: 21 officers and 509 men were captured. McGrath gives British losses on Hill 235 as 20 killed, 35 wounded and 575 missing. Shinwell reported to Parliament on 2 May that British losses in the recent land fighting were 48 killed, 223 wounded and 803 missing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 19–20"
+            "text": "The Chinese did not reach Seoul, and the Eighth Army fell back to a new line north of the city, which became known as No Name line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 431"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 428–429"
+            "text": "From the Gloster battalion itself 21 officers and 509 men were taken captive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 428"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "cols 1191–1192"
+            "text": "McGrath gives the cost as 20 British soldiers killed, 35 wounded and 575 missing and presumed captured.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 20"
+              }
+            ]
+          },
+          {
+            "text": "Shinwell reported British casualties in the recent land fighting of 48 killed, 223 wounded and 803 missing.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1191"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Glosters received a United States Presidential Unit Citation. Ridgway told Brodie that the battalion should not have been lost. The Chinese attacked again on 16 May. Armistice talks began in July 1951, while the fighting went on in fixed lines for two more years. The armistice was signed at Panmunjom (Panmunjeom) on 27 July 1953.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 19, 22"
+            "text": "The Chinese attacked again in the middle of May.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 443"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 20–22"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 429"
-          },
-          {
-            "source": 5
+            "text": "The fighting went on in fixed lines, and Peng’s report records the armistice signed at Panmunjom on 27 July 1953.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "opening section"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A line held by isolated battalions can be bypassed in the dark. Commanders far from the fighting need to know how bad the situation is, and a subordinate’s understatement can mislead them. A holding action can win time for an army at the cost of the unit that holds.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 411–416, 428–429"
+            "text": "A line held by isolated battalions can be bypassed in the dark.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 385–389"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 19"
+            "text": "Commanders far from the fighting need to know how bad the situation is, and a subordinate’s assurance can mislead them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 413"
+              },
+              {
+                "source": 0,
+                "locator": "p. 429"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "col. 1191"
+            "text": "A holding action can win time for an army at the cost of the unit that holds.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1190"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 428–431"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Mossman’s account rests on American reports and interviews and on the memoir of the Glosters’ adjutant, Anthony Farrar-Hockley, which was not read. The inquiry after the battle could not establish who had ordered the relief column back, and Brodie took ‘50% responsibility’ for not making the danger clear to Soule. Shinwell told Parliament that the attack on the Glosters began at 1.20 a.m. on 24 April; Mossman has them fighting from the night of the 22nd. The Chinese newspaper report of 1 May gives only a total of more than 15,000 enemy destroyed in eight days and the towns recovered; on 3 May the same paper quoted an American agency on the fate of the Glosters. Peng’s report of 1953 treats the five offensives as one victory that drove the enemy from the Yalu. No Chinese operational account of the fighting on the Imjin was found, so the Chinese side is seen through American intelligence and official statements.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 388, 428–429"
+            "text": "Mossman’s account rests on American reports and interviews.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 378–431"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "col. 1190"
+            "text": "Shinwell put the start of the attack on the Glosters at 1.20 a.m. on the 24th, while Mossman has the Chinese crossing the river on the night of the 22nd.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "col. 1190"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 388–389"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Chinese newspaper report of 1 May gives only a total of more than fifteen thousand enemy destroyed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "front page, communiqué of 30 April"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Peng’s report of 1953 treats the five offensives as one victory, and no Chinese operational account of the fighting on the Imjin was found.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "opening section"
+              },
+              {
+                "source": 4,
+                "locator": "3 May 1951"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mossman’s volume is the official American history, written from the files of the Eighth Army and its corps. McGrath’s pamphlet is a short summary for the fiftieth anniversary. Shinwell’s statement is the British government’s first public report, made while men were still missing. The People’s Daily articles and Peng’s report give the Chinese government’s account and its claims; they say nothing about the battle in detail.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Mossman’s volume is the official American history, written from the files of the Eighth Army and its corps, and McGrath’s pamphlet is a short summary.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 378–443"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 3–22"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Shinwell’s statement is the British government’s first public report, made while men were still missing.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "cols 1189–1192"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The People’s Daily articles and Peng’s report give the Chinese government’s account and its claims.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "front page, communiqué of 30 April"
+              },
+              {
+                "source": 4,
+                "locator": "3 May 1951"
+              },
+              {
+                "source": 5,
+                "locator": "opening section"
+              }
+            ]
           }
         ]
       }

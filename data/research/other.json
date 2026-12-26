@@ -21037,242 +21037,653 @@
       {
         "title": "Frederick II (“the Great”) on the Eve of the Battle of Leuthen (November 28 and December 3, 1757)",
         "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi:document-3585",
-        "publisher": "German History in Documents and Images (trans. C. A. Macartney)"
+        "publisher": "German History in Documents and Images (trans. C. A. Macartney)",
+        "kind": "primary"
       },
       {
         "title": "Seven Years' War: The course of the Seven Years' War",
         "url": "https://www.britannica.com/event/Seven-Years-War/The-course-of-the-Seven-Years-War",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Battle of Leuthen",
         "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-leuthen",
-        "publisher": "EBSCO Research Starters (Hermann H. Beck)"
+        "publisher": "EBSCO Research Starters (Hermann H. Beck)",
+        "kind": "reference"
       },
       {
         "title": "Karl (Karl Alexander), Prinz von Lothringen",
         "url": "https://www.deutsche-biographie.de/sfz70325.html",
-        "publisher": "Neue Deutsche Biographie (Rainer Egger), in German"
+        "publisher": "Neue Deutsche Biographie (Rainer Egger), in German",
+        "kind": "reference"
       },
       {
         "title": "Frederick II, The History of the Seven Years War, trans. Thomas Holcroft, in Posthumous Works of Frederic II, vol. 2 (London: G. G. J. and J. Robinson, 1789)",
         "url": "https://archive.org/details/bim_eighteenth-century_histoire-de-la-guerre-d_frederick-ii-king-of-p_1789_2",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Seven Years' War arose from Austria's attempt to win back Silesia, which Frederick II had taken in the War of the Austrian Succession. In 1757 Frederick defeated the Austrians at Prague on 6 May but lost to Daun at Kolín on 18 June and evacuated Bohemia. Russian, Swedish, French and imperial armies threatened Prussia from several sides, and a Russian army defeated the Prussians at Gross-Jägerndorf on 30 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Seven Years’ War arose in large part from Austria’s attempt to win back Silesia, which Frederick II had taken in the War of the Austrian Succession.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "In 1757 Frederick invaded Bohemia and besieged Prague, but Daun’s victory at Kolín forced the Prussians out of Bohemia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 114–149"
+              },
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
+          },
+          {
+            "text": "Frederick then turned west and routed the French and imperial army under Soubise near Rossbach, while a Russian army invaded East Prussia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 182–183"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 212–213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "While Frederick turned west and routed the French and imperial army at Rossbach on 5 November, the Austrians under Charles of Lorraine advanced in Silesia, defeated Brunswick-Bevern and took Schweidnitz on 11 November and Breslau; Britannica dates the fall of Breslau to 22 November, Egger's article to 24 November. Charles, Maria Theresa's brother-in-law, had lost to Frederick at Chotusitz in 1742, at Hohenfriedberg and Soor in 1745 and at Prague in 1757, but the empress kept him in command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Meanwhile the Austrians under Charles of Lorraine advanced in Silesia: Nádasdy took Schweidnitz, the Prince of Bevern was beaten, and Breslau was lost.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 192–193"
+              },
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Egger’s article dates the taking of Breslau to 24 November 1757, the day Frederick, as he writes, learned of it on the Queis.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              },
+              {
+                "source": 4,
+                "locator": "p. 193"
+              }
+            ]
+          },
+          {
+            "text": "Charles, Maria Theresa’s brother-in-law, had lost to Frederick at Chotusitz in 1742 and at Hohenfriedberg and Soor in 1745, but the empress kept him in command.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Frederick force-marched his army from Thuringia to restore the position in Silesia. On the eve of battle he told his officers that he would attack an enemy nearly twice as strong and entrenched on high ground, because if he did not, all was lost. The Austrians aimed to keep Silesia, the object of the war. In his own History of the Seven Years War, Frederick writes that he was delighted to learn that Charles had left his camp on the Lohe and advanced beyond Lissa, for he was obliged and determined to attack the Austrians wherever he met them.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Frederick force-marched his army from Saxony to restore the position in Silesia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 193–197"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the eve of battle he told his officers that he would attack an enemy nearly twice as strong and entrenched on high ground, because if he did not, all was lost.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Austrians aimed to keep Silesia, the object of the war.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "In his own History of the Seven Years War, Frederick writes that he was delighted to learn that Charles had left his camp on the Lohe and advanced, for he was obliged and determined to attack the Austrians wherever he met them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Beck notes that Frederick's generals knew the ground around Leuthen from Prussian peacetime manoeuvres, and that the main infantry marched toward the Austrian left under cover of the ground. The Austrians had left their fortified camp near Breslau to meet the Prussians near Leuthen; Frederick described them as entrenched on high ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Beck notes that Frederick’s generals knew the ground around Leuthen from Prussian peacetime manoeuvres, and that the main infantry marched toward the Austrian left under cover of the ground.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Austrians had left their fortified camp near Breslau to meet the Prussians near Leuthen, and Frederick described them as entrenched on high ground.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              }
+            ]
+          },
+          {
+            "text": "Frederick writes that the Austrian left stood on a small pine-covered hill, from which the ground fell all the way toward Nypern.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 200–201"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Frederick commanded the Prussian army, which Beck describes as made up mostly of native Pomeranians and Brandenburgers, with high morale and mobile batteries of heavy guns. Charles of Lorraine commanded the much larger Austrian army. Britannica's and Beck's figures for the two armies differ and are not used. Frederick himself writes that the Austrians were said to number 60,000 combatants against his 33,000.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Frederick commanded the Prussian army, which Beck describes as made up mostly of native Pomeranians and Brandenburgers, with high morale and mobile batteries of heavy guns.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Charles of Lorraine commanded the much larger Austrian army, with Daun at his side.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              },
+              {
+                "source": 4,
+                "locator": "p. 201"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The two armies’ strengths differ between the accounts and are not used.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 28 November Frederick wrote to his minister Finckenstein what GHDI calls a military testament, with orders for his burial and for the officers to swear allegiance to his brother should he fall. On 3 December, in an address reported in an 1802 publication, he told his officers that he would attack against all the rules of the art, offered to release any who wished to leave, and threatened to dismount any cavalry regiment that failed to charge and to take the colours from any infantry regiment that faltered.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 28 November Frederick wrote to his minister Finckenstein what GHDI calls a military testament, with orders for his burial and for the officers to swear allegiance to his brother should he fall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              },
+              {
+                "source": 0,
+                "locator": "introduction"
+              }
+            ]
+          },
+          {
+            "text": "On 3 December, in an address reported in an 1802 publication, he told his officers that he would attack against all the rules of the art, offered to release any who wished to leave, and threatened to dismount any cavalry regiment that failed to charge and to take the colours from any infantry regiment that faltered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              },
+              {
+                "source": 0,
+                "locator": "introduction"
+              }
+            ]
+          },
+          {
+            "text": "Frederick writes that the army moved off at dawn on the 5th, preceded by a vanguard he led himself.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In Beck's account Frederick feigned an attack on the Austrian right, and the Austrian commander, convinced that the blow would fall there, reinforced his right from the reserve. Meanwhile most of the Prussian infantry marched under cover toward the Austrian left and struck it about four miles south of the feint, supported by mobile batteries, forcing the Austrians to wheel from a north–south line to face south. An Austrian cavalry charge sent to relieve the infantry failed, and the Austrians fled in confusion; darkness on the short winter day prevented an immediate pursuit. Britannica summarises the rout as the work of an unexpected cavalry charge followed by an artillery bombardment. Frederick's own narrative runs differently. His vanguard surprised and scattered Nostitz's Saxon dragoons and hussars at Borne, and the 800 prisoners were marched past the columns to hearten them. Seeing that the Austrian left stood on a small pine-covered hill, poorly supported, from which the ground fell all the way to Nypern, he resolved to attack it, so that the hardest task would be met while his troops were fresh; the columns were turned into two lines and marched off to the right behind a line of hillocks that hid them, while the king watched from between the armies. Daun, he says, took the movement for a retreat. Wedel's ten battalions opened the attack with a battery of twenty twelve-pounders taken from the ramparts of Glogau, the first line advancing in echelon, each battalion fifty paces behind the next, so that none could engage without orders; Wedel carried Nádasdy's wood, a second battery stopped the Austrians from throwing infantry into Leuthen, Zieten routed the Austrian cavalry on that wing, and Driesen's cavalry broke the Austrian cuirassiers forming near Leuthen. After the village fell, a last Austrian line on the height by the windmill was taken in flank and rear by Wedel. The battle began at one o'clock, and the king reached Lissa with his vanguard at eight, seizing the bridge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "In Beck’s account Frederick feigned an attack on the Austrian right, and the Austrian commander, convinced that the blow would fall there, reinforced his right from the reserve.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Meanwhile most of the Prussian infantry marched under cover toward the Austrian left and struck it, supported by mobile batteries, forcing the Austrians to wheel to face south.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "An Austrian cavalry charge sent to relieve the infantry failed, and the Austrians fled in confusion; darkness on the short winter day prevented an immediate pursuit.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Frederick’s own narrative runs differently: his vanguard surprised and scattered Saxon dragoons and imperial hussars at Borne, and the prisoners were marched past the columns to hearten them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 199–200"
+              }
+            ]
+          },
+          {
+            "text": "Seeing that the Austrian left was poorly supported, he resolved to attack it, so that the hardest task would be met while his troops were fresh; the columns were turned into lines and marched off to the right behind hillocks that hid them, and Daun, he says, took the movement for a retreat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 200–202"
+              }
+            ]
+          },
+          {
+            "text": "Wedel’s battalions opened the attack with a battery taken from the ramparts of Glogau, the first line advancing in echelon, each battalion fifty paces behind the next, so that none could engage without orders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 202–203"
+              }
+            ]
+          },
+          {
+            "text": "Wedel carried the wood, Zieten routed the Austrian cavalry on that wing, and Driesen’s cavalry broke the Austrian horse forming near Leuthen.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 203–204"
+              }
+            ]
+          },
+          {
+            "text": "After the village fell, a last Austrian line on the height by the windmill was taken, and the king reached Lissa with his vanguard after dark and seized the bridge.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 205–206"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Frederick chose to attack a larger army in position rather than wait, as his address says, and planned the march against the left flank, with a feint in Beck's account that Frederick's own narrative does not mention; Beck calls his instructions of extraordinary clarity. Charles chose to leave the fortified camp near Breslau and meet the Prussians in the field and, taking the feint for the main attack, moved his reserves to the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Frederick chose to attack a larger army in position rather than wait, as his address says.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He planned the march against the left flank, with a feint in Beck’s account that Frederick’s own narrative does not mention; Beck calls his instructions of extraordinary clarity.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 200–202"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Charles chose to leave the fortified camp near Breslau and meet the Prussians in the field and, taking the feint for the main attack, moved his reserves to the right.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "In Beck's account, reinforcing the right against the feint left the Austrian left to meet the main attack, and the failure of the cavalry charge sent to save the infantry turned the Austrian withdrawal into flight.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "In Beck’s account, reinforcing the right against the feint left the Austrian left to meet the main attack, and the failure of the cavalry charge sent to save the infantry turned the Austrian withdrawal into flight.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In Frederick’s, the echelon attack let his fresh battalions roll up the Austrian left before the rest of their line could engage.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 202–204"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Austrian army was routed, with losses, many of them prisoners, far above the Prussians'. The Prussians retook Breslau shortly afterwards, and Beck writes that Silesia was reconquered. Britannica calls Leuthen the greatest of Frederick's victories. Frederick gives his own losses as 2,660 killed and wounded and the Austrian as 307 officers, 21,000 men, 134 guns and 59 pairs of colours, with 2,500 more prisoners taken in the pursuit; Breslau, besieged by 14,000 men, surrendered with 13 generals, 686 officers and 17,635 men, many of them fugitives from Leuthen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Austrian army was routed, with losses, many of them prisoners, far above the Prussians’, and the Prussians retook Breslau shortly afterwards.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 208–209"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Frederick gives the Austrian loss as 307 officers, 21,000 men, 134 guns and 59 pairs of colours, with 2,500 more prisoners taken in the pursuit.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 210"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Breslau, besieged by 14,000 men, surrendered with 13 generals, 686 officers and 17,635 men, many of them, he notes, fugitives from Leuthen.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 209–210"
+              }
+            ]
+          },
+          {
+            "text": "Beck writes that Silesia was reconquered.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The empress, who had stood by Charles until then, relieved him of his command; Egger places his real importance in his government of the Austrian Netherlands. Britannica concludes that Frederick's handling of well-disciplined troops, together with the Russian general Apraksin's retreat, saved Prussia from a situation that had looked desperate after Kolín. The war went on until 1763.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The empress, who had stood by Charles until then, relieved him of his command after Leuthen, Egger writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Egger places Charles’s real importance in his government of the Austrian Netherlands, which prospered under him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
+          },
+          {
+            "text": "The war went on, and Frederick’s History turns next to the Russian campaign in East Prussia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 212–213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Deception works when it fits the enemy's expectations: in Beck's account the feint drew the reserves to where they were not needed, and in Frederick's the Austrians took his concealed march for a retreat. Knowledge of the ground, here from peacetime manoeuvres, can make a concealed approach possible. Frederick's own words show the battle as a gamble taken because he judged that waiting meant ruin.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Deception works when it fits the enemy’s expectations: in Beck’s account the feint drew the reserves to where they were not needed, and in Frederick’s the Austrians took his concealed march for a retreat.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 201–202"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Knowledge of the ground, here from peacetime manoeuvres, can make a concealed approach possible.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Frederick’s own words show the battle as a gamble taken because he judged that waiting meant ruin.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Frederick's address to his officers is known from a report published in 1802, and GHDI presents it as characteristic of his rhetoric, not as a verbatim record. GHDI's introduction dates the battle 4 December; Britannica and Egger give 5 December, which this study follows. Britannica attributes the rout to an unexpected cavalry charge followed by artillery, while Beck stresses the oblique attack, the terrain and the mobile batteries and calls Leuthen a textbook example of the oblique order. Figures for the armies and losses differ between Britannica and Beck and are not used. The older ADB article on Charles, printed on the same Deutsche Biographie page, judges him by no means a fortunate commander but a knowledgeable soldier; Egger's NDB article is more measured. Frederick's own narrative, the victor's, describes no feint against the Austrian right: it has the army march unseen behind hillocks against the Austrian left, attack in echelon with the right and hold back the left, so as to avoid the faults he says lost Kolín, while Daun mistook the march for a retreat. It confirms the date as 5 December. Its figures for the armies and losses are the king's own.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Frederick’s address to his officers is known from a report published in 1802, and GHDI presents it as characteristic of his rhetoric, not as a verbatim record.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "introduction"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "GHDI’s introduction dates the battle 4 December, while Egger and Frederick’s own History give 5 December, which this study follows.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "introduction"
+              },
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              },
+              {
+                "source": 4,
+                "locator": "p. 199"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Beck stresses the oblique attack, the terrain and the mobile batteries and calls Leuthen a textbook example of the oblique order.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The older ADB article on Charles, printed on the same Deutsche Biographie page, judges him by no means a fortunate commander but a knowledgeable soldier, while Egger’s NDB article is more measured.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ADB 19, pp. 262–268"
+              },
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Frederick’s own narrative, the victor’s, describes no feint against the Austrian right: it has the army march unseen behind hillocks against the Austrian left and attack in echelon with the right while holding back the left, so as to avoid the faults he says lost Kolín.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 200–203"
+              }
+            ]
+          },
+          {
+            "text": "Its figures for the armies and losses are the king’s own.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 199"
+              },
+              {
+                "source": 4,
+                "locator": "p. 210"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Frederick's testament and address, in C. A. Macartney's translation on German History in Documents and Images, give the king's view on the eve of battle. Britannica's history of the Seven Years' War places the battle in the campaign of 1757, and Hermann H. Beck's EBSCO research starter describes the manoeuvre. Rainer Egger's article in the Neue Deutsche Biographie, in German, gives the career of the Austrian commander. Frederick's History of the Seven Years War, in Thomas Holcroft's English translation of 1789, gives the king's own narrative of the battle and the pursuit. No Austrian account of the battle itself was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Frederick’s testament and address, in translation on German History in Documents and Images, give the king’s view on the eve of battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "documents of 28 November and 3 December 1757"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hermann H. Beck’s EBSCO research starter describes the manoeuvre.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Rainer Egger’s article in the Neue Deutsche Biographie, in German, gives the career of the Austrian commander.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 11, p. 237"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Frederick’s History of the Seven Years War, in Thomas Holcroft’s English translation, gives the king’s own narrative of the battle and the pursuit.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 197–211"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "No Austrian account of the battle itself was read.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       }
@@ -21337,242 +21748,655 @@
       {
         "title": "Russo-Austrian troops defeated the Turkish army in the Battle of Rymnik",
         "url": "https://www.prlib.ru/en/history/619561",
-        "publisher": "Presidential Library (Russia)"
+        "publisher": "Presidential Library (Russia)",
+        "kind": "reference"
       },
       {
         "title": "Yûsuf Paşa, Koca",
         "url": "https://islamansiklopedisi.org.tr/yusuf-pasa-koca",
-        "publisher": "TDV İslâm Ansiklopedisi (Kemal Beydilli), in Turkish"
+        "publisher": "TDV İslâm Ansiklopedisi (Kemal Beydilli), in Turkish",
+        "kind": "reference"
       },
       {
         "title": "Friedrich Josias, Prinz von Sachsen-Coburg-Saalfeld",
         "url": "https://www.deutsche-biographie.de/sfz17465.html",
-        "publisher": "Neue Deutsche Biographie (Nikolaus von Preradovich), in German"
+        "publisher": "Neue Deutsche Biographie (Nikolaus von Preradovich), in German",
+        "kind": "reference"
       },
       {
         "title": "Alexander Suvorov, Автобиография (Autobiography, 1790), in Russian",
         "url": "https://ru.wikisource.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B1%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_(%D0%A1%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D0%B2)",
-        "publisher": "Wikisource (Russian)"
+        "publisher": "Wikisource (Russian)",
+        "kind": "primary"
       },
       {
         "title": "A. F. Petrushevsky, Generalissimus knyaz Suvorov (Генералиссимус князь Суворов), vol. 1 (1884), in Russian",
         "url": "https://archive.org/details/generalisimusknjazsuvorovt182",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Ottoman Empire declared war on Russia on 16 August 1787, after Russia refused to return the Crimea, and on 9 February 1788 the Austrian envoy formally announced that Austria would fight at Russia's side. Beydilli lists the Ottoman setbacks that followed: the fall of Iași and Khotyn in September 1788 and the occupation of Moldavia, the loss of Ochakov (Özü) on 17 December 1788, with the killing of many of its inhabitants, and a defeat at Galați on 1 May 1789.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "In the Russo-Turkish war of 1787–1791 Austria fought at Russia’s side, and Prince Josias of Saxe-Coburg commanded an Austrian corps under Laudon from 1788, Preradovich writes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Suvorov’s autobiography records his service in that war from 1787, including the siege and capture of Ochakov, before he took command on the Moldavian front in 1789.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Selim III, who came to the throne on 7 April 1789, removed the grand vizier Koca Yusuf Pasha on 7 June and appointed Kethüdâ Hasan Pasha, who had won victories against Austria in this war. On the allied side Prince Josias of Saxe-Coburg commanded an Austrian corps and, Preradovich writes, fought in close cooperation with the Russians under Suvorov. Together they defeated an Ottoman army at Focșani, on 1 August 1789 according to Beydilli; the older ADB article gives 30 July.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Coburg, Preradovich writes, fought in close cooperation with the Russians under Suvorov.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Together they defeated an Ottoman army at Focșani; the older ADB article dates it to 30 July 1789, and Petrushevsky has Suvorov set out to join Coburg at six in the evening of 16 July by the Russian calendar.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "ADB 8, pp. 7–9"
+              },
+              {
+                "source": 4,
+                "locator": "p. 340"
+              }
+            ]
+          },
+          {
+            "text": "Petrushevsky gives the Ottoman loss at Focșani as some 1,500 killed, with the camp and its magazines taken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 345"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "After Focșani the Ottoman army gathered its strength for a new offensive against Coburg's Austrian detachment. Suvorov aimed to join Coburg before the Ottomans could defeat it, and the allies then chose to attack rather than wait.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Focșani the Ottoman army gathered its strength for a new offensive against Coburg’s Austrian detachment.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 348–349"
+              }
+            ]
+          },
+          {
+            "text": "Suvorov aimed to join Coburg before the Ottomans could defeat it, and the allies then chose to attack rather than wait.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 351–352"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought in Wallachia, across the river Rymna and toward the Rymnik (Râmnic). The allies crossed the Rymna to attack a camp at Tyrgo-Kukuli, then fortifications near the village of Bogsa, and finally the main Ottoman camp by the forest of Kryng-Malor. Beydilli places the Ottoman rout at the crossing of the Remnik and then on the bank of the Boza stream.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought in Wallachia, across the river Rymna and toward the Rymnik (Râmnic).",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 353–354"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The allies crossed the Rymna to attack a camp at Tyrgo-Kukuli, then fortifications near the village of Bogsa, and finally the main Ottoman camp by the forest of Kryng-Malor.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 354–358"
+              }
+            ]
+          },
+          {
+            "text": "Suvorov writes that the Ottomans fell back toward the town of Rymnik along the Bucharest road.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Suvorov brought a Russian detachment and on arrival took command of the whole allied force, according to the Presidential Library; Coburg commanded the Austrians. The Ottoman army was far larger. The Presidential Library names its commander as the grand vizier Yusuf Pasha, but Beydilli records that Yusuf had been removed as grand vizier in June and sent to command at Vidin. Numbers given for the armies are not used. Petrushevsky's biography of Suvorov puts the Russian corps at about 7,000 and the Austrian at about 18,000, and reports estimates of the Ottoman army ranging from 90,000 to 145,000; these are his figures and are not adopted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Suvorov brought a Russian detachment and on arrival took command of the whole allied force, according to the Presidential Library; Coburg commanded the Austrians.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Ottoman army was far larger; Preradovich speaks of a nearly fivefold superiority.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Presidential Library names its commander as the grand vizier Yusuf Pasha, and Petrushevsky calls him only the vizier.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 359–361"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Petrushevsky gives his own estimates of both armies; they are his figures and are not adopted.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 351–352"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Hearing of the Ottoman advance, Suvorov's troops covered about 100 km in two and a half days and joined Coburg on 21 September (10 September in the Russian calendar). Suvorov's own account says Coburg wrote asking him to hurry, that he crossed the flooded Siret with grenadier, musketeer and light battalions formed in squares in two lines, with carabiniers, Cossacks and Arnauts, and that he then planned the march in two columns, leading the right himself while Coburg led the left. During the night before the battle the allied army moved off, fording the Rymna in silence. Petrushevsky, using Russian dates, has Suvorov receive Coburg's first request on the night of 6 September and wait to be sure of it, since he had to watch Galați as well as Focșani, and march only after a second appeal, on the night before the 8th. The Austrian pontoon bridge over the Siret had been laid fourteen or fifteen versts upstream of the agreed place; in a storm the bridge was damaged, and it was repaired overnight by some 1,000 local people and 1,500 soldiers. Petrushevsky regrets the lost day, which he puts down to necessary caution. The Russians reached Coburg's camp on the 10th, and that evening the two columns moved off in silence, with no signals and orders given in low voices; part of the Russian force was misled by its guide and ran into the Austrians.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hearing of the Ottoman advance, Suvorov’s troops covered the distance in a forced march and joined Coburg.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 349–350"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Suvorov’s own account says Coburg wrote asking him to hurry, that he crossed the flooded Siret with his battalions formed in squares in two lines, with carabiniers, Cossacks and Arnauts, and that he then planned the march in two columns, leading the right himself while Coburg led the left.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Petrushevsky, using Russian dates, has Suvorov receive Coburg’s request and wait to be sure of it, since he had to watch Galați as well as Focșani, and march only after a second appeal, on the night before the 8th of September.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 349"
+              }
+            ]
+          },
+          {
+            "text": "The Austrian pontoon bridge over the Siret was damaged in a storm and repaired overnight, and Petrushevsky regrets the lost day, which he puts down to necessary caution.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 349–350"
+              }
+            ]
+          },
+          {
+            "text": "On the eve of battle the two columns moved off in silence, with no signals and orders given in low voices.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 353"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Russians crossed the Rymna and attacked at 6 a.m. They silenced the Ottoman artillery, threw back the cavalry and after hard fighting took the camp at Tyrgo-Kukuli, driving its defenders toward the Rymnik. Meanwhile the Austrians repulsed a large cavalry attack that tried to split the allies. Suvorov writes that when Ottoman horsemen fell on one of his squares he moved another obliquely to catch them in crossfire, and that the Janissaries and Arab troops attacked with particular determination. Suvorov's troops took the fortifications near Bogsa and joined the Austrians. At 3 p.m. the allies attacked the main camp by the Kryng-Malor forest: the Austrians attacked it head-on in a long fight while Suvorov's troops outflanked the position and attacked with cavalry; in Suvorov's account he placed his carabiniers and hussars in the intervals between his squares and they leapt the unfinished entrenchment. The Ottoman army panicked and fled, and many drowned in the river. Petrushevsky adds detail: the Ottomans were taken by surprise, and the grand vizier, told by a captured Russian officer that Suvorov was present, answered that Suvorov had died of his wounds at Kinburn and this must be another man of the same name. Before Tyrgo-Kukuli the Russians met a deep ravine, and two battalions of Phanagoria grenadiers crossed it and took the battery; 3,000 to 4,000 sipahis, carrying 2,000 to 3,000 janissaries on their horses, then charged the squares. Some 15,000 to 20,000 Ottoman horsemen from Bogsa struck at the gap between the allies, and Karaczay's Austrian cavalry charged seven times. Around noon Suvorov changed front almost at a right angle and rested his men by some wells; at one o'clock both armies advanced again, Coburg's under attack by some 40,000 Ottomans and sending officer after officer to ask Suvorov to hurry, until the allies formed one concave line before the unfinished entrenchment. Cavalry charged out of the intervals between the squares, and by four o'clock the victory was certain. The fourth camp, the vizier's own beyond the Rymnik, was found and taken next morning.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Russians crossed the Rymna and attacked at dawn; they silenced the Ottoman artillery, threw back the cavalry and after hard fighting took the camp at Tyrgo-Kukuli, driving its defenders toward the Rymnik.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 354–356"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Meanwhile the Austrians repulsed a large cavalry attack that tried to split the allies.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 355"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Suvorov writes that when Ottoman horsemen fell on one of his squares he moved another obliquely to catch them in crossfire, and that the Janissaries attacked with particular determination.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
+          },
+          {
+            "text": "Suvorov’s troops took the fortifications near Bogsa and joined the Austrians.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 356–357"
+              }
+            ]
+          },
+          {
+            "text": "In the afternoon the allies attacked the main camp by the Kryng-Malor forest: the Austrians attacked it head-on in a long fight while Suvorov’s troops outflanked the position and attacked with cavalry.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 357–358"
+              }
+            ]
+          },
+          {
+            "text": "In Suvorov’s account and Petrushevsky’s, his cavalry charged out of the intervals between the squares and leapt the unfinished entrenchment.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              },
+              {
+                "source": 4,
+                "locator": "p. 358"
+              }
+            ]
+          },
+          {
+            "text": "The Ottoman army panicked and fled, and many drowned in the river.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 358–359"
+              }
+            ]
+          },
+          {
+            "text": "Petrushevsky adds that the vizier, told by a captured Russian officer that Suvorov was present, answered that Suvorov had died of his wounds at Kinburn and this must be another man of the same name.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 352–353"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Suvorov's decision to march at once to Coburg and take command of both armies, and the allied decision to attack a much larger enemy in its camps, shaped the battle. In the final attack the allies combined an Austrian frontal assault with a Russian flanking attack. In Petrushevsky's account the decision to attack came from Suvorov: Coburg objected that the Ottomans were nearly four times as strong, and Suvorov answered that only a quick, bold attack offered success, that there were not so many of them as to hide the sun, and at last that he would attack with his own troops alone, at which Coburg agreed. Suvorov then climbed a tree to study the ground between the Rymna and the Rymnik.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Suvorov’s decision to march at once to Coburg and take command of both armies, and the allied decision to attack a much larger enemy in its camps, shaped the battle.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 351–352"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In the final attack the allies combined an Austrian frontal assault with a Russian flanking attack.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In Petrushevsky’s account the decision to attack came from Suvorov: Coburg objected to the odds, and Suvorov answered that only a quick, bold attack offered success, that there were not so many of them as to hide the sun, and at last that he would attack with his own troops alone, at which Coburg agreed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 351–352"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The repulse of the Ottoman cavalry that tried to split the allies let the two armies join. The Russian outflanking of the main camp, together with the Austrian frontal attack, broke the Ottoman army, and the river behind it turned the retreat into a disaster.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The repulse of the Ottoman cavalry that tried to split the allies let the two armies join.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 355–357"
+              }
+            ]
+          },
+          {
+            "text": "The Russian outflanking of the main camp, together with the Austrian frontal attack, broke the Ottoman army, and the river behind it turned the retreat into a disaster.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 358–359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Ottoman army was routed with heavy losses of men, transport and artillery, while allied losses were light. Suvorov writes that the grand vizier, who had stood by the forest during the battle, could not halt his fleeing troops, retreated to Brăila and had the bridge over the Buzău raised behind him. Beydilli counts the defeat at the Remnik and the rout on the Boza among the disasters of 1789. Petrushevsky puts the Ottoman loss at about 15,000, with a few hundred prisoners, 100 standards and 80 guns, and the allied loss at a little over 600, a figure he doubts. He writes that the grand vizier, ill with fever and riding in a carriage, mounted a horse and tried to rally his men by holding up the Qur'an and having guns fired on the fugitives, then fled toward Brăila and had the Buzău bridge blown behind him; that he had brought chains for the prisoners he expected; and that he asked to be relieved and died of consumption.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Ottoman army was routed with heavy losses of men, transport and artillery, while allied losses were light.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Suvorov writes that the grand vizier could not halt his fleeing troops, retreated to Brăila and had the bridge over the Buzău raised behind him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 359–360"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Petrushevsky puts the Ottoman loss at about 15,000, with 100 standards and 80 guns taken, and the allied loss at a little over 600, a figure he doubts.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He writes that the vizier tried to rally his men and had guns fired on the fugitives, then fled, and that he afterwards asked to be relieved and died of consumption.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 358–359"
+              },
+              {
+                "source": 4,
+                "locator": "p. 361"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Catherine II made Suvorov a count with the title Rymniksky, and Joseph II made him a count of the Holy Roman Empire. Coburg was made field marshal and entered Bucharest in triumph. Beydilli writes that the defeats of 1789 and the loss of fortresses that followed showed a crisis that changes of grand vizier could not mend: when Cezayirli Hasan Pasha became grand vizier in December 1789, the army's leaders were hoping for peace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Catherine II made Suvorov a count with the title Rymniksky, and Joseph II made him a count of the Holy Roman Empire.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Coburg, Preradovich writes, was made field marshal for the victory, which he places at Martinesti on the Rymnik, and entered Bucharest in triumph.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Petrushevsky describes the Austrians’ later acknowledgement of Suvorov as their teacher, and the Presidential Library the nickname they gave him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 360"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Allied armies can act as one when a single plan coordinates them: speed of march and a shared attack let two smaller forces defeat a larger one before it could deal with them separately.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Allied armies can act as one when a single plan coordinates them: speed of march and a shared attack let two smaller forces defeat a far larger one.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A river at an army’s back can turn a defeat into a disaster.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 358–359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The national traditions tell the battle differently. The Russian Presidential Library gives Suvorov command of the whole allied force and the decisive flanking attack; Preradovich's NDB article calls the victory at Martinești on the Rymnik Coburg's, for which he was made field marshal; Beydilli's Ottoman account counts it among a series of disasters. Suvorov's own account, written in 1790 to support the grant of his title, is more measured about command than the Presidential Library: it has each general lead a column and Suvorov ask Coburg to press his squares forward. It is also the source of the Russian figures, which are not used. The Ottoman commander is unclear in the sources read: the Presidential Library names the grand vizier Yusuf Pasha and Suvorov speaks only of the grand vizier, while Beydilli has Yusuf replaced as grand vizier in June 1789 by Kethüdâ Hasan Pasha. The Presidential Library's casualty estimates range widely and are not used. Russian dates of the time run eleven days behind the Western calendar. Petrushevsky's biography of 1884 gives the Russian view at its most emphatic: he presents Coburg as slow and of limited ability, has him call Suvorov his teacher and the Austrian soldiers name Suvorov \"General Forward\", and quotes Joseph II's rescript owing the victory chiefly to Suvorov's rapid junction and Bezborodko's letter that the Austrians admitted Suvorov had decided Coburg to attack. He does not name the grand vizier in the passages read, writing only that he had twice beaten the Austrians the year before. His narrative uses the Russian calendar, with the battle on 11 September.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources name the battle differently: Russian accounts call it Rymnik, and Preradovich, from the Austrian side, Martinesti.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dates differ by the calendar: Petrushevsky gives Russian Old Style dates, and the ADB and other Western accounts New Style.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 340–362"
+              },
+              {
+                "source": 2,
+                "locator": "ADB 8, pp. 7–9"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Petrushevsky regards the allied loss figure as doubtful, and his own figures for the armies are estimates.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 351–352"
+              },
+              {
+                "source": 4,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Presidential Library page presents the battle as one of Suvorov’s most glorious victories; Preradovich, writing Coburg’s biography, gives the field marshal’s baton to Coburg for it.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Russian Presidential Library's page, which draws on nineteenth-century Russian publications including Suvorov's own report, gives the course of the battle. Suvorov's autobiography of 1790, in Russian on Wikisource, gives his own account of the march and the battle. Kemal Beydilli's article on Koca Yusuf Pasha in the TDV İslâm Ansiklopedisi, in Turkish, gives the Ottoman chronology of the war. Nikolaus von Preradovich's NDB article on Coburg, in German, gives the Austrian view; the same page holds August Beck's older ADB article. No Ottoman account of the battle itself was read. A. F. Petrushevsky's biography of Suvorov (1884), in Russian, gives the fullest account of the march, the council with Coburg and the battle, drawing on Suvorov's reports and correspondence.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Presidential Library page gives a concise Russian account.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Suvorov’s own autobiography of 1790, in Russian on Wikisource, gives the commander’s narrative of the march and battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "account of 1789"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Petrushevsky’s biography of Suvorov gives the fullest account, cited by its printed pages and Russian dates.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 340–362"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Neue and Allgemeine Deutsche Biographie articles on Coburg, in German, give the Austrian side.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "NDB 5, p. 577"
+              },
+              {
+                "source": 2,
+                "locator": "ADB 8, pp. 7–9"
+              }
+            ]
           }
         ]
       }
@@ -21637,252 +22461,522 @@
       {
         "title": "Personal Memoirs of U. S. Grant, chapter XXII: Investment of Fort Donelson—Surrender of the Fort",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_XXII",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter XXI: Movement on Fort Henry—Capture of Fort Henry",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_XXI",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Fort Donelson (B. Franklin Cooling)",
         "url": "https://tennesseeencyclopedia.net/entries/fort-donelson/",
-        "publisher": "Tennessee Encyclopedia, Tennessee Historical Society"
+        "publisher": "Tennessee Encyclopedia, Tennessee Historical Society",
+        "kind": "reference"
       },
       {
         "title": "“American Civil War”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/American_Civil_War",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter XXV: General Johnston—Remarks on Shiloh",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_XXV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In the winter of 1861–62 the Confederate line in the West ran from Columbus on the Mississippi through Bowling Green to Mill Springs in Kentucky. Grant describes Fort Henry on the Tennessee and Fort Donelson on the Cumberland as the points where the two rivers come within eleven miles of each other. Cooling writes that Tennessee Confederates built Fort Donelson in the summer of 1861 to guard the river approach to Middle Tennessee and Nashville; it was chiefly a water battery, enlarged against attack by land only after Fort Henry fell on 6 February 1862.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "In the winter of 1861–62 the Confederate line in the West ran from Columbus on the Mississippi through Bowling Green to Mill Springs in Kentucky.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 819"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Grant describes Fort Henry on the Tennessee and Fort Donelson on the Cumberland as the points where the two rivers come within eleven miles of each other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 7"
+            "text": "Fort Henry fell to Foote’s gunboats on 6 February 1862, and its garrison had already been ordered to retreat on Donelson.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Grant writes that with Fort Henry the Union would have the Tennessee open as far as Muscle Shoals and the Memphis and Charleston Railroad would cease to serve the enemy for through traffic, while Fort Donelson was the gate to Nashville. His department commander, Henry W. Halleck, at first cut him short when he proposed the move; after Grant and Flag-Officer Andrew H. Foote telegraphed again on 28 January, Halleck ordered the advance on Fort Henry on 1 February. For Donelson, Grant writes, Halleck neither approved nor disapproved.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Grant writes that with Fort Henry the Union would have the Tennessee open as far as Muscle Shoals and the Memphis and Charleston Railroad would cease to serve the enemy for through traffic, while Fort Donelson was the gate to Nashville.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "His department commander, Henry W. Halleck, at first cut him short when he proposed the move; after Grant and Flag-Officer Andrew H. Foote telegraphed again on 28 January, Halleck ordered the advance on Fort Henry on 1 February.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              }
+            ]
+          },
+          {
+            "text": "For Donelson, Grant writes, Halleck neither approved nor disapproved.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant wanted to reach Donelson before it could be reinforced, judging that a small force at once was worth more than a much larger one a month later. His plan was for the troops to hold the garrison inside its lines while the gunboats silenced the water batteries and ran past to the river above Dover, after which surrender would be a matter of time. On the Confederate side, Cooling writes, Albert Sidney Johnston sent four generals to defend the post with vague instructions that included an eventual evacuation to save the force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Grant wanted to reach Donelson before it could be reinforced, judging that a small force at once was worth more than a much larger one a month later.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "His plan was for the troops to hold the garrison inside its lines while the gunboats silenced the water batteries and ran past to the river above Dover, after which surrender would be a matter of time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica sets the forts within Albert Sidney Johnston’s line in the West, which the Union campaign aimed to break.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 819"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fort stood on high ground two miles below the village of Dover, its heavy guns cut into the bluff above the Cumberland, with creeks swollen by back-water to the north and south. A line of rifle pits ran along the crest of the ridges west of it, and the trees in front had been felled outwards and sharpened as an abatis. The ground was broken and wooded. It was midwinter: Grant records rain and snow, freezing and thawing, and men who had thrown away their blankets and overcoats on the march; Cooling notes that the bitter weather disoriented both sides.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "The fort stood on high ground below the village of Dover, its heavy guns cut into the bluff above the Cumberland, with creeks swollen by back-water to the north and south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A line of rifle pits ran along the crest of the ridges west of it, and the trees in front had been felled outwards and sharpened as an abatis.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "It was midwinter: Grant records rain and snow, freezing and thawing, and men who had thrown away their blankets and overcoats on the march.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Grant's army had divisions under John A. McClernand and Charles F. Smith, and on 14 February a new division under Lew Wallace was formed from reinforcements. Foote's flotilla belonged to the navy and, Grant writes, was subject to Halleck, so the two commanders worked by consultation. The garrison was commanded by John B. Floyd, with Gideon Pillow, Simon Bolivar Buckner, Bushrod Johnson and the cavalry of Nathan Bedford Forrest. The 1911 Britannica calls Grant's troops raw and without decisive superiority in numbers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Grant’s army had divisions under John A. McClernand and Charles F. Smith, and on 14 February a new division under Lew Wallace was formed from reinforcements.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Foote’s flotilla belonged to the navy and, Grant writes, was subject to Halleck, so the two commanders worked by consultation.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The garrison was commanded by John B. Floyd, with Gideon Pillow, Simon Bolivar Buckner, Bushrod Johnson and the cavalry of Nathan Bedford Forrest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 7"
+            "text": "The 1911 Britannica calls Grant’s troops raw and without decisive superiority in numbers.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 819"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Grant marched from Fort Henry on 12 February without opposition and spent that afternoon and the next day closing the investment: Smith on the left, reaching Hickman Creek, McClernand on the right, covering the roads south from Dover. The troops were not entrenched, but Grant writes that the ridge crests protected them as well as rifle pits would have. Camp fires were allowed only far down the slopes, out of the enemy's sight. Wallace's division took the centre on the 14th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Grant marched from Fort Henry on 12 February without opposition and spent that afternoon and the next day closing the investment: Smith on the left, reaching Hickman Creek, McClernand on the right, covering the roads south from Dover.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The troops were not entrenched, but Grant writes that the ridge crests protected them as well as rifle pits would have.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "Camp fires were allowed only far down the slopes, out of the enemy’s sight, and Wallace’s division took the centre on the 14th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 13 February McClernand sent three regiments, without orders, against a battery in the main line, and they were repulsed. On the 14th Foote's gunboats closed on the water batteries and were driven off; Foote was wounded and two of the strongest vessels were disabled. Before dawn on the 15th, while Grant was away visiting Foote, the garrison came out in force and drove back the Union right. That afternoon Smith's division carried the outer works on the left. During the night the Confederate generals decided to surrender, and on the 16th Buckner accepted Grant's terms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "On 13 February McClernand sent regiments, without orders, against a battery in the main line, and they were repulsed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the 14th Foote’s gunboats closed on the water batteries and were driven off; Foote was wounded and two of the strongest vessels were disabled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "Before dawn on the 15th, while Grant was away visiting Foote, the garrison came out in force and drove back the Union right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "That afternoon Smith’s division carried the outer works on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "During the night the Confederate generals decided to surrender, and on the 16th Buckner accepted Grant’s terms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Finding the right wing broken and its men standing about without ammunition, Grant reasoned that an enemy who had come out and then fallen back must be more shaken than his own men, and that whichever side attacked first would win. He had the men told to refill their cartridge boxes and ordered Smith to assault on the left, where he expected the line to be thin. In the Confederate council that night Floyd handed the command to Pillow, who declined it, and Buckner accepted it. When Buckner proposed commissioners to settle terms, Grant replied that no terms except unconditional and immediate surrender could be accepted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Finding the right wing broken and its men standing about without ammunition, Grant reasoned that an enemy who had come out and then fallen back must be more shaken than his own men, and that whichever side attacked first would win.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He had the men told to refill their cartridge boxes and ordered Smith to assault on the left, where he expected the line to be thin.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "In the Confederate council that night, Grant writes, Floyd handed the command to Pillow, who declined it, and Buckner accepted it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "When Buckner proposed commissioners to settle terms, Grant replied that no terms except unconditional and immediate surrender could be accepted.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Cooling calls the council at Dover the key to understanding Fort Donelson: Pillow wanted to hold, Buckner despaired, Floyd dithered, and Forrest left to take his cavalry out. He sets this indecision against Grant's flexibility in crisis and the arrival of Wallace's reinforcements, which checked the Confederate drive. The 1911 Britannica judges that the breakout failed when it was almost on the point of success and that the Confederate commanders proved unequal to the crisis.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The breakout of the 15th opened a road but was not used, and the counter-attack on the left that afternoon closed the trap.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 7"
+            "text": "The 1911 Britannica judges that the breakout failed when it was almost on the point of success and that the Confederate commanders proved unequal to the crisis.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The garrison surrendered on 16 February 1862. Buckner accepted what he called ungenerous and unchivalrous terms, citing the change of commanders and the force against him. Floyd and Pillow had left during the night on the river transports with part of the garrison, and Forrest's cavalry escaped by fording the back-water south of Dover. Cooling adds that many men slipped away during the surrender and that the prisoners were exchanged six months later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "The garrison surrendered on 16 February 1862.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Buckner accepted what he called ungenerous and unchivalrous terms, citing the change of commanders and the force against him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
+          },
+          {
+            "text": "Floyd and Pillow had left during the night on the river transports with part of the garrison, and Forrest’s cavalry escaped.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Grant lists what followed: Bowling Green, Columbus and Hickman in Kentucky fell, Clarksville and Nashville in Tennessee were taken with large stores, and the Tennessee and Cumberland were secured to the head of navigation. The 1911 Britannica writes that Johnston's whole line was thrust back to Corinth and the Memphis and Charleston Railroad. Cooling adds that the state government fled Nashville, that Floyd and Pillow were officially censured, and that the victory vaulted an unknown Union general into prominence.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4,
-            "locator": "ch. XXV"
+            "text": "Grant lists what followed: Bowling Green, Columbus and Hickman in Kentucky fell, Clarksville and Nashville in Tennessee were taken with large stores, and the Tennessee and Cumberland were secured to the head of navigation.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 8"
-          },
-          {
-            "source": 2
+            "text": "The 1911 Britannica writes that Johnston’s whole line was thrust back to Corinth and the Memphis and Charleston Railroad.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Grant took risks that rested on his knowledge of the men opposite: he writes that he expected to march up to Pillow's lines unopposed, and he told Buckner afterwards that he would not have tried the same approach against Buckner himself. The lesson cuts both ways. An army that wins a breakout and then cannot agree on what to do next gives back what it has won.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Grant took risks that rested on his knowledge of the men opposite: he writes that he expected to march up to Pillow’s lines unopposed, and he told Buckner afterwards that he would not have tried the same approach against Buckner himself.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The lesson cuts both ways: an army that wins a breakout and then cannot agree on what to do next gives back what it has won.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Grant's account was written more than twenty years later, and his portraits of Floyd and Pillow are hostile; he says Floyd's conscience as a former Secretary of War must have made him afraid of capture. Grant and Cooling disagree about the size of both armies, and Grant argues that the garrison was larger than Southern writers admitted. The 1911 Britannica praises the leadership of Smith, Wallace and McClernand, while Grant blames McClernand for the unauthorised assault of the 13th. Cooling's phrase for the Confederate council, an opera bouffe episode, is a judgement rather than a finding.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXII"
+            "text": "Grant’s account was written decades later, and his portraits of Floyd and Pillow are hostile; he says Floyd’s conscience as a former Secretary of War must have made him afraid of capture.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Grant argues that the garrison was larger than Southern writers admitted, and his figures for both armies are his own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 7"
+            "text": "The 1911 Britannica praises the leadership of Smith, Wallace and McClernand, while Grant blames McClernand for the unauthorised assault of the 13th.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, pp. 819–820"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, chapters XXI, XXII and XXV on Wikisource, give the commander's account of Fort Henry, the siege and its consequences, with the exchange of letters with Buckner. B. Franklin Cooling's article in the Tennessee Encyclopedia gives a modern historian's account of the Confederate command. The 1911 Britannica's article on the American Civil War places the forts in the western campaign of 1862.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, chapters XXI, XXII and XXV on Wikisource, give the commander’s account of Fort Henry, the siege and its consequences, with the exchange of letters with Buckner.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXI"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXII"
+              },
+              {
+                "source": 4,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The 1911 Britannica’s article on the American Civil War places the forts in the western campaign of 1862.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, pp. 819–820"
+              }
+            ]
           }
         ]
       }
@@ -21947,282 +23041,578 @@
       {
         "title": "Personal Memoirs of U. S. Grant, chapter XXIV: The Army at Pittsburg Landing",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_XXIV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter XXV: General Johnston—Remarks on Shiloh",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_XXV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Shiloh, Battle of (James L. McDonough)",
         "url": "https://tennesseeencyclopedia.net/entries/battle-of-shiloh/",
-        "publisher": "Tennessee Encyclopedia, Tennessee Historical Society"
+        "publisher": "Tennessee Encyclopedia, Tennessee Historical Society",
+        "kind": "reference"
       },
       {
         "title": "“American Civil War”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/American_Civil_War",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Shiloh National Military Park",
         "url": "https://www.nps.gov/shil/learn/historyculture/shiloh.htm",
-        "publisher": "National Park Service, Shiloh National Military Park"
+        "publisher": "National Park Service, Shiloh National Military Park",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "McDonough writes that the fall of Forts Henry and Donelson collapsed the Confederate line across southern Kentucky and that Don Carlos Buell's army occupied Nashville. When Grant resumed command on 17 March 1862 he found his army divided between Savannah on the east bank of the Tennessee and Crump's and Pittsburg landings on the west. He moved the troops at Savannah to Pittsburg Landing to march on Corinth once Buell's Army of the Ohio arrived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The fall of Forts Henry and Donelson broke the Confederate line in Kentucky and opened the rivers into Tennessee.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "When Grant resumed command on 17 March 1862 he found his army divided between Savannah on the east bank of the Tennessee and Crump’s and Pittsburg landings on the west.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "He moved the troops at Savannah to Pittsburg Landing, to march on Corinth once Buell’s Army of the Ohio arrived.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Corinth was the junction of the Memphis and Charleston and the Mobile and Ohio railroads, which Grant calls the great strategic position in the West between the Tennessee and the Mississippi. McDonough adds that its capture would probably bring the fall of Memphis and open several hundred miles of the Mississippi. Halleck, in control of all Federal operations in the West, ordered Buell to join Grant. Grant writes that until Shiloh he believed, with many others, that one more decisive victory might make the rebellion collapse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Corinth was the junction of the Memphis and Charleston and the Mobile and Ohio railroads, which Grant calls the great strategic position in the West between the Tennessee and the Mississippi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Halleck, in control of all Federal operations in the West, ordered Buell to join Grant.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 8"
-          },
-          {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant writes that until Shiloh he believed, with many others, that one more decisive victory might make the rebellion collapse.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant meant to concentrate on the west bank, wait for Buell and then take the offensive against Corinth. Albert Sidney Johnston concentrated at Corinth to strike Grant before Buell could arrive. Grant cites Johnston's son and biographer for the larger design: to crush the army at Shiloh, then cross the Tennessee to destroy Buell and carry the war to the Ohio.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Grant meant to concentrate on the west bank, wait for Buell and then take the offensive against Corinth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Albert Sidney Johnston concentrated at Corinth to strike Grant before Buell could arrive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant cites Johnston’s son and biographer for the larger design: to crush the army at Shiloh, then cross the Tennessee to destroy Buell and carry the war to the Ohio.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "A log meeting-house called Shiloh stood on the ridge between Snake and Lick creeks, two or three miles from Pittsburg Landing, which lay about twenty miles from Corinth. The Union camps formed a line from Lick Creek to Owl Creek, and Grant writes that high water in the streams protected both flanks and forced the attackers to come straight on. The ground was undulating and heavily timbered, with scattered clearings and much underbrush.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "A log meeting-house called Shiloh stood on the ridge between Snake and Lick creeks, a few miles from Pittsburg Landing, which lay about twenty miles from Corinth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Union camps formed a line from Lick Creek to Owl Creek, and Grant writes that high water in the streams protected both flanks and forced the attackers to come straight on.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "The ground was undulating and heavily timbered, with scattered clearings and much underbrush.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Grant's Army of the Tennessee had divisions under William T. Sherman, John A. McClernand, Benjamin M. Prentiss and Stephen A. Hurlbut at Pittsburg, with C. F. Smith's division under W. H. L. Wallace while Smith lay ill, and Lew Wallace's division at Crump's Landing. Grant writes that three of the five divisions engaged on the first day were entirely raw. Johnston commanded the Confederate Army of Mississippi with P. G. T. Beauregard as his second. The 1911 Britannica calls the battle a savage scuffle between two half-disciplined hosts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Grant’s Army of the Tennessee had divisions under William T. Sherman, John A. McClernand, Benjamin M. Prentiss and Stephen A. Hurlbut at Pittsburg, with C. F. Smith’s division under W. H. L. Wallace while Smith lay ill, and Lew Wallace’s division at Crump’s Landing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Grant writes that several of the divisions engaged on the first day were entirely raw.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 9"
+            "text": "Johnston commanded the Confederate army with P. G. T. Beauregard as his second.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica calls the battle a savage scuffle between two half-disciplined hosts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Sherman's raw division held Shiloh church, with McClernand on its left, then Prentiss's raw division and one of Sherman's brigades on the far left, while Hurlbut and Smith's division stood in reserve. The camps were not entrenched: Grant's engineer, James B. McPherson, reported that a defensive line would have to run behind the camps and away from water, and Grant regarded the campaign as an offensive one. Grant kept his headquarters at Savannah, nine miles away, to meet Buell, and he had been hurt when his horse fell on him on the night of 4 April.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Sherman’s raw division held Shiloh church, with McClernand on its left, then Prentiss’s raw division and one of Sherman’s brigades on the far left, while Hurlbut and Smith’s division stood in reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "The camps were not entrenched: Grant’s engineer, James B. McPherson, reported that a defensive line would have to run behind the camps and away from water, and Grant regarded the campaign as an offensive one.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Grant kept his headquarters at Savannah to meet Buell, and he had been hurt when his horse fell on him on the night of the 4th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Johnston's march from Corinth was slowed by rain, complicated orders and inexperienced troops, so that a planned one-day march took three days. Fighting began at about five on the morning of 6 April, and through the day the Union divisions were driven back towards the river; Prentiss's division held the position the Confederates called the Hornets' Nest until it was surrounded and captured in the late afternoon. Johnston was wounded in mid-afternoon and bled to death. By evening Grant held a last line on the bluffs at the landing, supported by massed artillery and two gunboats. Lew Wallace and Buell's leading troops arrived after dark, and on 7 April the Union armies attacked along the whole line and drove the Confederates back towards Corinth.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The heavy rains before the battle had made the roads from Corinth difficult, and on the 4th Confederate cavalry had already struck at the Union pickets.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Early on 6 April Johnston and Beauregard attacked the camps, and through the day the Union divisions were driven from point to point back towards the river.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 9"
+            "text": "Prentiss’s division held out until its flanks were exposed and it was surrounded and captured.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "Johnston was among the killed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
+          },
+          {
+            "text": "At nightfall the Union army barely held its ground on the banks of the river, supported by artillery and the gunboats.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "Lew Wallace and Buell’s leading troops arrived after dark, and on 7 April the Union armies attacked along the whole line, and by sunset Beauregard was in full retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Grant chose drill and discipline over fortification, judging that his newly raised regiments needed the first more than the second. On the morning of the 6th he sent Lew Wallace an order to march to Pittsburg, and the route Wallace took became a lasting dispute. Before firing ceased that evening, and before reinforcements had reached the field, Grant visited each division commander and ordered an advance at first light, telling Sherman that the tactics of Donelson would win again. On the Confederate side Johnston refused Beauregard's wish to call off the attack, and Beauregard, in command after Johnston's death, chose not to attack the last Union line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant chose drill and discipline over fortification, judging that his newly raised regiments needed the first more than the second.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "On the morning of the 6th he sent Lew Wallace an order to march to Pittsburg, and the route Wallace took became a lasting dispute.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Before firing ceased that evening Grant visited each division commander and ordered an advance at first light, telling Sherman that the tactics of Donelson would win again.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "On the Confederate side, Grant writes, Johnston refused Beauregard’s wish to call off the attack.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "McDonough argues that the Hornets' Nest cost the Confederates too much time and too many men and drew their attention away from the weaker Union left near the river, while an inefficient attack formation and confusion over whether to drive the enemy towards the landing or away from it slowed them further. Grant holds that victory was assured once Lew Wallace arrived; he credits Buell's troops with doing all there was for them to do on the 7th but denies that their arrival saved the first day.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Grant holds that victory was assured once Lew Wallace arrived; he credits Buell’s troops with doing all there was for them to do on the 7th but denies that their arrival saved the first day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "The 1911 Britannica, by contrast, credits the arrival of Buell with enabling the Federals to take the offensive next morning.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "By the evening of 7 April the Confederate army was retreating to Corinth and the Union armies held the field. The Park Service describes the battle around Shiloh Church and Pittsburg Landing as the largest engagement of the Mississippi Valley campaign. A few days later Halleck moved his headquarters to Pittsburg Landing and took command in the field; Grant writes that he was ignored as completely as if he had been at the most distant point of his district.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "By the evening of 7 April the Confederate army was retreating to Corinth and the Union armies held the field.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 9"
+            "text": "The Park Service describes the battle around Shiloh Church and Pittsburg Landing as the largest engagement of the Mississippi Valley campaign.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "A few days later Halleck moved his headquarters to Pittsburg Landing and took command in the field; Grant writes that he was ignored as completely as if he had been at the most distant point of his district.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Grant writes that after Shiloh he gave up all idea of saving the Union except by complete conquest, and that from then on his armies consumed everything within reach that could supply the enemy's armies, while protecting the persons of civilians. The 1911 Britannica records Halleck's siege of Corinth, which Beauregard evacuated, and says the first campaign of the western armies cleared the Mississippi as far as Vicksburg. McDonough calls Shiloh the bloodiest battle of the war up to that time. Congress established the national military park in 1894.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant writes that after Shiloh he gave up all idea of saving the Union except by complete conquest, and that from then on his armies consumed everything within reach that could supply the enemy’s armies, while protecting the persons of civilians.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "§ 9"
+            "text": "The 1911 Britannica records Halleck’s siege of Corinth, which Beauregard evacuated, and says the first campaign of the western armies cleared the Mississippi as far as Vicksburg.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Congress later established a national military park on the field.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army preparing to attack can itself be attacked. Grant's reasoning that the enemy would not leave strong entrenchments to take the initiative shaped how his camps were placed. On the second day the side that had reorganised overnight and attacked first held the advantage, as Grant had predicted.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "An army preparing to attack can itself be attacked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant’s reasoning that the enemy would not leave strong entrenchments to take the initiative shaped how his camps were placed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
+          },
+          {
+            "text": "On the second day the side that had reorganised overnight and attacked first held the advantage, as Grant had predicted.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Grant insists there was no surprise, that Prentiss was not captured in his bed, and that the battle was more persistently misunderstood than any other of the war; McDonough writes that neither Grant nor Sherman expected an attack and that many Union soldiers were going about their Sunday routines when it came, and the 1911 Britannica says the camps were completely surprised. Grant changed his judgement of Lew Wallace in a footnote of June 1885 after reading a letter Wallace wrote before the battle. He also rejects the claim of Confederate writers that Shiloh was lost when Johnston fell. The date of Johnston's departure from Corinth differs between Grant and McDonough.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIV"
+            "text": "Grant insists there was no surprise, that Prentiss was not captured in his bed, and that the battle was more persistently misunderstood than any other of the war; the 1911 Britannica says the camps were completely surprised.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXV"
+            "text": "Grant changed his judgement of Lew Wallace in a footnote of June 1885 after reading a letter Wallace wrote before the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "§ 9"
+            "text": "He also rejects the claim of Confederate writers that Shiloh was lost when Johnston fell.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, chapters XXIV and XXV on Wikisource, give the commander's account of the battle and his defence against its critics. James L. McDonough's article in the Tennessee Encyclopedia gives a modern historian's account. The 1911 Britannica's article on the American Civil War gives an older overview, and the National Park Service page records the park that preserves the field.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, chapters XXIV and XXV on Wikisource, give the commander’s account of the battle and his defence against its critics.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXIV"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XXV"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The 1911 Britannica’s article on the American Civil War gives an older overview, and the National Park Service page records the park that preserves the field.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 1, p. 820"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -22287,267 +23677,579 @@
       {
         "title": "“Wilderness”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wilderness",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“American Civil War”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/American_Civil_War",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Hooker, Joseph”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hooker,_Joseph",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Thomas J. “Stonewall” Jackson (1824–1863) (William Garrett Piston)",
         "url": "https://encyclopediavirginia.org/entries/jackson-thomas-j-stonewall-1824-1863/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       },
       {
         "title": "Robert E. Lee (1807–1870) (Elizabeth Brown Pryor)",
         "url": "https://encyclopediavirginia.org/entries/lee-robert-e-1807-1870/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Ambrose E. Burnside's Army of the Potomac had been repulsed in front of Lee's position at Fredericksburg in December 1862, and his attempt to manoeuvre in January ended in the Mud March, when rain and swollen rivers stopped all movement. The 1911 Britannica's Civil War article remarks that a Federal general could keep his men's confidence after a reverse but not after a farce. Burnside was replaced by Joseph Hooker, who had a reputation as a fine subordinate commander. Lee's Army of Northern Virginia still held the south bank of the Rappahannock.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Ambrose E. Burnside’s Army of the Potomac had been repulsed before Lee’s position at Fredericksburg, and his attempt to manoeuvre in January 1863 ended in the Mud March, when rain and swollen rivers stopped all movement.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 21"
+            "text": "The 1911 Britannica’s Civil War article remarks that a Federal general could keep his men’s confidence after a reverse but not after a farce.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
+          },
+          {
+            "text": "Burnside was replaced by Joseph Hooker, who had a splendid reputation as a subordinate leader, and Lee’s Army of Northern Virginia still held the battlefield of Fredericksburg.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Hooker reorganised an army whose discipline had suffered from a run of failures, and the 1911 Britannica's article on him judges that few could have done it better. In April Lee was weakened by sending Longstreet's two divisions and several cavalry brigades to another theatre. Pryor writes that Lee fought large and costly battles because he hoped to destroy the enemy's army or to discourage Northerners so deeply that they would demand an end to the war, and that the Southern public was buoyed by victories such as this one.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Hooker reorganised an army whose discipline had suffered from a run of failures, and the 1911 Britannica’s article on him judges that few could have done it better.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 21"
+            "text": "In April Lee was much weakened by the detachment of Longstreet’s divisions and several cavalry brigades to another theatre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              },
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
-          },
-          {
-            "source": 4
+            "text": "Pryor writes that Lee fought large and costly battles because he hoped to destroy the enemy’s army or to discourage Northerners so deeply that they would demand an end to the war, and that the Southern public was buoyed by victories such as this one.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "After the failure of the frontal attack at Fredericksburg, Hooker resolved to turn Lee's flank and so gain the road to Richmond. Pryor writes that he believed he could trap Lee by attacking from several directions at once. Lee's object was to defeat the turning movement before it closed on him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "After the failure of the frontal attack at Fredericksburg, Hooker resolved to turn Lee’s flank and so gain the road to Richmond.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Pryor writes that he believed he could trap Lee by attacking from several directions at once.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "Lee’s object was to defeat the turning movement before it closed on him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Chancellorsville was a farmhouse at a crossroads in the Wilderness, a large forest on the south bank of the Rapidan west of Fredericksburg. Hooker's main body had to cross both the Rappahannock and the Rapidan to reach it. Piston describes the woods and tangled underbrush through which Jackson's flank march passed, and notes that the terrain jumbled the attacking units once the assault began.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Chancellorsville was a farmhouse at a crossroads in the Wilderness, a large forest on the south bank of the Rapidan west of Fredericksburg.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Hooker’s main body had to cross both the Rappahannock and the Rapidan to reach it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
+          },
+          {
+            "text": "Piston describes the woods and tangled underbrush through which Jackson’s flank march passed, and notes that the terrain jumbled the attacking units once the assault began.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Hooker commanded seven infantry corps and a large cavalry corps under George Stoneman; the 1911 Britannica's Civil War article says he had double Lee's force. Lee had Jackson's corps, one of whose divisions, under Jubal Early, stayed to watch Fredericksburg, the divisions of Richard H. Anderson and Lafayette McLaws, and J. E. B. Stuart's cavalry. Piston writes that Lee entrusted Jackson with the bulk of his available forces for the decisive movement.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Hooker commanded seven infantry corps and a large cavalry corps under George Stoneman, and the 1911 Britannica’s Civil War article says he had double Lee’s force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 21"
+            "text": "Lee had Jackson’s corps, one of whose divisions, under Jubal Early, stayed to watch Fredericksburg, the divisions of Richard H. Anderson and Lafayette McLaws, and J. E. B. Stuart’s cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Piston writes that Lee entrusted Jackson with the bulk of his available forces for the decisive movement.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Hooker sent Stoneman's cavalry to demonstrate on his flank along the Rapidan and John Sedgwick's corps to demonstrate at Fredericksburg, while the rest of the army moved up the Rappahannock, crossed both rivers and on 30 April made its headquarters at Chancellorsville. Stuart reported the movement. Lee left Early to watch Sedgwick and brought Anderson, McLaws and three of Jackson's divisions to meet Hooker.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Hooker sent Stoneman’s cavalry to demonstrate on his flank along the Rapidan and John Sedgwick’s corps to demonstrate at Fredericksburg, while the rest of the army moved up the Rappahannock, crossed both rivers and on 30 April made its headquarters at Chancellorsville.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
+          },
+          {
+            "text": "Stuart reported the movement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
+          },
+          {
+            "text": "Lee left Early to watch Sedgwick and brought Anderson, McLaws and three of Jackson’s divisions to meet Hooker.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Once across, the 1911 Britannica's article on Hooker writes, he checked the advance of his troops at the decisive moment; Encyclopedia Virginia's timeline has him slowed by fighting in the woods on 1–2 May. His army cleared and entrenched a position in the forest facing east and south. On 2 May Jackson marched round the Union army and late in the afternoon attacked its right flank, which broke; after sunset Jackson was wounded by his own men while riding forward. On 3 May Stuart, now commanding Jackson's corps, renewed the attack with Anderson, and Hooker fell back to an inner line covering the ford. At Fredericksburg Sedgwick broke through Early, but Lee turned on him with Early, McLaws and Anderson and drove him over the Rappahannock. Hooker's army recrossed and marched back to Falmouth.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Once across, the 1911 Britannica’s article on Hooker writes, he checked the advance of his troops at the decisive moment.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "His army cleared and entrenched a position in the forest facing east and south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Jackson then marched round the Union army and late in the afternoon attacked its right flank, which broke; after sunset Jackson was wounded by his own men while riding forward.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The next day Stuart, now commanding Jackson’s corps, renewed the attack with Anderson, and Hooker fell back to an inner line covering the ford.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
+          },
+          {
+            "text": "At Fredericksburg Sedgwick broke through Early, but Lee turned on him with Early, McLaws and Anderson and drove him over the Rappahannock.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
+          },
+          {
+            "text": "Hooker’s army recrossed the river on 5 May and marched back to Falmouth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Facing an army twice his size, Lee divided his own again: Pryor writes that he did so precariously, squeezed the Union forces from two directions and then reunited his troops. Lee found a route by which Hooker could be attacked from the north and west and gave Jackson the turning movement. Piston writes that, although Jackson's partisans later claimed the plan for him, it was Lee's entirely, while Lee gave Jackson much discretion in carrying it out. Hooker's decision to halt and entrench handed the initiative to Lee.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Facing an army twice his size, Lee divided his own again: Pryor writes that he did so precariously, squeezed the Union forces from two directions and then reunited his troops.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Lee found a route by which Hooker could be attacked from the north and west and gave Jackson the turning movement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Piston writes that, although Jackson’s partisans later claimed the plan for him, it was Lee’s entirely, while Lee gave Jackson much discretion in carrying it out.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hooker’s decision to halt and entrench handed the initiative to Lee.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              },
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The 1911 Britannica's Hooker article places the turn at the moment he checked his advance: Lee turned upon him and Jackson surprised and destroyed a whole corps. Piston adds that the march did not stay secret and that Union officers ignored evidence of the threat. The Wilderness article describes how a small Confederate force in front of Hooker kept most of his army idle behind its earthworks while Jackson struck its flank.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The 1911 Britannica’s Hooker article places the turn at the moment he checked his advance: Lee turned upon him and Jackson surprised and destroyed a whole corps.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Piston adds that the march did not stay secret and that Union officers ignored evidence of the threat.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "The Wilderness article describes how a small Confederate force in front of Hooker kept most of his army idle behind its earthworks while Jackson struck its flank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Hooker's army withdrew across the Rapidan and the Rappahannock in early May and marched back to its old camps at Falmouth. Hooker himself had been disabled during the battle. Pryor writes that Lee had turned a vulnerable defensive position into a brilliant tactical offence through surprise and daring.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "Hooker’s army withdrew across the Rapidan and the Rappahannock and marched back to its old camps at Falmouth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hooker himself had been disabled during the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Pryor writes that Lee had turned a vulnerable defensive position into a brilliant tactical offence through surprise and daring.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Jackson's left arm was amputated, he developed pneumonia and died on 10 May. Piston writes that his death left a vacancy at corps level that was never filled: Lee reorganised the army into three corps under Longstreet, Richard S. Ewell and A. P. Hill, neither of the last two could match Jackson, and Chancellorsville was the last decisive victory of the Army of Northern Virginia. A month later Lee began his second invasion of the North. Hooker, no longer trusted in Washington, resigned his command on 28 June, on the eve of Gettysburg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Jackson’s left arm was amputated, and he developed pneumonia and died.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 21"
+            "text": "Piston writes that his death left a vacancy at corps level that was never filled: Lee reorganised the army into corps under Longstreet, Richard S. Ewell and A. P. Hill, neither of the last two could match Jackson, and Chancellorsville was the last decisive victory of the Army of Northern Virginia.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A month later Lee began his second invasion of the North.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              }
+            ]
+          },
+          {
+            "text": "Hooker, no longer trusted in Washington, resigned his command on the eve of Gettysburg.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A larger army that stops and waits behind earthworks gives the initiative to a smaller one. Dividing a force in the face of a stronger enemy worked here because the stronger enemy did not use his numbers, and the victory cost Lee the subordinate who had carried out the movement.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "A larger army that stops and waits behind earthworks gives the initiative to a smaller one.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              },
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
-          },
-          {
-            "source": 3
+            "text": "Dividing a force in the face of a stronger enemy worked here because the stronger enemy did not use his numbers, and the victory cost Lee the subordinate who had carried out the movement.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Who conceived the flank march is disputed: Piston gives it entirely to Lee against the claims of Jackson's staff. The length of the march differs between the 1911 Britannica and Piston. The Britannica's Hooker article calls his defects as a commander-in-chief grave yet also names him one of the finest fighting generals of the service. Pryor calls the battle a brilliant victory but adds that historians have questioned whether Lee's costly offensive battles were the right strategy for the Confederacy.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Who conceived the flank march is disputed: Piston gives it entirely to Lee against the claims of Jackson’s staff.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Chancellorsville"
+            "text": "The 1911 Britannica’s Hooker article calls his defects as a commander-in-chief grave yet also names him one of the finest fighting generals of the service.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Pryor calls the battle a brilliant victory but adds that historians have questioned whether Lee’s costly offensive battles were the right strategy for the Confederacy.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The figures for the armies and losses given in the 1911 Britannica come from older returns and are not used here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The 1911 Britannica's article on the Wilderness covers the battle in detail, its Civil War article places it between Fredericksburg and Gettysburg, and its article on Hooker judges the Union commander. In Encyclopedia Virginia, William Garrett Piston's article on Jackson and Elizabeth Brown Pryor's article on Lee give modern assessments.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The 1911 Britannica’s article on the Wilderness covers the battle in detail, its Civil War article places it between Fredericksburg and Gettysburg, and its article on Hooker judges the Union commander; all three are cited by their printed pages.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "vol. 28, p. 633"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 1, p. 822"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 13, p. 671"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "In Encyclopedia Virginia, William Garrett Piston’s article on Jackson and Elizabeth Brown Pryor’s article on Lee give modern assessments.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -22612,245 +24314,632 @@
       {
         "title": "Personal Memoirs of U. S. Grant",
         "url": "https://www.gutenberg.org/ebooks/4367",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "Vicksburg Siege",
         "url": "https://www.nps.gov/vick/learn/historyculture/vicksburgsiege.htm",
-        "publisher": "National Park Service, Vicksburg National Military Park"
+        "publisher": "National Park Service, Vicksburg National Military Park",
+        "kind": "reference"
       },
       {
         "title": "Cave life",
         "url": "https://www.nps.gov/vick/learn/historyculture/cave-life.htm",
-        "publisher": "National Park Service, Vicksburg National Military Park"
+        "publisher": "National Park Service, Vicksburg National Military Park",
+        "kind": "reference"
       },
       {
         "title": "Jefferson Davis, The Rise and Fall of the Confederate Government, vol. 2 (1881)",
         "url": "https://www.gutenberg.org/ebooks/42315",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "Civil War (Michael B. Ballard)",
         "url": "https://mississippiencyclopedia.org/overviews/civil-war/",
-        "publisher": "Mississippi Encyclopedia, Center for Study of Southern Culture"
+        "publisher": "Mississippi Encyclopedia, Center for Study of Southern Culture",
+        "kind": "reference"
       },
       {
         "title": "Champion Hill, Battle of (Ben Wynne)",
         "url": "https://mississippiencyclopedia.org/entries/battle-of-champions-hill/",
-        "publisher": "Mississippi Encyclopedia, Center for Study of Southern Culture"
+        "publisher": "Mississippi Encyclopedia, Center for Study of Southern Culture",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Vicksburg, on bluffs above the Mississippi, was fortified by the Confederate army under John C. Pemberton, which, the Park Service writes, had more than a year to build earthworks and mount more than 170 cannon. Grant writes that its fall would give the Union the whole river and divide the Confederacy. From December 1862 his attempts to reach the city, from the north and through the bayous west of the river, failed to bring him onto dry ground on the enemy's side.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXII, XXXIII, XXXIX"
+            "text": "Vicksburg, on bluffs above the Mississippi, was fortified by the Confederate army under John C. Pemberton, which, the Park Service writes, had over a year to build a ring of earthen forts and mount its guns.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Grant writes that its fall gave the Union the whole river and that, once the Army of the Tennessee joined the Army of the Gulf, the Confederate States were divided completely.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "From December 1862 his attempts to reach the city, from the north and through the bayous west of the river, failed to bring him onto dry ground on the enemy’s side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. XXXII–XXXIII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Grant writes that the elections of 1862 had gone against the prosecution of the war, voluntary enlistment had nearly ceased and the draft was resisted, so that a defeat or a backward movement would have made the draft impossible to enforce. A forward movement to a decisive victory, he concluded, was necessary. The Mississippi Encyclopedia gives the Confederate side: Jefferson Davis, himself a Mississippian, thought the town symbolically important and knew that the railroad running east from it to Jackson was a vital lifeline; after the defeat at Corinth he sent John C. Pemberton, a Pennsylvania-born general, to command there.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXIX"
+            "text": "Grant writes that the elections of 1862 had gone against the prosecution of the war, voluntary enlistment had nearly ceased and the draft was resisted, so that a defeat or a backward movement would have made the draft impossible to enforce.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "A forward movement to a decisive victory, he concluded, was necessary.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Davis writes that the government valued the city highly, and that Pemberton, knowing this, counted on a relieving army to break any investment.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant first planned to get below Vicksburg, join Nathaniel Banks against Port Hudson and use New Orleans as a base. When Banks wrote that he could not be at Port Hudson for ten days, Grant judged the time worth more than the reinforcements and pushed into the interior. Pemberton's aim was to hold Vicksburg; Joseph E. Johnston, gathering forces to the east, aimed to raise the siege. Davis writes that Pemberton had laid in supplies for an ordinary siege and, knowing how much the government valued the city, counted on a relieving army to break any investment; on 9 May Johnston was ordered to Mississippi to take chief command, with reinforcements from Bragg and Beauregard.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXVII, XXXIX"
+            "text": "Grant first planned to get below Vicksburg, join Nathaniel Banks against Port Hudson and use New Orleans as a base.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "ch. XXXIX"
+            "text": "When Banks wrote that he could not be at Port Hudson for ten days, Grant judged the time worth more than the reinforcements and pushed into the interior.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Pemberton’s aim was to hold Vicksburg, and Joseph E. Johnston, gathering forces to the east, aimed to raise the siege.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "Davis writes that Pemberton had laid in supplies for an ordinary siege, and that on 9 May Johnston was ordered to Mississippi to take chief command, taking three thousand good troops with him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Grant calls the country between the river and the Big Black admirable for defence but difficult for an offensive campaign. The landing at Bruinsburg lay two miles from high ground. Vicksburg stands on ridges of deep yellow clay of great tenacity, and its civilians dug shelters into the hillsides; the Park Service describes caves of different sizes and shapes, some T- or Y-shaped, damp and poorly ventilated, which a direct mortar hit could collapse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXIII, XXXVII, XXXVIII"
+            "text": "Grant calls the country between the river and the Big Black admirable for defence but difficult for an offensive campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVII"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The landing at Bruinsburg lay two miles from high ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIII"
+              }
+            ]
+          },
+          {
+            "text": "Vicksburg stands on ridges of deep yellow clay of great tenacity, and its civilians dug shelters into the hillsides.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "The Park Service describes caves of different sizes and shapes, damp and poorly ventilated, which a direct mortar hit could collapse.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Grant commanded the Army of the Tennessee, with corps under McClernand, McPherson and Sherman, supported by Admiral Porter's gunboats; without the navy, Grant writes, the campaign could not have been made in the way it was with any number of men. Pemberton commanded at Vicksburg; Johnston commanded the forces gathering in Grant's rear. Grant gives strengths for both sides at several points; the figures are his and are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXVII, XXXIX"
+            "text": "Grant commanded the Army of the Tennessee, with corps under McClernand, McPherson and Sherman, supported by Admiral Porter’s gunboats.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. XXXIII–XXXVII"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Without the navy, Grant writes, the campaign could not have been made in the way it was with any number of men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Pemberton commanded at Vicksburg, and Johnston commanded the forces gathering in Grant’s rear.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "Grant gives strengths for both sides at several points; the figures are his and are not used.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "After an attack on Grand Gulf, Grant's army crossed the river below Vicksburg, and on the morning of 30 April McClernand's corps and one division of McPherson's landed at Bruinsburg. Grant writes that he felt a relief scarcely ever equalled: he was in the enemy's country with the river and Vicksburg between him and his base of supplies, but on dry ground on the same side as the enemy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXIII, XXXIX"
+            "text": "After an attack on Grand Gulf, Grant’s army crossed the river below Vicksburg, and on the morning of 30 April McClernand’s corps and one division of McPherson’s landed at Bruinsburg.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIII"
+              }
+            ]
+          },
+          {
+            "text": "Grant writes that he felt a relief scarcely ever equalled: he was in the enemy’s country with the river and Vicksburg between him and his base of supplies, but on dry ground on the same side as the enemy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Marching inland on five days' rations and no forage, Grant's army fought and won at Port Gibson, Raymond, Jackson, Champion's Hill and the Big Black, took the state capital and destroyed its military works, and drove Pemberton's army into Vicksburg. At Champion Hill on 16 May, the Mississippi Encyclopedia notes, the hill changed hands three times before Pemberton's three divisions were driven off; Loring's division was cut off and marched away east, and the rest fell back into the city. On 19 May, twenty days after the crossing, the city was invested and an assault failed; a larger assault on 22 May also failed, and from 23 May Grant laid regular siege, bringing up supplies by roads from the Yazoo River. On 7 June Confederate troops attacked the Union depot at Milliken's Bend, where they met untested United States Colored Troops. On 3 July Pemberton opened correspondence; after a meeting with Grant he accepted terms, and on 4 July the garrison marched out, stacked arms and was paroled.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXIV–XXXVIII"
+            "text": "Marching inland, with only five days' rations issued by the commissary in three weeks, Grant’s army fought and won at Port Gibson, Raymond, Jackson, Champion’s Hill and the Big Black, took the state capital and destroyed its military works, and drove Pemberton’s army into Vicksburg.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. XXXIV–XXXVI"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Grant writes that the battle of Champion’s Hill on the 16th of May lasted about four hours of hard fighting.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXV"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "On 19 May the city was invested and an assault failed; a larger assault on 22 May also failed, and from 23 May Grant laid regular siege.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXXVII"
+              }
+            ]
+          },
+          {
+            "text": "On 7 June Confederate troops from Richard Taylor’s command attacked the post at Milliken’s Bend, where, Grant writes, coloured troops recently enlisted were under fire for the first time and behaved well.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVII"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "On 3 July Pemberton opened correspondence; after a meeting with Grant he accepted terms, and on 4 July the garrison marched out, stacked arms and was paroled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Grant pushed inland without waiting for Banks and, after the failed assault of 22 May, chose to out-camp the enemy rather than lose more men. On the Confederate side, Davis's account turns on Johnston: arriving at Jackson on 13 May, he telegraphed that he was too late, halted there instead of joining Pemberton, and ordered him to come up in the rear of Sherman's force. Pemberton, who doubted the move, put it to a council of war, which split between Johnston's plan and a march against Grant's supply line; he set out against the supply line, turned back on a fresh order from Johnston, and was caught and beaten at Champion Hill. After the Big Black, Johnston wrote that if Vicksburg was invested it must ultimately surrender and that the army should evacuate it; Pemberton's council judged unanimously that the army could not be withdrawn in a state to be of further service, and he resolved to hold what he called the most important point in the Confederacy. At the surrender Grant first demanded unconditional surrender, then, against the almost unanimous judgment of his council, offered terms that let the garrison sign paroles and march out. Under the exchange cartel, he explains, prisoners had to be exchanged or paroled, and shipping more than thirty thousand men north would have cost great expense only for them to be paroled at the end. Pemberton wrote in his report that he chose 4 July expecting better terms from the Union's national vanity; Grant thought he chose it to avoid an assault he knew would succeed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXVII–XXXIX"
+            "text": "Grant pushed inland without waiting for Banks and, after the failed assault of 22 May, chose to out-camp the enemy rather than lose more men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. XXXVII–XXXIX"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "ch. XXXIX"
+            "text": "On the Confederate side, Davis’s account turns on Johnston: arriving at Jackson on 13 May, he telegraphed that he was too late, halted there instead of joining Pemberton, and ordered him to come up in the rear of Sherman’s force.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Pemberton, who doubted the move, put it to a council of war, which split between Johnston’s plan and a march against Grant’s supply line; he set out against the supply line, turned back on a fresh order from Johnston, and was caught and beaten at Champion Hill.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "After the Big Black, Johnston wrote that if Vicksburg was invested it must ultimately surrender and that the army should evacuate it; Pemberton’s council judged unanimously that the army could not be withdrawn in a state to be of further service, and he resolved to hold what he called the most important point in the Confederacy.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "At the surrender Grant first demanded unconditional surrender, then, against the almost unanimous judgment of his council, offered terms that let the garrison sign paroles and march out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "Under the exchange cartel, he explains, prisoners had to be exchanged or paroled, and shipping more than thirty thousand men north would have cost great expense only for them to be paroled at the end.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "Pemberton wrote in his report that he chose 4 July expecting better terms from the Union’s national vanity; Grant thought he chose it to avoid an assault he knew would succeed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The crossing at Bruinsburg and the rapid march inland let Grant meet the Confederate forces separately, before they could combine, and the capture of Jackson cut Vicksburg off from the east. Once the navy held the river and the army closed the land side, the garrison was limited to what it had.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXVII, XXXIX"
+            "text": "The crossing at Bruinsburg and the rapid march inland let Grant meet the Confederate forces separately, before they could combine, and the capture of Jackson cut Vicksburg off from the east.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Once the navy held the river and the army closed the land side, the garrison was limited to what it had.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVII"
+              },
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "After 47 days of siege the Confederate army surrendered on 4 July with its arms and cannon. Pemberton's report, quoted by Davis, says he made terms not because his men were starved out but because they were overpowered by numbers and worn down by forty-seven days and nights in the trenches without relief, and that his division commanders judged them unable to cut their way out. Grant writes that the two armies began to fraternise as soon as his men entered the lines, his soldiers giving bread from their haversacks to men they had been starving out. The fall of Vicksburg brought the surrender of Port Hudson, and with it the whole Mississippi.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "chs. XXXVIII–XXXIX"
+            "text": "The Confederate army surrendered on 4 July with its arms and cannon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Pemberton’s report, quoted by Davis, says he made terms not because his men were starved out but because they were overpowered by numbers and worn down by forty-seven days and nights in the trenches without relief, and that his division commanders judged them unable to cut their way out.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "ch. XXXIX"
+            "text": "Grant writes that the two armies began to fraternise as soon as his men entered the lines, his soldiers giving bread from their haversacks to men they had been starving out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "The fall of Vicksburg brought the surrender of Port Hudson, and with it the whole Mississippi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Grant writes that the capture, together with Gettysburg, gave new spirit to the North, that the Union now held the whole river, and that the Confederacy was cut in two. Sherman then drove Johnston from Jackson. Grant ordered food and medicine for destitute families along the army's route, whose resources had been taken for its supply. After the siege, the Park Service notes, residents left the caves to erode.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXIX"
+            "text": "Grant writes that the capture and the battles that led to it gave new spirit to the loyal people of the North, and that the Mississippi was now entirely in the possession of the National troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Sherman then drove Johnston from Jackson.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Grant ordered food and medicine for destitute families along the army’s route, whose resources had been taken for its supply.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "After the siege, the Park Service notes, residents left the caves to erode.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Speed can substitute for a secure supply line when the enemy's forces are divided. Army and navy together made the campaign possible; Grant judged it impossible without the navy.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXIX"
+            "text": "Speed can substitute for a secure supply line when the enemy’s forces are divided.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Army and navy together made the campaign possible; Grant judged it impossible without the navy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Grant's memoirs, written twenty years later, are the victor's account; his remark that Providence seemed to direct the campaign and his figures for both sides are his. He prints Pemberton's own explanation of the 4 July surrender beside his contrary reading. Halleck feared that paroling the garrison would put the men back in the Confederate ranks; Grant notes they had already been delivered to the Confederate exchange commissioner. The Confederate accounts are partisan in their own way: Davis's memoir, published in 1881, defends Pemberton and his own administration and lays the confusion before Champion Hill on Johnston's decision to stay at Jackson, and the Mississippi Encyclopedia agrees that Johnston's relieving army did not move until it was too late. Whether hunger forced the surrender is disputed: Pemberton denied it, while Grant speaks of a garrison being starved out. The civilian experience of the siege is barely present in Grant's account.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s memoirs, written decades later, are the victor’s account; his remark that Providence seemed to direct the campaign and his figures for both sides are his.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXIX"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He prints Pemberton’s own explanation of the 4 July surrender beside his contrary reading.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "ch. XXXIX"
+            "text": "Grant defends the paroles by the exchange cartel then in force, under which a Confederate commissioner at Vicksburg was authorised to make the exchange.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Davis’s memoir defends Pemberton and his own administration and lays the confusion before Champion Hill on Johnston’s decision to stay at Jackson.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
+          },
+          {
+            "text": "Whether hunger forced the surrender is disputed: Pemberton denied it, while Grant speaks of a garrison being starved out.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
+          },
+          {
+            "text": "The civilian experience of the siege is barely present in Grant’s account.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0,
+                "locator": "ch. XXXVIII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, on Project Gutenberg, give the commander's narrative and quote Pemberton's report. The National Park Service's pages on the siege and on cave life, from Vicksburg National Military Park, give the course of the siege and the civilians' shelters. Jefferson Davis's Rise and Fall of the Confederate Government gives the Confederate president's account of the campaign, with Johnston's and Pemberton's dispatches and Pemberton's report. Michael B. Ballard's overview of the Civil War and Ben Wynne's entry on Champion Hill in the Mississippi Encyclopedia give the Confederate command, Davis's view of Vicksburg and the decisive battle inland.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, on Project Gutenberg, give the commander’s narrative and quote Pemberton’s report.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "chs. XXXII–XXXIX"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The National Park Service’s pages on the siege and on cave life, from Vicksburg National Military Park, give the course of the siege and the civilians’ shelters.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Jefferson Davis’s Rise and Fall of the Confederate Government gives the Confederate president’s account of the campaign, with Johnston’s and Pemberton’s dispatches and Pemberton’s report.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "ch. XXXIX"
+              }
+            ]
           }
         ]
       }

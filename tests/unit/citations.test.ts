@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C12 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C13 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
@@ -32,6 +32,7 @@ it("converts the studies of batches C0 to C12 to sentence-level citations", () =
     "cannae",
     "carrhae",
     "catalaunian-plains",
+    "chancellorsville",
     "chilcheollyang",
     "constantinople",
     "cynoscephalae",
@@ -39,6 +40,7 @@ it("converts the studies of batches C0 to C12 to sentence-level citations", () =
     "dara",
     "dien-bien-phu",
     "dyrrhachium",
+    "fort-donelson",
     "gaugamela",
     "gaza-332-bce",
     "gergovia",
@@ -56,6 +58,7 @@ it("converts the studies of batches C0 to C12 to sentence-level citations", () =
     "jerusalem-70",
     "karnal",
     "lake-trasimene",
+    "leuthen",
     "malli-town-325-bce",
     "marathon",
     "marengo",
@@ -73,11 +76,13 @@ it("converts the studies of batches C0 to C12 to sentence-level citations", () =
     "pharsalus",
     "pydna",
     "red-cliffs",
+    "rymnik",
     "sabis",
     "sacheon-1592",
     "saratoga",
     "sedan",
     "sekigahara",
+    "shiloh",
     "sogdian-rock",
     "teutoburg",
     "thebes-335-bce",
@@ -86,6 +91,7 @@ it("converts the studies of batches C0 to C12 to sentence-level citations", () =
     "tsushima",
     "tuyuti",
     "tyre",
+    "vicksburg",
     "watling-street",
     "yarmouk",
     "zama",

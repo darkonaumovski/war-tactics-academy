@@ -3153,244 +3153,494 @@
       {
         "title": "De Mantoue à Tolentino, juin 1796 – février 1797 (Revue du Souvenir Napoléonien 410)",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/lesecrits/articles/articles02.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La 1ère campagne d'Italie : chronologie",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/chronologie/chrono.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Rivoli",
         "url": "https://www.napoleon.org/en/magazine/places/rivoli-2",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "French Revolutionary wars: Campaign in Italy",
         "url": "https://www.britannica.com/event/French-revolutionary-wars/Campaign-in-Italy",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "André Masséna, duc de Rivoli, prince d'Essling",
         "url": "https://www.britannica.com/biography/Andre-Massena-duc-de-Rivoli-prince-dEssling",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Barthélemy-Catherine Joubert",
         "url": "https://www.britannica.com/biography/Barthelemy-Catherine-Joubert",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Masséna, André (Encyclopædia Britannica, 11th edition, 1911)",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mass%C3%A9na,_Andr%C3%A9",
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Austrian attempts to relieve Mantua had failed at Castiglione, Bassano and Arcole. Early in 1797 Alvinczi attacked again, descending the Adige valley, while Provera advanced on Mantua.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Austrian attempts to relieve Mantua had failed at Castiglione, Bassano and Arcole.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In January 1797 Alvinczi came down the Adige valley again while two of his lieutenants advanced from Friuli on Verona and Legnago.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 381–383"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Wurmser's army was still shut up in Mantua. A relief army that reached it would threaten Bonaparte's hold on northern Italy; if Mantua fell, the way into Austria lay open.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wurmser’s army was still shut up in Mantua, and Dodge calls the Austrian advance their fourth attempt to relieve it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 401"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Until it was known which of the three lines, Rivoli, Verona or Legnago, carried the main attack, the French could only keep their troops under arms.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 383"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Alvinczi's main attack aimed to break through at Rivoli while Provera made for Mantua, and two other forces advanced from Friuli on Verona and Legnago. Bonaparte set the secondary threats aside to meet the main attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Alvinczi’s main attack aimed to break through at Rivoli while Provera made for Mantua.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 381–382"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Bonaparte set the secondary threats aside, gathered what he could and went to meet the main attack.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 388–389"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Rivoli Veronese stands on the right bank of the Adige, a few miles east of Lake Garda, among steep cliffs with Monte Baldo to the north. The road along the valley floor reached the plateau only by a steep run of hairpin bends, the escalier d'Incanale.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Rivoli Veronese stands on the right bank of the Adige a few miles east of Lake Garda, among precipices with Monte Baldo to the north.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "p. 386"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge describes the plateau as the crossroads where the mountain paths met, and the road up the right bank, at Incanale, turning over the hills to reach it through a difficult zigzag defile.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 386–387"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Joubert's division held the plateau, and Bonaparte and Masséna came to its support. Alvinczi attacked in five columns, the fifth carrying all his artillery along the valley road. The Fondation's article credits the French with superiority in artillery; the strengths it gives are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Joubert’s division held the plateau, and Bonaparte, Masséna and Rey came to its support.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 387–390"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Dodge has the Austrians coming on in six columns, with the artillery train and cavalry following Quosdanovich’s column on the right bank of the Adige.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 388"
+              },
+              {
+                "source": 6,
+                "locator": "p. 391"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He puts Alvinczi’s strength in line at twenty-six thousand men and Bonaparte’s at about four thousand less.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 396"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 13 January Joubert, pressed by Alvinczi, fell back on the plateau of Rivoli, and Bonaparte and Masséna marched to his aid.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "About ten at night on 13 January Joubert had begun to leave the plateau, but Bonaparte’s orders turned him back.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 387"
+              }
+            ]
+          },
+          {
+            "text": "Bonaparte reached Rivoli on a clear moonlit night, studied the Austrian camp-fires and ordered Joubert forward before daylight.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 388–389"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 14 January the Austrian columns attacked the plateau. Bonaparte concentrated against the fifth column as it climbed from the valley and threw it back in disorder into the ravine. Leaving one of his generals to pursue, he turned with the rest of his forces against Provera and defeated him at La Favorita, at the gates of Mantua, on 16 January. Masséna's division fought three actions between 13 and 16 January and marched for a day and two nights in between.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the 14th the Austrian centre drove back the French left until Masséna’s half-brigades restored the line after some three hours.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 392"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Quosdanovich’s grenadiers climbed the defile almost to the top, but were struck on both flanks, swept with canister and charged by Lasalle’s hussars, and an exploding caisson drove the column back down.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 394–395"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "By five in the afternoon the Austrian centre was broken, and Lusignan’s column, which had circled round to the French rear, was cut off and dispersed.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 396"
+              }
+            ]
+          },
+          {
+            "text": "Leaving the pursuit to Joubert, Bonaparte sent Masséna to Roverbella, and at La Favorita on the 16th Provera, surrounded, laid down his arms by noon.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 397"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 400–401"
+              }
+            ]
+          },
+          {
+            "text": "Bonaparte reported that the half-brigades Masséna commanded beat the enemy in three days at St. Michel, at Rivoli and at Roverbella.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 401"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte left only a screen to check Provera and concentrated everything he could at Rivoli. Once Alvinczi was beaten he regrouped at once against Provera.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Bonaparte judged that only on the Rivoli plateau could he keep the separated Austrian columns from joining.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 389"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Once Alvinczi was beaten he turned at once against Provera, so that the same troops that fought east of Verona on the 13th, Dodge writes, compelled Provera’s surrender on the 16th.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 397"
+              },
+              {
+                "source": 6,
+                "locator": "p. 401"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The defeat of the column climbing to the plateau, which carried the Austrian artillery, turned Alvinczi's attack into what the Fondation's article calls a bloody disaster.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The repulse of the column climbing to the plateau from the valley turned Alvinczi’s attack into what the Fondation’s article calls a bloody disaster.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 394–395"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Alvinczi was routed at Rivoli and Provera capitulated at La Favorita. Wurmser, out of resources, surrendered Mantua.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Joubert completed the rout the next day, and Dodge counts thirteen thousand prisoners taken on the 14th and 15th.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 398–399"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Wurmser, his garrison dying of pestilence, surrendered Mantua on 2 February after a seven months’ siege.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 402"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Papal States were overrun within a fortnight and signed the Peace of Tolentino on 19 February. Bonaparte then advanced against the Archduke Charles and signed peace preliminaries at Leoben on 18 April. Masséna was later made duc de Rivoli, and Napoleon raised a column on the battlefield that the Austrians pulled down in 1814.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Pope sued for peace, and the treaty of Tolentino was made on 19 February at Bonaparte’s dictation.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 403"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte then advanced against the Archduke Charles, and on 18 April preliminaries of peace were signed at Leoben.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 437"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 2
+            "text": "Masséna was later made duke of Rivoli, and Napoleon raised a column on the battlefield that the Austrians pulled down.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 17, p. 865"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Columns converging across mountains are strong only if they arrive together. A defender who holds the point where they meet can beat them one at a time, if he is willing to leave secondary threats to small forces.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "Columns converging across mountains are strong only if they arrive together, and Dodge notes that this arrangement left the Austrian columns to be handled one set at a time.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 391"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources credit the victory differently: Britannica's biography of Masséna says he won the battle, the Fondation's places page names Bonaparte with Joubert and Masséna, and Britannica's biography of Joubert puts him in charge of the force that held the position. Mantua's surrender is dated 17 January in the Fondation's chronology and 2 February in its article and in Britannica. The column that, in some accounts, tried to envelop the French on the plateau does not appear in the sources read here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The sources credit the victory differently: the places page names Bonaparte seconded by Joubert and Masséna, and the 1911 Britannica calls Rivoli Masséna’s crowning victory.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 7,
+                "locator": "vol. 17, p. 865"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Fondation’s article counts five Austrian columns, the fifth carrying all the artillery, where Dodge counts six.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 388"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Dodge describes Lusignan’s column making a circuit of the plateau to fall on the French rear.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 390"
+              },
+              {
+                "source": 6,
+                "locator": "p. 396"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge dates Mantua’s surrender to 2 February, while the Fondation’s chronology places it in January.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 402"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge also observes that Bonaparte’s own reports describe the battle of Rivoli poorly and the lesser fights before Mantua carefully.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 397"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Fondation Napoléon's article from the Revue du Souvenir Napoléonien and Britannica's account of the Italian campaign give the narrative. The Fondation's chronology dates the movements, its places page describes the ground and the monuments, and Britannica's biographies of Masséna and Joubert give their roles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s article, chronology and places page give the narrative, the movements and the site.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Dodge’s Napoleon, read for the diagram, gives the columns, the hours and the marches, and the 1911 Britannica gives Masséna’s title.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 381–403"
+              },
+              {
+                "source": 7,
+                "locator": "vol. 17, p. 865"
+              }
+            ]
           }
         ]
       }
@@ -3450,230 +3700,470 @@
       {
         "title": "Battle of the Pyramids",
         "url": "https://www.britannica.com/event/Battle-of-the-Pyramids-Egyptian-history",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La campagne d'Égypte (François-Guy Hourtoulle, Revue du Souvenir Napoléonien 383)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-campagne-degypte/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Egypt: The French occupation and its consequences (1798–1805)",
         "url": "https://www.britannica.com/place/Egypt/From-the-French-to-the-British-occupation-1798-1882",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Bullet Point #5: Was the Egyptian Campaign one of Napoleon's great successes? (Thierry Lentz)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-5-egyptian-campaign-one-napoleons-great-successes/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Desaix, Louis-Charles-Antoine (Jacques Juillet, Revue du Souvenir Napoléonien 363)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/desaix-louis-charles-antoine/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Directory accepted Bonaparte's proposal in early 1798 to occupy Egypt and strike at Britain's trade and its route to India. The expedition sailed in May, took Malta on 10 June, landed near Alexandria on 1 July and took the city the next day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Directory, which Dodge says was not averse to being rid of Bonaparte, named him on 12 April 1798 general-in-chief of the Army of the Orient, ordered to sail for Egypt and to take Malta on the way.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 462–463"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Malta was reached on 10 June, and the army landed near Marabout, west of Alexandria, and took the city on 2 July.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 467"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 470–472"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Egypt was nominally an Ottoman province but was ruled in practice by the Mamluk beys. In an Arabic proclamation Bonaparte presented himself as a friend of Islam and of the sultan, come to punish the Mamluks. A commission of scholars and scientists went with the army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Egypt was nominally part of the Sultan’s domain under a viceroy but actually ruled by the Mamluks, whose leading beys were Murad and Ibrahim.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 479"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A proclamation issued at Alexandria on 2 July set out the wrongs of the Mamluks for the native population.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 473"
+              }
+            ]
+          },
+          {
+            "text": "A commission of scholars went with the army, and Bonaparte, Dodge writes, often had to protect them from the soldiers.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 478"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bonaparte aimed to take Cairo and break the Mamluk army under Murad Bey and Ibrahim Bey that barred the way.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Bonaparte aimed to take Cairo and break the Mamluk army that barred the way, and Dodge notes that where St. Louis had taken four months to reach Cairo, he proposed to do it in two weeks.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 473"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought before Embabeh, on the west bank of the Nile about 10 km from Cairo and 25 km from the pyramids of Giza, where Murad held an entrenched camp. Ibrahim Bey's force stood on the east bank with a flotilla and took no part.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought before Embabeh, a small suburb of Cairo on the left bank of the Nile, on the plain between the hills of Giza and the river.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 484"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ibrahim Bey stood on the right bank with a few thousand men and a flotilla, ready to abandon Cairo for Syria.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 484–485"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The French marched in five divisional squares, Desaix's division in the vanguard. Murad's army combined Mamluk cavalry with infantry and guns in the entrenchments. Britannica notes that contemporary estimates of the Egyptian force, Bonaparte's among them, were probably inflated by counting attendants and servants; no figures are given here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French marched in five divisional squares, Desaix and Reynier on the right towards the desert, Dugua in the centre with Bonaparte, and Vial and Bon by the Nile.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 485"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Murad’s right rested on the entrenchments at Embabeh, defended by forty guns, and his reliance was on the Mamluk cavalry of his left wing.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 484"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge gives ten thousand Mamluks and twenty thousand armed fellahin, while Hourtoulle counts more than six thousand elite horsemen and more than four thousand men in the entrenchments.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 484"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The march from Alexandria was hard: Bonaparte's column, harassed by Bedouin and short of food and water, lost men to dehydration and suicide. After beating the Mamluks at Shubra Khit on 13 July, the army reached Umm Dinar, north of Cairo, on 20 July and set out at 2 a.m. on the 21st.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The march from Alexandria was hard: Arabs massacred stragglers, the wells were bitter, and Dodge writes that even suicide was not uncommon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 475"
+              },
+              {
+                "source": 5,
+                "locator": "p. 478"
+              }
+            ]
+          },
+          {
+            "text": "After beating the Mamluks at Shubra Khit on 13 July, the army reached Lel-Uardan on the 19th and came in sight of Cairo at daylight on the 21st.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 481–484"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In mid-afternoon the Mamluk cavalry charged the squares of Desaix and Reynier and was shot down and driven back. While the centre held, the flanks advanced. Rampon's troops, supported by Marmont, stormed the entrenched camp at Embabeh, and many of its defenders were driven into the Nile and drowned. Lasalle's light cavalry completed the rout.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Murad guessed Bonaparte’s intention of cutting him off from Embabeh and charged Desaix’s square, and the second charge, in mass, was torn to tatters by a point-blank volley of musketry and grape.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 486–487"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Striking Reynier’s square, the Mamluks came under Dugua’s fire too and fled, leaving thousands of dead.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 488"
+              }
+            ]
+          },
+          {
+            "text": "The front ranks of Bon’s and Vial’s squares, under Rampon and Marmont, stormed Embabeh, whose defenders were driven into the Nile.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 488"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Lasalle’s light cavalry completed the rout, and Hourtoulle says it won him promotion on the field.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte formed each division into a square, in fact a rectangle six ranks deep with cavalry and baggage inside, that could move and fight in any direction, as he had done at Shubra Khit.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Each division formed a square six men deep, with artillery at the angles and the baggage and staff inside, and the men were ordered to hold their fire until the enemy was within fifty paces.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 485–486"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte kept his right squares out of artillery range and directed the centre to cut the Mamluks off from Embabeh.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 486"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The failure of the Mamluk charges against the squares left the entrenched camp open to assault.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The failure of the Mamluk charges against the squares demoralised the militia in Embabeh and left it open to assault.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 488"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Murad burned his boats and withdrew to Upper Egypt; Ibrahim fled toward Syria with the Ottoman viceroy. French soldiers stripped the Mamluk dead of valuables. In the panic in Cairo many fleeing inhabitants were robbed and killed by Bedouin. The French entered the city within days.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Murad withdrew to Upper Egypt, and Ibrahim and the Pasha burned the flotilla and fled towards Syria.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 488"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge writes that some fifteen hundred men were drowned and that the soldiers fished for corpses for days to get the purses of gold the Mamluks carried.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 488–489"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French occupied Cairo and its citadel on 22 July, and Bonaparte moved his headquarters there on the 24th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 489"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "On 1 August Nelson destroyed the French fleet in Aboukir Bay, leaving the army cut off in Egypt. The Ottoman sultan declared war on France in September, and a revolt in Cairo in October was put down with artillery. Desaix pursued Murad into Upper Egypt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On 1 August Nelson destroyed the French fleet in Aboukir Bay, and Bonaparte found himself cut off from France.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 490"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Lentz notes that the Ottoman Empire declared war on France, and a revolt in Cairo in late October was put down by sharp measures.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 490"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Desaix kept Murad in Upper Egypt and on 1 October defeated him at Sediman.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 490"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Disciplined infantry formations could defeat a cavalry army in open battle, but the campaign turned on the sea: within days the loss of the fleet overshadowed the victory.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "Disciplined infantry formations could defeat a cavalry army in open battle, but within days the loss of the fleet overshadowed the victory.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 486–490"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The name is Bonaparte's choice: the fighting was at Embabeh, and Britannica judges his address about forty centuries looking down from the pyramids likely apocryphal, since they were probably not visible. Accounts differ on when the French entered Cairo (23, 25 or 27 July) and on the time of the Mamluk charge (about 3.30 or 4 p.m.). Thierry Lentz argues that the expedition's glorious image was a myth that took root before Bonaparte had left Egypt.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The name is Bonaparte’s choice, since the fighting was at Embabeh, and Dodge gives his allocution that forty centuries were watching from the monuments.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 484"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Accounts of the losses differ: Bonaparte claimed ten thousand Mamluks and fellahin killed, Dodge says fifteen hundred were drowned, and Hourtoulle about a thousand killed or drowned.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 488–489"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Lentz dates the occupation of Cairo a day later than Dodge.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 489"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge himself calls it an interesting, not a great battle, and Lentz argues that the expedition’s glorious image was a myth that took root before Bonaparte had left Egypt.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 489"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's battle article and François-Guy Hourtoulle's article for the Fondation Napoléon give the narrative. Britannica's history of Egypt gives the political setting, Thierry Lentz's essay the campaign's later image, and Jacques Juillet's biography of Desaix his division's part.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "François-Guy Hourtoulle’s article for the Fondation Napoléon gives the narrative, Thierry Lentz’s essay the campaign’s later image, and Jacques Juillet’s biography of Desaix his division’s part.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, gives the march, the squares and the dates.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 462–490"
+              }
+            ]
           }
         ]
       }
@@ -3733,252 +4223,472 @@
       {
         "title": "Siege of Acre (1799) (Adrian Gilbert)",
         "url": "https://www.britannica.com/event/Siege-of-Acre-1799",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La campagne d'Égypte (François-Guy Hourtoulle, Revue du Souvenir Napoléonien 383)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-campagne-degypte/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Egypt: The French occupation and its consequences (1798–1805)",
         "url": "https://www.britannica.com/place/Egypt/From-the-French-to-the-British-occupation-1798-1882",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Le rôle du service de santé pendant l'expédition d'Égypte (Jean-Marie Milleliri, Revue du Souvenir Napoléonien 421)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/le-role-du-service-de-sante-pendant-lexpedition-degypte",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Le Tableau de Gros : Les Pestiférés de Jaffa (Guy Ledoux-Lebard, Souvenir Napoléonien 255)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/le-tableau-de-gros-les-pestiferes-de-jaffa/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Bonaparte in Egypt (1): the military campaign (Pauline Lefebvre)",
         "url": "https://www.napoleon.org/en/young-historians/napodoc/bonaparte-in-egypt-1-the-military-campaign/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Bullet Point #5: Was the Egyptian Campaign one of Napoleon's great successes? (Thierry Lentz)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-5-egyptian-campaign-one-napoleons-great-successes/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the loss of his fleet in 1798 Bonaparte was in effect marooned in Egypt, and the Ottoman sultan had declared war on France. Ottoman Syria, dominated by Ahmad al-Jazzar, governor of Acre, was the base from which Egypt could most easily be threatened.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the loss of his fleet Bonaparte was cut off in Egypt, and the Ottoman Empire declared war on France.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 490"
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Djezzar Pasha, governor of Acre, whom Bonaparte described to the Directory as a ferocious man of seventy with an unmeasured hatred of the French, held the Syrian coast from which Egypt could be threatened.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 531"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bonaparte invaded Syria in February 1799 to deny it to his enemies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Bonaparte invaded Syria early in 1799 with some thirteen thousand men, Dodge writes.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 538"
+              },
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bonaparte had to take Acre before Ottoman forces gathering at Damascus could come to Jazzar's aid.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Bonaparte had to take Acre before the army of relief that Abdallah Pasha was gathering about Damascus could come to Djezzar’s aid.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 534"
+              },
+              {
+                "source": 7,
+                "locator": "p. 537"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Acre is a walled coastal city in present-day north-west Israel, whose old fortifications and citadel Jazzar had strengthened. Bonaparte camped on Tel Akko, south-east of the city, still known as Napoleon's Hill. Because Acre lay on the sea, it could be supplied while the besiegers could not.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Acre stands on a peninsula with a poor harbour, and Djezzar had done much to repair the high wall and flanking towers on the land side.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 531–532"
+              }
+            ]
+          },
+          {
+            "text": "The French camp lay on the slopes of the Turon hills, and the attack was directed at a strong tower at the angle of the east front.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 533–534"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Jazzar's garrison was supported by two Royal Navy ships of the line under Sir Sidney Smith, and the French émigré officer Phélippeaux helped improve the fortifications. The French force included Kléber's and Lannes's troops. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sir Sidney Smith’s squadron supported the garrison, and Phélippeaux, an émigré who had been Bonaparte’s classmate in Paris, conducted the engineering of the defence.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 532"
+              },
+              {
+                "source": 7,
+                "locator": "p. 536"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lannes, Kléber, Bon and Reynier held the siege lines.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 533"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the march north the French took El Arish and Gaza and stormed Jaffa on 7 March. The town was pillaged, and its prisoners, except the Egyptians among them, were killed; Pauline Lefebvre's account for the Fondation says they were executed to terrify the enemy. Plague broke out in the army, and on 11 March Bonaparte visited the sick in the Jaffa hospital. The army reached Acre on 18 March. The British had already captured a flotilla carrying half of Bonaparte's siege guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the march north the French took El Arish and Gaza and stormed Jaffa, which Bonaparte reported was given over to pillage for twenty-four hours.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 520"
+              },
+              {
+                "source": 7,
+                "locator": "p. 528"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Bonaparte ordered the prisoners taken at Jaffa to be shot on the seashore, writing on 9 March that four thousand of Djezzar’s best troops had been put to the sword.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 528–529"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The plague broke out in the army, and on 17 March the army entered the plain of Acre.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 530–531"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "Smith’s ships had already captured, off Mount Carmel, the frigates carrying the heavy siege guns.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 536–537"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Assaults on 28 March and 1 April failed for want of heavy guns and ammunition. A relief army was beaten at Mount Tabor on 16 April by Kléber, whom Bonaparte joined with reinforcements. By the end of April enough artillery had arrived to breach the walls, and assaults followed in early May. On 8 May a party got into the town, but its leader was killed and Lannes was badly wounded, and the attackers found successive lines of inner defences behind the breach.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The first assault, late in March, ran up against a counterscarp and a fifteen-foot ditch that the reconnaissance had missed.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 534–535"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A relief army was beaten below Mount Tabor on 16 April, where Kléber had held out in square until Bonaparte came up.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 540–543"
+              }
+            ]
+          },
+          {
+            "text": "The mine fired under the tower on 24 April did not make a sufficient breach, and by the 30th the first heavy guns were mounted.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 545"
+              }
+            ]
+          },
+          {
+            "text": "On 7 May a fleet brought reinforcements, and that night an assault made a lodgment in the town until Lannes fell badly wounded and Rambaud was killed.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 546"
+              }
+            ]
+          },
+          {
+            "text": "A last assault on the 10th crossed the ditch and entered the breach, but Bon fell severely wounded and the French were forced to withdraw.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 547"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "After the first assaults failed Bonaparte turned to formal siege operations, and he sent Kléber against the relief army rather than lift the siege. In May he accepted defeat and ordered the retreat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte marched with Bon’s division to join Kléber rather than fight a relief army under the walls of Acre.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 540"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His report of 10 May said that taking the inner defences would mean opening trenches in front of every house and losing more men than he was willing to lose.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 548"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Command of the sea decided the siege: British ships took the siege guns, kept Acre supplied and blockaded the coast, so that the French could not evacuate their wounded.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Command of the sea decided the siege: the British took the siege guns and opened the way for supplies to reach the garrison at will.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 536–537"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The siege was abandoned in May and the army began a long, hard retreat to Egypt. Britannica calls Acre Bonaparte's first setback of the Egyptian campaign and the end of his hopes of an empire in the East.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 17 May Bonaparte announced the return to Egypt, and at nightfall on the 20th the retreat began.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 550–551"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 6
+            "text": "Dodge calls the siege the first real setback in Bonaparte’s military career.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 548"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Plague and disease killed many soldiers. Desgenettes, the army's chief physician, inoculated himself in April to reassure the troops and banned the word plague. When the siege was lifted he refused Bonaparte's wish to give the sick opium, saying his duty was to preserve life. Plague-stricken soldiers were left behind at Jaffa on the retreat, for which Bonaparte was long criticised.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Plague and disease killed many soldiers.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "To reassure the troops Desgenettes, the chief physician, inoculated himself with pus from a bubo and had the word plague forbidden, and when the siege was lifted he refused Bonaparte’s wish to give the sick opium, answering that his duty was to preserve life.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The army reached Jaffa on 24 May, and part of the sick and wounded were shipped to Alexandria.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 552"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A land army cannot take a coastal fortress that its enemy supplies from the sea; lost siege guns and disease made the task harder still.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "A land army cannot take a coastal fortress that its enemy supplies from the sea; lost siege guns and disease made the task harder still.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 537"
+              },
+              {
+                "source": 7,
+                "locator": "p. 548"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "British propaganda exploited the killing of the Jaffa prisoners, and rumours spread that plague victims left behind had been poisoned with opium. Gros's painting of Bonaparte among the plague-stricken at Jaffa, shown in 1804, was meant partly to counter both; the sources read here do not settle the poisoning question. Dates differ: Britannica gives 18 March to 20 May, its history of Egypt 19 March; Lentz dates the lifting of the siege to 17 May. The number of assaults is given as five in May (Britannica) or eight in all (Lefebvre).",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "British propaganda exploited the killing of the Jaffa prisoners, and rumours spread that the plague-stricken left behind had been poisoned with opium.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ledoux-Lebard argues that Gros’s painting of Bonaparte among the plague-stricken at Jaffa, shown at the Salon, was meant partly to counter both.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "Dodge says only that a kindly opiate is questionably said to have been given to some fifty plague-stricken men, and the sources read here do not settle the question.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 551"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge dates the army’s entry into the plain of Acre to 17 March, and the sources differ by a day on the start of the siege.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 531"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 2
+            "text": "The number of assaults is given as eight by Lefebvre and, in the Memoirs, as twelve great and little, with five mines, over sixty-two days.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 7,
+                "locator": "pp. 547–548"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Adrian Gilbert's Britannica article and François-Guy Hourtoulle's article for the Fondation Napoléon give the narrative. Britannica's history of Egypt sets the context. Jean-Marie Milleliri's study of the army's medical service, Guy Ledoux-Lebard's article on Gros's painting, Pauline Lefebvre's account and Thierry Lentz's essay cover Jaffa, the plague and the campaign's reputation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "François-Guy Hourtoulle’s article for the Fondation Napoléon gives the march, and Jean-Marie Milleliri’s study of the medical service, Guy Ledoux-Lebard’s article on Gros’s painting, Pauline Lefebvre’s account and Thierry Lentz’s essay cover Jaffa, the plague and the campaign’s reputation.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              },
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "Dodge’s Napoleon, read for the diagram, gives the siege from Bonaparte’s orders and reports.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 527–552"
+              }
+            ]
           }
         ]
       }
@@ -4043,246 +4753,492 @@
       {
         "title": "La campagne d'Égypte (François-Guy Hourtoulle, Revue du Souvenir Napoléonien 383)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-campagne-degypte/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Battle of Aboukir (Darrell I. Dykstra)",
         "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-aboukir",
-        "publisher": "EBSCO Research Starters"
+        "publisher": "EBSCO Research Starters",
+        "kind": "reference"
       },
       {
         "title": "Egypt: The French occupation and its consequences (1798–1805)",
         "url": "https://www.britannica.com/place/Egypt/From-the-French-to-the-British-occupation-1798-1882",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Le rôle du service de santé pendant l'expédition d'Égypte (Jean-Marie Milleliri, Revue du Souvenir Napoléonien 421)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/le-role-du-service-de-sante-pendant-lexpedition-degypte",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Murat, Joachim",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/murat-joachim/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Bullet Point #5: Was the Egyptian Campaign one of Napoleon's great successes? (Thierry Lentz)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-5-egyptian-campaign-one-napoleons-great-successes/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Bonaparte in Egypt (1): the military campaign (Pauline Lefebvre)",
         "url": "https://www.napoleon.org/en/young-historians/napodoc/bonaparte-in-egypt-1-the-military-campaign/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Back in Egypt after the failure at Acre, the French faced an Ottoman counter-offensive. A Turkish fleet appeared off the coast on 11 July 1799, and from 14 July the Ottoman Army of Rhodes landed in Aboukir Bay.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Back in Egypt after Acre, Bonaparte entered Cairo in state on 14 June 1799.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 553"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 11 July news came of a fleet of a hundred sail off Aboukir carrying the Ottoman army from Rhodes, which landed on the 15th, Dodge writes, a dozen miles from Alexandria.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 555"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The French had been cut off since the loss of their fleet in Aboukir Bay in 1798, and the Ottomans, with British support, were trying to retake Egypt. Lentz notes that the French name for the battle, the land battle of Aboukir, was chosen to make people forget the naval disaster.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Ottomans had signed treaties with Britain and Russia and planned that the Army of Rhodes would cross by sea while the Army of Damascus advanced overland.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 6
-          },
-          {
-            "source": 5
+            "text": "Lentz notes that the French name for the battle, the land battle of Aboukir, was chosen to make people forget the naval disaster.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bonaparte aimed to destroy the landing before it could expand inland.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Bonaparte determined to fall with all his forces on the new adversary, abandoning Upper Egypt for the moment as he had once abandoned Mantua.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 555"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Ottomans held the peninsula at the west end of Aboukir Bay. They took the redoubt, whose small garrison under Godard was killed, and Aboukir fort surrendered on 17 July. They made no further advance and entrenched in two lines across the isthmus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Ottomans held the narrow peninsula between the sea and the lake of Aboukir, with the fort at the point of the cape.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 555–556"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The redoubt’s small garrison under Godard was killed, and the fort, left with too few men, was lost.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "p. 556"
+              }
+            ]
+          },
+          {
+            "text": "The Ottomans made no further advance and entrenched themselves on the peninsula.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 7,
+                "locator": "p. 556"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Bonaparte gathered his troops at Ramanieh and reached Alexandria on 21 July. Destaing's and Lanusse's troops attacked on the left, Lannes's on the right and Murat's cavalry in the centre. Dykstra names the Ottoman commander Mustafa Pasha; Albanian troops held the first line. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts the Turkish army, under Mustapha Pasha of Rhodes and escorted by Sidney Smith’s fleet, at twelve to fifteen thousand men, and Bonaparte’s at the seven thousand he had got together.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 555"
+              },
+              {
+                "source": 7,
+                "locator": "p. 557"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Murat led the van with Destaing’s battalions, Lannes was on the right and Lanusse on the left, and Kléber came up only after the battle was won.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 558"
+              },
+              {
+                "source": 7,
+                "locator": "p. 562"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Ottoman first line held two mounds near the shore. Behind it a second line with a redoubt crossed the isthmus, and the pasha's guard surrounded his camp.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first Ottoman line ran across the peninsula between redoubts on two dunes, the Hill of the Sheiks by the sea and the Hill of the Wells by the lake.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 558"
+              }
+            ]
+          },
+          {
+            "text": "The second line crossed the Hill of the Vizier close to Aboukir village, centred on a redoubt the French had built, and Dodge gives it seven thousand men and twelve guns.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 558"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 25 July the first line fell quickly. The second held longer: Leturcq was killed and Fugière lost an arm at the redoubt. Murat's charges and a combined attack by Lannes carried it, and the French reached the pasha's camp, where Murat was wounded by a pistol shot from the pasha, who was taken prisoner. The Ottoman soldiers fled into the sea under fire from French gunboats; survivors held out in the fort until 2 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "About seven in the morning of 25 July the French van struck the Ottoman outposts.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 558–559"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Destaing and Lannes carried the two hills at the first effort, and the fleeing Turks fell under Murat’s sabres or were driven into the sea.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 559"
+              }
+            ]
+          },
+          {
+            "text": "At the redoubt of the second line Fugière’s attack failed, and Hourtoulle writes that Leturcq was killed and Fugière lost his left arm.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 560"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Murat broke through the gap between the lake and the ditch while Lannes attacked the redoubt, and Murat, wounded by Mustapha Pasha in a personal encounter, captured him.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 560–561"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The garrison of the fort surrendered after seven days’ bombardment.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 562"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte attacked both lines in a single day, with infantry on each flank and the cavalry in the centre.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte assembled his force before reaching the field instead of converging from Alexandria, Rosetta and Ramaniyeh, which Dodge calls his mass theory again exemplified.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 556"
+              }
+            ]
+          },
+          {
+            "text": "The success of the morning lured him on to attack the second line the same day.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 560"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The capture of the redoubt and the pasha's camp, by Murat's cavalry and Lannes's infantry together, broke the second line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The capture of the redoubt and the pasha’s camp, by Murat’s cavalry and Lannes’s infantry together, broke the second line.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 561"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "In Dykstra's words the Army of Rhodes disintegrated within hours, and many soldiers drowned trying to reach their ships. Murat was promoted general of division on the battlefield. By Milleliri's account Larrey's ambulances reached the wounded so quickly that none waited more than a quarter of an hour for a dressing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "In Dykstra’s words the Army of Rhodes disintegrated within hours, and many soldiers drowned trying to reach their ships.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Bonaparte asked the Directory to make Murat general of division, and the Fondation’s biography says he was promoted on the battlefield.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 561–562"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 3
+            "text": "By Milleliri’s account Larrey’s ambulances reached the wounded so quickly that none waited more than fifteen minutes for a dressing.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Bonaparte left Egypt secretly on the night of 22 August with a few companions, leaving Kléber in command, and in November seized power in the coup of 18 Brumaire. The victory disrupted but did not end Ottoman and British efforts to retake Egypt, and the French surrendered in 1801.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Bonaparte, who had learned of the disasters in Europe from English and Frankfort papers, issued an order on 22 August giving Kléber command of the army.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 563–564"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "He left Egypt secretly, and Lefebvre and Lentz trace his return to the coup that made him First Consul.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 5
+            "text": "The victory disrupted but did not end Ottoman and British efforts against the French in Egypt.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A landing is most vulnerable before it consolidates; struck quickly with infantry and cavalry together, it can be destroyed against the sea.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A landing is most vulnerable before it consolidates; struck quickly with infantry and cavalry together, it can be destroyed against the sea.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 559–561"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Lentz sees the battle's name as a way to cover the naval disaster, and the victory served Bonaparte's return to France. The sources differ on the Ottoman commander, whom Dykstra names and also links to the army beaten at Mount Tabor while Hourtoulle calls him only the pasha, and on the date of Bonaparte's departure, 22 or 23 August. Losses are not given here because the sources' estimates vary.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Lentz sees the battle’s name as a way to cover the naval disaster, and Dodge writes that the laurels of Aboukir effaced the recollection of the defeat at Acre.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 7,
+                "locator": "p. 563"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The losses are disputed: Dodge says the French lost at least a thousand killed and wounded where Bonaparte reported a hundred killed and four hundred wounded, and the Memoirs claim two thousand Turks killed and ten thousand drowned.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 561"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dykstra names Mustafa Pasha as the commander also beaten at Mount Tabor, while Dodge calls him Mustapha Pasha of Rhodes and Hourtoulle only the pasha.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 7,
+                "locator": "p. 555"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge gives Bonaparte’s order to Kléber of 22 August, and Hourtoulle and Lentz differ by a day on when he sailed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5
+              },
+              {
+                "source": 7,
+                "locator": "p. 564"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "François-Guy Hourtoulle's article for the Fondation Napoléon gives the detailed narrative and Darrell Dykstra's EBSCO entry a summary. Britannica's history of Egypt and Pauline Lefebvre's account give the setting and Bonaparte's departure, Milleliri the medical service, the Fondation's biography Murat's promotion, and Lentz the battle's later meaning.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "François-Guy Hourtoulle’s article for the Fondation Napoléon gives the detailed narrative and Darrell Dykstra’s EBSCO entry a summary.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "Pauline Lefebvre’s account gives the setting, Milleliri the medical service, the Fondation’s biography Murat’s promotion, Lentz the battle’s later meaning, and Dodge’s Napoleon the lines, the hours and the reports.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              },
+              {
+                "source": 7,
+                "locator": "pp. 553–564"
+              }
+            ]
           }
         ]
       }
@@ -4342,273 +5298,556 @@
       {
         "title": "Mémoires de Masséna, rédigés d'après les documents qu'il a laissés, by General J.-B. Koch, tome III (Paris, 1848), ch. VII, in French",
         "url": "https://archive.org/details/mmoiresdemassen04massgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Die Feldzüge von 1799 in Italien und der Schweiz, zweiter Theil (Carl von Clausewitz, Hinterlassene Werke, vol. 6, Berlin, 1834), in German",
         "url": "https://archive.org/details/11282084bsb",
-        "publisher": "Internet Archive (Bayerische Staatsbibliothek copy)"
+        "publisher": "Internet Archive (Bayerische Staatsbibliothek copy)",
+        "kind": "scholarship"
       },
       {
         "title": "French Revolutionary Wars (Encyclopædia Britannica, 11th edition, 1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/French_Revolutionary_Wars",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Masséna, André (Encyclopædia Britannica, 11th edition, 1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mass%C3%A9na,_Andr%C3%A9",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Napoleon's Marshals (R. P. Dunn-Pattison, London: Methuen, 1909)",
-        "url": "https://archive.org/details/napoleonsmarshal34400gut",
-        "publisher": "Internet Archive (Project Gutenberg text)"
+        "url": "https://archive.org/details/napoleonsmarshal00dunnuoft",
+        "publisher": "Internet Archive (University of Toronto copy)",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1799 the Second Coalition attacked France on every front. Masséna, commanding the Army of Helvetia in occupied Switzerland, was given the Army of the Danube as well after Jourdan's defeat at Stockach. Pressed by the Archduke Charles, he drew his outlying columns in on Zurich; after the archduke's attack in early June he gave up the city and fell back to the ridge of the Albis, where the two armies faced each other through the summer.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. II–V"
+            "text": "In 1799 the Second Coalition attacked France on every front, and Masséna, commanding in Switzerland, drew his outlying columns in on Zurich as the Archduke Charles pressed him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 55"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 195–196"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "ch. III"
-          },
-          {
-            "source": 2,
-            "locator": "1799"
+            "text": "After the archduke’s attack in early June he gave up the city and fell back to the ridge of the Albis, where the two armies faced each other through the summer.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 55–56"
+              },
+              {
+                "source": 2,
+                "locator": "p. 196"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In late summer the allied courts changed their plan: the Archduke Charles was to move to the Rhine, leaving Korsakov's Russians at Zurich and Hotze's Austrians on the Linth, while Suvorov brought the Russian army from Italy into Switzerland. The 1911 Britannica judges the plan to have no merit but simplicity; Koch stresses the dislike between Russian and Austrian officers. In Paris, Koch says, the war minister Bernadotte intrigued against Masséna, and Dunn-Pattison that Masséna refused to serve under another commander.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "1799"
+            "text": "In late summer the allies changed their plan: the archduke was to move to the Rhine, leaving Korsakov’s Russians at Zurich and Hotze’s Austrians on the Linth, while Suvorov brought the Russian army from Italy into Switzerland.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 339–347"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. VII, pp. 339–347"
+            "text": "The 1911 Britannica judges the plan destitute of every merit but simplicity, and Koch stresses the dislike between Russian and Austrian officers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 339–347"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "ch. III"
+            "text": "Dunn-Pattison writes that Masséna had refused to play second fiddle to any commander but Bonaparte and had his way.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 55"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Masséna meant to beat Korsakov and Hotze while the archduke's departure gave him a temporary advantage, before Suvorov could arrive; news that Suvorov had left Italy fixed his attack for 25 September. The allies planned for Suvorov to cross the St Gotthard to Altdorf, Schwyz and Lucerne while Hotze moved on Einsiedeln and Korsakov pressed the French from Zurich; Koch says the allies had planned their own attack for the 26th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 350–352"
+            "text": "Masséna meant to beat Korsakov and Hotze while the archduke’s departure gave him a temporary advantage, before Suvorov could arrive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 350–352"
+              },
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1799"
+            "text": "Suvorov chose to cross the St Gotthard and follow the Reuss to Altdorf and Schwyz, the shortest route to Zurich.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Limmat flows from the lake of Zurich to the Aar. At Dietikon it makes a bend whose far bank could be swept by crossing fire from batteries on the plateau of Nieder-Urdorf, with a wood on the far side to cover troops once landed. Above the lake, the Linth crosses a marshy plain between the lakes of Wallenstadt and Zurich. Zurich itself was overlooked by the Zurichberg, and the French held the Albis and the Uetliberg west of the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 352–353"
+            "text": "The Limmat flows from the lake of Zurich to the Aar, and Clausewitz explains why the crossing point at Dietikon suited the French, among other things because the road from Ober- and Nieder-Urdorf came down from the hills there.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 124"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 352–353"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§§ 71–72"
+            "text": "Above the lake the Linth crosses a marshy plain between the lakes of Wallenstadt and Zurich, and the French held the Albis and the Uetliberg west of the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 352–353"
+              },
+              {
+                "source": 4,
+                "locator": "p. 56"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Korsakov's Russians were camped before Zurich, with a brigade under Markov at Fahr facing Dietikon and Durasov's corps lower down the Limmat; Hotze's Austrians held the Linth. Masséna gave the crossing to Lorges's division, a feint to Ménard, the front of Zurich to Mortier, the Linth to Soult and the St Gotthard to Lecourbe, with Klein's cavalry and Humbert's grenadiers in reserve; his chief of staff Oudinot led the troops once across. Koch draws Korsakov as vain and contemptuous of the Austrians; that portrait is French. The sources' figures differ and are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 346–350, 354–356"
+            "text": "Korsakov’s Russians were camped before Zurich, with three battalions under Markov near Kloster Fahr facing Dietikon, and Hotze’s Austrians held the Linth.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 347"
+              },
+              {
+                "source": 1,
+                "locator": "p. 124"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 72"
+            "text": "Masséna gave the crossing to Lorges’s division, a feint to Ménard, the front of Zurich to Mortier and the Linth to Soult, with Klein’s cavalry and Humbert’s grenadiers in reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 354–356"
+              },
+              {
+                "source": 1,
+                "locator": "p. 123"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica gives Masséna seventy-seven thousand men along the whole front, Korsakov thirty thousand and Hotze twenty-five thousand.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
+          },
+          {
+            "text": "Koch draws Korsakov as vain and contemptuous of the Austrians, and Dunn-Pattison says he thought a Russian company equal to an Austrian battalion; both portraits come from his enemies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 346–350"
+              },
+              {
+                "source": 4,
+                "locator": "p. 57"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Boats gathered from the lakes of Zug and Neuchâtel were brought secretly by narrow roads to a camp near the crossing, and the pontoon train waited behind. On the night of 24–25 September the boats were carried to the bank and batteries placed to sweep the far shore; Ménard prepared a show of crossing near Brugg, and Mortier stood ready before Zurich.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 353–357"
+            "text": "Boats were brought secretly to a camp near the crossing, and the night of 24–25 September was fixed for the passage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 353–354"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 72"
+            "text": "Ménard prepared a show of crossing lower down, and Mortier stood ready before Zurich.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–357"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 5 a.m. on the 25th the first boats crossed; the landing parties drove Markov's brigade from the wood, Markov was wounded and taken, and within about an hour and a half the bridge was built and Lorges's division was across. Ménard's feint drew Durasov away downstream. Before Zurich, Mortier's attack on Wollishofen was thrown back toward the Uetliberg by Gorchakov until Humbert's grenadiers and Klein's cavalry restored it. Korsakov took the Dietikon crossing for a feint and sent his troops toward Mortier; Oudinot and Lorges took the Zurichberg, and by evening the Russians were shut in the city. The same morning Soult crossed the Linth with a company of swimmers and boats, and Hotze, riding forward to see, was killed by French carabiniers near Schänis. On the 26th Korsakov broke out toward Eglisau in a dense column, was cut up by French guns and charges, and the French entered Zurich.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 357–368"
+            "text": "At dawn on the 25th the first boats crossed, the landing parties drove Markov’s brigade from the wood, and the bridge was built and Lorges’s division brought across.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 357–360"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 124–125"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§§ 72–73"
+            "text": "Before Zurich, Gorchakov’s corps of about five thousand men at Wollishofen threw back Mortier’s attack until the reserves restored it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 131"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 360–363"
+              }
+            ]
+          },
+          {
+            "text": "Oudinot and Lorges took the heights above the city, and by evening the Russians were shut in Zurich.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 360–363"
+              },
+              {
+                "source": 1,
+                "locator": "p. 135"
+              }
+            ]
+          },
+          {
+            "text": "The same morning Soult crossed the Linth with a company of a hundred and fifty swimmers, and Hotze was killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 365"
+              },
+              {
+                "source": 0,
+                "locator": "p. 385"
+              }
+            ]
+          },
+          {
+            "text": "On the 26th Korsakov broke out towards Winterthur and Eglisau, and the French entered Zurich.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 139"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 363–368"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Masséna chose to attack before Suvorov arrived, to cross at Dietikon behind a feint elsewhere, and to leave the Linth to Soult; Koch says he trusted Soult to manage the crossing as he judged best. Korsakov had sent several battalions toward Rapperswil the day before, took the main crossing for a demonstration, and on the night of the 25th chose to break out rather than hold the city.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 354–363"
+            "text": "Masséna chose to attack before Suvorov arrived, to cross at Dietikon behind a feint elsewhere, and to leave the Linth to Soult.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 354–363"
+              },
+              {
+                "source": 1,
+                "locator": "p. 123"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 72"
+            "text": "Clausewitz calls Korsakov’s stand with his main force before Zurich an immeasurable mistake.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 123"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The bridge at Dietikon, built before the Russians understood what it meant, put a French division on Korsakov's flank while he looked toward Mortier; on the Linth the death of Hotze broke the Austrian command at the start of the day.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "§ 72"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 360, 367–368"
+            "text": "The bridge at Dietikon put a French division on Korsakov’s flank, and on the Linth the death of Hotze broke the Austrian command at the start of the day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 124–135"
+              },
+              {
+                "source": 0,
+                "locator": "p. 360"
+              },
+              {
+                "source": 0,
+                "locator": "p. 385"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Korsakov's army escaped to Eglisau with heavy losses in men and nearly all its artillery; Hotze's successor Petrasch fell back from the Linth. The allied line in northern Switzerland gave way corps by corps, just as Suvorov reached the St Gotthard. Figures for losses differ between the sources and are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 363–368"
+            "text": "The 1911 Britannica says Korsakov was completely routed and that all along the line the allies fell back, one corps after another, as Suvorov approached the St Gotthard.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1799"
-          },
-          {
-            "source": 3
+            "text": "Figures for the losses differ between the sources and are not repeated.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              },
+              {
+                "source": 3,
+                "locator": "p. 865"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Suvorov forced the St Gotthard and the Devil's Bridge only to learn that Korsakov's army no longer existed, and withdrew over the high passes to the Vorderrhein by 8 October. The allied plan for Switzerland collapsed, and the archduke and Suvorov could not agree on another. In Paris Masséna was hailed as a saviour; the 1911 Britannica says the campaign put his reputation on a level with Bonaparte's.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "1799"
+            "text": "Suvorov forced the St Gotthard and the Devil’s Bridge only to learn in the Muotta valley that Korsakov’s army no longer existed, and reached Ilanz on the Vorderrhein on 8 October.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The archduke and Suvorov could not agree on another plan.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "ch. III"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 398–405"
+            "text": "In Paris Masséna was hailed as a saviour, and the 1911 Britannica says the campaign put his reputation on a level with Bonaparte’s.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 398–405"
+              },
+              {
+                "source": 3,
+                "locator": "p. 865"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army facing separated enemies can strike one before the others arrive, if it moves while the gap lasts; a convincing feint can hold part of the enemy away from the real crossing. Clausewitz adds a caution: a victory that is not followed by a clear plan for what comes next may leave the larger prize, here Suvorov's army, to escape.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 351–352"
+            "text": "An army facing separated enemies can strike one before the others arrive, if it moves while the gap lasts; a convincing feint can hold part of the enemy away from the real crossing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 351–352"
+              },
+              {
+                "source": 4,
+                "locator": "p. 57"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 84"
+            "text": "Clausewitz adds a caution: a resolute divisional general is not thereby a decisive strategist, and a victory without a clear plan for what follows may let the larger prize escape.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 244–245"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Koch's memoir, written from Masséna's papers, defends him against Bernadotte and other critics and quotes Jomini's praise of the Swiss campaign as a model of mountain warfare; Dunn-Pattison calls it a masterpiece of defensive war. Clausewitz judges Masséna a resolute divisional general but not a decisive strategist, finds no clear plan behind the battle, faults him for leaving a large corps to watch the beaten Korsakov, and quotes Bonaparte's remark that Masséna was the most confused man in the world outside battle. The dates differ: the 1911 Britannica's war article puts the crossing on the 24th and the victory on the 25th, Dunn-Pattison and the Britannica's Masséna entry put the victory on the 26th, and Koch and Clausewitz have the crossing at dawn on the 25th and the breakout on the 26th. No Russian or Austrian account was read, and the portrait of Korsakov comes from his enemies.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 405–408"
+            "text": "Koch’s memoir, written from Masséna’s papers, defends him against Bernadotte and other critics, and Dunn-Pattison calls the campaign a masterpiece in defensive warfare.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 405–408"
+              },
+              {
+                "source": 4,
+                "locator": "p. 57"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "§ 84"
+            "text": "Clausewitz judges Masséna a resolute divisional general rather than a decisive strategist, and quotes Bonaparte’s memoirs on him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 245"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "ch. III"
+            "text": "The dates differ: the 1911 Britannica’s war article puts the crossing on the 24th and the victory on the 25th, Dunn-Pattison and the Britannica’s Masséna entry put the victory on the 26th, and Koch has the crossing on the night of the 24th to 25th.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 197"
+              },
+              {
+                "source": 4,
+                "locator": "p. 57"
+              },
+              {
+                "source": 3,
+                "locator": "p. 865"
+              },
+              {
+                "source": 0,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "1799"
-          },
-          {
-            "source": 3
+            "text": "No Russian or Austrian account was read.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 405–408"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 244–245"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Koch's edition of Masséna's memoirs (in French) gives the French operations in detail; Clausewitz's history of the campaign (in German) gives a critical analysis from outside the French camp; the 1911 Britannica's articles on the Revolutionary wars and on Masséna, and Dunn-Pattison, give the British view of the campaign and its place in Masséna's career.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Koch’s edition of Masséna’s memoirs, in French, gives the French operations in detail, and Clausewitz’s history of the campaign, in German, a critical analysis from outside the French camp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 339–408"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 118–143"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The 1911 Britannica’s articles on the Revolutionary wars and on Masséna, and Dunn-Pattison, give the British view of the campaign and its place in Masséna’s career.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 195–197"
+              },
+              {
+                "source": 3,
+                "locator": "p. 865"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 55–57"
+              }
+            ]
           }
         ]
       }
@@ -5355,242 +6594,504 @@
       {
         "title": "Battle of Ulm",
         "url": "https://www.britannica.com/event/Battle-of-Ulm",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The Third and Fourth Coalitions, 1803–07",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-Third-and-Fourth-Coalitions-1803-07",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Austerlitz, 2 December 1805: a timeline (Peter Hicks)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/austerlitz-2-december-1805-a-timeline",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "F. N. Maude, The Ulm Campaign, 1805 (London: George Allen, 1912)",
         "url": "https://archive.org/details/ulmcampaign180500mauduoft",
-        "publisher": "Internet Archive (University of Toronto copy)"
+        "publisher": "Internet Archive (University of Toronto copy)",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Austria joined the Anglo-Russian alliance of the Third Coalition on 9 August 1805, offended by Napoleon's moves in Italy. The Austrians planned to make Italy the main theatre and kept their largest army there under the Archduke Charles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Russia first approached Austria about a fresh coalition in October 1803, Maude writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 76"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Austrian plan of 1805 put some ninety-four thousand men in Italy under the Archduke Charles and about sixty thousand in the Army of Germany under the Archduke Ferdinand.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 93"
+              },
+              {
+                "source": 4,
+                "locator": "p. 97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bavaria, Baden and Württemberg sided with France, and Prussia's neutrality slowed the Russian armies marching to support Austria. Austria opened hostilities by invading Bavaria in early September, before the Russians under Kutuzov could join it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Mack, who had become, in Maude’s words, the virtual dictator of the whole military situation, proposed on 15 August that Bavaria be invaded early in September, before the Russians arrived.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 93"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Army of Germany was to push into Bavaria along the foot of the Alps and wait for the Russians in Swabia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon chose to make Germany the decisive theatre and massed the Grande Armée to destroy Mack's army before the Russians arrived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Napoleon aimed to turn Mack’s position from the north and get between him and the Russians, writing on 30 September that he hoped to find himself with his whole army between the Lech and the Isar.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Mack concentrated between Ulm and Günzburg on the upper Danube, about 130 km east of the Black Forest, through which he expected the French to come. The French instead crossed the Rhine north of the Black Forest, wheeled south through Württemberg and Franconia, and crossed the Danube around Donauwörth, downstream from Ulm.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Mack concentrated on the Iller and at Ulm on the upper Danube, holding a front from Günzburg through Ulm, and expected the French to come through the Black Forest.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 187–189"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French made cavalry demonstrations in the Black Forest passes while the corps marched north of it and crossed the Danube about Donauwörth, downstream from Ulm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 186–187"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon had organised the army into seven corps, among them Murat's cavalry reserve and the corps of Lannes, Ney, Soult and Bernadotte. Mack commanded the Austrian army in Bavaria; Archduke Ferdinand was also with it at Ulm. Strengths and prisoner figures given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Napoleon organised the army into seven corps under Bernadotte, Marmont, Davout, Soult, Lannes, Ney and Augereau, with Murat’s cavalry reserve.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 185–186"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge puts the total force, with allies, at about a hundred and eighty thousand men, and says Mack believed he had fifty thousand and a stout line of defence.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 186"
+              },
+              {
+                "source": 5,
+                "locator": "p. 190"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Mack commanded the Austrian army in Bavaria, with the Archduke Ferdinand also at Ulm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 193"
+              },
+              {
+                "source": 4,
+                "locator": "p. 243"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "At the end of August Napoleon broke up the camp at Boulogne and sent the army east. From 25 September the corps crossed the Rhine, screened by cavalry, and converged in columns on Mack's rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "At the end of August Napoleon broke up the camp at Boulogne and sent the army east.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "On 28 September Berthier issued the final orders, by which each corps made a narrower turning march, and the army began crossing the Danube on the morning of 7 October.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 185–186"
+              },
+              {
+                "source": 5,
+                "locator": "p. 191"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The French crossed the Danube from 7 October and cut Mack's line of retreat to the east. Murat and Lannes won at Wertingen on 8 October and Ney's troops at Günzburg on the 9th. By the evening of 13 October Mack was surrounded at Ulm. On 14 October Ney's attack at Elchingen, supported by Lannes, drove the Austrians back into the town, although Archduke Ferdinand escaped that night with part of the cavalry. Ney and Lannes took the heights of the Michelsberg above Ulm on the 15th; on the 16th French artillery fired on the town and Napoleon offered terms. Mack capitulated on 19 October, and his troops filed out before Napoleon. Maude adds the end of the encirclement. On the night of 14 October Archduke Ferdinand left Ulm with seven squadrons of cuirassiers, Mack refusing to go with him; Werneck's corps outside the town was pursued by Murat and surrendered within days. Mack, with some 22,000 men, refused a summons on the 15th, but seven of his generals protested in writing, and on 17 October he agreed to surrender on the 25th unless relieved, handing over a gate. With French troops in the town and his rations cut off, he rode to Napoleon on the 19th and agreed that the garrison would lay down its arms the next morning.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On 8 October Murat, with Lannes and Oudinot’s grenadiers, surrounded an Austrian detachment at Wertingen and cut down or captured almost the whole of it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 194"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ney seized the bridge at Günzburg, and Mack marched back to Ulm on the night of 9–10 October.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 196"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the 11th Dupont, with some seven thousand men, fought a large part of Mack’s force at Haslach and held out till night, cutting out three thousand prisoners.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 198"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the 14th Ney stormed Elchingen, a village of walled gardens rising to a monastery, and the Austrians were thrown back towards Ulm with the loss of twenty guns and three thousand prisoners.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 208–209"
+              }
+            ]
+          },
+          {
+            "text": "On the 15th Ney took the Michelsberg above Ulm, and Mack, with nearly thirty thousand men and scanty food, was shut in.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 209–210"
+              }
+            ]
+          },
+          {
+            "text": "The Archduke Ferdinand had ridden out of Ulm with seven squadrons of cuirassiers, and Werneck’s column, pursued by Murat, surrendered on 18 October.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 235"
+              },
+              {
+                "source": 5,
+                "locator": "p. 213"
+              }
+            ]
+          },
+          {
+            "text": "On the 17th Mack agreed to give up the fortress unless relieved by midnight on 25 October and handed one gate to Ney.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 210"
+              },
+              {
+                "source": 4,
+                "locator": "p. 249"
+              }
+            ]
+          },
+          {
+            "text": "He rode out to see Napoleon on the 19th and agreed that the garrison would lay down its arms the next morning.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 249"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "When he learned that Mack was waiting near the Black Forest, Napoleon swung the whole army to its left to march around him; uncertain of the Austrians' positions after crossing the Danube, he extended his front along the Lech and detached a corps toward Munich to hold off the Russians. Colonel F. N. Maude, using the French official history and Mack's own justification, argues that Napoleon misread the situation after crossing the Danube: assuming that Mack would retreat south toward the Tyrol, he directed his corps on Augsburg, Landsberg and Mindelheim and flooded the country south of the river, leaving the north bank open for days. Lannes warned Murat on the night of 12–13 October that the Austrians were on the left bank and preparing to break out toward Franconia, but Murat did not pass the warning on with conviction. On 11 October Dupont's division, about 5,000 bayonets, fought a much larger Austrian force at Haslach north of Ulm.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After crossing the Danube Napoleon concluded that Mack would retreat through Memmingen to the Tyrol and planned to send Bernadotte, Marmont and Davout to Munich, leaving Ney, Lannes and the cavalry under Murat to deal with Mack.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 196–197"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Murat, misreading the situation, ordered Ney across to the right bank, leaving Dupont alone on the left bank, and Dodge holds that the balance of evidence makes the error Murat’s.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 197–199"
+              }
+            ]
+          },
+          {
+            "text": "Maude calls it incomprehensible that Napoleon flooded the country south of the Danube with men and left the north side open for days.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 245"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Crossing the Danube behind Mack cut him off from Vienna; Elchingen closed the ring around Ulm.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Crossing the Danube behind Mack cut him off from his communications, and Elchingen closed the ring around Ulm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 201"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 208–209"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Most of Mack's army was taken prisoner at or soon after the capitulation, and the pursuit was so vigorous that only one Austrian division reached Kutuzov's Russians. Britannica calls the French losses insignificant. Maude counts 25,365 prisoners at Ulm itself and 49,718 in the whole campaign, including Wertingen, Memmingen, Günzburg, Elchingen and Haslach.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 20 October Napoleon received the surrender, and Dodge counts twenty-four thousand foot and three thousand horse, with eighteen generals and eighty guns, laying down their arms.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 211"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Maude counts 25,365 prisoners at Ulm itself and 49,718 in the whole campaign, including Wertingen, Memmingen, Günzburg, Elchingen and Haslach.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge puts the French loss at not more than six thousand men, the campaign having been won in three weeks from crossing the Rhine.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 214"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Napoleon entered Vienna on 13 November and defeated the Russians and Austrians at Austerlitz on 2 December. Ney was sent to drive the Archduke John out of the Tyrol, and was later made duke of Elchingen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The day after the surrender ceremony the French navy was destroyed at Trafalgar.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Napoleon went on to Vienna and defeated the Russians and Austrians at Austerlitz, and Ney was later made duke of Elchingen.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army that moves faster than its enemy expects can win a campaign by manoeuvre against his rear, before the main battle is fought; dividing one's forces between theatres invites defeat in detail.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "An army that moves faster than its enemy expects can win a campaign by manoeuvre against his rear before the main battle is fought, and Napoleon wrote to Josephine that he had destroyed the Austrian army by simple marches.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 214"
+              },
+              {
+                "source": 5,
+                "locator": "p. 185"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The capitulation is dated 19 October in the Fondation Napoléon's timeline and 20 October in Britannica. Britannica notes that bad weather, short supplies and the clumsiness of some French subordinates marked the encirclement; Hourtoulle records that Ney first gave up the Elchingen bridge and hesitated, to Napoleon's fury, before redeeming himself in the attack. Mack expected Napoleon to bring far fewer troops than he did. Maude explains the two dates of the capitulation: Mack agreed to it on 19 October and the garrison laid down its arms on the 20th. His book is a deliberate defence of Mack: he argues that Mack meant to hold Ulm as an anvil until the Russians arrived, that Napoleon had underestimated him, that the Archduke's conduct and the clay mud north of the Danube defeated the Austrian breakout, and that the time Mack gained was worth the price, the responsibility for wasting it lying with his superiors.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The capitulation is given two dates: Mack agreed to it on 19 October, and the garrison laid down its arms on the 20th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 249"
+              },
+              {
+                "source": 5,
+                "locator": "p. 211"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Hourtoulle records that Ney first gave up the Elchingen bridge and groped about, to Napoleon’s fury, before redeeming himself in the attack.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Maude’s book is a deliberate defence of Mack: he argues that Mack meant to hold Ulm as the anvil for the Russian and Austrian hammer, and that Napoleon underestimated him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 254–255"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Maude also holds that the time Mack gained was worth the price, the responsibility for wasting it lying with his superiors.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge, by contrast, finds little to say in Mack’s favour and thinks Ferdinand had the clearer head.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article on the battle and its account of the Third Coalition give the narrative. Peter Hicks's timeline for the Fondation Napoléon dates the actions, and François-Guy Hourtoulle's biography of Ney from the Dictionnaire Napoléon covers Elchingen. F. N. Maude's study of the Ulm campaign gives Napoleon's misreading of Mack's intentions, the action at Haslach, the Archduke's escape, the negotiations and the figures for prisoners, with a sustained defence of Mack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Peter Hicks’s timeline for the Fondation Napoléon dates the actions, and François-Guy Hourtoulle’s biography of Ney covers Elchingen.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "F. N. Maude’s study gives the Austrian plans, the negotiations and the prisoner figures, with a sustained defence of Mack, and Dodge’s Napoleon, read for the diagram, the French marches and orders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 76–255"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 185–214"
+              }
+            ]
           }
         ]
       }

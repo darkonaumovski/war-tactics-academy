@@ -5,261 +5,704 @@
       {
         "title": "Arrian, Anabasis of Alexander 1.7–10 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_VII",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.3–4, 17.8–14 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17A%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Alexander 11–13 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander%2A/3.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Alexander 2.2",
         "url": "https://www.livius.org/articles/person/alexander-the-great/alexander-2.2/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "When Philip II was murdered in 336 BCE, Diodorus says, several Greek states moved against Macedonian control, and the Thebans voted to drive out the garrison Philip had placed in their citadel, the Cadmea. In the spring of 335 Alexander campaigned against the Thracians, the Triballians and the Illyrians. While he was away, exiles slipped back into Thebes by night, killed two officers of the garrison outside the Cadmea and persuaded the assembly to revolt, insisting that Alexander had been killed in Illyria; Lendering names the Athenian orator Demosthenes as the source of that rumour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "17.3–4"
+            "text": "When Philip II was murdered, Diodorus says, several Greek states moved against Macedonian control, and the Thebans voted to drive out the garrison Philip had placed in their citadel, the Cadmea.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.3.1–5"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Alexander, king at twenty in Plutarch’s account, first secured Thessaly and the Amphictyons, had himself made leader of the Greeks at Corinth, and then campaigned against the Thracians, the Triballians and the Illyrians.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "11.1–5"
+              },
+              {
+                "source": 1,
+                "locator": "17.4.1–9"
+              },
+              {
+                "source": 1,
+                "locator": "17.8.1"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1.7"
+            "text": "While he was away, exiles slipped back into Thebes by night, killed two officers of the garrison outside the Cadmea and persuaded the assembly to revolt, insisting that Alexander had been killed in Illyria; Chinnock’s chapter heading dates the revolt to September 335 BC.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
+          },
+          {
+            "text": "Lendering names the Athenian orator Demosthenes as the source of that rumour.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Arrian says Alexander took the revolt seriously because he already suspected Athens, and feared that Sparta, the Aetolians and doubtful states in the Peloponnese would join Thebes. Diodorus describes the help Thebes sought and did not get: Demosthenes sent weapons, Athens voted support but sent no army, and the Peloponnesians who came as far as the Isthmus waited to see how the war would go. The new king had not yet crossed to Asia, and a Greek revolt behind him would have put the expedition at risk.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7"
+            "text": "Arrian says Alexander took the revolt seriously because he already suspected Athens, and feared that Sparta, the Aetolians and doubtful states in the Peloponnese would join Thebes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.8"
+            "text": "Diodorus describes the help Thebes sought and did not get: Demosthenes sent weapons, Athens voted support but sent no army, and the Peloponnesians who came as far as the Isthmus waited to see how the war would go.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.8.5–6"
+              }
+            ]
+          },
+          {
+            "text": "The new king had not yet crossed to Asia, and Diodorus says he wanted to be rid of the disturbances in Greece so as to pursue the war with Persia without distraction.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "In Arrian, Alexander camped close to the Cadmea to support its garrison and still preferred terms to battle. Plutarch says he asked only for the surrender of two leaders, Phoenix and Prothytes, and offered an amnesty to anyone who came over. Diodorus says he would gladly have granted the Thebans peace and alliance, to be free for the war with Persia, but that once he saw they despised him he decided to destroy the city and so take the heart out of anyone else who might rise against him.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7"
+            "text": "In Arrian, Alexander camped close to the Cadmea to support its garrison and still preferred terms to battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11"
+            "text": "Plutarch says he asked only for the surrender of two leaders, Phoenix and Prothytes, and offered an amnesty to anyone who came over.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "11.7"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.9"
+            "text": "Diodorus says he would gladly have granted the Thebans peace and alliance, but that once he saw they despised him he decided to destroy the city and so take the heart out of anyone else who might rise against him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Thebes lay in Boeotia, with the Macedonian garrison in the citadel of the Cadmea. The Thebans had cut it off with a double stockade, in Arrian's account, or with deep trenches and heavy stockades in Diodorus's. Alexander came from the north-west through Eordaea and Elimiotis to Pelina in Thessaly and into Boeotia by Onchestus, then moved round to the gate on the road to Eleutherae and Attica. Arrian's narrative of the fighting runs from the stockade by a hollow way to the temple of Heracles, through the gates, to the temple of Amphion and the market-place.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–8"
+            "text": "Thebes lay in Boeotia, with the Macedonian garrison in the citadel of the Cadmea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 1,
+                "locator": "17.8.3"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.8"
+            "text": "The Thebans had cut it off with a double stockade, in Arrian’s account, or with deep trenches and heavy stockades in Diodorus’s.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 1,
+                "locator": "17.8.4"
+              }
+            ]
+          },
+          {
+            "text": "Alexander came from the north-west through Eordaea and Elimiotis, reaching Pelina in Thessaly on the seventh day and Boeotia on the sixth after that, by Onchestus, and then moved round to the gate on the road to Eleutherae and Attica.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
+          },
+          {
+            "text": "Arrian’s narrative of the fighting runs from the stockade by a hollow way to the temple of Heracles, through the gates, to the temple of Amphion and the market-place.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Alexander had the Macedonian army that Philip had trained, with Greek allies; Arrian names Phocians, Plataeans and other Boeotians among them, and Diodorus Thespians, Plataeans and Orchomenians. The garrison in the Cadmea, commanded according to Diodorus by Philotas, strengthened its walls and stocked missiles. The Thebans had their citizens, cavalry and light infantry; Diodorus says they put freed slaves, refugees and resident aliens on the walls and fought in front of the city themselves. The revolt was led by the returned exiles, some of them Boeotarchs, who Arrian says expected no mercy. The sources' figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–8"
+            "text": "Diodorus gives Alexander more than thirty thousand infantry and at least three thousand cavalry, veterans of Philip’s campaigns.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.3"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.8, 17.11, 17.13"
+            "text": "Greek allies fought with him: Arrian names Phocians, Plataeans and other Boeotians among them, and Diodorus Thespians, Plataeans and Orchomenians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              },
+              {
+                "source": 1,
+                "locator": "17.13.5"
+              }
+            ]
+          },
+          {
+            "text": "The garrison in the Cadmea, commanded according to Diodorus by Philotas, strengthened its walls and stocked missiles.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.8.7"
+              }
+            ]
+          },
+          {
+            "text": "The Thebans had their citizens, cavalry and light infantry; Diodorus says they put freed slaves, refugees and resident aliens on the walls and fought in front of the city themselves.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              },
+              {
+                "source": 1,
+                "locator": "17.11.2"
+              }
+            ]
+          },
+          {
+            "text": "The revolt was led by the returned exiles, some of them Boeotarchs, who Arrian says expected no mercy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Alexander first camped by the precinct of Iolaus to give the Thebans time to send envoys; instead their cavalry and light infantry attacked his outposts and were driven back. The next day he moved round to the gate on the road to Eleutherae and Attica and camped near the Cadmea. Arrian places the brigade of Perdiccas in the advanced guard, close to the Theban stockade, with that of Amyntas son of Andromenes beside it. Diodorus describes a set-piece arrangement after three days of preparation: one division against the palisades, one facing the Theban battle line and one in reserve.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–8"
+            "text": "Alexander first camped by the precinct of Iolaus to give the Thebans time to send envoys; instead their cavalry and light infantry attacked his outposts and were driven back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.11"
+            "text": "The next day he moved round to the gate on the road to Eleutherae and Attica and camped near the Cadmea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7"
+              }
+            ]
+          },
+          {
+            "text": "Arrian places the brigade of Perdiccas in the advanced guard, close to the Theban stockade, with that of Amyntas son of Andromenes beside it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus describes a set-piece arrangement after three days of preparation: one division against the palisades, one facing the Theban battle line and one in reserve.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.11.1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In Arrian's account, which follows Ptolemy, Perdiccas broke into the stockade without waiting for the signal and Amyntas followed. Alexander sent in the archers and the Agrianians and brought up the rest of the army so that the two brigades would not be cut off. Perdiccas was badly wounded at the second stockade. His men drove the Thebans back as far as the temple of Heracles, where the Thebans turned and routed them, killing Eurybotas, the captain of the archers, with many of his men. Alexander then advanced with the phalanx in order against the Thebans, whose ranks had broken in pursuit, and drove them back through the gates before they could be shut.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.8"
+            "text": "In Arrian’s account, which follows Ptolemy, Perdiccas broke into the stockade without waiting for the signal and Amyntas followed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "Alexander sent in the archers and the Agrianians and brought up the rest of the army so that the two brigades would not be cut off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "Perdiccas was badly wounded at the second stockade.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "His men drove the Thebans back as far as the temple of Heracles, where the Thebans turned and routed them, killing Eurybotas, the captain of the archers, with about seventy of his men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "Alexander then advanced with the phalanx in order against the Thebans, whose ranks had broken in pursuit, and drove them back through the gates before they could be shut.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus instead describes a long, evenly balanced fight in front of the city between the phalanx and the Thebans.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.11.3–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Alexander's choices were to march south at once, to wait outside the city rather than assault it, and, once fighting began, to commit his whole force behind Perdiccas. The Thebans' leaders chose to fight: Diodorus says they voted for it unanimously, and Plutarch that they answered Alexander's demand with a counter-demand for Philotas and Antipater and a call to all who would free Greece. Diodorus has Alexander answer a proclamation calling him the tyrant of Greece by vowing the extremity of punishment.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–8"
+            "text": "Alexander’s choices were to march south at once, to wait outside the city rather than assault it, and, once fighting began, to commit his whole force behind Perdiccas.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7–8"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.9"
+            "text": "The Thebans’ leaders chose to fight: Diodorus says they voted for it unanimously, and Plutarch that they answered Alexander’s demand with a counter-demand for Philotas and Antipater and a call to all who would free Greece.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.1"
+              },
+              {
+                "source": 2,
+                "locator": "11.8"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11"
+            "text": "Diodorus has Alexander answer a proclamation calling him the tyrant of Greece by vowing the extremity of punishment.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.5–6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "In Arrian the Macedonians followed the fugitives through the gates, and the walls, empty because the defenders were out in front of them, fell with them. Some joined the garrison of the Cadmea; others ran along the walls into the market-place, and when the Thebans at the temple of Amphion saw themselves attacked from several sides, their cavalry broke out into the plain and the infantry scattered. Diodorus has a different sequence: Alexander committed his reserve, saw a postern gate left unguarded and sent Perdiccas through it, and the garrison burst out of the Cadmea into the confused Thebans. Plutarch, too, has the garrison fall on their rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.8"
+            "text": "In Arrian the Macedonians followed the fugitives through the gates, and the walls, empty because the defenders were out in front of them, fell with them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.12"
+            "text": "Some joined the garrison of the Cadmea; others ran along the walls into the market-place, and when the Thebans at the temple of Amphion saw themselves attacked from several sides, their cavalry broke out into the plain and the infantry scattered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11"
+            "text": "Diodorus has a different sequence: Alexander committed his reserve, saw a postern gate left unguarded and sent Perdiccas through it, and the garrison burst out of the Cadmea into the confused Thebans.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.12.1–5"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch, too, has the garrison fall on their rear.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "11.10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Arrian says the Thebans were then killed less by the Macedonians than by the Phocians, Plataeans and other Boeotians, who took revenge for old injuries, in the houses and in the temples, sparing neither women nor children. Alexander left the settlement to the allies who had fought with him. They voted to garrison the Cadmea, raze the city, divide its territory and sell the women, the children and the surviving men into slavery, except priests and priestesses, the guest-friends of Philip and Alexander and those who had acted for the Macedonians. It is said, Arrian adds, that Alexander spared the house and descendants of the poet Pindar. Diodorus and Plutarch give figures for the dead and the enslaved that are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.8–9"
+            "text": "Arrian says the Thebans were then killed less by the Macedonians than by the Phocians, Plataeans and other Boeotians, who took revenge for old injuries, in the houses and in the temples, sparing neither women nor children.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.13–14"
+            "text": "Alexander left the settlement to the allies who had fought with him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11"
+            "text": "They voted to garrison the Cadmea, raze the city, divide its territory and sell the women, the children and the surviving men into slavery, except priests and priestesses, the guest-friends of Philip and Alexander and those who had acted for the Macedonians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              }
+            ]
+          },
+          {
+            "text": "It is said, Arrian adds, that Alexander spared the house and descendants of the poet Pindar.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus counts more than six thousand Theban dead, more than thirty thousand captives and more than five hundred Macedonian dead, and says the sale of the prisoners raised four hundred and forty talents; Plutarch gives the same figures for the Thebans.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.14.1–4"
+              },
+              {
+                "source": 2,
+                "locator": "11.12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The effect was immediate. Arrian says the Arcadians, who had set out to help Thebes, condemned those who had urged them to; the Eleans recalled exiles friendly to Alexander; the Aetolians sent envoys asking pardon; and the Athenians abandoned the Great Mysteries, brought their property into the city and sent envoys to congratulate him. He demanded the surrender of Demosthenes, Lycurgus and other leaders, then relented, either from respect for Athens or because he was eager to cross to Asia; only Charidemus was exiled, and went to Darius. The allies also voted to rebuild Orchomenus and Plataea. Lendering says the League of Corinth ratified Alexander's acts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.9–10"
+            "text": "The effect was immediate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Arrian says the Arcadians, who had set out to help Thebes, condemned those who had urged them to; the Eleans recalled exiles friendly to Alexander; the Aetolians sent envoys asking pardon; and the Athenians abandoned the Great Mysteries, brought their property into the city and sent envoys to congratulate him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              },
+              {
+                "source": 2,
+                "locator": "13.1"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "13"
+            "text": "He demanded the surrender of Demosthenes, Lycurgus and other leaders, then relented, either from respect for Athens or because he was eager to cross to Asia; only Charidemus was exiled, and went to Darius.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
+          },
+          {
+            "text": "The allies also voted to rebuild Orchomenus and Plataea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              }
+            ]
+          },
+          {
+            "text": "Lendering says the League of Corinth ratified Alexander’s acts.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Thebes shows terror used as a policy. The destruction of one city settled Greece behind Alexander within days, without further fighting, and freed him to cross to Asia. Handing the sentence to Thebes's neighbours made it the act of the Greek alliance, and also let old local hatreds decide the fate of its people. Plutarch says the memory later gave Alexander remorse.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.9–10"
+            "text": "Thebes shows terror used as a policy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.9.4"
+              },
+              {
+                "source": 2,
+                "locator": "11.11"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11, 13"
+            "text": "The destruction of one city settled Greece behind Alexander within days, without further fighting, and freed him to cross to Asia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.10"
+              }
+            ]
+          },
+          {
+            "text": "Handing the sentence to Thebes’s neighbours made it the act of the Greek alliance, and also let old local hatreds decide the fate of its people.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8–9"
+              },
+              {
+                "source": 1,
+                "locator": "17.14.2–3"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch says the memory later gave Alexander remorse.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "13.3–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Who began the assault is disputed. Arrian, following Ptolemy, has Perdiccas attack without orders and Alexander follow to save him; Diodorus has Alexander prepare an assault for three days and send Perdiccas through a postern gate himself. Who decided the city's fate is told differently too: Arrian gives the decision to the allies, Diodorus to the common council of the Greeks, and Plutarch says Alexander destroyed Thebes to terrify the Greeks and to satisfy the complaints of the Phocians and Plataeans. Arrian puts much of the killing on the Boeotian neighbours. Accounts written from Alexander's side had reasons to spread the responsibility.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.8–9"
+            "text": "Who began the assault is disputed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              },
+              {
+                "source": 1,
+                "locator": "17.12.3"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.9, 17.12, 17.14"
+            "text": "Arrian, following Ptolemy, has Perdiccas attack without orders and Alexander follow to save him; Diodorus has Alexander prepare an assault for three days and send Perdiccas through a postern gate himself.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              },
+              {
+                "source": 1,
+                "locator": "17.11.1"
+              },
+              {
+                "source": 1,
+                "locator": "17.12.3"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11"
+            "text": "Who decided the city’s fate is told differently too: Arrian gives the decision to the allies, Diodorus to the common council of the Greeks, and Plutarch says Alexander destroyed Thebes to terrify the Greeks and to satisfy the complaints of the Phocians and Plataeans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.9"
+              },
+              {
+                "source": 1,
+                "locator": "17.14.1–4"
+              },
+              {
+                "source": 2,
+                "locator": "11.11"
+              }
+            ]
+          },
+          {
+            "text": "Arrian puts much of the killing on the Boeotian neighbours, while Diodorus has the Macedonians themselves slaughter without mercy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              },
+              {
+                "source": 1,
+                "locator": "17.13.1"
+              }
+            ]
+          },
+          {
+            "text": "Chinnock’s note suggests that Ptolemy, Arrian’s authority, wished to clear Alexander of the guilt of destroying Thebes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Arrian gives the fullest military narrative and the aftermath in Greece, from Ptolemy, who served in the campaign. Diodorus, from the vulgate tradition, gives the Theban preparations, the appeals to other states and a different account of the assault. Plutarch gives the exchange of demands and Alexander's motives and later remorse. Lendering's survey places the revolt between the northern campaign and the crossing to Asia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.7–10"
+            "text": "Arrian’s Anabasis 1.7–10, in Chinnock’s translation on Wikisource, gives the fullest military narrative and the aftermath in Greece, from Ptolemy, who served in the campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.7–10"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.8–14"
+            "text": "Diodorus 17.3–4 and 17.8–14, in the Loeb translation on LacusCurtius, give the Theban preparations, the appeals to other states and a different account of the assault.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.3–4, 17.8–14"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "11–13"
-          },
-          {
-            "source": 3
+            "text": "Plutarch’s Alexander 11–13 gives the exchange of demands and Alexander’s motives and later remorse, and Lendering’s survey places the revolt between the northern campaign and the crossing to Asia.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "11–13"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -319,245 +762,588 @@
       {
         "title": "Granicus (334 BCE)",
         "url": "https://www.livius.org/articles/battle/granicus/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Arrian, Anabasis of Alexander 1.13–16 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XIII",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.17–39 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
-        "title": "Plutarch on the Battle on the Granicus (Life of Alexander 16)",
-        "url": "https://www.livius.org/sources/content/plutarch/plutarchs-alexander/battle-on-the-granicus/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "title": "Plutarch, Life of Alexander 16 (Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html",
+        "publisher": "LacusCurtius (Bill Thayer)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Persian support for Perinthus against Philip II in 340 BCE made war between Macedon and Persia, in Livius's words, inevitable. Philip's advance force under Parmenion and Attalus was already in Asia when he was assassinated in 336. Alexander joined it with the main army in 334.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Livius says Persian support for Perinthus against Philip II had made war between Macedon and Persia inevitable.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Philip’s advance force under Parmenion and Attalus was already in Asia when he was assassinated, and Alexander joined it with the main army.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Diodorus says Alexander crossed the Hellespont, sailed to the Troad and leapt ashore first, claiming Asia as a spear-won prize.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.17.1–2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Darius III had only recently come to power after the murder of Artaxerxes IV and had revolts to deal with elsewhere, so no royal army met the invasion. The defence of western Asia Minor fell to the regional satraps, with local levies and Greek mercenaries.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Darius III had only recently come to power after the murder of Artaxerxes IV and had revolts to deal with elsewhere, so no royal army met the invasion.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The defence of western Asia Minor fell to the regional satraps, with local levies and Greek mercenaries.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "17.18.2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Alexander needed an early victory to secure his foothold and open the road south. Diodorus says Memnon of Rhodes urged the Persian commanders to avoid battle, strip the countryside and carry the war into Europe, and that they rejected the plan as beneath their dignity. Livius judges the river position they chose instead a clever one, since it forced Alexander to turn west rather than march south with his communications exposed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "17.18"
+            "text": "Alexander needed an early victory to secure his foothold and open the road south.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Diodorus says Memnon of Rhodes urged the Persian commanders to avoid battle, strip the countryside and carry the war into Europe, and that they rejected the plan as beneath their dignity.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.18.2–3"
+              }
+            ]
+          },
+          {
+            "text": "They camped by the Granicus instead, using the riverbed as a line of defence, and Livius judges the position a clever one, since it forced Alexander to turn west rather than march south with his communications exposed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.18.4"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Granicus, the modern Biga Çayı in north-western Türkiye, is a small river. In Arrian, Parmenion warns that parts of it were deep and its banks high and in places abrupt. Livius states that the banks are too steep for horses to climb and that the landscape has changed little since antiquity.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Granicus, the modern Biga Çayı in north-western Türkiye, is a small river; Alexander, in Arrian, calls it a brook.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "1.13"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.13"
+            "text": "In Arrian, Parmenion warns that parts of it were deep and its banks steep and in places abrupt, and Plutarch says the officers feared the depth and the rough far bank.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.13"
+              },
+              {
+                "source": 3,
+                "locator": "16.2"
+              }
+            ]
+          },
+          {
+            "text": "Livius states that the banks are too steep for horses to climb and that the landscape has changed little since antiquity.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Alexander commanded the right wing with the Companion cavalry; Parmenion commanded the left, with the Thessalian and allied Greek cavalry, and the phalanx battalions held the centre. Persian command was shared among satraps and nobles, among them Arsites, Spithridates and Mithridates, Darius's son-in-law, with Memnon and his sons among the cavalry. Arrian gives round figures for the Persian cavalry and mercenaries; Livius gives none.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.14–15"
+            "text": "Diodorus counts the army that crossed with Alexander at thirty-two thousand foot and forty-five hundred horse.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.17.3–4"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Alexander commanded the right wing with the Companion cavalry, Parmenion the left with the Thessalian and allied Greek cavalry, and the phalanx brigades held the centre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              }
+            ]
+          },
+          {
+            "text": "Persian command was shared among satraps and nobles, among them Arsites, Spithridates and Mithridates, Darius’s son-in-law, with Memnon and his sons among the cavalry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15–16"
+              },
+              {
+                "source": 2,
+                "locator": "17.19.4"
+              }
+            ]
+          },
+          {
+            "text": "Arrian gives the Persians about twenty thousand cavalry and almost as many Greek mercenary infantry; Diodorus gives more than ten thousand cavalry and at least a hundred thousand foot.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              },
+              {
+                "source": 2,
+                "locator": "17.19.4–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In Arrian the Persians stretched their cavalry along the bank, massing it opposite Alexander, who was conspicuous by his armour, and kept the Greek mercenary infantry behind on higher ground. Diodorus also places the cavalry in front and the infantry behind. Livius reads this order as a defence against a crossing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.14"
+            "text": "In Arrian the Persians stretched their cavalry along the bank, massing it opposite Alexander, who was conspicuous by his armour, and kept the Greek mercenary infantry behind on higher ground.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "17.19"
+            "text": "Diodorus also places the cavalry in front and the infantry behind.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.19.3–5"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Livius reads this order as a defence not against a crossing but against the phalanx, once Alexander was already across.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Arrian has Alexander reject Parmenion's advice to camp and cross at dawn. An advance guard under Amyntas, with Socrates's squadron, entered the river first; Alexander then led the right wing across at an angle to the current so that his line would emerge facing the enemy. Plutarch also places the attack late in the day, but Diodorus has the army cross at dawn before the Persians could stop it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.13–14"
+            "text": "Arrian has Alexander reject Parmenion’s advice to camp and cross at dawn.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.13"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "16"
+            "text": "An advance guard under Amyntas, with Socrates’s squadron, entered the river first; Alexander then led the right wing across at an angle to the current so that his line would emerge facing the enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "17.19"
+            "text": "Plutarch also has Parmenion object that it was too late in the day, but Diodorus has the army cross at dawn and deploy before the Persians could stop it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "16.3"
+              },
+              {
+                "source": 2,
+                "locator": "17.19.3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Arrian presents Alexander's refusal to wait as a matter of reputation: an army that had crossed the Hellespont should not be halted by a stream, and delay would encourage the enemy. The satraps' rejection of Memnon's advice had already committed them to a battle that a strategy of avoidance might have denied Alexander.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.13"
+            "text": "Arrian presents Alexander’s refusal to wait as a matter of reputation: an army that had crossed the Hellespont should not be halted by a stream, and delay would encourage the enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.13"
+              },
+              {
+                "source": 3,
+                "locator": "16.3"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "17.18"
+            "text": "The satraps’ rejection of Memnon’s advice had already committed them to a battle that a strategy of avoidance might have denied Alexander; Diodorus calls Memnon’s the best counsel.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.18.3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The first Macedonians to land took heavy losses under missiles and cavalry attack. Alexander's charge then turned the struggle on the bank into a close mêlée. His spear broke; he unhorsed Mithridates and killed Rhoesaces, and Cleitus cut off the arm of Spithridates as he struck at the king from behind. Arrian credits the Macedonians' strength, experience and cornel-wood lances. The Persian centre broke first, then both wings.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.15–16"
+            "text": "The first Macedonians to land took heavy losses under missiles and cavalry attack.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "16"
+            "text": "Alexander’s charge then turned the struggle on the bank into a close mêlée, which Arrian likens to an infantry fight on horseback.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15"
+              }
+            ]
+          },
+          {
+            "text": "His spear broke; in Arrian he unhorsed Mithridates and killed Rhoesaces, and Cleitus cut off the arm of Spithridates as he struck at the king from behind.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15"
+              }
+            ]
+          },
+          {
+            "text": "Arrian credits the Macedonians’ strength, discipline and cornel-wood lances, and says the Persian centre broke first, then both wings.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15–16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Persian cavalry fled without a long pursuit. Alexander then surrounded the Greek mercenaries, who had stayed where they stood; Plutarch says they asked for terms and were refused. Most were killed. Arrian says the prisoners were sent in chains to labour in Macedonia for fighting against Greeks, and that Arsites fled and killed himself.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "1.16"
+            "text": "The Persian cavalry fled without a long pursuit.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.16"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "16"
+            "text": "Alexander then surrounded the Greek mercenaries, who had stayed where they stood; Plutarch says they asked for terms and were refused, and that most of the Macedonian dead and wounded fell there.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.16"
+              },
+              {
+                "source": 3,
+                "locator": "16.13–14"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Arrian gives about a thousand Persian horsemen killed and two thousand mercenaries taken, and says the prisoners were sent in chains to labour in Macedonia for fighting against Greeks, and that Arsites fled and killed himself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.16"
+              }
+            ]
+          },
+          {
+            "text": "For the Macedonian dead Arrian gives about twenty-five Companions, over sixty other horsemen and about thirty foot; Plutarch cites Aristobulus for thirty-four in all, nine of them foot soldiers.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.16"
+              },
+              {
+                "source": 3,
+                "locator": "16.15"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus’s and Plutarch’s Persian losses, more than twelve and over twenty-two thousand respectively, are far higher than Arrian’s.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "17.21.6"
+              },
+              {
+                "source": 3,
+                "locator": "16.15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The road south lay open: Sardis and Ephesus fell without a fight, and Dascylium and Gordium were left unprotected. Alexander sent captured armour to Athens as an offering from himself and the Greeks, the Spartans excepted. Persian sea power remained, and Alexander met no further resistance until the Persian fleet appeared at Miletus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The road south lay open: Sardis and Ephesus fell without a fight, and Dascylium and Gordium were left unprotected.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "17.21.7"
+              },
+              {
+                "source": 3,
+                "locator": "17.1"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.16"
+            "text": "Alexander sent three hundred suits of captured armour to Athens as an offering from himself and the Greeks, the Spartans excepted.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.16"
+              },
+              {
+                "source": 3,
+                "locator": "16.17–18"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "16"
+            "text": "Persian sea power remained, and Alexander met no further resistance until the Persian fleet appeared at Miletus.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A defensive position depends on how its arms work together: cavalry posted on a bank to stop a crossing cannot be supported by infantry held far behind it. Speed and personal example exploited a divided command, but at a personal risk that nearly ended the campaign in its first battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A defensive position depends on how its arms work together: cavalry posted on a bank to stop a crossing cannot be supported by infantry held far behind it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.15–16"
+            "text": "Speed and personal example exploited a divided command, but at a personal risk that nearly ended the campaign in its first battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15"
+              },
+              {
+                "source": 2,
+                "locator": "17.20.6–7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Arrian and Plutarch describe a direct assault late in the day; Diodorus describes a crossing at dawn before the Persians could react. Livius prefers Diodorus, arguing that horses could not have climbed the banks and that the Persian order of battle implies Alexander had already crossed safely. The accounts also disagree on who struck whom in the mêlée, and their army and casualty figures are not repeated here. Plutarch attributes the massacre of the mercenaries to anger rather than judgement.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Arrian and Plutarch describe a direct assault late in the day; Diodorus describes a crossing at dawn before the Persians could react.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.13–14"
+              },
+              {
+                "source": 3,
+                "locator": "16.3–5"
+              },
+              {
+                "source": 2,
+                "locator": "17.19.3"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.13–16"
+            "text": "Livius prefers Diodorus, arguing that horses could not have climbed the banks and that the Persian order of battle implies Alexander had already crossed safely.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "17.19–21"
+            "text": "The accounts also disagree on who struck whom in the mêlée: in Arrian Cleitus cuts off Spithridates’s arm and in Plutarch runs him through, while Diodorus has Alexander kill the satrap, whom he calls Spithrobates, himself and Cleitus cut off the arm of his brother Rhosaces.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.15"
+              },
+              {
+                "source": 2,
+                "locator": "17.20.2–7"
+              },
+              {
+                "source": 3,
+                "locator": "16.8–11"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "16"
+            "text": "Their figures for both armies differ widely.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.14"
+              },
+              {
+                "source": 2,
+                "locator": "17.19.4–5"
+              },
+              {
+                "source": 3,
+                "locator": "16.15"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch attributes the massacre of the mercenaries to anger rather than judgement.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "16.14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The study compares three ancient narratives: Arrian's, Diodorus's and Plutarch's, who cites Aristobulus for the Macedonian dead. Livius's article sets these traditions against the ground and against the Persian order of battle Arrian reports.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The study compares three ancient narratives: Arrian’s Anabasis 1.13–16 in Chinnock’s translation, Diodorus 17.17–21 and Plutarch’s Alexander 16, both in the Loeb translation on LacusCurtius; Plutarch cites Aristobulus for the Macedonian dead.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "1.13–16"
+              },
+              {
+                "source": 2,
+                "locator": "17.17–21"
+              },
+              {
+                "source": 3,
+                "locator": "16"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "1.14"
-          },
-          {
-            "source": 2,
-            "locator": "17.19"
-          },
-          {
-            "source": 3,
-            "locator": "16"
+            "text": "Livius’s article sets these traditions against the ground and against the Persian order of battle Arrian reports.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       }
@@ -617,242 +1403,627 @@
       {
         "title": "Arrian, Anabasis of Alexander 1.20–24 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_XX",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.23–29 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Alexander 2.4",
         "url": "https://www.livius.org/articles/person/alexander-the-great/alexander-2.4/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Alexander the Great — Pierre Briant",
         "url": "https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/",
-        "publisher": "Encyclopaedia Iranica"
+        "publisher": "Encyclopaedia Iranica",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the Granicus and the capture of Miletus in 334 BCE, Alexander disbanded his fleet: Arrian says it was short of money and no match for the Persian one, and that he meant to defeat the Persian navy from the land by taking the coastal cities it needed. Diodorus says the bulk of the Persians and mercenaries, with the most enterprising commanders, then gathered at Halicarnassus, the largest city of Caria. Darius made Memnon of Rhodes commander in the west; Diodorus adds that Memnon sent his wife and children to the king, to keep them safe and to win his trust.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20"
+            "text": "After the Granicus and the capture of Miletus, Alexander disbanded his fleet: Arrian says it was short of money and no match for the Persian one, and that he meant to defeat the Persian navy from the land by taking the coastal cities it needed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 1,
+                "locator": "17.22.5"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.23"
+            "text": "Diodorus says the bulk of the Persians and mercenaries, with the most enterprising commanders, then gathered at Halicarnassus, the largest city of Caria.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.23.4"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Darius made Memnon of Rhodes commander in the west; Diodorus adds that Memnon sent his wife and children to the king, to keep them safe and to win his trust.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 1,
+                "locator": "17.23.5–6"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Lendering argues that Memnon's aim was to win time. While he held Halicarnassus the Macedonians could not safely go east, Darius could raise a new army, and with the Persian fleet at sea Memnon could take the garrison off whenever he chose. Briant counts the long resistance at Halicarnassus among the signs that Persian defeat in battle did not bring a quick collapse of the empire. Caria's ruling family was divided: Ada, daughter of Hecatomnus, had been driven from power by Pixodarus, after whose death the Persian king sent Orontobates to rule Caria, and she met Alexander on his march, offered him her fortress of Alinda and adopted him as her son.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Lendering argues that Memnon’s aim was to win time.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "While he held Halicarnassus the Macedonians could not safely go east, Darius could raise a new army, and with the Persian fleet at sea Memnon could take the garrison off whenever he chose.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1.23"
+            "text": "Briant counts the long resistance at Halicarnassus among the signs that Persian defeat in battle did not bring a quick collapse of the empire.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.24"
+            "text": "Caria’s ruling family was divided: Ada, daughter of Hecatomnus, had been driven from power by Pixodarus, after whose death the Persian king sent Orontobates to rule Caria, and she met Alexander on his march, offered him her fortress of Alinda and adopted him as her son.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 1,
+                "locator": "17.24.2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Alexander needed the city to carry out the strategy he had chosen when he gave up his fleet: to deny the Persian navy its harbours. Memnon needed only to hold out for as long as the siege served Darius. Lendering judges that Alexander must have understood that he would lose whatever the outcome: he could take the city only at heavy cost, while the defenders could leave before their losses grew too great.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20"
+            "text": "Alexander needed the city to carry out the strategy he had chosen when he gave up his fleet: to deny the Persian navy its harbours.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Memnon needed only to hold out for as long as the siege served Darius.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Lendering judges that Alexander must have understood that he would lose whatever the outcome: he could take the city only at heavy cost, while the defenders could leave before their losses grew too great.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Arrian says the city's position was naturally strong and that Memnon had made good whatever it lacked; Lendering adds that the walls were recently built and designed against siege engines. A deep ditch ran in front of the walls. Arrian names a gate toward Mylasa, the side of the city toward Myndus, a citadel facing Mylasa, a triple gate, and two strongholds that held out after the city fell: one on the island called Arconnesus and another called Salmacis. Triremes in the harbour supported the defence.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20–23"
+            "text": "Arrian says the city’s position was naturally strong and that Memnon had made good whatever it lacked; Lendering adds that the walls were recently built and designed against siege engines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A ditch, which Arrian puts at about thirty cubits wide and fifteen deep, ran in front of the walls.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
+          },
+          {
+            "text": "Arrian names a gate toward Mylasa, the side of the city toward Myndus, a citadel facing Mylasa, a triple gate, and two strongholds that held out after the city fell: one on the island called Arconnesus and another called Salmacis.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20–23"
+              }
+            ]
+          },
+          {
+            "text": "Triremes in the harbour supported the defence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Memnon held the city with many Greek mercenaries and Persian troops, alongside Orontobates, the Persian ruler of Caria; Diodorus names two Athenian exiles, Ephialtes and Thrasybulus, among the commanders. Alexander brought the shield-bearing guards, the Companion cavalry, the infantry brigades of Amyntas, Perdiccas and Meleager, the archers and the Agrianians; Diodorus says his siege engines and supplies came by sea. The sources' figures for losses are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20, 1.23"
+            "text": "Memnon held the city with many Greek mercenaries and Persian troops, alongside Orontobates, the Persian ruler of Caria; Diodorus names two Athenian exiles, Ephialtes and Thrasybulus, among the commanders.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 1,
+                "locator": "17.25.6"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.24–25"
+            "text": "Alexander brought the shield-bearing guards, the Companion cavalry, the infantry brigades of Amyntas, Perdiccas and Meleager, the archers and the Agrianians; Diodorus says his siege engines and supplies came by sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 1,
+                "locator": "17.24.1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Alexander camped close to the city, Arrian says, as if he expected a long siege. On the first day a sortie at the Mylasa gate was driven back. A few days later he took a strong force round to the Myndus side, both to inspect the walls and to take Myndus, whose people had offered to surrender by night. No one opened the gates; he had brought no engines or ladders, a tower his men undermined fell without opening a breach, and reinforcements arrived from Halicarnassus by sea, so he returned to the siege.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20"
+            "text": "Alexander camped about five stades from the city, Arrian says, as if he expected a long siege.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
+          },
+          {
+            "text": "On the first day a sortie at the Mylasa gate was driven back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
+          },
+          {
+            "text": "A few days later he took a strong force round to the Myndus side, both to inspect the walls and to take Myndus, whose people had offered to surrender by night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
+          },
+          {
+            "text": "No one opened the gates; he had brought no engines or ladders, a tower his men undermined fell without opening a breach, and reinforcements arrived from Halicarnassus by sea, so he returned to the siege.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Macedonians filled the ditch and brought up siege towers. A night sortie to burn them was beaten off. Then two drunken soldiers of Perdiccas's brigade attacked the wall alone; the fighting that followed nearly carried the city, because two towers and the wall between them were already down. The defenders built a crescent-shaped brick wall behind the breach, and when Alexander brought his engines against it, they sallied again and burned part of a shed and of a tower. A few days later came the largest sortie, through the breach and through the triple gate at once.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20–22"
+            "text": "The Macedonians filled the ditch and brought up siege towers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 1,
+                "locator": "17.24.4"
+              }
+            ]
+          },
+          {
+            "text": "A night sortie to burn them was beaten off, with about a hundred and seventy of the enemy killed, among them the deserter Neoptolemus, against sixteen Macedonians killed and three hundred wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              }
+            ]
+          },
+          {
+            "text": "Then two drunken soldiers of Perdiccas’s brigade attacked the wall alone; the fighting that followed nearly carried the city, because two towers and the wall between them were already down.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.21"
+              },
+              {
+                "source": 1,
+                "locator": "17.25.5"
+              }
+            ]
+          },
+          {
+            "text": "The defenders built a crescent-shaped brick wall behind the breach, and when Alexander brought his engines against it, they sallied again and burned part of a shed and of a tower.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.21"
+              }
+            ]
+          },
+          {
+            "text": "A few days later came the largest sortie, through the breach and through the triple gate at once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Memnon's choices were active defence, with repeated sorties against the engines and a new wall behind each breach, and in the end evacuation. Alexander's were to try Myndus, to press the siege with engines, and, at the moment the city seemed about to fall, to call his army back. Arrian says he did so to see whether the Halicarnassians would offer to surrender, because he still wished to save their city. After it fell he chose not to besiege the strongholds, judging them of little use to the defenders now that he held the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.22–23"
+            "text": "Memnon’s choices were active defence, with repeated sorties against the engines and a new wall behind each breach, and in the end evacuation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.21–23"
+              },
+              {
+                "source": 1,
+                "locator": "17.24.5"
+              },
+              {
+                "source": 1,
+                "locator": "17.25.2"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.25–27"
+            "text": "Alexander’s were to try Myndus, to press the siege with engines, and, at the moment the city seemed about to fall, to call his army back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20–22"
+              }
+            ]
+          },
+          {
+            "text": "Arrian says he did so to see whether the Halicarnassians would offer to surrender, because he still wished to save their city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
+          },
+          {
+            "text": "After it fell he chose not to besiege the strongholds, judging them of little use to the defenders now that he held the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The great sortie failed. At the breach the defenders were driven back by men round Alexander and by stones from the engines; at the triple gate a bridge over the ditch broke under the fleeing crowd, and the gates were shut too early in a panic, leaving many outside. Diodorus describes the same crisis as a sortie led by Ephialtes that drove the Macedonians back under fire from a tall wooden tower until older veterans, exempt from the fighting, closed ranks and killed him. Orontobates and Memnon then decided they could not hold out, fired their own siege tower, the magazines and the houses near the wall, and withdrew.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.22–23"
+            "text": "The great sortie failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.26–27"
+            "text": "At the breach the defenders were driven back by men round Alexander and by stones from the engines; at the triple gate a bridge over the ditch broke under the fleeing crowd, and the gates were shut too early in a panic, leaving many outside.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
+          },
+          {
+            "text": "Arrian counts about a thousand of the defenders killed and about forty of Alexander’s men, among them the bodyguard Ptolemy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.22"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus describes the same crisis as a sortie of two thousand picked men led by Ephialtes that drove the Macedonians back under fire from a wooden tower a hundred cubits high, until older veterans, exempt from the fighting, closed ranks and killed him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.26.1–7"
+              },
+              {
+                "source": 1,
+                "locator": "17.27.1–3"
+              }
+            ]
+          },
+          {
+            "text": "Orontobates and Memnon then decided they could not hold out, fired their own siege tower, the magazines and the houses near the wall, and withdrew.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 1,
+                "locator": "17.27.5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Alexander entered the burning city that night and killed those still setting fires, but ordered that Halicarnassians found in their houses be spared. Arrian says he razed the city, left the strongholds under watch with a garrison under Ptolemy, and made Ada ruler of all Caria. In Diodorus, Memnon left his best men in the citadel with supplies and shipped the rest of the army and the stores to Cos, and Alexander walled the citadel off with a wall and trench.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.23"
+            "text": "Alexander entered the burning city that night and killed those still setting fires, but ordered that Halicarnassians found in their houses be spared.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.27"
+            "text": "Arrian says he razed the city, left three thousand Greek foot and two hundred horse under Ptolemy to watch the strongholds and the rest of Caria, and made Ada ruler of all Caria.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              }
+            ]
+          },
+          {
+            "text": "In Diodorus, Memnon left his best men in the citadel with supplies and shipped the rest of the army and the stores to Cos, and Alexander walled the citadel off with a wall and trench.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.27.5–6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Before winter Alexander sent the newly married Macedonians home from Caria and marched along the coast into Lycia and Pamphylia to take its harbours. Lendering says that Alexander and his generals must now have decided to go on to Phoenicia, so that no enemy fleet could again enter the Aegean. The Persian fleet was still at sea: Diodorus says Memnon took Chios and the cities of Lesbos and alarmed Euboea, until he fell ill and died.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.24"
+            "text": "Before winter Alexander sent the newly married Macedonians home from Caria and marched along the coast into Lycia and Pamphylia to take its harbours.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Lendering says that Alexander and his generals must now have decided to go on to Phoenicia, so that no enemy fleet could again enter the Aegean.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.29"
+            "text": "The Persian fleet was still at sea: Diodorus says Memnon, with three hundred ships, took Chios and the cities of Lesbos and alarmed Euboea, until he fell ill and died.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.29.1–4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A defender who controls the sea can treat a city as something to be spent for time. Memnon gave up Halicarnassus only when holding it no longer paid, and took much of his force away by sea. Alexander won the city and lost months, which is why the next step was to take the Persian fleet's bases one by one along the coast.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "A defender who controls the sea can treat a city as something to be spent for time.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1.20, 1.24"
+            "text": "Memnon gave up Halicarnassus only when holding it no longer paid, and took much of his force away by sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 1,
+                "locator": "17.27.5"
+              }
+            ]
+          },
+          {
+            "text": "Alexander won the city and lost months, which is why the next step was to take the Persian fleet’s bases one by one along the coast.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.24"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Lendering says the ancient sources present the siege as a victory, but that Alexander must have known better, and notes that after one failed attack he had to ask for a truce to recover his dead, something he never did again. Diodorus records that request and says Memnon granted it against the advice of Ephialtes and Thrasybulus; Arrian does not mention it. The accounts of the evacuation differ: Arrian sends the defenders to the island and to Salmacis, Diodorus to the citadel and to Cos. Arrian has Neoptolemus, a Macedonian deserter, die fighting for the Persians in a sortie, while Diodorus has an officer of that name die among the Macedonians at the gates.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Lendering says the ancient sources present the siege as a victory, but that Alexander must have known better, and notes that after one failed attack he had to ask for a truce to recover his dead, something he never did again.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.25, 17.27"
+            "text": "Diodorus records that request and says Memnon granted it against the advice of Ephialtes and Thrasybulus; Arrian does not mention it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.25.6"
+              },
+              {
+                "source": 0,
+                "locator": "1.21"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "1.20, 1.23"
+            "text": "The accounts of the evacuation differ: Arrian sends the defenders to the island and to Salmacis, Diodorus to the citadel and to Cos.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.23"
+              },
+              {
+                "source": 1,
+                "locator": "17.27.5"
+              }
+            ]
+          },
+          {
+            "text": "Arrian has Neoptolemus, a Macedonian deserter, die fighting for the Persians in a sortie, while Diodorus has an officer of that name die among the Macedonians at the gates.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20"
+              },
+              {
+                "source": 1,
+                "locator": "17.25.5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Arrian gives the fullest account of the siege, from Ptolemy, who served in it. Diodorus gives the Persian command, the truce and the sortie of Ephialtes. Lendering's survey sets out Memnon's strategy of delay and doubts the ancient verdict of victory. Briant's article in the Encyclopaedia Iranica places Halicarnassus in the Persian resistance that followed the Granicus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "1.20–24"
+            "text": "Arrian’s Anabasis 1.20–24, in Chinnock’s translation, gives the fullest account of the siege, from Ptolemy, who served in it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "1.20–24"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "17.23–29"
+            "text": "Diodorus 17.22–29, in the Loeb translation on LacusCurtius, gives the Persian command, the truce and the sortie of Ephialtes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "17.22–29"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Lendering’s survey sets out Memnon’s strategy of delay and doubts the ancient verdict of victory, and Briant’s article in the Encyclopaedia Iranica places Halicarnassus in the Persian resistance that followed the Granicus.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -912,255 +2083,625 @@
       {
         "title": "Issus (333 BCE)",
         "url": "https://www.livius.org/articles/battle/issus/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Issus (2)",
         "url": "https://www.livius.org/articles/battle/issus/issus-2/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Issus (3)",
         "url": "https://www.livius.org/articles/battle/issus/issus-3/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Arrian, Anabasis of Alexander 2.6–11 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_II/Chapter_VI",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Polybius, Histories 12.17–22 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/12%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.17–39 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17B%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the Granicus the only organized Persian resistance in the west was the fleet under Memnon and Pharnabazus, largely made up of Phoenician ships. In autumn 333 BCE Alexander entered Cilicia through the Cilician Gate, aiming at the Phoenician ports.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the Granicus the only organized Persian resistance in the west was the fleet under Memnon and Pharnabazus, largely made up of Phoenician ships.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Diodorus says that Memnon’s death relieved Alexander of his fear of a war carried into Macedonia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "17.31.3–4"
+              }
+            ]
+          },
+          {
+            "text": "In the autumn, Livius says, Alexander entered Cilicia through the Cilician Gate, aiming at the Phoenician ports.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Darius III raised a large royal army, recalling Greek mercenaries from the Aegean, and marched from Babylonia into Syria. Livius reconstructs his plan as defeating Alexander on the plains of Cilicia or northern Syria and then using the fleet to cut off his retreat.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Darius III raised a large royal army, recalling Greek mercenaries from the Aegean, and marched from Babylonia into Syria with his wife, children and mother.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "17.31.1–2"
+              }
+            ]
+          },
+          {
+            "text": "Livius reconstructs his plan as defeating Alexander on the plains of Cilicia or northern Syria and then using the fleet to cut off his retreat.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Diodorus says Darius sent his baggage and non-combatants to Damascus to make his army mobile.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "17.32.3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Arrian has the Macedonian exile Amyntas urge Darius to stay on the broad plain near Sochi, where his numbers and cavalry would count. Darius, reading Alexander's delays in Cilicia as reluctance to fight, crossed the Amanus by the Amanian Gate instead and came down behind him at Issus, where his troops killed the sick Macedonians left there.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.6–7"
+            "text": "Arrian has the Macedonian deserter Amyntas urge Darius to stay on the broad plain near Sochi, where his numbers and cavalry would count.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.6"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Darius, reading Alexander’s delays in Cilicia as reluctance to fight, crossed the Amanus by the Amanian Gate instead and came down behind him at Issus, where his troops killed the sick Macedonians left there.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.6–7"
+              }
+            ]
+          },
+          {
+            "text": "Arrian has Alexander tell his officers that the god had led Darius out of the open plain into a narrow place where his numbers would be useless.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies met on the narrow coastal strip between the Amanus mountains and the Gulf of Issus, at the river Pinarus south of Issus, which Livius identifies with the modern Payas. Only the beach suited cavalry, and rain had made the banks slippery. Callisthenes, as reported by Polybius, put the width of the plain at about fourteen stades.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The armies met on the narrow coastal strip between the Amanus mountains and the Gulf of Issus, at the river Pinarus south of Issus, which Livius identifies with the modern Payas.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.7"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Only the beach suited cavalry, and Livius says rain had made the banks slippery.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "2.8"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "12.17"
+            "text": "Callisthenes, as reported by Polybius, put the width of the plain between the sea and the hills at no more than fourteen stades.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "12.17.4"
+              }
+            ]
+          },
+          {
+            "text": "Arrian says the riverbank was in many places steep, and that Darius built stockades where it seemed easier to climb.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Darius took the centre, as Persian kings customarily did, with Greek mercenaries facing the phalanx and kardakes on either side. Alexander led the Companions on the right; Parmenion commanded the left by the sea, ordered not to lose contact with it so that the army could not be outflanked. The ancient totals for Darius's army are not credible, and Polybius showed that even Callisthenes's figures could not fit the ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.8"
+            "text": "Darius took the centre, as Persian kings customarily did, with Greek mercenaries facing the phalanx and the Cardaces on either side.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.8"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Alexander led the Companions on the right; Parmenion commanded the left by the sea, ordered not to lose contact with it so that the army could not be outflanked.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.8"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "12.18–21"
+            "text": "Arrian gives Darius thirty thousand Greek mercenaries and sixty thousand Cardaces and says the whole army was said to number about six hundred thousand; Diodorus gives over four hundred thousand foot and a hundred thousand horse.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.8"
+              },
+              {
+                "source": 5,
+                "locator": "17.31.2"
+              }
+            ]
+          },
+          {
+            "text": "Polybius showed that Callisthenes’s own figures, thirty thousand cavalry and thirty thousand mercenaries for Darius and forty-two thousand foot and five thousand horse for Alexander, could not fit the ground he described.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "12.18–21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Darius sent cavalry and light infantry across the river to screen his deployment, then recalled them and massed most of his horse on his right by the sea. Troops on the foothills on his left overlapped Alexander's right. Alexander moved the Thessalians behind the phalanx to his left unseen, strengthened his right with two Companion squadrons, and drove the troops on the hill back with Agrianians and archers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.8–9"
+            "text": "Darius sent about thirty thousand cavalry and twenty thousand light infantry across the river to screen his deployment, then recalled them and massed most of his horse on his right by the sea.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.8"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Troops on the foothills on his left overlapped Alexander’s right.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.8"
+              }
+            ]
+          },
+          {
+            "text": "Alexander moved the Thessalians behind the phalanx to his left unseen, strengthened his right with two Companion squadrons, and drove the troops on the hill back with Agrianians and archers, leaving three hundred horsemen to watch them.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Alexander confirmed that Darius was behind him by sending a ship along the coast, recrossed the pass by night and unfolded the column into line as the plain widened. Livius dates the battle to 5 or 6 November 333 BCE, from a Babylonian record of an eclipse and the marching time; Arrian gives the Athenian month Maimacterion. The Macedonians advanced slowly until they were within missile range; then Alexander charged across the river on the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.7–8, 2.10–11"
+            "text": "Alexander confirmed that Darius was behind him by sending a thirty-oared ship along the coast, recrossed the pass by night and unfolded the column into line as the plain widened.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.7–8"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Livius, from a Babylonian record of an eclipse and the marching time, puts the battle early in November; Arrian gives the Athenian month Maimacterion and the archon Nicostratus.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "2.11"
+              }
+            ]
+          },
+          {
+            "text": "The Macedonians advanced slowly until they were within missile range; then Alexander charged across the river on the right.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Darius chose to leave the open plain for the narrow coast, and then to fight on the defensive behind the river, building stockades where the banks were easiest to climb; Arrian reads this as a loss of nerve. Alexander chose to turn back and attack at once rather than let Darius hold his line of communications.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.6, 2.10"
+            "text": "Darius chose to leave the open plain for the narrow coast, and then to fight on the defensive behind the river; Arrian reads the stockades as a loss of nerve.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.6"
+              },
+              {
+                "source": 3,
+                "locator": "2.10"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Alexander chose to turn back and attack at once rather than let Darius hold his line of communications.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.7–8"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Diodorus says that when the scouts reported Darius thirty stades away, Alexander saw a god-given chance to destroy the Persian power in a single victory.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "17.33.1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Persian left broke as soon as Alexander's charge reached it. In the centre the phalanx, disordered by the riverbed, opened a gap that Darius's Greek mercenaries attacked hard, and Ptolemy son of Seleucus fell there. On the seaward wing Persian cavalry under Nabarzanes pressed the Thessalians and allied Greek horse back toward the river. Alexander's victorious right then wheeled against the mercenaries' flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.10–11"
+            "text": "The Persian left broke as soon as Alexander’s charge reached it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.10"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In the centre the phalanx, disordered by the riverbed, opened a gap that Darius’s Greek mercenaries attacked hard, and Ptolemy son of Seleucus fell there with about a hundred and twenty other Macedonians of note.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.10"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the seaward wing Persian cavalry crossed the river and pressed the Thessalians hard; Livius names their commander as Nabarzanes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Alexander’s victorious right then wheeled against the mercenaries’ flank.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Darius fled, first in his chariot and then on horseback, leaving his shield, mantle and bow; the Persian cavalry broke once it learned of his flight, and many were trampled in the narrow roads. Alexander pursued until dark. The camp fell with Darius's mother, wife and children, and Parmenion was sent to seize the treasure and baggage at Damascus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.11"
+            "text": "Darius fled, first in his chariot and then on horseback, leaving his shield, mantle and bow; the Persian cavalry broke once it learned of his flight, and many were trampled in the narrow roads.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Alexander pursued until dark.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 5,
+                "locator": "17.37.1–2"
+              }
+            ]
+          },
+          {
+            "text": "Arrian puts the Persian dead at about a hundred thousand, among them more than ten thousand cavalry, and Diodorus at over a hundred thousand foot and ten thousand horse, against three hundred Macedonian foot and a hundred and fifty horse.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 5,
+                "locator": "17.36.6"
+              }
+            ]
+          },
+          {
+            "text": "The camp fell with Darius’s mother, wife and children and three thousand talents, and Parmenion was sent to seize the treasure and baggage at Damascus.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 5,
+                "locator": "17.36.2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Phoenicia and Egypt were left largely unprotected, with Tyre and Gaza the main exceptions. Darius wrote offering alliance and a ransom for his family; Alexander replied with grievances and demanded recognition as king of Asia. Darius raised a new army, which Alexander met at Gaugamela less than two years later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Phoenicia and Egypt were left largely unprotected, with Tyre and Gaza the main exceptions.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "17.39"
+            "text": "Darius wrote offering alliance and a ransom for his family; Livius says Alexander replied with grievances and demanded recognition as king of Asia, while Diodorus has Darius offer all Asia west of the Halys and Alexander hide the real letter from his council.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "17.39.1–2"
+              }
+            ]
+          },
+          {
+            "text": "Darius raised a new army, which Alexander met at Gaugamela less than two years later.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "17.39.3–4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Narrow ground can cancel a numerical advantage, and a commander who leaves open country for a cramped field gives up his main asset. Where authority is concentrated in one person, an attack aimed at his position can decide the battle. Livius calls Issus Alexander's personal triumph, the point after which he rather than Parmenion clearly directed the war.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.6–7"
+            "text": "Narrow ground can cancel a numerical advantage, and a commander who leaves open country for a cramped field gives up his main asset.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.6–7"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Where authority is concentrated in one person, an attack aimed at his position can decide the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 5,
+                "locator": "17.33.5"
+              },
+              {
+                "source": 5,
+                "locator": "17.34.7"
+              }
+            ]
+          },
+          {
+            "text": "Livius calls Issus Alexander’s personal triumph, the point after which he rather than Parmenion clearly directed the war.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The identification of the Pinarus is not certain. Polybius criticized Callisthenes's account because its numbers and frontages could not fit the ground. Arrian has Darius flee as soon as his left broke; Diodorus describes fighting around his chariot and a change to a second chariot, which Livius reads as a sign that he did not mean to abandon the battle. Livius's detailed reconstruction rests partly on his own estimates of timing and archery.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The identification of the Pinarus is not certain.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Polybius criticized Callisthenes’s account because its numbers and frontages could not fit the ground, and because it had cavalry charge across a river it had just described as steep-banked.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "12.17–22"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Arrian has Darius flee as soon as his left broke; Diodorus describes fighting around his chariot and a change to a second chariot, which Livius reads as a sign that he did not mean to abandon the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              },
+              {
+                "source": 5,
+                "locator": "17.34.2–7"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "2.11"
-          },
-          {
-            "source": 4,
-            "locator": "12.17–22"
-          },
-          {
-            "source": 5,
-            "locator": "17.34"
+            "text": "Livius’s detailed reconstruction rests partly on his own estimates of timing and archery.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Arrian's narrative is compared with Diodorus and with Polybius's critique of Callisthenes. Arrian credits Ptolemy son of Lagus, who rode with Alexander, for the story that the pursuers crossed a ravine filled with bodies. Livius's three-part reconstruction also draws on Curtius Rufus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "2.11"
+            "text": "Arrian’s Anabasis 2.6–11, in Chinnock’s translation, is compared with Diodorus 17.31–39 and with Polybius’s critique of Callisthenes in book 12, both in the Loeb translation on LacusCurtius.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.6–11"
+              },
+              {
+                "source": 5,
+                "locator": "17.31–39"
+              },
+              {
+                "source": 4,
+                "locator": "12.17–22"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "12.17"
+            "text": "Arrian credits Ptolemy son of Lagus, who rode with Alexander, for the story that the pursuers crossed a ravine filled with bodies.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "2.11"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "17.32–37"
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Livius’s three-part reconstruction also draws on Curtius Rufus.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       }
@@ -1220,281 +2761,692 @@
       {
         "title": "The siege of Tyre (332 BCE), with Curtius Rufus 4.4.10–21 (trans. J. Yardley)",
         "url": "https://www.livius.org/articles/battle/tyre-332-bce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Alexander 2.7",
         "url": "https://www.livius.org/articles/person/alexander-the-great/alexander-2.7/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Arrian, Anabasis of Alexander 2.15–24 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_II/Chapter_XV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.40–46 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17C%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Alexander 24–25 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander%2A/4.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Alexander the Great — Pierre Briant",
         "url": "https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/",
-        "publisher": "Encyclopaedia Iranica"
+        "publisher": "Encyclopaedia Iranica",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Issus Alexander did not pursue Darius but moved down the Levantine coast. Byblos and Sidon submitted, and Tyrian envoys met him on the march to say that their city would do whatever he commanded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.15"
+            "text": "After Issus Alexander did not pursue Darius but moved down the Levantine coast.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "17.40.2"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Byblos and Sidon submitted, and Tyrian envoys met him on the march to say that their city would do whatever he commanded.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.15"
+              }
+            ]
+          },
+          {
+            "text": "Their king Azemilcus was away with the Persian fleet.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Persian fleet still controlled the Aegean and the Hellespont, threatening Alexander's communications, and its crews came largely from the Phoenician cities. Taking those cities would deprive the fleet of its bases and its men.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Persian fleet still controlled the Aegean and the Hellespont, threatening Alexander’s communications, and its crews came largely from the Phoenician cities.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.17"
+            "text": "Taking those cities would deprive the fleet of its bases and its men.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "2.17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Arrian gives Alexander a speech arguing that Egypt and Babylon could not safely be attempted while Persia held the sea, and that taking Tyre would bring the Phoenician fleet and Cyprus over to him. Livius regards the siege as strategically unnecessary and its cause as religious: Tyre refused Alexander the right to sacrifice to its god Melqart, whom the Greeks identified with Heracles, and Arrian has the Tyrians refuse to admit any Persian or Macedonian into the city. Diodorus gives the Tyrians' own reasons: to keep faith with Darius and earn his gratitude, to tie Alexander down in a long siege while the king prepared, and confidence in their island, their forces and help from their colonists at Carthage. He has Alexander resolve to take any risk rather than let the army be held in contempt by a single city.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.16–17"
+            "text": "Arrian gives Alexander a speech arguing that Egypt and Babylon could not safely be attempted while Persia held the sea, and that taking Tyre would bring the Phoenician fleet and Cyprus over to him.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.17"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius regards the siege as strategically unnecessary and its cause as religious: Tyre refused Alexander the right to sacrifice to its god Melqart, whom the Greeks identified with Heracles, and Arrian has the Tyrians refuse to admit any Persian or Macedonian into the city.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "2.15–16"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.40"
+            "text": "Diodorus gives the Tyrians’ own reasons: to keep faith with Darius and earn his gratitude, to tie Alexander down in a long siege while the king prepared, and confidence in their island, their forces and help from their colonists at Carthage.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.40.3"
+              }
+            ]
+          },
+          {
+            "text": "He has Alexander resolve to take any risk rather than let the army be held in contempt by a single city.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.40.4"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Tyre stood on an island, walled high on every side. Arrian says the strait was shallow and muddy near the mainland and about three fathoms deep beside the city. The city had two harbours, one facing north toward Sidon and one facing south toward Egypt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.18, 2.20"
+            "text": "Tyre stood on an island, walled high on every side; Diodorus puts it four furlongs from the coast, and Arrian says the walls facing the mole were about a hundred and fifty feet high.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.18"
+              },
+              {
+                "source": 2,
+                "locator": "2.21"
+              },
+              {
+                "source": 3,
+                "locator": "17.40.4"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Arrian says the strait was shallow and muddy near the mainland and about three fathoms deep beside the city.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.18"
+              }
+            ]
+          },
+          {
+            "text": "The city had two harbours, one facing north toward Sidon and one facing south toward Egypt.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Alexander had his field army and engineers, but at first too few ships; Arrian says Tyre still had the advantage at sea. The Tyrian king Azemilcus was away with the Persian fleet. Later, Phoenician and Cypriot squadrons and engineers joined Alexander.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.15, 2.18, 2.20–21"
+            "text": "Alexander had his field army and engineers, but at first too few ships; Arrian says Tyre still had the advantage at sea, and Diodorus gives it eighty triremes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.18"
+              },
+              {
+                "source": 3,
+                "locator": "17.41.1"
+              }
+            ]
+          },
+          {
+            "text": "Later about eighty Phoenician ships from Aradus, Byblos and Sidon and about a hundred and twenty from the kings of Cyprus joined Alexander, with engineers from Cyprus and Phoenicia.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20–21"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch credits him with two hundred triremes in the siege.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "24.5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Alexander began a mole from the mainland, built of stone and timber with stakes driven into the mud. Near the city the workers came under missile fire from the walls and attack from Tyrian triremes, so two towers carrying engines, hung with hides against fire, were raised on the mole.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.18"
+            "text": "Alexander began a mole from the mainland, built of stone and timber with stakes driven into the mud; Diodorus says he demolished Old Tyre for stone and made the mole two plethra wide.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.18"
+              },
+              {
+                "source": 3,
+                "locator": "17.40.5"
+              }
+            ]
+          },
+          {
+            "text": "Near the city the workers came under missile fire from the walls and attack from Tyrian triremes, so two towers carrying engines, hung with hides against fire, were raised on the mole.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.18"
+              },
+              {
+                "source": 3,
+                "locator": "17.42.1–2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Livius dates the siege from January to July 332 BCE. A Tyrian fireship burned the first towers, and Alexander widened the mole and went to Sidon for ships. Diodorus adds that as the mole advanced the Tyrians sent part of their women and children to Carthage, that a gale wrecked part of the mole and Alexander rebuilt it with whole trees to break the waves, and that the defenders' engineers met each attack with new devices: spinning wheels to deflect missiles, padded hides to absorb stones, barbed tridents and nets to drag men from the siege bridges, and heated sand poured on the attackers. Plutarch records that during the siege Alexander led a raid against the Arabs of the Antilibanus. With the Phoenician and Cypriot squadrons Alexander blockaded both harbours, cleared stones dropped in the approaches and brought ship-mounted engines against the walls. Arrian dates the fall to the Athenian month Hecatombaeon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A Tyrian fireship burned the first towers, and Alexander widened the mole and went to Sidon for ships.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Diodorus adds that as the mole advanced the Tyrians sent part of their women and children to Carthage, and that a gale wrecked part of the mole, which Alexander rebuilt with whole trees to break the waves.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.41.1–2"
+              },
+              {
+                "source": 3,
+                "locator": "17.42.5–7"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.19–24"
+            "text": "The defenders’ engineers met each attack with new devices: spinning wheels to deflect missiles, padded hides to absorb stones, barbed tridents and nets to drag men from the siege bridges, and heated sand poured on the attackers.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.43.1"
+              },
+              {
+                "source": 3,
+                "locator": "17.43.7–10"
+              },
+              {
+                "source": 3,
+                "locator": "17.44.1–4"
+              },
+              {
+                "source": 3,
+                "locator": "17.45.3–4"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.41–45"
+            "text": "During the siege Alexander led a raid into the Antilibanus, which Arrian says took ten days and Plutarch tells as an adventure among the Arabs there.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20"
+              },
+              {
+                "source": 4,
+                "locator": "24.10–14"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "24"
+            "text": "With the Phoenician and Cypriot squadrons Alexander blockaded both harbours, cleared stones dropped in the approaches and brought ship-mounted engines against the walls.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20–22"
+              }
+            ]
+          },
+          {
+            "text": "Diodorus and Plutarch both give the siege seven months, and Arrian dates the fall to the Athenian month Hecatombaeon.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.46.5"
+              },
+              {
+                "source": 4,
+                "locator": "24.5"
+              },
+              {
+                "source": 2,
+                "locator": "2.24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Alexander's decisive choice was to accept that the city could not be taken from the land alone and to assemble a fleet. Diodorus says that after one assault was beaten back his first impulse was to abandon the siege and march to Egypt, and that he changed his mind because it would be a disgrace to leave the Tyrians the glory, with only Amyntas son of Andromenes supporting him. The Tyrians chose to defend the city rather than admit a Macedonian presence, a choice Arrian presents as caution while the outcome of the war was still uncertain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.16, 2.19"
+            "text": "Alexander’s decisive choice was to accept that the city could not be taken from the land alone and to assemble a fleet.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.19"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.45"
+            "text": "Diodorus says that after one assault was beaten back his first impulse was to abandon the siege and march to Egypt, and that he changed his mind because it would be a disgrace to leave the Tyrians the glory, with only Amyntas son of Andromenes supporting him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.45.7"
+              }
+            ]
+          },
+          {
+            "text": "The Tyrians chose to defend the city rather than admit a Macedonian presence, a choice Arrian presents as caution while the outcome of the war was still uncertain.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.16"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The ships of Aradus, Byblos and Sidon left the Persian fleet when their cities submitted, and the kings of Cyprus followed, giving Alexander command of the sea. The Tyrians declined battle and blocked their harbour mouths, and a midday sortie against the Cypriot ships was beaten back. Engines on ships then broke the wall facing Egypt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.20–22"
+            "text": "The ships of Aradus, Byblos and Sidon left the Persian fleet when their cities submitted, and the kings of Cyprus followed, giving Alexander command of the sea.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Tyrians declined battle and blocked their harbour mouths, and a midday sortie against the Cypriot ships was beaten back.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20–22"
+              }
+            ]
+          },
+          {
+            "text": "Engines on ships then broke the wall facing Egypt.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.22–23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Hypaspists under Admetus and Coenus's battalion crossed from ships into the breach while the fleets forced both harbours; resistance ended at the shrine of Agenor. Plutarch says Alexander ordered the last day of the month to be counted as an earlier date so that his seer's prediction of capture within the month could still come true, and that the assault grew so fierce that troops left in camp ran to join it. Diodorus has Alexander cross to the wall by a bridge from a siege tower while a ram breached it elsewhere, and the Tyrians fight on behind barricades in the streets. Arrian says the Macedonians were enraged by the length of the siege and by the Tyrians' killing of captured Macedonians on the walls. Those who had taken refuge in the temple of Heracles, including King Azemilcus and Carthaginian envoys, were spared. The rest were killed or sold into slavery, and both Curtius and Diodorus report crucifixions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "2.23–24"
+            "text": "Hypaspists under Admetus and Coenus’s battalion crossed from ships into the breach while the fleets forced both harbours; resistance ended at the shrine of Agenor.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.23–24"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "4.4.10–21"
+            "text": "Plutarch says Alexander ordered the last day of the month to be counted as the twenty-eighth rather than the thirtieth so that his seer’s prediction of capture within the month could still come true, and that the assault grew so fierce that troops left in camp ran to join it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "25.1–3"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.46"
+            "text": "Diodorus has Alexander cross to the wall by a bridge from a siege tower while a ram breached it elsewhere, and the Tyrians fight on behind barricades in the streets.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.46.2–3"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "25"
+            "text": "Arrian says the Macedonians were enraged by the length of the siege and by the Tyrians’ killing of captured Macedonians on the walls.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.24"
+              }
+            ]
+          },
+          {
+            "text": "Those who had taken refuge in the temple of Heracles, including King Azemilcus and Carthaginian envoys, were spared.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.24"
+              }
+            ]
+          },
+          {
+            "text": "Arrian counts about eight thousand Tyrians killed and about thirty thousand sold, against about four hundred Macedonians lost in the whole siege; Diodorus gives more than seven thousand killed, two thousand men crucified and more than thirteen thousand captives, and Curtius six thousand killed and two thousand crucified on the beach.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.24"
+              },
+              {
+                "source": 3,
+                "locator": "17.46.3–4"
+              },
+              {
+                "source": 0,
+                "locator": "Curtius 4.4.10–21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Tyrians had recalled their ships from the Aegean, as had the other Phoenician cities, ending the Persian naval offensive there; with Tyre fallen, the fleet had lost its Phoenician bases. Alexander sacrificed to Heracles in the city, and Diodorus says he installed a new king. The road south to Gaza and Egypt was open. Briant cites the seven-month siege as evidence that the Persian empire did not collapse after Issus: the coastal advance to Egypt was far from easy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Tyrians had recalled their ships from the Aegean, as had the other Phoenician cities, ending the Persian naval offensive there; with Tyre fallen, the fleet had lost its Phoenician bases.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.24"
+            "text": "Alexander sacrificed to Heracles in the city, and Diodorus says he installed a new king.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.24"
+              },
+              {
+                "source": 3,
+                "locator": "17.46.6"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.46"
+            "text": "The road south to Gaza and Egypt was open.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Briant cites the long siege as evidence that the Persian empire did not collapse after Issus: the coastal advance to Egypt was far from easy.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A navy can be defeated from the land by taking its ports, yet an island fortress could not be taken without ships. Engineering persistence mattered, and so did politics: the naval strength that decided the siege came from cities whose allegiance had changed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "A navy can be defeated from the land by taking its ports, yet an island fortress could not be taken without ships.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.17"
+              },
+              {
+                "source": 2,
+                "locator": "2.19"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.17, 2.20"
+            "text": "Engineering persistence mattered, and so did politics: the naval strength that decided the siege came from cities whose allegiance had changed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.20"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The motive for the siege is debated: Arrian presents a strategic argument, Livius stresses the refusal of the sacrifice, and Diodorus stresses Tyrian loyalty to Darius and hope of Carthaginian help. Diodorus and Plutarch fill the siege with omens: a sea monster stranded against the mole, Apollo's statue bound to its base so that the god could not desert to Alexander, and in Plutarch a dream of a satyr read as “Tyre is thine”. Diodorus kills Admetus in an earlier, failed assault; Arrian has him die leading the final one. Arrian, Curtius and Diodorus give different figures for those killed, crucified and enslaved, and they are not repeated here. Curtius reports that Sidonians serving with Alexander secretly carried many Tyrians to safety, which Arrian does not mention. Diodorus judges that Tyre endured the siege bravely rather than wisely.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "4.4.10–21"
+            "text": "The motive for the siege is debated: Arrian presents a strategic argument, Livius stresses the refusal of the sacrifice, and Diodorus stresses Tyrian loyalty to Darius and hope of Carthaginian help.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.17"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "17.40.3"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Diodorus and Plutarch fill the siege with omens: a sea monster stranded against the mole, Apollo’s statue bound to its base so that the god could not desert to Alexander, and in Plutarch a dream of a satyr read as “Tyre is thine”.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.41.5–8"
+              },
+              {
+                "source": 4,
+                "locator": "24.6–9"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.16–17, 2.24"
+            "text": "Diodorus kills Admetus in an earlier, failed assault; Arrian has him die leading the final one.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.45.6"
+              },
+              {
+                "source": 2,
+                "locator": "2.23"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "17.41, 17.45–46"
+            "text": "The figures for those killed, crucified and enslaved differ from source to source.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.24"
+              },
+              {
+                "source": 3,
+                "locator": "17.46.3–4"
+              },
+              {
+                "source": 0,
+                "locator": "Curtius 4.4.10–21"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "24–25"
+            "text": "Curtius reports that Sidonians serving with Alexander secretly carried many Tyrians to safety, fifteen thousand by his count, which Arrian does not mention.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Curtius 4.4.10–21"
+              },
+              {
+                "source": 2,
+                "locator": "2.24"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Diodorus judges that Tyre endured the siege bravely rather than wisely.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.46.5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Arrian gives the fullest narrative of the engineering and naval operations. Livius presents Curtius Rufus's account of the final assault and the reprisals, noting that Curtius drew on earlier Greek writers, and sets the siege in the wider Levantine campaign. Diodorus, in the Loeb translation on LacusCurtius, belongs to the same dramatising tradition as Curtius but alone gives the Tyrians' reasons for resisting and their counter-measures. Plutarch adds the omens and the last day of the siege; Pierre Briant's article in the Encyclopaedia Iranica places Tyre in the history of Persian resistance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Arrian’s Anabasis 2.15–24, in Chinnock’s translation, gives the fullest narrative of the engineering and naval operations.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "2.15–24"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius presents Curtius Rufus’s account of the final assault and the reprisals, noting that Curtius drew on earlier Greek writers, and sets the siege in the wider Levantine campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "Curtius 4.4.10–21"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "2.18–24"
+            "text": "Diodorus 17.40–46, in the Loeb translation on LacusCurtius, belongs to the same dramatising tradition as Curtius but alone gives the Tyrians’ reasons for resisting and their counter-measures.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "17.40–46"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Plutarch adds the omens and the last day of the siege; Pierre Briant’s article in the Encyclopaedia Iranica places Tyre in the history of Persian resistance.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "24–25"
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -1554,259 +3506,477 @@
       {
         "title": "Arrian, Anabasis of Alexander 2.25–27 (trans. E. J. Chinnock)",
         "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_II/Chapter_XXV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Alexander 2.7",
         "url": "https://www.livius.org/articles/person/alexander-the-great/alexander-2.7/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Curtius Rufus on Alexander killing Batis (4.6.26–29, trans. J. Yardley)",
         "url": "https://www.livius.org/sources/content/curtius-rufus/alexander-kills-batis/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
       },
       {
         "title": "Plutarch, Life of Alexander 25 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander%2A/4.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Diodorus Siculus, Library of History 17.48 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17C%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Alexander the Great — Pierre Briant",
         "url": "https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/",
-        "publisher": "Encyclopaedia Iranica"
+        "publisher": "Encyclopaedia Iranica",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Tyre fell, most of Palestinian Syria had submitted. Batis, the eunuch governing Gaza, refused; he had hired Arab mercenaries and laid in food for a long siege, confident that the city could not be stormed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25"
+            "text": "After Tyre fell, most of Palestinian Syria had submitted.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25"
+              }
+            ]
+          },
+          {
+            "text": "Batis, the eunuch governing Gaza, refused; he had hired Arab mercenaries and laid in food for a long siege, confident that the city could not be stormed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Gaza stood at the edge of the desert on the road from Phoenicia to Egypt. Darius meanwhile offered terms that Alexander rejected, and prepared for further war; Livius says Batis's resistance bought the king time to raise a new army. Diodorus describes Persian resistance elsewhere at the same time: Agis of Sparta, with Persian ships and money, won over most of Crete, and Persian officers who had escaped from Issus held cities for Darius or raised troops. Briant argues that this resistance has been underestimated: the advance from Issus to Egypt was far from easy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25–26"
+            "text": "Gaza stood at the edge of the desert, the last city on the road from Phoenicia to Egypt.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Darius meanwhile offered ten thousand talents for his family, all the land west of the Euphrates and his daughter in marriage; Alexander refused, and Darius prepared for further war.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "17.48"
+            "text": "Livius says Batis’s resistance bought the king time to raise a new army.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Diodorus describes Persian resistance elsewhere at the same time: Agis of Sparta, with Persian ships and money, won over most of Crete, and Persian officers who had escaped from Issus held cities for Darius or raised troops.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "17.48.1–6"
+              }
+            ]
+          },
+          {
+            "text": "Briant argues that this resistance has been underestimated: the advance from Issus to Egypt was far from easy.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Arrian says Alexander's engineers judged the wall impossible to take by force, and that he insisted because a success would alarm his enemies while a failure would discredit him before the Greeks and Darius. Prestige and the security of the road to Egypt both weighed in the decision.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26"
+            "text": "Arrian says Alexander’s engineers judged the wall impossible to take by force because of the height of the mound it stood on, and that he insisted because a success would alarm his enemies while a failure would discredit him before the Greeks and Darius.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
+          },
+          {
+            "text": "Prestige and the security of the road to Egypt both weighed in the decision.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25–26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Arrian places Gaza about twenty stades from the sea, across heavy sand, on a high mound surrounded by a strong wall. Livius describes a town on a steep hill with strong walls.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26"
+            "text": "Arrian places Gaza about twenty stades from the sea, across heavy sand, on a high mound surrounded by a strong wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Livius describes a town on a steep hill with strong walls.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Batis held the city with a garrison that included Arab mercenaries. Alexander had his field army, and the siege engines used at Tyre were brought up by sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25, 2.27"
+            "text": "Batis held the city with a garrison that included Arab mercenaries.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25"
+              },
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
+          },
+          {
+            "text": "Alexander had his field army, and the siege engines used at Tyre were brought up by sea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Alexander had a mound raised against the walls so that his engines could reach them, built highest against the southern wall, where an assault seemed easiest.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26"
-          },
-          {
-            "source": 1
+            "text": "Alexander camped where the wall seemed easiest to attack and had a mound raised against the walls so that his engines could reach them, built highest against the southern wall, where an assault seemed easiest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "During a sacrifice a bird dropped a stone on Alexander's head, which the seer Aristander read as a sign that the city would fall but that the king must take care that day. Plutarch tells the omen differently: a clod dropped by a bird struck Alexander's shoulder and the bird was caught in the cords of a siege engine. Fighting to relieve hard-pressed troops during a sortie, Alexander was struck in the shoulder by a catapult bolt that passed through his shield and breastplate. The mound was then extended round the city, miners undermined the walls, and the fourth assault succeeded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26–27"
+            "text": "During a sacrifice a bird dropped a stone on Alexander’s head, which the seer Aristander read as a sign that the city would fall but that the king must take care that day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Plutarch tells the omen differently: a clod dropped by a bird struck Alexander’s shoulder and the bird was caught in the cords of a siege engine.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25.4–5"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25"
+            "text": "Fighting to relieve hard-pressed troops during a sortie, Alexander was struck in the shoulder by a catapult bolt that passed through his shield and breastplate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
+          },
+          {
+            "text": "The mound was then extended round the city, two stades broad and two hundred and fifty feet high in Arrian’s figures, miners undermined the walls, and the fourth assault succeeded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Alexander's decision to besiege at all, against his engineers' judgement, is the central choice. Batis chose to resist rather than submit when the rest of the region had already done so.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25–26"
+            "text": "Alexander’s decision to besiege at all, against his engineers’ judgement, is the central choice.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Batis chose to resist rather than submit when the rest of the region had already done so.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Mining brought down sections of the wall. At the fourth assault the phalanx attacked from all sides, through the breaches and with ladders; Neoptolemus was first over the wall, and the gates were opened from within.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.27"
+            "text": "Mining brought down sections of the wall.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
+          },
+          {
+            "text": "At the fourth assault the phalanx attacked from all sides, through the breaches and with ladders; Neoptolemus was first over the wall, and the gates were opened from within.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The defenders fought on inside the city and were killed at their posts, and the women and children were sold into slavery. Curtius says Batis was brought to Alexander alive and that Alexander, in a rage, had him dragged round the city behind a chariot while still breathing, in imitation of Achilles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.27"
+            "text": "The defenders fought on inside the city and were killed at their posts, and the women and children were sold into slavery.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "4.6.26–29"
+            "text": "Curtius says Batis was brought to Alexander alive and that Alexander, in a rage, had him dragged round the city behind a chariot while still breathing, in imitation of Achilles.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "4.6.26–29"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Alexander resettled Gaza with people from the surrounding area and used it as a fortress. The coastal road to Egypt, his next objective, was open. Plutarch says he sent quantities of the spoils home to his mother, his sister and his friends, including frankincense and myrrh for his old tutor Leonidas.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.27"
+            "text": "Alexander resettled Gaza with people from the surrounding area and used it as a fortress.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The coastal road to Egypt, his next objective, was open, and Diodorus says the Egyptian cities then came over without a blow.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "17.49.1–2"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25"
+            "text": "Plutarch says he sent quantities of the spoils home to his mother, his sister and his friends, including frankincense and myrrh for his old tutor Leonidas.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25.6–8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A modest fortress on strong ground could impose a long siege, and a commander's concern for reputation could justify an operation that strategy alone might not. The killing and enslavement that followed show what resistance could cost a besieged population.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.26–27"
+            "text": "A modest fortress on strong ground could impose a long siege, and a commander’s concern for reputation could justify an operation that strategy alone might not.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26–27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The killing and enslavement that followed show what resistance could cost a besieged population.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The length and date of the siege differ: one Livius page gives about four months and a fall in October 332 BCE, while the page on Curtius dates the capture to November; Diodorus gives two months and Briant several weeks. The treatment of Batis comes from Curtius; Arrian's narrative does not mention his fate, nor do Diodorus and Plutarch. Arrian and Plutarch tell the omen of the bird differently. Arrian's dimensions for the mound are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.27"
+            "text": "The length and date of the siege differ: Diodorus gives two months, Livius’s two pages disagree on the month of the fall, and Briant speaks of several weeks.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "17.48.7"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "introduction"
+              },
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The treatment of Batis comes from Curtius; Arrian’s narrative does not mention his fate, nor do Diodorus and Plutarch.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "4.6.26–29"
+              },
+              {
+                "source": 0,
+                "locator": "2.27"
+              },
+              {
+                "source": 4,
+                "locator": "17.48.7"
+              },
+              {
+                "source": 3,
+                "locator": "25.4–5"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4,
-            "locator": "17.48"
-          },
-          {
-            "source": 3,
-            "locator": "25"
-          },
-          {
-            "source": 5
+            "text": "Arrian and Plutarch tell the omen of the bird differently.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.26"
+              },
+              {
+                "source": 3,
+                "locator": "25.4–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Arrian supplies the narrative of the siege, Curtius, in Livius's translation, the death of Batis, and Livius's survey the place of the siege in the Levantine campaign. Diodorus, who mentions the siege in a single sentence, and Plutarch, who gives the omen and the wound, are read in the Loeb translations on LacusCurtius; Pierre Briant's article in the Encyclopaedia Iranica sets Gaza among the Persian commanders who kept resisting after Issus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "2.25–27"
+            "text": "Arrian’s Anabasis 2.25–27, in Chinnock’s translation, supplies the narrative of the siege; Curtius, in Yardley’s translation on Livius, the death of Batis; and Livius’s survey the place of the siege in the Levantine campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "2.25–27"
+              },
+              {
+                "source": 2,
+                "locator": "4.6.26–29"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Diodorus, who mentions the siege in a single sentence, and Plutarch, who gives the omen and the wound, are read in the Loeb translations on LacusCurtius.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "17.48.7"
+              },
+              {
+                "source": 3,
+                "locator": "25.4–5"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "4.6.26–29"
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Pierre Briant’s article in the Encyclopaedia Iranica sets Gaza among the places that kept resisting after Issus.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }

@@ -29267,239 +29267,526 @@
       {
         "title": "The Secret History of the Mongols, trans. Igor de Rachewiltz",
         "url": "https://archive.org/details/the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
-        "publisher": "Western Washington University, 2015 (Internet Archive)"
+        "publisher": "Western Washington University, 2015 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "金史 卷九十三 (Jin Shi, chapter 93): biographies of Dujie Sizhong and Wanyan Chengyu",
         "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2/%E5%8D%B793",
-        "publisher": "Wikisource, in Chinese"
+        "publisher": "Wikisource, in Chinese",
+        "kind": "primary"
       },
       {
         "title": "元史 卷一百十九 (Yuan Shi, chapter 119): biography of Muqali",
         "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7119",
-        "publisher": "Wikisource, in Chinese"
+        "publisher": "Wikisource, in Chinese",
+        "kind": "primary"
       },
       {
         "title": "Genghis Khan: Rise to power",
         "url": "https://www.britannica.com/biography/Genghis-Khan/Rise-to-power",
-        "publisher": "Encyclopaedia Britannica (Charles R. Bawden)"
+        "publisher": "Encyclopaedia Britannica (Charles R. Bawden)",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1206 an assembly by the Onon proclaimed Temujin Genghis Khan, and his new state was organised above all for war. China was his main goal; Britannica writes that he first secured his western flank with a hard campaign against the Tangut kingdom of Xixia, then fell on the Jin empire of northern China in 1211. The Yuan Shi records that Jin defectors told him their ruler had killed members of his own family and lived in growing debauchery, and has Genghis reply that his campaign now had a just cause.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "In the Year of the Tiger (1206), the Secret History records, the peoples of the felt-walled tents gathered at the source of the Onan and proclaimed Temujin Genghis Khan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 125 (§202)"
+              },
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "In the Year of the Sheep (1211), it says, Genghis set out against the Kitat people, the Jin empire of northern China.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
+          },
+          {
+            "text": "The Yuan Shi records that Jin defectors told him their ruler had killed members of his own family and lived in growing debauchery, and has Genghis reply that his campaign now had a just cause.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Jin had long played the steppe peoples against each other, and Britannica notes that they once rewarded Temujin with a minor title for attacking the Tatars. The Jin Shi records that in the Dading reign a line of northwestern frontier posts nearly 600 li long had been built, and that Dujie Sizhong later strengthened its walls and moats. In the third year of Da'an Dujie Sizhong and the councillor Wanyan Chengyu were sent to hold the frontier.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Jin Shi records that in the Dading reign a line of northwestern frontier posts nearly six hundred li long had been built, and that Dujie Sizhong later strengthened its walls and moats.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Dujie Sizhong and Chengyu"
+            "text": "In the third year of Da’an Dujie Sizhong and the councillor Wanyan Chengyu were sent to hold the frontier.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              },
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Genghis aimed at the Jin heartland: the Secret History has him take Fuzhou, the Jin's northernmost outpost, and send vanguards on toward the passes before the capital, Zhongdu. The Jin aimed to hold the frontier and the passes. Britannica notes that Genghis at first meant to turn the fields of northern China into pasture, until an adviser who had served the Jin explained the value of peasants and craftsmen as producers of taxable goods.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "§247"
+            "text": "Genghis aimed at the Jin heartland: the Secret History has him take Fuzhou, which de Rachewiltz’s note calls the Jin’s northernmost outpost, and send vanguards on towards the passes before the capital, Zhongdu.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Jin aimed to hold the frontier and the passes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              },
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fighting moved from the frontier near Fuzhou through the uplands of Yehuling (Wild Fox Ridge), where the Yuan Shi says the Jin drew up, south to Xuanping, the Huihe stream and Xuande, and on toward the Juyong Pass before Zhongdu. The Jin Shi has the local strongmen of Xuanping say that they knew the winding streams and gullies. The Secret History describes valleys and mountains filling with pursuing Jin troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "The fighting moved from the frontier near Fuzhou through the uplands of Yehuling (Wild Fox Ridge), where the Yuan Shi says the Jin drew up, south to Xuanping, the Huihe stream and Xuande, and on towards the Juyong Pass before Zhongdu.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              },
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "The Jin Shi has the local strongmen of Xuanping say that they knew the winding streams and gullies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "§247"
+            "text": "The Secret History describes valleys and mountains filling with pursuing Jin troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Genghis led the Mongol army, with Muqali, Jebe and Güyigünek among his commanders. Wanyan Chengyu commanded the Jin field army after Dujie Sizhong's dismissal; the Secret History names among the Jin forces the élite Jüyin troops of the Qara Kitat and the Jurchen. The Yuan Shi says the Jin army was called four hundred thousand strong; the figure is not used here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "Genghis led the Mongol army, with Muqali, Jebe and Güyigünek among his commanders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "§247"
+            "text": "Wanyan Chengyu commanded the Jin field army after Dujie Sizhong’s dismissal, and the Secret History names among the Jin forces the valiant Jüyin troops of the Qara Kitat and the Jurchen.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Dujie Sizhong and Chengyu"
+            "text": "The Yuan Shi gives a figure for the Jin army; it is not used here.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Dujie Sizhong and Chengyu were repairing the fort at Wushabu without taking precautions when the Mongol vanguard arrived suddenly and took the Wuyue camp; Dujie Sizhong could not hold it and fell back. The court blamed him alone, dismissed him and gave Chengyu the command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Dujie Sizhong and Chengyu"
+            "text": "Dujie Sizhong and Chengyu were repairing the fort at Wushabu without taking precautions when the Mongol vanguard arrived suddenly and took the Wuyue camp; Dujie Sizhong could not hold it and fell back.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              }
+            ]
+          },
+          {
+            "text": "The court blamed him alone, dismissed him and gave Chengyu the command.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              },
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In the eighth month the Mongol army reached Yehuling. The Jin Shi says that Chengyu lost heart and fell back to Xuanping without fighting, refused the local levies offered to him as a vanguard and asked only for a side road to Xuande, and that the local strongmen scoffed that he knew only how to run. That night he marched south; the Mongols followed, and the next day his army broke at Huihechuan and he escaped alone into Xuande. The Yuan Shi tells the battle from the Mongol side: the Jin drew up north of Yehuling, Muqali led picked men in a charge, Genghis sent the whole army forward, and the pursuit reached the Hui river. In the Secret History, after the army has crossed the pass it calls Hünegen Daba'an, Jebe feigns a retreat at the Chabchiyal pass to draw the Jin out, turns on them, and the main army crushes the Jin élite troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "In the eighth month the Mongol army reached Yehuling.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "The Jin Shi says that Chengyu lost heart and fell back to Xuanping without fighting, refused the local levies offered to him as a vanguard and asked only for a side road to Xuande, and that the local strongmen scoffed that he knew only how to run.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "§247"
+            "text": "That night he marched south; the Mongols followed, and the next day his army broke at Huihechuan and he escaped alone into Xuande.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
+          },
+          {
+            "text": "The Yuan Shi tells the battle from the Mongol side: the Jin drew up north of Yehuling, Muqali led picked men in a charge, Genghis sent the whole army forward, and the pursuit reached the Hui river.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
+          },
+          {
+            "text": "In the Secret History, after the army has crossed the pass it calls Hünegen Daba’an, Jebe feigns a retreat at the Chabchiyal pass to draw the Jin out, turns on them, and the main army crushes the Jin élite troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Jin Shi explains the defeat by Chengyu's decisions to avoid battle, to retreat by night and to refuse the local levies. On the Mongol side the Yuan Shi credits Muqali's judgment that, being fewer, they must fight to the death, and Genghis's order for a general advance behind his charge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "The Jin Shi explains the defeat by Chengyu’s decisions to avoid battle, to retreat by night and to refuse the local levies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "On the Mongol side the Yuan Shi credits Muqali’s judgment that, being fewer, they must fight to the death, and Genghis’s order for a general advance behind his charge.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The night retreat turned an army that had not been beaten in the field into a column pursued from behind, and the collapse at Huihechuan followed. The Jin Shi's verdict is that the commanders' spirit was broken, quoting the saying that the first drum rouses courage, the second weakens it and the third exhausts it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "The night retreat turned an army that had not been beaten in the field into a column pursued from behind, and the collapse at Huihechuan followed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "The Jin Shi’s verdict is that the commanders’ spirit was broken, quoting the saying that the first drum rouses courage, the second weakens it and the third exhausts it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Jin field army was destroyed, and Chengyu barely escaped. Mongol raiders entered the Juyong Pass, and martial law was proclaimed in Zhongdu. Prince Weishao, the Jin ruler, punished Chengyu only by removing him from office.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "The Jin field army was destroyed, and Chengyu barely escaped.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
+          },
+          {
+            "text": "Mongol raiders entered the Juyong Pass, and martial law was proclaimed in Zhongdu.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
+          },
+          {
+            "text": "Prince Weishao, the Jin ruler, punished Chengyu only by removing him from office.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Jin Shi records that observers held that the fall of the Jin was decided in this battle. In the Secret History the Jin official Ongging Cingsang later advises the Golden Khan, during the siege of Zhongdu, that the élite troops have been destroyed and the Chabchiyal pass lost, and that it is better to submit and send a princess and gifts. Britannica dates that settlement to 1214; operations resumed in 1215, Beijing was taken, and the subjugation of northern China passed to Muqali.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "The Jin Shi records that observers held that the fall of the Jin was decided in this battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "§§248–249"
+            "text": "In the Secret History the Jin official Ongging Cingsang later advises the Golden Khan, during the siege of Zhongdu, that the élite troops have been destroyed, and that it is better to submit and send a princess and gifts.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 166 (§248)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Yuan Shi has the Jin ruler sue for peace in the year jiaxu (1214) while Muqali was at the siege of Yan, and later gives Muqali the conduct of the war south of the Taihang mountains.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army's will can be broken before it is beaten: the Jin historians blamed a commander who retreated without fighting and ignored the local knowledge offered to him. A retreat in contact with a mobile enemy can be more dangerous than battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "Chengyu"
+            "text": "An army’s will can be broken before it is beaten: the Jin historians blamed a commander who retreated without fighting and ignored the local knowledge offered to him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
+          },
+          {
+            "text": "A retreat in contact with a mobile enemy can be more dangerous than battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The three accounts come from different sides and differ in detail. The Jin Shi dates the battle to the eighth month of the third year of Da'an, the Secret History places the campaign in the Year of the Sheep (1211), but the Yuan Shi's biography of Muqali puts the battle at Yehuling in the year renshen (1212) and the attack on the Juyong Pass in 1213. The Secret History does not name Yehuling; it describes the crossing of a pass it calls Hünegen Daba'an and fighting at the Chabchiyal pass, and the sources read do not say how these places correspond to those named in the Chinese histories. The Yuan Shi's figure for the Jin army and its hundred li of corpses are not used, and Muqali's words are reported speech. The Jin Shi's portrait of Chengyu as a coward is a historian's explanation of a dynasty's fall.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "§247"
+            "text": "The three accounts come from different sides and differ in detail.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              },
+              {
+                "source": 2,
+                "locator": "Muqali"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Jin Shi dates the battle to the eighth month of the third year of Da’an, the Secret History places the campaign in the Year of the Sheep (1211), but the Yuan Shi’s biography of Muqali puts the battle at Yehuling in the year renshen (1212) and the attack on the Juyong Pass in the year guiyou.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              },
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Muqali"
+            "text": "The Secret History does not name Yehuling; it describes the crossing of a pass it calls Hünegen Daba’an and fighting at the Chabchiyal pass, and the sources read do not say how these places correspond to those named in the Chinese histories.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
+          },
+          {
+            "text": "The Yuan Shi’s figure for the Jin army and its hundred li of corpses are not used, and Muqali’s words are reported speech.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
+          },
+          {
+            "text": "The Jin Shi’s portrait of Chengyu as a coward is a historian’s explanation of a dynasty’s fall.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Secret History of the Mongols, in Igor de Rachewiltz's open-access translation, gives the Mongol narrative of the campaign. The Jin Shi's biographies of Dujie Sizhong and Wanyan Chengyu, and the Yuan Shi's biography of Muqali, both read in Chinese on Wikisource, give the Jin and the Mongol-Yuan accounts of the battle. Charles R. Bawden's Britannica biography of Genghis Khan gives the wider context. No modern study of the battle itself was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Secret History of the Mongols, in Igor de Rachewiltz’s open-access translation, gives the Mongol narrative of the campaign and is cited by printed page and section.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 165–167 (§§247–249)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Jin Shi’s biographies of Dujie Sizhong and Wanyan Chengyu, and the Yuan Shi’s biography of Muqali, both read in Chinese on Wikisource, give the Jin and the Mongol-Yuan accounts of the battle.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "Dujie Sizhong"
+              },
+              {
+                "source": 1,
+                "locator": "Chengyu"
+              },
+              {
+                "source": 2,
+                "locator": "Muqali"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "No modern study of the battle itself was read.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 165 (§247)"
+              }
+            ]
           }
         ]
       }
@@ -29564,276 +29851,778 @@
       {
         "title": "The Dispatches of Field Marshal the Duke of Wellington, comp. John Gurwood, new ed., vol. II (London: John Murray, 1837)",
         "url": "https://archive.org/details/in.ernet.dli.2015.76894",
-        "publisher": "Internet Archive (Digital Library of India)"
+        "publisher": "Internet Archive (Digital Library of India)",
+        "kind": "primary"
       },
       {
         "title": "Govind Sakharam Sardesai, New History of the Marathas, vol. III: Sunset over Maharashtra, 1772–1848 (Bombay: Phoenix Publications, 1948)",
         "url": "https://archive.org/details/dli.ernet.236034",
-        "publisher": "Internet Archive (Digital Library of India)"
+        "publisher": "Internet Archive (Digital Library of India)",
+        "kind": "scholarship"
       },
       {
         "title": "James Grant Duff, A History of the Mahrattas, vol. III (1826; Calcutta: R. Cambray, 1918)",
         "url": "https://archive.org/details/historyofthemahr030602mbp",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "“Assaye” — Encyclopædia Britannica, 11th ed., vol. 2 (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Assaye",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "“Wellington, Arthur Wellesley, 1st Duke of” — Encyclopædia Britannica, 11th ed., vol. 28 (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wellington,_Arthur_Wellesley,_1st_Duke_of",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Peshwa, nominal head of the Maratha states, had been driven from Poona by his rivals, and the East India Company undertook to restore him. Major-General Arthur Wellesley, younger brother of the Governor-General, Lord Wellesley, marched from Mysore in March 1803 and entered Poona in April after a forced march to save the city from burning. Daulat Rao Sindia and Raghuji Bhonsle, the Raja of Berar, kept their armies on the Nizam's frontier. Wellesley, given the general direction of military and political affairs in the region, required Sindia to withdraw north of the Narmada; when he did not, war was declared on 6 August, and Ahmadnagar fell within days.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The Peshwa, nominal head of the Maratha states, had been driven from Poona by his rivals, and the East India Company undertook to restore him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              },
+              {
+                "source": 1,
+                "locator": "p. 400"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 409–410"
+            "text": "Major-General Arthur Wellesley, younger brother of the Governor-General, Lord Wellesley, marched from Mysore in March 1803 and entered Poona in April after a forced march to save the city from burning.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
+          },
+          {
+            "text": "Daulat Rao Sindia and Raghuji Bhonsle, the Raja of Berar, kept their armies on the Nizam’s frontier.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 400–401"
+              },
+              {
+                "source": 2,
+                "locator": "p. 238"
+              }
+            ]
+          },
+          {
+            "text": "Wellesley, given the general direction of military and political affairs in the region, required Sindia to withdraw north of the Narmada; when he did not, war was declared on 6 August, and Ahmadnagar fell within days.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 400–401"
+              },
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Sardesai, writing the Maratha history, holds that the war's object was to destroy Maratha sovereignty and that Lord Wellesley was determined to do so by any means; the Peshwa and the Gaikwad were brought down by diplomacy, Sindia, Bhonsle and Holkar by fighting, while the southern chiefs stayed aloof. He quotes Wellesley's instruction to the Resident at Poona to pay for knowledge of the Peshwa's court, and notes that the Ahmadnagar fort's European officer had been bribed before he went over. Grant Duff judges that neither Sindia nor Bhonsle had military enterprise, and that they wavered between trusting their regular battalions and artillery and the older predatory plan of raiding.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 409–410, 420"
+            "text": "Sardesai, writing the Maratha history, holds that the war’s object was to destroy Maratha pretensions to independent sovereignty.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 412"
+              },
+              {
+                "source": 1,
+                "locator": "p. 420"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 238–239"
+            "text": "The Peshwa and the Gaikwad, he writes, were brought down by diplomacy and Sindia, Bhonsle and Holkar by fighting, while the Patwardhans and the smaller southern chiefs stayed aloof.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 405"
+              },
+              {
+                "source": 1,
+                "locator": "p. 420"
+              }
+            ]
+          },
+          {
+            "text": "He quotes Wellesley’s instruction that knowledge of the Peshwa’s court could not be had without paying for it, and notes that the Ahmadnagar fort’s European officer had been bribed before he went over.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 409"
+              },
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
+          },
+          {
+            "text": "Grant Duff judges that neither Sindia nor Bhonsle had military enterprise, and that they wavered between trusting their regular battalions and artillery and the older predatory plan of raiding.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 238"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Sardesai describes Wellesley's aim as the destruction of Sindia's armed power, concentrated between Burhanpur and Ahmadnagar. On 21 September Wellesley met Colonel Stevenson, commanding a second division, and they agreed to attack the confederate army together on the morning of the 24th, Stevenson marching by the western route and Wellesley by the eastern, round the hills between Budnapoor and Jaulna. The confederates, joined in the preceding days by their regular infantry, were camped about Bokerdun, threatening the Nizam's territory and Wellesley's convoys of grain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "p. 410"
+            "text": "Sardesai describes Wellesley’s aim as the destruction of Sindia’s armed power, concentrated between Burhanpur and Ahmadnagar.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 323–324"
+            "text": "On 21 September Wellesley met Colonel Stevenson, commanding a second division, and they agreed to attack the confederate army together on the morning of the 24th, Stevenson marching by the western route and Wellesley by the eastern, round the hills between Budnapoor and Jaulna.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 238–239"
+            "text": "The confederates, joined in the preceding days by their regular infantry, were camped about Bokerdun, threatening the Nizam’s territory and Wellesley’s convoys.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 238–239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Assaye is a village in what was then the Nizam's dominions, just beyond the Berar frontier. The confederate camp lay along the Kaitna, a river whose steep banks were impassable for carriages except at two fords, Peepulgaon and Warsor. Parallel to it ran the Juah, a stream with banks scarcely passable for horses, with the village of Assaye upon it. Wellesley's memorandum explains his first mistake by the ground: the camp stretched for miles from Bokerdun to Assaye, all of it in the district of Bokerdun, so his spies' reports that the enemy were at Bokerdun misled him. Grant Duff notes that fighting in the angle between the two rivers, near their junction, narrowed the front the confederates could use.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Assaye is a village in what was then the Nizam’s dominions, just beyond the Berar frontier.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 329–332"
+            "text": "The confederate camp lay along the Kaitna, a river whose steep banks were impassable for carriages except at fords such as Peepulgaon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 330–331"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 240–241"
+            "text": "Parallel to it ran the Juah, a stream with steep banks scarcely passable for horses, with the village of Assaye upon it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 332"
+              }
+            ]
+          },
+          {
+            "text": "Wellesley’s memorandum explains his first mistake by the ground: the camp stretched for miles from Bokerdun to Assaye, so his spies’ reports that the enemy were at Bokerdun misled him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
+          },
+          {
+            "text": "Grant Duff notes that the confederates were encamped on the Kaitna within six miles of Wellesley when he learnt where they were.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Wellesley's division had British and Madras cavalry, among them the 19th Light Dragoons, Madras and Bombay artillery, the 74th and 78th Highlanders and battalions of Madras sepoys, with Maratha and Mysore horse in alliance. Against it stood the combined armies of Sindia and the Raja of Berar: a great body of horse and regular infantry brigades trained on European lines, including those under Colonel Pohlman and of Begum Sumroo, with many guns. Sardesai names Gopalrao Bhau, and Vithalpant Bakhshi of the Bhonsle forces, as the principal Maratha commanders. Grant Duff records that British officers in Sindia's service had left it at the outbreak of war under a British proclamation offering them the same pay. All sources agree that the confederates far outnumbered Wellesley; their figures differ widely and are not given here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 323–326"
+            "text": "Wellesley’s division had British and Madras cavalry, among them the 19th Light Dragoons, Madras and Bombay artillery, the 74th and 78th Highlanders and battalions of Madras sepoys, with Maratha and Mysore horse in alliance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 324–325"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 410"
+            "text": "Against it stood the combined armies of Sindia and the Raja of Berar: a great body of horse and regular infantry brigades trained on European lines, with many guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 323–325"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 240–244"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 240–244"
+            "text": "Sardesai names Gopalrao Bhau, and Vithalpant Bakhshi of the Bhonsle forces, as the principal Maratha commanders.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
+          },
+          {
+            "text": "Grant Duff records that British officers in Sindia’s service had left it at the outbreak of war under a British proclamation offering them the same pay.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 244"
+              }
+            ]
+          },
+          {
+            "text": "All sources agree that the confederates far outnumbered Wellesley; their figures differ widely and are not given here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 323–326"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 240–244"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "When Wellesley came in sight, the confederate cavalry formed the right, towards Bokerdun, and the infantry and guns the left, near Assaye, along the Kaitna. He marched round their left, crossed the Kaitna at the Peepulgaon ford beyond their flank and formed his infantry in two lines, with the British cavalry as a reserve in a third, in the open space between the Kaitna and the Juah. The allied Maratha and Mysore horse stayed across the river, watching the enemy's cavalry. Seeing the move, the confederates changed front: their infantry now stood across the ground between the Kaitna and Assaye, in more than one line, with the fortified village on their left.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 324, 330–331"
+            "text": "When Wellesley came in sight, the confederate cavalry formed the right, towards Bokerdun, and the infantry and guns the left, near Assaye, along the Kaitna.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 240–241"
+            "text": "He marched round their left, crossed the Kaitna at a ford beyond their flank and formed his infantry in two lines, with the British cavalry as a reserve in a third, in the open space between the Kaitna and a nullah.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 324"
+              }
+            ]
+          },
+          {
+            "text": "The allied Maratha and Mysore horse stayed across the river, watching the enemy’s cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 324"
+              }
+            ]
+          },
+          {
+            "text": "Seeing the move, the confederates changed front: their infantry now stood across the ground between the Kaitna and Assaye, in more than one line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 331–332"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 23 September, at Naulniah, Wellesley learned that the enemy were not twelve or fourteen miles away, as he had planned, but about six, and were said to be leaving. He left his baggage at Naulniah under guard and marched on. After crossing the ford he meant to push the enemy back on the Juah by his left, but the officer commanding the picquets on the right led straight towards Assaye, and the 74th followed in support; a gap opened in the line, and the two corps were cut up by fire from the village and charged by cavalry. The British cavalry charged in time to save them. The line advanced, the confederate infantry gave way and was driven over the Juah, though some corps left in good order; gunners who had lain as if dead turned their guns on the British rear, and Lieutenant-Colonel Maxwell was killed charging a re-formed body of infantry. The confederates left most of their guns and fled towards the Adjuntee (Ajanta) ghat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 323–325, 329–332"
+            "text": "On 23 September, at Naulniah, Wellesley learned that the enemy were about to move off and were only about six miles from where he had meant to camp.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 0,
+                "locator": "p. 327"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 239–243"
+            "text": "He left his baggage at Naulniah under guard and marched on.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
+          },
+          {
+            "text": "The piquets of the infantry and the 74th, on the right of the two lines, suffered particularly from the guns near Assaye and were charged by the enemy’s cavalry; the British cavalry charged in time to save them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 324"
+              },
+              {
+                "source": 0,
+                "locator": "p. 331"
+              }
+            ]
+          },
+          {
+            "text": "The line advanced, the confederate infantry gave way and was driven over the Juah, though some corps went off in good order; men who had been passed as dead turned the guns on the British rear, and Lieutenant-Colonel Maxwell was killed charging a re-formed body of infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 324–325"
+              }
+            ]
+          },
+          {
+            "text": "The confederates left most of their guns and fled towards the Adjuntee (Ajanta) ghat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 325–326"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wellesley's memorandum, written afterwards, gives his reasoning. Having stumbled close to the enemy, he could not reconnoitre without his whole force, nor withdraw in the face of their cavalry without being harassed all the way back to Naulniah and risking his baggage. He considered withdrawing to attack next morning as planned, but expected the enemy to hear of Stevenson's approach and slip away with their infantry and guns in the night. He chose to attack their left, because defeating the infantry would be most effective, and to cross at Peepulgaon. The 1911 Britannica presents the decision as a weighing of the dangers of delay, retreat and attack; Grant Duff calls it prudence and decision founded on a knowledge of the enemy.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 329–331"
+            "text": "Wellesley’s memorandum, written afterwards, gives his reasoning: having come close to the enemy, he could not reconnoitre without his whole force, nor withdraw in the face of their cavalry without being harassed and risking his baggage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 329–330"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He expected the enemy, if he waited for the next morning as planned, to slip away with their infantry and guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 329–330"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 239"
+            "text": "He chose to attack their left, because the defeat of their infantry would be most effective, and to cross at Peepulgaon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 324"
+              },
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica presents the decision as a weighing of the dangers of delay, retreat and attack, and Grant Duff calls it prudence and decision founded on a knowledge of the enemy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              },
+              {
+                "source": 2,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Wellesley himself names the luck of the ford: the confederates did not occupy Peepulgaon, and had they done so he would have had to cross lower down, perhaps cutting a road, and might have lost the daylight. The cavalry charge that saved the 74th and the picquets kept the line from breaking at its right, and the advance of the centre and left decided the action; as he had foreseen, the corps at Assaye went off only when the rest of the line was beaten. The price of the early charge, by his account, was that the cavalry lost its order and could not be used for the pursuit he had kept it back for.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 330–332"
+            "text": "Wellesley himself names the luck of the ford: the confederates did not occupy Peepulgaon, and had they done so he would have had to cross lower down.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 331"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 241–242"
+            "text": "The cavalry charge that saved the 74th and the piquets kept the line from breaking at its right, and the advance of the line decided the action.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 324"
+              },
+              {
+                "source": 0,
+                "locator": "p. 331"
+              }
+            ]
+          },
+          {
+            "text": "The price of the early charge, by his account, was that the cavalry could not be used for the pursuit he had kept it back for.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 331"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Company's army held the field and took most of the confederate artillery. Grant Duff writes that the Raja of Berar fled at the beginning of the action and Sindia soon after, and that Sindia's minister, Yadavrao Bhaskar, was among the dead. Wellesley wrote to the Governor-General that the victory was complete but had cost dear, and his own losses, especially among the officers of the 74th, were very heavy; Sardesai adds that the cost made pursuit impossible. Stevenson reached the field only on the evening of the 24th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 325–326"
+            "text": "The Company’s army held the field and took most of the confederate artillery.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 325"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 243–244"
+            "text": "Grant Duff writes that the Raja of Berar fled at the beginning of the action and Sindia soon after, and that Sindia’s minister, Yadavrao Bhaskar, was among the dead.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 243"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 410–411"
+            "text": "Wellesley wrote to the Governor-General that the victory was certainly complete but had cost dear, and Sardesai adds that the cost made pursuit impossible.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 325"
+              },
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
+          },
+          {
+            "text": "Stevenson reached Bokerdun the next morning and was expected that evening.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 326"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Stevenson followed the confederates down the ghats; Burhanpur fell and the keeper of Asirgarh surrendered the fort for money to pay its garrison's arrears. Wellesley won again at Argaum on 29 November, when some of his sepoy battalions broke under fire and he rallied them himself, and Gawilghur was stormed in December. The treaties he negotiated with Sindia and the Raja of Berar, the 1911 Britannica says, marked the downfall of Maratha power; Sardesai titles the chapter 'Maratha Independence Gone'. He also quotes Wellesley's report of January 1804 that the restored Peshwa's government was only a name, and his advice to the Peshwa's minister to choose pardon and conciliation over revenge, advice that was not taken. In Calcutta the Governor-General in Council ordered public honours for the victory. Wellesley left India in 1805.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 411–412, 420–421"
+            "text": "Stevenson followed the confederates; Burhanpur fell and Asirgarh passed into British hands.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 411"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Wellesley won again at Argaum on 29 November, and Gawilghur was stormed in December.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              },
+              {
+                "source": 1,
+                "locator": "p. 412"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 333"
+            "text": "The treaties he negotiated with Sindia and the Raja of Berar, the 1911 Britannica says, marked the downfall of Maratha power; Sardesai titles the chapter Maratha Independence Gone.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              },
+              {
+                "source": 1,
+                "locator": "p. 409"
+              }
+            ]
+          },
+          {
+            "text": "He also quotes Wellesley’s report that the restored Peshwa’s government was only a name, and his advice to the Peshwa’s minister to choose pardon and conciliation over revenge.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 420–421"
+              }
+            ]
+          },
+          {
+            "text": "In Calcutta the Governor-General in Council issued general orders declaring that the victory demanded a testimony of public honour, and Wellesley left India in the spring of 1805.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 333"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Assaye was an attack forced by an intelligence failure. The plan of two divisions converging on a camp ended when the camp proved to be somewhere else, and Wellesley's choice was among bad options: to attack alone, to retreat before a much larger cavalry, or to wait and let the enemy go. Read through his memorandum, the boldness of the attack was a judgment about what each of the other courses would cost. The battle also shows how much an accident of execution can cost: one officer's wrong turn produced the worst of the losses and spent the reserve meant for the pursuit.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 329–332"
+            "text": "Assaye was an attack forced by an intelligence failure: the plan of two divisions converging on a camp ended when the camp proved to be somewhere else.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Wellesley’s choice was among bad options, to attack alone, to retreat before a much larger cavalry, or to wait and let the enemy go, and read through his memorandum the boldness of the attack was a judgment about what each of the other courses would cost.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 329–330"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
+          },
+          {
+            "text": "The battle also shows how much an accident of execution can cost: the losses on the right spent the reserve meant for the pursuit.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 331"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Sardesai dates the battle 24 September, against the 23rd in Wellesley's own dispatches, Grant Duff and both Britannica articles. He also dates the capture of Gawilghur to 25 December, against 15 December in the 1911 Britannica. The 1911 'Assaye' says the guns were served by French artillerymen in an entrenched position; Wellesley's dispatch mentions European commanders of the infantry brigades but no entrenchment. Sources differ on the Marathas' conduct: Wellesley wrote privately that Sindia's infantry behaved remarkably well and stood to their guns, Grant Duff praises the artillerymen and the old battalions but calls the horse dastardly, and Sardesai credits Gopalrao Bhau's resistance while pointing to unpaid wages and British bribery. The British accounts read here centre on British troops: the 1911 'Assaye' calls it the most complete victory British valour had won in India. Their figures for both armies and both losses differ widely and are left out.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 410–412"
+            "text": "Sardesai dates the battle 24 September, against the 23rd in Wellesley’s own dispatches, Grant Duff and both Britannica articles.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 410"
+              },
+              {
+                "source": 0,
+                "locator": "p. 323"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 323–329"
+            "text": "He also dates the capture of Gawilghur to 25 December, against 15 December in the 1911 Britannica.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 412"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 243–244"
+            "text": "The 1911 Assaye article says the guns were served by French artillerymen in an entrenched position; Wellesley’s dispatch mentions no entrenchment.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 323–325"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Sources differ on the Marathas’ conduct: Wellesley wrote privately that Sindia’s infantry behaved remarkably well and stood to their guns, Grant Duff calls the horse dastardly but credits the infantry, and Sardesai credits Gopalrao Bhau’s resistance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 328"
+              },
+              {
+                "source": 2,
+                "locator": "p. 243"
+              },
+              {
+                "source": 1,
+                "locator": "p. 410"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The 1911 Assaye article calls it the most complete victory that ever crowned British valour in India, and the British accounts read here centre on British troops; their figures for both armies and both losses differ widely and are left out.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              },
+              {
+                "source": 0,
+                "locator": "p. 325"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Wellesley's dispatch to the Governor-General of 24 September, his letters of the same days and his memorandum on the battle, written later with a corrected plan, are in the second volume of Gurwood's new edition of the Dispatches, read in the Digital Library of India scan. Sardesai's New History of the Marathas gives a Maratha-centred account from Indian and British records. Grant Duff, a Company officer and former Resident at Satara, published his history in 1826 and had read Wellesley's private wartime letters to Close. The 1911 Britannica articles on Assaye and on Wellington give the British view of the time.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 323–333"
+            "text": "Wellesley’s dispatch to the Governor-General, his letters of the same days and his memorandum on the battle, written later with a plan, are in the second volume of Gurwood’s new edition of the Dispatches.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 323–333"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 409–421"
+            "text": "Sardesai’s New History of the Marathas gives a Maratha-centred account from Indian and British records.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 409–421"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 238–244"
+            "text": "Grant Duff, a Company officer, published his history in 1826 and had read Wellesley’s private wartime letters to Close.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 239"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The 1911 Britannica articles on Assaye and on Wellington give the British view of the time.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 2, p. 776"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 28, p. 508"
+              }
+            ]
           }
         ]
       }
@@ -29898,266 +30687,673 @@
       {
         "title": "Henry de Castries (ed.), Les sources inédites de l’histoire du Maroc, 1st series, France, vol. 1 (Paris: Leroux, 1905), with the relation of Fray Luis Nieto, in French",
         "url": "https://archive.org/details/s1p1lessourcesindi01cast",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
         "url": "https://archive.org/details/dli.ministry.17967",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Girolamo Conestaggio, The Historie of the Uniting of the Kingdom of Portugall to the Crowne of Castill (London, 1600)",
         "url": "https://archive.org/details/bim_early-english-books-1475-1640_the-historie-of-the-unit_conestaggio-g_1600",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Battle of Ksar el-Kebir",
         "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-ksar-el-kebir",
-        "publisher": "EBSCO Research Starters"
+        "publisher": "EBSCO Research Starters",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Portugal had held ports on the Moroccan coast since the fifteenth century, but after about 1520 the rising Saadi dynasty, which adopted gunpowder weapons, pushed it back until only a few coastal fortresses were left. In 1576 the sultan Muhammad al-Mutawakkil was driven out by his uncle Abd al-Malik, who had Turkish support. The deposed sultan turned to the young king Sebastian of Portugal, who already dreamed of a crusade in Africa.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Portugal had held ports on the Moroccan coast for a long time, but after 1520 the rising Saadi dynasty, which adopted gunpowder weapons, pushed it back until only a few coastal fortresses were left.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "In 1576 the sultan Muhammad al-Mutawakkil was driven out by his uncle Abd al-Malik.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
+          },
+          {
+            "text": "The deposed sultan turned to the young king Sebastian of Portugal, who already dreamed of a crusade in Africa.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 1,
+                "locator": "p. 132"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Moroccan chronicler al-Ifrani says the exile promised Sebastian the whole coast and kept the interior for himself. Philip II of Spain lent troops but warned against marching inland: Conestaggio reports a letter from the duke of Alba approving the plan only as long as the king went to Larache and nowhere further. Nieto says Abd al-Malik himself secretly tried to turn Sebastian back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "The Moroccan chronicler al-Ifrani says Sebastian promised his help on condition that he kept the whole coast and the exile only the interior.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 132"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Philip II of Spain tried to turn Sebastian from the enterprise, Nieto writes, and Conestaggio reports the opinion, above all the duke of Alba’s, that the king should go to Larache without entering the mainland.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 464 (Nieto)"
+              },
+              {
+                "source": 2,
+                "locator": "p. 17"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "Nieto has Muhammad himself, fearing that Sebastian would take Larache and go home, work against the plan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 480 (Nieto)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Sebastian’s first practical aim was the port of Larache, about 30 kilometres south of Arzila; behind it stood the hope of putting a client on the throne. Abd al-Malik wanted the invaders away from their ships. Al-Ifrani quotes letters in which he taunted Sebastian into leaving the coast and coming to meet him, and says that the fugitive sultan advised taking the ports first and was not heard. Nieto says the opposite, that Muhammad argued against Larache.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Sebastian’s first practical aim was the port of Larache, about 32 kilometres south of Arzila; behind it stood the hope of putting a client on the throne.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 0,
+                "locator": "p. 476 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "Abd al-Malik wanted the invaders away from their ships: al-Ifrani quotes letters in which he taunted Sebastian into leaving the coast and coming to meet him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 132–133"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "Al-Ifrani says that the fugitive sultan advised taking Tetouan, Alcazar and Larache first and was not heard, while Nieto has Sebastian’s council urge him to march on Larache.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 133"
+              },
+              {
+                "source": 0,
+                "locator": "p. 476 (Nieto)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies met near Ksar el-Kebir (Alcácer Quibir), in the open plain between the Loukkos and its tributary the Makhazin. Both rivers were tidal: Conestaggio explains that the Makhazin, almost dry when the Portuguese forded it, was full when they tried to get back, and that many who did not know this drowned. Al-Ifrani says Abd al-Malik had the only bridge cut behind them. The open ground suited horsemen, and it was early August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "The armies met near Ksar el-Kebir (Alcácer Quibir), in an open plain by the Makhazin, a tributary of the Loukkos.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 133"
+              },
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 0,
+                "locator": "p. 488 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "Both rivers were tidal, EBSCO writes, and Conestaggio explains that the river, almost dry when the Portuguese crossed, was full when they tried to get back.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "p. 50"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Al-Ifrani says Abd al-Malik had the bridge cut behind them, at a place where the river could not be forded.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 133"
+              }
+            ]
+          },
+          {
+            "text": "Nieto describes the ground as a wide plain without trees or stones for two leagues around.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 488 (Nieto)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sebastian commanded in person an army of Portuguese levies and gentleman volunteers with German, Spanish and Italian contingents; Conestaggio counts 13,000 foot, 1,500 horse and 12 guns, Nieto 14,000 foot, 2,000 horse and 36 guns. Conestaggio says it had few leaders able to command and no single officer over the foreign troops. Abd al-Malik, mortally ill and carried in a litter, kept the title of general and gave his brother Ahmad the cavalry. His best troops were Andalusian, renegade and Turkish arquebusiers, on foot and mounted; Conestaggio reckons about 40,000 horse and 8,000 foot besides irregulars, and modern estimates put the total near 70,000.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Sebastian commanded in person an army of Portuguese levies and gentleman volunteers with German, Spanish and Italian contingents; Conestaggio counts 13,000 foot, 1,500 horse and 12 guns, Nieto 14,000 foot, 2,000 horse and 36 guns.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 37"
+              },
+              {
+                "source": 0,
+                "locator": "p. 474 (Nieto)"
+              },
+              {
+                "source": 0,
+                "locator": "p. 488 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "Conestaggio says it had no chief leaders able to command, and no general over the foreign troops.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 37"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Abd al-Malik, ill and carried in a litter, gave his brother Ahmad command of troops.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 472 (Nieto)"
+              },
+              {
+                "source": 2,
+                "locator": "p. 47"
+              },
+              {
+                "source": 1,
+                "locator": "p. 133"
+              }
+            ]
+          },
+          {
+            "text": "His best troops were Andalusian, renegade and Turkish arquebusiers, on foot and mounted; Conestaggio reckons about 40,000 horse and 8,000 foot besides irregulars, and modern estimates put the total near 70,000.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "p. 39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Portuguese crossed the Makhazin and on 4 August drew up in a square around their wagons, with the volunteers, Germans, Spaniards and Italians in front, weaker Portuguese regiments behind and small bodies of cavalry in triangles on the sides. The Moroccans formed a wide crescent, arquebusiers in the centre and horse on the wings. Because the enemy was so few, Conestaggio writes, Abd al-Malik spread the horns until they met behind the Portuguese rear and enclosed the whole army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "The Portuguese crossed the Makhazin and on 4 August drew up in a square around their wagons, with the volunteers, Germans, Spaniards and Italians in front and weaker Portuguese regiments behind.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 486–488 (Nieto)"
+              },
+              {
+                "source": 1,
+                "locator": "p. 136"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "The Moroccans formed a wide crescent, arquebusiers in the centre and horse on the wings.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "p. 42"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Because the enemy was so few, Conestaggio writes, Abd al-Malik extended the horns of his crescent to enclose the whole army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The guns opened about noon. The Portuguese vanguard charged, broke the Andalusian arquebusiers several times and took colours, and the duke of Aveiro’s few hundred horse drove back the cavalry on their side. Abd al-Malik tried to mount and rally his men, collapsed and died in his litter. His attendants hid the death: the chamberlain Redouan went on giving orders in his name. The Portuguese charge was not supported; Aveiro’s horse recoiled into the German infantry and disordered it, Moroccan cavalry entered the gaps, and the rear regiments gave way. The army was pressed into one crowd around its baggage and cut down or captured.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "The armies halted within cannon shot of each other about half past eleven in the morning, Nieto writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 489 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "The Portuguese vanguard charged and mauled the Andalusian arquebusiers, and the duke of Aveiro’s horse drove back the Moroccan wing before it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 0,
+                "locator": "p. 489 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "Abd al-Malik tried to mount and rally his men, was held back by his guard and collapsed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 490 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Al-Ifrani says he died in his litter at the first shock, and that his chamberlain Redouan hid the death and went on giving orders in his name.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 134"
+              }
+            ]
+          },
+          {
+            "text": "The Portuguese success opened a gap between the leading formations and the weaker units behind them, Moroccan cavalry poured into it, and the army was pressed together and cut down or captured.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Three choices shaped the day. Sebastian marched inland with few cavalry and scant food when a fleet could have carried him to Larache. Nieto adds that he had forbidden any movement without his order, so nobody exploited the first success, while the king himself fought in the ranks. Abd al-Malik gave battle on ground that favoured his horse, and arranged for command to go on without him.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Sebastian marched inland with few cavalry and scant food when a fleet could have carried him to Larache.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 476 (Nieto)"
+              },
+              {
+                "source": 2,
+                "locator": "p. 37"
+              },
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
-          },
-          {
-            "source": 1,
-            "locator": "ch. XXIV"
+            "text": "Abd al-Malik gave battle on ground that favoured his horse, cut the bridge behind the invaders and left command to go on without him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 133–134"
+              },
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The vanguard’s success opened a gap between it and the weaker regiments behind, and the Moroccan horse used it. The concealment of the sultan’s death mattered as much: Conestaggio thought the army would have fled had it been known, and some of the Arab horsemen were in fact already plundering their own camp in the belief that the battle was lost.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The vanguard’s success opened a gap between it and the weaker regiments behind, and the Moroccan horse used it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "The concealment of the sultan’s death mattered as much: Conestaggio thought the army would have fled had it been known, and some of the Arab horsemen were in fact already plundering their own camp in the belief that the battle was lost.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Three rulers died within hours: Abd al-Malik of illness, Sebastian fighting, and Muhammad al-Mutawakkil drowned in flight. Nieto gives about 12,000 Christian dead and more than 14,000 captives and says some 200 escaped, Conestaggio one hundred; the modern estimates quoted by EBSCO run from about 7,000 to 8,000 dead on each side to two Portuguese for each Moroccan, with at least 14,000 prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Three rulers died within hours: Abd al-Malik of illness, Sebastian in the battle, and Muhammad al-Mutawakkil drowned in flight.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 135–136"
+              },
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "Nieto, pp. 437–505"
+            "text": "Nieto gives about 12,000 Christian dead and more than 14,000 captives and says no more than 200 escaped, Conestaggio one hundred.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 499 (Nieto)"
+              },
+              {
+                "source": 0,
+                "locator": "p. 503 (Nieto)"
+              },
+              {
+                "source": 2,
+                "locator": "p. 50"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The modern estimates quoted by EBSCO run from about 7,000 to 8,000 dead on each side to two Portuguese for each Moroccan, with at least 14,000 prisoners.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ahmad was proclaimed sultan after the battle and took the name al-Mansur, the Victorious. Ransoms and plunder enriched him, and his reign became the high point of Saadi power. He did not attack the Portuguese ports: Conestaggio, answering those who blamed him, thought he was right to secure Fez first. Sebastian had no heir; his great-uncle, Cardinal Henry, reigned briefly, and in 1580 Portugal passed to Philip II of Spain, under whose successors it stayed until 1640.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Ahmad was proclaimed sultan after the battle and took the name al-Mansur, the Victorious.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 1,
+                "locator": "p. 136"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Ransoms and plunder enriched him, and his reign became the high point of Saadi power.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 1,
+                "locator": "p. 136"
+              }
+            ]
+          },
+          {
+            "text": "He did not attack the Portuguese ports: his council advised besieging Tangier and Arzila, Nieto writes, but he went to Fez to secure his crown, and Conestaggio, answering those who blamed him, thought he was right to do so.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 503 (Nieto)"
+              },
+              {
+                "source": 2,
+                "locator": "p. 53"
+              }
+            ]
+          },
+          {
+            "text": "Sebastian had no heir; his great-uncle, Cardinal Henry, reigned briefly, and Portugal then passed to Philip II of Spain, losing its independence from 1580 to 1640.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 59–60"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army that depends on ships or a river line should ask how it will get back before it goes forward. A local success is worth little if no reserve is ready and nobody is allowed to act on it. And a command that can outlive its commander is a strength: Abd al-Malik’s staff kept the battle going after his death.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "An army that depends on ships or a river line should ask how it will get back before it goes forward.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 50"
+              },
+              {
+                "source": 1,
+                "locator": "p. 135"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "A local success is worth little if no reserve is ready to act on it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              },
+              {
+                "source": 2,
+                "locator": "p. 48"
+              }
+            ]
+          },
+          {
+            "text": "A command that can outlive its commander is a strength: Abd al-Malik’s household kept the battle going after his death.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 134"
+              },
+              {
+                "source": 2,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Castries stresses how few contemporary accounts exist and how silent Portuguese and Spanish writers were about the disaster. Numbers cannot be reconciled: a Moroccan history quoted by al-Ifrani counts 125,000 Christians, others 60,000. The advice of the fugitive sultan is reported in opposite senses by al-Ifrani and Nieto. Al-Ifrani thinks the loss of the bridge the principal cause of the ruin; Conestaggio stresses the tide, bad order and flattery at court. Ibn al-Qadi, quoted by al-Ifrani, says Abd al-Malik had been poisoned by his Turkish officers, while the Christian accounts describe an illness.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "critical note, pp. 395–405"
+            "text": "Castries stresses how few contemporary accounts exist and how long Portuguese and Spanish writers kept silent about the disaster.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 395–397"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "chs. XXIV–XXV"
+            "text": "Numbers cannot be reconciled: al-Ifrani quotes a figure of 125,000 Christians from one history and 60,000 from others.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 130"
+              },
+              {
+                "source": 1,
+                "locator": "p. 132"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "book 2"
+            "text": "Al-Ifrani thinks the loss of the bridge the principal cause of the ruin, and he has the Portuguese king drown in the river as well; Conestaggio stresses the tide and bad order.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 2,
+                "locator": "p. 50"
+              },
+              {
+                "source": 2,
+                "locator": "p. 37"
+              }
+            ]
+          },
+          {
+            "text": "Ibn al-Qadi, quoted by al-Ifrani, says Abd al-Malik had been poisoned by his Turkish officers, while the Christian accounts describe an illness.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 137"
+              },
+              {
+                "source": 0,
+                "locator": "p. 490 (Nieto)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Al-Ifrani, writing in Morocco several generations later, gives the Moroccan tradition. Nieto, a Spanish friar, wrote soon after the battle and is read here in the French translation of 1579 printed by Castries, whose notes correct him. Conestaggio, a Genoese, is read in the English of 1600, from a poor machine transcription, so only figures that are legible there are used. The EBSCO article gives a modern summary. No Portuguese chronicle was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Al-Ifrani, writing in Morocco several generations later, gives the Moroccan tradition.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 130–137"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nieto, a Spanish friar, wrote soon after the battle and is read here in the French translation of 1579 printed by Castries, whose notes correct him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 438"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 437–505 (Nieto)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Conestaggio, a Genoese, is read in the English of 1600 from a poor machine transcription, with page numbers checked on the scanned images, so only figures that are legible there are used.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 37–53"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The EBSCO article gives a modern summary, and no Portuguese chronicle was read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "Summary of Event"
+              }
+            ]
           }
         ]
       }
@@ -30222,252 +31418,644 @@
       {
         "title": "Abd al-Rahman al-Sadi, Tarikh es-Soudan, trans. O. Houdas (Paris: Leroux, 1900), in French",
         "url": "https://archive.org/details/tarikhessoudanpa00sadauoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Muhammad al-Ifrani, Nozhet-Elhâdi: histoire de la dynastie saadienne au Maroc (1511–1670), trans. O. Houdas (Paris: Leroux, 1889), in French",
         "url": "https://archive.org/details/dli.ministry.17967",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Henry de Castries, “La conquête du Soudan par El-Mansour (1591)”, Hespéris 3 (1923), with the relation of an anonymous Spaniard, in French",
         "url": "https://archive.org/details/hesperis-tamuda-1923",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Félix Dubois, Timbuctoo the Mysterious, trans. Diana White (New York: Longmans, Green, 1896)",
         "url": "https://archive.org/details/timbuctoomysteri00duborich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In the sixteenth century the Songhay Empire, ruled from Gao by the Askia dynasty, controlled the middle Niger and its trade in gold, salt and slaves. The salt came from Taghaza in the Sahara, a mine nearer to Morocco than to the Niger, and the Saadi sultans had claimed it since the 1540s. An Askia answered the first claim by sending Tuareg raiders to the Draa.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 437–438"
+            "text": "In the sixteenth century the Songhay Empire, ruled from Gao by the Askia dynasty, controlled the middle Niger and its trade.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 435–437"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 122–124"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 122–124"
+            "text": "The salt came from Taghaza in the Sahara, and Castries writes that the Saadi sharif claimed it soon after taking Marrakesh in 1544.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 431"
+              }
+            ]
+          },
+          {
+            "text": "An Askia answered the first claim, al-Sadi says, by sending two thousand mounted Tuareg to raid the Draa.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–164"
+              },
+              {
+                "source": 2,
+                "locator": "p. 438"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Ahmad al-Mansur, made sultan by the victory at Alcácer Quibir, occupied the oases of Tuat and Gurara in the 1580s, sent an embassy to Gao and then demanded one mithqal of gold for every load of salt. Askia Ishaq II refused and sent back javelins; al-Sadi adds iron shoes. The sultan’s councillors objected that no dynasty had crossed that desert with an army. He answered that merchants did so every year and that men with spears and sabres could not stand against firearms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "chs. XXXIII–XXXIV"
+            "text": "Ahmad al-Mansur, made sultan by the victory at Alcácer Quibir, conquered the oases of Tuat and Gurara and then demanded one mithqal of gold for every load of salt from the mine.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 154–155"
+              },
+              {
+                "source": 2,
+                "locator": "p. 442"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 441–444"
+            "text": "Askia Ishaq II refused, al-Sadi writes, answering in violent terms and sending javelins and two iron shoes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "The sultan’s councillors objected that an army could not cross that desert, and he answered that merchants, weak and poor as they were, crossed it every day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 160–161"
+              },
+              {
+                "source": 2,
+                "locator": "p. 443"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Al-Mansur wanted the gold of the Sudan and recognition as caliph; Castries judges that the salt tax was a pretext for conquest. Judar Pasha’s task was to reach the Niger, defeat the Askia and hold Gao. Ishaq II, who had not believed that an army could arrive, had to stop it before it reached his capital.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 442–455"
+            "text": "Castries judges that the salt tax was a pretext for conquest, and that al-Mansur wanted the gold of the Sudan.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 443"
+              },
+              {
+                "source": 2,
+                "locator": "p. 452"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "chs. XXXIII–XXXIV"
+            "text": "Judar Pasha’s task was to reach the Niger, defeat the Askia and take Gao.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 445"
+              },
+              {
+                "source": 2,
+                "locator": "p. 452"
+              }
+            ]
+          },
+          {
+            "text": "Ishaq II, who had not believed that an army could arrive, had to stop it before it reached his capital.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 2,
+                "locator": "p. 450"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The army crossed the Sahara by the Draa, the dunes of Iguidi, the salt pans of Taoudenni and the waterless Tanezrouft, and reached the Niger near Kabara, the port of Timbuktu. It then followed the left bank towards Gao. Tondibi, where the Askias had an estate, lies on the river three stages north of Gao. Judar fought with the Niger behind him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 440–451, 468–472"
+            "text": "The army crossed the Sahara by the Draa, the dunes of the Erg Iguidi and the waterless desert beyond, and reached the Niger near Kabara, the port of Timbuktu, on 30 March 1591 by Houdas’s reckoning.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 440–441"
+              },
+              {
+                "source": 0,
+                "locator": "p. 218"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "It then followed the left bank for about four hundred kilometres towards Gao.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 450"
+              }
+            ]
+          },
+          {
+            "text": "Tondibi, where an Askia had died on his estate, lies on the river three stages from Gao.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 451"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Judar, a young renegade from Las Cuevas in the kingdom of Granada, brought up in the sultan’s palace, led a small professional force. The anonymous Spaniard counts 2,000 foot arquebusiers, half renegades and half Andalusians, 500 mounted arquebusiers, 1,500 lancers and 1,000 servants, with a few light guns; al-Sadi gives 3,000 soldiers and twice as many followers. Songhay strength is reported as 12,500 horse and 30,000 foot by al-Sadi, more than 80,000 with 8,000 horse by the Spaniard and 104,000 by al-Ifrani. All agree that they had bows, spears and javelins but no firearms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 468–472"
+            "text": "Judar, a young renegade from Las Cuevas in the kingdom of Granada, brought up in the sultan’s palace, led a small professional force.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 445"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "The anonymous Spaniard counts 2,000 foot arquebusiers, renegades and Andalusians, 500 mounted arquebusiers and 1,500 lancers, with a few light guns; al-Sadi gives 3,000 soldiers and twice as many followers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 444–445"
+              },
+              {
+                "source": 0,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXIV"
+            "text": "Songhay strength is reported as 12,500 horse and 30,000 foot by al-Sadi, 80,000 with 8,000 horse by the Spaniard and 104,000 by al-Ifrani.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 2,
+                "locator": "p. 450"
+              },
+              {
+                "source": 1,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "Al-Ifrani writes that none of them carried a firearm, and that their javelins and lances could do nothing against muskets.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Judar halted at Tondibi and wrote to the Askia, asking him to accept al-Mansur’s authority and avoid bloodshed; he was refused. In the Spaniard’s account he drew up in six bodies, with the renegades on the right, the Andalusians on the left, himself in the centre and the cavalry guarding the baggage at the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 450–451, 468–472"
+            "text": "Judar halted at Tondibi and wrote to the Askia, asking him to submit and avoid bloodshed; he was refused.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 450–451"
+              }
+            ]
+          },
+          {
+            "text": "In the Spaniard’s account the army then drew up with the renegades and Andalusians on the wings.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 451"
+              },
+              {
+                "source": 0,
+                "locator": "p. 217"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Songhay first drove a herd of cattle at the Moroccan line to break it. Judar opened his ranks and let the animals run through. The Songhay vanguard, picked men wearing gold bracelets, tied one leg bent so that they could not flee, knelt and shot their arrows; in one clash they took a renegade standard and lost it again. The firearms outranged them, and after about two hours the army broke. The men of the vanguard stayed on the ground, al-Sadi says seated on their shields, and were killed there and stripped of their bracelets.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 451–452, 468–472"
+            "text": "The Songhay first drove a herd of cattle at the Moroccan line to break it, and Judar opened his ranks and let the animals run through.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 451"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "The Songhay vanguard, picked men wearing gold bracelets, tied one leg bent so that they could not flee and fought where they stood.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 451"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXIV"
+            "text": "Beyond the reach of arrows and javelins, the Moroccan arquebuses kept firing, and after two hours the army broke.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 452"
+              },
+              {
+                "source": 2,
+                "locator": "p. 472"
+              }
+            ]
+          },
+          {
+            "text": "The men of the vanguard stayed on the ground, al-Sadi says seated on their shields, and were killed there and stripped of their bracelets.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 219–220"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Al-Mansur chose a small force with firearms and good camels over a large one. An earlier army, which Dubois puts at 20,000 men, had turned back from hunger and thirst. Judar rested on the Niger before fighting, kept his ranks open to the cattle and his baggage guarded. Ishaq, by contrast, had made no attempt to meet the invaders at the desert’s edge, when Castries thinks they were at their weakest.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 124–126"
+            "text": "Al-Mansur chose a small force with firearms and good camels over a large one.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 444–445"
+              },
+              {
+                "source": 1,
+                "locator": "p. 161"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 449–452"
+            "text": "An earlier army, which Dubois puts at twenty thousand men, had turned back from the desert.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 124–125"
+              }
+            ]
+          },
+          {
+            "text": "Judar rested on the Niger before fighting, kept his ranks open to the cattle and waited for the Askia’s answer before he attacked.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 450–451"
+              },
+              {
+                "source": 0,
+                "locator": "p. 218"
+              }
+            ]
+          },
+          {
+            "text": "Ishaq, by contrast, made no attempt to meet the invaders at the desert’s edge, because his people would not believe the news of the expedition.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 2,
+                "locator": "p. 450"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The desert crossing, not the battle, was the greatest risk, and once Judar’s men had recovered by the river the difference in weapons told. When the cattle charge failed the Songhay had no other means of breaking the line of arquebuses before their numbers could count.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 449–452"
+            "text": "The desert crossing, not the battle, was the greatest risk, and once Judar’s men had recovered by the river the difference in weapons told.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 449–452"
+              },
+              {
+                "source": 0,
+                "locator": "p. 218"
+              }
+            ]
+          },
+          {
+            "text": "When the cattle charge failed the Songhay had no other means of breaking the line of arquebuses before their numbers could count.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 451–452"
+              },
+              {
+                "source": 1,
+                "locator": "p. 165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Songhay army fell back across the Niger, many people drowning in the crush of boats, and Judar entered an almost empty Gao. No source gives reliable battle losses. The city disappointed the victors: Judar reported that the Askia’s palace was worse than the house of the head donkey-driver at Marrakesh. In seventeen days, by the Spaniard’s account, disease killed 400 of his men.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "The Songhay army fell back across the Niger, many people drowning in the crush of boats, and Judar entered an almost empty Gao.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 220"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 452–454, 468–474"
+            "text": "No source gives reliable battle losses.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 2,
+                "locator": "p. 452"
+              }
+            ]
+          },
+          {
+            "text": "The city disappointed the victors: Judar reported that the house of the chief of the donkey-drivers at Marrakesh was worth more than the Askia’s palace.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 221"
+              },
+              {
+                "source": 2,
+                "locator": "p. 452"
+              }
+            ]
+          },
+          {
+            "text": "He stayed only seventeen days at Gao, al-Sadi believes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ishaq offered 100,000 gold pieces, 1,000 slaves and an annual tribute if the army went home. Judar passed the offer on and moved to Timbuktu, which he entered on 30 May 1591. Al-Mansur, furious, replaced him with Mahmud ben Zarqun, who beat the Askia again near Bamba in October. The Songhay state broke up. Al-Sadi, a scholar of Timbuktu, describes security turning into fear and wealth into poverty; scholars of the city were later deported to Morocco. Gold flowed north for a time, but by 1613 the garrison was choosing its own pashas.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "Ishaq offered 100,000 gold pieces and 1,000 slaves if the army went home; Judar passed the offer on and moved to Timbuktu, which he entered on 30 May 1591.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 221–222"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 453–455"
+            "text": "Al-Mansur, furious, replaced him with Mahmud ben Zarqun, who beat the Askia again at Banba on 14 October 1591.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 225"
+              },
+              {
+                "source": 0,
+                "locator": "p. 227"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 127–131"
+            "text": "Al-Sadi, a scholar of Timbuktu, describes security turning into danger and wealth into poverty.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 222–223"
+              }
+            ]
+          },
+          {
+            "text": "Gold flowed north for a time, but Castries writes that within forty years the occupying troops were naming their own pashas and the sharifs’ authority had become nominal.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 452"
+              },
+              {
+                "source": 2,
+                "locator": "p. 458"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Numbers did not make up for a gap in weapons and training, but weapons did not make the conquest last. The hardest part of a distant expedition may be arriving in condition to fight; the next is holding what the victory opens.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 449–455"
+            "text": "Numbers did not make up for a gap in weapons and training, but weapons did not make the conquest last.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 165"
+              },
+              {
+                "source": 2,
+                "locator": "p. 458"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 126–133"
+            "text": "The hardest part of a distant expedition may be arriving in condition to fight; the next is holding what the victory opens.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 449"
+              },
+              {
+                "source": 2,
+                "locator": "p. 458"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The date is given in several ways. Houdas’s translation of al-Sadi leads to 12 April 1591 and his translation of al-Ifrani prints 13 February. Castries shows that the Arabic text of al-Sadi has the month Jumada I, not Jumada II, and dates the battle 13 March 1591, which is used here; al-Ifrani’s day in the same month falls only one day earlier. Dubois, following the chronicles, says the Songhay broke almost without a blow, while the Spaniard describes two hours of hard fighting. The seated warriors are read as panic by Dubois and as a vow to stand by the Spaniard and Castries. Strengths of the Songhay army range from about 40,000 to 104,000.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 449–452"
+            "text": "The date is given in several ways: Houdas’s translation of al-Sadi leads to 12 April 1591 and his translation of al-Ifrani prints 13 February.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 1,
+                "locator": "p. 165"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXI"
+            "text": "Castries shows that the Arabic text of al-Sadi has the month Jumada I, not Jumada II, and dates the battle 13 March 1591, which is used here.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 448"
+              },
+              {
+                "source": 2,
+                "locator": "p. 451"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXXIV"
+            "text": "Dubois says the Songhay were routed almost without a blow, while the Spaniard describes two hours of hard fighting.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 126"
+              },
+              {
+                "source": 2,
+                "locator": "p. 472"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 126"
+            "text": "Dubois reads the battle as a panic, while Castries and the Spaniard describe the vanguard choosing to stand.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 126"
+              },
+              {
+                "source": 2,
+                "locator": "p. 451"
+              }
+            ]
+          },
+          {
+            "text": "Strengths of the Songhay army range from about 40,000 to 104,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 1,
+                "locator": "p. 164"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Al-Sadi wrote in Timbuktu in the seventeenth century and is the nearest voice to the defeated side; al-Ifrani drew on al-Mansur’s court. The Spaniard wrote in Marrakesh in 1591 from returning soldiers, before the outcome was known, and is read in Castries’s article, which also reconstructs the route and the dates. Dubois, a French journalist, wrote during the colonial conquest and shares its assumptions. The Tarikh al-Fattash, the other Timbuktu chronicle, was found only in Arabic and was not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Al-Sadi wrote in Timbuktu in the seventeenth century and is the nearest voice to the defeated side; al-Ifrani drew on al-Mansur’s court.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 215–227"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 160–165"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Spaniard wrote in Marrakesh in 1591 from returning soldiers and is read in Castries’s article, which also reconstructs the route and the dates.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 433–474"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Dubois, a French journalist, wrote during the colonial conquest and shares its assumptions.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 122–133"
+              }
+            ]
           }
         ]
       }
@@ -30537,264 +32125,671 @@
       {
         "title": "Henry Brackenbury, The Ashanti War: A Narrative, vol. 2 (Edinburgh: Blackwood, 1874)",
         "url": "https://archive.org/details/in.ernet.dli.2015.91119",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "W. Walton Claridge, A History of the Gold Coast and Ashanti, vol. 2 (London: John Murray, 1915)",
         "url": "https://archive.org/details/in.ernet.dli.2015.148432",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Friedrich August Ramseyer and Johannes Kühne, Four Years in Ashantee (New York: Robert Carter, 1875)",
         "url": "https://archive.org/details/fouryearsinashan1875rams",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Henry M. Stanley, Coomassie and Magdala: The Story of Two British Campaigns in Africa (London: Sampson Low, 1874)",
         "url": "https://archive.org/details/coomassieandmag00stangoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Asante kingdom, ruled from Kumasi, had fought the coastal peoples and their British protectors several times. No peace had followed the war of 1863, which began when a British governor refused to hand over a fugitive. In 1872 the Dutch ceded Elmina to Britain. Claridge argues that the Asante had good evidence for treating Elmina as theirs and needed it as their free outlet to the sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 3–5"
+            "text": "The Asante kingdom, ruled from Kumasi, had fought the coastal peoples and their British protectors several times.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 3–5"
+              }
+            ]
+          },
+          {
+            "text": "No peace had followed the war of 1863, which began when a British governor refused to hand over a fugitive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 3"
+              }
+            ]
+          },
+          {
+            "text": "Claridge argues that the Asante had good grounds for treating Elmina, transferred to Britain by the Dutch, as theirs, and that they needed free access to the sea for their trade.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 4–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "An Asante army under Amankwatia crossed the Pra early in 1873, defeated the allied peoples and threatened the coast, but wore itself out through sickness and shortage and withdrew late in the year. Major-General Sir Garnet Wolseley had landed at Cape Coast on 2 October 1873. European battalions arrived at the turn of the year for a campaign meant to last about two months, before the climate destroyed them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 12–13"
+            "text": "An Asante army under Amankwatia crossed the Pra early in 1873, defeated the allied peoples and threatened the coast, but suffered from sickness and shortage.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 12–13"
+              },
+              {
+                "source": 1,
+                "locator": "p. 36"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 290–291"
+            "text": "Major-General Sir Garnet Wolseley arrived at Cape Coast on 2 October 1873 and landed the same afternoon.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 47"
+              }
+            ]
+          },
+          {
+            "text": "European battalions arrived for a campaign that, Claridge notes, kept them in the country less than two months.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 45"
+              },
+              {
+                "source": 1,
+                "locator": "p. 166"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wolseley demanded the release of prisoners, 50,000 ounces of gold and royal hostages, and meant to dictate terms in Kumasi. King Kofi Karikari sent letters asking him to halt while he gathered an army. Asamoa Kwanta, the old general recalled for the crisis, planned to stop the column in the forest south of the capital and to surround it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 292–293"
+            "text": "Wolseley demanded the release of the prisoners, half of an indemnity of 50,000 ounces of gold and royal hostages, Ramseyer and Kühne write, and he meant to dictate terms in Kumasi.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 292"
+              },
+              {
+                "source": 0,
+                "locator": "p. 151"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 120–121"
+            "text": "The king’s letters asked him to halt.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 151–152"
+              },
+              {
+                "source": 0,
+                "locator": "p. 201"
+              }
+            ]
+          },
+          {
+            "text": "Asamoa Kwanta, who held the supreme command, chose his position to stop the column in the forest south of the capital, and the British expected him to try to surround it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 120–121"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The road, a few feet wide, ran through dense forest. Beyond the village of Egginassie it dropped into a swampy hollow with a sluggish stream and climbed a ridge that curved round the hollow on the British left. Asante marksmen on the ridge covered the path on both sides of the swamp; behind it stood their camps and then the village of Amoaful. The attackers seldom saw the men who were firing at them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "p. 121"
+            "text": "The road ran through dense forest.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 121"
+              },
+              {
+                "source": 3,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 157–174"
+            "text": "Beyond Egginassie it dropped into a hollow filled with deep mud and a sluggish stream, and climbed a ridge on the far side.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 121"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 197–198"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 194–197"
+            "text": "Asante marksmen on the ridge covered the path; behind it stood their camps and then the village of Amoaful.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 121–122"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 157–174"
+              }
+            ]
+          },
+          {
+            "text": "The attackers seldom saw the men who were firing at them, and Ramseyer and Kühne speak of an invisible enemy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 293"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 197–199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Brackenbury counts 134 officers, 1,375 European soldiers and 708 Africans in action on the British side: the 42nd Highlanders, the Rifle Brigade, part of the 23rd, a naval brigade, the African regiments of Wood and Russell and Rait’s Hausa gunners, with breech-loading Snider rifles and light 7-pounders. Asante numbers are unknown; Ramseyer and Kühne say at least 20,000. They carried muskets, often loaded with slugs. Asamoa Kwanta directed the battle, Amankwatia led the left, the king of Mampon the right and Appia the centre.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 182–183"
+            "text": "Brackenbury counts 134 officers, 1,375 European soldiers and 708 Africans in action on the British side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 182"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 292–293"
+            "text": "They were the 42nd Highlanders, the Rifle Brigade, part of the 23rd, a naval brigade, the African regiments of Wood and Russell and Rait’s gunners, with light 7-pounder guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 182–184"
+              },
+              {
+                "source": 1,
+                "locator": "p. 120"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 121–125"
+            "text": "Asante numbers are unknown; Ramseyer and Kühne say at least twenty thousand, and add that, short of bullets, they loaded with pieces of metal.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 293"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 194, 205"
+            "text": "Asamoa Kwanta directed the battle, Amankwatia led the left, the king of Mampon the right and Appia the centre.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 121"
+              },
+              {
+                "source": 1,
+                "locator": "p. 125"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Expecting to be surrounded, Wolseley arranged his force as a large open square. Sir Archibald Alison led the front column along the road with the Highlanders and Rait’s guns; McLeod on the left and Wood on the right were to cut their own paths through the bush, with sailors and African troops; the Rifle Brigade closed the rear. Headquarters stood in the middle, at Egginassie.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 120–121"
+            "text": "Expecting to be surrounded, Wolseley arranged his force as a large open square of four columns.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 120"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 157–174"
+            "text": "Sir Archibald Alison led the front column along the road with the Highlanders and two of Rait’s guns; the right and left columns were to advance parallel to the road through the bush, and headquarters followed the front column.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 120–121"
+              },
+              {
+                "source": 0,
+                "locator": "p. 161"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 192–194"
+            "text": "The rear column closed the square behind.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 120–121"
+              },
+              {
+                "source": 3,
+                "locator": "p. 194"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Lord Gifford’s scouts rushed Egginassie at about eight on 31 January 1874. The Highlanders met the main position beyond it and could make little headway through the swamp under close fire; by half past nine seven of their eight companies were engaged. Rait’s guns, brought up to about fifty yards, broke the line, and the infantry advanced from ridge to ridge into Amoaful by about noon. The flank columns stuck fast in the bush and lay down to fire; Captain Buckle of the engineers was killed and Wood was wounded. Asante attacks on the right, the rear and the villages on the road went on into the evening.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 121–126"
+            "text": "The firing began about eight o’clock on 31 January 1874, Alison reported.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 179"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 157–176"
+            "text": "The Highlanders met the main position beyond Egginassie and could make little headway through the swamp under close fire; by half past nine seven of their eight companies were extended.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 164"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 195–199"
+            "text": "The guns broke the Asante line, and at 12.20 p.m. Alison reported Amoaful occupied by the 42nd.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 174"
+              },
+              {
+                "source": 1,
+                "locator": "p. 122"
+              }
+            ]
+          },
+          {
+            "text": "The flank columns made slow progress through the bush; Captain Buckle of the engineers was killed and Wood was wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 183"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 122–123"
+              }
+            ]
+          },
+          {
+            "text": "Asante attacks on the right, the rear and the villages on the road went on into the afternoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 176–181"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 123–124"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wolseley chose a formation that could be attacked from every side without being broken, and kept the front column moving instead of waiting for the flanks. He also exposed a five-mile baggage convoy, part of which was lost. Asamoa Kwanta chose his ground well and struck at the road behind the enemy, but his centre could not be relieved once the guns had opened it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 157–184"
+            "text": "Wolseley chose a formation that could be attacked from every side without being broken, and kept the front column moving instead of waiting for the flanks.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 120–122"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 120–126"
+            "text": "He also had to protect the convoys on the road behind him, which the Asante attacked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 156"
+              },
+              {
+                "source": 0,
+                "locator": "p. 176"
+              }
+            ]
+          },
+          {
+            "text": "Asamoa Kwanta chose his ground well and struck at the road behind the enemy, but his centre could not be held once the guns had opened it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 121–124"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The guns decided the fight in the centre: Alison doubted that even the Highlanders could have carried the position without them. The square decided the rest, because the encircling attacks that usually won Asante battles met a front on every side.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 179–181"
+            "text": "Claridge writes that even with the aid of artillery one of the finest regiments in the army needed more than four hours to drive the Asante into Amoaful.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 122"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 120–123"
+            "text": "The square decided the rest, because the encircling attacks that usually won Asante battles met a front on every side.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 120"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 123–124"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The British counted four killed, among them Buckle, and about 190 wounded, more than half of them Highlanders; some died later. Asante losses are not known. The British found about 150 bodies by the road; Alison guessed 2,000 to 3,000 killed and wounded and Claridge gives 800 to 1,200 killed. Amankwatia was shot as he was carried from the field, and the king of Mampon and Appia were also lost.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 179–183"
+            "text": "The British counted four killed, among them Buckle, and many wounded, most of them Highlanders.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 183"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 124–125"
+            "text": "Asante losses are not known: the British buried 150 bodies by the road, Alison believed they could not have lost less than 2,000 to 3,000 killed and wounded, and Claridge gives 800 to 1,200 killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 180"
+              },
+              {
+                "source": 0,
+                "locator": "p. 182"
+              },
+              {
+                "source": 1,
+                "locator": "p. 125"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 293"
+            "text": "Amankwatia was shot in the back as he was carried from the field in his chair, and Appia and the king of Mampon were also lost.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 125"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Bekwai was burned the next day. The Asante fought again at Ordahsu on 4 February, and that evening the British entered Kumasi. Kofi Karikari did not come to terms, rain threatened the rivers, and on 6 February Wolseley blew up the palace, burned the town and marched back. A draft treaty at Fomena on 13 February asked for 50,000 ounces of gold and an end to claims on the coastal states. Several subject states broke away, and within the year Kofi Karikari was deposed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 293–296"
+            "text": "Many Asante fell back to Bekwai, which was taken the next day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 126–127"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 207–209, 267–270"
+            "text": "The Asante fought again at Ordahsu on 4 February, and that evening the British entered Kumasi.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 201"
+              },
+              {
+                "source": 0,
+                "locator": "p. 207"
+              },
+              {
+                "source": 0,
+                "locator": "p. 223"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 190–193"
+            "text": "Rain threatened the rivers, and on the morning of 6 February Wolseley ordered the palace blown up and marched back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 205"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 242–243"
+              }
+            ]
+          },
+          {
+            "text": "The king sent to Fomena on 13 February to ask for peace, and the treaty bound him to pay 50,000 ounces of gold.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 296"
+              },
+              {
+                "source": 0,
+                "locator": "p. 268"
+              }
+            ]
+          },
+          {
+            "text": "Province after province seceded, Claridge writes, and Kofi Karikari was later deposed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 187"
+              },
+              {
+                "source": 1,
+                "locator": "p. 192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "When an enemy’s usual method is known, a formation can be designed against it. A firearm’s range matters less in thick cover than nerve, close support from guns and the ability to keep direction. An army can also win its battle and still have to leave before it has secured its political aim.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 157–184"
+            "text": "When an enemy’s usual method is known, a formation can be designed against it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 120"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 120–126"
+            "text": "A firearm’s range matters less in thick cover than nerve, close support from guns and the ability to keep direction.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 122"
+              },
+              {
+                "source": 0,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "An army can also win its battle and still have to leave before it has secured its political aim.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 242–243"
+              },
+              {
+                "source": 2,
+                "locator": "p. 296"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Nearly every account comes from the British side or from missionaries whom the Asante had held captive, so Asante plans are known only at second hand. British writers praised the defence: Claridge says the Asante fought magnificently. The sources disagree on detail. Brackenbury has the village occupied by 12.20 p.m. and corrects Alison’s later hour, while Stanley says 11.30. The king of Mampon is severely wounded in Brackenbury, mortally wounded in the dispatch printed by Stanley and killed in Claridge. The war itself is the Third Anglo-Asante War to most modern writers and the sixth to Claridge.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 120–126"
+            "text": "Nearly every account comes from the British side or from missionaries whom the Asante had held captive, so Asante plans are known only at second hand.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 290–293"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 120–121"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 174–182"
+            "text": "British writers praised the defence: Claridge says the Asante fought magnificently.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 122"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 198–205"
+            "text": "The sources disagree on detail: Brackenbury has the village occupied by 12.20 p.m., while Stanley follows the front column only until 11.30.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 174"
+              },
+              {
+                "source": 3,
+                "locator": "p. 198"
+              }
+            ]
+          },
+          {
+            "text": "The king of Mampon is killed in Claridge, and the war is the sixth Ashanti war to him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 125"
+              },
+              {
+                "source": 1,
+                "locator": "p. 3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Brackenbury served on Wolseley’s staff and wrote at once from official papers. Stanley was present as a newspaper correspondent and shares the contempt for Africans common in his trade. Ramseyer and Kühne, missionaries held in Kumasi until January 1874, report what they heard. Claridge wrote forty years later and criticises British policy. No Asante account was found. Carl Christian Reindorf’s history, which the coverage scan had listed, treats earlier wars and is not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Brackenbury served on Wolseley’s staff and wrote at once from official papers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 150–270"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Stanley was present as a newspaper correspondent.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 189–205"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ramseyer and Kühne, missionaries held in Kumasi until January 1874, report what they heard, and Claridge wrote forty years later and criticises British policy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 285–296"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 3–5"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "No Asante account was found.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 120–126"
+              }
+            ]
           }
         ]
       }
@@ -30859,279 +32854,628 @@
       {
         "title": "War Office, Intelligence Branch, Narrative of the Field Operations Connected with the Zulu War of 1879 (London: HMSO, 1881)",
         "url": "https://archive.org/details/zuluwar1879",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "official"
       },
       {
         "title": "James Young Gibson, The Story of the Zulus (London: Longmans, Green, 1911)",
         "url": "https://archive.org/details/storyzulus00gibsgoog",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       },
       {
         "title": "Bertram Mitford, Through the Zulu Country: Its Battlefields and Its People (London: Kegan Paul, Trench, 1883)",
         "url": "https://archive.org/details/throughzulucount00mitfrich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Frances E. Colenso and Edward Durnford, History of the Zulu War and Its Origin (London: Chapman and Hall, 1880)",
         "url": "https://archive.org/details/historyofzuluwar00colerich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Cornelius Vijn, Cetshwayo’s Dutchman, trans. and ed. J. W. Colenso (London: Longmans, Green, 1880)",
         "url": "https://archive.org/details/cetshwayosdutchm00cornrich",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Zulu kingdom under Cetshwayo bordered the British colony of Natal and the Transvaal, which Britain had annexed. In December 1878 a boundary award was read to the king’s deputies and half an hour later an ultimatum. It demanded the surrender of men who had seized two women on Natal soil, cattle fines, the end of the Zulu military system and a British resident.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 159–162"
+            "text": "The Zulu kingdom under Cetshwayo bordered the British colony of Natal and the Transvaal, which Britain had annexed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 159–162"
+              }
+            ]
+          },
+          {
+            "text": "In December 1878 a boundary award was read to the king’s deputies, and half an hour later an ultimatum.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 159"
+              }
+            ]
+          },
+          {
+            "text": "It demanded reparation for injuries to the British government and reforms in the king’s rule, among them the end of the Zulu military system.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 159–160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The High Commissioner, Sir Bartle Frere, and Lord Chelmsford held war to be necessary; Gibson finds little sign that they still hoped to avoid it. The king could not disband an army that was the whole male population organised by age. Bishop Colenso and his daughter argued that the war was unjust, and that Cetshwayo wanted only to defend his country.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 166–169"
+            "text": "The High Commissioner, Sir Bartle Frere, held that war with the Zulus could no longer be avoided, while the government in England still hoped for a peaceful settlement.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The king could not easily disband an army that took the able-bodied men from their homes for years of service.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 160"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bishop Colenso’s daughter and Edward Durnford argued that the war was unjust, and that Lord Chelmsford saw no need for precautions.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 271–275"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Chelmsford planned to converge on Ulundi with several columns and feared mainly that the Zulus would avoid battle. The king sent his main army against the centre column. Many sources say that no attack was intended on 22 January, because the day of the new moon was unlucky, and that the army was to attack the next day or to negotiate if it could.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 170–176"
+            "text": "Chelmsford planned to converge on Ulundi with several columns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 20"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 170–176"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 46–49"
+            "text": "The king sent his main army against the centre column.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              },
+              {
+                "source": 1,
+                "locator": "p. 176"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 317–318"
+            "text": "The War Office, Gibson and one of Mitford’s Zulu informants say that no attack was intended on 22 January, because the moon was unfavourable.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              },
+              {
+                "source": 1,
+                "locator": "p. 176"
+              },
+              {
+                "source": 2,
+                "locator": "p. 93"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Isandlwana is an isolated hill about ten miles inside Zululand by the track from Rorke’s Drift. The camp lay below its eastern face, open to a wide plain; to the north the Nqutu heights hid the ground beyond. The only way back ran over a low saddle beside the hill, and a rougher ravine led to the Buffalo River.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 27–40"
+            "text": "Isandlwana is an isolated hill, which the centre column reached after covering ten miles from Rorke’s Drift.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 178"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 27–29"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 173–174"
+            "text": "The camp lay below its eastern face, open to a wide plain, with heights to the north that hid the ground beyond.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 29–33"
+              },
+              {
+                "source": 1,
+                "locator": "p. 178"
+              }
+            ]
+          },
+          {
+            "text": "The only way back ran past the hill, and a rougher way led to the Buffalo River.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 36–40"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 178–180"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "When Chelmsford marched out before dawn, Lieutenant-Colonel Pulleine kept six companies of the 24th Regiment, two guns, mounted men and native infantry. Lieutenant-Colonel Durnford brought some 500 African troops and a rocket battery during the morning. The Zulu army was led by Ntshingwayo with Mavumengwana. The War Office counts 13,700 men and about 10,000 in the attack, Gibson about 20,000 and one of Mitford’s Zulu informants 25,000. They had spears and many old firearms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 31–49"
+            "text": "When Chelmsford marched out before dawn, Lieutenant-Colonel Pulleine kept command of the camp with companies of the 24th Regiment, two guns, mounted men and native infantry.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 279"
+              },
+              {
+                "source": 0,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 174–177"
+            "text": "Lieutenant-Colonel Durnford arrived with his mounted men and a rocket battery about ten in the morning.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 31–32"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 88–95"
+            "text": "The Zulu army was led by Ntshingwayo; the War Office counts 13,700 men and about 10,000 in the attack, Gibson about 20,000 and one of Mitford’s Zulu informants 25,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              },
+              {
+                "source": 0,
+                "locator": "p. 36"
+              },
+              {
+                "source": 1,
+                "locator": "p. 176"
+              },
+              {
+                "source": 2,
+                "locator": "p. 89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The camp was not entrenched or ringed with wagons. Chelmsford left at about four in the morning with half the column to support a patrol that had met Zulus to the south-east. Pulleine’s orders were to draw in his infantry line, keep his mounted scouts far out and defend the camp. Meanwhile the Zulu army, which had moved across the front in small bodies the day before, rested in a valley about five miles to the north-east.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 27–33"
+            "text": "The camp was not entrenched or laagered, Colenso and Durnford point out.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 275"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 29–31"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 278–280, 315–317"
+            "text": "Chelmsford left early with half the column to support a patrol that had met Zulus to the south-east, near a stronghold some eight or ten miles away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 29"
+              },
+              {
+                "source": 3,
+                "locator": "p. 279"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 174–176"
+            "text": "Pulleine was left to command the camp in Colonel Glyn’s absence.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 279"
+              }
+            ]
+          },
+          {
+            "text": "Meanwhile the Zulu army, which had marched from near Ulundi on the 17th, rested in a valley close by.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              },
+              {
+                "source": 1,
+                "locator": "p. 176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Zulus were seen from about eight. Durnford arrived between ten and half past, sent horsemen onto the heights and rode out to the front. His men came on the resting army, which rose and attacked, regiment after regiment, before its commanders could form it. The centre pressed the infantry line in front of the camp while the horns passed round both sides. The line held for a time with heavy fire; then Durnford’s men ran short of cartridges and fell back, the native infantry broke, and the Zulus came through before the companies could close up. By about two o’clock the last groups had been killed near the saddle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 34–40"
+            "text": "About eight in the morning mounted men posted some 2,000 yards to the north reported a body of the enemy approaching.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 176–180"
+            "text": "Durnford arrived about ten, sent a company of the 24th to the heights some 1,000 yards north of the camp and rode out to the front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 32–33"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 280–287"
+            "text": "The Zulus streamed past at about 800 yards to carry out their usual encircling movement, the centre pressing the line in front of the camp while the horns passed round both sides.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              },
+              {
+                "source": 1,
+                "locator": "p. 178"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 88–95"
+            "text": "The line held for a time with heavy fire; then the volunteers and native troops, short of ammunition and closely pressed, fell back on the camp, and the Zulus came through.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 178"
+              },
+              {
+                "source": 3,
+                "locator": "p. 285"
+              }
+            ]
+          },
+          {
+            "text": "The last groups were killed near the hill.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 36–40"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 178–180"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Chelmsford divided his column without knowing where the Zulu army was, and left a camp that some of his officers thought should be ringed with wagons. Pulleine and Durnford fought far forward on a line of more than 2,000 yards instead of close to the camp. Ntshingwayo lost control of the start but held back two bodies and sent them round behind the hill to cut the road.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 31–49"
+            "text": "Chelmsford divided his column without knowing where the Zulu army was, and left a camp without laager or other defence.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 275"
+              },
+              {
+                "source": 0,
+                "locator": "p. 29"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 315–318"
+            "text": "The War Office notes that the line in front of the camp was over 2,000 yards long.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 36"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 177–178"
+            "text": "The Zulu commanders, who had not meant to fight that day, attacked once their presence had been discovered, a Zulu informant told Mitford.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 93"
+              },
+              {
+                "source": 0,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The chance meeting on the heights began the battle a day early. The line became untenable when its right gave way: Durnford had to retire, the native troops in the middle ran, and the horns were already behind the camp.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 176–178"
+            "text": "The chance discovery of the Zulu army began the battle a day early.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 93"
+              },
+              {
+                "source": 0,
+                "locator": "p. 48"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 283–286"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 34–40"
+            "text": "The line became untenable when its right gave way and the horns were already behind the camp.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 178"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 33–36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The War Office gives 52 officers and 806 white soldiers killed and thinks that 200 to 300 of the African troops died, though their number was never fixed. No prisoners were taken. The Zulus took two guns, about 800 Martini-Henry rifles and some 400,000 cartridges. Their own loss is put at not less than 1,000.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 47–49"
+            "text": "The War Office gives 52 officers and 806 white soldiers killed; the losses of the native troops were never fixed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 47"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 88–95"
+            "text": "The Zulus took two 7-pounder guns, about 800 Martini-Henry rifles and some 400,000 cartridges.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Their own loss is put at not less than 1,000.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Chelmsford came back after dark, spent the night among the dead and withdrew to Natal, having lost all his transport. The Zulu reserve attacked the post at Rorke’s Drift that night, to the king’s displeasure by Vijn’s account, and was beaten off. The first invasion failed. Reinforcements came from Britain; the Zulu army was badly beaten at Kambula on 29 March and broken at Ulundi on 4 July. Cetshwayo was captured in August and his kingdom divided among thirteen chiefs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 47–50, 116–117, 136–137"
+            "text": "Chelmsford withdrew to Natal, the disaster having deprived the centre column of its whole transport.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 47"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 180–182, 197–199, 218–219"
+            "text": "The Zulu reserve attacked the post at Rorke’s Drift that night and was beaten off, about 400 bodies being found round it; Vijn says the king was angered that his people had crossed into Natal.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 46–49"
+              },
+              {
+                "source": 4,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Zulu army was later beaten at Kambula and at Ulundi, and the country was divided among thirteen chiefs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 58–63"
+              },
+              {
+                "source": 1,
+                "locator": "p. 196"
+              },
+              {
+                "source": 0,
+                "locator": "p. 136"
+              },
+              {
+                "source": 1,
+                "locator": "p. 166"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Better weapons did not protect a force that did not know where its enemy was, had spread itself thin and had prepared nothing to fall back on. Reports that come in pieces have to be put together by somebody. A costly victory may also bring a stronger enemy back.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 315–318"
+            "text": "Better weapons did not protect a force that did not know where its enemy was, had spread itself thin and had prepared nothing to fall back on.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 275"
+              },
+              {
+                "source": 0,
+                "locator": "p. 36"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 31–40"
+            "text": "Reports that come in pieces have to be put together by somebody.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 31–33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Blame was argued over from the first week. Chelmsford’s staff pointed to Durnford; Frances Colenso and Edward Durnford, his brother, answered that he had no order to take over the defence and blamed the unfortified camp and poor scouting. The War Office says that he took command as senior officer. Accounts of the ammunition also differ: Durnford’s horsemen sent for cartridges that never came, and Zulu witnesses speak of the last groups running out, but none of the sources read shows that the whole line failed for that reason. Whether the Zulus were fired on first or were already advancing is disputed as well.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 285–287, 315–318"
+            "text": "Blame was argued over from the first week: Frances Colenso and Edward Durnford defended Durnford and blamed the unfortified camp and poor arrangements.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 275"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 285–287"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 33–40"
+            "text": "The War Office says Durnford was sent to take command of the camp as senior officer.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Accounts of the ammunition also differ: Durnford’s horsemen sent for cartridges that never came, but none of the sources read shows that the whole line failed for that reason.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 285"
+              },
+              {
+                "source": 1,
+                "locator": "p. 178"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The War Office narrative is the official account and prints a Zulu statement. Gibson, a colonial magistrate, collected Zulu recollections, among them those of the king’s brother Ndabuko. Mitford rode over the field in 1882 and talked with men who had fought there. Colenso and Durnford wrote to defend his memory and to condemn the war. Vijn, a trader, was in Zululand at the time and saw the king’s reaction. All the Zulu testimony comes through white writers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The War Office narrative is the official account and prints a Zulu statement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 47–49"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Gibson, a colonial magistrate, collected Zulu recollections, among them those of the king’s brother Ndabuko.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 176"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Mitford rode over the field in 1882 and talked with men who had fought there.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 81–95"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Colenso and Durnford wrote to defend his memory and to condemn the war, and Vijn, a trader, was in Zululand at the time.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 271–318"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 25–31"
+              }
+            ]
           }
         ]
       }

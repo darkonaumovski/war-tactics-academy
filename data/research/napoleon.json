@@ -5,236 +5,511 @@
       {
         "title": "Siege of Toulon",
         "url": "https://www.britannica.com/print/article/600675",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Evacuation of Toulon, 1793 (showing many ships on fire)",
         "url": "https://rmg.co.uk/collections/objects/rmgc-object-143177",
-        "publisher": "Royal Museums Greenwich"
+        "publisher": "Royal Museums Greenwich",
+        "kind": "reference"
       },
       {
         "title": "View of Toulon, 1793",
         "url": "https://militarymaps.rct.uk/french-revolutionary-wars-1792-1802/toulon-1793-evacuation-des-puissances",
-        "publisher": "Royal Collection Trust"
+        "publisher": "Royal Collection Trust",
+        "kind": "reference"
       },
       {
         "title": "Les blessures de Napoléon (Xavier Riaud)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/les-blessures-de-napoleon/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "J. Holland Rose, Lord Hood and the Defence of Toulon (Cambridge: Cambridge University Press, 1922)",
         "url": "https://archive.org/details/lordhooddefenceo00roseuoft",
-        "publisher": "Internet Archive (University of Toronto copy)"
+        "publisher": "Internet Archive (University of Toronto copy)",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1793 military defeats and the fall of the Girondins brought the Montagnards to power, and federalist and royalist revolts broke out in the provinces. In Toulon, the main French naval base and arsenal on the Mediterranean, royalists negotiated with the British admiral Lord Hood.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In 1793 the men of Marseilles and Toulon declared for a moderate Republic and cast off the Jacobins now supreme in Paris, and risings against the Convention broke out in the provinces.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 2"
+              },
+              {
+                "source": 5,
+                "locator": "p. 152"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In Toulon, the main French naval base on the Mediterranean, royalists negotiated with the British admiral Lord Hood.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 20"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "On 27–28 August 1793 Toulon was handed to an Anglo-Spanish fleet under Hood and Lángara in the name of the child Louis XVII, together with a large part of the French Mediterranean fleet. The base's strategic value and the Revolution's prestige both demanded its recapture. J. Holland Rose, writing from the British archives, shows that the occupation was unplanned: Hood's Admiralty instructions spoke of convoying trade and fighting or blockading the Toulon fleet, and the initiative came entirely from the shore. Envoys from Marseilles, then from Toulon, came to him; his declaration of 23 August promised help if the royalist flag was raised, the warships disarmed and the forts put in his power, and undertook to restore the ships and stores at the peace. Rose insists that Toulon was held in trust for the monarchy, not surrendered. Hood had arrived too late to save Marseilles, which Carteaux took on 25 August, and of the seventeen French ships of the line in the outer road eleven were for the Republic until their crews were sent home.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Toulon was handed to the British and Spanish fleets in the name of the monarchy, together with a large part of the French Mediterranean fleet.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 20–24"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "J. Holland Rose, writing from the British archives, shows that the occupation was unplanned and that the initiative came from the shore: envoys from Marseilles, then from Toulon, came to Hood while he cruised off the Hyères islands.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 20"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rose insists that Toulon was held in trust for the monarchy, not surrendered.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 20–24"
+              }
+            ]
+          },
+          {
+            "text": "Pitt had cut the army down in 1792, so very few British troops could be spared for the Mediterranean.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The republicans needed to retake the port and its ships; the allies needed to keep the anchorage safe. Britannica credits Bonaparte with the plan that Dugommier carried out: to take the forts commanding the anchorage, so that the fleet could not stay, rather than storm the city.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The republicans needed to retake the port and its ships, and the allies needed to keep the anchorage safe.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 153–155"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 26–27"
+              }
+            ]
+          },
+          {
+            "text": "Dodge credits Bonaparte with the plan of taking the point of l’Éguillette and so bombarding the enemy’s fleet, which was forced to sail away once the point fell.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 151"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Toulon's harbour is ringed by heights and forts. Whoever held the forts commanding the anchorage could fire on the ships inside it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Toulon’s harbour is ringed by heights and forts, the most prominent being Mount Faron, some 1,700 feet high.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Whoever held the heights of La Grasse above the coast batteries could fire on the ships in the anchorage.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 27"
+              },
+              {
+                "source": 5,
+                "locator": "p. 155"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "General Carteaux began the siege; General Dugommier directed it from November. Bonaparte took over the artillery when its commander was wounded, a post he owed to the commissioner Saliceti. The allied garrison included British, Spanish and Neapolitan troops, commanded from November by General O'Hara. Rose traces the allied weakness to want of troops. Britain had very few to spare, the Neapolitan and Spanish contingents were unsteady, and five thousand Austrians promised for Toulon never came, held back by Austria's quarrels with Prussia and Sardinia; two regiments from Gibraltar arrived nearly a fortnight after the evacuation. The defence had to hold a perimeter of some fifteen miles, because the fleet needed every height commanding both roadsteads.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "General Carteaux began the siege and General Dugommier later directed it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 152–156"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The allied garrison included British, Spanish, Neapolitan and Piedmontese troops, and Dodge puts it at seventeen thousand men with the two English regiments under O’Hara.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 154"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rose traces the allied weakness to want of troops: five thousand Austrians promised for Toulon never came.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 69"
+              },
+              {
+                "source": 4,
+                "locator": "p. 75"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Through the autumn the republicans built up batteries on the heights around the city, while the allies held the forts and kept their fleet in the harbour.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Through the autumn the republicans built up batteries on the heights around the city, while the allies held the forts and kept their fleet in the harbour.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 155–158"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 26–30"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The allies built a redoubt on the heights of La Grasse, the fort the British called Mulgrave.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 27"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 158–160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The siege began in early September and was pressed slowly until Dugommier arrived. On 30 November an allied sortie against French batteries was thrown back and O'Hara was captured. On the night of 16–17 December, under heavy bombardment, the republicans stormed the forts commanding the anchorage, including Fort Mulgrave, where Bonaparte was wounded in the thigh. On 18 December French guns opened fire on the fleet, and the allies evacuated. Rose's account of the final assault: at 1 a.m. on 17 December three republican columns of about 7,000 men, 4,000 of them picked troops, attacked Fort Mulgrave, held by some 700, about 250 of them British; Bonaparte and Muiron led the reserve column, and the Spanish and Neapolitan defenders on the unfinished western front gave way. On the same day a Spanish post on Mount Faron was surprised. With only 1,500 effective men left, a council of war under Hood decided that afternoon to evacuate.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "An allied sortie against the French batteries was thrown back, and O’Hara, wounded, fell into the republicans’ hands.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 159"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "By mid-December eight batteries directed their fire on Fort Mulgrave, as many as seven bombs being seen in the air at once.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 72"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Rose’s account of the assault: at 1 a.m. on 17 December three columns of 7,000 men, 4,000 of them picked troops, attacked the fort, held by some 700 men of whom about 250 were British.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 73"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bonaparte and Muiron led the reserve column against both flanks of the work.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 73"
+              }
+            ]
+          },
+          {
+            "text": "The same day the heights were captured and a post on Mount Faron fell, and with only 1,500 effectives left in Toulon the allies decided to evacuate.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 74–75"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Dugommier's adoption of Bonaparte's plan to strike at the forts above the anchorage, rather than the city's defences, was decisive. Hood's decision to evacuate, taking refugees with him and ordering the arsenal and ships burned, followed once the anchorage was under fire. Rose records that Hood was the last to accept evacuation: General Dundas had advised it earlier, and, according to Revel's memoirs, at the council of 17 December Hood still wanted to wait for reinforcements, until the Piedmontese General Revel told him that all Europe knew he had taken Toulon and no one could accuse him of losing it. The council voted unanimously to embark the sick and wounded first, help the inhabitants to leave, and burn the French ships that could not be taken away.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dugommier’s adoption of the plan to strike at the forts above the anchorage, rather than the city’s defences, was decisive.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 151"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 156–160"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "Revel, when asked his opinion at the allied council, gave it for evacuation, and the council resolved to embark the sick and wounded first and then as many refugees as possible.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 75"
+              },
+              {
+                "source": 4,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The capture of the forts over the anchorage made the harbour untenable for the allied fleet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The capture of the forts over the anchorage made the harbour untenable for the allied fleet.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 151"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 74–75"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The allies embarked their troops and many thousands of inhabitants who feared the republicans' vengeance. Ships and much of the arsenal were set on fire, but the destruction was only partly achieved, and a sizable part of the fleet was later recovered and repaired. Rose estimates about 7,500 refugees in all, against later claims of 14,000 or 15,000, and lists nine French ships of the line burned under Sir Sidney Smith, while others reported burned survived; eight of the thirteen French ships at the Nile had escaped destruction at Toulon. He blames the incomplete burning on still air, Spanish reluctance and a Spanish party that blew up two powder ships, and the panic of the Neapolitan garrison, which abandoned its posts and seized the shipping.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The allies embarked their troops and many inhabitants, and Hood’s journal for 18 December records French refugee families being received.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 76"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Rose puts the refugees at about 7,500 in all, against a later figure of 14,000 ascribed to Hood.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 78"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ships and much of the arsenal were set on fire, but the destruction was only partly achieved.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "pp. 76–78"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The sick and wounded taken off numbered over four thousand, by Rose’s count.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 76"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Republican troops entered on 19 December, and the reprisals were severe: Jacobins coming out to welcome them were cut down, royalists were rounded up and shot or bayoneted, and special tribunals under representatives of the Convention, among them Barras, Fréron and Augustin Robespierre, sent many more to their deaths. The Convention proposed renaming the city and razing its civilian buildings. On 22 December Bonaparte was promoted to brigadier general. Among the ships that survived was L'Orient, later destroyed at the Nile.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The republican commissioners recognised Bonaparte’s ability, and he was made brigadier-general.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 151"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Riaud tells how Bonaparte’s horse was killed under him in the assault and how an English soldier wounded him gravely in the thigh.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Attacking what makes an enemy's position untenable can achieve more than attacking the position itself: a naval base is held from the heights around it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Attacking what makes an enemy’s position untenable can achieve more than attacking the position itself: a naval base is held from the heights around it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 151"
+              },
+              {
+                "source": 4,
+                "locator": "p. 85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Later legend magnified Bonaparte's part. Rose credits him with discerning the importance of the heights of La Grasse but shows that Hood had warned Lord Mulgrave of the same danger on 20 September, and that only lack of troops prevented the allies from fortifying them; he puts the failure down to Austria's bad faith, the unreliability of the Spanish and Neapolitan troops and the first commander's over-optimistic reports, not to the fleet. Britannica credits him with the plan; the Royal Museums Greenwich catalogue says only that he played a notable role. The date of his wound is given as 16 or 17 December, and the extent of the fleet's destruction is reported differently. The scale of the reprisals is not quantified here. Rose writes as Hood's defender from British papers and logs, rejecting French charges that the British abandoned the refugees to save their baggage.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Later legend magnified Bonaparte’s part: Rose shows that Hood had warned Lord Mulgrave on 20 September of the need to occupy the heights of La Grasse, and that only lack of troops prevented it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 85"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Royal Museums Greenwich catalogue says only that Bonaparte played a notable role.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dodge has the assault made by eight thousand men in the night of 17–18 December, while Rose puts it at 1 a.m. on the 17th with seven thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 160"
+              },
+              {
+                "source": 4,
+                "locator": "p. 73"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rose writes as Hood’s defender, rejecting charges that the British abandoned the refugees.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 77–78"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article, read in a browser, gives the fullest narrative. The Royal Museums Greenwich and Royal Collection catalogue entries describe an eyewitness drawing and a contemporary print of the evacuation, and Xavier Riaud's article for the Fondation Napoléon covers Bonaparte's wound. Campaign histories such as Chandler's were not read. J. Holland Rose's study, from the British archives, gives the occupation and Hood's terms, the allied weakness, the fall of Fort Mulgrave, the council of war, the evacuation and the burning of the fleet.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "J. Holland Rose’s study, from the British archives, gives the occupation, the allied weakness, the fall of Fort Mulgrave, the council of war and the evacuation.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 1–85"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge’s Napoleon gives the siege from the French side, and the Royal Museums Greenwich and Royal Collection catalogue entries describe a drawing and a print of the evacuation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 151–161"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Xavier Riaud’s article for the Fondation Napoléon covers Bonaparte’s wound.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -294,273 +569,499 @@
       {
         "title": "Napoleon I (Jacques Godechot)",
         "url": "https://www.britannica.com/biography/Napoleon-I",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "BARRAS, Paul-François-Jean-Nicolas, vicomte de (Jacques Godechot, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/barras-paul-francois-jean-nicolas-vicomte-de-1755-1829-homme-politique/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Bullet Point #7: How did Napoleon participate in the early Revolution? (Thierry Lentz)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-7-napoleon-participate-early-revolution/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Memoirs of Count Lavalette (Philadelphia: J. B. Lippincott, 1894)",
         "url": "https://archive.org/details/cu31924024337176",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       },
       {
         "title": "Memoirs and Correspondence of Mallet du Pan, ed. A. Sayous, vol. 2 (London: Bentley, 1852)",
         "url": "https://archive.org/details/memoirscorrespon02sayouoft",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the fall of Robespierre in July 1794, Bonaparte, seen as his protégé, was arrested for a time and not restored to his command. In 1795 he was in Paris on half pay and without a satisfactory post, distrusted for his ambition and his links with the Montagnards.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the fall of Robespierre, Bonaparte, seen as a fellow traveller of the terrorists, was held under house arrest for a time, and the War Ministry tried to hamper his career.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge describes him in Paris without employment, full of projects but nearly at the end of his resources.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 170"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In October 1795 the National Convention, about to dissolve, submitted the Constitution of the Year III to a referendum, together with decrees requiring two-thirds of its members to be re-elected to the new assemblies. Godechot describes a revolt raised in Paris by royalists hoping soon to restore the monarchy, to prevent these measures from taking effect. Lavalette, then in Paris, describes the sections' primary assemblies roused against the Convention's members by embittered orators and, secretly, by royalists. The royalist Mallet du Pan, writing from Switzerland, reported that the Paris sections had almost unanimously rejected the re-election decree and that their movement joined the men of 1789 and the constitutional monarchists with the royalists.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Convention, about to give way to the Directory, required that two-thirds of the new assemblies be drawn from its own members.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Godechot describes a royalist insurrection in Paris against these measures.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 93–94"
+            "text": "Lavalette, then in Paris, describes the sections’ assemblies roused against the Convention’s members by embittered orators and, secretly, by royalists.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 93–94"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 188–190"
+            "text": "The royalist Mallet du Pan reported that the Paris sections had almost unanimously deprived the Convention of its powers, and that their movement joined the patriots of 1789 and the constitutionalists with the royalists.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 188"
+              },
+              {
+                "source": 4,
+                "locator": "p. 190"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The insurgents aimed to march on the Convention, which sat at the Tuileries, and overturn its measures. The Convention entrusted its defence to Barras.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The insurgents aimed to march on the Convention, which sat at the Tuileries, and overturn its measures.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "pp. 94–95"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Convention entrusted its defence to Barras, general in chief of the Army of the Interior.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 171"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fighting took place in central Paris, on the avenues leading to the Tuileries; the church of Saint-Roch became the symbol of the day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The fighting took place in central Paris, on the approaches to the Tuileries, and the church of Saint-Roch became the symbol of the day.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Lavalette lists the guns at the entrance of the Rue Saint-Nicaise, facing the church of Saint-Roch, in the Rue Saint-Honoré and facing the Pont Royal.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Barras commanded the army of Paris, the Army of the Interior, with Bonaparte as his second in command; Murat fetched the cannon from the camp of Les Sablons. The insurgents were armed citizens of the royalist sections of Paris, whose national guard battalions, Lavalette says, far outnumbered the regular troops; he says the government marched its few troops in and out of the city gates to disguise their weakness, and that the sections' commander, General Danican, was almost unknown. Mallet du Pan says the sections went into battle without cannon, munitions, plan or general. Lavalette's figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Barras commanded the army of Paris with Bonaparte as his second, and Murat fetched the cannon from the camp of Les Sablons.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 172"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The insurgents were armed citizens of the sections, whose national guard battalions, Lavalette says, far outnumbered the regular troops.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 94–95"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "pp. 94–95, 98"
-          },
-          {
-            "source": 4,
-            "locator": "p. 195"
+            "text": "Mallet du Pan says the sections went into battle without cannon, munitions, plan or general.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 195"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Barras, unwilling to rely on the commander of the troops of the interior and re-employing generals on half pay, chose Bonaparte, whom he had known at Toulon. Lavalette explains the distrust: on the evening of 12 Vendémiaire General Menou, sent to disperse a section battalion in the Rue Vivienne, let himself be harangued, withdrew and was relieved that night. Bonaparte placed the guns on all the avenues leading to the Tuileries; Lavalette lists guns at the Rue Saint-Nicaise, facing the church of Saint-Roch, in the Rue Saint-Honoré and facing the Pont Royal, with infantry behind them and cavalry in the Place Louis XV, and says the battalions were warned that they would be fired on if they advanced or fired a shot.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Barras chose Bonaparte, whom he had known at Toulon, among the generals on half pay he re-employed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lavalette explains the distrust of the regular commander: on the evening of the 12th Vendémiaire General Menou, sent to disperse a section battalion in the Rue Vivienne, let himself be talked round and withdrew.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 94–95"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "pp. 95–97"
+            "text": "Bonaparte placed the guns on all the avenues leading to the Tuileries, with infantry behind them.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 96"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 13 Vendémiaire Year IV (5 October 1795) the rebel columns marched on the Convention and were shot down by Bonaparte's guns; Lentz writes that grapeshot was fired at the rioters on the steps of and around Saint-Roch. Lavalette, who carried orders for the defence that day, says a volley of musketry from the sections began the fight, that columns advancing along the quays toward the Pont Royal were dispersed by two guns, and that the most determined held the Palais-Royal until they went home the next morning. The insurgents fell back, and the Convention was saved.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the 13th Vendémiaire the rebel columns marched on the Convention and were broken by Bonaparte’s guns.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 97–98"
+              },
+              {
+                "source": 5,
+                "locator": "p. 172"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge writes that the troops of the sections were blown away with a few rounds of grape and canister, and that a similar attack from across the Seine by the Pont Royal was dispersed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 172"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lentz writes that grapeshot was fired at the rioters on and around the steps of Saint-Roch.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 97–98"
+            "text": "The insurgents fell back, and the Convention was saved.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "pp. 97–98"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Barras's choice of Bonaparte and Bonaparte's decision to bring up artillery and fire on the columns decided the day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Barras’s choice of Bonaparte and Bonaparte’s decision to bring up artillery and fire on the columns decided the day.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Having the guns from Les Sablons in place on the approaches before the insurgents moved gave the defenders the firepower that broke the columns.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Having the guns from Les Sablons in place before the insurgents moved gave the defenders the firepower that broke the columns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 172"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The insurrection was crushed and, in the words of the sources, the Convention and the Republic were saved. Armed citizens were shot down in the streets of Paris; the sources read give no reliable figures. Lavalette says a court-martial acquitted the leaders except one émigré, Lafont, who was executed, and that the citizens of Paris were then disarmed. Mallet du Pan notes that the Paris electors still returned deputies who had sided with the sections. Bonaparte was promoted général de division on 15 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The insurrection was crushed and, in Godechot’s words, Bonaparte had saved the Convention and the Republic.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lavalette says a court-martial acquitted the leaders except one émigré, Lafont, who was executed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 98"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "pp. 98–100"
-          },
-          {
-            "source": 4,
-            "locator": "pp. 192–193"
+            "text": "Mallet du Pan notes the new third of deputies returned by the Paris electors a week after Barras’s cannonade.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 195"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Barras resigned as general on 26 October and Bonaparte succeeded him at the head of the Army of the Interior; on 31 October Barras was elected to the Directory. Bonaparte became the government's adviser on military matters. In March 1796 he was appointed to command the Army of Italy, and on 9 March he married Joséphine de Beauharnais.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Barras soon resigned as general, Bonaparte, made général de division, succeeded him at the head of the Army of the Interior, and Barras was elected to the Directory.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Madame de Beauharnais came to thank Bonaparte for returning her son’s sword, Dodge writes, and this was their first meeting.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 173"
+              }
+            ]
+          },
+          {
+            "text": "The next spring Bonaparte took command of the Army of Italy.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 170"
+              },
+              {
+                "source": 5,
+                "locator": "p. 176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Firepower turned against fellow citizens can settle a political crisis, at a lasting moral and political cost; political patronage can launch a military career.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Firepower turned against fellow citizens can settle a political crisis, at a lasting moral and political cost, and political patronage can launch a military career.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Accounts of Saint-Roch differ: Lentz and contemporary images show grapeshot fired on the rioters on the church steps, while Godechot's biography of Barras rejects the shooting on the steps as legend and says the royalists fell back before Bonaparte's dispositions. Lavalette supports the first version: he says the steps were crowded and a gun fired on them at close range. The rising's aims are disputed by the two new witnesses. Lavalette, who knew men on the sections' side, denies that they meant to restore the Bourbons and says they wanted a republic governed by honest men. Mallet du Pan, a royalist agent writing privately to an émigré, insists that victory for the sections would have brought back the monarchy, and blames their defeat on a premature rising stirred up from abroad and on the king's declaration from Verona, which he says divided and chilled their supporters. Lavalette served the Convention that day and later became Napoleon's aide-de-camp; Mallet du Pan wrote from abroad and was not an eyewitness. Lavalette's casualty figures are not used. This was not a field battle but the armed suppression of a political insurrection.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Accounts of Saint-Roch differ: Lentz writes of grapeshot on the church steps, while Godechot rejects the shooting on the steps as legend.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lavalette supports the first version: he says the steps were crowded with people and that the cannon fired in that direction.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 97"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The calendar conversions disagree: Lavalette’s English edition gives the 12th Vendémiaire as 2 October, and Dodge gives the 13th as 14 October 1795.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 95"
+              },
+              {
+                "source": 5,
+                "locator": "p. 170"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 97–99"
-          },
-          {
-            "source": 4,
-            "locator": "pp. 192–196"
+            "text": "Mallet du Pan, a royalist agent writing privately, wrote from abroad and was not an eyewitness, while Lavalette served the Convention that day.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 187–196"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 93–100"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Jacques Godechot's Britannica biography of Napoleon gives the political setting, his biography of Barras in the Dictionnaire Napoléon the defence of the Convention, and Thierry Lentz's article for the Fondation Napoléon Bonaparte's place in the early Revolution. Lavalette's memoirs give an eyewitness account from the Convention's side, and Mallet du Pan's letters of 1795 the royalist view from abroad; both are read in nineteenth-century English editions on the Internet Archive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Jacques Godechot’s biography of Barras in the Dictionnaire Napoléon gives the defence of the Convention, and Thierry Lentz’s article Bonaparte’s place in the early Revolution.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lavalette’s memoirs give an eyewitness account from the Convention’s side, and Mallet du Pan’s letters the royalist view from abroad.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 91–100"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 187–196"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon gives the defence and its consequences for Bonaparte.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 170–176"
+              }
+            ]
           }
         ]
       }
@@ -632,229 +1133,461 @@
       {
         "title": "De Paris à Milan, mars–mai 1796 (Revue du Souvenir Napoléonien 406)",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/lesecrits/articles/articles01.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La 1ère campagne d'Italie : chronologie",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/chronologie/chrono.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Il y a 230 ans, les premières victoires de la campagne d'Italie (Pierre Branda)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-chronique-de-pierre-branda-il-y-a-230-ans-les-premieres-victoires-de-la-campagne-ditalie/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "The Corsican: A Diary of Napoleon's Life in His Own Words, ed. R. M. Johnston",
         "url": "https://archive.org/details/corsicandiary00napouoft",
-        "publisher": "Houghton Mifflin, 1910 (Internet Archive)"
+        "publisher": "Houghton Mifflin, 1910 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Beaulieu, Johann Peter Freiherr von (Wilhelm Edler von Janko, ADB 2, 1875)",
         "url": "https://www.deutsche-biographie.de/sfz2432.html",
-        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Army of Italy, formed in 1792, had spent 1793–1795 fighting at heavy cost in the Alpine passes. On 2 March 1796 the Directory gave Bonaparte its command, and he took over at Nice on 27 March.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Army of Italy had spent the previous years fighting at heavy cost in the Alpine passes and along the coast.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 176–185"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Directory gave Bonaparte its command, and Dodge writes that he left Paris on 21 March 1796 and assumed command at Nice on the 27th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The army was strung out along the coast. Facing it, Colli's Sardinian army lay around Ceva and Mondovì and Beaulieu's Austrians further east, each with its own line of retreat. The allies themselves planned an offensive into Provence with British naval support.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The army was strung out along the coast, and facing it Colli’s Piedmontese stood about Ceva and Mondovì and Beaulieu’s Austrians further east, each with its own line of retreat.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 187–188"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The allies themselves planned an offensive into Provence with British naval support.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bonaparte planned to cross the Apennines by the Cadibona pass, seize the ground between the two allied armies and defeat each in turn. The Fondation Napoléon article says he had proposed such a plan in 1794, and credits Carnot with the principle of concentrating force on a main theatre.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte planned to cross the Apennines, seize the ground between the two allied armies and defeat each in turn.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 185–188"
+              }
+            ]
+          },
+          {
+            "text": "The Fondation Napoléon article says he had proposed such a plan earlier, and credits Carnot with the principle of concentrating force on a main theatre.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The campaign was fought in the Ligurian Apennines and the upper valleys of the Bormida and Tanaro, among ridges, castles and narrow valleys. Branda notes that the Austrian corps at Montenotte held high ground but was poorly linked to its rear and far from the Piedmontese.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The campaign was fought in the Ligurian Apennines and the upper valleys of the Bormida and Tanaro, where Dodge describes country roads fit for infantry and pack mules along the ridges.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 185"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Branda notes that the Austrian corps at Montenotte held high ground but was poorly linked to its rear and far from the Piedmontese.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The article says Bonaparte's mobile forces had fewer infantry than the allies, little cavalry and far fewer guns. His divisions were led by Masséna, Laharpe, Augereau and Sérurier. The allies were dispersed in winter quarters, with detachments under d'Argenteau and Provera linking Beaulieu's Austrians to Colli's Sardinians. Beaulieu, promoted to Feldzeugmeister on 4 March 1796 and sent to Italy, was then 71. The strengths the article gives are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge counts Masséna’s division at nine thousand men and Laharpe’s at eight thousand in the van, with Augereau and Sérurier behind.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Beaulieu had good lieutenants, among them Argenteau, Melas, Wukassovich, Liptay and Sebottendorf, and the allied line ran from the fortress of Coni eastwards.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
+          },
+          {
+            "text": "Janko calls Beaulieu, then seventy-one, no longer a match for Bonaparte’s new genius.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Bonaparte feinted toward Turin and Alessandria and left a brigade at Voltri as a deception. Beaulieu attacked Voltri on 10 April, and d'Argenteau moved against Monte Legino, which a small French force held.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte feinted towards Turin and Alessandria and left a brigade at Voltri as a deception, the article says.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "On 10 April Sebottendorf’s division seriously attacked Cervoni’s brigade on the extreme right, and d’Argenteau moved against Monte Legino, where a small French force held an old redoubt.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 195"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 12 April Laharpe attacked d'Argenteau frontally at Montenotte while Masséna came on his flank; in his report to the Directory, Bonaparte describes Masséna appearing on the enemy's flank and rear, spreading destruction and panic, and the Austrians retreated. Augereau took Millesimo on 13 April, and the Piedmontese in the castle of Cosseria surrendered. Masséna took Dego, lost it to an Austrian counterattack on 15 April and recovered it. Bonaparte then turned on the Piedmontese: after checks at Ceva and on the flooded Tanaro, Colli was driven from Mondovì.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At daylight on the 12th the French moved to support the battalions at Monte Legino, and Bonaparte’s report says that Masséna appeared on the enemy’s flank and rear, spreading destruction and panic.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 197"
+              },
+              {
+                "source": 3,
+                "locator": "p. 20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the morning of the 13th Augereau struck the Piedmontese left at the pass of Millesimo, and Provera threw himself into the castle of Cosseria, which surrendered.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 199"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Masséna took Dego, lost it to an Austrian counter-attack and recovered it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 199–203"
+              },
+              {
+                "source": 3,
+                "locator": "p. 20"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 19–20"
+            "text": "Bonaparte then turned on the Piedmontese, and Colli was driven from Mondovì.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 203–207"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte chose to defeat the Sardinians first, against the Directory's instruction to strike the Austrians, arguing that Colli was closest and threatened his communications. He shifted his supply line to cover the advance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte chose to defeat the Piedmontese first, against the Directory’s instruction to strike the Austrians.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 203–207"
+              }
+            ]
+          },
+          {
+            "text": "He shifted his supply line to cover the advance.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The separation of the two allied armies after Montenotte, Millesimo and Dego left Colli to face the concentrated French army alone.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The separation of the two allied armies after Montenotte, Millesimo and Dego left Colli to face the concentrated French army alone.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 203–207"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "By the armistice of Cherasco on 28 April 1796, the King of Sardinia left the coalition, handed over Coni, Tortona and Alessandria with their artillery and stores, and granted passage over the Po.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the 28th the truce was signed at Cherasco, and the King of Sardinia agreed to an armistice only on the surrender of some fortresses.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 211"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "The armistice handed over fortresses with their stores and granted passage over the Po, the article says.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Peace with Piedmont-Sardinia followed in May, ceding Savoy and Nice to France. The army's supply line was shortened, and Bonaparte could turn on Beaulieu in Lombardy. Branda notes that Bonaparte's letters to the Directory, reprinted in French newspapers, began to build his public image; he later said his nobility dated from Montenotte.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Peace with Piedmont-Sardinia followed, ceding Savoy and Nice to France, and Bonaparte could turn on Beaulieu in Lombardy.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Branda notes that Bonaparte’s letters to the Directory, reprinted in French newspapers, began to build his public image.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Striking the hinge between two allied armies whose interests and lines of retreat diverged let a weaker army defeat each in turn: the strategy of the central position.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Striking the hinge between two allied armies whose interests and lines of retreat diverged let a weaker army defeat each in turn: the strategy of the central position.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 187–188"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "How far the plan was Bonaparte's own is debated; the Fondation Napoléon article traces it to his earlier proposals while acknowledging Carnot's principles. The article also shows how the official version was shaped: credit for holding Monte Legino went to Rampon, and the famous proclamation to the army at Nice was probably reconstructed later. Bonaparte's reports to the Directory, written for publication, name Beaulieu as commanding the Austrians at Montenotte, where the article places d'Argenteau's detachment, and claim large enemy losses that are not repeated here; on the voyage to St Helena he said that even Montenotte had not convinced him he was a great man. The Austrian biography of Beaulieu by Janko blames an unlucky advance of the Austrian left on Voltri, which let Bonaparte break the over-extended centre at Montenotte, Millesimo and Dego, and judges the 71-year-old general no longer a match for Bonaparte's new genius. The date of Mondovì is given as 21 or 22 April.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "How far the plan was Bonaparte’s own is debated; the article traces it to his earlier proposals while acknowledging Carnot’s principles.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge notes that whether Rampon or Fornésy held the redoubt on Monte Legino is disputed, and the article says the credit went to Rampon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 195"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 19–20, 466–467"
+            "text": "Bonaparte’s report names Beaulieu as commanding the Austrians at Montenotte, where the article places d’Argenteau’s detachment.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 20"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the voyage to St Helena he said that even Montenotte had not convinced him he was a really great man.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 466"
+              }
+            ]
+          },
+          {
+            "text": "Janko blames an unlucky advance of the Austrian left on Voltri, which let Bonaparte break the over-extended centre.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The main narrative is the Fondation Napoléon's article from the Revue du Souvenir Napoléonien, which draws on Corda, Colin and others and criticizes Napoleon's later Saint Helena accounts as unreliable. Its chronology and Pierre Branda's 2026 chronicle add dates and the role of publicity. Bonaparte's own reports to the Directory are read in R. M. Johnston's compilation The Corsican (1910), and the Austrian view in Wilhelm Edler von Janko's 1875 biography of Beaulieu in the Allgemeine Deutsche Biographie, in German. No Piedmontese account was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The main narrative is the Fondation Napoléon’s article, with its chronology and Pierre Branda’s chronicle.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte’s reports are read in R. M. Johnston’s compilation The Corsican, and the Austrian view in Janko’s biography of Beaulieu in the Allgemeine Deutsche Biographie.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 20"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, supplies the dates and the order of events.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 176–212"
+              }
+            ]
           }
         ]
       }
@@ -914,227 +1647,435 @@
       {
         "title": "De Paris à Milan, mars–mai 1796 (Revue du Souvenir Napoléonien 406)",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/lesecrits/articles/articles01.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Lodi",
         "url": "https://www.napoleon.org/en/magazine/places/lodi-2/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La 1ère campagne d'Italie : chronologie",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/chronologie/chrono.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "The Corsican: A Diary of Napoleon's Life in His Own Words, ed. R. M. Johnston",
         "url": "https://archive.org/details/corsicandiary00napouoft",
-        "publisher": "Houghton Mifflin, 1910 (Internet Archive)"
+        "publisher": "Houghton Mifflin, 1910 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Beaulieu, Johann Peter Freiherr von (Wilhelm Edler von Janko, ADB 2, 1875)",
         "url": "https://www.deutsche-biographie.de/sfz2432.html",
-        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Cherasco Bonaparte turned against Beaulieu's Austrian army. Instead of forcing the Po at Valenza, he made a surprise crossing near Piacenza while Sérurier made visible preparations at Valenza.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Cherasco Bonaparte turned against Beaulieu’s Austrian army.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 223"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Instead of forcing the Po at Valenza he crossed near Piacenza, writing to the Directory on 6 May that if his move on Piacenza drew Beaulieu away he would cross quietly at Valenza.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 223"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bonaparte concluded an armistice with the Duke of Parma for money and food. On the night of 9–10 May General Laharpe was killed at Codogno in confused fighting, the article says almost certainly by French fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte concluded an armistice with the Duke of Parma for money and food.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By night Laharpe had reached Codogno, where he was killed in confused fighting, the article says almost certainly by French fire.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 226"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Bonaparte aimed to cut off Beaulieu's retreat west of the Adda. Beaulieu had already crossed, leaving a rearguard under Sebottendorf to hold the bridge at Lodi.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte aimed to cut off Beaulieu’s retreat west of the Adda.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 223–228"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Beaulieu had already crossed, leaving a rearguard under Sebottendorf to hold the bridge at Lodi.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 228–229"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Lodi is a small Lombard city south-east of Milan on the Adda. The single bridge was the focus of the fighting; the present bridge stands a little south of the 1796 one.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Lodi is a small Lombard city south-east of Milan on the Adda.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 227"
+              }
+            ]
+          },
+          {
+            "text": "The single bridge was the focus of the fighting, and the present bridge stands a little south of the one Bonaparte stormed.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sebottendorf's rearguard held the far bank with infantry and guns. Bonaparte's advance guard included elite battalions and cavalry, and Masséna's troops reached the bridge. The strengths given in the article are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sebottendorf’s rearguard held the far bank with infantry and guns, and Bonaparte found the bridge swept by thirty guns.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte’s advance guard included elite battalions and cavalry, and Masséna’s division reached the bridge.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 228"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Bonaparte sent cavalry to ford the river upstream and placed guns to cover the bridge so that it could not be destroyed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At three in the morning of the 10th Bonaparte reached Masséna’s division and pushed Dallemagne on to Lodi.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 228"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He sent cavalry to ford the river upstream and placed guns to cover the bridge so that it could not be destroyed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 229"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 10 May a grenadier column, led by its generals, crossed the bridge under heavy fire, while cavalry under Beaumont and Ordener crossed above the city and struck the Austrian flank. In Bonaparte's own account the head of the column wavered under the fire until Berthier, Masséna and Lannes rushed to the front. The rearguard withdrew, leaving prisoners and guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A grenadier column crossed the bridge under heavy fire, while cavalry crossed above the city and struck the Austrian flank.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 229–231"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In Bonaparte’s own account the head of the column appeared to waver under the terrible fire until Berthier, Masséna and Lannes rushed to the front.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 27"
+            "text": "The rearguard withdrew, leaving prisoners and guns.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 231–233"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte combined a frontal assault across the bridge with a cavalry crossing upstream, accepting the risk of an attack under fire rather than waiting for the flanking move alone.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Bonaparte combined a frontal assault across the bridge with a cavalry crossing upstream, accepting the risk of an attack under fire rather than waiting for the flanking move alone.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 229"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The grenadiers' crossing, together with the cavalry on the flank, broke the rearguard.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The grenadiers’ crossing, together with the cavalry on the flank, broke the rearguard.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 229–231"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The bridge was taken, but Beaulieu's main army had already escaped; the Fondation Napoléon article calls the success incomplete because Bonaparte arrived too late.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The bridge was taken, but Beaulieu’s main army had already escaped, and the article calls the success incomplete because Bonaparte arrived too late.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The victory opened the road to Milan, which Bonaparte entered in mid-May. He wrote to Carnot on 11 May that the battle had given the Republic all of Italy, and Lodi earned him the nickname of the Little Corporal. Beaulieu fell back behind the Mincio and, his health shaken, gave up the command on 21 June, Janko writes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The army had conquered all Lombardy, and Bonaparte made a triumphal entry into Milan on 15 May.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 234"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The places page quotes his letter to Carnot claiming that the battle had given the Republic all of Italy.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "p. 27"
-          },
-          {
-            "source": 4
+            "text": "Beaulieu fell back behind the Mincio and, his health shaken, gave up the command, Janko writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A tactically daring action can matter more for morale and reputation than for its operational result: Lodi took a bridge but missed the army it was meant to trap.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A tactically daring action can matter more for morale and reputation than for its operational result: Lodi took a bridge but missed the army it was meant to trap.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 231–234"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Accounts of who led the storming column differ: the Fondation Napoléon article says only that the generals led it, the places page credits Masséna with getting across, and Bonaparte's own account names Berthier, Masséna and Lannes. On the voyage to St Helena, in September 1815, Napoleon said that only after Lodi did the idea take hold that he might become a decisive actor in politics, the first spark of high ambition; it is a retrospective remark. The entry into Milan is dated 15 or 16 May.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Accounts of who led the storming column differ: the article says only that the generals led it, the places page credits Masséna, and Bonaparte names Berthier, Masséna and Lannes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the voyage to St Helena Napoleon said that only after Lodi did the idea take possession of him that he might become a decisive actor, a retrospective remark.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 466"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "pp. 27, 466–467"
+            "text": "The Corsican dates the entry into Lodi to the 11th, while Dodge places the fight on the 10th.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 26"
+              },
+              {
+                "source": 5,
+                "locator": "p. 228"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Fondation Napoléon's article from the Revue du Souvenir Napoléonien gives the narrative, its places page describes the site and quotes Bonaparte's letter to Carnot, and its chronology supplies dates. Bonaparte's own account and his later remark come from R. M. Johnston's compilation The Corsican (1910); Janko's 1875 biography of Beaulieu in the Allgemeine Deutsche Biographie, in German, gives the Austrian commander's retreat and resignation. No Austrian account of the fight at the bridge was read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s article gives the narrative, its places page describes the site, and its chronology supplies dates.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte’s account and his later remark come from The Corsican, and Janko’s biography gives Beaulieu’s retreat and resignation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 26"
+              },
+              {
+                "source": 3,
+                "locator": "p. 466"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 191–192"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, supplies the times and the order of events.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 223–235"
+              }
+            ]
           }
         ]
       }
@@ -1194,233 +2135,475 @@
       {
         "title": "De Mantoue à Tolentino, juin 1796 – février 1797 (Revue du Souvenir Napoléonien 410)",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/lesecrits/articles/articles02.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La 1ère campagne d'Italie : chronologie",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/chronologie/chrono.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Wurmser, Dagobert Sigismond, comte de (Daniel Reichel, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/wurmser-dagobert-sigismond-comte-de-1724-1797-marechal-allemand/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "The Corsican: A Diary of Napoleon's Life in His Own Words, ed. R. M. Johnston",
         "url": "https://archive.org/details/corsicandiary00napouoft",
-        "publisher": "Houghton Mifflin, 1910 (Internet Archive)"
+        "publisher": "Houghton Mifflin, 1910 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Wurmser, Dagobert Sigmund Graf von (Oscar Criste, ADB 44, 1898)",
         "url": "https://www.deutsche-biographie.de/sfz86285.html",
-        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Lodi the French blockaded Mantua; the chronology dates the start of the siege to 18 July 1796. Wurmser, a veteran Austrian marshal, replaced Beaulieu and was reinforced from the Rhine to relieve the fortress.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Lodi the French blockaded Mantua, with Sérurier and Augereau sent to shut in the fortress.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 255–256"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Wurmser, a veteran Austrian marshal, replaced Beaulieu and was reinforced from the Rhine to relieve it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Holding the siege tied much of Bonaparte's army to cordon posts around Mantua, and Wurmser's biography says he believed it would keep Bonaparte pinned.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Holding the siege tied much of Bonaparte’s army to the posts around Mantua, and Reichel writes that Wurmser believed it would keep Bonaparte pinned.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 258"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The guns taken from the Italian towns and the Piedmontese fortresses made up the French siege train.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 257"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wurmser, who took command in place of Beaulieu on 29 May 1796, divided his army: Quasdanovich came down the Chiese valley west of Lake Garda to threaten the French rear while Wurmser came down the Adige to the east, both converging on Mantua. Criste writes that Wurmser meant to attack and defeat Bonaparte before Mantua and so relieve the fortress. Bonaparte's aim was to concentrate against each column before they could unite.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wurmser divided his army: Quasdanovich came down west of Lake Garda to threaten the French rear while Wurmser came down the Adige to the east.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 259–261"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Criste writes that Wurmser, who took command on 29 May 1796, meant to defeat Bonaparte before Mantua and so relieve the fortress.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bonaparte’s aim was to concentrate against each column before they could unite.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Lake Garda separated the two Austrian columns, which could not support each other. The main battle was fought between Solferino and Castiglione, south of the lake, with Wurmser's right on the Solferino heights and his left on the plain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lake Garda separated the two Austrian columns, which could not support each other.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 271"
+              }
+            ]
+          },
+          {
+            "text": "The main battle was fought between Solferino and Castiglione, south of the lake.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 279"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Bonaparte had divisions under Masséna, Augereau, Sérurier, Sauret and Despinoy and a reserve under Kilmaine that included Marmont's horse artillery. Wurmser and Quasdanovich led the two Austrian columns. The article's strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts Sérurier’s force before Mantua at eight thousand men and Kilmaine’s reserve cavalry at three thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 258"
+              }
+            ]
+          },
+          {
+            "text": "Bonaparte had divisions under Masséna, Augereau, Sérurier, Sauret and Despinoy, and Wurmser and Quasdanovich led the two Austrian columns.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 258–265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wurmser faced west across the Brescia–Mantua road. Bonaparte planned a frontal attack by Augereau and Masséna, a flank attack by Sérurier's division brought up from Marcaria by way of Guidizzolo, and a decisive thrust by Kilmaine's reserve.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wurmser faced west across the Brescia–Mantua road.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 279"
+              }
+            ]
+          },
+          {
+            "text": "Bonaparte planned a frontal attack by Augereau and Masséna and a flank attack by Sérurier’s division, brought up from Marcaria, with Kilmaine’s reserve behind.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 279"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 29–30 July the Austrian columns drove in the French covering posts at La Corona and Monte Baldo, took Brescia and threatened Bonaparte's communications; Bonaparte wrote that the situation was decidedly critical. He lifted the siege of Mantua on 30 July, abandoning siege equipment, and turned on Quasdanovich, whose columns were beaten around Lonato, Salò, Gavardo and Brescia; the fighting of 3 August kept the Austrian columns apart. In his own account, at Lonato he bluffed a cut-off Austrian column into surrendering by threatening to give no quarter. Meanwhile, Criste writes, Wurmser cleared his way to Mantua. On 5 August Bonaparte attacked Wurmser at Castiglione.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austrians came into touch with the French outlying forces on 29 July and pushed in with energy.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bonaparte wrote that the situation was decidedly critical.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 37"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 36–39"
+            "text": "He lifted the siege of Mantua, abandoning its equipment, and turned on Quasdanovich, who on 3 August advanced on Lonato and was beaten.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 265"
+              },
+              {
+                "source": 5,
+                "locator": "p. 268"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In his own account, at Lonato a cut-off Austrian column of four thousand men laid down its arms.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 38"
+              }
+            ]
+          },
+          {
+            "text": "By eight in the morning of 5 August Sérurier’s division, under Fiorella, had arrived from Marcaria, and Bonaparte attacked Wurmser at Castiglione.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 279"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte's decision to give up the siege and sacrifice its equipment in order to concentrate his army was decisive and remains controversial.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte’s decision to give up the siege and sacrifice its equipment in order to concentrate his army was decisive and remains controversial.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Sérurier's flank attack shook the Austrians, and Kilmaine's reserve then made the decisive attack. Bonaparte describes ordering his troops to fall back to draw the enemy on while Sérurier turned Wurmser's left, then attacking all along the line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sérurier’s flank attack shook the Austrians, and the reserve then made the decisive attack.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 279–281"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3,
-            "locator": "pp. 38–39"
+            "text": "Bonaparte describes ordering his troops to fall back to draw the enemy on while Sérurier turned Wurmser’s left, then attacking all along the line.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 38"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Wurmser retreated across the Mincio and the Adige toward Trent. The French, exhausted by days of forced marching, could not pursue, and the siege of Mantua was resumed on 7 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wurmser retreated across the Mincio towards Trent, and the exhausted French could not pursue.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 281–283"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The siege of Mantua was resumed, the chronology records.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Wurmser tried again in September, was defeated at Bassano and ended up shut inside Mantua, which surrendered early in 1797; Bonaparte granted him the honours of war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wurmser tried again in September, was defeated at Bassano and ended up shut inside Mantua, which surrendered early in 1797.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Criste calls Wurmser’s defence of Mantua one of the most glorious pages of Austrian military history.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Interior lines let a commander strike separated enemy forces one after another, but only by giving up secondary objectives; here the siege train was the price.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Interior lines let a commander strike separated enemy forces one after another, but only by giving up secondary objectives; here the siege train was the price.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Gouvion Saint-Cyr, quoted in the Fondation Napoléon article, argued that the siege train could have been withdrawn in time and that its loss tied the army to Mantua for months; the article itself judges the decision consistent with Bonaparte's principles. Napoleon blamed Wurmser for dividing his army; Criste's Austrian biography instead blames Quasdanovich, who let himself be drawn away, and calls Wurmser's later defence of Mantua one of the most glorious pages of Austrian military history. Bonaparte's account, as compiled in The Corsican, places the decisive attack on the 3rd, where the Fondation Napoléon and Criste date Castiglione to 5 August, and its figures for Austrian losses are not used. How well the flank attack was timed is not settled by the sources read here. Mantua's surrender is dated 17 January in the chronology and 2 February 1797 elsewhere.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Gouvion Saint-Cyr, quoted in the article, argued that the siege train could have been withdrawn in time, while the article judges the decision consistent with Bonaparte’s principles.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon blamed Wurmser for dividing his army; Criste instead blames Quasdanovich, who let himself be drawn away.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3,
-            "locator": "pp. 38–39"
-          },
-          {
-            "source": 4
+            "text": "Bonaparte’s account in The Corsican places the decisive attack on the 3rd, while Dodge and Criste have Castiglione on 5 August.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 38"
+              },
+              {
+                "source": 5,
+                "locator": "p. 279"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Fondation Napoléon's article from the Revue du Souvenir Napoléonien gives the narrative and the debate over the siege train; its chronology and Daniel Reichel's biography of Wurmser from the Dictionnaire Napoléon add dates. Bonaparte's own letters and account come from R. M. Johnston's compilation The Corsican (1910), and the Austrian view from Oscar Criste's 1898 biography of Wurmser in the Allgemeine Deutsche Biographie, in German.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s article gives the narrative and the debate over the siege train, and its chronology and Daniel Reichel’s biography of Wurmser add dates.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Bonaparte’s letters come from The Corsican, the Austrian view from Oscar Criste’s biography of Wurmser in the Allgemeine Deutsche Biographie, and the order of events from Dodge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 36–38"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 44 (1898), pp. 338–340"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 255–283"
+              }
+            ]
           }
         ]
       }
@@ -1480,242 +2663,437 @@
       {
         "title": "De Mantoue à Tolentino, juin 1796 – février 1797 (Revue du Souvenir Napoléonien 410)",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/lesecrits/articles/articles02.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Arcole",
         "url": "https://www.napoleon.org/en/magazine/places/arcole-2/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La 1ère campagne d'Italie : chronologie",
         "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/premiere-campagne-italie/fr/chronologie/chrono.html",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Alvinzi, Joseph, baron (Jacques Garnier, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/alvinzi-joseph-baron-1726-1810-general-autrichien/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Auguste-Frédéric-Louis Viesse de Marmont, Mémoires du maréchal Marmont, duc de Raguse, vol. 1 (Paris: Perrotin, 1857), in French",
         "url": "https://archive.org/details/mmoiresdumarchal01marm",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 1 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo01dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After two failed Austrian attempts to relieve Mantua, Alvinczi took command in November 1796. The Austrians advanced on two lines: Alvinczi through Friuli and Davidovich down the Adige valley.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "After two failed Austrian attempts to relieve Mantua, Alvinczi took command and the Austrians advanced on two lines, Alvinczi through Friuli and Davidovich down the Adige valley.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 350–351"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Wurmser was shut up in Mantua. Bonaparte had to keep Alvinczi and Davidovich from joining forces. Marmont, who rejoined Bonaparte as his aide-de-camp at Ronco on the morning of the battle, recalls a desperate position: after the repulse at Caldiero the army, without the troops round Mantua, numbered no more than 26,000 against more than 40,000, Vaubois was falling back in the Adige valley, and the whole army and the inhabitants expected a retreat behind the Mincio and the raising of the siege.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Wurmser was shut up in Mantua, and Bonaparte had to keep Alvinczi and Davidovich from joining hands.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 360"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "Marmont, who rejoined Bonaparte as his aide-de-camp, recalls that after the repulse at Caldiero the army, without the troops round Mantua, numbered no more than twenty-six thousand against Alvinczi’s more than forty thousand.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 234"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Unable to break Alvinczi's position at Caldiero frontally, Bonaparte tried to turn it through the marshes by way of Arcole and Villanova, threatening the Austrian rear. In Marmont's account the aim was surprise: to cross at Ronco, reach the main road at Villanova and fall on the Austrian park and rear before Alvinczi could form. Alvinczi, well served by his patrols, saw the move and threw about 3,000 Croats under Colonel Brigido into Arcole.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Unable to break Alvinczi’s position at Caldiero frontally, Bonaparte tried to turn it through the marshes by way of Arcole, threatening the Austrian rear.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 360–362"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "Alvinczi took the precaution of occupying Arcole with two battalions, a squadron and two guns under Colonel Brigido.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Arcole lies in marshland near the confluence of the Adige and the Alpone, about 20 km south-east of Verona. The fighting was confined to narrow causeways between the marshes and to the bridge over the Alpone.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Arcole lies in marshland near the confluence of the Adige and the Alpone, south-east of Verona.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 361"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The fighting was confined to narrow causeways between the marshes and to the bridge over the Alpone.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 361–363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Bonaparte's forces included Augereau's and Masséna's divisions. Alvinczi commanded the main Austrian army, with Davidovich's force in the Adige valley. The strengths given in the article are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Bonaparte’s forces included Augereau’s and Masséna’s divisions, while Alvinczi commanded the main Austrian army and Davidovich the force in the Adige valley.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 350–360"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The army left Verona secretly on the evening of 14 November, and Masséna's troops came up by way of Ronco.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Bonaparte proposed on the evening of 14 November to start downstream on his new manoeuvre, after a day spent in unusual quiet in Verona.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 360"
+              }
+            ]
+          },
+          {
+            "text": "Masséna’s troops came up by way of Ronco.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 222"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 15 November Augereau's attacks on the Arcole bridge failed, and Bonaparte's own attempt to lead his men across did not carry them. Fighting resumed on the 16th and 17th. Bonaparte had a bridge built over the Alpone so that Augereau's divisions could cross and strike the Austrian rear, while Masséna attacked the Arcole bridge again. After three days Alvinczi retreated. Marmont's eyewitness account of the first day: Augereau took a flag and advanced a few paces on the causeway but was not followed; Bonaparte then took a flag and led the column to within about 200 paces of the bridge, where an infantry officer seized him to stop him being killed, the column fell back in disorder, and Bonaparte was knocked into a water-filled ditch at the foot of the dyke, from which Marmont and Louis Bonaparte pulled him out. His aide Muiron was killed. On the second day an attempt to cross the Alpone on fascines failed when the current carried them away; that night a bridge was built at Albaredo, below the confluence, and on the third day Augereau crossed and fought in line while a well-timed charge of twenty-five guides under an officer named Hercule and an ambush by the 52nd took many prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the first day Augereau’s attacks on the Arcole bridge failed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 363–366"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Marmont describes Bonaparte seizing a flag and leading the column to within two hundred paces of the bridge before it fell back.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 237"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the second day Augereau and Masséna attacked again as before, and an attempt to fill the Alpone with fascines failed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 367"
+              },
+              {
+                "source": 4,
+                "locator": "p. 240"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the 17th, with a persistency that Dodge calls truly admirable, Bonaparte crossed for the third time.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 368"
+              }
+            ]
+          },
+          {
+            "text": "A charge by twenty-five guides under an officer named Hercule helped take prisoners, and after three days Alvinczi retreated.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 370"
+              },
+              {
+                "source": 4,
+                "locator": "p. 241"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bonaparte chose to fight in the marshes, where Austrian numbers could not be deployed, and kept attacking for three days. Marmont praises one decision that surprised the army: at nightfall on the first day Bonaparte gave up Arcole and pulled back, so as to draw Alvinczi into fighting again on the causeways rather than debouch into open country before a forewarned and stronger enemy. He criticises another: the bridge should have been built from the start at Albaredo, below the mouth of the Alpone, which would have spared the army the crossing at Arcole.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bonaparte chose to fight in the marshes, where Austrian numbers could not be deployed, and kept attacking for three days.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "Marmont criticises the bridge’s first site: had it been built at Albaredo, below the mouth of the Alpone, the army would have met no obstacle, a criticism Dodge also reports.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 239"
+              },
+              {
+                "source": 5,
+                "locator": "p. 362"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The crossing of the Alpone threatened the Austrian rear and, after three days of fighting in which Alvinczi lost many of his best troops, persuaded him to withdraw.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "The crossing of the Alpone threatened the Austrian rear and, after three days in which Alvinczi lost many of his best troops, persuaded him to withdraw.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 368–371"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Alvinczi retreated. Joubert defeated Davidovich on 19 November, and Mantua remained isolated. Marmont puts the Austrian losses at many killed and wounded and five or six thousand prisoners; Alvinczi withdrew toward Vicenza on the night after the third day, and the French re-entered Verona by the left bank of the Adige. He adds that Vaubois had meanwhile been beaten back to Castelnuovo, so that one more day might have made the French position critical.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Marmont puts the Austrian losses at many killed and wounded and five or six thousand prisoners, and says Alvinczi withdrew in the night.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 242"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Mantua remained isolated.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Alvinczi's next attempt ended at Rivoli in January 1797, and Mantua capitulated soon afterwards. The image of Bonaparte with a flag on the bridge, painted by Gros, became central to his legend, and an obelisk was raised on the site in 1810.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Alvinczi’s next attempt ended at Rivoli, and Mantua capitulated soon afterwards.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "The image of Bonaparte with a flag on the bridge, painted by Gros, became central to his legend.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Terrain that restricts movement can cancel numerical superiority, but it also makes attack slow and costly; success came from persistence and a crossing elsewhere.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Terrain that restricts movement can cancel numerical superiority, but it also makes attack slow and costly; success came from persistence and a crossing elsewhere.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 368"
+              },
+              {
+                "source": 4,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The flag episode is commemorated on the site and in Gros's painting, but the places page says that on the first day his troops would not follow him; its fame owes much to later propaganda. Marmont, who was beside Bonaparte, is blunt about the flag: the charge was a mere scuffle that achieved nothing, the column never crossed the bridge, and this is the episode that prints showed as Bonaparte carrying the flag over the bridge; it was, he says, the only time in the Italian campaign he saw Bonaparte in real personal danger. The story of trumpets sounded behind the Austrian flank does not appear in the sources read here; Marmont mentions only the charge of twenty-five guides. He also wonders why Alvinczi retreated when his Tyrol force was about to oblige the French to leave the Adige, and dates the first day 17 November, two days later than the other sources. The chronology dates the decisive day to 17 November.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The places page says that on the first day his troops would not follow Bonaparte, and that the fame of the flag owes much to later propaganda.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Marmont, who was beside him, writes that the column came within two hundred paces of the bridge before falling back.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 237"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Dodge reports the story of the guides’ charge with four trumpeters, which he takes from the Memoirs.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 370"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Fondation Napoléon's article from the Revue du Souvenir Napoléonien and its places page give the narrative; its chronology and Jacques Garnier's biography of Alvinczi from the Dictionnaire Napoléon add dates and the Austrian commander's career. Marshal Marmont's memoirs (in French), by an aide-de-camp of Bonaparte who was at the bridge, give the situation before the battle, the plan, the flag episode, the three days' fighting and his judgement of the decisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s article and its places page give the narrative, and its chronology and Jacques Garnier’s biography of Alvinczi add dates.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Marshal Marmont’s memoirs, by an aide-de-camp of Bonaparte who was at the bridge, and Dodge’s Napoleon give the plan and the three days’ fighting.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 222–242"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 350–371"
+              }
+            ]
           }
         ]
       }

@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C18 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C19 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
@@ -27,6 +27,7 @@ it("converts the studies of batches C0 to C18 to sentence-level citations", () =
     "alesia",
     "amoaful",
     "ankara",
+    "arcole",
     "arsuf",
     "assaye-1803",
     "atlanta-campaign",
@@ -40,6 +41,7 @@ it("converts the studies of batches C0 to C18 to sentence-level citations", () =
     "busanpo",
     "cannae",
     "carrhae",
+    "castiglione",
     "catalaunian-plains",
     "chancellorsville",
     "chilcheollyang",
@@ -74,6 +76,7 @@ it("converts the studies of batches C0 to C18 to sentence-level citations", () =
     "karnal",
     "lake-trasimene",
     "leuthen",
+    "lodi",
     "malli-town-325-bce",
     "manzikert",
     "marathon",
@@ -83,6 +86,7 @@ it("converts the studies of batches C0 to C18 to sentence-level citations", () =
     "mexico-city-1847",
     "milvian-bridge",
     "mohi",
+    "montenotte",
     "munda",
     "myeongnyang",
     "nagashino",
@@ -115,10 +119,12 @@ it("converts the studies of batches C0 to C18 to sentence-level citations", () =
     "thebes-335-bce",
     "ticinus",
     "tondibi",
+    "toulon",
     "trebia",
     "tsushima",
     "tuyuti",
     "tyre",
+    "vendemiaire",
     "vicksburg",
     "watling-street",
     "wilderness",

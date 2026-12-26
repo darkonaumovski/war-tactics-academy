@@ -18817,257 +18817,672 @@
       {
         "title": "Ammianus Marcellinus, Roman History 31 (Loeb translation)",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31%2A.html",
-        "publisher": "LacusCurtius, University of Chicago"
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
       },
       {
         "title": "Adrianople (378 CE)",
         "url": "https://www.livius.org/articles/battle/adrianople/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Battle of Adrianople",
         "url": "https://www.britannica.com/event/Battle-of-Adrianople-378",
-        "publisher": "Encyclopaedia Britannica (Michael Kerrigan)"
+        "publisher": "Encyclopaedia Britannica (Michael Kerrigan)",
+        "kind": "reference"
       },
       {
         "title": "Jordanes, The Origin and Deeds of the Goths (trans. Charles C. Mierow)",
         "url": "https://www.gutenberg.org/ebooks/14809",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "Zosimus, New History 4 (London: Green and Chaplin, 1814)",
         "url": "https://www.tertullian.org/fathers/zosimus04_book4.htm",
-        "publisher": "tertullian.org (Roger Pearse)"
+        "publisher": "tertullian.org (Roger Pearse)",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Displaced by the Huns, Gothic groups moved toward the Roman frontier. The Tervingi were admitted into the empire in 376, and the Greuthungi crossed without permission. Relations with Roman officials broke down and the Goths revolted. Jordanes, a Christian Goth who wrote in 551, probably in Constantinople, tells the Goths' side: they asked Valens for land in Thrace or Moesia, promising to obey his laws and to become Christians, and he gladly settled them as a wall against other peoples, sending Arian preachers. When famine came, the Roman commanders Lupicinus and Maximus sold them food at extortionate prices, even the flesh of dogs, until parents sold their children; Lupicinus then invited Fritigern to a feast and had his companions killed, and Fritigern cut his way out and led the Goths to war. Zosimus describes the Huns as horsemen who could hardly walk and lived and slept on horseback, and says the Goths were admitted on condition of giving up their arms, but that the Roman tribunes and officers, intent on their own appetites and on acquiring slaves, let many cross armed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Driven from their lands by the Huns, the Tervingi under Alavivus and Fritigern begged Valens to receive them, promising to live peacefully and supply auxiliaries, and he let them cross the Danube into Thrace.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.4.1–8"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Greuthungi under Alatheus and Saphrax were refused, and later crossed without leave.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.4.12–13"
+              },
+              {
+                "source": 0,
+                "locator": "31.5.3"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25–26 (131–137)"
+            "text": "Ammianus blames the generals Lupicinus and Maximus, whose greed left the newcomers hungry: they traded dogs for Gothic slaves, among them chieftains’ sons.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.4.9–11"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At Marcianopolis Lupicinus invited Alavivus and Fritigern to dinner and had their guard killed; Fritigern escaped, the Tervingi rose, and Lupicinus’s army was routed nine miles from the town.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.5.4–9"
+              }
+            ]
+          },
+          {
+            "text": "Jordanes, a Christian Goth who, the preface to Mierow’s edition says, wrote in the year 551, probably in Constantinople, tells the Goths’ side: they asked Valens for land in Thrace or Moesia, promising to obey his laws and become Christians, and he settled them as a wall against other peoples and sent Arian preachers.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "introduction"
+              },
+              {
+                "source": 3,
+                "locator": "25 (131–133)"
+              }
+            ]
+          },
+          {
+            "text": "In his account the famine, which his translator’s sidenote dates to the years 376–377, drove parents to sell their children for food, and Fritigern cut his way out of Lupicinus’s feast and led the Goths to war.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "26 (134–137)"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus says the Goths were to be admitted without their arms, but the tribunes and officers, intent on their appetites and on buying slaves, let many cross armed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 100–105"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Valens, emperor in the East, had been campaigning in Syria and returned to deal with the revolt. His nephew Gratian, emperor in the West, had just defeated the Lentienses and was marching east to join him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Valens, emperor in the East, came from Antioch to Constantinople and then to the imperial villa of Melanthias to deal with the revolt.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.11.1"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 100–105"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "His nephew Gratian, emperor in the West, had beaten the Lentienses and was coming down the Danube to join him, though delayed by fever and an attack by the Alans.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.11.6"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.1"
+              }
+            ]
+          },
+          {
+            "text": "Sebastianus, given command of the infantry, surprised a band of Goths near the Hebrus at night and destroyed it, and Fritigern drew his scattered people together near Cabyle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.11.1–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Ammianus says Valens, envious of Gratian's success and urged on by courtiers, wanted a victory of his own before his nephew arrived. Fritigern sought land in Thrace for his people and, in Ammianus's account, negotiated partly to gain time for his cavalry to return.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "Ammianus says Valens, envious of his nephew’s success and stirred by Sebastianus’s reports, wanted a victory of his own before Gratian arrived, and his courtiers urged haste so that Gratian would not share it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.1"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.7"
+              }
+            ]
+          },
+          {
+            "text": "Fritigern’s envoy, a Christian presbyter, asked for Thrace as a home for his people in return for lasting peace.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.8"
+              }
+            ]
+          },
+          {
+            "text": "In Ammianus’s account the later Gothic requests for a truce were meant to gain time for the cavalry to return.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.12–13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Livius places the battle about 13 km north of Adrianople (modern Edirne), near the village of Büyükdöllük. The Goths' wagons formed a ring on rising ground. It was a hot August day, and the Goths set fires to dry the plain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Valens camped near Adrianople behind a palisade and ditch, and on the day of battle marched a long way over rough ground to the Gothic wagons, drawn up in a circle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.4"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.11"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Livius places the battlefield north of the city, near the village now called Büyükdöllük.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "Ammianus describes a hot day on which the Goths fed fires across the plain to add to the Romans’ thirst.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.13"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Valens led his elite eastern troops, including veterans. Fritigern commanded the Tervingi, with Greuthungi under Alatheus and Saphrax, Alans and others. Ammianus says the scouts reported a far smaller Gothic force than was actually nearby, because the cavalry was away. Army sizes are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "Valens had a mixed but capable force with many veterans and senior officers, among them Trajanus, recalled to service.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.1"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Fritigern led the Tervingi, and Alatheus and Saphrax the Greuthungi, with Alans; Livius adds Huns and other smaller groups.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.1"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.17"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Valens’s scouts reported only ten thousand Goths, because part of the Gothic force, its cavalry under Alatheus and Saphrax, was away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.3"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.12"
+              }
+            ]
+          },
+          {
+            "text": "Ammianus refuses to give an exact number of the dead, which he says could not be found out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.5.10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Valens fortified a camp near the city and held a council at which Sebastianus urged an attack and Victor urged waiting for Gratian. Valens marched out, leaving his baggage and treasury at Adrianople, and reached the Gothic wagon circle around the eighth hour. The right-wing cavalry deployed first while the rest of the column was still coming up. Zosimus gives an earlier phase: Saracen horsemen brought from the East harried the Goths around Constantinople, and Sebastianus, given command, asked for only 2,000 picked men, trained them hard and destroyed Gothic foraging parties from fortified towns, until envy at court turned the emperor against him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "At a council Victor urged Valens to wait for Gratian, while others, influenced by Sebastianus, urged an immediate battle, and the emperor’s own insistence prevailed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.5–7"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the fifth day before the Ides of August the army set out at dawn, leaving its baggage, the treasury and the imperial insignia at Adrianople.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.10"
+              }
+            ]
+          },
+          {
+            "text": "It reached the wagons at the eighth hour, and the right-wing cavalry was pushed forward while much of the left wing was still strung out along the roads.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.11–12"
+              }
+            ]
+          },
+          {
+            "text": "Zosimus gives an earlier phase: Saracen horsemen from the East harried the Goths near Constantinople, and Sebastianus, given command, asked for only two thousand picked men, trained them hard and destroyed foraging parties from fortified towns, until envy at court turned the emperor against him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 105–112"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Negotiations were still under way, with Richomeres volunteering as a hostage, when archers and light troops under Bacurius and Cassio attacked too early and fell back. The Gothic cavalry under Alatheus and Saphrax then returned and struck. The Roman left advanced almost to the wagons but, unsupported, was overwhelmed; the infantry was pressed so close together that it could hardly fight, and the line broke in dust and confusion.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12–13"
+            "text": "Negotiations were still under way, with Richomeres volunteering as a hostage, when archers and targeteers under Bacurius and Cassio attacked too early and fell back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.14–16"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Gothic cavalry under Alatheus and Saphrax, with a band of Alans, then returned and struck.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.17"
+              }
+            ]
+          },
+          {
+            "text": "The Roman left reached the wagons but, unsupported, was overwhelmed, and the infantry was pressed so close together that hardly a man could draw his sword.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.2"
+              }
+            ]
+          },
+          {
+            "text": "In the dust, heat and hunger the line broke, and the flight went on until a moonless night ended it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.2–11"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Valens's decision to attack without waiting for Gratian, on a faulty scouting report and after a long march in the heat, is the central choice. Fritigern's negotiations, in Ammianus's view, bought time for the Gothic cavalry. Zosimus contradicts Ammianus on Sebastianus: in his account Sebastianus urged Valens not to advance but to wear the Goths down by ambush until hunger forced them to surrender or leave, while his rivals at court persuaded Valens that the barbarians were nearly destroyed and that he could win without trouble, so that the emperor led out his whole army without order.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12"
+            "text": "Valens’s decision to attack without waiting for Gratian, on a faulty scouting report and after a long march in the heat, is the central choice.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.3–7"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.11–13"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Fritigern’s negotiations, in Ammianus’s view, bought time for the Gothic cavalry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.13"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Zosimus contradicts Ammianus on Sebastianus: in his account Sebastianus urged Valens not to advance but to wear the Goths down by ambush until hunger forced them to surrender or leave, while his rivals persuaded Valens that the barbarians were nearly destroyed, so that the emperor led out his whole army without order.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 105–112"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The return of the Gothic cavalry against a Roman army only partly deployed decided the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12–13"
+            "text": "The return of the Gothic cavalry against a Roman army only partly deployed decided the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.12"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.17"
+              },
+              {
+                "source": 0,
+                "locator": "31.13.2"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The collapse of the left-wing cavalry left the infantry unprotected and crowded together.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.2"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Valens was killed and his body was never found; Ammianus gives two versions of his death. Jordanes follows one of them: wounded, Valens fled to a farm near Adrianople, and the Goths, not knowing an emperor lay hidden there, set fire to it. Many senior officers fell, and Ammianus compares the disaster with Cannae. Zosimus has Valens escape with a few men to an unfortified village, which the Goths surrounded with wood and burned with everyone in it, so that his body was never found; Victor, commander of the cavalry, escaped and brought the news to Gratian, who, Zosimus says, received it without much grief because he and his uncle had been at odds.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.13"
+            "text": "Valens was killed and his body was never found.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.12"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ammianus gives two versions of his death: an arrow among the common soldiers at nightfall, or a farmhouse to which he was carried wounded and which the Goths burned around him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.12–16"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Jordanes follows the second: wounded, Valens fled to a farm near Adrianople, and the Goths, not knowing an emperor lay hidden there, set fire to it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "26 (138)"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "26 (138)"
+            "text": "Trajanus and Sebastianus fell with thirty-five tribunes, barely a third of the army escaped, and Ammianus compares the massacre only with Cannae.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.18–19"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Zosimus has Valens escape with a few men to an unfortified village, which the Goths surrounded with wood and burned, and Victor, commander of the cavalry, bring the news to Gratian, who, Zosimus says, received it without much grief because he and his uncle had been at odds.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 105–112"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "A large part of the eastern field army and many experienced officers were lost. Valens's successor Theodosius made peace with the Goths by 382; Livius says he had to grant land to the victors, while Britannica says the Romans first drove the Goths back to Thrace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "A large part of the eastern field army and many experienced officers were lost.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.18"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Gratian made Theodosius emperor in the East; Jordanes says Gratian made a truce with the Goths, giving them provisions, which Theodosius confirmed, and his translator dates the peace to the year 380.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "27 (139–141)"
+              },
+              {
+                "source": 3,
+                "locator": "28 (142)"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 105–112"
+              }
+            ]
+          },
+          {
+            "text": "Livius says Theodosius had to grant land to the victors, and Jordanes that the Goths later served him as allies.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "28 (145)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Faulty intelligence, impatience and a tired, thirsty army deployed piecemeal against an enemy whose full strength was not yet in view. Waiting for the army to concentrate might have changed the outcome.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12–13"
+            "text": "Faulty intelligence, impatience and a tired, thirsty army deployed piecemeal against an enemy whose full strength was not yet in view.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.3"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.11–13"
+              }
+            ]
+          },
+          {
+            "text": "Waiting for the army to concentrate, as Victor advised, might have changed the outcome.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.12.6"
+              }
+            ]
+          },
+          {
+            "text": "Ammianus’s narrative also shows how the mistreatment of the Goths by Roman officials turned refugees into enemies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.4.9–11"
+              },
+              {
+                "source": 0,
+                "locator": "31.5.1–8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Ammianus treated the battle as a turning point; Livius says many later writers followed him although the view is not necessarily correct, while Britannica presents it as a victory of horsemen over elite infantry and the start of serious Germanic inroads. Livius's pages give two dates for Valens's death, 9 and 2 August. The circumstances of his death are uncertain, and Ammianus's figures for Roman losses are not repeated. Jordanes, whom his translator's edition calls a eulogist of the Gothic race, gives a Gothic and Catholic reading: he blames Roman greed and treachery for the revolt, says the Goths preferred to die fighting rather than of hunger, and calls Valens's burning the judgement of God on the emperor who had made the Goths Arians. His account of the battle itself is a single sentence. Zosimus's brief account gives the opposite of Ammianus's picture of the council before the battle: Sebastianus as the voice of caution rather than of attack. It follows the burning-farmhouse version of Valens's death, as Jordanes does, and treats the defeat as the work of court intrigue against a capable general.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.13"
+            "text": "Ammianus treated the battle as a turning point; Livius says many later writers followed him, although the view is not necessarily correct.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.19"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The circumstances of Valens’s death are uncertain, and Ammianus himself reports both versions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.13.12–16"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Jordanes, whom the preface to Mierow’s edition calls a eulogist of the Gothic race, blames Roman greed and treachery for the revolt, says the Goths preferred to die fighting rather than of hunger, and calls Valens’s burning the judgement of God on the emperor who had made the Goths Arians.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "introduction"
+              },
+              {
+                "source": 3,
+                "locator": "26 (134–138)"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "25–26 (131–138)"
+            "text": "His account of the battle itself is a single sentence.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "26 (138)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Zosimus gives the opposite of Ammianus’s picture of the council before the battle, with Sebastianus as the voice of caution rather than of attack, and treats the defeat as the work of court intrigue against a capable general.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 105–112"
+              },
+              {
+                "source": 0,
+                "locator": "31.12.6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Ammianus Marcellinus 31.12–13 is the main narrative. Livius and Britannica, read in a browser, give modern summaries. Jordanes's Getica, in Charles Mierow's translation on Project Gutenberg, gives the only surviving account written from the Gothic side. Zosimus's New History, in the 1814 English translation, gives a short pagan account that differs from Ammianus on the council. Orosius was not read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "31.12–13"
+            "text": "Ammianus Marcellinus, Roman History 31, in the Loeb translation on LacusCurtius, is the main narrative; the chapters read here are 31.4–5 and 31.11–13.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "31.4–5, 31.11–13"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Jordanes’s Getica, in Charles Mierow’s translation on Project Gutenberg, gives the only surviving account written from the Gothic side.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "25–28 (131–145)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Zosimus’s New History, in the 1814 English translation, gives a short pagan account; only some of its page numbers survive in the online text, so it is cited by the range between them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 100–112"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Livius gives a modern summary; Orosius was not read.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }
@@ -19127,221 +19542,639 @@
       {
         "title": "Jordanes: The Battle of Châlons, 451 CE (Getica 38)",
         "url": "https://sourcebooks.web.fordham.edu/source/451jordanes38.asp",
-        "publisher": "Internet Medieval Sourcebook, Fordham University"
+        "publisher": "Internet Medieval Sourcebook, Fordham University",
+        "kind": "primary"
       },
       {
         "title": "The battle of the Catalaunian Plains",
         "url": "https://www.ospreypublishing.com/uk/osprey-blog/2022/the-battle-of-catalaunians-plains",
-        "publisher": "Osprey Publishing (Murray Dahm)"
+        "publisher": "Osprey Publishing (Murray Dahm)",
+        "kind": "scholarship"
       },
       {
         "title": "Valentinian III",
         "url": "https://www.livius.org/articles/person/valentinian-iii/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Thermopylae (447 CE)",
         "url": "https://www.livius.org/articles/battle/thermopylae-447-ce/",
-        "publisher": "Livius.org (Jona Lendering)"
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "scholarship"
       },
       {
         "title": "Gregory of Tours, History of the Franks 2.6–7, trans. Ernest Brehaut (New York: Columbia University Press, 1916), selections",
         "url": "https://archive.org/details/historyoffranks0000erne",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
+      },
+      {
+        "title": "Jordanes, The Origin and Deeds of the Goths (trans. Charles C. Mierow)",
+        "url": "https://www.gutenberg.org/ebooks/14809",
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Huns under Attila raided the Balkans from 440. In 447 Attila invaded the eastern empire's Balkan provinces, and Theodosius II raised his payments to him. Attila then turned west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Attila had shared the rule of the Huns with his brother Bleda and, after Bleda’s murder, ruled them alone; Jordanes’s translator dates his sole rule from the year 445.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "35 (180–181)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Huns raided the Balkans, and Livius, citing the chronicle of Marcellinus Comes under the year 447, says Attila reached Thermopylae before a treaty raised the annual payments from Constantinople.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "Marcellinus Comes, year 447"
+              }
+            ]
+          },
+          {
+            "text": "Attila then turned west.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In 451 the Huns crossed the Rhine, invaded Gaul and sacked Metz. Aetius, the leading Western Roman general, formed a coalition with the Visigothic king Theodoric and other peoples settled in Gaul.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Jordanes says the Vandal king Gaiseric bribed Attila to attack the Visigoths, and that Attila tried by letters to set the Romans and the Visigoths against each other.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "36 (184–186)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Valentinian III’s envoys persuaded the Visigothic king Theodoric to join the Romans; the translator dates the league to the year 451.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "36 (186–189)"
+              }
+            ]
+          },
+          {
+            "text": "The Huns crossed the Rhine and invaded Gaul, and Gregory of Tours says they burned Metz, as some said on the eve of Easter, sparing only the oratory of Saint Stephen.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 25–26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Attila sought plunder and power in Gaul. Aetius needed to protect Gaul without breaking a coalition whose members had their own interests.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Attila sought plunder and power in Gaul; Jordanes says he aimed to subdue the foremost nations of the world, the Romans and the Visigoths.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "35 (181)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Aetius needed to protect Gaul without breaking a coalition whose members had their own interests.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "41 (216)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The site is unknown. The battle is variously called the Catalaunian Fields, the Campus Mauriacus or Châlons, and scholars place it north, east or west of Troyes. Jordanes describes a plain rising by a sharp slope to a ridge that both armies tried to take.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The site is unknown.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The battle is variously called the Catalaunian Fields, the Campus Mauriacus or Châlons, and scholars place it north, east or west of Troyes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "36 (192)"
+              }
+            ]
+          },
+          {
+            "text": "Jordanes describes a plain rising by a sharp slope to a ridge that both armies tried to take.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "38"
+              },
+              {
+                "source": 5,
+                "locator": "38 (197)"
+              }
+            ]
+          },
+          {
+            "text": "Dahm argues that the fighting was mainly a cavalry struggle for that ridge, not a clash on an open plain.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Aetius's coalition included Romans, Visigoths, Alans, Franks, Burgundians, Saxons and others. Attila's army included Ostrogoths, Gepids and other subject peoples under their own kings. Jordanes's figures for Attila's army and for the dead are not credible and are not repeated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Jordanes lists Aetius’s auxiliaries as Franks, Sarmatians, Armoricans, Liticians, Burgundians, Saxons, Riparians, Olibriones and other tribes, besides the Visigoths under Theodoric with his two elder sons, and the Alans under Sangiban.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "36 (190–191)"
+              },
+              {
+                "source": 5,
+                "locator": "37 (194)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Attila’s army included the Ostrogoths under Valamir, Thiudimer and Vidimer, the Gepids under Ardaric and other subject peoples under their own kings.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "38 (199–200)"
+              }
+            ]
+          },
+          {
+            "text": "Jordanes gives Attila five hundred thousand men, a figure Dahm says very few scholars believe.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "35 (182)"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Jordanes places Theodoric and the Visigoths on the right, Aetius and the Romans on the left, and Attila with his best troops in the centre, with the subject peoples on the wings.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Jordanes places Theodoric and the Visigoths on the right, Aetius and the Romans on the left, and the doubtful Sangiban and his Alans in the centre, hemmed in by loyal troops.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "38 (197–198)"
+              }
+            ]
+          },
+          {
+            "text": "Attila stood with his best troops in the centre, with the subject peoples on the wings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "38"
+              },
+              {
+                "source": 5,
+                "locator": "38 (198)"
+              }
+            ]
+          },
+          {
+            "text": "Warned by his soothsayers of disaster, Attila began the battle at about the ninth hour, so that darkness might cover a defeat.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "37 (195–196)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Attila was besieging Orléans when the coalition approached, and he withdrew, probably toward Troyes. In the battle both sides raced for the ridge; Thorismund, Theodoric's son, and Aetius reached it first and threw back the Huns. Dahm describes fighting from mid-afternoon into the night. Theodoric was killed, and the Visigoths pressed on almost to Attila, who withdrew into his wagon laager. Fighting in the dark was confused. Gregory, bishop of Tours, tells the campaign as a story of saints. The Huns burned Metz, as some said on Easter eve, sparing only the oratory of Saint Stephen; at Orléans, as the rams shook the walls, the bishop Anianus kept the people praying until a cloud of dust showed Aetius, Theodoric and Thorismund arriving, and they drove Attila off. Attila then made ready for battle on the plain of Moirey.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Attila was besieging Orléans when the coalition approached; Jordanes says Theodoric and Aetius had fortified the city against him, and Dahm that Attila withdrew, probably toward Troyes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "37 (194–195)"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the battle both sides raced for the ridge, and Thorismund, Theodoric’s son, and Aetius reached it first and threw back the Huns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "38"
+              },
+              {
+                "source": 5,
+                "locator": "38 (201)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Theodoric was killed, thrown from his horse and trampled or, as others said, speared by the Ostrogoth Andag, and the Visigoths pressed on almost to Attila, who withdrew into his wagon laager.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "40 (209–210)"
+              }
+            ]
+          },
+          {
+            "text": "In the dark Thorismund blundered into the Hun wagons and was wounded, and Aetius, separated from his men, spent the night in the Visigoths’ camp.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "40 (211–212)"
+              }
+            ]
+          },
+          {
+            "text": "Gregory tells the campaign as a story of saints: at Orléans the bishop Anianus kept the people praying until a cloud of dust showed Aetius, Theodoric and Thorismund arriving, and they drove Attila off to the plain of Moirey.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Taking the ridge first was the coalition's decisive tactical choice. Afterwards the allies chose to besiege Attila's laager rather than storm it, and, Jordanes says, quarrels between Romans and Goths let Attila escape. Gregory gives an explanation for the escape: after the battle Aetius told Thorismund to hurry home lest his brother seize his father's kingdom, and by a stratagem made the king of the Franks leave too; Aetius then took the spoils, and Attila retreated with a few men.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Taking the ridge first was the coalition’s decisive tactical choice.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "38"
+              },
+              {
+                "source": 5,
+                "locator": "38 (201)"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Afterwards the allies chose to besiege Attila’s laager rather than storm it, since he had no supplies and their archers kept him in.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "40 (213)"
+              }
+            ]
+          },
+          {
+            "text": "Jordanes says Aetius, fearing that the Goths would destroy the Huns entirely and then overwhelm the empire, advised Thorismund to go home and secure his father’s kingdom before his brothers could seize it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "41 (215–216)"
+              }
+            ]
+          },
+          {
+            "text": "Gregory tells the same advice and adds that Aetius by a stratagem made the king of the Franks leave too, then took the spoils, while Attila retreated with a few men.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of the ridge and the Visigothic advance after Theodoric's death forced Attila onto the defensive behind his wagons.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The loss of the ridge and the Visigothic advance after Theodoric’s death forced Attila onto the defensive behind his wagons.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "38 (201)"
+              },
+              {
+                "source": 5,
+                "locator": "40 (209–210)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The departure of the Visigoths then let Attila go free.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "41 (216–218)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Next morning the Huns stayed in their laager. Jordanes says Attila had a pyre of saddles built, meaning to throw himself on it rather than be captured. Attila then withdrew from Gaul. Gregory says Aetius fought Attila with the Goths and Franks, that Attila fled when he saw his army being destroyed, and that Theodoric was killed; he credits the victory to the bishop's intercession.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Next morning the Huns stayed in their laager, clashing their arms and sounding trumpets as if to attack.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "40 (212)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Jordanes says Attila had a pyre of saddles built, meaning to throw himself on it rather than be captured.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "40 (213)"
+              },
+              {
+                "source": 0,
+                "locator": "38"
+              }
+            ]
+          },
+          {
+            "text": "When the Goths left, Attila suspected a ruse and stayed in his camp for some time before withdrawing from Gaul.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "41 (218)"
+              }
+            ]
+          },
+          {
+            "text": "Gregory says Aetius fought Attila with the Goths and Franks, that Attila fled when he saw his army being destroyed, and that Theodoric was killed; he credits the victory to the bishop’s intercession.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 26–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Attila invaded Italy in 452, sacking Aquileia and other northern cities before returning home; Livius's timeline says Pope Leo persuaded him to go. Attila died in 453, and Aetius was assassinated in 454.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Attila invaded Italy, which the translator dates to the year 452, destroyed Aquileia and laid waste Milan and Ticinum.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "42 (219–222)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 27"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Jordanes says Pope Leo met him at the ford of the Mincius and that Attila turned back with a promise of peace; Livius’s timeline also credits Leo.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "42 (222–223)"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Thorismund later beat Attila again in Gaul, Jordanes says, and was murdered in the third year of his reign.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "43 (225–228)"
+              }
+            ]
+          },
+          {
+            "text": "Attila died, and Aetius was later assassinated.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "35 (180)"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Coalition armies can win battles but struggle to finish them: once the immediate danger had passed, the allies' separate interests limited the pursuit. Dahm notes that the fighting was mainly a cavalry struggle for a ridge, not a clash on an open plain.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Coalition armies can win battles but struggle to finish them: once the immediate danger had passed, the allies’ separate interests limited the pursuit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "41 (215–218)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 27"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Control of the high ground, not numbers alone, decided the fighting, as Dahm reads Jordanes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "38 (201)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Jordanes wrote about a century later from a Gothic perspective; he drew on the eyewitness Priscus but goes beyond him, and his account, the fullest that survives, differs from others. The location and exact date are uncertain; Dahm gives 20 June. Dahm questions the traditional view of the battle as one of the most decisive in Western history, since Attila remained a threat. Why Aetius let Attila withdraw is not settled; Gregory of Tours offers one answer, that Aetius himself sent his Gothic and Frankish allies home after the battle, which agrees with Jordanes's picture of a coalition breaking up but is told without comment on Aetius's motives. Gregory also has the coalition drive Attila from Orléans in a fight, where the other sources have him withdraw as it approached, and his account is shaped by his purpose of showing the saints' protection of Gaul.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Jordanes wrote about a century later from a Gothic perspective; he drew on the eyewitness Priscus but goes beyond him, and his account, the fullest that survives, differs from others.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The location and exact date are uncertain, and Jordanes’s figure of a hundred and sixty-five thousand dead is not credible.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "41 (217)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dahm questions the traditional view of the battle as one of the most decisive in Western history, since Attila remained a threat.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Why Aetius let Attila withdraw is not settled: Jordanes and Gregory both have him send Thorismund home, Jordanes with a motive of keeping the Goths from growing too strong.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "41 (216)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 27"
+              }
+            ]
+          },
+          {
+            "text": "Gregory also has the coalition drive Attila from Orléans in a fight, where Dahm has him withdraw as it approached, and his account is shaped by his purpose of showing the saints’ protection of Gaul.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 26"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Jordanes's Getica 38, in an older translation on the Internet Medieval Sourcebook, is the main narrative. Murray Dahm's article for Osprey Publishing summarizes the modern debates, and Livius's articles supply the wider chronology. Gregory of Tours's History of the Franks 2.6–7, in Ernest Brehaut's selections of 1916, gives the Gallic, episcopal account of Metz, Orléans and the battle. Hydatius's chronicle and the rest of the Getica were not read.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Jordanes’s Getica 35–43, in Charles Mierow’s translation on Project Gutenberg, is the main narrative, and the Internet Medieval Sourcebook gives the battle chapter in an older version.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "35–43 (180–228)"
+              },
+              {
+                "source": 0,
+                "locator": "38"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Murray Dahm’s article for Osprey Publishing summarizes the modern debates, and Livius’s articles supply the wider chronology.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Gregory of Tours’s History of the Franks, in Ernest Brehaut’s selections of 1916, gives the Gallic, episcopal account of Metz, Orléans and the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 25–27"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Hydatius’s chronicle was not read.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }

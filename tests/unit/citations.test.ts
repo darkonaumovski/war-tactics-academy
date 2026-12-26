@@ -16,14 +16,16 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C4 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C5 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
+    "adrianople",
     "alesia",
     "baecula",
     "bibracte",
     "cannae",
     "carrhae",
+    "catalaunian-plains",
     "cynoscephalae",
     "dyrrhachium",
     "gergovia",

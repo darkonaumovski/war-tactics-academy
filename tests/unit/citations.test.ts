@@ -16,14 +16,16 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C13 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C14 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
+    "adwa",
     "agincourt",
     "ain-jalut",
     "alesia",
     "arsuf",
+    "atlanta-campaign",
     "baecula",
     "bibracte",
     "blenheim",
@@ -73,7 +75,9 @@ it("converts the studies of batches C0 to C13 to sentence-level citations", () =
     "okpo",
     "panipat",
     "persian-gate",
+    "petersburg",
     "pharsalus",
+    "pratapgad",
     "pydna",
     "red-cliffs",
     "rymnik",
@@ -84,6 +88,7 @@ it("converts the studies of batches C0 to C13 to sentence-level citations", () =
     "sekigahara",
     "shiloh",
     "sogdian-rock",
+    "spotsylvania",
     "teutoburg",
     "thebes-335-bce",
     "ticinus",
@@ -93,6 +98,7 @@ it("converts the studies of batches C0 to C13 to sentence-level citations", () =
     "tyre",
     "vicksburg",
     "watling-street",
+    "wilderness",
     "yarmouk",
     "zama",
   ]);

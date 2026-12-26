@@ -25004,271 +25004,578 @@
       {
         "title": "Personal Memoirs of U. S. Grant, chapter L: Entering the Wilderness—Battle of the Wilderness",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_L",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LI: Movement by the Left Flank",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LI",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "“Wilderness”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wilderness",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Wilderness, Battle of the (Greg Mertz)",
         "url": "https://encyclopediavirginia.org/entries/wilderness-battle-of-the/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       },
       {
         "title": "Robert E. Lee (1807–1870) (Elizabeth Brown Pryor)",
         "url": "https://encyclopediavirginia.org/entries/lee-robert-e-1807-1870/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After his victories in the West, Lincoln brought Grant east and placed him in command of all the Union armies. Mertz writes that Grant chose to travel with the Army of the Potomac rather than command from Washington, and quotes his instruction to its commander, George G. Meade, that wherever Lee went, Meade would go too. Grant writes that after three years of fighting the two armies had made no real progress towards the end of the war, and calls it a stand-off.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After his victories in the West, Lincoln brought Grant east and placed him in command of all the Union armies.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 633"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Mertz writes that Grant chose to travel with the Army of the Potomac rather than command from Washington, and quotes his instruction to its commander, George G. Meade, that wherever Lee went, Meade would go too.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant writes that after three years of fighting neither army had made any real progress towards the end of the war, and calls it a stand-off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Mertz writes that making the Confederate army rather than Richmond the objective was new for the Union army, and that Lincoln, fearing he would not be re-elected without a significant victory, had told Grant to seek out and destroy Lee. Grant writes that the campaign would bring heavier losses in a given time than any before, but that the carnage would be limited to a single year. Pryor writes that Lee knew his resources were too limited to force Grant back to Washington.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Mertz writes that making the Confederate army rather than Richmond the objective was new for the Union army, and that Lincoln, fearing he would not be re-elected without a significant victory, had told Grant to seek out and destroy Lee.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Grant writes that the campaign would bring heavier losses in a given time than any before, but that the carnage would be limited to a single year.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Pryor writes that Lee knew his resources were too limited to force Grant back to Washington, but had not expected the Union army to push on after the battle.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant meant to cross the Rapidan beyond Lee's right and get clear of the Wilderness before fighting; the 1911 Britannica describes a manoeuvre towards Lee's right rear. Mertz writes that Lee hoped to offset his inferior numbers and less certain leadership by catching Grant in the brambles of the Wilderness.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Grant meant to cross the Rapidan beyond Lee’s right and get clear of the Wilderness before fighting; the 1911 Britannica describes a manoeuvre towards Lee’s right rear.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Mertz writes that Lee hoped to offset his inferior numbers and less certain leadership by catching Grant in the brambles of the Wilderness.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Grant describes the country as flat, cut by streams and covered with dense forest that in the Wilderness was almost impenetrable even for infantry except along the roads, with only a few clearings and small farms. Two roads ran west through it, the Orange Turnpike and the Orange Plank Road, crossed by the Brock Road. During the fighting the woods caught fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Grant describes the country as covered with dense forest that in the Wilderness was almost impenetrable even for infantry except along the roads.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Two roads ran west through it, the Orange Turnpike and the Orange Plank Road, crossed by the Brock Road.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              },
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "During the fighting the woods caught fire, and Grant writes that the fire reached the wooden breastworks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Army of the Potomac, under Meade, had the II Corps under Winfield Scott Hancock, the V under Gouverneur K. Warren, the VI under John Sedgwick and the cavalry under Philip H. Sheridan; Burnside's IX Corps was a separate command, and Grant directed them all from Meade's headquarters. Mertz writes that Grant left the army's organisation largely as he found it. Lee's corps were led by Longstreet, Ewell and A. P. Hill, and Mertz judges the last two less reliable than their predecessors.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "The Army of the Potomac, under Meade, had the II Corps under Winfield Scott Hancock, the V under Gouverneur K. Warren, the VI under John Sedgwick and the cavalry under Philip H. Sheridan; Burnside’s IX Corps was an independent command, and Grant directed them all from Meade’s headquarters.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 633–634"
+              },
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Mertz writes that Grant left the army’s organisation largely as he found it.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Lee’s corps were led by Longstreet, Ewell and A. P. Hill, and Mertz judges the last two less reliable than their predecessors.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The army crossed the Rapidan at Germanna and Ely's fords on 4 May and halted for the night around Wilderness Tavern and Chancellorsville, inside the forest. The 1911 Britannica records the controversy over this early halt, which was made to protect a wagon train carrying fifteen days' supplies. Grant writes that the crossing surprised Lee, who did not learn the Union route until about one in the afternoon, and Mertz that Wilson's cavalry failed to picket the roads, so that the Union infantry did not know Lee was close.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "The army crossed the Rapidan at Germanna and Ely’s fords on 4 May and halted for the night around Wilderness Tavern and Chancellorsville, inside the forest.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              },
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "The 1911 Britannica records the controversy over this early halt, which was made to protect a wagon train carrying fifteen days’ supplies for the whole army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Grant writes that the crossing surprised Lee, who did not learn the Union route until about one in the afternoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
+          },
+          {
+            "text": "Mertz adds that Wilson’s cavalry failed to picket the roads, so that the Union infantry did not know Lee was close.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 5 May Warren's corps attacked Ewell on the turnpike at about one o'clock after hours of delay, and Hancock and George W. Getty attacked Hill on the Plank Road until night. At five on 6 May Hancock broke Hill's corps, but Longstreet arrived and counter-attacked; Mertz recounts how Lee's soldiers shouted for him to go to the rear as he prepared to lead the Texas Brigade forward. In the late morning Longstreet's men used an unfinished railroad bed to strike Hancock's left, and Longstreet was then wounded by his own troops. A Confederate assault on the Brock Road line in the afternoon was beaten back, and at dusk John B. Gordon's brigade struck the Union right. On 7 May neither side attacked.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "On 5 May Warren’s corps attacked Ewell on the turnpike after hours of delay and was driven back, while Hancock and George W. Getty attacked Hill on the Plank Road until nightfall.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 634–635"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At five on 6 May Hancock broke Hill’s divisions, but Longstreet’s corps arrived and counter-attacked.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Mertz recounts how Lee’s soldiers shouted for him to go to the rear as he prepared to lead the Texas Brigade forward.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Longstreet then sent four brigades through the woods to strike Hancock’s left, and was wounded by his own men at the critical moment.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "A Confederate assault on the Brock Road line in the afternoon was beaten back, and at sunset John B. Gordon’s brigade struck the Union right and carried off two generals.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
+          },
+          {
+            "text": "On 7 May neither side renewed the battle, and Grant drafted the march to Spotsylvania.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Grant ordered his corps to attack at once rather than take time over dispositions, which Mertz calls new for the Army of the Potomac, and sent Burnside's corps to strike Hill's flank on the 6th, though it came into action only in the afternoon. On 7 May, instead of withdrawing as his predecessors had, he ordered the army south towards Spotsylvania. Grant gives two reasons: to stop Lee falling on Benjamin F. Butler's army near Richmond, and to get between Lee and his capital or draw him into open ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Grant ordered his corps to attack at once rather than take time over dispositions, which Mertz calls new for the Army of the Potomac.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "On the 6th he sent Burnside’s corps to strike Hill’s flank, though it came into action only in the afternoon.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LI"
+            "text": "Instead of withdrawing as his predecessors had, he ordered the army south towards Spotsylvania on the 7th.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Grant gives two reasons: to stop Lee falling on Benjamin F. Butler’s army near Richmond, and to get between Lee and his capital.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The 1911 Britannica argues that the woods broke the force of each attack, Union and Confederate, and that Longstreet, like Jackson in the same woods a year before, was wounded at the critical moment, after which the battle came to a standstill. Grant believed that if Hancock's men had been able to see the confusion in the enemy's lines on the morning of the 6th, Lee would not have made another stand outside the Richmond defences.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "The 1911 Britannica argues that the woods broke the force of each attack, and that Longstreet, like Jackson in the same woods a year before, was wounded at the critical moment, after which the battle came to a standstill.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Grant believed that if the country had let Hancock’s men see the confusion in the enemy’s lines on the morning of the 6th, Lee would not have made another stand outside the Richmond defences.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The battle ended on 7 May with both armies in their entrenchments. Mertz calls it a Confederate tactical victory, while the 1911 Britannica writes that to Grant it was an indecisive victory that had given him a moral superiority he did not mean to give up. When the troops realised on the night of the 7th that they were marching south, Grant writes, they cheered him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The battle ended with both armies in their entrenchments.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Mertz calls it a Confederate tactical victory, while the 1911 Britannica writes that to Grant it was an indecisive victory that had given him a moral superiority he did not mean to give up.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LI"
+            "text": "When the troops realised on the night of the 7th that they were marching south, Grant writes, they cheered him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Longstreet was out of action for five months, and Mertz writes that the battle revealed deep flaws in the command of the Army of Northern Virginia, with Hill ill and Ewell hesitant. Brush fires burned wounded men to death, as both Grant and Mertz record. The march south led to Spotsylvania, the North Anna and Cold Harbor, where, Mertz notes, Grant would be called a butcher.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Longstreet was out of action for months, and Mertz writes that the battle revealed deep flaws in the command of the Army of Northern Virginia, with Hill ill and Ewell hesitant.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Grant writes that wounded men who could not move were suffocated or burned to death in the brush fires.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
+          },
+          {
+            "text": "The march south led to Spotsylvania, the North Anna and Cold Harbor, where, Mertz notes, Grant would be called a butcher.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Dense terrain cancelled much of the advantage of numbers and made command at a distance difficult. The decision taken after the battle, to go on rather than go back, mattered more to the campaign than anything decided on the field.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "Dense terrain cancelled much of the advantage of numbers and made command at a distance difficult.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
-          },
-          {
-            "source": 3
+            "text": "The decision taken after the battle, to go on rather than go back, mattered more to the campaign than anything decided on the field.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Mertz notes that the popular story of Griffin's outburst at headquarters has been embellished, and that after the war former Confederates used Ewell's delay over Gordon's attack to deflect blame from Lee. Whether the halt in the Wilderness on 4 May was an error is disputed, as the 1911 Britannica notes. Grant's view that a decisive success was within reach rests on facts he says were learned only afterwards.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Mertz notes that the popular story of Griffin’s outburst at headquarters has been embellished, and that after the war former Confederates used Ewell’s delay over Gordon’s attack to deflect blame from Lee.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Whether the halt in the Wilderness on 4 May was an error is disputed, as the 1911 Britannica notes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 634"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. L"
+            "text": "The hour of Warren’s attack on the 5th differs between the sources, about noon in the Britannica’s narrative and later in Mertz’s.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant’s view that a decisive success was within reach rests on his own reading of the enemy’s confusion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, chapters L and LI on Wikisource, give the commander's account of the battle and of the decision to move south. The 1911 Britannica's article on the Wilderness gives a detailed staff narrative, and Greg Mertz's article in Encyclopedia Virginia a modern one. Elizabeth Brown Pryor's article on Lee gives his view of the campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, chapters L and LI on Wikisource, give the commander’s account of the battle and of the decision to move south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. L"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica’s article on the Wilderness gives a detailed staff narrative, cited by its printed pages, and Greg Mertz’s article in Encyclopedia Virginia a modern one.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 633–635"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Elizabeth Brown Pryor’s article on Lee gives his view of the campaign.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -25333,265 +25640,629 @@
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LII: Battle of Spottsylvania",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LII",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LI: Movement by the Left Flank",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LI",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "“Wilderness”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wilderness",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Spotsylvania Court House, Battle of (Greg Mertz)",
         "url": "https://encyclopediavirginia.org/entries/spotsylvania-court-house-battle-of/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       },
       {
         "title": "“Spottsylvania”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spottsylvania",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Robert E. Lee (1807–1870) (Elizabeth Brown Pryor)",
         "url": "https://encyclopediavirginia.org/entries/lee-robert-e-1807-1870/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Mertz writes that after a bloody tactical defeat such as the Wilderness the Army of the Potomac would in the past have stopped to regroup, but that Grant ordered it to keep moving towards Richmond. Grant's order of 7 May sent the army on a night march to Spotsylvania Court House, with the wagons moved east beforehand and the troops told to move off quietly once the vehicles were out of the enemy's hearing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Mertz writes that after a bloody tactical defeat such as the Wilderness the Army of the Potomac would in the past have stopped to regroup, but that Grant ordered it to keep moving towards Richmond.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LI"
+            "text": "Grant’s order of 7 May sent the army on a night march to Spotsylvania Court House, with the vehicles to be got out of the enemy’s hearing before the troops moved off quietly.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Grant writes that his object in moving to Spotsylvania was twofold: to stop Lee from reaching Richmond in time to crush Butler, and to get between Lee's army and its capital or, failing that, to draw it into open ground. Mertz writes that Lee expected Grant either to press south or to withdraw east towards Fredericksburg, and that a position at Spotsylvania covered both. Grant adds that Lee read the movement of the Union wagons as a partial retreat and reported it so to his government.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. LI"
+            "text": "Grant writes that his object in moving to Spotsylvania was twofold: to stop Lee from reaching Richmond in time to crush Butler, and to get between Lee’s army and its capital or, failing that, to draw it into the open field.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Mertz writes that Lee expected Grant either to press south or to withdraw east towards Fredericksburg, and that a position at Spotsylvania covered both.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant adds that Lee read the movement of the Union wagons as a partial retreat and reported it so to his government.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant meant to assemble at the courthouse on 8 May and manoeuvre again against Lee's right rear; when he found the Confederates there before him, he looked for a weak point to break. Lee's object was to block the road south; on 11 May, believing that Grant was moving away, he planned to strike the Union army on the march.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Grant meant to assemble at the courthouse on 8 May and manoeuvre again against Lee’s right rear on the 9th; when he found the Confederates there before him, he looked for a weak point to break.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Lee’s object was to block the road south.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Mertz writes that on the rainy night of the 11th, believing that Grant was moving away, Lee planned to strike the Union army on the march.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The field lay in the fork of the Po and the Ny rivers, among woods and marshes. The Confederate line ran along hills and ridges with open fields in front and, Mertz writes, formed a bulge that the soldiers called the Mule Shoe, which needed more men to hold than a straight line. At one bend, which became known as the Bloody Angle, a ravine in front of the line sheltered Union attackers. The 1911 Britannica's article on Spottsylvania County notes that the armies contended there for nearly two weeks, from 8 to 21 May 1864.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "The field lay in the fork of the Po and the Ny rivers, among woods and marshes that obstructed every movement.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 637"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Confederate line ran along hills and ridges with open fields in front and, Mertz writes, formed a bulge that the soldiers called the Mule Shoe, which needed more men to hold than a straight line.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At one bend, which became known as the Bloody Angle, a ravine in front of the line sheltered Union attackers.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica’s article on Spottsylvania County notes that the armies contended there for nearly two weeks, from 8 to 21 May 1864.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 25, p. 736"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Army of the Potomac under Meade, with Hancock's II, Warren's V and Sedgwick's VI Corps, and Burnside's separate IX Corps, all under Grant's direction; after Sedgwick was killed by a sharpshooter on 9 May, Horatio G. Wright took the VI Corps. Lee had Anderson commanding Longstreet's corps, Ewell's corps, and Hill's corps, which the 1911 Britannica places under Early. Both sources record a violent quarrel between Meade and Sheridan, after which Grant let Sheridan take the cavalry corps away to fight Stuart.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "The Army of the Potomac under Meade had Hancock’s II, Warren’s V and Sedgwick’s VI Corps, and Burnside’s separate IX Corps, all under Grant’s direction.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 635–636"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "After Sedgwick was killed by a sharpshooter on 9 May, Horatio G. Wright took the VI Corps.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. LII"
+            "text": "Lee had Anderson commanding Longstreet’s corps, Ewell’s corps, and Hill’s corps, which the 1911 Britannica places under Early.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
+          },
+          {
+            "text": "Both the Britannica and Mertz record a violent quarrel between Meade and Sheridan, after which Grant let Sheridan take the cavalry corps away to fight Stuart.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The march became a race. Anderson, ordered to march early on the 8th, moved on at once during the night; Mertz writes that he was escaping the choking fires of the Wilderness, the 1911 Britannica that he found no good resting place. Union cavalry failed to clear the Brock Road, and on the morning of the 8th Confederate cavalry held at the Spindle field until Anderson's infantry arrived. Grant writes that by accident Lee beat him to Spotsylvania.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The march became a race, which the 1911 Britannica says was decided more by accidents than by the measures of either commander.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 635"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Anderson, ordered to march at three in the morning of the 8th, moved on at once during the night; Grant writes that the burning woods left him nowhere to bivouac, the Britannica that he found no good resting place, and Mertz that he was escaping the choking fires.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LI"
+            "text": "Union cavalry failed to clear the Brock Road, and on the morning of the 8th Confederate cavalry held at the Spindle field until Anderson’s infantry arrived.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 635–636"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant writes that by accident Lee beat him to Spotsylvania.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 8 May Warren's attacks near the Spindle farm failed. On the 9th Sedgwick was killed, Sheridan left on his raid, and Hancock crossed the Po beyond Lee's left. On the 10th a column of twelve regiments under Colonel Emory Upton broke into the Confederate works but, unsupported, had to withdraw. On the 11th Grant wrote to Halleck. At dawn on the 12th Hancock's corps, attacking in mass through fog, overran the Mule Shoe and took many prisoners and guns, and for about twenty hours the two sides fought at the Bloody Angle while Lee completed a new line across the base of the salient. Over the following week the Union army shifted east, and on 21 May the armies left Spotsylvania.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "On 8 May Warren’s attacks near the Spindle farm failed.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the 9th Sedgwick was killed, Sheridan left on his raid, and Hancock was sent across the Po beyond Lee’s left.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. LII"
+            "text": "On the 10th Hancock had to draw back over the Po, Warren attacked and was repulsed, and in the evening a column of twelve regiments under Colonel Emory Upton broke into the Confederate works but, unsupported, had to withdraw.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
+          },
+          {
+            "text": "On the 11th Grant wrote to Halleck.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
+          },
+          {
+            "text": "At 4.35 on the 12th Hancock’s corps, attacking in mass through the mist, overran the salient and took thousands of prisoners and guns, and for twenty hours the two sides fought there while Lee completed a new line across its base.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 636–637"
+              }
+            ]
+          },
+          {
+            "text": "From the 13th to the 20th the Union army shifted east, and on the night of the 20th–21st it began to leave Spotsylvania.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 637–638"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Grant let Sheridan go after Stuart, which Mertz judges cost the army the cavalry it needed for screening and intelligence. After Upton's attack he promoted him to brigadier general on the spot and, the 1911 Britannica writes, ordered superfluous entrenchments given up so that the corps had men to attack, then formed Hancock's corps in a dense mass for the 12th. Lee, Mertz writes, wanted to abandon the salient but was persuaded it could be held with artillery support, ordered a second line across its base, and on the night of the 11th, believing the Union army was moving away, withdrew the artillery from it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Grant let Sheridan go after Stuart, which Mertz judges cost the army the cavalry it needed for screening and intelligence.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. LII"
+            "text": "After Upton’s attack Grant conferred the rank of brigadier general on him on the spot.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Seeing that his corps commanders were holding their entrenchments too strongly to attack with much, the 1911 Britannica writes, Grant ordered superfluous defences given up and formed Hancock’s corps in a dense mass for the 12th.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
+          },
+          {
+            "text": "Lee, Mertz writes, wanted to abandon the salient but was persuaded it could be held with artillery support, ordered a second line across its base, and on the night of the 11th, believing the Union army was moving away, withdrew the artillery from it.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Confederate guns were being brought back into the salient just as Hancock's attack struck, and some were taken without firing a shot. But the 1911 Britannica and Mertz agree that success disordered the attackers into a crowd, which smaller Confederate units in good order could check. Lee then used the fighting at the Bloody Angle to buy time for the new line.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Confederate guns were being brought back into the salient just as Hancock’s attack struck, and the Britannica writes that Lee had sent them back just too late.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 636–637"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "But the 1911 Britannica and Mertz agree that success disordered the attackers into a crowd, which smaller Confederate units in good order could check.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 637"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Lee then used the fighting at the Bloody Angle to buy time for the new line.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 637"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Lee held a new line and the Union army could not break it. Mertz calls Spotsylvania, like the Wilderness, a tactical draw that Grant turned into a strategic victory by refusing to retreat. Pryor writes that some of the heaviest fighting of the war took place there and that Lee, though outnumbered, held his own by swift manoeuvre and his personal role in rallying the ranks.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Lee held a new line and the Union army could not break it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 637"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Mertz calls Spotsylvania, like the Wilderness, a tactical draw that Grant turned into a strategic victory by refusing to retreat.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Pryor writes that some of the heaviest fighting of the war took place there and that Lee, though outnumbered, held his own by swift manoeuvre and his personal role in rallying the ranks.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Sheridan beat Stuart at Yellow Tavern, where Stuart was killed, but the Union army had to plan for days on imperfect information. Sedgwick was, Mertz writes, the highest-ranking Union officer killed in the war. Grant moved on to the North Anna and Cold Harbor and finally across the James to Petersburg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Sheridan beat Stuart at Yellow Tavern, where Stuart was killed, but the Union army had to plan for days on imperfect information.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Sedgwick was, Mertz writes, the highest-ranking Union officer killed in the war.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant moved on to the North Anna and Cold Harbor and finally across the James to Petersburg.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 638"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Earthworks thrown up every night shifted the advantage to the defender. Upton's column showed how such works could be broken, but each break needed troops ready to follow it up, and a dense mass that succeeds can lose its order as completely as one that fails.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LII"
+            "text": "Earthworks thrown up every night shifted the advantage to the defender.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Upton’s column showed how such works could be broken, but each break needed troops ready to follow it up, and a dense mass that succeeds can lose its order as completely as one that fails.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 636–637"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Grant prints his letter to Halleck of 11 May with the line that he proposed to fight it out on that line if it took all summer; the 1911 Britannica calls it his famous message. Whether the race to the courthouse was decided by the commanders or by accident is disputed: the Britannica says accidents counted for more than the measures of either general, and Mertz and the Britannica give different reasons for Anderson's early march. Mertz notes that the episode of soldiers sending Lee to the rear is one of several such stories told by veterans.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LII"
+            "text": "Grant prints his letter to Halleck of 11 May with the line that he proposed to fight it out on that line if it took all summer; the 1911 Britannica calls it his famous message.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              },
+              {
+                "source": 2,
+                "locator": "vol. 28, p. 636"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "Wilderness"
+            "text": "Whether the race to the courthouse was decided by the commanders or by accident is disputed, and Grant, Mertz and the Britannica give different reasons for Anderson’s early march.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 635–636"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Mertz notes that the episode of soldiers sending Lee to the rear is one of several such stories told by veterans.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, chapters LI and LII on Wikisource, give the commander's orders and his letter to Halleck. The 1911 Britannica's article on the Wilderness gives a detailed narrative of the fighting at Spotsylvania, and its article on Spottsylvania County its dates. Greg Mertz's article in Encyclopedia Virginia gives a modern account, and Elizabeth Brown Pryor's article on Lee his part in it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, chapters LI and LII on Wikisource, give the commander’s orders and his letter to Halleck.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LI"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LII"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica’s article on the Wilderness gives a detailed narrative of the fighting at Spotsylvania, and its article on Spottsylvania County its dates; both are cited by their printed pages.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "vol. 28, pp. 635–638"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 25, p. 736"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Greg Mertz’s article in Encyclopedia Virginia gives a modern account, and Elizabeth Brown Pryor’s article on Lee his part in it.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -25656,251 +26327,680 @@
       {
         "title": "The Atlanta Campaign",
         "url": "https://www.battlefields.org/learn/articles/atlanta-campaign",
-        "publisher": "American Battlefield Trust"
+        "publisher": "American Battlefield Trust",
+        "kind": "reference"
       },
       {
         "title": "Memoirs of General William T. Sherman",
         "url": "https://www.gutenberg.org/ebooks/4361",
-        "publisher": "Project Gutenberg"
+        "publisher": "Project Gutenberg",
+        "kind": "primary"
       },
       {
         "title": "John B. Hood, Advance and Retreat",
         "url": "https://archive.org/details/01090379.3186.emory.edu",
-        "publisher": "Hood Orphan Memorial Fund, New Orleans, 1880 (Internet Archive)"
+        "publisher": "Hood Orphan Memorial Fund, New Orleans, 1880 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Joseph E. Johnston, Narrative of Military Operations, Directed, during the Late War between the States (New York: Appleton, 1874)",
         "url": "https://archive.org/details/narrativeofmilit00john",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In spring 1864 Grant planned movements in several theatres at once. His orders to Sherman, which Sherman prints, were to move against Johnston's army, break it up, get into the interior of the enemy's country as far as he could and inflict all the damage he could against its war resources, leaving the plan to Sherman. Atlanta, a manufacturing centre and rail hub, was at stake; Johnston's Army of Tennessee stood at Dalton.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In the spring of 1864 Grant planned movements in several theatres at once.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XVI"
+            "text": "His orders to Sherman, which Sherman prints, were to move against Johnston’s army, break it up, get into the interior of the enemy’s country as far as he could and inflict all the damage he could against its war resources, leaving him free to execute the work in his own way.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              }
+            ]
+          },
+          {
+            "text": "Atlanta, a manufacturing centre and rail hub, was at stake, and Johnston’s Army of Tennessee stood at Dalton.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "A presidential election was due in November 1864, with Lincoln against General McClellan, nominated by the Democrats. Sherman records Lincoln telling him later that he had been in doubt that summer, with Grant seemingly checkmated before Richmond and Petersburg and Sherman's army apparently stopped before an impassable barrier.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XIX"
+            "text": "A presidential election was due in November 1864, with Lincoln against General McClellan, nominated by the Democrats.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Sherman records Lincoln telling him later that he had been in doubt that summer, with Grant seemingly checkmated before Richmond and Petersburg and Sherman’s army apparently stopped before an impassable barrier.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Sherman aimed at Johnston's army and the resources behind it, and in practice manoeuvred to threaten the railroad behind each Confederate position. Johnston, the Battlefield Trust writes, planned to hold strong defensive ground and wait for an attack. In his own Narrative Johnston explains why: at Dalton a defeat would have been disastrous with Atlanta far behind, while a victory could not have been decisive with Chattanooga close behind Sherman; fighting from entrenchments, he hoped to wear down the larger Union army and then fight on equal ground beyond the Chattahoochee, with Atlanta as a refuge. Hood, who replaced him, preferred what he called the school of Lee and Jackson and condemned Johnston's policy as a timid defensive.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sherman aimed at Johnston’s army and the resources behind it, and in practice manoeuvred to threaten the railroad behind each Confederate position.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XVI"
+            "text": "Johnston, the Battlefield Trust writes, planned to hold strong defensive ground and wait for an attack.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. X"
+            "text": "In his own Narrative Johnston explains why: at Dalton a defeat would have been disastrous with Atlanta far behind, while a victory could not have been decisive with Chattanooga close behind Sherman.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 356"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 355–358"
+            "text": "Fighting from entrenchments, he hoped to wear down the larger Union army and then fight on equal ground beyond the Chattahoochee, with Atlanta as a refuge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 358"
+              }
+            ]
+          },
+          {
+            "text": "Hood, who replaced him, preferred what he called the Lee and Jackson school of handling troops and condemned the timid defensive of his predecessor.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 129–130"
+              },
+              {
+                "source": 2,
+                "locator": "p. 162"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The campaign ran south from Dalton along the Western & Atlantic Railroad, across ridges and rivers: Rocky Face Ridge, the Oostanaula and Etowah, the hills about Kennesaw and the Chattahoochee. Atlanta depended on railroads. Hood writes that the road to Augusta was lost before he took command, that the West Point road lay within the enemy's reach, and that the Macon railroad was his remaining line of supply.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The campaign ran south from Dalton along the railroad, across ridges and rivers: Rocky Face Ridge, the Oostanaula and Etowah, the hills about Kennesaw and the Chattahoochee.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "chs. XVI–XVII"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XVII"
+            "text": "Atlanta depended on railroads.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 193"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XVIII"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XII"
+            "text": "Hood writes that the road to Augusta was lost before Johnston left, and that the Macon railroad was the main line of communication he had to protect.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 193"
+              },
+              {
+                "source": 2,
+                "locator": "p. 176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sherman commanded three armies, under George H. Thomas, James B. McPherson and John M. Schofield. Johnston commanded the Confederate Army of Tennessee until July, when Jefferson Davis replaced him with John B. Hood; Hood writes that the order reached him about 11 p.m. on 17 July. Hood calls himself comparatively a stranger to the army, and writes that the senior corps commander felt supplanted. The strengths the Battlefield Trust gives are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sherman commanded three armies, under George H. Thomas, James B. McPherson and John M. Schofield.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. X"
+            "text": "Johnston commanded the Confederate Army of Tennessee until July, when Jefferson Davis replaced him with John B. Hood.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 142"
+              }
+            ]
+          },
+          {
+            "text": "Hood writes that the order relieving Johnston was received on 17 July at 11 p.m. and that Johnston announced it to the troops that night.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 142"
+              }
+            ]
+          },
+          {
+            "text": "Hood calls himself comparatively a stranger to the army, and writes that the senior corps commander considered he had been supplanted.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 162"
+              }
+            ]
+          },
+          {
+            "text": "The strengths the sources give are disputed and are not used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 352–354"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "From early May, Thomas and Schofield demonstrated against the Confederate lines while McPherson moved round Johnston's left to threaten the railroad behind him, a pattern repeated through the campaign. Johnston left Rocky Face Ridge on 12 May.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "From early May Thomas and Schofield faced the Confederate lines at Dalton while McPherson moved round Johnston’s left through Snake Creek Gap to threaten the railroad behind him, a pattern repeated through the campaign.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Sherman writes that the movement through Snake Creek Gap was a total surprise to Johnston, who left Dalton for Resaca.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "After sharp fighting at Resaca on 14–15 May, McPherson crossed the Oostanaula and Johnston fell back; a Confederate attack at Cassville on 19 May came to nothing, and inconclusive fighting followed around Dallas, New Hope Church and Pickett's Mill. On 27 June Sherman assaulted the fortified lines at Kennesaw Mountain; by 11.30 the assault had failed. Flanked again, Johnston fell back across the Chattahoochee in early July. Hood attacked at Peachtree Creek on 20 July and on 22 July sent Hardee's corps on a flank attack in which McPherson was killed, but the Confederates were repulsed. Sherman moved by his right to cut the Macon railroad, with fighting at Ezra Church and Utoy Creek. On 31 August Union troops reached the railroad near Jonesboro, and on 1 September Davis's corps carried the Confederate works there. Hood evacuated Atlanta that night, and the city surrendered on 2 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the fighting at Resaca on 14–15 May, Union pontoon bridges over the Oostanaula threatened the railroad below the town and Johnston fell back.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "chs. XVII–XIX"
+            "text": "Union troops reached Kingston on the 19th, and Sherman then turned the next position by marching on Dallas, where inconclusive fighting followed around New Hope Church.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "On 27 June Sherman assaulted the fortified lines at Kennesaw Mountain, and by 11.30 the assault had failed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVII"
+              }
+            ]
+          },
+          {
+            "text": "Flanked again, Johnston fell back across the Chattahoochee in early July.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVIII"
+              },
+              {
+                "source": 2,
+                "locator": "p. 125"
+              }
+            ]
+          },
+          {
+            "text": "Hood attacked at Peachtree Creek on 20 July and on 22 July sent Hardee’s corps on a flank attack in which McPherson was killed, but the Confederates were repulsed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVIII"
+              },
+              {
+                "source": 2,
+                "locator": "p. 136"
+              },
+              {
+                "source": 2,
+                "locator": "p. 147"
+              }
+            ]
+          },
+          {
+            "text": "Sherman moved by his right to cut the Macon railroad, with fighting at Ezra Church and on 31 August around Jonesboro.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "chs. XVIII–XIX"
+              },
+              {
+                "source": 2,
+                "locator": "p. 182"
+              }
+            ]
+          },
+          {
+            "text": "Hood’s army marched out of Atlanta on 1 September, and Sherman learned that Slocum’s corps was in the city.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 207"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Sherman avoided frontal attack except at Kennesaw, where, after consulting Thomas, McPherson and Schofield, he judged that they could not stretch further and that there was no alternative but to attack fortified lines, a thing carefully avoided until then. Johnston writes that he repeatedly urged the government, directly and through General Bragg, to send Forrest's cavalry from Mississippi against the railroad that supplied Sherman, since his own cavalry was too weak and needed at the front, and that the troops meant for it were each time diverted. Davis's decision to replace Johnston with Hood brought a change to the offensive, and Hood's attacks at Peachtree Creek and on 22 July followed the doctrine he preferred.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XVII"
+            "text": "Sherman avoided frontal attack except at Kennesaw, where, after consulting his army commanders, he judged that they could not stretch further and that there was no alternative but to attack fortified lines.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVII"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Johnston writes that he repeatedly urged the government, directly and through General Bragg, to send Forrest’s cavalry from Mississippi against the railroad that supplied Sherman, since his own cavalry was too weak and needed at the front, and that the troops meant for it were each time diverted.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 358–359"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. X"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 355, 358–359"
+            "text": "Davis’s decision to replace Johnston with Hood brought a change to the offensive, and Hood’s attacks at Peachtree Creek and on 22 July followed the doctrine he preferred.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 147"
+              },
+              {
+                "source": 2,
+                "locator": "p. 162"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Hood's failure to break Sherman's armies in the July battles left him defending a city whose supply depended on railroads Sherman could reach. Once Union troops held the Macon railroad near Jonesboro, Atlanta could not be held.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hood’s failure to break Sherman’s armies in the July battles left him defending a city whose supply depended on railroads Sherman could reach.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 182"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XII"
+            "text": "Once Union troops held the Macon railroad near Jonesboro, Atlanta could not be held.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 207"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Hood abandoned Atlanta on the night of 1 September, and the city surrendered to Federal forces the next morning. The news that Atlanta was “ours, and fairly won” spread across the North. Losses over the four months were heavy on both sides; the figures are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hood abandoned Atlanta and Union troops entered it.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 207"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XIX"
+            "text": "Sherman writes that the news that Atlanta was “ours, and fairly won” spread across the North.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
+          },
+          {
+            "text": "Losses over the four months were heavy on both sides; the figures are disputed and are not used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 356–358"
+              },
+              {
+                "source": 2,
+                "locator": "p. 217"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Battlefield Trust judges that the capture all but assured Lincoln's re-election two months later and set up the March to the Sea. In September Sherman ordered Atlanta's civilians to leave, south or north. Hood protested, calling the measure unprecedented and an act of studied and ingenious cruelty; Sherman replied that Confederate commanders had themselves removed families and had fought so close to towns that shots fell among houses. In his memoirs Sherman gives his real reasons: he wanted the houses for military use and shorter lines, and wanted to be free of feeding and policing a civilian population.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sherman writes that the success at Atlanta made Lincoln’s election certain, and the Battlefield Trust that it set up the March to the Sea.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XIX"
+            "text": "In September Sherman ordered Atlanta’s civilians to leave, south or north.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 229–230"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XIV"
+            "text": "Hood protested, calling the measure unprecedented and an act of studied and ingenious cruelty; Sherman replied that Johnston had himself removed families from Dalton southwards and that Hood had fought so close to the town that shots fell among its houses.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 230–231"
+              }
+            ]
+          },
+          {
+            "text": "In his memoirs Sherman gives his real reasons: he meant to make Atlanta a pure military garrison or depot, with no civil population to influence military measures.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XIX"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Manoeuvre against an enemy's communications can win ground without costly assaults; Sherman's one large frontal attack, at Kennesaw, failed. Changing a commander to change a strategy carries risk when the army has been trained to the old one.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Manoeuvre against an enemy’s communications can win ground without costly assaults; Sherman’s one large frontal attack, at Kennesaw, failed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. XVII"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XVII"
+            "text": "Changing a commander to change a strategy carries risk when the army has been trained to the old one, as Hood himself admits of his corps commanders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 162"
+              },
+              {
+                "source": 2,
+                "locator": "p. 186"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether Johnston's retreats or Hood's attacks better served the Confederacy is a long-running dispute, and all three memoirs read here take sides. Johnston's Narrative answers the charges made after his removal: that he disregarded the president's instructions, would not fight and refused to defend Atlanta. He says Davis gave him no instruction beyond a warning not to fight with the Chattahoochee close behind, contrasts the government's patience with other retreating generals, and disputes Hood's figures for his losses. Hood's, written after Sherman's, is largely a reply to Johnston: he blames Johnston's policy for an army unfit for pitched battle and accuses him of leaving without giving the promised counsel. Sherman disputes Johnston's estimate of Union losses at Kennesaw, and Johnston's own estimates of Union losses are not used. Sherman's justification for expelling Atlanta's civilians and Hood's protest are both advocacy. The Battlefield Trust's article is unsigned and cites no sources.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "chs. IV–X"
+            "text": "Whether Johnston’s retreats or Hood’s attacks better served the Confederacy is a long-running dispute, and all three memoirs read here take sides.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 355–356"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 129–130"
+              },
+              {
+                "source": 1,
+                "locator": "ch. XVI"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XVII"
+            "text": "Johnston’s Narrative answers the charges made after his removal: that he disregarded the president’s instructions, would not fight and refused to defend Atlanta.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 355"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He says Davis gave him no instruction beyond a warning not to fight with the Chattahoochee close behind, contrasts the government’s patience with other retreating generals, and disputes Hood’s figures for his losses.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 353–355"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 354–358"
+            "text": "Hood’s book is largely a reply to Johnston: he blames Johnston’s policy for an army unfit for pitched battle and accuses him of leaving without giving the counsel he had promised.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 128"
+              },
+              {
+                "source": 2,
+                "locator": "p. 142"
+              },
+              {
+                "source": 2,
+                "locator": "p. 254"
+              }
+            ]
+          },
+          {
+            "text": "Sherman disputes Johnston’s figures for Union losses, at Kennesaw and over the campaign, and both sides’ estimates of the other’s losses are left aside here.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "chs. XVI–XVII"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 357–358"
+              }
+            ]
+          },
+          {
+            "text": "Sherman’s justification for expelling Atlanta’s civilians and Hood’s protest are both advocacy, and the Battlefield Trust’s article is unsigned and cites no sources.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 230–231"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The American Battlefield Trust's article gives the course of the campaign. Sherman's Memoirs, on Project Gutenberg, give his orders, the Kennesaw assault, the fall of the city and his reasons for removing its people. Hood's Advance and Retreat (1880) and Johnston's Narrative of Military Operations (1874), both on the Internet Archive, give the two Confederate commanders' opposing views, including Hood's September correspondence with Sherman and Johnston's defence of his strategy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The American Battlefield Trust’s article gives the course of the campaign.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Sherman’s Memoirs, on Project Gutenberg, give his orders, the Kennesaw assault, the fall of the city and his reasons for removing its people.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "chs. XVI–XIX"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Hood’s Advance and Retreat and Johnston’s Narrative of Military Operations, both on the Internet Archive and cited by printed page, give the two Confederate commanders’ opposing views, including Hood’s September correspondence with Sherman and Johnston’s defence of his strategy.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 229–231"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 355–362"
+              }
+            ]
           }
         ]
       }
@@ -25977,300 +27077,623 @@
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LVI: The Movement on Petersburg—The Investment of Petersburg",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LVI",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LVII: Mining the Works before Petersburg—Explosion of the Mine before Petersburg",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LVII",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LXIV: Battle of Five Forks",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LXIV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       },
       {
         "title": "Petersburg Campaign (A. Wilson Greene)",
         "url": "https://encyclopediavirginia.org/entries/petersburg-campaign/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       },
       {
         "title": "“Petersburg”, Encyclopædia Britannica, 11th ed. (1911)",
         "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petersburg",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "reference"
       },
       {
         "title": "Robert E. Lee (1807–1870) (Elizabeth Brown Pryor)",
         "url": "https://encyclopediavirginia.org/entries/lee-robert-e-1807-1870/",
-        "publisher": "Encyclopedia Virginia, Virginia Humanities"
+        "publisher": "Encyclopedia Virginia, Virginia Humanities",
+        "kind": "reference"
       },
       {
         "title": "Personal Memoirs of U. S. Grant, chapter LV: Battle of Cold Harbor",
         "url": "https://en.wikisource.org/wiki/Personal_Memoirs_of_U._S._Grant/Chapter_LV",
-        "publisher": "Wikisource"
+        "publisher": "Wikisource",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Greene writes that when the Overland Campaign ended at Cold Harbor, Lee's army still blocked the way to Richmond and could fight effectively on the defensive. Grant writes that he always regretted the last assault at Cold Harbor. Lee's position was now so near Richmond, behind the swamps of the Chickahominy, that Grant decided his next move by the left flank would carry the army south of the James River.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Greene writes that when the Overland Campaign ended at Cold Harbor, Lee’s army still blocked the way to Richmond and could fight effectively on the defensive.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 6,
-            "locator": "ch. LV"
+            "text": "Grant writes that he always regretted the last assault at Cold Harbor.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "ch. LV"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "Lee’s position was now so near Richmond, behind the swamps of the Chickahominy, that Grant decided his next move by the left flank would carry the army south of the James River.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Greene calls Petersburg the logistical key to the survival of Richmond. The 1911 Britannica describes Richmond and Petersburg as the salients of a vast fortress fed by canal and railroads, among them the Weldon line that brought the cargoes of blockade runners up from Wilmington, and writes that the fall of Petersburg would mean the fall of Richmond. Jefferson Davis's policy was to use Lee's army to protect his capital. Greene adds that Lincoln's re-election in November 1864 relieved the pressure on Grant to show progress in Virginia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Greene calls Petersburg the logistical key to the survival of Richmond.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "The 1911 Britannica describes Richmond and Petersburg as the salients of a vast fortress fed by canal and railroads, among them the Weldon line that brought the cargoes of blockade runners up from Wilmington, and writes that the capture of Petersburg would involve the fall of Richmond.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
+          },
+          {
+            "text": "The Confederate president’s policy was to use Lee’s army to protect his capital.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
+          },
+          {
+            "text": "Greene adds that Lincoln’s re-election relieved the pressure on Grant to show progress in Virginia.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grant first hoped to seize Petersburg by surprise before Lee could reinforce it. When that failed, Greene writes, he set out to strangle the city and Lee's army by cutting each supply line from the south and west. The 1911 Britannica lists his three possible routes to victory, a decisive battle in the field, a successful assault on the defences or the destruction of the railroads, and calls the last the surest but necessarily slow. Lee answered each Union move with counter-thrusts meant to limit its gains.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Grant first hoped to seize Petersburg before Lee could reinforce it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "When that failed, Greene writes, he set out to strangle the city and Lee’s army by cutting each supply line from the south and west.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica lists his three possible routes to victory, a decisive battle in the field, a successful assault on the defences or the destruction of the railroads, and calls the last the surest but necessarily slow.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
+          },
+          {
+            "text": "Lee answered each Union move with counter-thrusts meant to limit its gains.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 302"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The original Confederate line east of the city, Grant writes, was a chain of redans on commanding ground joined by rifle pits. Petersburg stood on the Appomattox about ten miles from City Point on the navigable James, which became Grant's supply base. Greene writes that the campaign saw the peak of field fortification in the war, with the trenches in places less than four hundred yards apart, and that Union shelling made much of the eastern half of the town uninhabitable.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "The original Confederate line east of the city, Grant writes, was a chain of redans on commanding ground joined by rifle pits.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "Petersburg stood on the Appomattox, ten miles from City Point on the navigable James, which became Grant’s supply base.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Greene writes that the opposing trenches were in places very close, and the 1911 Britannica puts the lines east of the city only 150 yards apart by the spring of 1865.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 303"
+              }
+            ]
+          },
+          {
+            "text": "Greene adds that Union shelling made much of the eastern part of the town uninhabitable.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Grant directed Meade's Army of the Potomac and Benjamin F. Butler's Army of the James, later under E. O. C. Ord, with Sheridan's cavalry recalled from the Shenandoah Valley for the last offensive. At first Petersburg was held by a small force under P. G. T. Beauregard; Lee's army arrived from 18 June. Greene writes that Lee fought the campaign at a two-to-one numerical disadvantage.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Grant directed Meade’s Army of the Potomac and Benjamin F. Butler’s Army of the James, later under E. O. C. Ord, with Sheridan’s cavalry recalled from the Shenandoah Valley for the last offensive.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, pp. 301–303"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "At first Petersburg was held by a small force under P. G. T. Beauregard, and Lee’s army arrived on the 18th and 19th of June.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              }
+            ]
+          },
+          {
+            "text": "Greene writes that Lee fought the campaign heavily outnumbered.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The army disengaged from Lee's front, crossed the Chickahominy and, on 14 June, began crossing the James on a pontoon bridge and by boat, while one corps went round by water. Grant calls the move hazardous: Lee had shorter lines and might have crushed Butler before help arrived. The 1911 Britannica writes that for four days Lee refused to believe reports that Grant was crossing, until Beauregard convinced him late on 17 June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "The army disengaged from Lee’s front, crossed the Chickahominy and, on the evening of 14 June, began crossing the James by bridge and boat, while Smith’s corps went round by water.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Grant calls the move hazardous: Lee had shorter lines and might have crushed Butler before help arrived.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "The 1911 Britannica writes that for four days Lee refused to believe reports that Grant was crossing, until Beauregard convinced him late on 17 June.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 15 June William F. Smith's corps, with its United States Colored Troops, took several redans east of the city, but the attack was not pressed that night; on the 16th to the 18th further assaults gained more of the line until Lee's army arrived. On 30 July a mine dug by Pennsylvania miners was exploded under the Confederate works, but the attack into the crater failed. In August Union forces took the Weldon Railroad. Offensives in September and October extended the lines west and took Fort Harrison north of the James. Through a hard winter the Confederates suffered shortages and desertion. On 25 March 1865 Gordon's attack on Fort Stedman failed; on 1 April Sheridan won at Five Forks; on 2 April the Union army broke Lee's lines, and that night Lee evacuated Petersburg and Richmond.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "On 15 June William F. Smith’s corps, attacking with its coloured troops, took five redans east of the city, but the attack was not pressed that night; from the 16th to the 18th further assaults gained more ground until Lee’s army arrived.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LVII"
+            "text": "On 30 July a mine dug by a regiment of Pennsylvania miners was exploded under the Confederate works, but the attack into the crater failed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, pp. 301–302"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In August Union forces took the Weldon Railroad near Petersburg, and in September an expedition north of the James took Fort Harrison.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 302"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "Through a severe winter the Confederates suffered shortages and desertion.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 302"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. LXIV"
+            "text": "On 25 March 1865 Gordon’s attack on Fort Stedman failed; on 1 April Sheridan won at Five Forks; on 2 April the Union army broke Lee’s lines, and that night Lee evacuated Petersburg and Richmond.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 303"
+              },
+              {
+                "source": 2,
+                "locator": "ch. LXIV"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Grant moved the army across the James, then turned to the railroads, and in March sent Sheridan round Lee's right with instructions that, if needed, he should cut loose and join Sherman in North Carolina. He approved the mine, at first, he writes, as a way of keeping the men occupied. Meade replaced the Colored division chosen to lead the assault; Greene writes that he doubted its prowess and feared the political consequences if it failed and suffered, and Grant calls Burnside's replacement choice a worse one. Lee, the 1911 Britannica writes, intended to leave his lines and join Joseph E. Johnston, and ordered the attack on Fort Stedman to gain time for that move.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "Grant moved the army across the James, then turned to the railroads, and in March sent Sheridan round Lee’s right with instructions that, if needed, he should cut loose and join Sherman against Johnston in North Carolina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 2,
+                "locator": "ch. LXIV"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. LXIV"
+            "text": "He approved the mine, he writes, as a way of keeping the men occupied.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LVII"
+            "text": "Meade overruled Burnside’s choice of the coloured division to lead the assault; Greene writes that he doubted its prowess and feared the political consequences if it failed and suffered, and Grant calls Burnside’s replacement choice, Ledlie’s division, a worse one.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "Lee, the 1911 Britannica writes, intended to leave his lines and join Joseph E. Johnston, and ordered the attack on Fort Stedman to gain time for that move.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, pp. 302–303"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Grant believed that Petersburg could have been carried on 15 June without much loss if Hancock had received his orders in time, and the 1911 Britannica that it might have been taken on the 18th while Lee was in temporary eclipse. Greene treats the capture of the Weldon Railroad in August as forcing Lee onto ever fewer supply routes, and Five Forks and the breakthrough of 2 April as the climax that ended the siege.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "Grant believed that Petersburg could have been easily captured on 15 June if Hancock had received his orders in time, and the 1911 Britannica that it might have been taken on the 18th while Lee was in temporary eclipse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
-          },
-          {
-            "source": 3
+            "text": "The Britannica records that after the August fighting the Confederates could still bring supplies by wagon from the railroad, and that the turning movement of late March, with Five Forks and the assault of 2 April, finally broke the lines.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, pp. 302–303"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Lee informed Davis on 2 April 1865 that Petersburg and Richmond must be abandoned, and early on the 3rd a Michigan regiment raised the flag over Petersburg's courthouse. Lincoln met Grant in the town that morning. Grant's armies pursued Lee west and cornered him at Appomattox Court House, where he surrendered on 9 April.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Confederates evacuated Petersburg early on 3 April, and the start of the pursuit was lost in waiting for President Davis and the government to escape from Richmond.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "ch. LXIV"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 304"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Greene writes that a Michigan regiment raised the national flag over Petersburg’s courthouse that morning.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Grant’s armies pursued Lee west and cornered him at Appomattox Court House, where the surrender documents were exchanged on 9 April.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 304"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Greene calls the Petersburg Campaign the proximate cause of the end of the war, since the surrender at Appomattox hastened the surrender of other Confederate forces. He also records the cost to the town, where hundreds of buildings were damaged by shellfire and many residents became refugees. Pryor writes that Lee, unable to obtain critical supplies from the Confederate authorities, held on in miserable trenches for nearly nine months.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Greene calls the Petersburg Campaign the proximate cause of the end of the war, since the surrender at Appomattox hastened the surrender of other Confederate forces.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "He also records the cost to the town, where many buildings were damaged by shellfire and residents became refugees.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Pryor writes that Lee, unable to obtain critical supplies from the Confederate authorities, held on in miserable trenches through the siege.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Once both sides could entrench, a direct assault rarely paid, and the campaign was decided by the slower work of cutting railroads and wearing down an army that could not replace men or supplies. Greene contrasts the United States Military Railroad that fed Grant's army from City Point with the Confederates' shortages of firewood, rations and clothing. The failures of 15 June and 30 July show how much depended on orders reaching the right commander in time.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Once both sides could entrench, a direct assault rarely paid, and the campaign was decided by the slower work of cutting railroads and wearing down an army that could not replace men or supplies.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "Greene contrasts the United States Military Railroad that fed Grant’s army from City Point with the Confederates’ shortages of firewood, rations and clothing.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LVII"
+            "text": "The failures of 15 June and 30 July show how much depended on orders reaching the right commander in time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The failure of 15–18 June is explained differently: Grant blames orders that never reached Hancock, the 1911 Britannica Lee's slowness to believe that Grant had crossed. For the mine, Grant blames Ledlie, while Greene stresses Meade's political worry about the Colored division. Grant's description of the crater as the saddest affair he witnessed in the war is quoted by Greene. Even the campaign's length is given differently: 292 days by Greene, nearly nine months by Pryor.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. LVI"
+            "text": "The failure of 15–18 June is explained differently: Grant blames orders that never reached Hancock, the 1911 Britannica Lee’s slowness to believe that Grant had crossed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 301"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "Petersburg Campaign"
+            "text": "For the mine, Grant blames Ledlie, while Greene stresses Meade’s political worry about the coloured division.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. LVII"
+            "text": "Greene quotes Grant’s description of the crater as the saddest affair he had witnessed in the war.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 5
+            "text": "Grant and the Britannica describe the crater differently, Grant as about twenty feet deep and a hundred long, the Britannica as larger.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 21, p. 302"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Grant's Personal Memoirs, chapters LV, LVI, LVII and LXIV on Wikisource, give the commander's account of Cold Harbor, the crossing of the James, the mine and Five Forks. A. Wilson Greene's article on the Petersburg Campaign in Encyclopedia Virginia gives a modern historian's account, and Elizabeth Brown Pryor's article on Lee his side of it. The 1911 Britannica's article on Petersburg contains a long section on the campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Grant’s Personal Memoirs, chapters LV, LVI, LVII and LXIV on Wikisource, give the commander’s account of Cold Harbor, the crossing of the James, the mine and Five Forks.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "ch. LV"
+              },
+              {
+                "source": 0,
+                "locator": "ch. LVI"
+              },
+              {
+                "source": 1,
+                "locator": "ch. LVII"
+              },
+              {
+                "source": 2,
+                "locator": "ch. LXIV"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A. Wilson Greene’s article on the Petersburg Campaign in Encyclopedia Virginia gives a modern historian’s account, and Elizabeth Brown Pryor’s article on Lee his side of it.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The 1911 Britannica’s article on Petersburg contains a long section on the campaign, cited by its printed pages.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 21, pp. 301–304"
+              }
+            ]
           }
         ]
       }
@@ -26340,248 +27763,705 @@
       {
         "title": "Battle of Adwa",
         "url": "https://www.britannica.com/event/Battle-of-Adwa",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Battle of Adowa",
         "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa",
-        "publisher": "EBSCO Research Starters (Shumet Sishagne)"
+        "publisher": "EBSCO Research Starters (Shumet Sishagne)",
+        "kind": "reference"
       },
       {
         "title": "Emperor Menelik II of Ethiopia and the Battle of Adwa: A Pictorial History",
         "url": "https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/",
-        "publisher": "Library of Congress (Fentahun Tiruneh)"
+        "publisher": "Library of Congress (Fentahun Tiruneh)",
+        "kind": "reference"
       },
       {
         "title": "Baratieri, Oreste",
         "url": "https://www.treccani.it/enciclopedia/oreste-baratieri_(Dizionario-Biografico)/",
-        "publisher": "Dizionario Biografico degli Italiani (Mariano Gabriele), in Italian"
+        "publisher": "Dizionario Biografico degli Italiani (Mariano Gabriele), in Italian",
+        "kind": "reference"
       },
       {
         "title": "Oreste Baratieri, Memorias: campaña italiana en África, 1892–1896, trans. Aurelio Garcialavín (Madrid, 1902), in Spanish",
         "url": "https://archive.org/details/memoriascampaa00bara",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Emperor Yohannes IV died in 1889, Sahle Mariam of Shewa, whom Italy had supplied with weapons, ammunition and money, secured the imperial title as Menelik II. The Treaty of Wichale (Ucciali) of 2 May 1889 promised an Italian loan and recognised Italy's claim to Eritrea. Menelik read its Article XVII as allowing Ethiopia to use the Italian government in dealing with other powers; the Italian premier Francesco Crispi read it as requiring that, which implied a protectorate. Menelik repudiated the article in 1890 and the whole treaty in 1893.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Emperor Yohannes IV fell in battle against the Mahdists, Menelik II succeeded him, and Italy signed with him the Treaty of Wichale (Uccialli), which Baratieri dates to 2 May 1889.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 5"
+              }
+            ]
+          },
+          {
+            "text": "The Italians read the treaty, and its Article XVII in particular, as making Ethiopia an Italian protectorate.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 653"
+              }
+            ]
+          },
+          {
+            "text": "Menelik rejected any formula that implied a protectorate and denounced the treaty to the European powers on 27 February 1893.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 32"
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "Gabriele writes that Crispi nevertheless affected to regard the treaty as still in force.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Oreste Baratieri, governor of Eritrea from 1892, hoped to enlarge the colony. Gabriele records his victories over Ras Mangasha at Coatit and Senafe in January 1895, the occupation of Adigrat, Mekele, Adwa and Axum, and the Italian government's refusal of reinforcements, divided between Crispi's African ambitions and Sonnino's economies. Menelik's general mobilisation followed. In December 1895 a force under Major Toselli was destroyed at Amba Alagi by troops led by Ras Makonnen, and on 20 January 1896 the besieged fort at Mekele ended its resistance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Oreste Baratieri, governor of Eritrea from February 1892, hoped to enlarge the colony.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Gabriele records his victories over Ras Mangasha at Coatit and Senafe in January 1895, the occupation of Adigrat, Mekele, Adwa and Axum, and the Italian government’s refusal of reinforcements, divided between Crispi’s African ambitions and Sonnino’s economies.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "Menelik’s general mobilisation followed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "In December 1895 a force under Major Toselli was destroyed at Amba Alagi by troops led by Ras Makonnen, and on 20 January 1896 the besieged fort at Mekele ended its resistance.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Menelik prepared to resist any Italian attempt to impose dominion by force. Crispi wanted a quick success of prestige, while Baratieri, by Gabriele's account, by then wanted a purely defensive war. Both armies, Britannica says, were short of supplies, and each waited for the other to strike first.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Menelik resisted every Italian attempt to assume control, and called his people to arms against an enemy that, he said, meant to destroy the homeland and change its religion.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Crispi wanted a quick success of prestige, while Baratieri, by Gabriele’s account, by then wanted a purely defensive war.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "Baratieri writes that by 28 February the state of his supplies left him a choice between retreating and a move that would draw the enemy out of inaction or break up his army.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 735–737"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The armies faced each other near Adwa in Tigray, in north-central Ethiopia. The Italians lacked reliable maps, and Britannica describes their columns as unable to find their way across the terrain. Gabriele describes the retreat as especially costly in the valley of Iehà, where Ethiopian cavalry charged the withdrawing troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The armies faced each other near Adwa in Tigray, in northern Ethiopia.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 764"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Italians lacked reliable maps: Baratieri admits that the sketch issued with his order gave a wrong name to one of the objectives, and the technical report he quotes says that the name Chidane Meret belonged locally to another place, several kilometres further on.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 768–770"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 803–804"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Gabriele describes the retreat as especially costly in the valley of Iehà, where Ethiopian cavalry charged the withdrawing troops.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Menelik's army, well armed with modern weapons, was far larger than Baratieri's; Menelik played down its size with false reports and rumours of discord among his forces. The Library of Congress notes that Taytu, his consort, warned him against Italian emissaries and controlled the enemy's water sources. Baratieri's force comprised Italian brigades and African askari, with columns under Albertone, Arimondi, Dabormida and Ellena. The figures the other sources give are not used. Baratieri, in his memoirs, reproduces the official return of his force as 14,159 rifles and 56 guns, and reckons that with the men it left out the corps had about 16,700 combatants, not counting officers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Menelik’s army was far larger than Baratieri’s, and Gabriele calls the disparity enormous.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Library of Congress notes that Taytu, his consort, warned him against Italian emissaries and controlled the enemy’s water sources.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Baratieri’s force comprised Italian brigades and African askari, with columns under Albertone, Arimondi, Dabormida and Ellena.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 765"
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Baratieri, in his memoirs, reproduces the official return of his force as 14,159 rifles and 56 guns, and reckons that with the men it left out the corps had about 16,700 combatants, not counting officers.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 778–782"
+              }
+            ]
+          },
+          {
+            "text": "The figures the other sources give are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Under pressure from Rome, Baratieri met his generals. Britannica says he at first seemed to favour retreat but was persuaded to fight; Gabriele places the council at Saurià on 28 February, where Arimondi's rash offensive view prevailed over Baratieri's opposition, and notes that Baratieri's order of 29 February gave no clear directions for what to do once the first objectives were reached or if a retreat became necessary. On the night of 29 February the Italians advanced on Adwa in separate columns, aiming to surprise the Ethiopians. Baratieri's own account of the meeting says it was not a council of war, because the responsibility would always be his, and that all four brigade commanders argued for the offensive without his prompting: Dabormida that the country would rather lose men in battle than see a retreat, and that the troops' spirit would sink if they fell back; Albertone that the enemy was weakened by detachments raiding in Scirè, by discord and by sickness; Arimondi that the Ethiopian numbers were exaggerated and that an epidemic would cost more than a battle; Ellena that they should gather every available man and seek out the enemy. Baratieri says he closed by asking about the troops' morale and kept his decision back until agents returned from the enemy camp. His order of the day of 29 February sent the three leading columns out at nine that night, with the cols of Chidane Meret and Rebbi Arienni, between the Semajata and Esciasció heights, as their first objective.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Under pressure from Rome, and with his successor already designated, Baratieri met his brigade commanders.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 737"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Gabriele places the meeting at Saurià on 28 February, where Arimondi’s rash offensive view prevailed over Baratieri’s opposition, and notes that Baratieri’s order of 29 February gave no clear directions for what to do once the first objectives were reached or if a retreat became necessary.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Baratieri’s own account says it was not a council of war, because the responsibility would always be his, and that all four brigade commanders argued for the offensive without his prompting.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 738"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dabormida said the country would rather lose men in battle than see a retreat, and that the troops’ spirit would sink if they fell back; Albertone that the enemy was weakened by detachments raiding in Scirè, by discord and by sickness; Arimondi that the Ethiopian numbers were exaggerated and that an epidemic would cost more than a battle; Ellena that they should gather every available man and seek out the enemy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 738–742"
+              }
+            ]
+          },
+          {
+            "text": "Baratieri says he closed the meeting by asking about the troops’ morale.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 742"
+              }
+            ]
+          },
+          {
+            "text": "His order of the day of 29 February sent the three leading columns out at nine that night, with the cols of Chidane Meret and Rebbi Arienni, between the Semajata and Esciasció heights, as their first objective.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 764–768"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 1 March the columns lost touch with each other and fought almost in isolation. Albertone's brigade was destroyed first, although its artillery at one point caused some disorder among the Ethiopians. Ethiopian forces surrounded the isolated columns and fought them at close quarters, cancelling the Italian advantage in long-range weapons. Small Italian counter-attacks held for a time, but as Ellena's and Arimondi's brigades gave way the retreat became confused. Dabormida's column on the right, which had kept attacking on its own, was surrounded; Dabormida was killed, and his troops broke out and retreated. The technical report Baratieri quotes has Albertone's column cross Arimondi's road at about 3.30 a.m., halt for an hour at the place marked Chidane Meret on the sketch map, and then go on six or seven kilometres to the true Chidane Meret near Abba Garima, with Turitto's battalion two or three kilometres further ahead; Dabormida reached Rebbi Arienni at 5.15.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "On 1 March the columns lost touch with each other and fought almost in isolation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Albertone’s brigade was destroyed first, although its artillery at one point caused some disorder among the Ethiopians.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Ethiopian forces surrounded the isolated columns and fought them at close quarters, cancelling the Italian advantage in long-range weapons.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Small Italian counter-attacks held for a time, but as Ellena’s and Arimondi’s brigades gave way the retreat became confused.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "Dabormida’s column on the right, which had kept attacking on its own, was surrounded; Dabormida was killed, and his troops broke out and retreated.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "The official report Baratieri quotes has Albertone’s brigade reach its col at about half past three, rest for about an hour and move on between four and half past four; the technical report adds that it then went on to the place locally called Chidane Meret near Abba Garima, with Turitto’s battalion two or three kilometres further ahead.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 803–804"
+              },
+              {
+                "source": 4,
+                "locator": "p. 807"
+              }
+            ]
+          },
+          {
+            "text": "Dabormida’s own dispatch, which Baratieri prints, reports the col of Rebbi Arienni occupied at a quarter past five and found abandoned by the enemy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 795"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Menelik concealed his strength and waited while his army could still be fed. Baratieri, pressed by Rome and with his successor already designated, accepted an offensive he opposed. His plan to surprise the Ethiopians with converging columns failed when the columns lost coordination.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Baratieri writes that the Ethiopian army, itself in great need of food, had left the strong position of Saurià and stayed inactive about Adwa, and his generals read that inaction as weakness.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 635"
+              },
+              {
+                "source": 4,
+                "locator": "p. 740"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Baratieri, pressed by Rome and with his successor already designated, accepted an offensive he had opposed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His plan to surprise the Ethiopians with columns advancing from three directions failed when the columns lost coordination.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The separation of the Italian columns, beginning with Albertone's, let the Ethiopians defeat them one after another before they could support each other.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The separation of the Italian columns, beginning with Albertone’s, let the Ethiopians defeat them one after another before they could support each other.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The technical report Baratieri quotes puts the first break in the alarm raised when Turitto’s battalion, instead of halting, pushed on against the Ethiopian outposts.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 808"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Italian army was routed, losing very heavily in killed and prisoners among both Italian and askari troops. Ethiopian losses were also heavy, though a small share of the whole army. The sources' figures differ and are not used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Italian army was routed, losing very heavily in killed and prisoners among both Italian and askari troops.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ethiopian losses were also heavy, though a small share of the whole army.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
+          },
+          {
+            "text": "The sources’ figures differ and are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In Italy the defeat brought Crispi's resignation. Baratieri was tried by a military tribunal at Asmara for omissions, negligence and abandoning his command, was acquitted, and left the army. The Treaty of Addis Ababa of October 1896 abrogated Wichale, and Italy abandoned its claim to a protectorate. Britannica writes that the victory gave Menelik credibility with the European powers and a period of peace, and calls it the first crushing defeat of a European power by African forces in the colonial era. Through Coptic mediation, the Library of Congress notes, Italian prisoners were released from November 1896.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "In Italy the defeat brought Crispi’s resignation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Baratieri was brought before a military tribunal at Asmara in June 1896 for omissions, negligence and abandoning his command, was acquitted, and left the army.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Italy was forced to sign a treaty recognising the absolute independence of Ethiopia, and Sishagne writes that contemporaries called the battle the greatest victory of an African over a European army since Hannibal.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Through Coptic mediation, the Library of Congress notes, the Italian prisoners were released in stages.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Concentration defeats dispersion: separated columns advancing over unfamiliar ground can be destroyed one by one. Political pressure from a distant capital can push a commander into a battle he doubts.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Concentration defeats dispersion: separated columns advancing over unfamiliar ground can be destroyed one by one.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Political pressure from a distant capital can push a commander into a battle he doubts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 737–742"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources disagree on the run-up: Britannica dates Crispi's goading telegram to 28 February and the council to the next day, while Gabriele dates the telegram, which spoke of military consumption, to 25 February and the council to 28 February. Italian writers long argued over Baratieri's responsibility; Gabriele's bibliography includes works written in his defence and for his rehabilitation, and the 1896 tribunal acquitted him. Casualty estimates vary between sources and are not used. The Ethiopian paintings held by the Library of Congress, such as Shibru Nuru's of 1975 with St George above the battle, present it as a national and religious triumph, while European images of the time range from caricature to respectful trade cards. Baratieri's memoirs are his defence. He insists that the decision to advance was his alone, yet records that every brigade commander urged it and cites the evidence Ellena and Colonel Valenzano gave at the Asmara tribunal, where Valenzano said the generals called a retreat a betrayal of the country. He presents Albertone's overrun of the objective through a technical report that clears the governor of responsibility for the native column, and he attributes the rout to the panic of young, poorly cohesive reinforcement units. His chapter heading dates the meeting to 28 February, while his text places it on the night of the 27th.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources disagree on the run-up: Gabriele dates Crispi’s telegram about military consumption to 25 February, while Baratieri’s text places it two days after his replacement had been decided.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              },
+              {
+                "source": 4,
+                "locator": "p. 717"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Italian writers long argued over Baratieri’s responsibility; Gabriele’s bibliography includes works written in his defence and for his rehabilitation, and the tribunal acquitted him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Casualty estimates vary between sources and are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Ethiopian paintings held by the Library of Congress, such as Shibru Nuru’s with St George above the battle, present it as a national and religious triumph, while European images of the time range from caricature to respectful trade cards.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Baratieri’s memoirs are his defence: he insists that the decision to advance was his alone, yet records that every brigade commander urged it, and cites the evidence Ellena and Colonel Valenzano gave at the Asmara tribunal.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 738"
+              }
+            ]
+          },
+          {
+            "text": "He presents Albertone’s overrun of the objective through a technical report that clears the governor of responsibility, and he explains the rout by the panic of hastily organised units with little cohesion.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 803–806"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 935–938"
+              }
+            ]
+          },
+          {
+            "text": "His chapter heading dates the meeting to 28 February, while his text places it on the night of the 27th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 737"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the narrative and the outcome; Shumet Sishagne's EBSCO research starter gives the conduct of the battle on the Ethiopian side; Fentahun Tiruneh's Library of Congress article presents the Ethiopian visual tradition and the aftermath; Mariano Gabriele's article in the Dizionario Biografico degli Italiani, in Italian, gives the Italian command and the battle by brigades. Baratieri's memoirs, in the Spanish translation of 1902, give his own account of the meeting with his generals, his orders and the night march, and are attributed throughout. No Ethiopian chronicle was read, and the Italian official history only as Baratieri quotes it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Shumet Sishagne’s EBSCO research starter gives the conduct of the battle on the Ethiopian side, and Fentahun Tiruneh’s Library of Congress article presents the Ethiopian visual tradition and the aftermath.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Mariano Gabriele’s article in the Dizionario Biografico degli Italiani, in Italian, gives the Italian command and the battle by brigades, and is cited by its print volume.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "DBI 5 (1963)"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Baratieri’s memoirs, in the Spanish translation of 1902, give his own account of the meeting with his generals, his orders and the night march, are cited by printed page and are attributed throughout.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 737–808"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "No Ethiopian chronicle was read, and the Italian official history only as Baratieri quotes it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 778"
+              },
+              {
+                "source": 4,
+                "locator": "p. 807"
+              }
+            ]
           }
         ]
       }
@@ -26646,240 +28526,683 @@
       {
         "title": "Krishnaji Anant Sabhasad, Sabhasad Bakhar, in Siva Chhatrapati, trans. Surendranath Sen",
         "url": "https://archive.org/details/sivachhatrapatib00sensuoft",
-        "publisher": "University of Calcutta, 1920 (Internet Archive)"
+        "publisher": "University of Calcutta, 1920 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Jadunath Sarkar, Shivaji and His Times",
         "url": "https://archive.org/details/in.ernet.dli.2015.52382",
-        "publisher": "1929 edition (Internet Archive)"
+        "publisher": "1929 edition (Internet Archive)",
+        "kind": "scholarship"
       },
       {
         "title": "Shivaji",
         "url": "https://www.britannica.com/biography/Shivaji",
-        "publisher": "Encyclopaedia Britannica (Ranjit Ramchandra Desai)"
+        "publisher": "Encyclopaedia Britannica (Ranjit Ramchandra Desai)",
+        "kind": "reference"
       },
       {
         "title": "James Grant Duff, A History of the Mahrattas, vol. 1 (London, 1826)",
         "url": "https://archive.org/details/in.ernet.dli.2015.62851",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Shivaji's father, Shahji, served the sultan of Bijapur. From about 1655, Britannica writes, Shivaji began to seize the weaker Bijapur outposts in the Western Ghats. Sarkar describes his conquest of Javli and his enlistment of Pathan mercenaries from the disbanded soldiery of Bijapur.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "Shivaji’s father, Shahji, served the sultan of Bijapur, and the Bakhar has him answer the court’s complaints by saying that his son had fled from his control.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 8–9"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. III"
+            "text": "Sarkar describes Shivaji’s conquest of Javli from the More family in 1656 and his enlistment of Pathan mercenaries from the disbanded soldiery of Bijapur.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 40–41"
+              },
+              {
+                "source": 1,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By then, the Bakhar says, he had taken forts and districts from Bijapur and was treated there as a rebel.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bijapur's resources had been crippled by war with the Mughals and, Sarkar writes, by a regency under the Dowager Queen. The command against Shivaji went begging at court until Afzal Khan, a general of the first rank, accepted it; the Sabhasad Bakhar has him boast that he would bring Shivaji back a prisoner without once dismounting from his horse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "p. 9"
+            "text": "Bijapur was ruled by the young Ali Adil Shah II, with the administration, the Bakhar says, in the hands of the Dowager Queen.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 8"
+              },
+              {
+                "source": 3,
+                "locator": "p. 165"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 59–60"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 59–60"
+            "text": "The command against Shivaji went begging at court until Afzal Khan, a general of the first rank, accepted it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 59–60"
+              }
+            ]
+          },
+          {
+            "text": "The Sabhasad Bakhar has him boast that he would bring Shivaji back a prisoner without once alighting from his horse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Afzal Khan, Sarkar writes, did not want an open contest of force in the hills; he planned to win over the Maval chiefs and, on the Dowager Queen's instructions, to capture or kill Shivaji by pretending friendship. Through his envoy he offered to secure Shivaji's pardon and the confirmation of his forts. Grant Duff adds that Afzal had once governed the Wai district and so knew how hard the country would be to penetrate. Shivaji's aim was to keep his independence: capitulation, Sarkar writes, would have ended his hopes for ever.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 60–64"
+            "text": "Afzal Khan, Sarkar writes, did not want an open contest of force in the hills; he planned to win over the Maval chiefs and, on the Dowager Queen’s instructions, to capture or kill Shivaji by pretending friendship.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 10–11"
+            "text": "Through his envoy he offered to secure Shivaji’s pardon and the confirmation of his forts.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 10"
+              },
+              {
+                "source": 1,
+                "locator": "p. 62"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 168–169"
+            "text": "Grant Duff adds that Afzal had once been in charge of the Wai district and so knew how hard the country would be to penetrate.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 168"
+              }
+            ]
+          },
+          {
+            "text": "Shivaji’s aim was to keep his independence: capitulation, Sarkar writes, would have ended his hopes for ever.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 62"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Pratapgad stands in the forested Western Ghats near the Mahabaleshwar plateau. Afzal Khan descended by the Radtondi pass and camped at Par, a mile below the fort, his men scattered in the valley near the pools at the source of the Koyna. The meeting place was an eminence below the fort, reached by a forest path.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 64–65"
+            "text": "Pratapgad stands in the forested Western Ghats near the Mahabaleshwar plateau.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 64"
+              },
+              {
+                "source": 1,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 17"
+            "text": "Afzal Khan descended by the Radtondi pass and camped at Par, a mile below the fort, his men scattered in the valley near the pools at the source of the Koyna.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 64"
+              }
+            ]
+          },
+          {
+            "text": "The meeting place was an eminence below the fort, reached by a forest path.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 64–65"
+              },
+              {
+                "source": 0,
+                "locator": "p. 17"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Afzal Khan led regular Bijapur forces with artillery, elephants and transport; Khandoji Khopde, a Maval deshmukh who had promised to arrest Shivaji in return for a coveted office, led his vanguard. Shivaji's forces were mainly Mavle infantry, with armies under Netaji Palkar above the Ghats and Moro Pant from the Konkan. Figures for Afzal's army differ between contemporary and later Maratha accounts, and none is used.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 59–64"
+            "text": "Afzal Khan led regular Bijapur forces with artillery, elephants and transport.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 59"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 11–17"
+            "text": "Khandoji Khopde, a Maval deshmukh who had promised to arrest Shivaji in return for a coveted office, led his vanguard.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 61"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
+          },
+          {
+            "text": "Shivaji’s forces were mainly Mavle infantry, with armies under Netaji Palkar above the Ghats and Moro Pant from the Konkan.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 63–64"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 11–17"
+              }
+            ]
+          },
+          {
+            "text": "Figures for Afzal’s army differ between contemporary and later Maratha accounts, and none is used.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 59"
+              },
+              {
+                "source": 0,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "At a first council Shivaji's officers urged peace; after a night of reflection, and a vision of the goddess Bhavani that the Bakhar records, he resolved to fight and left instructions for the government should he die. Envoys passed between the camps, and Shivaji's agent Gopinath (Pantaji) learnt by bribes that Afzal's officers expected Shivaji to be seized at the meeting; he urged Shivaji to strike first. Shivaji feigned fear and asked the Khan to come to Javli, where a path was cut and food laid ready for his army. He posted men in ambush along the forest path to the pavilion and brought Netaji Palkar and Moro Pant within reach, to attack on the signal of a gun from the fort.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 11–20"
+            "text": "At a first council Shivaji’s officers urged peace; after a night of reflection, and a vision of the goddess Bhavani that the Bakhar records, he resolved to fight and left instructions for the government should he die.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 11–13"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 62–63"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 62–65"
+            "text": "Envoys passed between the camps, and Shivaji’s agent Gopinath (Pantaji) learnt by bribes that Afzal’s officers expected Shivaji to be seized at the meeting, and urged him to strike first.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 13–15"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 62–63"
+              }
+            ]
+          },
+          {
+            "text": "Shivaji feigned fear and asked the Khan to come to Javli, where a path was cut and food laid ready for his army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 15–17"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 63–64"
+              }
+            ]
+          },
+          {
+            "text": "He posted men in ambush along the forest path to the pavilion and brought Netaji Palkar and Moro Pant within reach, to attack on the signal of a gun from the fort.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 64–65"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 17–19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Afzal Khan left his escort of musketeers behind and came up in a palanquin with two soldiers, the swordsman Sayyid Banda and the envoys; at Shivaji's request Sayyid Banda was sent away. Shivaji came with two armed companions, wearing armour under his clothes, with steel claws in his left hand and a dagger. As they embraced, both the Bakhar and Sarkar say, the Khan held Shivaji's head under his arm and struck at his side with a dagger, which the armour turned; Shivaji tore him open with the claws and stabbed him. Sambhaji Kavji cut down the bearers and beheaded the Khan, and Jiv Mahala struck down Sayyid Banda. A gun was fired from the fort, and the waiting Maratha forces fell on the camp from four sides; Sarkar describes about three hours of desperate fighting by groups without a common plan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 19–24"
+            "text": "Afzal Khan left his escort of musketeers behind and came up in a palanquin with two soldiers, the swordsman Sayyid Banda and the envoys; at Shivaji’s request Sayyid Banda was sent away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 19–20"
+              },
+              {
+                "source": 1,
+                "locator": "p. 65"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 65–68"
+            "text": "Shivaji came with two armed companions, wearing chain armour under his tunic, with steel claws in his left hand and a dagger up his right sleeve.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 65"
+              },
+              {
+                "source": 0,
+                "locator": "p. 18"
+              }
+            ]
+          },
+          {
+            "text": "As they embraced, both the Bakhar and Sarkar say, the Khan held Shivaji’s head under his arm and struck at his side with a dagger, which the armour turned; Shivaji tore him open with the claws and stabbed him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 20–21"
+              },
+              {
+                "source": 1,
+                "locator": "p. 66"
+              }
+            ]
+          },
+          {
+            "text": "Sambhaji Kavji cut down the bearers and beheaded the Khan, and Jiv Mahala struck down Sayyid Banda.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 21–22"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 66–67"
+              }
+            ]
+          },
+          {
+            "text": "A gun was fired from the fort, and the waiting Maratha forces fell on the camp from four sides; Sarkar describes about three hours of desperate fighting by groups without a common plan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 22–23"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 67–68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Shivaji chose to fight rather than submit, against his council's advice, and to meet the Khan only on his own ground, near his fort and his concealed forces. Afzal Khan agreed to come to Javli and, at Gopinath's urging, left his escort behind.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 11–17"
+            "text": "Shivaji chose to fight rather than submit, against his council’s advice, and to meet the Khan only on his own ground, near his fort and his concealed forces.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 11–17"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 62–65"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 62–65"
+            "text": "Afzal Khan agreed to come to Javli and, at Gopinath’s urging, left his escort behind.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 15–19"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 63–65"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The death of the commander at the meeting left an army in unknown, forested country without leadership. Sarkar argues that Afzal, expecting Shivaji's death to end his power at once, had not kept his troops ready and did not know that two Maratha armies were close by.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 67–68, 72–73"
+            "text": "The death of the commander at the meeting left an army in unknown, forested country without leadership.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 67–68"
+              }
+            ]
+          },
+          {
+            "text": "Sarkar argues that Afzal, expecting Shivaji’s death to end his power at once, had not kept his troops ready and did not know that two Maratha armies were close by.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 72–73"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Bijapur army was destroyed or dispersed, and its artillery, treasure, elephants, horses and baggage were taken. Those who begged for quarter were spared, and women, children, Brahmans and camp-followers released; Afzal Khan's eldest son, Fazl Khan, escaped through the forest. Shivaji enlisted the sons of his fallen men, pensioned their widows at half pay and rewarded the wounded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 23–26"
+            "text": "The Bijapur army was destroyed or dispersed, and its artillery, treasure, elephants, horses and baggage were taken.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 23–24"
+              },
+              {
+                "source": 1,
+                "locator": "p. 68"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 68–69"
+            "text": "Those who begged for quarter were spared, and women, children, Brahmans and camp-followers released; Afzal Khan’s eldest son, Fazl Khan, escaped through the forest.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 68"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 23–24"
+              }
+            ]
+          },
+          {
+            "text": "Shivaji enlisted the sons of his fallen men, pensioned the widows of those who left no sons at half pay and rewarded the wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Overnight, Britannica writes, Shivaji became a formidable warlord with the horses, guns and ammunition of the Bijapur army. Sarkar dates the victory to 10 November 1659 and describes the Marathas pouring into South Konkan and the Kolhapur country, taking Panhala and defeating another Bijapur army by February 1660, before Siddi Jauhar besieged Shivaji in Panhala in March. Among the Marathas the event became the most celebrated of Shivaji's life, sung in ballads.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 69–74"
+            "text": "Sarkar dates the victory to 10 November 1659 and describes the Marathas pouring into South Konkan and the Kolhapur country, taking Panhala and defeating another Bijapur army by February 1660.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 71–72"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In the following March, he writes, Siddi Jauhar besieged Shivaji in Panhala.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 72"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 74–75"
+              }
+            ]
+          },
+          {
+            "text": "Among the Marathas the event became the most celebrated of Shivaji’s life, sung in ballads.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 70–71"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A parley between enemies is dangerous ground: here each side prepared for treachery by the other. Forces hidden in country they know let a smaller army exploit the moment when an enemy's command is removed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 72–73"
+            "text": "A parley between enemies is dangerous ground: here each side prepared for treachery by the other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 72–73"
+              }
+            ]
+          },
+          {
+            "text": "Forces hidden in country they know let a smaller army exploit the moment when an enemy’s command is removed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 67–68"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 72–73"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Who intended treachery is the central dispute. Britannica writes that Shivaji lured the Khan to the meeting with submissive appeals and killed him. Sarkar, citing a contemporary English factory letter from Rajapur that Bijapur told the Khan to take Shivaji by pretending friendship, concludes that Afzal struck first and calls Shivaji's act, after Burke, a preventive murder. Sarkar notes that Khafi Khan, a later Mughal historian, says both men came unarmed, and Sen's notes say that Grant Duff's account follows Khafi Khan. Grant Duff, read directly, cites Maratha and Persian manuscripts and English records: he has Shivaji win over the Khan's Brahmin envoy, Pantoji Gopinath, with an appeal to religion and the promise of a village, plan the meeting as an ambush, and strike first during the embrace with the steel claws, while the Khan cried treachery. Writing as a former East India Company officer in 1826, he speaks of the vanity of a Mahomedan noble and of the treacherous Maratha, and his version is the one that Sarkar's conclusion contradicts. The Sabhasad Bakhar, which Sarkar dates to 1694, is a devotional narrative with prophecies and a vision of the goddess, and Sarkar cites reasons to doubt its stories of Afzal's desecration of temples as later popular inventions. Sen's note dates Afzal's death to September 1659; Sarkar gives 10 November, which this study follows.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Who intended treachery is the central dispute.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 72–73"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 169–175"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 61, 66, 72–73"
+            "text": "Sarkar, citing a contemporary English factory letter from Rajapur that Bijapur told the Khan to take Shivaji by pretending friendship, concludes that Afzal struck first and calls Shivaji’s act, after Burke, a preventive murder.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 60"
+              },
+              {
+                "source": 1,
+                "locator": "p. 73"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Sarkar notes that Khafi Khan, a later Mughal historian, says both men came unarmed, and Sen’s notes say that Grant Duff’s account follows Khafi Khan.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 66"
+              },
+              {
+                "source": 0,
+                "locator": "p. 24"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 169–175"
+            "text": "Grant Duff, read directly, has Shivaji win over the Khan’s Brahmin envoy, Pantoji Gopinath, with an appeal to religion and the promise of a village, plan the meeting as an ambush, and strike first during the embrace with the steel claws.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 169–173"
+              }
+            ]
+          },
+          {
+            "text": "Writing as a former East India Company officer in 1826, he speaks of the vanity of a Mahomedan noble and of a treacherous weapon well known among Mahrattas, and his version is the one that Sarkar’s conclusion contradicts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 168"
+              },
+              {
+                "source": 3,
+                "locator": "p. 172"
+              },
+              {
+                "source": 1,
+                "locator": "p. 73"
+              }
+            ]
+          },
+          {
+            "text": "The Sabhasad Bakhar, which Sarkar dates to 1694, is a devotional narrative with prophecies and a vision of the goddess.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 72"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 10–13"
+              }
+            ]
+          },
+          {
+            "text": "Sen’s note dates Afzal’s death to September 1659; Sarkar gives 10 November, which this study follows.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 9"
+              },
+              {
+                "source": 1,
+                "locator": "p. 71"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Sabhasad Bakhar, in Surendranath Sen's translation of 1920, is the Maratha court account. Jadunath Sarkar's Shivaji and His Times weighs it against Persian histories and the English factory records, with an appendix on the evidence for the affair. James Grant Duff's History of the Mahrattas (1826), on the Internet Archive, gives an early British narrative, in which Shivaji is the aggressor. Ranjit Ramchandra Desai's Britannica biography gives the modern summary. No Bijapur chronicle was read except as Sarkar reports it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Sabhasad Bakhar, in Surendranath Sen’s translation of 1920, is the Maratha court account.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 8–25"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Jadunath Sarkar’s Shivaji and His Times weighs it against Persian histories and the English factory records, with an appendix on the evidence for the affair.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 59–73"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "James Grant Duff’s History of the Mahrattas, on the Internet Archive, gives an early British narrative in which Shivaji is the aggressor.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 168–175"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "All three are cited by printed page, and no Bijapur chronicle was read except as Sarkar reports it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 59–73"
+              }
+            ]
           }
         ]
       }

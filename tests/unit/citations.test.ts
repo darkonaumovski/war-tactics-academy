@@ -16,17 +16,19 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C8 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C9 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "actium",
     "adrianople",
     "agincourt",
+    "ain-jalut",
     "alesia",
     "baecula",
     "bibracte",
     "cannae",
     "carrhae",
     "catalaunian-plains",
+    "constantinople",
     "cynoscephalae",
     "dien-bien-phu",
     "dyrrhachium",
@@ -37,6 +39,7 @@ it("converts the studies of batches C0 to C8 to sentence-level citations", () =>
     "granicus",
     "halicarnassus-334-bce",
     "hastings",
+    "hattin",
     "hydaspes",
     "ilerda",
     "ilipa",
@@ -51,11 +54,13 @@ it("converts the studies of batches C0 to C8 to sentence-level citations", () =>
     "milvian-bridge",
     "munda",
     "new-carthage",
+    "panipat",
     "persian-gate",
     "pharsalus",
     "pydna",
     "red-cliffs",
     "sabis",
+    "sekigahara",
     "sogdian-rock",
     "teutoburg",
     "thebes-335-bce",
@@ -64,6 +69,7 @@ it("converts the studies of batches C0 to C8 to sentence-level citations", () =>
     "tuyuti",
     "tyre",
     "watling-street",
+    "yarmouk",
     "zama",
   ]);
 });

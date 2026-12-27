@@ -7151,256 +7151,552 @@
       {
         "title": "Austerlitz, 2 December 1805: a timeline",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/austerlitz-2-december-1805-a-timeline",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Austerlitz: the battlefield",
         "url": "https://www.napoleon.org/en/magazine/places/austerlitz-2",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "2 décembre 1805 : La bataille d'Austerlitz",
         "url": "https://www.defense.gouv.fr/terre/mieux-nous-connaitre/histoire-larmee-terre/larmee-terre-travers-ses-batailles/2-decembre-1805-bataille",
-        "publisher": "French Ministry of the Armed Forces"
+        "publisher": "French Ministry of the Armed Forces",
+        "kind": "reference"
       },
       {
         "title": "The Corsican: A Diary of Napoleon's Life in His Own Words, ed. R. M. Johnston",
         "url": "https://archive.org/details/corsicandiary00napouoft",
-        "publisher": "Houghton Mifflin, 1910 (Internet Archive)"
+        "publisher": "Houghton Mifflin, 1910 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "S. P. Rybakov, The Russian Memoirs About Battle at Austerlitz",
         "url": "https://www.vestnik.mgimo.ru/jour/article/download/1787/1372",
-        "publisher": "Vestnik MGIMO University, 2012, in Russian"
+        "publisher": "Vestnik MGIMO University, 2012, in Russian",
+        "kind": "scholarship"
       },
       {
         "title": "Weyrother, Franz von (Oscar Criste, ADB 42, 1897)",
         "url": "https://www.deutsche-biographie.de/sfz85314.html",
-        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+        "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The 1805 campaign carried the Grande Armée from the Channel camps through the Ulm campaign and into Austria.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "That autumn’s campaign carried the Grande Armée from the Channel camps through the Ulm campaign and into Austria.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "After Ulm Napoleon pursued the Russians into Moravia, where the two emperors decided on 24 November to march against him.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Austria and Russia confronted Napoleon within the Third Coalition, and Alexander I and Francis I were both with the allied army. The battle took place on 2 December 1805 in present-day Czechia. Langeron, a Russian general whose memoirs Rybakov examines, writes that Kutuzov, Suchtelen and he himself favoured positions near Olschan that Napoleon would not dare attack, but that Alexander wanted to see a battle and win it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Austria and Russia confronted Napoleon within the Third Coalition, and Alexander I and Francis I were both with the allied army.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Langeron, a Russian general whose memoirs Rybakov examines, writes that Kutuzov, Suchtelen and he himself favoured a position near Olschan that Napoleon would not dare attack, but that Alexander wanted to see a battle and win it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon sought a decisive result before the coalition could improve its position. The Allies attempted to turn the French right.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The allies meant to turn the French right by a wide circuit, cut Napoleon off from Vienna and recover the capital.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 271"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon expected the long turning movement to string the allies out, so that he could fall on a weak point and cut them in two.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 271"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Pratzen Heights dominated the battlefield; Telnitz and Sokolnitz lay in the southern sector.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Pratzen heights dominated the field, and Telnitz and Sokolnitz lay on the Goldbach brook in the southern sector.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 270–272"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon left the heights to the allies rather than fight what he called an ordinary battle there.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 270–271"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "French corps under commanders including Soult, Davout and Lannes faced a combined Austro-Russian army. Kutuzov commanded it in the presence of the two emperors; the Austrian Franz von Weyrother, attached to Russian headquarters at Kutuzov's request, drew up the plan. The column commanders included the Russians Buxhoeveden, Langeron, Przhebyshevsky, Dokhturov and Miloradovich and the Austrian Kolowrat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts the French under the colours at about seventy-six thousand men and the allies at about eighty-five thousand.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 293"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "French corps under Soult, Lannes, Bernadotte, Davout and Murat faced the allied army, whose plans, Dodge writes, were made by Weyrother.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 264"
+              },
+              {
+                "source": 6,
+                "locator": "p. 272"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Criste writes that Weyrother was attached to Russian headquarters at Kutuzov’s wish.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "ADB 42 (1897), pp. 287–289"
+              }
+            ]
+          },
+          {
+            "text": "The allied columns were led by Dokhturov, Langeron and Przhebyshevsky, the fourth by Miloradovich and the Austrian Kolowrat, with Liechtenstein’s cavalry and Bagration’s vanguard on the right.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 273–274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Allied formations occupied the heights before moving substantial forces south against Napoleon's right. Weyrother's plan was read to the column commanders between 1 and 3 a.m.; Langeron recalls Kutuzov sitting half asleep and finally falling asleep. On 1 December Napoleon told his soldiers that the Russians, marching to turn his right, would expose their own flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 1 December Napoleon’s proclamation told the soldiers that the Russians, marching to turn his right, would expose their own flank.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 217"
+              },
+              {
+                "source": 6,
+                "locator": "p. 278"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Weyrother’s disposition was read to the column commanders from one to three in the morning, and Langeron recalls Kutuzov sitting half asleep and finally falling asleep.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 217"
-          },
-          {
-            "source": 4
+            "text": "On the morning of the 2nd the sun broke through the fog and showed the Pratzen heights emptying as the allied columns moved south.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 282"
+              },
+              {
+                "source": 3,
+                "locator": "p. 218"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The southern fighting developed first. Soult then attacked the weakened centre; in the exchange recorded in The Corsican, Napoleon asked how long it would take to occupy the Pratzen plateau and, told less than twenty minutes, said they would wait fifteen more. Langeron writes that the allied fourth column, under Kolowrat and Miloradovich, advanced late, was struck around 9 a.m. and gave up the Pratzen heights after two hours of fighting, and that by 9.30 Kamensky reported the French on the heights. The centre broken, Kutuzov ordered Buxhoeveden to retreat; the troops crossed a poor bridge near Augezd as Vandamme's column tried to seize it, toward 4 p.m., in falling snow.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The southern fighting developed first, at Telnitz and Sokolnitz, where Davout came up with Friant’s division and by nine o’clock was holding the allied columns on the Goldbach.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 284–285"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Asked how long he needed to take the Pratzen plateau, Soult answered less than twenty minutes, and Napoleon replied that they would wait fifteen minutes more.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 218"
+              },
+              {
+                "source": 6,
+                "locator": "p. 284"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 218"
+            "text": "Langeron writes that the fourth column advanced late, was struck around nine and gave up the heights after two hours of fighting, and that at half past nine Kamensky reported the French on the heights.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bernadotte, Murat and the Guard cavalry drove the Russian right and Constantine’s Guards back by eleven o’clock.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 287–289"
+              }
+            ]
+          },
+          {
+            "text": "The allied left, caught between the brook and the ponds, was surrounded by two in the afternoon, and some two thousand men trying to cross on the ice were destroyed by French artillery.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 291–292"
+              }
+            ]
+          },
+          {
+            "text": "Langeron describes Buxhoeveden’s men crossing a poor bridge near Augezd as Vandamme’s column tried to seize it, about four o’clock, in falling snow.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon committed Soult against the Pratzen Heights as Allied troops moved away. On the allied side, Langeron writes, Alexander I put his whole trust in Weyrother's plan, which sent most of the columns south.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon held Soult back until he was sure the troops on the Pratzen had moved off to turn his right, and then sent him up the heights.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 284–285"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the allied side, Langeron writes, Alexander put his whole trust in Weyrother.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 218"
-          },
-          {
-            "source": 4
+            "text": "Dodge judges that Buxhoeveden, blindly obeying Weyrother’s orders, might have changed the day by turning his sixty battalions against the French on the plateau.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 300"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Control of the centre divided the coalition's fight and allowed the French to redirect forces against its southern wing. Langeron writes that Napoleon said, before and after the battle, that he would never have attacked had the Russians held the Pratzen heights.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Once Soult held the Pratzen and Bernadotte Blasowitz, by ten o’clock in Dodge’s judgement, the allied army was cut in two and the victory secure.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 290"
+              },
+              {
+                "source": 6,
+                "locator": "p. 300"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Langeron writes that Napoleon said, before and after the battle, that he would never have attacked had the Russians held the Pratzen heights.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French won decisively. Austria signed an armistice on 6 December.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts the allied loss at not less than twenty-five thousand men and a hundred and sixty guns and the French at not less than ten thousand killed and wounded, rejecting the bulletins’ figures.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 293"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 4 December Francis met Napoleon and agreed to stop hostilities, the Russians to return to Poland.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 219–220"
+              },
+              {
+                "source": 6,
+                "locator": "p. 296"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Treaty of Pressburg followed on 26 December, reshaping the political settlement after the campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Peace was signed at Pressburg, which the places page and the ministry’s page date to 26 December.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 221"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The Corsican records Napoleon’s note that the treaty was signed at four o’clock on the morning of the 27th.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A plan that needs several columns to act in concert fails when one is late: the delay of the allied fourth column left the Pratzen heights open. The ground that dominates a battlefield is worth keeping even when a plan points elsewhere; Napoleon said he would not have attacked had the Russians held it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "A plan that needs several columns to act in concert fails when one is late: Dodge notes that the allied conception was sound but the columns did not keep closed up.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 280"
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon kept Oudinot and the Guard in reserve and never used them, which Dodge takes as the mark of the new kind of battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 298–299"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The popular image of a perfectly controlled trap compresses a contested battle. Responsibility on the allied side was disputed from the start. Langeron called Weyrother's disposition impracticable and even absurd, wrote that Weyrother was either incapable of drawing up a battle plan or meant to betray the army, blamed Buxhoeveden's inaction as one of the main causes of the defeat, and admitted an error of his own; Rybakov stresses that his memoirs need critical reading. Criste's Austrian biography of Weyrother instead says that Kutuzov altered Weyrother's excellent dispositions and that Weyrother, constantly ill, lacked the energy to insist on them. Napoleon called Austerlitz the most splendid of his battles; the figures in his proclamation of 3 December are not used. This overview omits disputed losses and exact minute-by-minute timing.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Responsibility on the allied side was disputed from the start.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "ADB 42 (1897), pp. 287–289"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Langeron called Weyrother’s disposition impracticable and even absurd, wrote that Weyrother was either incapable of drawing up a battle plan or meant to betray the army, blamed Buxhoeveden’s inaction as one of the main causes of the defeat, and admitted an error of his own.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rybakov stresses that Langeron’s memoirs, written in 1826, need critical reading.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 43"
+              },
+              {
+                "source": 4,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Criste instead says that Kutuzov altered Weyrother’s excellent dispositions and that Weyrother, constantly ill, lacked the energy to insist on them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "ADB 42 (1897), pp. 287–289"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon called Austerlitz the most splendid of all his battles, and Dodge shows that his bulletins understated the French losses.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 219"
+              },
+              {
+                "source": 6,
+                "locator": "p. 293"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Fondation Napoléon timeline and site guide supply sequence and geography. The French Army page represents an institutional commemorative interpretation. Napoleon's proclamations and words come from R. M. Johnston's compilation The Corsican (1910); S. P. Rybakov's article in Vestnik MGIMO, in Russian, examines Russian memoirs of the battle, chiefly Langeron's; Oscar Criste's 1897 biography of Weyrother in the Allgemeine Deutsche Biographie, in German, gives the Austrian view of the plan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon timeline and site guide supply sequence and geography, and the Ministère des Armées page gives the army’s commemorative view.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Napoleon’s words come from The Corsican, the Russian memoirs from S. P. Rybakov’s article, the Austrian view of the plan from Oscar Criste’s biography of Weyrother, and the battle from Dodge.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 217–221"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 42–47"
+              },
+              {
+                "source": 5,
+                "locator": "ADB 42 (1897), pp. 287–289"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 259–302"
+              }
+            ]
           }
         ]
       }
@@ -7460,227 +7756,499 @@
       {
         "title": "Battle of Jena",
         "url": "https://www.britannica.com/event/Battle-of-Jena",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: Trafalgar and Italy (the campaign of Jena and Auerstädt)",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/Trafalgar-and-Italy",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Iéna – Auerstedt 14 octobre 1806 (Sophie Roques and Irène Delage)",
         "url": "https://www.napoleon.org/magazine/itineraires/iena-auerstedt-14-octobre-1806/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Austerlitz, Napoleon formed the Confederation of the Rhine in July 1806 and the Holy Roman Empire came to an end. Russia and Prussia signed a secret alliance against France the same month.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Pressburg the French armies stayed in southern Germany, and the Confederation of the Rhine was, in Dodge’s words, a constant menace to Prussia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 341–342"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon had offered Prussia Hanover, but the Prussian people did not take kindly to an alliance with him, and the war party forced the king’s hand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 341–342"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Prussia demanded that French troops withdraw beyond the Rhine and declared war on 9 October. It went to war in poor circumstances: Austria could not help, the Russians were far away, and its army had little light infantry, poor artillery and no divisional system. Britannica judges that its first mistake was to advance instead of waiting on the Elbe.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Prussia’s ultimatum of 26 August required the French to withdraw beyond the Rhine by 8 October, and Prussia declared war on 9 October, the itinerary says.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 366–367"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon received the king’s ultimatum, dated 1 October, on the 7th and called it the height of unreason and folly.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 366–367"
+              }
+            ]
+          },
+          {
+            "text": "Dodge writes that the Prussians had forgotten what war is and sadly underrated their opponent.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 341"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon advanced north through the Frankenwald to cut the Prussians off from the Elbe and fight them before the Russians could arrive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Napoleon moved on the Saale in three columns so as to turn the Prussian left and stand nearer Berlin than they did, while keeping open his own lines to the Rhine and the Danube.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 341"
+              },
+              {
+                "source": 5,
+                "locator": "p. 366"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Jena lies on the Saale; the Landgrafenberg plateau and the Dornberg, the highest point of the field, overlook the Prussian positions. Auerstedt and the village of Hassenhausen lie about 21 km to the north.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Jena lies on the Saale below the steep heights of the Landgrafenberg, whose possession was the prerequisite for debouching towards Weimar.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 386"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Dornberg, between Krippendorf and Closewitz, was the highest point of the Jena field, and from Naumburg the road towards Weimar passed the defile of Kösen on the way to Auerstedt.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 386"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Prussian-Saxon army under the Duke of Brunswick was divided: Brunswick's main army stood near Auerstedt and Prince Hohenlohe's force on a long front between Weimar and Jena, with Rüchel behind. At Jena Napoleon had Lannes, Soult, Augereau, Ney and Murat's cavalry; at Auerstedt Davout's single corps met the main Prussian army. Bernadotte's corps fought at neither. Strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge lists the French corps under Bernadotte, Davout, Soult, Lannes, Ney and Augereau, with Murat’s cavalry, Davout’s at thirty-three thousand men.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Prussian main army under the king and Brunswick marched for Auerstedt while Hohenlohe stayed near Jena and Rüchel came on to Weimar.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 395"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At Auerstedt Davout’s three divisions, about thirty thousand men, faced the Prussian main army of some fifty thousand, Dodge writes, while at Jena Napoleon, fully ninety thousand strong, faced Hohenlohe and Rüchel with not over fifty thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 394"
+              },
+              {
+                "source": 5,
+                "locator": "p. 396"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The French crossed the Frankenwald in three columns, winning at Schleiz on 9 October and Saalfeld on the 10th. The Prussians concentrated at Weimar, and on the afternoon of 13 October Napoleon reached Jena and occupied the Landgrafenberg with Lannes's corps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 9 October Bernadotte struck Tauentzien’s detachment at Schleiz, and early on the 10th Lannes routed Prince Louis of Prussia at Saalfeld, where the prince was killed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 368–369"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the afternoon of the 13th Lannes took Jena and the Landgrafenberg, and Napoleon rode up about four o’clock and believed he had the main Prussian army before him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 381"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "That night Bernadotte, after Davout urged him to stay, marched for Dornburg in literal obedience to his orders.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 397"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The French attacked at Jena at 6 a.m. on 14 October. Ney threw his advance guard in too early in the fog. Hohenlohe held a thin line around Vierzehnheiligen without occupying the villages; Soult broke through at Krippendorf and Augereau attacked the Saxons, and by mid-afternoon Hohenlohe's force and Rüchel's reinforcements had been swept from the field. At Auerstedt, Davout met Brunswick's army at Hassenhausen. Brunswick attacked piecemeal and was mortally wounded; Frederick William III took command, the Prussian attacks slackened, Davout brought up his artillery, and by about 4 p.m. the Prussian army had disintegrated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "At six on the morning of 14 October the French advanced through a thick fog, and about nine the fog lifted and Lannes drove the Prussians beyond the Dornberg.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 388–389"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ney threw his advance guard into Vierzehnheiligen too early, and Hourtoulle counts this and his bringing only that vanguard as his two faults of the day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 390"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Hohenlohe held a thin line from Isserstedt through Vierzehnheiligen to Krippendorf without occupying the villages, the itinerary says, and his men stood for hours under the fire of French skirmishers.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "By four in the afternoon Rüchel’s late attack had failed and the battle was decided by the success of every French division.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 393–394"
+              }
+            ]
+          },
+          {
+            "text": "At Auerstedt Gudin’s division came through the Kösen defile just in time to hold the heights of Hassenhausen against Blücher’s cavalry.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 397–399"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Brunswick was mortally hit leading an attack on Hassenhausen, Friant’s batteries enfiladed the Prussian line, and Morand’s division arrived somewhat before noon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 400–401"
+              }
+            ]
+          },
+          {
+            "text": "The king withdrew towards Weimar, and Davout pursued until about five in the afternoon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 402–403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon committed only part of his army at Jena. Davout chose to stand and fight the main Prussian army with one corps, holding for six hours before counterattacking.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s dispositions, Dodge notes, assumed the whole Prussian army was before him, and left Davout exposed to twice his force while sending Bernadotte on what he calls a wild-goose chase.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 388"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Davout chose to fight the main Prussian army with one corps, debouching through the defile and lengthening his line as his divisions arrived.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 399–402"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Brunswick's wounding left the Prussian army at Auerstedt without coordinated command, and news of the defeat at Jena broke what will remained.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Brunswick’s wounding, and the king’s choice not to name another commander-in-chief, left the Prussian army at Auerstedt without coordinated command.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 400"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The retreating Prussians from Auerstedt met the fugitives from Jena, and the whole army dissolved in the night.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 403"
+              },
+              {
+                "source": 5,
+                "locator": "p. 406"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Prussian army was destroyed. Davout's corps entered Berlin first, on 23 October, and he was later made duke of Auerstedt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Prussian army was destroyed, and Dodge counts two hundred guns, sixty flags and twenty-five thousand prisoners taken.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 406"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Napoleon rewarded the 3rd corps by letting it enter Berlin first, on 25 October, and Davout was later made duke of Auerstedt.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 409"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Napoleon completed the conquest of Prussia within six weeks, before Russia could help. At Tilsit in 1807 Prussia lost about half its population.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon refused the king’s request for an armistice and pursued the remnants across Prussia, and Hohenlohe and Blücher surrendered in turn.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 404"
+              },
+              {
+                "source": 5,
+                "locator": "p. 409"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A corps able to fight alone until help arrives can decide a battle, and an army without modern organisation can be destroyed in a single day.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A corps able to fight alone until help arrives can decide a battle: Dodge says no praise is too high for Davout’s intelligence and courage.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 402"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He attributes the result also to the French skirmish lines and fire at will against the Prussians’ alignment and salvo-firing.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 400–401"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Napoleon at first seems to have doubted, perhaps with some jealousy, the scale of Davout's victory, although the bulletin of 15 October praised his corps. Bernadotte was summoned more than once but did not intervene, which cost Davout's corps dearly; his conduct remains disputed. Ney's premature attack is criticised in the Dictionnaire Napoléon. Casualty figures in the sources are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Dodge writes that Napoleon could scarcely believe Davout’s reports until Prussian sources confirmed them, although his letter of 15 October and the bulletin praised his corps.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 404–405"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Linden writes that Bernadotte, asked more than once to help, did not intervene at either battle, which cost Davout’s corps dearly; Dodge holds that he was justified in obeying orders but should have done more.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge and Linden note that Napoleon and Davout made the same error in believing the main Prussian army was at Jena.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 388"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's battle article and its account of the campaign give the narrative. The Fondation Napoléon's itinerary of the battlefield, Jean Linden's study of Davout and Hourtoulle's biography of Ney add the French side.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s itinerary of the battlefield, Jean Linden’s study of Davout and Hourtoulle’s biography of Ney give the French side and the ground.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, gives the campaign and both battles from the French orders and bulletins.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 341–409"
+              }
+            ]
           }
         ]
       }
@@ -7752,207 +8320,463 @@
       {
         "title": "La campagne de Pologne de 1807 (Paul Ganière, Revue du Souvenir Napoléonien 357)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/campagne-de-pologne-de-1807/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The winter campaign of 1806–07 (Eylau and Friedland)",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-winter-campaign-of-1806-07-Eylau",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Jena the French advanced into Poland. Bennigsen abandoned Warsaw on 28 November 1806, and after indecisive fighting at the end of December Napoleon put his army into winter quarters.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Jena the French advanced into Poland, and when Bennigsen’s Russians withdrew from Warsaw on 28 November 1806, Murat entered the city.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 438"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "After indecisive fighting at the end of December Napoleon put his tired army into winter quarters along the Vistula.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 431"
+              },
+              {
+                "source": 4,
+                "locator": "p. 453"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon told a Polish deputation that he sympathised with their wish to restore Poland, but did not plan a full revival of the Polish state, which would have antagonised Russia and Austria. Prussia fought on beside Russia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Ganière writes that Bennigsen evacuated Warsaw for fear of a Polish rising, and that Napoleon tried in vain to draw Austria in by offering it Silesia.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Prussia fought on beside Russia, with Lestocq’s corps, and Napoleon’s aim was to keep it from joining the Russians.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "When Bennigsen advanced against the French left at the end of January, Napoleon marched north to get into the Russian rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "When Bennigsen advanced against the French left late in January, Napoleon planned to move around his rear and push him into the angle between the Vistula and the sea.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 466"
+              }
+            ]
+          },
+          {
+            "text": "His order to Bernadotte, setting out the whole plan, was captured by Cossacks, and Bennigsen, warned, escaped the trap.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 469"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Eylau lies in the open, snow-covered country of East Prussia, with the town, its cemetery and villages such as Serpallen, Klein-Sausgarten, Kuschitten and Anklappen around it. It was freezing, and on the 8th a snowstorm cut visibility to a few dozen metres.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Eylau, a small town where the roads from Bartenstein to Königsberg and from Landsberg to Friedland crossed, lay in a natural amphitheatre of low hills.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 477–478"
+              }
+            ]
+          },
+          {
+            "text": "The ponds between the hills were frozen and covered with snow, so that troops and cavalry moved over them without knowing what lay beneath.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 478"
+              }
+            ]
+          },
+          {
+            "text": "Ganière writes that on the morning of the battle the falling snow cut visibility almost to nothing.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Bennigsen commanded the Russian army, with L'Estocq's Prussians to the north. Napoleon had Soult's and Augereau's corps, Murat's cavalry and the Guard at hand, with Davout's corps marching on the flank and Ney's watching L'Estocq. Strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts the Russian army at between seventy-five and eighty thousand men, much superior in artillery, and the French at hand at about sixty thousand, with Davout’s eighteen thousand expected by noon and Ney’s fifteen thousand hoped for.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 477–478"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Bennigsen commanded the Russians, with Lestocq’s Prussians to the north, and Napoleon had Soult, Augereau, Murat’s cavalry and the Guard on the field.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 477"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 7 February French forward troops attacked the Russian rear guard outside Eylau and took the town that night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "About two o’clock on 7 February Murat and Soult reached Eylau, and after the town and its churchyard had been taken and retaken the Russians yielded it in the evening.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 476"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Linden writes that by nightfall Soult held the village, the château and the cemetery.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 8 February Davout's corps arrived from the south-east about 9 a.m. and took Serpallen and Klein-Sausgarten, threatening the Russian left. Napoleon sent Augereau's corps across the open plain; in the snowstorm it lost direction, drifted left and was cut down by Russian guns at close range, Augereau himself being wounded. Russian grenadiers pushed into the gap toward the cemetery. Murat then led a mass cavalry charge, with the Guard, that broke through the Russian lines and restored the centre. In the afternoon L'Estocq's Prussians arrived and pushed Davout back; Ney reached the field only at nightfall. Bennigsen withdrew overnight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At daylight on 8 February the Russian guns opened on Eylau, and about nine the Russians advanced on the French left before the town.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 478"
+              },
+              {
+                "source": 4,
+                "locator": "p. 481"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Napoleon sent Augereau and St. Hilaire against the Russian left; in the driving snow they lost touch, Augereau’s men were caught between Russian foot and horse, and the corps lost full half its strength, Augereau himself being struck.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 481–482"
+              }
+            ]
+          },
+          {
+            "text": "A Russian cavalry column rode towards the hill where Napoleon stood until a battalion of the Guard drove it off.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 483"
+              }
+            ]
+          },
+          {
+            "text": "Murat’s cavalry rode through the Russian lines to disengage Augereau and cut its way back with heavy loss.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 482–483"
+              }
+            ]
+          },
+          {
+            "text": "Davout’s head of column arrived about noon, took Serpallen and pressed round the Russian left as far as Kutschitten.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 484"
+              }
+            ]
+          },
+          {
+            "text": "About four Lestocq’s Prussians reached the field and drove Davout back, and Ney, who received his orders only at two, arrived after nightfall.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 486"
+              }
+            ]
+          },
+          {
+            "text": "About midnight the Russians withdrew towards Königsberg, leaving the field to the French.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 486"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon fixed the Russians in front while Davout turned their flank, and when the centre gave way he committed his cavalry reserve.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon meant to hold his left back and fight with artillery until Davout came up, then strike the Russian left and drive the army from the Königsberg road.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 480–481"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "When Augereau’s corps broke he committed Murat’s cavalry, and Dodge notes that both sides had by then put in all the reserves at hand.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 483"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Murat's charge saved the French centre; L'Estocq's arrival checked Davout's turning attack and allowed the Russians to withdraw.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Murat’s charge disengaged the French centre, and Lestocq’s arrival checked Davout’s turning attack and let the Russians withdraw.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 483–486"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Russians retreated in good order. The French held the field but could not pursue and fell back into winter quarters along the Passarge.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dodge calls the battle a Pyrrhic victory: after ten hours of fighting it had turned in favour of neither side, and the French held the field only because the Russians left it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 486"
+              },
+              {
+                "source": 4,
+                "locator": "p. 488"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He puts the dead on both sides at nearly ten thousand, with not far from thirty thousand wounded, and Augereau’s corps was dissolved.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 487"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Operations paused until spring, while the French besieged Danzig. Ganière describes the battle as a butchery: Napoleon was moved by the dead and wounded on the field, and losses were heavy on both sides.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon’s first measures were precautions for the security of his army and its communications, and operations paused until spring while the French besieged Danzig.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 488"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ganière has Napoleon murmur at the sight of the field, What a massacre, and without result, words Dodge gives to Ney, and the bulletin called the spectacle one to inspire princes with the love of peace and the horror of war.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 487"
+              },
+              {
+                "source": 4,
+                "locator": "p. 489"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Weather and visibility can undo a plan; a cavalry reserve can restore a breaking line; a turning movement depends on the enemy not being reinforced.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Weather and visibility can undo a plan, a cavalry reserve can restore a breaking line, and a turning movement depends on the enemy not being reinforced.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 481–486"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether Eylau was a French victory is disputed: Napoleon claimed it and held the field, but Ganière calls it a half-success. The official bulletin understated French losses. Ganière has L'Estocq escaping Ney's watch, and Hourtoulle says Ney let him pass. The sources' casualty figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Whether Eylau was a French victory is disputed: Napoleon claimed it and held the field, Ganière calls it a half-success, and Dodge notes that Napoleon was for the first time reduced to apologise for a victory.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 490"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The bulletins understated the French losses, and Ganière writes that the official claim of fifteen hundred dead convinced no one in Paris.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 488–489"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ganière has Lestocq escaping Ney’s watch, Dodge credits Lestocq with outmarching him, and Hourtoulle says Ney let him pass.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 486"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Paul Ganière's article in the Revue du Souvenir Napoléonien gives the detailed narrative. Britannica's account of the winter campaign gives the setting, and Linden's study of Davout and Hourtoulle's biography of Ney cover their roles.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Paul Ganière’s article gives the detailed narrative, and Linden’s study of Davout and Hourtoulle’s biography of Ney cover their roles.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Dodge’s Napoleon, read for the diagram, gives the manoeuvre, the hours and the losses.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 431–490"
+              }
+            ]
           }
         ]
       }
@@ -8012,220 +8836,524 @@
       {
         "title": "La campagne de Pologne de 1807 (Paul Ganière, Revue du Souvenir Napoléonien 357)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/campagne-de-pologne-de-1807/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The winter campaign of 1806–07 (Eylau and Friedland)",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-winter-campaign-of-1806-07-Eylau",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Sir Robert Wilson, Brief Remarks on the Character and Composition of the Russian Army, and a Sketch of the Campaigns in Poland in the Years 1806 and 1807 (London, 1810)",
         "url": "https://archive.org/details/10526383bsb",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 2 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo02dodg_2",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Eylau, the French besieged Danzig, which surrendered on 26 May 1807, and left winter quarters in May. After fighting at Guttstadt and Heilsberg in early June, the Russians withdrew across the Alle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Eylau the French besieged and took Danzig and left winter quarters when Bennigsen attacked Ney on 5 June 1807.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 504"
+              },
+              {
+                "source": 4,
+                "locator": "p. 507"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "At Heilsberg on 10 June Napoleon attacked the Russian entrenchments piecemeal and was repulsed, and Bennigsen withdrew across the Alle the next night.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 520–525"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Russia and Prussia had agreed at Bartenstein in April to make no separate peace, but British help came too late to matter.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Ganière notes that Austria’s emperor answered the tsar’s appeal by asking him first to beat the French again.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Napoleon pushed towards Eylau to keep the Russians from Königsberg, where Lestocq’s Prussians stood.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 525–526"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon marched toward Eylau to place himself between the Russians and the Prussians at Königsberg, and ordered Lannes to occupy Friedland. Bennigsen crossed the Alle there, believing Lannes was marching on Königsberg. Wilson, who was at Russian headquarters, says prisoners had told Bennigsen that only Oudinot's troops, badly mauled at Heilsberg, stood in front of the town, and that he crossed to destroy it at dawn; resistance grew until he found himself engaged with Lannes and Mortier and their cavalry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon sent Lannes towards Friedland, not believing the Russian main army was there, while Murat, Soult and Davout marched on Königsberg.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 526"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Wilson, who was at Russian headquarters, says prisoners had told Bennigsen that only Oudinot’s troops, badly mauled at Heilsberg, stood in front of the town, and that he crossed to destroy them at dawn.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 152"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 152–153"
+            "text": "Resistance grew until he found himself engaged with Lannes and Mortier and their cavalry.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 152–153"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 527–528"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Friedland lies on the Alle. By crossing, the Russians fought in a loop of the river with the bridges behind them; a ford lay downstream at Kloschenen. Wilson describes a semicircular plain in front of the town, cut by a deep, water-filled ravine running into a lake beside it, ringed by woods that hid the French while the Russians stood in the open, with steep river banks and fords that were unknown until late in the day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Friedland lies in a small elbow of the Alle, with the town squeezed between the river and a long mill-pond, so that the Russians fought with the bridges behind them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 529–530"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 153–154"
+            "text": "Wilson describes a semicircular plain in front of the town, cut by a deep, water-filled ravine running into the lake, ringed by woods that hid the French while the Russians stood in the open.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 153–154"
+              }
+            ]
+          },
+          {
+            "text": "He adds that the river banks were steep and that the fords used later were unknown until late in the evening.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 153"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Lannes's corps faced the Russians first; Napoleon brought up Ney, Victor (replacing the wounded Bernadotte) and the Guard, with General Sénarmont's artillery. Bennigsen commanded the Russian army, with Bagration's troops on the front facing Ney. Strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lannes faced the Russians first, and Napoleon brought up Mortier, Ney, Victor in place of the wounded Bernadotte, and the Guard.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 528–529"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Dodge gives Napoleon some eighty thousand men to the sixty thousand Bennigsen put into action, with Bagration on the Russian left and Gorchakov on the right.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 529–530"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "From about 3 a.m. on 14 June, Lannes held off a much larger Russian force under fire from guns on the far bank of the Alle. Wilson says the early French attacks on the Russian right were beaten back, but that Bennigsen sent a strong detachment, including part of the Guard, back across the river to cover his line of retreat at Allenburg, and built no works to cover the town and its bridges.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "About three in the morning of 14 June Oudinot’s division reached Posthenen, and Lannes held the much larger Russian force while help came up.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 527–528"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 154–156"
+            "text": "Wilson says Bennigsen sent six thousand men, part of the Guard among them, back across the river to cover the bridge of Allenburg, and built no works to cover the town and its bridges.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 155–156"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Napoleon arrived around 2 p.m. His plan was for Ney to advance from the Sortlach woods, break Bagration's front, take the town and destroy the bridges. Sénarmont pushed about forty guns forward to close range and silenced the Russian batteries. Wilson, describing the day from the Russian lines, says the Russian artillery was almost out of ammunition and no reserve was left when the French attack came late in the afternoon; a bayonet charge by the Russian Guard briefly threw back Ney's leading troops before a French reserve division drove it in. Ney took Friedland and the bridges were destroyed; many Russians drowned trying to swim the river. In Wilson's account the Russian centre and right fell back in order and crossed that night by a ford, wading chest-deep. The battle was over by 10 p.m.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon reached the field by noon and gave his orders at three: Ney was to advance on the right from the Sortlack wood and take the town and the bridges, while Lannes and Mortier held the left.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 529–531"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 156–161"
+            "text": "Ganière has Napoleon reach Posthenen in the early afternoon.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Wilson says the Russian artillery was almost out of ammunition and no battalion was left in reserve when the French attack came late in the afternoon.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 157–158"
+              }
+            ]
+          },
+          {
+            "text": "At half past five a salvo gave the signal, Wilson writes, and Ney’s columns came out of the wood.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 159"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 531–533"
+              }
+            ]
+          },
+          {
+            "text": "A charge by the Russian Guard threw back Ney’s leading troops until Dupont’s division drove it in.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 533–534"
+              },
+              {
+                "source": 3,
+                "locator": "p. 160"
+              }
+            ]
+          },
+          {
+            "text": "Sénarmont took the guns of Victor’s corps to close range and fired grape into the Russians packed between the pond and the river.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 534"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "By eight in the evening the French held Friedland, the bridges were burned, and many Russians drowned trying to cross the Alle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 534–535"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "In Wilson’s account the Russian centre and right fell back in order until near eleven at night and crossed by a ford, the infantry wading breast high.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 161"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon arrived about 2 p.m. and ordered the attack that same day, aiming at the bridges behind the Russian army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon judged the chance of fighting the Russians backed against the Alle too good to miss and attacked the same day, aiming at the bridges behind the Russian left.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 529–530"
+              }
+            ]
+          },
+          {
+            "text": "His order left the initiative to Ney and kept for himself only the moment of opening the battle and of launching the reserve, Dodge writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 531"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The destruction of the bridges trapped the Russians against the river. Wilson says the bridges were set on fire during the fighting for the town and burned despite French efforts to save them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 3,
-            "locator": "p. 160"
+            "text": "The burning of the bridges trapped the Russians against the river, and Wilson says the bridges were set on fire during the fight for the town and burned despite French efforts to save them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 534–535"
+              },
+              {
+                "source": 3,
+                "locator": "p. 160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Britannica calls it a crushing defeat of the Russians. Bennigsen himself escaped before the bridges went. Wilson insists that the army retired in order, saved almost all its guns and lost no colours, and that its baggage was brought away across the Pregel and the Neman.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dodge puts the Russian loss at not less than twenty thousand men and calls the battle a series of Russian errors.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 535–536"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ganière writes that Bennigsen himself got out of Friedland before the bridges were destroyed.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 161–164"
+            "text": "Wilson insists that the army saved almost all its guns, lost no colours, and brought its baggage away across the Pregel and the Niemen.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 163–164"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Königsberg fell, Napoleon reached the Neman on 19 June, and the Russians asked for an armistice. By the Treaties of Tilsit in July, Russia made peace and an alliance with France, while Prussia lost about half its population and the duchy of Warsaw was created.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Königsberg fell, the French reached the Niemen three days later, and Napoleon granted Bennigsen’s request for a truce.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 536–537"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The two emperors met on a raft in the Niemen, and peace was signed at Tilsit on 7 July.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 538–539"
+              }
+            ]
+          },
+          {
+            "text": "Prussia was the victim of the peace, and the Grand Duchy of Warsaw was created from its Polish lands.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 540"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Fighting with a river at one's back invites disaster; a holding action can buy the time a commander needs; artillery used offensively at close range can break a line.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Fighting with a river at one’s back invites disaster, a holding action can buy the time a commander needs, and artillery used offensively at close range can break a line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 534–536"
+              },
+              {
+                "source": 3,
+                "locator": "p. 162"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Ganière explains Bennigsen's crossing of the Alle by his belief that Lannes was marching on Königsberg, Wilson by false information from prisoners; Wilson calls it a battle begun through an error of information and continued for fear of retreating, and regrets, without censuring it, the detachment sent to Allenburg. He asks why Napoleon did not send a corps across the river to cut off the Russians, and quotes an unnamed French general calling Friedland a battle gained and a victory lost. Wilson was a British officer attached to the Russian army who wrote in 1810 to defend it, and he disputes the French bulletin's claims; his and the bulletin's figures are not used. The French entered Königsberg on 15 June according to Ganière, while Britannica has the Prussians abandon it on the 16th. Hourtoulle calls Ney's conduct at Friedland brilliant without describing it. Casualty estimates differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ganière explains Bennigsen’s crossing by his belief that Lannes was marching on Königsberg, and Wilson by false information from prisoners, calling Friedland a battle undertaken from an error of information and persevered in from fear of retreat.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 152"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 161–162"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Wilson regrets, without censuring it, the detachment sent to Allenburg.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 158"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He asks why Napoleon did not send a single corps across the river to cut off the Russians, and quotes an unnamed French general calling Friedland a battle gained and a victory lost.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 162"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 158, 161–163"
+            "text": "Wilson was a British officer attached to the Russian army who wrote in 1810 to defend it, and he disputes the bulletin’s claim of a hundred and twenty guns taken.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 163"
+              }
+            ]
+          },
+          {
+            "text": "The French entered Königsberg on 15 June according to Ganière, while Dodge has Lestocq vacate it on the 16th.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 536"
+              }
+            ]
+          },
+          {
+            "text": "Hourtoulle calls Ney’s conduct in June brilliant without describing Friedland.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Paul Ganière's article in the Revue du Souvenir Napoléonien gives the detailed narrative. Britannica's account of the 1807 campaign gives the setting and the peace, and Hourtoulle's biography of Ney adds his role. Sir Robert Wilson's sketch of the campaign, on the Internet Archive, gives the battle as seen from the Russian headquarters.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Paul Ganière’s article gives the detailed narrative, and Hourtoulle’s biography of Ney adds his role.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Sir Robert Wilson’s sketch of the campaign gives the battle as seen from the Russian headquarters, and Dodge’s Napoleon the French orders and the peace.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 150–166"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 520–540"
+              }
+            ]
           }
         ]
       }
@@ -8311,217 +9439,527 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "In 1808 Napoleon forced the Spanish royal family to give up the throne at Bayonne and named his brother Joseph king of Spain. Madrid rose on 2 May, and the rising spread through the provinces, where juntas took over the government. Napoleon sent columns to put the risings down; Dupont was given the conquest of Andalusia, where the French fleet still lay at Cádiz. Boudon writes that he took Cordova house by house and plundered it copiously, and that in the summer heat of Andalusia the French met a new kind of war, in which isolated soldiers and French civilians were murdered and French troops burned villages, shot men taken in arms and raped women.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "In 1808 Napoleon had the Spanish crown handed to his brother Joseph, and Spain rose against the French, with provincial juntas taking over the government.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 90"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dupont was detached from Madrid to reduce Seville and Cádiz, and the 1911 Britannica notes that he had sacked Cordova and was laden with its spoils.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 90"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Boudon writes that Dupont’s troops took Cordova house by house and plundered it copiously, and that in the sun-crushed sierras of Andalusia the French met a new kind of war.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Andalusia had never been held by the French, so its royal army had gone over whole to the insurrection, and the Junta of Seville gave the province a single political lead. Boudon notes that this gave the Spaniards there regular troops they had in few other provinces. Oman says Napoleon himself thought the decisive point was in Castile, not Andalusia, and wrote that a check to Dupont would only send him back over the Sierra Morena; Savary in Madrid, more anxious, sent him two further divisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Andalusia had never been held by the French, so its royal army had gone over whole to the insurrection, and the Junta of Seville gave the province a single political lead, Boudon writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Napoleon wrote on 13 July that the decisive point was for the moment in Castile, not in Andalusia, but Savary, frightened at Dupont’s isolation, sent him Vedel’s division and then Gobert’s.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 176"
+              },
+              {
+                "source": 0,
+                "locator": "p. 178"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Dupont had been sent to subdue Seville and Cádiz. By July his aim had shrunk to holding the line of the Upper Guadalquivir and keeping his road back to Madrid through the Sierra Morena. Castaños, commanding the army of Andalusia, planned to hold Dupont at Andujar while two divisions crossed the river upstream, took Bailén and fell on the French rear, so as to surround and capture the whole force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dupont chose to hold the line of the Upper Guadalquivir from Andujar to the ferry of Mengibar, a front of some fifteen miles, which Oman judges a timid defensive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 178"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "At a council on 11 July the Spanish generals resolved that Castaños would hold Dupont at Andujar while Coupigny and Reding crossed upstream, took Bailén and fell on the French rear, so as to surround and capture the whole force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 179"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Andujar lies on the Guadalquivir; Bailén sits about sixteen miles to the east, where the foothills of the Sierra Morena begin, and behind it the road climbs through La Carolina to the Despeña Perros pass toward Madrid. Oman describes Bailén in a shallow saddle of bare hills, open on the west for a mile and a half, then thick with olive groves as far as the ravine of the Rumblar, which the road crosses by its only bridge. The battle was fought in great heat, and the stream beds on the field were dry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Bailén lies sixteen miles east of Andujar, still in the plain, though the foothills of the Sierra Morena rise just behind it, and the road to Madrid climbs through La Carolina to the Despeña Perros pass.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 177"
+              },
+              {
+                "source": 0,
+                "locator": "p. 79"
+              }
+            ]
+          },
+          {
+            "text": "Oman describes Bailén in a slight depression of a saddle-backed range of bare hills, open on the west for a mile and a half, then thick with olive groves as far as the ravine of the Rumblar, which the road crosses by its only bridge.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 187–188"
+              }
+            ]
+          },
+          {
+            "text": "The stream beds on the field were all dried up, and only at the Rumblar could water be had.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 191–192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Dupont had three divisions south of the mountains, his own under Barbou, Vedel's and Gobert's, many of them recruits of the provisional regiments and legions of reserve, with Swiss battalions lately taken into the French army. Castaños commanded four Spanish divisions, under Reding, Coupigny, Jones and La Peña, and a flying column of new levies, regulars mixed with militia and volunteers raised by the juntas. The sources' figures differ widely: Boudon has Dupont outnumbered two to one, Oman's count leaves the two armies much closer. They are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Vedel’s division were all recruits of the legions of reserve save one Swiss battalion, and Gobert brought provisional battalions, so that over twenty thousand French stood south of the mountains.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 176"
+              },
+              {
+                "source": 0,
+                "locator": "p. 178"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Castaños had some thirty-three or thirty-four thousand men in four divisions, under Reding, Coupigny, Felix Jones and La Peña, with a flying brigade of new levies under Cruz-Murgeon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 177"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Dupont held a front of about fifteen miles: his own division at Andujar, Vedel at Bailén with a detachment at the ferry of Mengibar, and Gobert at La Carolina. On 16 July Reding crossed at Mengibar and beat the detachments there; Gobert was mortally wounded. Dupont had asked Vedel for reinforcements and Vedel had brought his whole division to Andujar; sent back toward Bailén, and Vedel, believing a false report that the Spaniards had gone for the passes, marched on past Bailén to La Carolina. Bailén was left empty, and Reding and Coupigny occupied it on 18 July. General Foy, a French officer of the Peninsular War whose history was published after his death, adds that from 15 July the Spaniards intercepted every letter Dupont sent to Madrid, so that they knew his anxiety and his troops' distress, and that Dupont himself wrote to Vedel that the Andujar position meant nothing and the essential thing was to beat the enemy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "On 16 July Reding forded the river near Mengibar and beat the French detachments there, and Gobert was mortally wounded.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 181–182"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dupont had called Vedel to Andujar, then sent him back to Bailén, and Vedel, believing a false rumour that the Spaniards had gone for the passes, marched on to La Carolina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 181"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 183–184"
+              }
+            ]
+          },
+          {
+            "text": "On the 18th Reding and Coupigny found Bailén empty and occupied it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 185"
+              }
+            ]
+          },
+          {
+            "text": "Foy adds that from the 15th the Spaniards intercepted every letter Dupont sent to Madrid, and quotes Dupont writing to Vedel that the Andujar position meant nothing and the essential thing was to beat the enemy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 73–74"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Dupont waited at Andujar until the evening of 18 July to march by night with his sick and a train of some five hundred wagons, much of it plunder from Cordova. At dawn on 19 July his advanced guard ran into the Spanish divisions drawn up across the road at Bailén. He attacked piecemeal as his brigades came up past the convoy: first Chabert's brigade, then the Swiss and the cavalry, then Pannetier's brigade, and at about half past twelve a last attack led by the Marines of the Guard, in which Dupont was wounded. Each was beaten back by the Spanish artillery and reserves. Foy describes the column that marched at nine on the evening of the 18th: an advanced guard of about 2,600 men in front, then more than five hundred artillery and baggage wagons, then the Swiss, Pannetier's brigade, the cavalry and the Marines of the Guard, with the tail nearly three leagues behind the head. Because the artillery was scattered along the column, he writes, the French never had more than six guns in action at once and were crushed by the Spanish fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Dupont waited fourteen hours at Andujar to march by night, partly to save his baggage, and set out at nine on the evening of the 18th with a file of five hundred vehicles largely laden, Oman writes, with stolen goods.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 186"
+              },
+              {
+                "source": 4,
+                "locator": "p. 76"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Before full daylight on the 19th Chabert’s brigade ran into the Spanish divisions drawn up across the road at Bailén and was beaten back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 189"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dupont attacked piecemeal as his troops came up past the convoy: the Swiss, Chabert and Privé’s dragoons, then Pannetier’s brigade at eight o’clock.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 189–190"
+              }
+            ]
+          },
+          {
+            "text": "At half past twelve he led a last attack with the Marines of the Guard, in which Dupré was killed and Dupont wounded in the hip.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 191"
+              }
+            ]
+          },
+          {
+            "text": "Foy describes the column that left at nine: an advanced guard of two thousand six hundred men, then more than five hundred artillery and baggage wagons, then the Swiss, Pannetier’s brigade and the cavalry.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 76–77"
+              }
+            ]
+          },
+          {
+            "text": "Because the guns were scattered along the column, he writes, the French never had more than six pieces in action at once.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 81"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Dupont's choices decided the campaign: holding a long line instead of concentrating, sending Vedel back and forth, delaying his march to save the convoy, and attacking in successive waves instead of with his whole force. Castaños, for his part, moved slowly from Andujar and let Dupont slip away; La Peña reached the Rumblar only in the early afternoon. Vedel rested his men for four hours within sound of the guns, and reached the field in the late afternoon, after Dupont had asked for a suspension of arms. Foy's account of Vedel is severe: hearing the guns from six leagues away, he marched slowly and at Guarroman let his exhausted men halt, cook and rest for much longer than the hour he had granted, then left Dufour's division behind; on reaching Bailén he at first answered the Spanish envoys that he cared nothing for their truce and would attack, before obeying Dupont's written order to stop.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Oman holds that Dupont should have massed his three divisions and fallen on Castaños, or retired to Bailén or La Carolina, and that he fought his battle in partial and successive attacks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 202–203"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Castaños did not discover that Dupont had gone until dawn, and La Peña reached the Rumblar bridge only about two in the afternoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 192–193"
+              }
+            ]
+          },
+          {
+            "text": "Vedel let his men halt at Guarroman, within sound of the guns, for four hours instead of two, and reached the field about five in the afternoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 193"
+              }
+            ]
+          },
+          {
+            "text": "Foy, who has Vedel hearing the guns from six leagues away, is equally severe on his slowness.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 86–91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "When Dupont's last attack failed, many of the Swiss in his centre went over to the Spaniards, Cruz-Murgeon's column attacked the baggage at the Rumblar bridge, and La Peña's division arrived behind it. The French had no water and could hardly be got to their feet. At two in the afternoon Dupont asked Reding for a suspension of arms. Vedel attacked the Spanish rear when he arrived and surprised two battalions resting under the truce, but on Dupont's written order he stopped and withdrew, and the prisoners were later returned. Foy puts the Spanish losses in the attacks at 243 killed and 735 wounded, against nearly 2,000 French out of action, and describes men exhausted by fifteen hours of marching and eight of fighting in the dog-day heat, with water a quarter of a league away. The two Swiss regiments that had served Spain deserted almost to a man. He adds that the Spanish troops engaged were down to ten cartridges a man, which made Castaños ready to offer honourable terms.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "When the last attack failed most of the two Swiss regiments in the centre went over to the Spaniards, Cruz-Murgeon’s column struck the baggage at the Rumblar bridge, and the exhausted infantry could not be got to their feet.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 191"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At two o’clock Dupont asked Reding for a suspension of arms.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 192"
+              },
+              {
+                "source": 4,
+                "locator": "p. 83"
+              }
+            ]
+          },
+          {
+            "text": "Vedel attacked the Spanish rear when he arrived and took a thousand men surprised under the truce, but on Dupont’s written order he stopped, and the prisoners were later returned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 194–196"
+              }
+            ]
+          },
+          {
+            "text": "Foy puts the Spanish losses at two hundred and forty-three killed and seven hundred and thirty-five wounded, against nearly two thousand French out of action, men exhausted by fifteen hours of marching and eight of fighting.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 82"
+              }
+            ]
+          },
+          {
+            "text": "He adds that the Spanish troops engaged were down to ten cartridges a man.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 92"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "A council of French officers declared that the honour of French arms had been vindicated and that surrender was a military necessity; only the cavalry brigadier Privé refused to sign. Castaños, having intercepted orders for Dupont to retreat on Madrid, insisted that Vedel's troops be included. The capitulation promised that both bodies would be shipped to Rochefort; it also let officers keep their baggage unsearched and pledged a search for the church plate stolen at Cordova. Dupont's troops laid down their arms on 23 July, and Vedel's the next day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "A council of French officers declared that the honour of French arms had been vindicated and that surrender was a military necessity; only the cavalry brigadier Privé refused to sign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 196"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Castaños, having intercepted Savary’s order for Dupont to fall back on Madrid, insisted that Vedel’s troops be included, and the capitulation promised to ship both bodies to Rochefort.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 196–197"
+              }
+            ]
+          },
+          {
+            "text": "It let officers keep their baggage unexamined and pledged a search for the church plate stolen at Cordova.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 197–198"
+              }
+            ]
+          },
+          {
+            "text": "Dupont’s troops laid down their arms on 23 July, and Vedel’s the next day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The capitulation was not kept. The British fleet off Cádiz would not let the troops sail, the juntas dragged their feet, and the prisoners were held in hulks in the Bay of Cádiz and then on the island of Cabrera, where Oman says more than half of them died. Dupont and his generals were sent home; Boudon notes that Napoleon imprisoned him, and that the Restoration made him minister of war. Joseph, who had entered Madrid on 20 July, left it ten days later, and the French drew back behind the Ebro.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "The capitulation was not kept: Collingwood would not let the troops sail, the juntas took no steps, and the prisoners were held in hulks in the Bay of Cádiz and then on Cabrera, where more than half of them died.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 201–202"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Dupont and his generals were sent home, and Boudon notes that Napoleon imprisoned him and the Restoration made him minister of war.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 202"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Joseph fled from Madrid, and the French drew back behind the Ebro.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 90"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Bailén shows how dispersal and delay can turn a sound position into a trap: each French decision kept the force divided, and the last attacks were thrown in piecemeal by exhausted men. It also shows that a victory need not be well conducted to matter. Boudon calls it the first defeat in Spain of a regular Napoleonic army; with the defence of Saragossa it showed that the insurgents could stand against the imperial armies.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Bailén shows how dispersal and delay can turn a sound position into a trap: Oman writes that Dupont’s misfortunes were of his own creation and that the precise form of the ruin was due to Vedel.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 202–203"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Boudon calls it the first defeat in Spain of a regular Napoleonic army, which, with the defence of Saragossa, showed that the insurgents could stand against the imperial armies.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources differ on the size of the armies, the dates and the motives. Boudon puts Castaños's army at twenty thousand and Dupont outnumbered two to one; Oman counts over thirty thousand Spaniards and says the French on the south side of the mountains were enough to deal with them. Boudon dates the capitulation to 22 July and Britannica to 23 July, when the arms were laid down. Napoleon and later critics charged Dupont with surrendering early to save his plunder; Oman does not believe he yielded before he had to, but thinks the baggage weighed more than was becoming. Foy's history, published by his widow in 1827, is a French general's account that does not spare Dupont's dispositions or Vedel's slowness.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The sources differ on the size of the armies: Boudon puts Castaños’s army at twenty thousand, while Oman counts over thirty thousand Spaniards and says the French south of the mountains were enough to deal with them.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0,
+                "locator": "pp. 177–178"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Napoleon and later critics charged Dupont with surrendering early to save his plunder; Oman does not believe he yielded before it was inevitable, but thinks far more anxiety than was becoming was shown about the baggage.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 197"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Foy’s history is a French general’s account that does not spare Dupont’s dispositions or Vedel’s slowness.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 73–92"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's history gives the campaign and the capitulation in detail, from French and Spanish sources. The 1911 Britannica article by Charles Walker Robinson and Britannica's current article place Bailén in the war. Boudon's article for the Fondation Napoléon gives the French view of the defeat and its effect, in French. General Foy's history of the Peninsular War (in French) gives the French side: the intercepted letters, the order of march, the battle, the losses, Vedel's movements and the negotiations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 176–205"
+            "text": "Oman’s history gives the campaign and the capitulation in detail, from French and Spanish sources.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 176–203"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The 1911 Britannica places Bailén in the war, Boudon’s article gives the French view of the defeat and its effect, and General Foy’s history gives the intercepted letters, the order of march, the battle and the losses.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 90"
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 73–92"
+              }
+            ]
           }
         ]
       }
@@ -8607,215 +10045,537 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Bailén, Napoleon came to Spain himself in the autumn of 1808 with a much larger army, routed the Spanish armies one after another and retook Madrid on 3 December. Sir John Moore had taken command of the British army in Portugal and marched into Spain to act with the Spanish armies. Learning that Madrid had fallen but that Napoleon did not know where he was, he struck north-east against Soult's isolated corps on the Carrión, to threaten the French communications with France. Moore's own diary of the campaign, which ends at Sahagun, shows how he saw it. Appointed in October 1808 to what he called the largest British command since Marlborough, he chose to march from Lisbon by land rather than embark for Corunna. Madrid's capitulation on 3 December reached him at Salamanca, and on the 13th, at Alaejos, an intercepted letter from Berthier to Soult, saying the British were retreating into Portugal and urging Soult to clear the country north of the Douro, decided him to unite his army and strike at Soult.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Bailén Napoleon came to Spain himself with a much larger army, routed the Spanish armies and retook Madrid, which capitulated on 3 December 1808.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91"
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 284"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Moore wrote in his diary, on learning of his appointment in October 1808, that there had been no such command for a British officer since Marlborough, and he chose to march from Lisbon by land rather than embark for Corunna.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 272–273"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The news of Madrid’s capitulation reached him at Salamanca, and on the 13th, at Alaejos, an intercepted letter from Berthier to Soult decided him to unite his army and strike at Soult’s isolated corps.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 284–285"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The 1911 Britannica argues that Moore's move drew Napoleon away from Portugal and Andalusia: Napoleon turned north from Madrid with a large force, crossed the snow-covered Escurial pass, and wrote to Soult that if the English spent another day where they were, they were lost. When Moore learned on 23 December that overwhelming forces were closing on him, he fell back across the Esla. At Astorga, early in January 1809, Napoleon handed the pursuit to Soult; Garnier adds that news of an Austrian threat was calling him back to France. In his diary for 24 December, after news that the French were marching from Madrid against him, Moore wrote that the march on Carrión had been undertaken only to draw the enemy's attention from the Spanish armies in the south and to strike a weak corps while the French still thought him retreating; he knew he risked far too much, but judged that something had to be risked for the honour of the service and to show that the British stood by the Spaniards. He planned to steal two marches on the French, and to turn and offer battle if followed closely.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The 1911 Britannica argues that Moore’s move drew Napoleon away from Portugal and Andalusia: Napoleon turned north from Madrid and wrote that if the English stayed another day where they were, they were lost.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91–92"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 23 December at Sahagun Moore learned that overwhelming forces were closing on him and fell back across the Esla.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91"
+              },
+              {
+                "source": 4,
+                "locator": "p. 286"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In his diary for the 24th he wrote that the march had been undertaken only to draw the enemy’s attention from the Spanish armies in the south and to strike a weak corps, that he knew he risked infinitely too much, but that something had to be risked for the honour of the service.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 286–287"
+              }
+            ]
+          },
+          {
+            "text": "He planned to steal two marches on the French, and to turn and offer battle if followed closely.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 287"
+              }
+            ]
+          },
+          {
+            "text": "At Astorga early in January Napoleon handed the pursuit to Soult, and Garnier adds that news of a coming Austrian attack was calling him back to France.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Moore's aim was to reach his transports and take his army home intact; he had changed his base from Portugal to Corunna and Vigo. Soult's task, as Garnier puts it, was to stop the British expeditionary force from getting home; Moore's was to avoid destruction by a stronger enemy while delaying him until the transports came. Oman says Moore refused a proposal from some of his officers to negotiate a quiet embarkation in return for giving up Corunna unharmed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Moore had changed his base from Portugal to Corunna and Vigo, and his aim was to reach his transports and take his army home intact.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Garnier puts Soult’s task as stopping the expeditionary force from getting home, and Moore’s as avoiding destruction by a stronger enemy while delaying him until the transports came.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Oman says Moore refused a proposal from some of his officers to negotiate a quiet embarkation in return for giving up Corunna unharmed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 583"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Corunna stands on a peninsula. Oman describes three lines of heights south of it: the first two, above the river Mero, were too long for Moore's army, so he chose the Monte Moro, a lower ridge about two miles from the walls. Its western end was overlooked by the heights of Peñasquedo, where the French placed a battery above the village of Elviña, and beyond that end open ground ran to the town gates, by which the position could be turned. Stone walls and broken fields cut up the low ground to the west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Corunna stands on a narrow peninsula, and Oman describes three lines of heights south of it, of which the first two were too long for Moore’s army of fifteen thousand.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 583"
+              }
+            ]
+          },
+          {
+            "text": "Moore chose the Monte Moro, a shorter and lower ridge about two miles from the walls, whose western end was commanded by the heights of Peñasquedo and beyond which open ground ran to the town gates.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 583"
+              }
+            ]
+          },
+          {
+            "text": "Stone walls dividing the fields of San Cristóbal and Elviña cut up the low ground to the west.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 589"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Moore had the divisions of Hope and Baird on the ridge, Paget's reserve behind its western end and Fraser's division in the town, with only a few light guns left ashore. Soult had the infantry divisions of Merle, Mermet and Delaborde and the dragoons of Lahoussaye and Lorges, with Franceschi's cavalry. Both armies had been worn down by the winter march over the Galician mountains. The sources disagree on the numbers, as on much else; their figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Moore had Hope’s and Baird’s divisions on the ridge, Paget’s reserve in the hollow behind and Fraser’s division in the town, with only nine light guns left ashore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 584"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Soult had the infantry divisions of Merle, Mermet and Delaborde, twelve regiments of cavalry and about forty guns, which Oman reckons at over twenty thousand men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 585–586"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Moore reached Corunna on 11 January, but the transports from Vigo arrived only on the 14th. Soult, Garnier says, judged himself too weak to attack at Lugo and waited for his scattered forces, which let Moore slip away in the night of 8 to 9 January; at Corunna he again moved slowly, occupying the heights opposite the British on the 15th. Moore put Hope on the eastern half of the ridge, Baird on the western half, Paget in the hollow behind, and Fraser at the neck of the peninsula, to meet the turning movement he expected.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Moore reached Corunna on 11 January, and the transports arrived only on the 14th.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              },
+              {
+                "source": 0,
+                "locator": "p. 601"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Garnier quotes Soult saying he waited for his scattered forces at Lugo, which let Moore slip away in the night of 8 to 9 January.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0,
+                "locator": "p. 600"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "On the 15th Soult took the heights of Palavea and Peñasquedo overlooking the British, and Moore brought his divisions up to their ground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 584"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Moore had concluded that Soult would not attack and had sent Paget's division down to embark when, between half past one and two on 16 January, the French guns opened and Mermet's columns came down on Elviña while the cavalry moved round the western end. The fighting centred on Elviña, which changed hands more than once. Paget's reserve came back out and drove off the turning movement across the walled fields, and Manningham's brigade met Merle's attack on the village. Delaborde did little more than demonstrate against Hope.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Moore had concluded that Soult would not attack and had sent Paget’s division down to embark when, between half past one and two on 16 January, the French battery opposite Elviña opened and Mermet’s columns came down while the cavalry moved round the western end.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 586–587"
+              }
+            ]
+          },
+          {
+            "text": "Bentinck’s brigade bore the first attack, and the 50th and 42nd drove the French back into Elviña, which changed hands more than once.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 587–588"
+              },
+              {
+                "source": 0,
+                "locator": "p. 590"
+              }
+            ]
+          },
+          {
+            "text": "Paget’s reserve came back out and drove off the turning movement across the walled fields, and Manningham’s brigade met Merle’s attack on the village.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 589–590"
+              }
+            ]
+          },
+          {
+            "text": "Delaborde did little more than demonstrate against Hope, fighting for the village of Piedralonga.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 591"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Moore's decisions were to fight rather than negotiate, to choose a short position and guard its open flank with more than a third of his army, and to counter-attack at Elviña. Soult chose to attack late in the day with two divisions holding the British front while the third and the cavalry turned the western flank. After Moore and Baird fell, Hope did not press the advantage; Oman judges him right, since even a victory could have led only to embarkation.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Moore chose a short position and told off more than a third of his army to guard its open western flank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 583"
+              }
+            ]
+          },
+          {
+            "text": "Soult chose to contain the British left and centre with Delaborde and Merle while Mermet and the cavalry turned the western flank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 586"
+              }
+            ]
+          },
+          {
+            "text": "After Moore and Baird fell, Hope did not press the advantage, and Oman judges him right, since even a victory could have led only to embarkation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 590"
+              },
+              {
+                "source": 0,
+                "locator": "p. 592"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Moore was struck by a cannon-ball while directing the Guards above Elviña, and was carried back to Corunna; Baird had already been wounded. By dusk the French attacks had been checked, and the British embarked during the night and the next day under cover of a rearguard. Soult's guns on the heights above the bay fired on the outlying transports, several of which ran aground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Moore was struck by a cannon-ball while directing the Guards above Elviña and carried back to Corunna, Baird having already lost his arm.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 587–589"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By dusk the French attacks had been checked, and the British embarked that night and the next day under cover of Beresford’s brigade.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 591"
+              },
+              {
+                "source": 0,
+                "locator": "p. 595"
+              }
+            ]
+          },
+          {
+            "text": "Soult’s guns above the bay fired on the outlying transports, and four ran aground.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 595–596"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Moore died that night and was buried on the ramparts of Corunna. The army sailed for England, where its ragged state shocked those who saw it land. Soult had a monument raised to Moore, and the Spanish garrison surrendered the town after the fleet had gone. Britannica says Moore died after the French had been repulsed, and that he had won a strategic victory, delaying the French conquest of Spain for a year.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Moore died that night and was buried at dawn on the ramparts of Corunna, and Soult ordered a monument raised where he fell.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 595"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The ragged state of the army that came ashore in England shocked those who saw it land, and the Spanish garrison surrendered the town after the fleet had gone.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 596"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Oman puts the British loss at not more than the seven or eight hundred of Hope’s dispatch and Soult’s at about fifteen hundred.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 593–594"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In England Moore was blamed for the retreat, and the argument over his conduct became a party quarrel between Whigs and Tories. The 1911 Britannica holds that his reputation rests on having forced Napoleon, with the great army he had brought into Spain, to turn north after him, and on having escaped. Britannica adds that Napoleon never again intervened in person in Spain. In April 1809 Wellesley returned to Lisbon to command in the Peninsula.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "In England Moore was blamed for the retreat, and Oman writes that the argument over his conduct became coloured for years by Whig or Tory sympathies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 596–597"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica holds that his reputation rests on having drawn Napoleon north with the army he had brought into Spain, and on having escaped.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Oman judges that Spain gained three months of respite because the main field army of the French had been drawn into a corner by the march on Sahagun.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 598"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A retreat can achieve strategic ends a battle cannot: Moore's march drew Napoleon away from Lisbon and Andalusia. But it was paid for in the discipline and lives of the army on the march, and the final battle was fought to secure an embarkation, not to decide the campaign. The pursuer's caution counted too: Soult's delays at Lugo and at Corunna let Moore reach his ships.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "A retreat can achieve strategic ends a battle cannot, but Oman holds that Moore drove his men beyond their strength when a few rearguard actions would have given them more time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 598"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 600–601"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The pursuer’s caution counted too: Soult’s delays at Lugo and at Corunna let Moore reach his ships.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0,
+                "locator": "p. 584"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The British and French accounts disagree about who won. Oman says the French attacks were beaten back, that their own eyewitnesses concede they ended on their starting line, and that Soult's later claim to have forced the embarkation was without foundation. Garnier writes that the French kept Elviña and took Palavea and Piedralonga, and that Soult was indisputably the victor of the fight but failed in his mission, which was to stop the British from getting home. Oman also warns that the standard British history, Napier's, was written by an admirer of Moore and an enemy of the Tory ministry. The 1904 edition of Moore's diary is also an argument: its editor, Major-General J. F. Maurice, attacks Oman's portrait of Moore as hesitant, arguing that Napoleon's turn north from Madrid and back at Astorga was Moore's achievement and that the battle of Corunna was unimportant beside it. Maurice quotes Wellington's judgement that Moore's one error was not to treat the advance to Sahagun as a movement of retreat, and answers it with Moore's own letter to Baird that he meant to advance bridle in hand, ready for a run if Madrid fell.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Oman says the French attacks were beaten back, that their own eyewitnesses concede they ended on their starting line, and that Soult’s later claim to have forced the embarkation was without foundation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 592"
+              },
+              {
+                "source": 0,
+                "locator": "p. 594"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Garnier writes that the French took Palavea and Piedralonga, and that Soult was indisputably the victor of the fight but failed in his mission to stop the British getting home.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman warns that the standard British history, Napier’s, was written by an admirer of Moore and an enemy of the Tory ministry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 597"
+              }
+            ]
+          },
+          {
+            "text": "The 1904 edition of Moore’s diary is also an argument: its editor, J. F. Maurice, attacks Oman’s portrait of Moore and calls the battle of Corunna unimportant beside the drawing off of Napoleon.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 301–304"
+              }
+            ]
+          },
+          {
+            "text": "Maurice quotes Wellington’s judgement that Moore’s one error was not to treat the advance to Sahagun as a movement of retreat, and answers it with Moore’s letter that he meant to proceed bridle in hand, ready for a run if Madrid fell.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 302–303"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman gives the battle in detail from British and French accounts and weighs both. The 1911 Britannica article by Charles Walker Robinson gives the campaign and a favourable verdict on Moore. Garnier's article for the Fondation Napoléon, in French, follows Soult's pursuit from the French side and quotes his memoirs. Britannica's biography of Moore gives the modern verdict on the retreat. The Diary of Sir John Moore, in J. F. Maurice's edition of 1904, gives Moore's own account of the campaign up to Sahagun, his reasons for the advance and the retreat, and the editor's defence of him against Oman.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 583–602"
+            "text": "Oman gives the battle in detail from British and French accounts and weighs both, and the 1911 Britannica article by Charles Walker Robinson gives the campaign and a favourable verdict on Moore.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 583–602"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 91–92"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Garnier’s article follows Soult’s pursuit from the French side and quotes his memoirs, and Moore’s diary in Maurice’s edition gives his own account up to Sahagun and the editor’s defence of him.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 272–304"
+              }
+            ]
           }
         ]
       }

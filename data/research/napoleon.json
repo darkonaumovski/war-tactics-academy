@@ -17413,191 +17413,451 @@
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
         "publisher": "Fondation Napoléon"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The destruction of the Grande Armée in Russia brought Prussia into the war. Yorck's Convention of Tauroggen on 30 December 1812 was followed by the Russo-Prussian alliance of Kalisz in February 1813 and Prussia's declaration of war in March. The French fell back from the Vistula to the Elbe, abandoning Dresden.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The destruction of the Grande Armée in Russia brought Prussia into the war: Yorck’s Convention of Tauroggen at the end of the year was followed by the Russo-Prussian alliance of Kalisz.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 4–5"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Prussia, burning to regain its rights, broke with Napoleon, and the Russians and Prussians forced the French back from the Oder to the Elbe.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 1"
+              },
+              {
+                "source": 5,
+                "locator": "p. 5"
+              }
+            ]
+          },
+          {
+            "text": "The French abandoned Dresden late in March, and the Russian vanguard occupied it the next day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 14"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Austria, under Metternich, moved toward armed mediation, and on 26 April the king of Saxony undertook to join Austria if war came. Napoleon hoped to recover Germany before Austria could intervene.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Austria declared itself ready for armed mediation, on conditions that Napoleon was unwilling to accept.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 26"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon believed that a battle won on the Elbe early in 1813 would change the terms, and hoped to recover Germany before Austria could intervene.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 2"
+              },
+              {
+                "source": 5,
+                "locator": "p. 26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon raised a new army of hastily trained conscripts. He planned to march on Leipzig, outflanking the Allies, then turn south to drive them against the Erzgebirge. Wittgenstein, commanding the Allies, aimed to cut off Ney's flank guard at Lützen, split the French and drive the Army of the Elbe back on the Elster.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon raised a new army of conscripts, which lacked the habit of war, and planned to join Eugène on the Saale and march on Leipzig.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 3"
+              },
+              {
+                "source": 5,
+                "locator": "p. 16"
+              }
+            ]
+          },
+          {
+            "text": "The Allies, believing he had not yet concentrated, chose to attack, trusting their superior cavalry on the Leipzig plain.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 21"
+              }
+            ]
+          },
+          {
+            "text": "A council of war decided to come at the French army in flank with the marshy river behind it, and Lützen, the key point, could split the French in two.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 30–31"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought on the plain south-west of Leipzig, around the villages of Gross-Görschen and Kaja near Lützen, between the Saale and the Elster.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought several miles south of the field of 1632, around Gross Görschen, Klein Görschen, Rahna and Kaja, some three miles south of Lützen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 33–34"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Leipzig country is a rolling plain cut by the Elster, the Pleisse and the canal-like Flossgraben.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 33–34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon's forces were divided into the Army of the Main under his own command and the Army of the Elbe under Eugène; Ney's corps formed the flank guard at Lützen, with Bertrand and Macdonald among the other commanders. The Allies under Wittgenstein were grouped south of Leipzig; Scharnhorst was chief of staff to Blücher. The French were very short of cavalry, while the Allies had numerous cavalry; other figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon divided his forces into the Army of the Main under his own command and the Army of the Elbe under Eugène, and he had almost no cavalry.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 16–20"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ney’s corps formed the flank guard at Lützen, with Marmont, Bertrand and Macdonald among the other commanders.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 29–31"
+              }
+            ]
+          },
+          {
+            "text": "Wittgenstein commanded the joint Allied forces in the presence of the tsar and the King of Prussia, and the Allies had some twelve thousand cavalry.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 30"
+              },
+              {
+                "source": 5,
+                "locator": "p. 34"
+              }
+            ]
+          },
+          {
+            "text": "Dodge gives a hundred and sixteen thousand French present and sixty-nine thousand Allies engaged.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 1 May Napoleon entered Lützen. Ney was to remain there to protect the movement on Leipzig and the approach of the rear corps, but he disposed his troops carelessly and did not reckon with an Allied attack. The Allies stood south of Leipzig, almost at right angles to the French line of operations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the evening of 1 May headquarters, Ney and the Guard were at Lützen, the French corps echeloned along the roads from Naumburg to Leipzig.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 29"
+              }
+            ]
+          },
+          {
+            "text": "Ney was entrusted with Lützen, but the reconnoitring was ill done, and his troops in the villages were cooking their dinner, quite unexpectant of battle, when the Allies attacked.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 31"
+              },
+              {
+                "source": 5,
+                "locator": "p. 34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 2 May the Allies opened their cannonade at Gross-Görschen, surprising Ney's corps while Napoleon was overseeing the attack on Leipzig. The Prussians bore much of the fighting, the Russians joining later. Napoleon ordered his troops to concentrate at Kaja and re-established the front while waiting for Bertrand to come in on the Allied left and Macdonald to cut their retreat to the Elster. Both came slowly; as French numbers began to tell, nightfall ended the fighting, and Wittgenstein withdrew in good order, covered by his cavalry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Shortly after eleven on 2 May, as Napoleon watched his van enter the suburbs of Leipzig, a furious cannonade broke out on his right and rear.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 32"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Prussians bore much of the fighting, the Russians joining later, and the villages were taken and retaken.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 36"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Marmont came up on Ney’s right after two, Eugène’s head of column with Macdonald checked the Allied right, and Bertrand appeared on the Allied left about four.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 36–37"
+              }
+            ]
+          },
+          {
+            "text": "About five, when Kaja was lost for the third time, Napoleon sent sixteen battalions of the Young Guard under Mortier to retake it, and the battle was won.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 38–39"
+              }
+            ]
+          },
+          {
+            "text": "After dark Blücher’s cavalry rode into the French lines and caused a momentary panic, and the Allies withdrew.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon turned the army away from Leipzig to concentrate at Kaja and tried to envelop the Allies with Bertrand and Macdonald. Wittgenstein chose to attack the French flank on the march.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon galloped back from Leipzig to lead the Guard, and all day rode over the field encouraging the young troops; Marmont says he ran the greatest personal danger of his life.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 33"
+              },
+              {
+                "source": 5,
+                "locator": "p. 38"
+              }
+            ]
+          },
+          {
+            "text": "The Allies chose to strike the French flank on the march, but by their initial slowness, Dodge writes, let the auspicious moment pass.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 30"
+              },
+              {
+                "source": 5,
+                "locator": "p. 36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The concentration at Kaja turned the battle; the slow arrival of the flanking corps and the onset of night kept it from becoming decisive.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "The Young Guard’s attack on Kaja and the arrival of the flanking corps turned the battle; the timeline says nightfall saved the Allies from a debacle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 38–39"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French held the field, but the victory was inconclusive and costly. Without cavalry Napoleon could not pursue, and the Allies retreated in order toward Dresden and Bautzen. Scharnhorst was wounded and died of the wound at Prague on 28 June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French held the field, but without effective cavalry the pursuit lacked practical value.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 40"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Ney is said to have lost over a quarter of his corps, and many conscripts were wounded in the hand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Allied retreat led the king of Saxony to abandon them, and his army joined the French. Napoleon entered Dresden on 8 May and reorganised his forces there before marching on the Allies at Bautzen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French reoccupied Dresden, the Saxons resumed the alliance, and their king returned on 12 May.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 41"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Prussians blamed the defeat on a want of Russian support, and the two armies separated for a week before reuniting at Bautzen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A rebuilt army can win battles, but without cavalry victories cannot be exploited; a carelessly posted flank guard invites attack; an envelopment depends on corps arriving in time.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "A rebuilt army can win battles, but without cavalry its victories cannot be exploited; and a carelessly posted flank guard invites attack.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 34"
+              },
+              {
+                "source": 5,
+                "locator": "p. 40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica calls the victory inconclusive and gives the French heavier losses than the Allies; the Fondation Napoléon timeline says nightfall saved the Allies from a debacle. Britannica criticises Ney's dispositions, while Hourtoulle's biography notes only that Ney held important commands at Lützen and Bautzen. Figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The timeline says nightfall saved the Allies from a debacle, while Dodge calls the losses very severe because the young troops lacked experience of village fighting.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 41"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Dodge faults the reconnoitring, while Hourtoulle’s biography notes only that Ney held important commands at Lützen and Bautzen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 31"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of the 1813 campaign gives the plans and the course of the battle; the Fondation Napoléon's 1813 timeline adds the fighting around Gross-Görschen, Britannica's biography of Scharnhorst his wound, and Hourtoulle's biography Ney's role.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s timeline of the campaign adds the fighting around Gross Görschen, and Hourtoulle’s biography Ney’s role.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, gives the plans, the course of the battle and the pursuit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–42"
+              }
+            ]
           }
         ]
       }
@@ -17678,215 +17938,596 @@
         "title": "Blücher von Wahlstatt, Gebhard Leberecht Fürst (Hans Haussherr, NDB 2, 1955; von Meerheimb, ADB 2, 1875)",
         "url": "https://www.deutsche-biographie.de/sfz35354.html",
         "publisher": "Neue Deutsche Biographie and Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Lützen the Allies retreated through Dresden; the Russians fell back to the Spree, and the Prussians rejoined them at Bautzen. Napoleon entered Dresden on 8 May and spent over a week reorganising his forces, sending Eugène to Italy and dividing the armies between himself and Ney.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Lützen the Allies retreated through Dresden and took up a position on the right bank of the Spree near Bautzen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "p. 52"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon reached Dresden, crossed the Elbe there, and sent Eugène to hold Italy.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 44–48"
+              }
+            ]
+          },
+          {
+            "text": "Ney, with Lauriston, Reynier, Victor and Sébastiani, was meanwhile sent towards Torgau and Wittenberg as a threat to Berlin.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 48"
+              },
+              {
+                "source": 5,
+                "locator": "p. 51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Saxony had returned to the French alliance, and Austria was preparing armed mediation. Bülow's Prussian corps covered Berlin, and Napoleon set up his base at Dresden for operations against both the main Allied army and Berlin. On the eve of the battle Napoleon wrote to the Emperor Francis warning him not to sacrifice three years' friendship, and instructed Caulaincourt to seek direct talks with Alexander I, to whom he would rather make concessions than to Austria, which, he wrote, had played false under the guise of mediation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Saxony had returned to the French alliance, and Austria, despite friendly words, meant to recover part of her lost provinces.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 41"
+              },
+              {
+                "source": 5,
+                "locator": "p. 45"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the eve of the battle Napoleon wrote to the Emperor Francis warning him not to sacrifice three years’ friendship.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 382–383"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 382–383"
+            "text": "He told Caulaincourt that he would rather make sacrifices to Alexander and the King of Prussia than to Austria, which had betrayed the alliance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 46"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 382–383"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "On 18 May Napoleon set out for Bautzen to seek a decisive battle. He would attack the Allied front on 20 May; on the 21st Ney, coming from the north, would strike their flank and rear, cut their communications and push them toward the Erzgebirge. The Fondation Napoléon timeline describes the plan as an attempt to repeat Friedland.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon balanced for days between a march on Berlin and a battle, and not until 17 May was he sure that the Allies would stand on the Spree.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 53"
+              },
+              {
+                "source": 5,
+                "locator": "p. 55"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His plan was to attack the Allies in front on 20 May while Ney moved round their right on to their rear and their only line of retreat.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "p. 67"
+              }
+            ]
+          },
+          {
+            "text": "The timeline says the tactics should have produced a second Friedland.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Allies held a position on the Spree around Bautzen, east of Dresden. Ney's approach from the north led toward Preititz, behind the Allied right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allied left leaned on the foothills of the Lusatian mountains and their right on the Malschwitz ponds, with Bautzen as a redoubt in the first line.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 62"
+              }
+            ]
+          },
+          {
+            "text": "The position had only one outlet for retreat, through Wurschen and Hochkirch, because neutral Bohemia lay on its left.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 62"
+              }
+            ]
+          },
+          {
+            "text": "The second Allied line, eight miles long, was prepared for artillery, and Ney’s approach from the north led towards Preititz, behind the Allied right.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 68–69"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon commanded the main army in person; Ney led the northern wing. Wittgenstein commanded the Allies, who were far superior in cavalry although Napoleon had the larger army; Barclay replaced Wittgenstein on 29 May. The Prussian army under Blücher, with Gneisenau on his staff, fought under Russian supreme command; the Allgemeine Deutsche Biographie notes that at Bautzen Blücher commanded the Allied right wing. Figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon commanded the main army in person and Ney the northern wing, with Lauriston and Reynier under him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 58"
+              },
+              {
+                "source": 5,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Wittgenstein led the Allies, who were superior in cavalry, and Barclay soon replaced him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Prussian army fought under Russian supreme command, and at Bautzen Blücher commanded the Allied right wing, with Gneisenau on his staff.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 2 (1955), pp. 317–319"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 727–733"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge gives Napoleon nearly a hundred and fifty thousand men and the Allies a hundred and ten thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Napoleon first ordered Ney to send two of his corps toward Berlin, then countermanded the order and summoned all of Ney's forces to Bautzen; the new instructions arrived too late to bring them all together.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s orders to Ney varied from hour to hour, first towards Berlin and then towards Bautzen, and Ney’s columns were delayed by low, wooded and marshy country.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 53"
+              },
+              {
+                "source": 5,
+                "locator": "p. 58"
+              }
+            ]
+          },
+          {
+            "text": "On 19 May Barclay and Yorck went out against Lauriston and surprised Bertrand’s Italian division under Peyri.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 59"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 20 May Napoleon's preliminary attack on the Spree succeeded; his bulletin calls that day's fighting only the prelude to the battle of Wurschen. On 21 May Ney reached Preititz but let himself be drawn into an inconclusive fight with the Allied right wing; the timeline says he attacked the Allied centre instead of the crumbling right. In the bulletin's account Ney took Preititz at ten in the morning and was driven back when the Allied reserves came in, while Napoleon, wheeling the Guard, Latour-Maubourg's cavalry and a mass of guns to the left, struck the flank of the Russian centre and at three in the afternoon announced the battle won. The limited reach of Ney's outflanking movement and the Allies' superior cavalry let them break off and retreat eastward from 4 p.m.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "About noon on 20 May the French opened the attack, crossed the Spree, and took Bautzen by six, and Napoleon’s bulletin calls that day only the prelude to the battle of Wurschen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 64–66"
+              },
+              {
+                "source": 3,
+                "locator": "p. 384"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the morning of 21 May Napoleon ordered Ney to be at Preititz by eleven, promising a general attack as soon as he was engaged there.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 68"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 383–385"
+            "text": "In the bulletin’s account Ney carried Preititz at ten and was driven back when the Allied reserves came in, while Napoleon wheeled the Guard, Latour-Maubourg’s cavalry and a mass of guns against the flank of the Russian centre.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 384"
+              }
+            ]
+          },
+          {
+            "text": "Dodge has Ney take Preititz but then halt on the hills north of Klein Bautzen, while Marmont, Soult and Bertrand attacked the centre.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 73–74"
+              }
+            ]
+          },
+          {
+            "text": "By three o’clock the emperor announced the battle won, and soon after the Allies withdrew, the Russians through Hochkirch and the Prussians down the Wurschen road.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 76"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 384–385"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon's plan depended on Ney driving deep behind the Allies; Ney turned toward the fighting instead. The Allies chose to retreat in time rather than risk envelopment.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s pencilled order to Ney did not tell him to cut the Allied retreat, and Dodge holds Napoleon at fault for so partial an order.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 71–72"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Jomini, Ney’s chief of staff, urged him to march on the steeples of Hochkirch, but Ney did not.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 71"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
+          },
+          {
+            "text": "The Allies chose to retire in good order rather than risk envelopment.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 76"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Ney's halt around Preititz decided the outcome: the envelopment never closed, and the Allies escaped.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Ney’s halt around Preititz decided the outcome: the envelopment never closed, and the Allies escaped.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 73"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French won the field again, at heavier cost than the Allies. The timeline quotes the Saxon officer Baron von Odeleben describing the Allied retreat as a masterpiece of tactics. Duroc was mortally wounded on 22 May. The Allies crossed the Katzbach on 26 May and turned south to protect Silesia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French took no prisoners and only a few dismounted guns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 78"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge quotes Berndt’s figures of twenty thousand French and thirteen thousand five hundred Allied losses.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 78"
+              }
+            ]
+          },
+          {
+            "text": "The timeline quotes the Saxon officer Odeleben calling the Allied retreat a masterpiece of tactics.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "During the pursuit a cannon ball mortally wounded Duroc, the Grand Marshal of the Palace, and he died twelve hours later.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 81"
+              },
+              {
+                "source": 3,
+                "locator": "p. 385"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "On 4 June both sides accepted the armistice of Pläswitz, later extended to 10 August. Napoleon counted on rebuilding his cavalry; the Allies used the pause to bring in the Prussian Landwehr and, at Reichenbach, to agree that Austria would enter the war if Napoleon rejected its terms. Austria declared war on 12 August. Blücher then received command of the new Army of Silesia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon accepted an armistice that lasted from 4 June until 16 August, giving as his reasons his want of cavalry and the hostile position of Austria.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 80"
+              },
+              {
+                "source": 5,
+                "locator": "p. 86"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Allies used the pause to arm, and the Allgemeine Deutsche Biographie writes that Prussia’s new formations were completed beyond every expectation.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 727–733"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At Trachenberg the Allies agreed on three armies, and Blücher received the Army of Silesia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 4,
+                "locator": "NDB 2 (1955), pp. 317–319"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An envelopment depends on subordinates who understand the intent; orders changed late may not reach their recipients in time; a victory without pursuit leaves the enemy free to recover.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "An envelopment depends on subordinates who understand the intent, and a victory without cavalry or pursuit leaves the enemy free to recover.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 71"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 77–78"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Fondation Napoléon timeline calls the armistice Napoleon's great mistake, arguing that he could have pressed his advantage; Britannica stresses that his offensive had spent its force and his army lacked ammunition, supplies and cavalry. The Prussian biographies agree that the armistice served the Allies better: the Allgemeine Deutsche Biographie writes that Blücher and Gneisenau condemned it at the time, fearing a dishonourable peace, but that events proved it far more useful to Prussia than to Napoleon. The Neue Deutsche Biographie calls Lützen and Bautzen honourable defeats. Ney's conduct is described differently: Britannica says he was drawn into an inconclusive encounter, the timeline that he attacked the wrong part of the line, while Napoleon's bulletin praises him and gives the decisive role to the Emperor's own flank attack. Napoleon's account names the battle after Wurschen rather than Bautzen. Figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The timeline calls the armistice Napoleon’s great mistake, and Dodge perhaps the most grievous error of his life.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 91"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Allgemeine Deutsche Biographie writes that Blücher and Gneisenau condemned the armistice, fearing a dishonourable peace, but that events proved it far more useful to Prussia than to Napoleon.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 727–733"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Neue Deutsche Biographie calls Lützen and Bautzen honourable defeats.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 2 (1955), pp. 317–319"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 383–385"
+            "text": "The timeline says Ney attacked the Allied centre instead of its crumbling right, while Dodge thinks Ney less at fault than Napoleon, whose order was ill communicated.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 72–73"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon’s bulletin names the battle after Wurschen and claims the retreat became a flight, a claim Dodge rejects.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 384"
+              },
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of the 1813 campaign gives the plan and the course of the battle, and the Fondation Napoléon's 1813 timeline the debate over Ney and the armistice. Hourtoulle's biography of Ney notes his command at Bautzen. The Corsican, R. M. Johnston's compilation of Napoleon's letters and bulletins, gives his diplomacy on the eve of battle and his bulletin's account of it. The Neue Deutsche Biographie and Allgemeine Deutsche Biographie articles on Blücher, in German, give the Prussian view of the battle and the armistice.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge’s Napoleon, read for the diagram, gives the plans, the orders to Ney and the course of the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 44–91"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Fondation Napoléon’s timeline of the campaign gives the debate over Ney and the armistice, and Hourtoulle’s biography Ney’s command.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Corsican, R. M. Johnston’s compilation of Napoleon’s letters and bulletins, gives his diplomacy and his bulletin’s account.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 382–385"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The German biographies of Blücher give the Prussian view of the battle and the armistice.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 2 (1955), pp. 317–319"
+              },
+              {
+                "source": 4,
+                "locator": "ADB 2 (1875), pp. 727–733"
+              }
+            ]
           }
         ]
       }
@@ -17967,224 +18608,694 @@
         "title": "Wellington, Arthur Wellesley, lord (1769–1852), général anglais — Guillaume de Bertier de Sauvigny, Dictionnaire Napoléon (1999)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/wellington-arthur-wellesley-lord-1769-1852-general-anglais/",
         "publisher": "Fondation Napoléon"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the failure at Burgos Wellington wintered in Portugal. Bertier de Sauvigny notes that Napoleon, rebuilding his army after Russia, had drawn heavily on the troops in Spain. In May 1813 Wellington advanced with Hill south of the Douro, while Graham's larger column crossed the rugged country north of it to turn King Joseph's right. Joseph fell back behind the Pisuerga, blew up the castle of Burgos and retired behind the Ebro; Wellington turned his right again near the source of the Ebro, and Joseph stood behind the Zadorra in front of Vitoria.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the failure at Burgos Wellington wintered in Portugal, and Bertier de Sauvigny notes that Napoleon, rebuilding his army after Russia, had drawn heavily on the troops in Spain.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 727"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In May 1813 Wellington advanced with Hill south of the Douro, while Graham’s larger column crossed the rugged country north of it to turn King Joseph’s right.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 5,
+                "locator": "p. 734"
+              }
+            ]
+          },
+          {
+            "text": "Joseph fell back behind the Pisuerga, blew up the castle of Burgos and retired behind the Ebro.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 5,
+                "locator": "p. 736"
+              }
+            ]
+          },
+          {
+            "text": "Wellington turned his right again near the source of the Ebro, and Joseph stood behind the Zadorra in front of Vitoria.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 738–740"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Joseph was retreating with his court, his ministers, Spanish families who had served him, a treasure convoy and the plunder of six years, including pictures from the royal palace in Madrid. Oman thinks the wish to save these convoys weighed more with him than the hope that Clausel, marching from Pamplona, would join him in time. Jourdan, his chief of staff, later argued that retreating into the mountains without a battle would have starved the army and exposed the King to a charge of cowardice.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "Joseph was retreating with his court, his ministers, Spanish families who had served him, a treasure convoy and the plunder of six years, including pictures from the royal palace in Madrid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 386"
+              },
+              {
+                "source": 5,
+                "locator": "p. 740"
+              }
+            ]
+          },
+          {
+            "text": "Oman thinks the wish to save these convoys weighed more with him than the hope that Clausel, marching from Pamplona, would join him in time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 386"
+              }
+            ]
+          },
+          {
+            "text": "Jourdan, his chief of staff, later argued that retreating into the mountains without a battle would have starved the army and exposed the King to a charge of cowardice.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 388"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wellington meant to attack before Clausel arrived and to cut the great road from Vitoria to Bayonne, the French army's road home; Oman reads his orders as an attempt to surround a large part of the French army. Joseph and Jourdan meant to hold the Zadorra and the road until Clausel came and the convoys were away. Jourdan expected Wellington to keep turning their right toward Bilbao rather than attack, and to be unable to fight before the 22nd.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "Wellington meant to attack before Clausel arrived and to cut the great road from Vitoria to Bayonne, the French army’s road home.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 395–396"
+              },
+              {
+                "source": 5,
+                "locator": "p. 741"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "Oman reads his orders as an attempt to surround and destroy a large part of the French army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 447"
+              }
+            ]
+          },
+          {
+            "text": "Joseph and Jourdan meant to hold the Zadorra and the road until Clausel came and the convoys were away.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 386"
+              },
+              {
+                "source": 0,
+                "locator": "p. 398"
+              }
+            ]
+          },
+          {
+            "text": "Jourdan expected Wellington to keep turning their right toward Bilbao rather than attack, and to be unable to fight before the 22nd.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 387–388"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The basin of Vitoria is about twelve miles long and seven wide, ringed by mountains and crossed on its north and west by the twisting Zadorra. The city stands at the north end. The great road to France leaves the basin to the north-east; the only other road east, to Pamplona by Salvatierra, was narrow and steep. Britannica says the river's bridges were lightly held; Oman says none of them had been broken and some were not even watched.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Oman describes the plain of Vitoria as about twelve miles long and six to eight wide, ringed by hills and drained on its north-eastern side by the twisting Zadorra.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 384"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "The city stands in its northern part, and the great road to France leaves the plain to the north-east.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 384"
+              }
+            ]
+          },
+          {
+            "text": "The only other road east, to Pamplona by Salvatierra, was narrow, ill repaired and steep.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 385"
+              }
+            ]
+          },
+          {
+            "text": "Not one of the eleven bridges between Durana and Nanclares was blown up, Oman writes, and Kempt found the bridge of Tres Puentes unwatched.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 391"
+              },
+              {
+                "source": 0,
+                "locator": "p. 407"
+              },
+              {
+                "source": 5,
+                "locator": "p. 741"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Wellington led a British, Portuguese and Spanish army, with the Spanish divisions of Morillo and Longa engaged. The French were three armies under one command: the Army of the South under Gazan, the Army of the Centre under D'Erlon, and the Army of Portugal under Reille, with King Joseph in command and Marshal Jourdan as his chief of staff. Joseph had sent Maucune's division away that morning to escort a convoy. Britannica and Oman give somewhat different strengths, and the figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Wellington led a British, Portuguese and Spanish army, with the Spanish divisions of Morillo and Longa engaged.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 400"
+              },
+              {
+                "source": 0,
+                "locator": "p. 405"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "The French were three armies under one command: the Army of the South under Gazan, the Army of the Centre under D’Erlon, and the Army of Portugal under Reille, with King Joseph in command and Marshal Jourdan as his chief of staff.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 387"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 740–741"
+              }
+            ]
+          },
+          {
+            "text": "Joseph had sent Maucune’s division away that morning to escort a convoy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 386"
+              },
+              {
+                "source": 5,
+                "locator": "p. 740"
+              }
+            ]
+          },
+          {
+            "text": "The sources give somewhat different strengths, and the figures are not repeated here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 394"
+              },
+              {
+                "source": 5,
+                "locator": "p. 735"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The French were drawn up in three lines facing west, toward the Bayas, with the Army of the South in front, D'Erlon behind it and Reille near the city guarding the bridges on the north. Oman judges the line badly placed: it assumed an attack from the west, left three miles of the river between Reille and Gazan unguarded, and left every bridge standing. Wellington divided his army into four columns: Hill on the right through the defile of La Puebla, two columns in the centre toward the bridges of Nanclares and Mendoza, and Graham on the left from Murguia against the northern bridges and the road to France.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "The French were drawn up in three lines facing west, toward the Bayas, with the Army of the South in front, D’Erlon behind it and Reille near the city guarding the bridges on the north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 387"
+              },
+              {
+                "source": 0,
+                "locator": "p. 392"
+              }
+            ]
+          },
+          {
+            "text": "Oman judges the dispositions very faulty: the line assumed an attack from the west, the front was too long for the army, and every bridge was left standing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 390–391"
+              }
+            ]
+          },
+          {
+            "text": "Wellington divided his army into four columns: Hill on the right through the defile of La Puebla, two columns in the centre toward the bridges of Nanclares and Mendoza, and Graham on the left from Murguia against the northern bridges and the road to France.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 395–396"
+              },
+              {
+                "source": 5,
+                "locator": "p. 741"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The battle began at about eight on 21 June, when Hill crossed the Zadorra below La Puebla and Morillo's Spaniards and Cadogan's 71st fought their way along the heights above the French left. In the centre a Spanish peasant guided Kempt's brigade to the unwatched bridge of Tres Puentes, and Picton's 3rd Division, followed by the one brigade of Dalhousie's 7th that had arrived, crossed at Mendoza and struck the French right-centre at Ariñez. The French line gave way, re-formed nearer the city and then broke. In the north Graham took Gamarra Mayor while Longa cut the great road at Durana. By evening the French were in flight toward Pamplona.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "About eight on 21 June Hill crossed the Zadorra below La Puebla, and Morillo’s Spaniards and Cadogan’s brigade fought their way along the heights above the French left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 399–401"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "In the centre a Spanish peasant guided Kempt’s brigade to the unwatched bridge of Tres Puentes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 407"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Picton, followed by the one brigade of Dalhousie’s column that had arrived, crossed at Mendoza and struck the French right-centre at Ariñez.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 410"
+              },
+              {
+                "source": 0,
+                "locator": "p. 418"
+              },
+              {
+                "source": 5,
+                "locator": "p. 742"
+              }
+            ]
+          },
+          {
+            "text": "The French line gave way, re-formed nearer the city and then broke.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 414"
+              },
+              {
+                "source": 5,
+                "locator": "p. 742"
+              }
+            ]
+          },
+          {
+            "text": "In the north Graham attacked Gamarra Mayor while Longa cut the great road at Durana.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 405"
+              },
+              {
+                "source": 0,
+                "locator": "p. 427"
+              }
+            ]
+          },
+          {
+            "text": "By evening the French were in flight toward Pamplona.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 427"
+              },
+              {
+                "source": 5,
+                "locator": "p. 743"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Joseph decided to stand at Vitoria rather than retreat to the pass of Salinas or toward Pamplona. Wellington chose a battle of converging columns over a field larger than any his army had fought on, a plan that depended on all four arriving in time. Graham, told to regulate his movements by the columns on his right, attacked at only one point; Oman suggests his failing eyesight explains his caution. Dalhousie's column lost its way over Monte Arrato, only one of its brigades arrived in time, and Picton, who had long been waiting for it, led the attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "Joseph decided to stand at Vitoria rather than retreat to the pass of Salinas or toward Pamplona.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 388–389"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "Wellington chose a battle of converging columns over defiles and rough country, a plan that depended on all of them arriving in time.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 447"
+              }
+            ]
+          },
+          {
+            "text": "Graham, told to regulate his movements by the columns on his right, attacked at only one point, and Oman suggests that his failing eyesight explains his caution.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 396"
+              },
+              {
+                "source": 0,
+                "locator": "p. 449"
+              }
+            ]
+          },
+          {
+            "text": "Dalhousie’s column, crossing Monte Arrato by peasants’ tracks, was late, and Picton, who had long been waiting for orders, led the attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 395"
+              },
+              {
+                "source": 0,
+                "locator": "p. 410"
+              },
+              {
+                "source": 0,
+                "locator": "p. 447"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The decisive blow was Picton's attack at Ariñez, which broke the French centre while Gazan's reserves had been drawn away to their left against Hill. Once Longa and Graham held the road to Bayonne, the French had only the bad road to Pamplona, and the guns and wagons jammed behind the city. Oman counts only two guns of all Joseph's artillery saved that day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "The decisive blow, Oman writes, was Picton’s attack at Ariñez, which broke the French centre.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 418"
+              },
+              {
+                "source": 5,
+                "locator": "p. 742"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Once Longa and Graham held the road to Bayonne, the French had only the road to Pamplona, and the guns and wagons jammed behind the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 427"
+              },
+              {
+                "source": 5,
+                "locator": "p. 742"
+              }
+            ]
+          },
+          {
+            "text": "Oman counts only two guns of all Joseph’s artillery saved that day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 442"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Joseph's army was routed and escaped toward Pamplona, leaving its artillery, baggage, treasure and the King's own carriages. Within days Madrid was evacuated, and apart from a few garrisons and Suchet's troops in the east, the French withdrew across the Pyrenees into France.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Joseph’s army was routed and escaped toward Pamplona, leaving its artillery, baggage, treasure and the King’s own carriages.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 442"
+              },
+              {
+                "source": 5,
+                "locator": "p. 743"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
-          },
-          {
-            "source": 1
+            "text": "Within a few days, the 1911 Britannica writes, Madrid was evacuated, and apart from a few garrisons and Suchet’s troops in the east the French withdrew across the Pyrenees into France.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The plunder cost Wellington the pursuit. Longford writes that the prize was too much for the victors, who let the French escape into the Pyrenees, and that Wellington called his drunken troops the scum of the earth; Oman describes a night of looting and an auction among the wrecked convoy, and says only a twentieth of the French war chest was recovered. Longford adds that Vitoria gave impetus to the European alliance against Napoleon. The 1911 Britannica judges the Peninsula practically free, though the war was far from over, and Oman notes that the escape of most of the French army made the battles of the Pyrenees possible.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The plunder cost Wellington the pursuit: Oman describes a night of looting and an auction among the wrecked convoy, and says only a twentieth of the French war chest was recovered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 444–445"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "Dodge writes that most of the plunder fell into improper hands and that proper pursuit could have destroyed the wreck of the French army.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 743"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica judges the Peninsula practically free, though the war was far from over.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
+          },
+          {
+            "text": "Oman notes that the escape of most of the French army made the battles of the Pyrenees possible.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 450"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Vitoria shows strategy winning a battle that tactics only partly completed. Wellington's march, turning each French position in turn, brought the French to fight in a place and a posture he had chosen. On the day, a plan of four converging columns over broken country made every part depend on the slowest, and the officers he trusted with two of them did not match it. A defending army that leaves its bridges intact and its flank unwatched invites exactly such a plan.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "Wellington’s march, turning each French position in turn, brought the French to fight in a place and a posture he had chosen.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 738–741"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "On the day, a plan of four converging columns over broken country made every part depend on the slowest, and the officers he trusted with two of them did not match it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 447–449"
+              }
+            ]
+          },
+          {
+            "text": "A defending army that leaves its bridges intact and its flank unwatched invites exactly such a plan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 390–391"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources do not agree on whom Wellington beat. Britannica's article on the battle names King Joseph as the French commander, its article on the Peninsular War speaks of the defeat of Marshal Jourdan, and the Fondation Napoléon's biography of Wellington names Marmont, who had been wounded at Salamanca the year before. Oman shows Joseph in command with Jourdan as his chief of staff, ill on the eve of battle. Critics of the French choice to stand also differ: Napier would have retreated on Pamplona and Saragossa, Belmas would have held the pass of Salinas, and Oman finds faults in both. Oman blames Graham, Dalhousie and, in part, Wellington's choice of Dalhousie for a victory less complete than the plan allowed.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The sources do not agree on whom Wellington beat: the 1911 Britannica names King Joseph, and the Fondation Napoléon’s biography of Wellington names Marmont, who had been wounded at Salamanca the year before.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman shows Joseph in command with Jourdan as his chief of staff, laid up with a fever on the eve of battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 387"
+              },
+              {
+                "source": 0,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 384–412"
+            "text": "Critics of the French choice to stand also differ: Napier would have retreated on Pamplona and Saragossa, Belmas would have held the pass of Salinas, and Oman finds faults in both.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 389"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 413–450"
+            "text": "Oman blames Graham, Dalhousie and, in part, Wellington’s choice of Dalhousie for a victory less complete than the plan allowed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 447–449"
+              }
+            ]
+          },
+          {
+            "text": "Dodge calls Joseph a mediocre man who chose a middle defensive course.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 736"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's sixth volume gives the battle and the rout in two chapters, from Wellington's orders, the French reports and many British memoirs. The 1911 Britannica article by Charles Walker Robinson gives the march to Vitoria and its results, and Britannica's article on the battle a short account. Elizabeth Longford's biography of Wellington in Britannica and Guillaume de Bertier de Sauvigny's for the Fondation Napoléon place it in his career.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 384–450"
+            "text": "Oman’s sixth volume gives the battle and the rout in two chapters, from Wellington’s orders, the French reports and many British memoirs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 384–450"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica article by Charles Walker Robinson gives the march to Vitoria and its results.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge’s Napoleon, read for the diagram, gives the march, the battle and the loss of the train.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 733–744"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Guillaume de Bertier de Sauvigny’s biography for the Fondation Napoléon places the battle in Wellington’s career.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -18268,259 +19379,660 @@
       },
       {
         "title": "Napoleon's Marshals (R. P. Dunn-Pattison, London: Methuen, 1909)",
-        "url": "https://archive.org/details/napoleonsmarshal34400gut",
-        "publisher": "Internet Archive (Project Gutenberg text)"
+        "url": "https://archive.org/details/napoleonsmarshal00dunnuoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The armistice of the summer of 1813 ended in mid-August with Austria in the coalition. Napoleon held the line of the Elbe and divided his forces into several armies. At Trachenberg the allies had agreed that no army would risk a decisive battle where Napoleon commanded in person, and that they would attack the armies he did not command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 3–5"
+            "text": "The armistice of the summer of 1813 ended in mid-August with Austria in the coalition, and Napoleon held the line of the Elbe with his forces divided into several armies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 3–5"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "§ 47"
+            "text": "At Trachenberg the Allies had agreed that no army would risk a decisive battle where Napoleon commanded in person, and that they would attack the armies he did not command.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 4–5"
+              },
+              {
+                "source": 5,
+                "locator": "p. 87"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon expected the capture of Berlin to have a great moral effect and, Keefe says, to drive Prussia out of the coalition. The Allied Army of the North that covered the city was commanded by Bernadotte, crown prince of Sweden and once his marshal; the 1911 Britannica says Napoleon, knowing him well, thought Oudinot a match for him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "p. 6"
+            "text": "Napoleon expected the capture of Berlin to have a great moral effect and, Keefe says, to drive Prussia out of the coalition.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 6"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "§ 47"
+            "text": "The Allied Army of the North that covered the city was commanded by Bernadotte, crown prince of Sweden and once his marshal.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230"
+              },
+              {
+                "source": 5,
+                "locator": "p. 87"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica says Napoleon, knowing him well, thought Oudinot a match for him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Oudinot was to march on Berlin with three corps and a cavalry corps while Girard came from Magdeburg and Davout from Hamburg. In five letters of 11–18 August Napoleon told him to assemble at Baruth and advance with his corps within supporting distance of each other. Bernadotte's task was to cover Berlin; Keefe says that when his outposts were driven in on 21 August he wanted to fall back past the city, and that Bülow refused to give it up without a fight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 7–11"
+            "text": "Oudinot was to march on Berlin with three corps and a cavalry corps while Girard came from Magdeburg and Davout from Hamburg.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 7–8"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 258–259"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 258–259"
+            "text": "In five letters of 11–18 August Napoleon told him to assemble at Baruth and advance with his corps within supporting distance of each other.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 8–9"
+              },
+              {
+                "source": 0,
+                "locator": "p. 259"
+              }
+            ]
+          },
+          {
+            "text": "Keefe says that when Bernadotte’s outposts were driven in on 21 August he wanted to fall back past Berlin, and that Bülow refused to give the city up without a fight.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 10–11"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The approach from the south ran through thick woods cut by streams, marshes and drainage ditches, with few lateral roads between the columns. The first open ground where they could unite was the line from Ahrensdorf through Gross Beeren to Blankenfelde, north of the forest, and that was where the Prussians stood. Oudinot's memoir describes ground on which dispersion was almost inevitable. It rained heavily on the 23rd.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 259–261"
+            "text": "The approach from the south ran through thick woods cut by streams, marshes and drainage ditches, with few lateral roads between the columns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 259"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 13–14"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 13–14"
+            "text": "The first open ground where the columns could unite was the line from Ahrensdorf through Gross Beeren to Blankenfelde, north of the forest, and that was where the Prussians stood.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 229–230"
+            "text": "Oudinot’s memoir describes ground on which dispersion was almost inevitable.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 229"
+              }
+            ]
+          },
+          {
+            "text": "It rained heavily on the 23rd.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 260–261"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Oudinot commanded the army while keeping command of his own XII Corps; Keefe finds no evidence of an army staff and assumes his corps staff served both. Bertrand led the IV Corps and Reynier the VII, which included a Saxon division; the cavalry was divided among the corps. Oudinot's memoir says half the army was foreign, Italians and Saxons. Bernadotte's army included Bülow's and Tauentzien's Prussian corps, Russians and his Swedes, whom he was reluctant to commit. The sources give figures that differ; they are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 10–14"
+            "text": "Oudinot commanded the army while keeping command of his own XII Corps, and Keefe finds no evidence of an army staff and assumes his corps staff served both.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 11–12"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 229"
+            "text": "Bertrand led the IV Corps and Reynier the VII, which included a Saxon division, and the cavalry was divided among the corps.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 10–13"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "p. 263"
+            "text": "Oudinot’s memoir says half the army was foreign, Italians and Saxons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 229"
+              }
+            ]
+          },
+          {
+            "text": "Bernadotte’s army included Bülow’s and Tauentzien’s Prussian corps, Russians, and his Swedes, whom he was reluctant to commit.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 10–11"
+              },
+              {
+                "source": 0,
+                "locator": "p. 263"
+              }
+            ]
+          },
+          {
+            "text": "The sources give figures that differ; they are not repeated here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 263"
+              },
+              {
+                "source": 1,
+                "locator": "p. 10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the 23rd the three columns advanced on separate roads: Bertrand on the right toward Blankenfelde, Reynier in the centre toward Gross Beeren and Oudinot with the XII Corps on the left toward Ahrensdorf. Tauentzien held a position south of Blankenfelde; Bülow's corps lay to the north of Gross Beeren.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 259–260"
+            "text": "On the 23rd the three columns advanced on separate roads: Bertrand on the right toward Blankenfelde, Reynier in the centre toward Gross Beeren, and Oudinot with the XII Corps on the left toward Ahrensdorf.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 259–260"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 14–15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 11, 14–15"
+            "text": "Tauentzien held a position south of Blankenfelde, and Bülow’s corps lay to the north of Gross Beeren.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 259–260"
+              },
+              {
+                "source": 1,
+                "locator": "p. 11"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In the morning Bertrand attacked Tauentzien but could not get his men out of the wood under Prussian artillery fire, and by the early afternoon he stood still, expecting Reynier's advance to turn the position. About 3 p.m. Reynier took Gross Beeren, which was weakly held, and began to bivouac. Bülow attacked in the early evening through the rain: after an artillery duel Borstell's and Krafft's divisions stormed the village and the windmill height, the Saxons broke and Durutte's division gave way with them, and Reynier covered his retreat with Lecoq's division. The XII Corps reached Ahrensdorf only that evening, and a confused cavalry fight followed in the dark.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 260–262"
+            "text": "In the morning Bertrand attacked Tauentzien but could not get his men out of the wood under Prussian artillery fire, and by the early afternoon he stood still, expecting Reynier’s advance to turn the position.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 260"
+              },
+              {
+                "source": 1,
+                "locator": "p. 15"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 15–16"
+            "text": "About 3 p.m. Reynier took Gross Beeren, which was weakly held, and began to bivouac.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 260"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 15–16"
+              }
+            ]
+          },
+          {
+            "text": "Bülow attacked in the early evening through the rain: after an artillery duel Borstell’s and Krafft’s divisions stormed the village and the windmill height.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 260–261"
+              },
+              {
+                "source": 1,
+                "locator": "p. 16"
+              }
+            ]
+          },
+          {
+            "text": "The Saxons broke and Durutte’s division gave way with them, and Reynier covered his retreat with Lecoq’s division.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 261–262"
+              }
+            ]
+          },
+          {
+            "text": "The XII Corps reached Ahrensdorf only that evening, and a confused cavalry fight followed in the dark.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 262"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Oudinot advanced in three columns without an advance guard or a cavalry screen and marched with his own corps, out of touch with his right; Reynier chose to halt in Gross Beeren as if the day's fighting were over; Bülow attacked at once instead of waiting for support; Bernadotte, Petre says, refused to commit his Swedes. Oudinot's memoir gives a different account of his orders: his lieutenants were to converge on Gross Beeren and wait for him, and Reynier went beyond them.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 11–13"
+            "text": "Oudinot advanced in three columns without an advance guard or a cavalry screen and marched with his own corps, out of touch with his right.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 11–13"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 261–263"
+            "text": "Reynier chose to halt in Gross Beeren as if the day’s fighting were over, and Bülow attacked at once instead of waiting for support.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 261–262"
+              },
+              {
+                "source": 1,
+                "locator": "p. 16"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 230–231"
+            "text": "Bernadotte, Petre says, refused to commit his Swedes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 263"
+              }
+            ]
+          },
+          {
+            "text": "Oudinot’s memoir gives a different account of his orders: his lieutenants were to converge on Gross Beeren and wait for him, and Reynier went beyond them.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 230–231"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The storming of Gross Beeren and the windmill height in the evening rain broke Reynier's corps while Bertrand stood fast at Blankenfelde and the XII Corps was still in the forest; only the centre column had debouched, opposite the strongest part of the enemy's line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 261–263"
+            "text": "The storming of Gross Beeren and the windmill height in the evening rain broke Reynier’s corps while Bertrand stood fast at Blankenfelde and the XII Corps was still in the forest.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 261–263"
+              },
+              {
+                "source": 1,
+                "locator": "p. 16"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 16"
+            "text": "Only the centre column had debouched, opposite the strongest part of the enemy’s line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Reynier fell back to his bivouac of the previous night. Told by Reynier that his corps could not renew the fight, Oudinot withdrew the army to its starting point and then toward Wittenberg, giving up the march on Berlin. Girard, left isolated, was beaten at Hagelberg, and Davout fell back. Petre says the losses were not heavy; figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 262–264"
+            "text": "Reynier fell back to his bivouac of the previous night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 262"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 16–17"
+            "text": "Told by Reynier that his corps could not renew the fight, Oudinot withdrew the army to its starting point and then toward Wittenberg, giving up the march on Berlin.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 262–263"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 16–17"
+              },
+              {
+                "source": 2,
+                "locator": "p. 232"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "p. 232"
+            "text": "Girard, left isolated, was beaten at Hagelberg, and Davout fell back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 264"
+              },
+              {
+                "source": 1,
+                "locator": "p. 17"
+              }
+            ]
+          },
+          {
+            "text": "Petre says the losses were not heavy; figures are not repeated here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 262"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Napoleon gave Ney command of the army but left Oudinot at the head of the XII Corps. Keefe writes that the defeat ended the belief that the French were invincible; the 1911 Britannica attributes the victory almost entirely to Bülow's leadership. Together with the defeats at Kulm and on the Katzbach the same week, it outweighed Napoleon's victory at Dresden.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 250, 264"
+            "text": "Napoleon gave Ney command of the army but left Oudinot at the head of the XII Corps.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 264"
+              },
+              {
+                "source": 5,
+                "locator": "p. 340"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "p. 17"
+            "text": "Keefe writes that the defeat ended the belief that the French were invincible.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 17"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1911 Britannica attributes the victory almost entirely to Bülow’s leadership.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 4, p. 795"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "§ 49"
+            "text": "Together with the defeats at Kulm and on the Katzbach the same week, it outweighed Napoleon’s victory at Dresden.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 231"
+              },
+              {
+                "source": 0,
+                "locator": "p. 250"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A converging advance through broken country depends on a commander, and a staff, able to bring the columns together before they meet the enemy; here three corps that could not support each other fought separate actions, and only one of them fought at all. The battle shows how a method that worked under Napoleon's own eye could fail one step down.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 17–19"
+            "text": "A converging advance through broken country depends on a commander, and a staff, able to bring the columns together before they meet the enemy.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 17–19"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 263–264"
+            "text": "Here three corps that could not support each other fought separate actions, and only one of them fought at all.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 263–264"
+              }
+            ]
+          },
+          {
+            "text": "The battle shows how a method that worked under Napoleon’s own eye could fail one step down.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 17–19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Petre, following Grouard, puts the blame entirely on Oudinot while faulting Napoleon for choosing him; Napoleon's order to Ney said Oudinot never attacked and let one corps fight alone. Keefe accepts that the guidance was adequate and places the failure in command and control: no army staff, no reconnaissance, no way to unite the columns. Oudinot's memoir, compiled from his widow's papers, blames Napoleon's plan, inexperienced and foreign troops, the ground and Reynier's pursuit, and quotes a kinder verdict from St Helena. On the allied side, Petre says Bernadotte held back to spare his Swedes, and Dunn-Pattison that he kept to the rear while his generals won. The sources' strengths and losses differ and are not repeated.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 263–264"
+            "text": "Petre, following Grouard, puts the blame entirely on Oudinot while faulting Napoleon for choosing him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 264"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 17–19"
+            "text": "Napoleon’s order to Ney said Oudinot never attacked and let one corps fight alone.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 264"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 229–232"
+            "text": "Keefe accepts that the guidance was adequate and places the failure in command and control: no army staff, no reconnaissance, no way to unite the columns.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 17–19"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "ch. IV"
+            "text": "Oudinot’s memoir, compiled from his widow’s papers, blames Napoleon’s plan, inexperienced and foreign troops, the ground and Reynier’s pursuit, and quotes a kinder verdict from St Helena.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 229–232"
+              }
+            ]
+          },
+          {
+            "text": "Dunn-Pattison judges that the battle proved Oudinot had no talent for independent command.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 340"
+              }
+            ]
+          },
+          {
+            "text": "On the Allied side, Petre says Bernadotte held back to spare his Swedes, and Dunn-Pattison that he kept to the rear while his generals won.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 263"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 87–88"
+              }
+            ]
+          },
+          {
+            "text": "The sources’ strengths and losses differ and are not repeated.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 262–263"
+              },
+              {
+                "source": 1,
+                "locator": "p. 10"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Petre's campaign history of 1912 and Keefe's staff-college monograph of 1994–95 give the operations; Oudinot's memoir gives his family's case; the 1911 Britannica's entries on Bülow and on the Napoleonic campaigns give the Prussian victory and its setting; Dunn-Pattison gives a hostile view of Bernadotte.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Petre’s campaign history of 1912 and Keefe’s staff-college monograph of 1994–95 give the operations.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 258–264"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 3–19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Oudinot’s memoir gives his family’s case.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 229–232"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The 1911 Britannica’s entries on Bülow and on the Napoleonic campaigns give the Prussian victory and its setting.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 4, p. 795"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230–231"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Dunn-Pattison gives a hostile view of Bernadotte.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 87–88"
+              }
+            ]
           }
         ]
       }
@@ -18616,262 +20128,668 @@
       },
       {
         "title": "Napoleon's Marshals (R. P. Dunn-Pattison, London: Methuen, 1909)",
-        "url": "https://archive.org/details/napoleonsmarshal34400gut",
-        "publisher": "Internet Archive (Project Gutenberg text)"
+        "url": "https://archive.org/details/napoleonsmarshal00dunnuoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "When the armistice ended, Napoleon advanced against Blücher's Army of Silesia, which drew back under the Trachenberg plan. On 23 August he hurried back toward Dresden, where Schwarzenberg was advancing, and left Macdonald in sole command of the Army of the Bober. Ney was to go with the Emperor in person, but took his III Corps with him; it had to be sent back under Souham, which delayed Macdonald's start.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 250–251"
+            "text": "When the armistice ended, Napoleon advanced against Blücher’s Army of Silesia, which drew back under the Trachenberg plan.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 20–21"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 20–23"
+            "text": "On 23 August he hurried back toward Dresden, where Schwarzenberg was advancing, and left Macdonald in sole command of the Army of the Bober.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 250–251"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 21–22"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "§ 48"
+            "text": "Ney was to go with the Emperor in person, but took his III Corps with him; it had to be sent back under Souham, which delayed Macdonald’s start.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 250–251"
+              },
+              {
+                "source": 1,
+                "locator": "p. 23"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon's instructions were to hold the Army of Silesia in check, keep it off his communications and away from Oudinot's march on Berlin, push Blücher back beyond Jauer and then take post on the Bober; if attacked by superior forces, Macdonald was to fall back behind the Queis. Keefe counts eighteen letters of guidance. Blücher, with Gneisenau and Müffling as his staff officers, commanded Prussians and Russians; the 1911 Britannica stresses his unrelenting energy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 256–257"
+            "text": "Napoleon’s instructions were to hold the Army of Silesia in check, keep it off his communications and away from Oudinot’s march on Berlin, push Blücher back beyond Jauer and then take post on the Bober.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 256–257"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 20–22"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 20–22"
+            "text": "If attacked by superior forces, Macdonald was to fall back behind the Queis, and Keefe counts eighteen letters of guidance.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 22"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Blücher, with Gneisenau and Müffling as his staff officers, commanded Prussians and Russians, and the 1911 Britannica stresses his unrelenting energy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 254"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 4, p. 90"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "On 26 August Macdonald decided to advance on Jauer, believing Blücher was on the defensive and would fall back toward Breslau. Blücher had decided to attack too, believing the French were standing behind the Katzbach. Each general thought the other on the defensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 251–252, 256"
+            "text": "On 26 August Macdonald decided to advance on Jauer, believing Blücher was on the defensive and would fall back toward Breslau.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–252"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 23–24"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 23–24"
+            "text": "Blücher had decided to attack too, believing the French were standing behind the Katzbach, so that each general thought the other on the defensive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–252"
+              },
+              {
+                "source": 1,
+                "locator": "p. 24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Katzbach, a small stream in dry weather but liable to sudden floods, runs north-east from Goldberg to Liegnitz; the Wütende Neisse, the 'raging' Neisse, joins it from the south. East of the Neisse a steep edge rises to an open plateau, with only one good road for guns. It had rained since the previous day, the streams were rising, and on both sides the infantry's muskets would hardly fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 251, 253"
+            "text": "The Katzbach, a small stream in dry weather but liable to sudden floods, runs north-east from Goldberg to Liegnitz, and the Wütende Neisse, the ‘raging’ Neisse, joins it from the south.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 251"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 24–25"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 24–25"
+            "text": "East of the Neisse a steep edge rises to an open plateau, with only one good road for guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 253"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 217–218"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 217–218"
+            "text": "It had rained since the previous day, the streams were rising, and on both sides the infantry’s muskets would hardly fire.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–253"
+              },
+              {
+                "source": 1,
+                "locator": "p. 26"
+              },
+              {
+                "source": 5,
+                "locator": "p. 192"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Macdonald handed his own XI Corps to Gérard so as to command the army, which Keefe commends; Souham led Ney's III Corps, Lauriston the V and Sébastiani the cavalry. Macdonald sent Puthod's division, and another, far to his right against a threat Petre calls largely imaginary. Blücher had Yorck's and Sacken's corps and Langeron's Russians. Petre and Keefe judge the two armies about equal; their figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 252, 257"
+            "text": "Macdonald handed his own XI Corps to Gérard so as to command the army, which Keefe commends.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 23–24"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 22–24"
+            "text": "Souham led Ney’s III Corps, Lauriston the V and Sébastiani the cavalry.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 23"
+              },
+              {
+                "source": 0,
+                "locator": "p. 252"
+              }
+            ]
+          },
+          {
+            "text": "Macdonald sent Puthod’s division, and another, far to his right against a threat Petre calls largely imaginary.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 252"
+              },
+              {
+                "source": 0,
+                "locator": "p. 257"
+              }
+            ]
+          },
+          {
+            "text": "Blücher had Yorck’s and Sacken’s corps and Langeron’s Russians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–252"
+              },
+              {
+                "source": 1,
+                "locator": "p. 24"
+              }
+            ]
+          },
+          {
+            "text": "Petre and Keefe judge the two armies about equal; their figures are not repeated here.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 251"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 22–24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Macdonald's orders sent the III Corps across the Katzbach below Kroitsch toward the Liegnitz–Jauer road, the XI Corps and Sébastiani across at Kroitsch and over the Neisse toward Jauer, and Lauriston from Goldberg on the left bank of the Neisse. Keefe calls it a manoeuvre against the enemy's rear spread over a wide front. Yorck and Sacken stood on the plateau, Langeron on the left bank of the Neisse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 252–253"
+            "text": "Macdonald’s orders sent the III Corps across the Katzbach below Kroitsch toward the Liegnitz–Jauer road, the XI Corps and Sébastiani across at Kroitsch and over the Neisse toward Jauer, and Lauriston from Goldberg on the left bank of the Neisse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 252–253"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 23–24"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 23–24"
+            "text": "Keefe calls it a manoeuvre against the enemy’s rear spread over a wide front.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 24"
+              }
+            ]
+          },
+          {
+            "text": "Yorck and Sacken stood on the plateau, Langeron on the left bank of the Neisse.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 252–253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The two armies met in the rain before Blücher's revised orders had gone out. South of the Neisse, Lauriston drove Langeron back. North of it, French cavalry and infantry climbed piecemeal to the plateau, mixed together on the narrow road, and the guns brought up behind them stuck in the mud. Blücher sent Yorck forward with the bayonet while Sacken struck the open French left; the French were driven down to the Neisse, now a torrent, and many drowned. Souham's corps arrived late and in the wrong place. In the evening Langeron and a Prussian brigade retook most of the ground Lauriston had won. The French retreated through the night over flooded streams, and Puthod's division, cut off, surrendered at Plagwitz on the 29th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 252–258"
+            "text": "The two armies met in the rain before Blücher’s revised orders had gone out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 253"
+              },
+              {
+                "source": 1,
+                "locator": "p. 25"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 25–28"
+            "text": "South of the Neisse, Lauriston drove Langeron back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 253–254"
+              },
+              {
+                "source": 1,
+                "locator": "p. 25"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 218–220"
+            "text": "North of it, French cavalry and infantry climbed piecemeal to the plateau, mixed together on the narrow road, and the guns brought up behind them stuck in the mud.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 254"
+              },
+              {
+                "source": 1,
+                "locator": "p. 26"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 218–219"
+              }
+            ]
+          },
+          {
+            "text": "Blücher sent Yorck forward with the bayonet while Sacken struck the open French left, and the French were driven down to the Neisse, now a torrent, where many drowned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 254–255"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 26–27"
+              }
+            ]
+          },
+          {
+            "text": "Souham’s corps arrived late and in the wrong place.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 254"
+              },
+              {
+                "source": 1,
+                "locator": "p. 27"
+              }
+            ]
+          },
+          {
+            "text": "In the evening Langeron and a Prussian brigade retook most of the ground Lauriston had won.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 255–256"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 27–28"
+              }
+            ]
+          },
+          {
+            "text": "The French retreated through the night over flooded streams, and Puthod’s division, cut off, surrendered at Plagwitz on the 29th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 256–258"
+              },
+              {
+                "source": 2,
+                "locator": "p. 220"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Macdonald chose to advance at all, though Petre reads Napoleon's instructions as prescribing a defensive role until the enemy attacked; he detached two divisions to his right; and, Keefe says, he refused Sébastiani's request to reconnoitre with the cavalry before advancing. Blücher, on the reconnaissance of Gneisenau and Müffling, attacked before the French could form on the plateau. Macdonald's own account says Souham never made his turning movement and Sébastiani took his whole cavalry and guns up the height against orders.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 254, 256–257"
+            "text": "Macdonald chose to advance at all, though Petre reads Napoleon’s instructions as prescribing a defensive role until the enemy attacked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 256–257"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 24–25"
+            "text": "He detached two divisions to his right, and, Keefe says, refused Sébastiani’s request to reconnoitre with the cavalry before advancing.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 257"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 24–25"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 217–218"
+            "text": "Blücher, on the reconnaissance of Gneisenau and Müffling, attacked before the French could form on the plateau.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 254"
+              }
+            ]
+          },
+          {
+            "text": "Macdonald’s own account says Souham never made his turning movement and Sébastiani took his whole cavalry and guns up the height against orders.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 217–219"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Yorck's and Sacken's attack on the French as they climbed to the plateau, before Souham's corps arrived and with the Neisse rising behind them, decided the day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 254–255"
-          },
-          {
-            "source": 1,
-            "locator": "pp. 26–28"
+            "text": "Yorck’s and Sacken’s attack on the French as they climbed to the plateau, before Souham’s corps arrived and with the Neisse rising behind them, decided the day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 254–255"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 26–28"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French were driven back across the Katzbach and the Bober with heavy losses in prisoners and guns, and Puthod's division surrendered. Macdonald writes that, apart from the guns on the plateau and Puthod's division, his losses were inconsiderable; Petre and Keefe give much heavier figures, which are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 256–258"
+            "text": "The French were driven back across the Katzbach and the Bober with heavy losses in prisoners and guns, and Puthod’s division surrendered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 256–258"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 28–29"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 28–29"
-          },
-          {
-            "source": 2,
-            "locator": "p. 220"
+            "text": "Macdonald writes that, apart from the guns on the plateau and Puthod’s division, his losses were inconsiderable; Petre and Keefe give much heavier figures, which are not repeated here.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 220"
+              },
+              {
+                "source": 0,
+                "locator": "p. 258"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 28–29"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In early September Napoleon had to come to Macdonald's support and found his army badly demoralised; the 1911 Britannica says his violence scandalised Caulaincourt. Blücher withdrew before him, as the Trachenberg plan required. With Gross Beeren and Kulm, the defeat undid the victory at Dresden.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 269–270"
+            "text": "In early September Napoleon had to come to Macdonald’s support and found his army badly demoralised.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 269–270"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 231"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "§§ 49–50"
+            "text": "The 1911 Britannica says his violence scandalised Caulaincourt.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 231"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Blücher withdrew before him, as the Trachenberg plan required.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 231"
+              },
+              {
+                "source": 3,
+                "locator": "vol. 4, p. 90"
+              }
+            ]
+          },
+          {
+            "text": "With Gross Beeren and Kulm, the defeat undid the victory at Dresden.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 231"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An enveloping manoeuvre over a wide front depends on the outer column's timing, and rain and mud can make that timing impossible. A commander who rides forward to clear a jam may lose sight of the whole battle; Keefe argues that Macdonald, like Oudinot, could not change his plan once it was in motion.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 26–30"
+            "text": "An enveloping manoeuvre over a wide front depends on the outer column’s timing, and rain and mud can make that timing impossible.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 26–30"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 256–257"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 256–257"
+            "text": "A commander who rides forward to clear a jam may lose sight of the whole battle, and Keefe argues that Macdonald, like Oudinot, could not change his plan once it was in motion.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 26–30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Petre lays the blame on Macdonald, judging that Napoleon's instructions, intelligently carried out, should have prevented the disaster. Keefe finds the plan sound and places the failure in control: Souham's march was too long to time, Puthod was detached, the front was not reconnoitred and Macdonald lost touch by going up the plateau himself. Macdonald's Recollections blame Souham, Sébastiani and the gunners; yet his editor quotes Marbot that Macdonald told his generals the defeat was due to one man only, himself. Dunn-Pattison puts the rout down chiefly to the weather and raw recruits. The figures differ and are not repeated.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 257–258"
+            "text": "Petre lays the blame on Macdonald, judging that Napoleon’s instructions, intelligently carried out, should have prevented the disaster.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 257–258"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 29–30"
+            "text": "Keefe finds the plan sound and places the failure in control: Souham’s march was too long to time, Puthod was detached, the front was not reconnoitred, and Macdonald lost touch by going up the plateau himself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 29–30"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 217–221"
+            "text": "Macdonald’s Recollections blame Souham, Sébastiani and the gunners, yet his editor quotes Marbot that Macdonald told his generals the defeat was due to one man only, himself.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 217–221"
+              }
+            ]
           },
           {
-            "source": 5,
-            "locator": "ch. IX"
+            "text": "Dunn-Pattison puts the rout down chiefly to the torrential rain, which bogged the guns and kept the infantry from firing, and writes that it did not weaken Napoleon’s esteem for the marshal.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 192"
+              }
+            ]
+          },
+          {
+            "text": "The figures differ and are not repeated.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 258"
+              },
+              {
+                "source": 2,
+                "locator": "p. 220"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Petre's campaign history and Keefe's monograph give the operations; Macdonald's Recollections give his own account and, in a footnote, Marbot's; the 1911 Britannica's entries on Blücher and on the Napoleonic campaigns give the allied side and the aftermath; Dunn-Pattison gives a sympathetic view of Macdonald.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Petre’s campaign history and Keefe’s monograph give the operations.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 250–258"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 20–30"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Macdonald’s Recollections give his own account and, in a footnote, Marbot’s.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 217–221"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The 1911 Britannica’s entries on Blücher and on the Napoleonic campaigns give the Allied side and the aftermath.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "vol. 4, p. 90"
+              },
+              {
+                "source": 4,
+                "locator": "vol. 19, p. 230–231"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Dunn-Pattison gives a sympathetic view of Macdonald.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 192"
+              },
+              {
+                "source": 5,
+                "locator": "p. 198"
+              }
+            ]
           }
         ]
       }
@@ -18952,212 +20870,569 @@
         "title": "Napoleonic Wars: The Austrian attempt at mediation (Lützen and Bautzen)",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-Austrian-attempt-at-mediation",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Napoleonic Campaigns (Encyclopædia Britannica, 11th edition, 1911)",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns",
+        "publisher": "Wikisource"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "During the armistice the Allies agreed at Reichenbach that Austria would enter the war if Napoleon refused its terms. The armistice ended on 10 August 1813 and Austria declared war two days later.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "During the armistice Austria agreed with Russia and Prussia to join them if Napoleon rejected her conditions, and when the Congress of Prague failed, Metternich ended it and Austria declared war.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 94–96"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The timeline says the armistice was prolonged until 10 August, and Dodge that it lasted until 16 August.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 80"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Allies divided their forces into three armies: Schwarzenberg's Army of Bohemia, accompanied by the Russian and Prussian monarchs, Blücher's Army of Silesia and Bernadotte's Army of the North. They agreed to avoid battle with Napoleon himself and to attack his subordinates. Schwarzenberg became commander-in-chief of the Allied armies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "At Trachenberg the Allies agreed on three armies: the Army of the Sovereigns in Bohemia, which the three monarchs accompanied, Blücher’s Army of Silesia and Bernadotte’s Army of the North.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 96–97"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "They agreed to avoid battle with Napoleon himself and to fall on his lieutenants.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 97"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Schwarzenberg was named commander-in-chief of the Allied armies, a hard task with so many generals and so many nations.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 142–143"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Allies hoped to capture Dresden, Napoleon's main base of operations and supply depot. Napoleon meant to stand on the defensive in the south while seeking a decision in the north against Berlin; he did not know that the Army of Bohemia had been greatly reinforced.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lacking an efficient cavalry, Napoleon meant to defend the line of the Elbe, with Dresden as his pivot, while Oudinot marched on Berlin.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230"
+              },
+              {
+                "source": 5,
+                "locator": "p. 124"
+              },
+              {
+                "source": 5,
+                "locator": "p. 134"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Allies first meant to march on Leipzig, but after capturing one of Saint-Cyr’s dispatches on 23 August, which showed Dresden almost defenceless, Schwarzenberg turned on the city.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 132"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Dresden, the Saxon capital on the Elbe, was the base of Napoleon's defence of the Elbe line. Schwarzenberg attacked in a great semicircle around the city, his flanks resting on the river; Pirna, upstream, lay on the Allied line of retreat into Bohemia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dresden lies on the left bank of the Elbe, in a plain about two miles wide between the river and the hills.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 151–153"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The city was not a fortress, but it had been strengthened with redoubts, and the Grosser Garten, a park over a mile long, made an excellent outwork.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 147"
+              },
+              {
+                "source": 5,
+                "locator": "p. 153"
+              }
+            ]
+          },
+          {
+            "text": "Pirna and Königstein, upstream, lay on the roads by which the Allies would retreat into Bohemia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 131"
+              },
+              {
+                "source": 5,
+                "locator": "p. 151"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Gouvion Saint-Cyr held Dresden with a small garrison and built many fortifications. Napoleon brought up the Guard and other corps, joined on the night of the 26th by Marmont and Victor. Schwarzenberg commanded the Austrian, Prussian and Russian Army of Bohemia. On the first day the French were heavily outnumbered; figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Gouvion Saint-Cyr held Dresden with some twenty-five thousand men against two hundred thousand, and took up his position with skill.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 144"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon brought up the Guard and other corps, and Victor and Marmont came up during the night of the 26th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 146"
+              },
+              {
+                "source": 5,
+                "locator": "p. 155"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Schwarzenberg commanded the Army of the Sovereigns, which Dodge puts at two hundred and thirty-nine thousand men, with many advisers about him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 120"
+              },
+              {
+                "source": 5,
+                "locator": "p. 142"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In mid-August Napoleon moved east against Blücher, who retreated before him. On 23 August he learned that the advance of the Army of Bohemia had forced Gouvion Saint-Cyr back on Dresden; leaving Macdonald to hold Blücher, he hurried west and ordered Vandamme toward Pirna. The danger at Dresden was such that he sent most of his forces straight to the city, and the Guard entered Dresden at 10 a.m. on 26 August after marching 145 km in 72 hours.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "In mid-August Napoleon advanced against Blücher, who declined battle and retired behind the Katzbach.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 127–128"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On 22 August news came from Saint-Cyr that the Army of the Sovereigns was entering Saxony, and Napoleon left Macdonald to face Blücher and hurried back.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 128–129"
+              }
+            ]
+          },
+          {
+            "text": "He gave up his plan to cross at Königstein with the main army, sending only Vandamme against the Allied rear, and decided to fight at Dresden.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 145"
+              },
+              {
+                "source": 5,
+                "locator": "p. 147"
+              }
+            ]
+          },
+          {
+            "text": "The Guard began crossing the Elbe bridge at ten on 26 August, having marched eighty-seven miles in seventy-two hours.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 146"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica calls the march one of the most extraordinary in history, ninety miles in seventy-two hours, though it has the army entering Dresden on the morning of the 27th.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Schwarzenberg, who had meant to attack at 4 p.m., decided to retire, but too late to stop the battle from starting. On 26 August the Allies attacked around the city; Gouvion Saint-Cyr's defenders gave ground slowly, and in the late afternoon Napoleon drove the Allies back to their starting positions. On 27 August, from 6 a.m., in rain and mud, the French drove back the Allied right and overwhelmed the left, which had become detached from the centre. The mobility of the French artillery told when infantry and cavalry could hardly move. At 4 p.m. the Allies withdrew in disorder.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Allies waited until the afternoon of 26 August and then attacked in five columns under orders for a general reconnaissance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 147"
+              },
+              {
+                "source": 5,
+                "locator": "p. 150"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The assaults failed against Saint-Cyr’s walls, and about six Mortier and Ney led the Young Guard in a counterattack that drove the Allies back.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 154"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 27 August, in heavy rain that lasted all day, Murat turned the detached Austrian left, beyond the Weisseritz, while Ney attacked on the other wing.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 155"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 157–159"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Moreau, who had joined the Allies, was killed in the cannonade in the centre.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 158"
+              }
+            ]
+          },
+          {
+            "text": "That evening Schwarzenberg learned that Vandamme was advancing on Pirna, and the Allies began their retreat early on the 28th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 159–160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon's decision to break off his move against Blücher and march back to Dresden at speed saved the city. On the second day he attacked both Allied wings. Schwarzenberg's decision to call off the attack came too late.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon’s decision to march back to Dresden saved the city, and Dodge calls the fight there a tactical operation, unlike the strategic manoeuvre through Königstein that he gave up.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 145"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On the second day he attacked both Allied wings, the Allies having drawn up their forces with inexpertness.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 157–159"
+              }
+            ]
+          },
+          {
+            "text": "The Allies’ delay before attacking threw away, in Dodge’s view, a certain victory.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 144"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 149–150"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Guard's arrival and Napoleon's counterattack on the afternoon of 26 August turned the battle; the collapse of the Allied left on the 27th decided it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The arrival of the Guard and its counterattack on the evening of the 26th saved the city, and Murat’s attack on the Allied left on the 27th decided the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 154"
+              },
+              {
+                "source": 5,
+                "locator": "p. 157"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Allies withdrew with heavy losses, but their retreat was not pressed hard. Napoleon fell ill on 28 August and returned to Dresden, leaving the pursuit to his corps commanders. Britannica calls Dresden his last major victory in Germany.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Allies withdrew into Bohemia, but the pursuit was a day too late and lacked Napoleon’s personal direction.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 164–165"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon is said to have been taken ill at Pirna, and he returned to Dresden.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 166"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230–231"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica calls Dresden the last great victory of the First Empire.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230"
+              }
+            ]
+          },
+          {
+            "text": "At Kulm on 30 August Vandamme was surrounded, and over fifteen thousand men and fifty guns fell to the Allies.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 169–170"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Defeats of Napoleon's subordinates soon undid the victory: Oudinot at Grossbeeren on 23 August, Macdonald on the Katzbach on 26 August, Vandamme surrounded at Kulm on 29–30 August and Ney at Dennewitz on 6 September. The Fondation Napoléon timeline says Kulm greatly boosted Allied morale.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "While Napoleon won at Dresden, his lieutenants lost three battles: Grossbeeren, the Katzbach and Kulm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 172"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ney was then defeated by Bülow at Dennewitz on 6 September.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 172"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The timeline says the victory at Kulm had a great effect on Allied morale.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A coalition that refuses battle with the strongest commander and attacks his subordinates can win without winning his battles; interior lines let a commander strike in turn, but only if his subordinates can hold; a victory without pursuit can be undone within days.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "A coalition that refuses battle with the strongest commander and attacks his subordinates can win without winning his battles; and a victory without pursuit can be undone within days.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 97"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 171–172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica judges the autumn campaign the worst conceived and most disastrous of Napoleon's career, tying him to the fortresses on the Elbe. Both Napoleon's illness and the shortcomings of his corps commanders are given as reasons the victory was not exploited. The Fondation Napoléon's biography of Schwarzenberg dates the battle 25–26 August, against 26–27 August in Britannica and the Fondation's timeline. Losses differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dodge criticises Napoleon for staying inactive on the 27th, lunching with Berthier and shunning the rain when a sharp advance could have made the victory decisive.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 161–162"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1911 Britannica describes an attack of apparent intellectual paralysis: Napoleon crouched shivering over a bivouac fire and rode back to Dresden without orders for the pursuit.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230–231"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "His illness and the failure of his corps commanders are both given as reasons the pursuit failed, and Dodge adds that the news of Grossbeeren and the Katzbach drew his attention away.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 166"
+              },
+              {
+                "source": 5,
+                "locator": "p. 171"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Fondation’s biography of Schwarzenberg dates the battle 25–26 August, against 26–27 August in its timeline and in Dodge.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 147"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article on the battle and its narrative of the autumn campaign give the course of events; the Fondation Napoléon's 1813 timeline adds the Allied left and Kulm, and its biography of Schwarzenberg his command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge’s Napoleon, read for the diagram, gives the plans, the course of the battle, the pursuit and Kulm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 96–172"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Fondation Napoléon’s timeline of the campaign adds the Allied left and Kulm, and its biography of Schwarzenberg his command.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The 1911 Britannica’s article on the Napoleonic campaigns gives Napoleon’s plan for the autumn and its judgement of his conduct after the battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 230–231"
+              }
+            ]
           }
         ]
       }

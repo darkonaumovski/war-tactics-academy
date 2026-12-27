@@ -25798,205 +25798,596 @@
         "title": "Schwarzenberg, Karl Philipp Fürst zu (Sch., ADB 33, 1891)",
         "url": "https://www.deutsche-biographie.de/sfz6806.html",
         "publisher": "Allgemeine Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Napoleonic Campaigns (Encyclopædia Britannica, 11th edition, 1911)",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns",
+        "publisher": "Wikisource"
+      },
+      {
+        "title": "F. Loraine Petre, Napoleon at Bay, 1814 (London: John Lane, 1914)",
+        "url": "https://archive.org/details/napoleonatbay18100petruoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Laon and Reims, Napoleon could no longer stop either Allied army. Schwarzenberg had pushed Macdonald and Oudinot back toward Provins.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Laon and Reims, Napoleon could no longer stop either Allied army, and Schwarzenberg had pushed Macdonald and Oudinot back toward Provins.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 435–437"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 232"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Schwarzenberg then spread his forces to hold Troyes, Méry and Nogent on the Seine and Arcis and Lesmont on the Aube.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 437"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Allies had bound themselves at Chaumont on 9 March to fight on until France accepted its old frontiers, and the talks at Châtillon had stalled.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allies had bound themselves at Chaumont to fight on, and the talks at Châtillon were stalled by Napoleon’s insistence on the Frankfurt basis.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 437"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge judges Schwarzenberg’s caution founded on political and strategic wisdom: the Allied troops were kept in good condition while Napoleon’s army wasted its strength.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 437"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon marched from Reims toward Méry-sur-Seine to attack Schwarzenberg's communications. Schwarzenberg withdrew toward Troyes on the news of his approach and gathered his forces between the Seine and the Aube.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In a note dictated at Reims on 17 March Napoleon weighed three courses and chose the boldest: to march on Arcis and strike the Allied rear by way of Méry or Troyes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 438–440"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 435–436"
+              }
+            ]
+          },
+          {
+            "text": "On the news of his approach Schwarzenberg drew his left-wing corps back towards Troyes, leaving the right wing on the Aube.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 441"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 232"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Arcis-sur-Aube is a town on the Aube, which there had only one bridge; Napoleon crossed the river and fought with it at his back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Arcis-sur-Aube is a town on the Aube, and the French who fought south of it had the river and a single bridge at their backs, with a defile and an embankment between marshes beyond.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 450"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The plain south of the town is crossed by the Barbuisse brook, with the villages of Torcy and Le Chêne, and the heights of Mesnil above it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 446–449"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon crossed the Aube with a small force; Schwarzenberg had nearly twice as many men on the first day and far more on the second. Figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon brought no more than twenty thousand men, with Macdonald a day’s march away.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 441"
+              },
+              {
+                "source": 5,
+                "locator": "p. 447"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Clausewitz, Dodge writes, put Schwarzenberg at eighty thousand men on the second day; Bruchard has a hundred thousand Allies against twenty-seven thousand French.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 450"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Schwarzenberg commanded with the Tsar and the King of Prussia present, despite a slight wound.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 449"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "By 19 March Schwarzenberg's forces stood between the Seine and the Aube, and Napoleon crossed the Aube at Arcis.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon reached Arcis at one on 20 March, did not believe that Schwarzenberg had taken the offensive, and sent a staff officer instead of riding out to see.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 445"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 166–167"
+              }
+            ]
+          },
+          {
+            "text": "Wrede had reported only cavalry at Arcis, and Schwarzenberg sent the Crown Prince of Württemberg forward on Plancy.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 445"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 20 March Napoleon pushed Schwarzenberg's forces off the battlefield by nightfall. On 21 March Schwarzenberg resumed the attack with his whole army, and Napoleon had to retreat across the Aube; Schwarzenberg failed to destroy the only bridge, which let him withdraw. In the compilation of his words, Napoleon recalls exposing himself continuously during the fight in the hope of a glorious end: bullets rained around him and his clothes were full of them, but none touched him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 20 March the Allied cavalry nearly broke the French south of the town, and Napoleon drew his sword at the entrance of the bridge to stop the panic until Friant came up.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 446"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ney held Torcy against Wrede’s repeated assaults, and the cavalry fight in the plain ceased only from exhaustion late at night.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 446–447"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 436"
+            "text": "Next morning Napoleon’s careless reconnoitring showed him only cavalry, while nearly all of Schwarzenberg’s forces were assembling in his front.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 448"
+              }
+            ]
+          },
+          {
+            "text": "Seeing the odds, he ordered the retreat at once, and a bridge of boats was thrown at Villette for the Guard while Oudinot held the barricaded town.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 450–451"
+              },
+              {
+                "source": 7,
+                "locator": "p. 175"
+              }
+            ]
+          },
+          {
+            "text": "At two the Allied columns advanced, and the last French troops crossed and destroyed the bridge behind them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 451–452"
+              },
+              {
+                "source": 7,
+                "locator": "p. 176"
+              }
+            ]
+          },
+          {
+            "text": "In the compilation of his words Napoleon recalls exposing himself continuously during the fight in the hope of a glorious end: bullets rained around him and his clothes were full of them, but none touched him.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 436"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Too weak to stop either Allied army, Napoleon resolved to move east to rally his garrisons in Lorraine, provoke a general rising and throw himself on Schwarzenberg's rear. On 23 March Tsar Alexander learned of unrest in Paris from an intercepted letter, and at a council at Sompuis on 24 March the Allies decided to advance directly on Paris instead of following him. The Austrian biography gives the credit to Schwarzenberg: when Napoleon moved against the Allied communications, it says, the prince insisted on a rapid advance on Paris, opposed any backward movement and persuaded the monarchs by declaring himself personally responsible for the outcome.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Too weak to stop either Allied army, Napoleon resolved to move east to rally his garrisons in Lorraine, provoke a general rising and throw himself on Schwarzenberg’s rear.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 453–456"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 233"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 436–437"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Captured despatches revealed his plan, and a letter from Savary taken by Cossacks told of unrest and empty arsenals in Paris.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 182"
+              },
+              {
+                "source": 7,
+                "locator": "p. 187"
+              },
+              {
+                "source": 5,
+                "locator": "p. 457"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At Sompuis on 24 March the Tsar decided that Paris, not the Emperor, should be the objective, and the Allies marched on the capital instead of following him.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 187–188"
+              },
+              {
+                "source": 5,
+                "locator": "p. 457"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Allies' decision at Sompuis to ignore Napoleon's threat to their communications and march on Paris decided the campaign.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The Allies’ decision at Sompuis to ignore Napoleon’s threat to their communications and march on Paris decided the campaign.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 457–458"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 187–189"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, p. 233"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Napoleon broke off the battle and withdrew across the Aube. Losses on the first day were about equal; figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon broke off the battle and withdrew across the Aube, Dodge putting the French loss at five thousand men against three hundred Allies on the second day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 452"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He had been convinced at the outset that he was fighting the rearguard of the Army of the Sovereigns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 452"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Marmont and Mortier were beaten at La Fère-Champenoise on 25 March and could not stop the Allies. After a day's fighting before the city, Paris capitulated in the early hours of 31 March, and the Allies entered it that day. The Senate deposed Napoleon, his marshals refused to fight on, and Marmont took his corps over to the Allies; Napoleon abdicated and, by the Treaty of Fontainebleau, received the sovereignty of Elba.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Marmont and Mortier were overwhelmed at La Fère-Champenoise on 25 March and fell back on Paris.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 460–461"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "After a day’s fighting before the city, Paris capitulated at two in the morning of 31 March, and the Allies entered it that day.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 466–467"
+              },
+              {
+                "source": 3,
+                "locator": "p. 437"
+              }
+            ]
+          },
+          {
+            "text": "The Senate deposed Napoleon, his marshals urged him to end the struggle, and Marmont went over to the Allies.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 469–470"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon signed his abdication at Fontainebleau, and the treaty that followed gave him the sovereignty of Elba.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 471"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A manoeuvre against the enemy's communications fails when the enemy aims at the political centre instead; a commander must weigh the safety of his capital as well as his army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A manoeuvre against the enemy’s communications fails when the enemy aims at the political centre instead, and a commander must weigh the safety of his capital as well as his army.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 457–458"
+              },
+              {
+                "source": 7,
+                "locator": "p. 183"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether Napoleon expected to meet only part of Schwarzenberg's army at Arcis is not stated in the sources read. The Fondation Napoléon chronology describes the intercepted letter as supposedly from Savary. Who decided on the march on Paris is disputed: the chronology and Britannica describe the decision of the Allied council after the Tsar learned of the unrest in Paris, while the Allgemeine Deutsche Biographie, in an admiring article written in 1891, attributes it to Schwarzenberg alone. Napoleon's remark about seeking death at Arcis appears in R. M. Johnston's compilation among letters of 20 and 23 March; the compilation does not say when it was made. The Treaty of Fontainebleau is dated 11 April (the chronology) or 13 April, when Napoleon accepted it (Britannica). Figures are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dodge holds that Napoleon expected to meet only Schwarzenberg’s rearguard at Arcis and calls his reconnoitring almost incredible, while Petre writes that he believed the Allied retreat was in full swing and was taken quite by surprise.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 435"
+              },
+              {
+                "source": 5,
+                "locator": "p. 448"
+              },
+              {
+                "source": 5,
+                "locator": "p. 452"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 166–167"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Bruchard writes that Schwarzenberg failed to order the destruction of the only bridge over the Aube, while Dodge and Petre have the French cross by a second bridge of boats and destroy the bridges behind them.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 451–452"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 175–176"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Who decided on the march on Paris is disputed: Petre and Bruchard credit the Tsar, and Petre says Schwarzenberg had no option but to accept, while the Allgemeine Deutsche Biographie, in an admiring article of 1891, gives the credit to Schwarzenberg alone.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 187–188"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "ADB 33 (1891), pp. 306–311"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 436"
+            "text": "Bruchard describes the intercepted letter as supposedly from Savary, and Petre as a despatch from Savary taken by Cossacks.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 7,
+                "locator": "p. 187"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon’s remark about seeking death at Arcis appears in R. M. Johnston’s compilation among letters of 20 and 23 March, which does not say when it was made.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 436"
+              }
+            ]
+          },
+          {
+            "text": "Bruchard dates the abdication text to the night of 5 to 6 April and the Treaty of Fontainebleau to 11 April, while Dodge prints the full act of abdication dated 11 April.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 471"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's account of the Allied advance on Paris gives the battle and its sequel, and its narrative of the campaign of France the background. Marie de Bruchard's chronology for the Fondation Napoléon adds the bridge, the intercepted letter and the council at Sompuis. The Corsican, R. M. Johnston's compilation of Napoleon's words, gives his own recollection of the fight. The Allgemeine Deutsche Biographie's article on Schwarzenberg, in German, gives the Austrian view of the campaign and of the decision to march on Paris.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge’s Napoleon gives the march to Arcis, the two days of battle, the march on Paris and the abdication.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 435–471"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Petre’s Napoleon at Bay adds the bridges and the council at Sompuis, and the 1911 Britannica’s article on the Napoleonic campaigns a short account.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 155–189"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 19, pp. 232–233"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Marie de Bruchard’s chronology for the Fondation Napoléon adds the intercepted letter and the fall of Paris, and The Corsican Napoleon’s own words.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "pp. 435–437"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Allgemeine Deutsche Biographie’s article on Schwarzenberg, in German, gives the Austrian view of the decision to march on Paris.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "ADB 33 (1891), pp. 306–311"
+              }
+            ]
           }
         ]
       }
@@ -26082,230 +26473,666 @@
         "title": "Gebhard Leberecht von Blücher, Fürst von Wahlstatt",
         "url": "https://www.britannica.com/biography/Gebhard-Leberecht-von-Blucher-Furst-von-Wahlstatt",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Waterloo Campaign, 1815 (Archibald Frank Becke, Encyclopædia Britannica, 11th edition, 1911)",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Waterloo_Campaign,_1815",
+        "publisher": "Wikisource"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Napoleon returned from Elba in March 1815. The Allies declared him an outlaw and recalled their armies for a fresh invasion of France. In Belgium a Prussian army under Blücher and a mixed British, German and Dutch-Belgian army under Wellington were preparing an offensive, which Blücher had planned with Wellington for the end of June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Napoleon sailed from Elba on 27 February 1815 and landed near Cannes on 1 March, and the Allies at Vienna declared him an outlaw.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 371"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In Belgium a Prussian army under Blücher and a mixed British, German and Dutch-Belgian army under Wellington stood ready, Gneisenau and Wellington having agreed on an invasion of France.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 528–532"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon expected the Allies to advance on Paris only after mid-July and chose to strike first in Belgium, before their armies could unite. Many of his generals refused to serve him, and opinion in France was divided.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon expected the Allies to march on Paris no earlier than mid-July and chose to strike first in Belgium, before their armies could unite.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 533"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Allies outnumbered the French, Dodge writes, in the ratio of nine to five, and safety lay in thrusting them apart to fight them singly.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 537"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon aimed to keep the Prussian and Anglo-allied armies apart and defeat each in turn. On 15 June he crossed the Sambre; on 16 June he meant to take Sombreffe and the Quatre-Bras crossroads, separating the two armies. Blücher, promised support by Wellington, hoped to hold until Anglo-Dutch troops could strike the French left.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Napoleon aimed to keep the Prussian and Anglo-allied armies apart and defeat each in turn: on 15 June he crossed the Sambre, and on the 16th he meant to take Sombreffe and the Quatre-Bras crossroads.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 544"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Tsas counts six mentions of a rapid arrival at Brussels in his letter to Ney that morning, and calls Brussels his first political objective.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "p. 563"
+              }
+            ]
+          },
+          {
+            "text": "Blücher, relying on Wellington’s aid, chose the position of Sombreffe for a defensive battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 535"
+              },
+              {
+                "source": 6,
+                "locator": "p. 571"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Blücher's army held a line from Saint-Amand through Ligny to Sombreffe, behind the Ligne stream; Ligny and Saint-Amand were fortified villages. At the Quatre-Bras crossroads, to the west, Ney faced Wellington's troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Blücher’s army held the villages of Brye, Saint-Amand and Ligny on the bare open slopes behind the Ligne stream, with its left towards Sombreffe and Balâtre, fully visible to Napoleon.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 6,
+                "locator": "p. 572"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At the Quatre-Bras crossroads, to the west, Ney faced Wellington’s troops, who held the Bossu wood and the farms.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 376"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon attacked with Gérard's and Vandamme's corps and Grouchy's cavalry, keeping the Imperial Guard in reserve; Ney commanded the left wing at Quatre-Bras, which included d'Erlon's corps. Blücher commanded the Prussian army with Gneisenau as his chief of staff; Bülow's corps did not arrive in time. Figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon attacked with Gérard’s and Vandamme’s corps, Girard’s division and Grouchy’s cavalry, keeping the Guard and Milhaud’s cuirassiers in reserve at Fleurus.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 6,
+                "locator": "p. 573"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ney commanded the left wing, which included Reille’s and d’Erlon’s corps.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 547"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Blücher commanded the Prussian army with Gneisenau as his chief of staff, and Bülow’s corps did not arrive in time.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "p. 531"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Becke puts the Prussians at about 83,000 men to Napoleon’s 71,000; the sources’ figures differ.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "At a meeting at the windmill of Bussy at 1 p.m., Wellington and Blücher concluded that Napoleon was about to attack at Ligny, and the Prussians accepted battle there. Napoleon watched from the Naveau windmill at Fleurus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "At a meeting at the windmill of Bussy at 1 p.m., Wellington and Blücher concluded that Napoleon was about to attack at Ligny, and the Prussians accepted battle there.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 571"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon reached Fleurus about half past nine and set up his observation post at the Naveau windmill.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The attack began around 3 p.m. Gérard met fierce resistance in Ligny, while Vandamme took and lost Saint-Amand under Prussian counterattacks; Blücher fed in his reserves wherever the line was threatened. Around 6 p.m. a column approaching the French left was taken for the enemy, delaying Napoleon's attack; it was d'Erlon's corps, which then marched back toward Quatre-Bras and fought in neither battle. At about 7.30 p.m., after a heavy bombardment, the Guard and Milhaud's cuirassiers broke the Prussian centre at Ligny. In the cavalry fighting that followed Blücher was thrown and pinned under his horse, and French cuirassiers passed him in the dark. At Quatre-Bras Ney fought Wellington to a standstill.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle began about half past two, with Gérard attacking Ligny and Vandamme Saint-Amand, and the villages were taken and retaken.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 574"
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Blücher fed in his reserves wherever the line was threatened, while Napoleon held his own for a final blow.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 576"
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Between half past five and six a column approaching the French left was taken for the enemy, delaying Napoleon’s attack; it was d’Erlon’s corps, which then marched back toward Quatre-Bras and fought in neither battle.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 576–577"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "About a quarter to eight, after a salvo of sixty guns, the Guard and Milhaud’s cuirassiers broke the Prussian centre at Ligny.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 6,
+                "locator": "p. 579"
+              }
+            ]
+          },
+          {
+            "text": "Blücher led a cavalry charge to stem the advance, and his horse was shot and fell on him, but he was rescued and carried half-conscious from the field.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "At Quatre-Bras Wellington, reinforced through the afternoon, drove Ney back to Frasnes by nightfall.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 376"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 585–586"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon divided his army between two wings and tried too late to draw d'Erlon to Ligny; Tsas holds him responsible for letting the political aim of reaching Brussels override military principles. After the battle Gneisenau chose Wavre, to the north, as the rallying point rather than a line of retreat east toward Prussia; Britannica says Blücher withdrew toward Wavre to ensure cooperation with Wellington, at risk to his own communications. Napoleon refused Grouchy's request to pursue that night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon divided his army between two wings, and neither of his orders made it clear enough to Ney that cooperation at Ligny was the essential.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 6,
+                "locator": "p. 574"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Tsas holds Napoleon responsible for letting the political aim of reaching Brussels override military principles.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Ney, beside himself with rage, recalled d’Erlon, although he could not come back in time to help him.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 376"
+              },
+              {
+                "source": 6,
+                "locator": "p. 585"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "After the battle Gneisenau chose Wavre, to the north, as the rallying point rather than a line of retreat east toward Prussia.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, pp. 377–378"
+              }
+            ]
+          },
+          {
+            "text": "The late hour and the failing light, Becke writes, made an immediate pursuit out of the question, and Quennevat that Grouchy wanted to press the beaten Prussians that evening but Napoleon refused him any instruction to do so.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Guard's attack won the battle, but the retreat toward Wavre rather than east decided the campaign by keeping the Prussians within reach of Waterloo.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 5
+            "text": "The Guard’s attack won the battle, but the retreat toward Wavre rather than east decided the campaign by keeping the Prussians within reach of Waterloo.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, pp. 377–378"
+              },
+              {
+                "source": 6,
+                "locator": "p. 601"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Prussians were beaten but withdrew in good order, holding parts of Brye and Sombreffe through the night. Quennevat calls Ligny a half-victory, closer to Eylau than to Austerlitz. Losses were heavy on both sides; figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Prussians were beaten but withdrew in good order, holding parts of Brye and Sombreffe through the night.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 579"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Quennevat calls Ligny a half-victory, closer to Eylau than to Austerlitz, and Dodge a handsome victory but not a decisive one.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 579"
+              }
+            ]
+          },
+          {
+            "text": "Becke gives the Prussians about 12,000 men and 21 guns lost and the French 8,500, while Dodge has eighteen thousand Prussian and twelve thousand French casualties.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 378"
+              },
+              {
+                "source": 6,
+                "locator": "p. 579"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Because of the defeat at Ligny, Wellington had to fall back from Quatre-Bras toward Waterloo. Grouchy was sent after the Prussians the next day but was slowed by a storm; Blücher reached Wavre, and two days later his troops marched to Waterloo and appeared on the French right flank at a critical stage of the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Because of the defeat at Ligny, Wellington had to fall back from Quatre-Bras toward Waterloo.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 378"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 602–603"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Grouchy was sent after the Prussians only towards eleven the next morning and was slowed by a storm, while Blücher reached Wavre.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 590"
+              },
+              {
+                "source": 6,
+                "locator": "p. 600"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 4
+            "text": "Two days later his troops marched to Waterloo and appeared on the French right flank at a critical stage of the battle.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 601"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Defeat is not destruction; the choice of a line of retreat can be a strategic decision; lost or conflicting orders can cost a decisive result.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Defeat is not destruction, and the choice of a line of retreat can be a strategic decision.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 601"
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 378"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lost or conflicting orders can cost a decisive result.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Responsibility for d'Erlon's wasted march is disputed: d'Erlon said he was shown a pencilled note diverting him to Ligny; Tsas blames Vandamme's misreading of the column and, above all, Napoleon's division of his forces, while others cited by Tsas see a failure of liaison. Accounts of Blücher's fall differ, as the Fondation Napoléon's close-up notes. Britannica criticises both Ney and Grouchy for failing to destroy either Allied army while they were separated. Figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Responsibility for d’Erlon’s wasted march is disputed: d’Erlon said he was shown a pencilled note diverting him to Ligny, which Becke says La Bédoyère took upon himself to act on.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, pp. 376–377"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Tsas blames Vandamme’s misreading of the column and, above all, Napoleon’s division of his forces, while others cited by Tsas see a failure of liaison, and the National Army Museum blames poor staff work.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Accounts of Blücher’s fall differ: the Fondation’s close-up notes that Gneisenau’s report has him lying under his dead horse while the French rode past without noticing.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 377"
+              }
+            ]
+          },
+          {
+            "text": "Becke credits the march on Wavre to Blücher and Grolmann rather than Gneisenau, who he thinks chose it to restore his own communications.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, p. 378"
+              }
+            ]
+          },
+          {
+            "text": "Dodge calls Blücher’s only real error accepting battle at Ligny, but an error in the right direction, that of cooperation with Wellington.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 601"
+              },
+              {
+                "source": 6,
+                "locator": "p. 662"
+              }
+            ]
+          },
+          {
+            "text": "The sources’ figures differ and are not repeated here.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "vol. 28, pp. 377–378"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Jean-Claude Quennevat's and François Tsas's articles in the Revue du Souvenir Napoléonien give the course of Ligny and of Quatre-Bras; the Fondation Napoléon's close-up on Blücher, the National Army Museum and Britannica add the campaign and Blücher's decisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Jean-Claude Quennevat’s and François Tsas’s articles in the Revue du Souvenir Napoléonien give the course of Ligny and of Quatre-Bras.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge’s Napoleon and Becke’s article on the campaign in the 1911 Britannica give the plans, the orders and both battles.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 528–601"
+              },
+              {
+                "source": 7,
+                "locator": "vol. 28, pp. 371–378"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The Fondation Napoléon’s close-up on Blücher and the National Army Museum add the campaign and Blücher’s decisions.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -26391,230 +27218,822 @@
         "title": "William Siborne, The Waterloo Campaign, 1815, 5th edition (Westminster: Archibald Constable, 1900)",
         "url": "https://archive.org/details/waterloocampaign00sibouoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 4 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo04dodg_1",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Waterloo Campaign, 1815 (Archibald Frank Becke, Encyclopædia Britannica, 11th edition, 1911)",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Waterloo_Campaign,_1815",
+        "publisher": "Wikisource"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Napoleon returned from Elba in 1815. A new coalition mobilized against him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon sailed from Elba on 27 February 1815 and returned to Paris, and the Allies declared him an outlaw and formed the Seventh Coalition against him.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 371"
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His army was composed of veterans who had rallied to him, and the two Allied armies gathering in Belgium together outnumbered it.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 537"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "His advance into Belgium sought to separate Wellington's and Blücher's armies before larger coalition forces arrived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "His advance into Belgium sought to separate Wellington’s and Blücher’s armies and defeat each in turn before the larger coalition forces arrived.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 533–537"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "After Ligny and Quatre-Bras the Prussians retired north to Wavre, keeping in touch with Wellington, who fell back to a position he had chosen in front of Mont-Saint-Jean.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 378"
+              },
+              {
+                "source": 5,
+                "locator": "p. 603"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The French needed a rapid decision; the Allies needed to sustain cooperation despite separate command structures.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s plan was to break Wellington’s centre, cut off his left and isolate his right, with a diversion against Hougoumont to draw his reserves.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 627"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Wellington meant to stand fast and receive the attack, while the Prussians, the real general reserve in Becke’s phrase, closed round Napoleon’s exposed right.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Blücher, after consulting Gneisenau, resolved to send Bülow’s corps against the French right, followed by Pirch’s, with Zieten coming in alongside Wellington.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 608–609"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Wellington held the Mont-Saint-Jean ridge with forward strongpoints including Hougoumont and La Haye Sainte.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wellington held a low ridge astride the roads from Nivelles and Charleroi to Brussels, which met at Mont-Saint-Jean, with the farms of Hougoumont and La Haye Sainte strengthened in front of it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 613–615"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Along the front ran the road from Ohain to Wavre, sunken for part of its length, and to the east the Lasne and the defile at St Lambert lay on the Prussian road to Plancenoit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 615"
+              },
+              {
+                "source": 5,
+                "locator": "p. 541"
+              }
+            ]
+          },
+          {
+            "text": "Behind the position lay the Forest of Soignes, with a single road of retreat, a defect Napoleon pointed out.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 616"
+              }
+            ]
+          },
+          {
+            "text": "Rain had fallen heavily during the night, and the fields, largely corn, were sodden.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 617"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 4,
+                "locator": "p. 364"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon faced Wellington's multinational army and, later, Blücher's Prussian corps. William Siborne, the constructor of the Waterloo model, gives the strengths in the field: an Anglo-Allied army of 67,661 men and 156 guns, of whom the British were about 24,000 and the rest King's German Legion, Hanoverian, Brunswick, Nassau and Dutch-Belgian troops, against a French army of 68,900 men and 246 guns. Marshal Ney made ready and launched the main French attacks on Napoleon's orders, and Marshal Soult, at the Emperor's side, signed the despatches to Grouchy. In Wellington's army Lord Hill commanded the Second Corps, part of it posted behind and beyond the right of the first line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Siborne gives an Anglo-Allied army of 67,661 men and 156 guns against a French army of 68,900 men and 246 guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Becke writes that of Wellington’s men only 29,800 were British or King’s German Legion troops, the rest Hanoverian, Brunswick, Nassau and Dutch-Belgian.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 529–530"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Marshal Ney led the main French attacks on Napoleon’s orders, and Marshal Soult, at the Emperor’s side, signed the despatches to Grouchy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 371"
+              },
+              {
+                "source": 4,
+                "locator": "p. 443"
+              },
+              {
+                "source": 5,
+                "locator": "p. 642"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 73, 371, 386–392"
+            "text": "In Wellington’s army Lord Hill commanded the Second Corps, part of it posted behind and beyond the right of the first line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 73"
+              },
+              {
+                "source": 5,
+                "locator": "p. 618"
+              }
+            ]
+          },
+          {
+            "text": "Wellington left some seventeen thousand men at Hal and Tubize to guard against a turning movement that never came.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "p. 607"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Much Allied infantry sheltered behind the crest of the ridge, out of sight and partly protected from artillery. Squares formed against the later cavalry attacks.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wellington screened his main line behind the crest of the ridge, out of sight and partly protected from artillery, with his right the stronger flank.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "p. 616"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Napoleon drew up his army in three lines in full view of the Allies: Reille and d’Erlon in front, the cavalry and Lobau in the second line, and the Guard in the third.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 618–619"
+              }
+            ]
+          },
+          {
+            "text": "The attack was put off from early morning until about half past eleven to let the ground dry and the army close up.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "p. 628"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Attacks on the strongpoints and center were followed by cavalry assaults, Prussian intervention and the final Guard attack. Siborne's timetable: the battle opened about half past eleven with an attack on the wood of Hougoumont by part of Jérôme's division; about half past one d'Erlon's four divisions, more than 16,000 men, advanced against the Allied left and centre under the fire of seventy-four guns, and were broken by Picton's infantry and the charge of Ponsonby's and Somerset's cavalry brigades, which then rode on into the French batteries and suffered heavily. About four o'clock Ney formed the cavalry that Napoleon had told him to send against the Allied right wing: forty-three squadrons, joined in a second attack by thirty-seven more. At Wellington's wish Hill brought up infantry from the second line to strengthen the right. In the afternoon repeated massed cavalry attacks failed against the Allied squares; at half past four Blücher decided to attack the French right with the first two brigades of Bülow's corps without waiting for the rest; and La Haye Sainte fell when its King's German Legion garrison under Major Baring ran out of rifle ammunition.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle opened about half past eleven with an attack on Hougoumont by part of Jérôme’s division, and the wood and farm were fought over all day.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 375"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 628–629"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "About noon a battery of eighty guns opened on the Allied centre.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "p. 629"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "About half past one d’Erlon’s four divisions, more than 16,000 men, advanced against the Allied left and centre, and were broken by Picton’s infantry and the charge of Ponsonby’s and Somerset’s cavalry, which then rode on and suffered heavily.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 392"
+              },
+              {
+                "source": 4,
+                "locator": "p. 404"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 380"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 631–632"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 443, 452, 467"
+            "text": "About four o’clock Ney led forty-three squadrons against the Allied right centre, and in a second attack thirty-seven more joined them, but no square was broken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 443"
+              },
+              {
+                "source": 4,
+                "locator": "p. 452"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 380"
+              },
+              {
+                "source": 5,
+                "locator": "p. 643"
+              }
+            ]
+          },
+          {
+            "text": "At Wellington’s wish Hill brought up infantry from the second line to strengthen the right.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 467"
+              }
+            ]
+          },
+          {
+            "text": "At half past four Bülow’s first brigades debouched from the Wood of Paris, and Plancenoit was taken and retaken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 493"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 380"
+              },
+              {
+                "source": 5,
+                "locator": "p. 649"
+              }
+            ]
+          },
+          {
+            "text": "Soon after six La Haye Sainte fell when its King’s German Legion garrison under Major Baring ran out of rifle ammunition.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 475–478"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 380"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wellington chose to stand with promised Prussian support. Blücher marched toward him after the defeat at Ligny. When a mass of troops was seen near St Lambert early in the afternoon, Napoleon asked Soult what it was; Soult took it for a detachment from Grouchy, and a captured hussar then showed it to be Bülow's advanced guard. After the cavalry had failed, Ney asked for fresh infantry to renew the attack on the centre, and Napoleon answered by asking where he was to get it, and whether Ney wanted him to make some. Siborne defends Napoleon's late start: the ground was sodden after the night's rain, the formal deployment raised his troops' morale, and the delay may have been meant to give Grouchy time to place himself between the Prussians and the battlefield. He criticises Napoleon for neglecting to secure his right flank once Bülow's corps was seen, and Grouchy for not holding the defiles of St Lambert and Lasne.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Wellington chose to stand on the promise of Prussian support, and Blücher marched toward him after the defeat at Ligny.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, pp. 378–379"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "When a mass of troops was seen near St Lambert early in the afternoon, Soult took it for a detachment from Grouchy, and a captured hussar then showed it to be Bülow’s advanced guard.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 386–387"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Napoleon detached Lobau to face the Prussians, and Dodge holds that from then on the battle with Wellington was left to Ney.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 379"
+              },
+              {
+                "source": 5,
+                "locator": "p. 638"
+              },
+              {
+                "source": 5,
+                "locator": "p. 642"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 386–387, 473–474"
+            "text": "After the cavalry had failed, Ney asked for fresh infantry to renew the attack on the centre, and Napoleon answered by asking where he was to get it, and whether Ney wanted him to make some.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 473–474"
+              }
+            ]
+          },
+          {
+            "text": "Siborne defends Napoleon’s late start: the ground was sodden, the formal deployment raised his troops’ morale, and the delay may have been meant to give Grouchy time to place himself between the Prussians and the battlefield.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 364–366"
+              }
+            ]
+          },
+          {
+            "text": "He criticises Napoleon for neglecting to secure his right flank once Bülow’s corps was seen, and Grouchy for not holding the defiles of St Lambert and Lasne.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 367"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 389–390"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Prussian pressure forced Napoleon to divide attention and reserves. The Imperial Guard's repulse preceded general French retreat. Siborne describes the final attack: as the Guard advanced, Napoleon sent aides along the line with the false news that Grouchy had arrived. Ney, his horse shot under him, went forward on foot, sword in hand, with the leading column. That column was defeated by Maitland's brigade of British Guards, and the second was charged in flank by the 52nd Regiment and the 2nd Battalion of the 95th of Adam's brigade and dispersed; Wellington then ordered the general advance, while Bülow's corps attacked Plancenoit and Zieten's advanced guard joined the Allied left.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Prussian pressure on Plancenoit forced Napoleon to divide his attention and his reserves.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, pp. 380–381"
+              },
+              {
+                "source": 5,
+                "locator": "p. 649"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "About seven Napoleon sent the Guard against the Allied right centre, and his aides rode along the line with the false news that Grouchy had arrived.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 518"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 651"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ney, his horse shot under him, went forward on foot, sword in hand, with the leading column.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 521"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 4,
-            "locator": "p. 521"
+            "text": "The Guard’s attack was repulsed, and as it recoiled Zieten broke into the north-east corner of the French front and Wellington ordered a general advance.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              },
+              {
+                "source": 5,
+                "locator": "p. 656"
+              },
+              {
+                "source": 4,
+                "locator": "p. 537"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The coalition won on 18 June. Napoleon's attempt to restore his rule failed. Siborne writes that the French army, almost wholly veterans, did not so much retreat as flee, without a rearguard, and that the Prussians, less exhausted, took over the pursuit through the night while Wellington's army bivouacked on the field. Gneisenau led it, with a few battalions and squadrons in front, driving the French from one bivouac after another past Genappe and Quatre-Bras.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French army, all but two battalions of the Guard, dissolved into flight, and Bülow and Pirch finally overpowered Lobau at Plancenoit.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              },
+              {
+                "source": 5,
+                "locator": "p. 656"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 583–586"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Wellington and Blücher met near La Belle Alliance, and the Prussians took up the pursuit through the night, Gneisenau driving the French from one bivouac after another.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 583–584"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 583–586"
+            "text": "Becke puts the French loss at over 40,000 men and almost all their artillery, against 7,000 Prussians and over 15,000 of Wellington’s army; Dodge gives other figures.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              },
+              {
+                "source": 5,
+                "locator": "p. 657"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The campaign ended with Allied occupation of Paris and Napoleon's final exile.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon reached Paris on 21 June and abdicated the next day in favour of his son.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 665–666"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Allies entered Paris early in July, and Napoleon, failing to escape to America, gave himself up to the Bellerophon and spent the rest of his life on St Helena.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 667"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Coalition cooperation can be an operational capability. Study liaison and marching decisions alongside the actions visible on the battlefield.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Coalition cooperation can be an operational capability: the Prussian staff reorganised a beaten army and brought it to Waterloo within two days.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 601"
+              }
+            ]
+          },
+          {
+            "text": "Liaison and marching decisions should be studied alongside the actions visible on the battlefield, for Grouchy’s march decided as much as the fighting at Mont-Saint-Jean.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 635–636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "National narratives assign credit differently, including the weight given to the Prussian intervention. The schematic simplifies simultaneous engagements and is not derived from period maps. Siborne's history, here in its fifth edition, became the standard British account; this edition's preface calls it the best comprehensive account in English. It credits the defeat of the first Guard column to Maitland's British Guards and of the second to the flank charge of the 52nd and 95th. It writes that Napoleon had asked Ney for the first great cavalry attack, and doubts only whether he wanted the Guard's heavy cavalry, his last mounted reserve, sent in with the second. It explains the loss of La Haye Sainte by the failure to supply rifle ammunition, citing information that the only cart carrying it had overturned in a ditch.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "National narratives assign credit differently, including the weight given to the Prussian intervention; the Fondation’s close-up notes that Grouchy’s failure to return is generally held to be the real reason Napoleon lost.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 660"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Siborne’s history became the standard British account, and its fifth edition’s preface calls it the best comprehensive account in English.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 5"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 443, 452"
+            "text": "Siborne credits the defeat of the first Guard column to Maitland’s British Guards and of the second to the flank charge of the 52nd and 95th, while Becke has the first échelon repulsed by Colin Halkett’s brigade and Chassé’s Dutch-Belgians and the others by the Guards and the 52nd.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 521–532"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 381"
+              }
+            ]
+          },
+          {
+            "text": "Siborne writes that Napoleon had asked Ney for the first great cavalry attack, while Becke says that Ney misread a slight withdrawal of the Allied line and led the cavalry out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 443"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, p. 380"
+              }
+            ]
+          },
+          {
+            "text": "Siborne weighs two explanations for the failure to resupply La Haye Sainte, the cutting of its communication and the difficulty of finding rifle ammunition, and adds information from Hanover that the only cart with rifle ammunition for the two light battalions had been caught in the flight of the baggage and thrown into a ditch.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 475–476"
+              }
+            ]
+          },
+          {
+            "text": "Dodge lays most of the faults of the day on Ney, owing to Napoleon’s want of supervision.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 648"
+              },
+              {
+                "source": 5,
+                "locator": "p. 659"
+              }
+            ]
+          },
+          {
+            "text": "The National Army Museum has Napoleon forced to abdicate when the Allies entered Paris on 7 July, whereas Dodge dates the abdication 22 June and the Allied entry 6 July.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 666–667"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Compare the National Army Museum narrative with Royal Armouries and the Prussian-focused Fondation Napoléon dossier. The National Archives holds three 1815 plans of the battle (MPH 1/387); they are catalogued but not digitised. William Siborne's history of the campaign gives the strengths, the timetable of the attacks, the fall of La Haye Sainte, the defeat of the Guard and the Prussian intervention, with his own judgements on Napoleon's delay and Grouchy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Army Museum gives the narrative, the Royal Armouries the weapons, and the Fondation Napoléon’s close-up the Prussian side.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The National Archives holds three contemporary plans of the battle; they are catalogued but not digitised.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "William Siborne’s history gives the strengths, the timetable of the attacks, the fall of La Haye Sainte, the defeat of the Guard and the Prussian intervention, with his own judgements on Napoleon’s delay and Grouchy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 364–586"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon and Becke’s article in the 1911 Britannica give the campaign, the five phases of the battle and the pursuit.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 601–668"
+              },
+              {
+                "source": 6,
+                "locator": "vol. 28, pp. 378–381"
+              }
+            ]
           }
         ]
       }

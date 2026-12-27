@@ -14134,238 +14134,446 @@
         "title": "Mémoires du maréchal Marmont, duc de Raguse, vol. 4 (Paris: Perrotin, 1857), in French",
         "url": "https://archive.org/details/mmoiresdumar04marmuoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Early in 1812 Wellington stormed Ciudad Rodrigo and Badajoz, the two fortresses that guarded the roads from Portugal into Spain, and Hill destroyed the bridge at Almaraz by which Soult in the south communicated with Marmont in the north. In June Wellington advanced into Leon, took the forts the French had built at Salamanca, and faced Marmont's Army of Portugal along the Douro. In mid-July Marmont crossed the river, and for several days the two armies marched side by side toward the Tormes, each trying to gain the other's flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Early in 1812 Wellington stormed Ciudad Rodrigo and Badajoz, opening the way into Castile, and Marmont, who had succeeded Masséna, manoeuvred to cut his line of retreat.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In mid-July the two armies marched side by side towards the Tormes, each trying to gain the other’s flank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 418–420"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 224–236"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The French in Spain were divided into separate armies, North, Portugal, South and Centre, under commanders who did not readily help one another, with King Joseph nominally over them. Marmont fought alone: Oman notes that the messages telling him that Joseph was coming from Madrid with reinforcements never reached him, and that the only help sent from the Army of the North was a small cavalry brigade. Wellington knew that Joseph was on the way, and that a mere check would be followed by a French army too large for him. Marmont's memoirs explain why he took the offensive: Jourdan's letter of 30 June, reaching him only on 12 July, made clear that the Army of the Centre would send no help and the Army of the North sent almost none; Hill might join Wellington at any moment; and the garrison of Astorga had food only until 1 August. He insists that he knew nothing of Joseph's later decision to march to his aid with about 12,000 men, learning of it only on the 25th, and rejects the charge that he hurried the battle to avoid serving under the King.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The French in Spain were divided into the Armies of the North, Portugal, the South and the Centre, with King Joseph nominally over them.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Oman notes that the messages telling Marmont that Joseph was coming with reinforcements never reached him, and that the Army of the North sent only a small cavalry brigade.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 419"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Marmont’s memoirs say that Jourdan’s letter of 30 June, reaching him only on 12 July, made clear that the Army of the Centre would send no help.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 224"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He insists that he learned of Joseph’s march to his aid only afterwards, and rejects the charge that he hurried the battle to avoid serving under the King.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 224–226"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Marmont wanted to turn Wellington out of Salamanca by working round his right and threatening his road to Ciudad Rodrigo and Portugal. Wellington wrote on 21 July that he would cover Salamanca as long as he could, would not give up his communication with Ciudad Rodrigo, and would not fight unless under very advantageous circumstances. On the morning of the 22nd he sent his baggage off toward Ciudad Rodrigo, ready to retreat if no opening came.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Marmont wanted to turn Wellington out of Salamanca by working round his right and threatening his road to Ciudad Rodrigo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 418–420"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Wellington wrote on 21 July that he would cover Salamanca as long as he could but would not give up his communication with Ciudad Rodrigo, and on the 22nd he sent his baggage off towards it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 418–420"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The field lay in rolling country a few miles south of Salamanca, between the Tormes and the woods that run toward Alba de Tormes. Its striking features were two isolated rocky hills, the Arapiles, about six hundred yards apart: the Lesser joined to the heights Wellington held, the Greater standing on its own. West of them a long, open plateau faced the village of Arapiles and the British heights. Oman calls it an obvious route for a force marching to turn Wellington's right, and dangerously long to hold.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "The field lay in rolling country a few miles south of Salamanca, and its striking features were two isolated rocky hills, the Arapiles, the Lesser joined to Wellington’s heights and the Greater standing on its own.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 420–422"
+              }
+            ]
+          },
+          {
+            "text": "West of them a long, open plateau faced the British heights, which Oman calls an obvious route for a force marching to turn Wellington’s right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 428–429"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Wellington had his Anglo-Portuguese divisions, the Portuguese cavalry of D'Urban and a Spanish division under Carlos de España. Marmont had the Army of Portugal: eight infantry divisions, with Clausel, Bonnet, Maucune, Thomières, Foy and Ferey among their commanders, and more guns than his opponent. The French command changed hands twice that day, from the wounded Marmont to Bonnet and, when Bonnet was wounded within the hour, to Clausel. Oman's figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Wellington had his Anglo-Portuguese divisions, D’Urban’s Portuguese cavalry and Carlos de España’s Spanish division, and Marmont the eight divisions of the Army of Portugal.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 424–425"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "The French command changed hands twice that day, from the wounded Marmont to Bonnet and then to Clausel.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 439–440"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 236–242"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wellington kept his divisions behind the crest of the heights south of Salamanca, so that Foy and Marmont, looking across, could see almost nothing of his army. Early in the morning the French seized the Greater Arapile, which Marmont meant as the pivot for his move west. Wellington answered by forming his line at an angle around the Lesser Arapile, moving his reserves to his right, and bringing Pakenham's 3rd Division across Salamanca to a hidden position near Aldea Tejada, beyond his right flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Wellington kept his divisions behind the crest of the heights, so that the French could see almost nothing of his army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 420–421"
+              }
+            ]
+          },
+          {
+            "text": "The French seized the Greater Arapile, and Wellington answered by forming his line around the Lesser Arapile and bringing Pakenham’s 3rd Division to a hidden position near Aldea Tejada beyond his right.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 421–427"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "About noon Wellington ordered an attack and then cancelled it. Early in the afternoon Maucune's division advanced on the plateau and skirmished toward the village of Arapiles, while Thomières marched on westward and Clausel halted behind, so that a gap opened between them. Wellington rode to Pakenham and sent him against the head of Thomières's column, then ordered Leith and Cole to attack. Pakenham and D'Urban routed Thomières, Leith broke Maucune, and Le Marchant's heavy dragoons rode down the broken infantry. On the left Pack's attack on the Greater Arapile and Cole's advance were thrown back, and Clausel counter-attacked into the gap, until Clinton's 6th Division and Spry's Portuguese stopped him. Ferey's division covered the retreat until dark. Marmont gives his own account of 22 July. Expecting only a rearguard action at the end of the day against an enemy he saw preparing to withdraw, he ordered his left strengthened about two o'clock, but Maucune's 5th Division extended to the left without reason, the 7th, ordered to stand behind it in second line, came up level with it, and the 2nd lagged. Maucune asked leave to attack and was told to stay still, then went down from the plateau toward the enemy without orders; Marmont was going to recall him himself when a shell from the British battery on the other Arapile shattered his arm and wounded his side, at about three o'clock.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "About noon Wellington ordered an attack and then cancelled it, Marmont later learning from him that Beresford had advised against it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 427"
+              },
+              {
+                "source": 4,
+                "locator": "p. 236"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Early in the afternoon Maucune advanced on the plateau while Thomières marched on westward, so that a gap opened between them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 429–434"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Marmont writes that he ordered his left strengthened about two o’clock and that Maucune went down from the plateau towards the enemy without orders.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 236–238"
+              }
+            ]
+          },
+          {
+            "text": "He was wounded by a shell from the British battery as he was leaving the Greater Arapile to take charge of his left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 431–432"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 236–242"
+              }
+            ]
+          },
+          {
+            "text": "Pakenham and D’Urban routed Thomières, Leith broke Maucune, and Le Marchant’s heavy dragoons rode down the broken infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 433–437"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 449–453"
+              }
+            ]
+          },
+          {
+            "text": "On the left Pack’s attack on the Greater Arapile and Cole’s advance were thrown back and Clausel counter-attacked, until Clinton’s 6th Division stopped him, and Ferey covered the retreat until dark.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 454–463"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Marmont concluded from movements he glimpsed behind the British line that Wellington was beginning to retreat, and let his left run on to catch what he took for a rearguard. Oman says he could have stopped Maucune and Thomières within half an hour and sent no such order. Wellington, watching from above the village of Arapiles, decided at once to turn a defensive battle into an attack, and rode himself to start Pakenham's flank attack. Clausel, taking over a beaten army, chose to counter-attack rather than retreat at once.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Marmont concluded that Wellington was beginning to retreat and let his left run on, and Oman says he could have stopped it within half an hour and sent no such order.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 429–433"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Wellington decided at once to turn a defensive battle into an attack and rode himself to start Pakenham’s flank attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 433–436"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The decisive moment was the short interval when the French left was strung out along the plateau with no depth and no supports. Pakenham's appearance across the head of Thomières's column, with no French cavalry scouting in front of it, and Le Marchant's charge against Maucune's broken squares wrecked the French left within the time that gave the battle its epigram. Marmont had been wounded by a British shell shortly before the attack began, as he was leaving the Greater Arapile to take charge of his left. Marmont writes that the rapid succession of commanders, first Bonnet, who was soon wounded, then Clausel, meant that in truth there was no command, and that Wellington, seeing such disjointed dispositions, returned to his first idea of attacking.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "The decisive moment was the short interval when the French left was strung out along the plateau with no supports, and the attacks on it wrecked the French left within forty minutes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 437"
+              },
+              {
+                "source": 0,
+                "locator": "p. 471"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
-          },
-          {
-            "source": 4
+            "text": "Marmont writes that the rapid succession of commanders meant that in truth there was no command.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 236–242"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Wellington won a decisive victory. The French fell back to Valladolid and then toward Burgos, and on 12 August Wellington entered Madrid while King Joseph withdrew. The Fondation Napoléon's biography calls Salamanca an indisputable victory and says the moral effect was immense. Many French escaped that night because the Spanish garrison of the castle of Alba de Tormes had been withdrawn without Wellington being told, so that he directed the pursuit toward the wrong fords.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Wellington won an indisputable victory, entered Madrid in triumph on 12 August while King Joseph fled north, and the moral effect was immense, Bertier de Sauvigny writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 722"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Many French escaped that night because the Spanish garrison of Alba de Tormes had been withdrawn without Wellington being told.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 466–468"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Soult raised the siege of Cádiz and evacuated Andalusia, and the Spanish Cortes gave Wellington command of the Spanish armies. The year still ended in retreat: the siege of Burgos failed, and Wellington fell back to Portugal for the winter. Bertier de Sauvigny judges that he followed Joseph too slowly and gave the French time to rally. Oman's verdict on the battle itself is that after it no opponent could take liberties with Wellington, since it showed he was as formidable attacking as defending.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Spanish Cortes gave Wellington command of the Spanish armies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Oman’s verdict is that after Salamanca no opponent could take liberties with Wellington, since it showed he was as formidable attacking as defending.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 473"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Salamanca is a study of a mistaken reading of the enemy. Marmont had watched Wellington avoid battle for days and assumed he would go on doing so; he moved his army closely across a hidden enemy in a formation that could not accept a battle if one was forced on him. Wellington's advantage was preparation: troops concealed and in hand, a reserve placed where it could strike a flank, and a commander close enough to see the opening and act within minutes.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Salamanca is a study of a mistaken reading of the enemy: Marmont assumed Wellington would go on avoiding battle and moved across a hidden enemy in a formation that could not accept one.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 429–433"
+              },
+              {
+                "source": 0,
+                "locator": "p. 473"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Marmont's dispatch, written wounded, said he had meant only to occupy the near end of the plateau and that his wound left the army without a commander at the decisive moment. Oman shows the dispatch contradicting itself; Foy wrote that the left was already beaten when Marmont fell, and Jourdan and Napoleon put the blame on Marmont too. A diarist and Marmont's own later conversation with Wellington both say that the noon attack was given up on Beresford's advice. Oman also doubts that a better-directed pursuit would have achieved much more, given Wellington's belief that the Alba crossing was blocked. Marmont's memoirs, published after his death, place the blame for Salamanca on Maucune, whom he describes as brave but incapable of restraining himself in front of the enemy, and on the misplacement of his left by his subordinates; they also repeat what Wellington later told him, that the noon attack was given up on Beresford's advice. He puts the French losses at no more than 6,000, a figure he says matched the enemy's published loss. His account should be set beside Oman's judgement that he could have stopped his left in time and did not.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–445"
+            "text": "Marmont’s dispatch said his wound left the army without a commander at the decisive moment, and Oman shows it contradicting itself and records that Foy, Jourdan and Napoleon blamed Marmont.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 429–431"
+              },
+              {
+                "source": 0,
+                "locator": "p. 473"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 446–474"
+            "text": "Marmont’s memoirs place the blame on Maucune, brave but incapable of restraining himself before the enemy, and on the misplacement of his left by his subordinates.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 236–242"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman doubts that a better-directed pursuit would have achieved much more, given Wellington’s belief that the Alba crossing was blocked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 466–468"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's fifth volume narrates the battle in two chapters, from Wellington's dispatches, British diaries, D'Urban's papers and the accounts of Marmont and Foy. The 1911 Britannica article by Charles Walker Robinson gives the campaign before and after. Elizabeth Longford's biography of Wellington in Britannica and Guillaume de Bertier de Sauvigny's for the Fondation Napoléon give its place in his career. Marshal Marmont's memoirs (in French) give the defeated commander's own account: his reasons for the offensive, the march along the Guarena, his dispositions on 22 July, his wound and his verdict on his subordinates.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 418–474"
+            "text": "Oman’s fifth volume narrates the battle in two chapters from Wellington’s dispatches, British diaries and the accounts of Marmont and Foy, and the 1911 Britannica gives the campaign.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 418–474"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Bertier de Sauvigny’s biography gives its place in Wellington’s career, and Marmont’s memoirs the defeated commander’s own account.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 224–242"
+              }
+            ]
           }
         ]
       }
@@ -14446,197 +14654,517 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Salamanca Wellington entered Madrid, but the Army of Portugal rallied under Clausel and returned to Valladolid. Wellington marched north against it with part of his army, leaving three of his best divisions, the 3rd, 4th and Light, at Madrid. Clausel retreated without fighting, and Oman calls Wellington's pursuit extraordinarily torpid: short marches, a three-day halt at Valladolid, and no attempt to bring the French to action. On 19 September Wellington reached Burgos and laid siege to its castle, to secure, the 1911 Britannica says, the road to Santander on the coast.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 1–20"
+            "text": "After Salamanca Wellington entered Madrid, but the Army of Portugal rallied under Clausel, and Wellington marched north against it, leaving the 3rd, 4th and Light Divisions at Madrid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 1–20"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Clausel retreated without fighting, and Oman calls Wellington’s pursuit extraordinarily torpid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 1–20"
+              }
+            ]
+          },
+          {
+            "text": "On 19 September Wellington laid siege to the castle of Burgos, to secure, the 1911 Britannica says, the road to Santander on the coast.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 26–28"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Wellington meant his march north to be brief. His real business, as Oman reads his letters, was Soult, whose evacuation of Andalusia would bring the French armies of the south and centre together against Madrid. On 22 September the Spanish Cortes named Wellington to the command of the Spanish armies. On the Cantabrian coast Sir Home Popham's squadron could land guns and stores, and Oman holds that Wellington refused for weeks to ask for them. Behind Burgos, Clausel's army, harassed by nobody, was reorganising, and Caffarelli's Army of the North, tied down in September by Popham's landings and the guerrillas, later came to its aid.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 17–20, 174–177"
+            "text": "Wellington meant the march north to be brief, and his real business, as Oman reads his letters, was Soult, whose evacuation of Andalusia would bring the southern and central armies together against Madrid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 17–20"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 174–177"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the Cantabrian coast Sir Home Popham’s squadron could land guns and stores, and Oman holds that Wellington refused for weeks to ask for them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 17–20"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 174–177"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wellington's letters before the siege, quoted by Oman, speak of taking Burgos if he had time; at the same moment he called the march north a temporary expedient before the reckoning with Soult. The governor, General Dubreton, was ordered to detain the besiegers as long as possible, and Oman judges that he did so beyond all reasonable expectation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 24–25"
+            "text": "Wellington’s letters, quoted by Oman, speak of taking Burgos if he had time, and call the march north a temporary expedient before the reckoning with Soult.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 24–25"
+              }
+            ]
+          },
+          {
+            "text": "The governor, General Dubreton, was ordered to detain the besiegers as long as possible, and Oman judges that he did so beyond all reasonable expectation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 24–25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The castle stands on an isolated hill rising straight out of the north-western corner of the city. Napoleon had ordered it made into a citadel on the road from Bayonne to Madrid, but the work was never finished: it had two lines of defence round most of the hill and a third on the gentle western slope, with the old donjon, carrying a battery of heavy guns, and the church of Santa María la Blanca on the summit. A flat plateau to the north, the hill of San Miguel, rose nearly as high and was covered by an unfinished hornwork. There was only one well, and much of the garrison had to bivouac in the open in heavy rain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 21–24"
+            "text": "The castle stands on an isolated hill rising out of the north-western corner of the city, with an old donjon carrying heavy guns and the church of Santa María la Blanca on the summit.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 21–24"
+              }
+            ]
+          },
+          {
+            "text": "A plateau to the north, the hill of San Miguel, rose nearly as high and was covered by an unfinished hornwork.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 21–24"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Wellington besieged with the 1st and 6th Divisions and Pack's Portuguese brigade, while the rest of his force, with Spanish troops from Galicia, covered the siege. His heavy artillery was three iron 18-pounders and a few howitzers, and he had only a handful of engineer officers and trained artificers. Oman notes that the divisions with experience of sieges had been left at Madrid. Dubreton's garrison came from the Army of the North, picked troops placed there by Caffarelli just before the siege, with a company of artillery, pioneers, heavy guns on the donjon and food in plenty.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 23–27, 49–50"
+            "text": "Wellington besieged with the 1st and 6th Divisions and Pack’s Portuguese, while the rest of his force covered the siege.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 23–27"
+              }
+            ]
+          },
+          {
+            "text": "His heavy artillery was three iron 18-pounders and a few howitzers, and Oman notes that the divisions with experience of sieges had been left at Madrid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 23–27"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 49–50"
+              }
+            ]
+          },
+          {
+            "text": "Dubreton’s garrison was picked troops of the Army of the North, with heavy guns on the donjon and food in plenty.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 23–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wellington invested the castle on 19 September. His engineers judged that San Miguel had to be taken first, so that batteries on it could fire on the castle. That night the hornwork was stormed without any artillery preparation. The frontal attacks by Portuguese and the 42nd failed; light companies under Major Somers Cocks broke in through the palisaded gorge at the rear, and the French garrison escaped to the castle. The hornwork was then exposed to the heavy guns on the donjon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 26–28"
+            "text": "On the night of 19 September the hornwork of San Miguel was stormed without artillery preparation, light companies under Major Somers Cocks breaking in through the gorge at the rear.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 26–28"
+              }
+            ]
+          },
+          {
+            "text": "The hornwork was then exposed to the heavy guns on the donjon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 26–28"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 22 September an escalade of the outer wall by volunteers of the 1st Division, without artillery preparation, failed with heavy loss; its commander, Major Laurie of the 79th, was killed. The besiegers turned to sapping and mining. A first mine on 29 September did little; a second, on 4 October, brought down a long stretch of the outer wall, and a single battalion, the 2/24th, carried both breaches. French sorties followed, and on 8 October Somers Cocks was killed. Short of powder and shot, the besiegers paid their men for French cannon balls picked up in the works. On 18 October, after a mine was fired at the church of San Román, detachments of the Guards and the King's German Legion got inside the second line but were driven out. With Souham and Caffarelli advancing, Wellington withdrew his guns on the 20th and on the night of 21 October marched away, his artillery wheels muffled with straw, across the bridge of Burgos under the castle's guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 29–48, 66–68"
+            "text": "On 22 September an escalade of the outer wall by volunteers of the 1st Division failed with heavy loss, and its commander, Major Laurie of the 79th, was killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 29–38"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The besiegers turned to mining, and on 4 October a mine brought down a long stretch of the outer wall and the 2/24th carried both breaches.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 38–44"
+              }
+            ]
+          },
+          {
+            "text": "French sorties followed, and on 8 October Somers Cocks was killed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 38–44"
+              }
+            ]
+          },
+          {
+            "text": "On 18 October detachments of the Guards and the King’s German Legion got inside the second line but were driven out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 44–48"
+              }
+            ]
+          },
+          {
+            "text": "With Souham and Caffarelli advancing, Wellington withdrew on the night of 21 October across the bridge of Burgos under the castle’s guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 48"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 66–68"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Oman lists the decisions that lost the siege. Wellington began it with almost no battering train, underrating the place, and when he saw his error he judged, wrongly in Oman's view, that it was too late to bring guns from Madrid or from Popham. He tried escalades without artillery preparation, encouraged by Badajoz. And he sent small storming parties: when his chief engineer, Burgoyne, urged larger ones, Wellington answered, as Burgoyne records it, that if they failed they could not lose many men. Oman calls that principle ruinous, and judges that the place must have fallen on 18 October if several thousand men instead of a few hundred had been sent in. Wellington stayed until 20 October, underestimating the united forces of Souham and Caffarelli.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 44–50, 176–178"
+            "text": "Oman holds that Wellington began the siege with almost no battering train, underrating the place, and that he wrongly judged it too late to bring guns from Madrid or from Popham.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 44–50"
+              }
+            ]
+          },
+          {
+            "text": "When Burgoyne urged larger storming parties, Wellington answered, as Burgoyne records, that if they failed they could not lose many men, a principle Oman calls ruinous.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 44–50"
+              }
+            ]
+          },
+          {
+            "text": "Oman judges that the place must have fallen on 18 October if several thousand men instead of a few hundred had been sent in.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 44–50"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 176–178"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Wellington himself placed the turning point on 22 September. In his letter to Lord Liverpool of 23 November he wrote that the troops ought to have carried the outer line by escalade at the first trial and that, had they done so, his means would have been enough to take the place; because the officer commanding fell with the instructions in his pocket, the French learned the plan, and time, ammunition and guns were then spent on a line he had expected to storm. Oman places the failure in the weakness of the artillery, which after 4 October could not silence the guns on the donjon, and in the small numbers sent into the last assault.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 565–566"
+            "text": "Wellington himself placed the turning point on 22 September: in his letter to Lord Liverpool of 23 November he wrote that the troops ought to have carried the outer line by escalade at the first trial.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 565–566"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 38–39, 44–47"
+            "text": "He added that the officer commanding fell with the instructions in his pocket, so that the French learned the plan.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 565–566"
+              }
+            ]
+          },
+          {
+            "text": "Oman places the failure in the weakness of the artillery, which could not silence the guns on the donjon, and in the small numbers sent into the last assault.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 38–39"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 44–47"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "After five failed assaults, the 1911 Britannica says, Wellington raised the siege, ordered Madrid evacuated and began the retreat from Burgos. The French entered the town on 22 October and relieved Dubreton's garrison, which Oman praises without reserve. Wellington's army and Hill's force from Madrid joined near Salamanca, and by late November the army was back in its cantonments near Ciudad Rodrigo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After five failed assaults, the 1911 Britannica says, Wellington raised the siege, ordered Madrid evacuated and began the retreat from Burgos.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 48–51, 68"
+            "text": "The French relieved Dubreton’s garrison, which Oman praises without reserve, and by November the army was back in its cantonments near Ciudad Rodrigo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 48–51"
+              },
+              {
+                "source": 0,
+                "locator": "p. 68"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The rearguard held off the French cavalry at Venta del Pozo on 23 October, but at Torquemada the men found the wine vats of the new vintage, and there was much drunkenness. In mid-November, in cold rain, the supplies were sent down the wrong road, and some divisions received no rations for days and lived on acorns; stragglers were left on the roads. On 28 November Wellington issued a memorandum to his commanding officers declaring that the army's discipline had fallen off more than in any army he had served with or read of, and blaming the officers' inattention; Oman thinks it justified for some regiments, unjust to many others, and wrong to deny that the troops had suffered privations. The 1911 Britannica compares the relaxed discipline to Moore's retreat to Corunna. Even so, Oman quotes Foy's judgment that Wellington went off unbeaten, his laurels from Salamanca untarnished.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 69–78, 157–161, 167–168"
+            "text": "At Torquemada the men found the wine vats of the new vintage, and there was much drunkenness.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 69–78"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In mid-November the supplies were sent down the wrong road, and some divisions lived on acorns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 157–161"
+              }
+            ]
+          },
+          {
+            "text": "On 28 November Wellington issued a memorandum declaring that the army’s discipline had fallen off more than in any army he had served with, which Oman thinks unjust to many regiments.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 157–161"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 167–168"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica compares the relaxed discipline to the retreat to Corunna, and Oman quotes Foy’s judgement that Wellington went off unbeaten.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 69–78"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Burgos is a case of caution in the wrong place. A commander who economised on guns, on transport and on the size of his storming parties ran a siege that cost him more than a bolder use of means might have done, and Oman's indictment turns on exactly that: the principle of risking few men was ruinous. It also shows a retreat exposing what an advance hides, in supply arrangements and in the discipline of regiments, and a commander's report of his own failure that both accepts the blame and moves it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 49–51, 157–161"
+            "text": "Burgos is a case of caution in the wrong place: a commander who economised on guns, transport and storming parties ran a siege that cost him more than a bolder use of means might have done.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 49–51"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 565–567"
+            "text": "It also shows a retreat exposing what an advance hides, and a commander’s report of his own failure that both accepts the blame and moves it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 157–161"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 565–567"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Wellington's letter to Liverpool takes the blame from the government, saying the siege was entirely his own act, but places the fault in his choice of inexperienced troops, in the field officer who ignored his orders on 22 September, and in the want of transport, not of guns, at Madrid and Santander. Oman rejects most of this: enough transport was found at Madrid when it was evacuated, guns could have reached him in time, and the remarks about Popham were ungrateful, since Popham's ammunition alone kept the siege going. The 1837 printing of the Dispatches leaves both the officer's name and Popham's blank; Oman's quotation of the same letter, which he cites at a different page, names Popham. Larpent, who was travelling to join headquarters during the siege, recorded in February 1813 that officers still argued whether the march to Madrid or the failure at Burgos had been the mistake, and that one general, O'Lalor, thought the French concentration would have forced the retreat even if Burgos had fallen. Oman also treats Napier's account of mass drunkenness at Torquemada as an exaggeration, though eyewitnesses confirm there was much of it. The French side, Dubreton's reports and Belmas's journal, is known here only as Oman uses it.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 565–567"
+            "text": "Wellington’s letter takes the blame from the government, but places the fault in his choice of inexperienced troops, in the officer who ignored his orders and in the want of transport.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 565–567"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 77, 176–177"
+            "text": "Oman rejects most of this, arguing that transport and guns could have been found and that the remarks about Popham were ungrateful.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 176–177"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 14, 56"
+            "text": "The 1837 printing of the Dispatches leaves both the officer’s name and Popham’s blank, while Oman’s quotation of the same letter names Popham.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 565–567"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 176–177"
+              }
+            ]
+          },
+          {
+            "text": "Larpent recorded in February 1813 that officers still argued whether the march to Madrid or the failure at Burgos had been the mistake.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 14"
+              },
+              {
+                "source": 3,
+                "locator": "p. 56"
+              }
+            ]
+          },
+          {
+            "text": "Oman treats Napier’s account of mass drunkenness at Torquemada as an exaggeration.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's sixth volume gives the march, the siege, the retreat and a critical summary of 1812, drawing on the engineers Burgoyne and Jones, on officers' diaries, and on Dubreton's reports as printed by Belmas. The 1911 Britannica article by Charles Walker Robinson summarises the siege and the retreat. Wellington's letter to Lord Liverpool of 23 November 1812 is in the ninth volume of Gurwood's Dispatches, read in the Toronto scan. Larpent's journal records the views at headquarters in the months after the retreat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 1–180"
+            "text": "Oman’s sixth volume gives the march, the siege, the retreat and a critical summary of 1812, and the 1911 Britannica summarises the siege and the retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 1–180"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 95"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2,
-            "locator": "pp. 562–567"
-          },
-          {
-            "source": 3,
-            "locator": "pp. 14, 56"
+            "text": "Wellington’s letter to Lord Liverpool is in the ninth volume of Gurwood’s Dispatches, and Larpent’s journal records the views at headquarters after the retreat.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 562–567"
+              },
+              {
+                "source": 3,
+                "locator": "p. 14"
+              },
+              {
+                "source": 3,
+                "locator": "p. 56"
+              }
+            ]
           }
         ]
       }
@@ -14701,251 +15229,513 @@
       {
         "title": "Battle of Smolensk (John Swift)",
         "url": "https://www.britannica.com/event/Battle-of-Smolensk",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The Russian campaign, 1812",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/France-and-northern-Europe-1809-12",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleon's Russian campaign: From the Niemen to Moscow (timeline)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Philippe-Paul de Ségur, History of the Expedition to Russia, Undertaken by the Emperor Napoleon, in the Year 1812, vol. 1 (London: Treuttel and Würtz, 1825)",
         "url": "https://archive.org/details/historyofexpedit01sgur",
-        "publisher": "Internet Archive"
+        "publisher": "Internet Archive",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Napoleon crossed the Neman into Russia on 24 June 1812 with the largest army Europe had seen, expecting the campaign to be over within 30 days. Heavily outnumbered, the Russian command decided to retreat, and Napoleon failed to separate or destroy the two western armies under Barclay de Tolly and Bagration.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon crossed the Niemen into Russia in June 1812, and the Russian armies under Barclay de Tolly and Bagration retreated before him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 507"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "After failing to separate them at Vitebsk, Napoleon saw Bagration unite with Barclay at Smolensk at the beginning of August.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 510"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "France and Russia had drifted apart since Tilsit over the Continental System, Napoleon's Austrian marriage and his annexation of Oldenburg, and both prepared for war from 1811. Austria and Prussia sent contingents but told Alexander they would make no serious effort; Sweden had come to terms with Russia, and Russia made peace with Turkey in May 1812.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon needed a decisive battle, and he wrote on 9 August that he meant to march on Smolensk to see whether the enemy would wait for him there.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 527"
+              }
+            ]
+          },
+          {
+            "text": "He expected a great battle at Smolensk and ordered hospitals prepared for it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 528"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon aimed at the strategic envelopment of the Russian army and needed a rapid, decisive victory. After failing to separate the Russian armies, he moved on Smolensk, one of Russia's most sacred cities, hoping the Russians would stand there. They did, partly because Barclay's junior officers threatened mutiny if he did not.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge describes the plan as the third and last grand manoeuvre of the campaign: to assemble on the left bank of the Dnieper, seize Smolensk in Barclay’s rear, cut him off from Moscow and beat him in battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 527"
+              },
+              {
+                "source": 5,
+                "locator": "p. 529"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The real purpose, Dodge writes, was to seize the Moscow road and cut off the Russian army; the capture of the town was but an incident.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 535"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Smolensk stands on the Dnieper, about 370 km west of Moscow. Its old defences were aged and dilapidated, its suburbs lay outside the walls, and the Russians' line of retreat ran across the river.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Smolensk lies on the south bank of the Dnieper, with the Petersburg suburb on the north bank and the roads to St Petersburg and Moscow running from it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 531"
+              },
+              {
+                "source": 5,
+                "locator": "p. 533"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Its brick wall, three miles round and twenty-five feet high, would resist field guns, while ravines outside the town favoured the defence.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 533"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon's main army included the corps of Ney and Davout and Murat's cavalry. Barclay de Tolly commanded the Russian First Western Army and the united forces, with Bagration's Second Army. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon brought the Guard, Ney, Davout, Eugène, Poniatowski and Junot, with Murat’s cavalry, some hundred and eighty-five thousand men on the left bank.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 528–529"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Barclay de Tolly commanded the Russian First Army and Bagration the Second, with Raevsky and then Dokhturov holding the town.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 533"
+              },
+              {
+                "source": 5,
+                "locator": "p. 536"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Bagration joined Barclay at Smolensk at the beginning of August. Napoleon, whose march on Vitebsk had failed to separate them, turned south-east and crossed the Dnieper on the night of 13–14 August, with Ney's infantry and Murat's cavalry leading.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Pontoniers threw bridges at Rosasna, and the Grand Army passed the Dnieper on 13 and 14 August.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 528"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "At Krasnoi Neverovsky’s division held off Murat and Ney with true Russian constancy, buying time for the defence of Smolensk.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 530"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The French columns marched to within about 50 km of Smolensk under constant Cossack harassment before meeting serious resistance. On 14 August a stubborn Russian rearguard at Krasnoi gave the Russians time to man the city's defences. The French appeared before Smolensk on 16 August and on the 17th took the suburbs, with Davout in the centre, but the assault stalled against the walls while French artillery reduced much of the city to burning ruins. Early on 18 August the Russians withdrew across the river, destroying the bridges and firing the town; a rearguard of ten regiments held as the first French troops broke in. On 19 August Ney and Murat defeated the Russian rearguard at Valutina, but the main army escaped. In Ségur's account Ney had already lost most of a battalion in a rash attack on the citadel on the 16th; in the assault of the 17th Davout and Lobau carried the suburbs to the foot of the walls, and when Lobau had shells thrown in to dislodge the defenders the city caught fire. Around three in the morning a soldier who climbed the wall found Poniatowski's Poles already in the evacuated town. At Valutina on 19 August, in Ségur's account, some 30,000 men were engaged in all, and Junot, sent along a by-road into the Russian flank, failed to attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 16 August the French came in sight of Smolensk, and Ney’s first assault on the citadel was beaten off.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 531"
+              },
+              {
+                "source": 5,
+                "locator": "p. 533"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In Ségur’s account Ney lost most of a battalion in that rash attack.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 230–231"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the 17th the French took the suburbs, Linden placing Davout in the centre, but the attack stalled before the walls, which the artillery could not breach.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 537–538"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Ségur writes that when shells were thrown into the city to dislodge the defenders it caught fire.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 238"
+              }
+            ]
+          },
+          {
+            "text": "During the night of 17–18 August Barclay evacuated Smolensk, breaking the bridges, and Ségur has Poniatowski’s Poles first in the empty town.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 538–539"
+              },
+              {
+                "source": 4,
+                "locator": "p. 239"
+              }
+            ]
+          },
+          {
+            "text": "On the 19th Ney and then Gudin attacked the Russian rearguard at Valutino, while Junot, sent across the river to reach the Moscow road, failed to advance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 544–546"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 259–260"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Having brought the Russians to battle at Smolensk, Napoleon attacked the city and intended to encircle its defenders. Barclay defended the city, then, anticipating the encirclement, ordered a withdrawal by night. Napoleon halted at Smolensk until 25 August before continuing east. Ségur describes the decisions as they were seen at Napoleon's headquarters. On 16 August, seeing the Russian columns hurrying back toward the city, Napoleon believed he would at last have his battle and drew up his army on a field he left open for them; Barclay instead sent Bagration toward Elnia and took the defence of the city on himself. When the field was empty on the 17th, Murat urged him to stop, and is said to have warned that Moscow would be their ruin. Napoleon ordered a general assault; when it stalled at the walls he wanted to withdraw the troops, but Davout persuaded him to persevere.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ségur writes that on the 16th Napoleon believed he would at last have his battle, while Barclay sent Bagration towards Elnia and took the defence of the city on himself.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 231–233"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He has Murat urge Napoleon to stop and warn that Moscow would be their ruin.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 233–236"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge holds that Napoleon, instead of throwing a corps across the river at Dresna to seize the Moscow road, stood before the town hoping the Russians would come out and fight.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 536–537"
+              },
+              {
+                "source": 5,
+                "locator": "p. 543"
+              }
+            ]
+          },
+          {
+            "text": "Barclay, who wanted no decisive battle until he could choose his ground, held the town only long enough to cover Bagration’s march.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 536"
+              },
+              {
+                "source": 5,
+                "locator": "p. 538"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The night withdrawal of 17–18 August decided the battle: the Russians gave up the city but kept their army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The night withdrawal decided the battle: the Russians gave up the city but kept their army.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 538–539"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon returned to Smolensk during the fighting at Valutino, and Dodge argues that by staying he might have cut off the bulk of Barclay’s column.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 545–547"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French took Smolensk, but the mass of the Russian army eluded pursuit; the Fondation Napoléon timeline notes that Napoleon did not press the pursuit after Valutino. The city was left in ruins, and General Gudin was mortally wounded at Valutina. Ségur, who estimates the cost of the assault of the 17th at 5,000 to 6,000 men, records that Napoleon's bulletin claimed far smaller losses than the Russians' and that in front of his marshals Napoleon declared Barclay disgraced for giving up the key of old Russia without a fight. He judges Valutina as creditable to the Russians as to the French, since they saved their artillery, baggage and wounded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The French took Smolensk, half burned and emptied of its people, and Dodge puts the losses at about twelve thousand French to ten thousand Russians.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 540–541"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Gudin was killed at Valutino, Linden adds, at the head of his division.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 546"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ségur puts the cost of the assault of the 17th at six thousand men and records Napoleon declaring Barclay disgraced for giving up the key of old Russia without fighting.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 238"
+              },
+              {
+                "source": 4,
+                "locator": "p. 241"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Ségur judges Valutina as creditable to the Russians as to the French, since they saved their artillery and baggage.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 258"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The campaign went on deeper into Russia and closer to winter. Barclay's retreat led to his replacement by Kutuzov, who was determined to fight before giving up Moscow and did so at Borodino. Long marches and supply failures, more than combat, had already taken a heavy toll of Napoleon's army, above all of its horses, for which forage was lacking.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon, who had agreed to stop at Smolensk, decided to press on, and after passing Smolensk the signs of a national war increased.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 542"
+              },
+              {
+                "source": 5,
+                "locator": "p. 552"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Linden writes that the quarrel between Murat and Davout over Murat’s reckless attacks in the pursuit grew so violent that Murat wanted to challenge him.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Distance and supply wear down an invading army; an enemy who refuses to be fixed can trade ground for time; a city taken without its defenders gains little.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "An enemy who refuses to be fixed can trade ground for time, and a city taken without its defenders gains little: Dodge calls Smolensk a strategically worthless town that held up the Grand Army for three days.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 540"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources date the battle 16–18 August (Britannica) or 15–17 August (the Fondation Napoléon timeline), and Kutuzov's appointment to 17 or 18 August. Linden describes a bitter dispute between Davout and Murat over Murat's reckless attacks in the pursuit. Losses are given differently and are not repeated here. Ségur's history, the account of a participant written in the first person, is a literary narrative that presents the advance beyond Smolensk as the fatal error and dwells on the marshals' misgivings; its loss figures are his own estimates. It is the source of Murat's warning that Moscow would be their ruin, which Ségur says Murat repeated afterwards.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation’s timeline puts the fighting on 16 and 17 August, and Dodge notes the dispute over the hours of the first day.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 531"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Raevsky and Bagration claimed in their reports a great defensive victory, which Dodge calls exaggerated, and the French called Valutino a victory although the Russians achieved what they attempted.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 534"
+              },
+              {
+                "source": 5,
+                "locator": "p. 547"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Ségur’s history, a participant’s literary narrative, presents the advance beyond Smolensk as the fatal error and is the source of Murat’s warning about Moscow.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 233–236"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "John Swift's Britannica article gives the battle, and Britannica's narrative of the 1812 campaign the operational setting. The Fondation Napoléon's timeline gives the dates, and Jean Linden's study of Davout the fighting for the suburbs and the aftermath of Valutina. Philippe-Paul de Ségur's history of the expedition, in the English translation of 1825, gives the view from Napoleon's headquarters: his hopes of battle, Murat's objections, the assault and the fire, and the fighting at Valutina.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s timeline gives the dates, and Jean Linden’s study of Davout the fighting for the suburbs and the aftermath of Valutino.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Ségur gives the view from Napoleon’s headquarters, and Dodge’s Napoleon, read for the diagram, the manoeuvre, the assault and Valutino.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 222–260"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 527–553"
+              }
+            ]
           }
         ]
       }
@@ -15010,252 +15800,500 @@
       {
         "title": "Battle of Borodino",
         "url": "https://www.britannica.com/event/Battle-of-Borodino",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The Russian campaign, 1812",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/France-and-northern-Europe-1809-12",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "1812 La Campagne de Russie : 2 : De Borodino à Moscou (Hamish Davey-Wright)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/1812-la-campagne-de-russie-2-de-borodino-a-moscou/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "KUTUZOV, Mikhail Illarionovich Golenishchev (biography)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/kutuzov-mikhail-illarionovich-golenishchev/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: The retreat from Moscow and the campaign of 1813",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Since crossing the Neman in June 1812 Napoleon had failed to bring the Russian armies to a decisive battle, and after Smolensk they continued to retreat toward Moscow. Barclay de Tolly was replaced by Kutuzov, whose popularity with the army had brought him the command and who was determined to fight a major battle before abandoning Moscow.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Smolensk the Russians retreated towards Moscow, and Dodge judges the advance beyond Smolensk a fatal error.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 556"
+              },
+              {
+                "source": 7,
+                "locator": "p. 566"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The nobles blamed Barclay, who was not of Russian blood, for the retreat, and a commission chose Kutuzov to command.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 565"
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon still needed the rapid, decisive victory that had eluded him, hoping it would bring Alexander to terms. For the Russians, Moscow carried a political weight that made giving it up without a battle hard to accept.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon believed that if he could reach Moscow he could dictate terms, though Dodge notes that he was farther from his base than any modern conqueror.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 557"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Kutuzov had orders to fight the battle that the tsar and the nation demanded for the safety of Moscow.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 566"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Kutuzov halted the retreat near Borodino, about 110 km west of Moscow, and hastily built fortifications to block the road to the city. Napoleon meant to destroy the Russian army; fearing that an attempt to outflank it might fail and let it escape, he chose a frontal attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kutuzov halted at Borodino and threw up field-works, and Napoleon, fearing that too marked a turning movement would make the Russians retreat again, prepared to break down their left and centre.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 560"
+              },
+              {
+                "source": 7,
+                "locator": "p. 570"
+              },
+              {
+                "source": 7,
+                "locator": "p. 573"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Russian line was concentrated between Borodino and Semenovskoe, near the Moskva, with the old Smolensk road behind it. Its key works were the V-shaped earthworks known as Bagration's flèches and the central Raevsky redoubt. The front was about five kilometres long.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Russian line ran from the Moskva near Maslova behind the Kolocha to Gorki and through Semenovskoe to Utitsa.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 570"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "West of Semenovskoe three arrow-shaped field-works, Bagration’s flèches, crowned the hillocks, and between Semenovskoe and Borodino stood the great bastioned redoubt.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 569"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon's army included the corps of Davout, Ney and Eugène, Murat's cavalry, Poniatowski's Poles and the Imperial Guard. Kutuzov commanded the united Russian armies, with Bagration's Second Army on the left. Strengths are given in the sources but not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge puts Kutuzov’s army at about a hundred and twenty thousand men, seventeen thousand of them irregulars and militia, and the French reports showed a hundred and twenty-eight thousand in line.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 567"
+              },
+              {
+                "source": 7,
+                "locator": "p. 570"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Napoleon had Eugène on the left, Davout, Ney and Murat in the centre and Poniatowski on the right, with the Guard in reserve, against Barclay on the Russian right and Bagration on the left.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 560"
+              },
+              {
+                "source": 7,
+                "locator": "p. 574"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 5 September Murat's advance guard and Davout's troops fought for the forward Russian position at Shevardino, on the Russian left, while Poniatowski took Doronino to the south. At a council that evening Davout proposed a wide flanking march with his corps round the Russian left; Napoleon judged it too risky and approved only a small diversion by Poniatowski. The 6th was spent concentrating the army, reconnoitring and preparing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On 5 September Murat and Compans took the Shevardino position on the Russian left, which Linden calls a redoubt.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 570"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "At the council that evening Davout proposed a wide flanking march round the Russian left, and Napoleon, fearing he might be stalled far from the main body, declined it.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 7,
+                "locator": "p. 573"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Late on the 6th Kutuzov strengthened his left near Utitsa with part of Tuchkov’s corps and Moscow militia.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 571"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The French attacked at about 6 a.m. on 7 September. Eugène's troops took Borodino on the Russian right. Davout and Ney attacked the flèches, held by Vorontsov and Neverovsky; the works changed hands for about three hours until Ney took them around 10 a.m. Davout was wounded and handed his command to Murat, and Bagration was gravely wounded. The French then turned on the central redoubt, which was taken and lost repeatedly; Montbrun was mortally wounded and Auguste de Caulaincourt, who replaced him, was killed. By noon the French artillery began to tip the scales, but the attacks could not overwhelm the Russian resistance. In the afternoon both armies were exhausted, and the battle subsided into a cannonade that lasted until nightfall.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French attacked early on 7 September, and before eight Davout’s and Ney’s men forced their way into the flèches but were hurled out again.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 576"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "About nine Davout and Ney attacked afresh and took the works, and Bagration, desperately wounded, was succeeded by Konovnitsin.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 577"
+              },
+              {
+                "source": 7,
+                "locator": "p. 580"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Eugène took Borodino and Morand stormed the great redoubt, only to be driven out by Russian reserves.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 578–579"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Montbrun was killed and Caulaincourt led his cuirassiers into the rear of the great redoubt, where he too fell, and Eugène’s infantry took the work.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 581"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "From three o’clock the centre saw only a murderous cannonade, and about six the fighting died away.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 582"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon rejected Davout's flanking plan for a frontal attack. During the battle, distant from the smoke-covered field and perhaps unsure of the situation, he refused to commit the Imperial Guard; his marshals were divided, with Murat, Davout and Ney in favour of committing it and Berthier, Duroc and Bessières against. Kutuzov committed every available man, withdrew during the night and, at a council at Fili on 13 September, decided to abandon Moscow to save the army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Twice, Dodge writes, Napoleon acted on the side of caution: when he delayed sustaining Ney because of a rumoured attack on Eugène’s left, and when he would not put in the Guard.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 580"
+              },
+              {
+                "source": 7,
+                "locator": "p. 584"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Davey-Wright chronology notes that Murat, Davout and Ney were for committing the Guard and others against.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Kutuzov withdrew during the night in good order and, at a council before Moscow, chose to save the army rather than fight again.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 583"
+              },
+              {
+                "source": 7,
+                "locator": "p. 592"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Because Kutuzov had nothing left in reserve, Britannica judges that Napoleon's refusal to commit the Guard forfeited the chance of a decisive rather than a narrow victory.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Dodge holds that Napoleon did not know Kutuzov had no reserve left, and that had he guessed it the Russian army would have been practically annihilated.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 587"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Kutuzov withdrew during the night; his army was badly mauled but survived. Losses on both sides were very heavy, and the sources' figures differ. Bagration died of his wound on 24 September. The French held the field but did not win the decision Napoleon wanted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French held the field, but Dodge calls it a Pyrrhic victory and puts the losses at probably thirty thousand French and forty thousand Russians killed and wounded.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 583–584"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Bagration died of his wound on 24 September, the chronology records.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 7,
+                "locator": "p. 580"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Murat's troops reached Moscow on 14 September and Napoleon entered the nearly deserted city; fires broke out and destroyed much of it, and their origin is uncertain. The Russians refused to come to terms, and after waiting a month Napoleon began his retreat on 19 October. He later made Ney prince de la Moskowa.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Kutuzov marched through Moscow on the 14th, and the French took the half-deserted city that day; fires broke out in the night and by the 16th the whole city was aflame.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 590"
+              },
+              {
+                "source": 7,
+                "locator": "p. 592"
+              },
+              {
+                "source": 7,
+                "locator": "p. 596"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Russians refused to come to terms, and after waiting until 19 October Napoleon began his retreat.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 590"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Ney was later made prince de la Moskowa.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A battle won on the field may not win the campaign; the decision to commit the last reserve weighs the present battle against the rest of the campaign; a frontal attack gives up the chance of a decisive manoeuvre in exchange for certain contact.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A battle won on the field may not win the campaign, and Dodge finds at Borodino no trace of the arts of reaching the enemy’s weak side or of choosing the moment for the reserves.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 585"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He also notes that Napoleon’s army, made up of twenty different peoples and short of food, could not risk the gambles he had once taken lightly.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 588"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Fondation Napoléon chronology notes that historians still debate what committing the Guard would have achieved. Napoleon's entry into Moscow is dated 14 September (Britannica) or the morning of 15 September (the chronology, which has Murat arrive on the 14th). The Russian forward position at Shevardino is described as a redoubt in many accounts but not in the sources read. Casualty figures differ widely and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The chronology notes that historians still debate what committing the Guard would have achieved.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge doubts that Rostopchin fired Moscow and ascribes the fire as much to pillagers of both nations, calling the story a mass of contradictions.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 597"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Casualty figures differ widely between the sources.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 584"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article on the battle and its narrative of the 1812 campaign give the outline. Hamish Davey-Wright's chronology for the Fondation Napoléon gives the course of the fighting, Jean Linden's study of Davout the flanking proposal, François-Guy Hourtoulle's biography of Ney and the Fondation's biography of Kutuzov the commanders.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hamish Davey-Wright’s chronology gives the course of the fighting, Jean Linden’s study the flanking proposal, and Hourtoulle’s biography of Ney and the Fondation’s biography of Kutuzov the commanders.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Dodge’s Napoleon, read for the diagram, gives the positions, the attacks and his judgement of Napoleon’s conduct of the battle.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 556–597"
+              }
+            ]
           }
         ]
       }
@@ -15320,219 +16358,429 @@
       {
         "title": "Napoleonic Wars: The retreat from Moscow and the campaign of 1813",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La retraite de Russie (Paul Ganière, Revue du Souvenir Napoléonien 354)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-retraite-de-russie/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "KUTUZOV, Mikhail Illarionovich Golenishchev (biography)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/kutuzov-mikhail-illarionovich-golenishchev/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Napoleon waited in Moscow for about a month, but the Russians refused to come to terms, and wintering there carried military and political dangers. On 18 October Russian troops attacked Murat's corps near Tarutino; Ganière says Bennigsen engineered the attack against Kutuzov's wishes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon waited in Moscow for a month while the Russians refused to come to terms, and a first light snow on 13 October hurried his decision, Ganière and Dodge agree.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 617"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 18 October Russian troops surprised Murat’s corps near Tarutino, and Ganière writes that Bennigsen engineered the attack against Kutuzov’s wishes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 615"
+              },
+              {
+                "source": 4,
+                "locator": "p. 619"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon wanted to avoid any impression of retreat and announced a march on Kaluga. The army began to leave Moscow on 19 October, while Mortier stayed behind to mine the Kremlin.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Kutuzov, lying behind the Nara at Tarutino, had no wish to fight another pitched battle when hunger and winter would soon force the French out, Dodge writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 615"
+              }
+            ]
+          },
+          {
+            "text": "The army began to leave Moscow on 19 October, while Mortier stayed behind with orders to blow up the Kremlin.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 618"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 620–621"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon's first intention was to retire by way of Kaluga, making a long detour through fertile, unexhausted country before regaining Smolensk. Kutuzov's army, camped at Tarutino behind the Nara, stood across that road.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Napoleon gave out that he was marching on Kaluga, but meant to file to the right by Borovsk and Maloyaroslavets and reach Smolensk by an undevastated road through Medyn and Yelnya.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 621"
+              },
+              {
+                "source": 4,
+                "locator": "p. 631"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Maloyaroslavets lies on the road to Kaluga, about 50 km north of that town. The alternative was the direct road back through Mozhaisk and Smolensk, shorter but stripped bare on the advance and harassed by partisans.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Maloyaroslavets stands high on the far bank of its river, on the road to Kaluga, with a new road from it to Smolensk by Yukhnov and Yelnya.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 631"
+              },
+              {
+                "source": 4,
+                "locator": "p. 635"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The alternative was the direct road back through Mozhaisk and Vyazma, which Linden describes as devastated on the advance.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The French advance included Eugène's French and Italian troops and Davout's corps; Kutuzov massed the main Russian army behind the town. Figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The French advance was led by Eugène, with Davout and the Guard in reserve, while Kutuzov, hearing that Moscow was evacuated, hurried his whole army towards Maloyaroslavets.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 630–632"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dodge puts Kutuzov’s strength at ninety thousand regulars and thirty thousand Cossacks.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The army left Moscow in a long column slowed by poorly clad men, weak horses and wagons of loot. Kutuzov moved his army behind Maloyaroslavets.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The army left Moscow with five hundred and seventy guns and two thousand wagons, many of them half filled with loot.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 627"
+              }
+            ]
+          },
+          {
+            "text": "When Dokhturov found a heavy French column at Fominskoe, Kutuzov sent Cossacks to Maloyaroslavets and followed with the entire army on 23 October.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 630"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 24 October the town changed hands seven times and ended in the hands of Eugène and Davout; Davout sent the divisions of Compans and Gérard against the Russian right, threatening to turn it. On 25 October Napoleon, riding out to inspect the Russian positions with a small escort, was nearly captured by Cossacks until the Guard's dragoons drove them off. That evening he met his marshals, most of whom advised against another battle. On 26 October the army turned back past Maloyaroslavets toward Borovsk and the road through Mozhaisk.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 24 October Delzons’s division took the town, and Linden writes that it changed hands seven times during the day.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 631–632"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Eugène sent in his last divisions and finally secured the town, Gérard and Compans crossed on the flanks, and at nightfall Kutuzov’s last attempt to force an entrance was thrown back.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 632"
+              }
+            ]
+          },
+          {
+            "text": "Delzons was killed, and Dodge puts the losses at six or seven thousand on each side.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 633"
+              }
+            ]
+          },
+          {
+            "text": "At daylight on the 25th Napoleon called Murat, Bessières and Lobau to his tent, and they agreed that retreat alone was advisable.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 633"
+              }
+            ]
+          },
+          {
+            "text": "On the 26th the army began its retreat by Borovsk and Mozhaisk, Davout forming the rearguard.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 637–638"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Davout argued for the southern route to Smolensk, shorter and through intact country; Murat favoured returning by Mozhaisk, and Napoleon chose that road. Ganière writes that Napoleon had already resolved not to stay within Kutuzov's reach.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Linden describes a violent quarrel at the council between Davout, who wanted to reach Smolensk by the shorter southern road through intact country, and Murat, who urged the return by Mozhaisk.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Napoleon chose Mozhaisk, and Dodge calls it the worst route, one that lost four marching days and left Kutuzov nearer than the French to Vyazma.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 636–637"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ganière writes that Napoleon had already resolved not to remain within reach of Kutuzov.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The decision of 25–26 October to return by the devastated Mozhaisk road, not the fighting in the town, decided the campaign; Ganière presents it as the start of the disaster.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "The French won a tactical victory, Dodge writes, but by failing to use it left the real victory with the Russians, though he thinks the decision at Smolensk to march on Moscow was more nearly the turning point of Napoleon’s career.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French held the town, but the road to Kaluga remained blocked. Britannica calls the combat successful but notes that, finding Kutuzov in his path, Napoleon decided to return by the direct route. Losses on both sides were heavy; figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French held the town and the battlefield, but Napoleon turned away from the road he had fought to open.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 632–637"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His account to Junot claimed seven or eight thousand Russians lost against two thousand French.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 635"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The army marched back over the devastated road by Borodino and Vyazma, harassed by Cossacks; at Vyazma on 3 November Miloradovich attacked the corps of Davout and Eugène. Britannica notes that most of the army's losses occurred before the first snowfall. Kutuzov was credited with success at Maloyaroslavets and later made prince of Smolensk.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The army marched back by Mozhaisk and Vyazma in one strung-out column, harassed by Cossacks and forced to march in closed squares.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 639–641"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge stresses that the winter was late that year and that the losses so far owed little to the weather.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 629"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Fondation’s biography counts Maloyaroslavets among Kutuzov’s successes, for which he was later named prince of Smolensk.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A tactical success can hide a strategic defeat; the choice between a ravaged and an intact line of retreat can decide the fate of an army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A tactical success can hide a strategic defeat, and the choice between a ravaged and an intact line of retreat can decide the fate of an army.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 633"
+              },
+              {
+                "source": 4,
+                "locator": "p. 636"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Whether the southern route would have saved the army cannot be known: Davout argued for it, while Ganière notes that the Mozhaisk road was shorter but had become a desert. The Fondation Napoléon's biography of Kutuzov counts Maloyaroslavets among his successes, while Britannica calls it a successful French combat. Figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Whether the southern route would have saved the army cannot be known: Davout argued for it, and Dodge judges the manoeuvre towards Kaluga strategically sound.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 636"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "The Fondation’s biography counts the battle a Russian success, while Dodge calls it a French tactical victory.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 633"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of the retreat from Moscow gives the outline, Paul Ganière's article the detailed course, Jean Linden's study of Davout the 1st Corps' part and the argument over the route, and the Fondation Napoléon's biography of Kutuzov the Russian commander.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Paul Ganière’s article gives the course of the retreat, Jean Linden’s study of Davout his corps’ part and the argument over the route, and the Fondation’s biography of Kutuzov the Russian commander.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Dodge’s Napoleon, read for the diagram, gives the march from Moscow, the battle and the decision to retreat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 614–642"
+              }
+            ]
           }
         ]
       }
@@ -15597,248 +16845,489 @@
       {
         "title": "Napoleonic Wars: The retreat from Moscow and the campaign of 1813",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La retraite de Russie (Paul Ganière, Revue du Souvenir Napoléonien 354)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-retraite-de-russie/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Ney, Michel, duc d'Elchingen (François-Guy Hourtoulle, Dictionnaire Napoléon)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/ney-michel-duc-delchingen-prince-de-la-moskowa-1769-1815-marechal/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "The Corsican: A Diary of Napoleon's Life in His Own Words, ed. R. M. Johnston",
         "url": "https://archive.org/details/corsicandiary00napouoft",
-        "publisher": "Houghton Mifflin, 1910 (Internet Archive)"
+        "publisher": "Houghton Mifflin, 1910 (Internet Archive)",
+        "kind": "primary"
       },
       {
         "title": "Состоялось сражение на Березине — последнее крупное сражение во время Отечественной войны 1812 г. (The battle on the Berezina, the last major battle of the Patriotic War of 1812), in Russian",
         "url": "https://www.prlib.ru/history/619764",
-        "publisher": "Boris Yeltsin Presidential Library, St Petersburg"
+        "publisher": "Boris Yeltsin Presidential Library, St Petersburg",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After a month in Moscow, with the Russians refusing to come to terms, Napoleon began his retreat on 19 October 1812. At Maloyaroslavets on 24 October he found Kutuzov in his path and chose to return by the direct road through Mozhaisk and Smolensk, over ground already devastated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon left Moscow on 19 October 1812, and after Maloyaroslavets returned by the devastated road through Mozhaisk and Smolensk.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 621"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 636–638"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At Smolensk the Grand Army numbered barely fifty thousand men, a large part of them unarmed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 656"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Napoleon had tried to avoid any appearance of retreat by first ordering a march on Kaluga. By late November three Russian armies were converging on his line: Wittgenstein from the north, Chichagov from the south and Kutuzov's main army behind. The Presidential Library's account gives the Russian plan: while Kutuzov pursued from the east, Wittgenstein's corps and Chichagov's Third Western Army were to take up a defensive line on the Ulla and the Berezina facing east and cut Napoleon off from the west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Three Russian armies were converging on its line, Wittgenstein from the north, Chichagov from the south and Kutuzov’s main army behind.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 624"
+              },
+              {
+                "source": 5,
+                "locator": "p. 673"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "The Presidential Library’s account gives the Russian plan: while Kutuzov pursued, Wittgenstein and Chichagov were to hold the line of the Ulla and the Berezina and cut Napoleon off from the west.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon needed to get the army across the Berezina before the Russian armies closed on it; the Russians had the chance to trap it against the river.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Napoleon had to cross the Berezina before the Russian armies closed on it, and Dodge counts some thirty thousand men left to him against a hundred and thirty thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 669"
+              },
+              {
+                "source": 5,
+                "locator": "p. 673"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Berezina crossed the army's road at Borisov, where the bridge was the vital crossing. Upstream, a peasant guided the French to a ford near Brillowo and Studianka, where the river was some 40 to 50 m wide; beyond it the road west led through the marshes of Zembin.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Berezina crossed the army’s road at Borisov, and when Chichagov took the town and the bridge was lost the French had to bridge the river elsewhere.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 674–678"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Oudinot chose the ford at Studianka, upstream of Borisov, and Napoleon’s bulletin describes a river eighty yards wide, full of floating ice, with marshy banks.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 679"
+              },
+              {
+                "source": 3,
+                "locator": "p. 365"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "West of Orsha the remnant of the Grande Armée was joined by the corps of Victor and Oudinot from the northern flank; behind the combatants marched a mass of stragglers. General Eblé commanded the pontonniers. Against them were Chichagov's army on the far bank, Wittgenstein's approaching from the north and Kutuzov's main army following. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The remnant of the army was joined by the corps of Victor and Oudinot, and Eblé and Chasseloup commanded the engineers.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 673"
+              },
+              {
+                "source": 5,
+                "locator": "p. 680"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Dodge puts Kutuzov at sixty-five thousand men, Wittgenstein at thirty thousand and Chichagov at thirty-four thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 673"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Britannica notes that most of the army's losses occurred before the first snowfall. At Krasnoi in mid-November Kutuzov declined a general engagement, and Ney's rearguard escaped only across the breaking ice of the Dnieper. The advance guard reached the Berezina on 23 November to learn that Chichagov held the Borisov bridge; Oudinot retook Borisov, but the Russians burned the bridge as they withdrew. In the Russian account, Chichagov, overestimating the French strength, pulled his troops out of Borisov on 24 November and fell back to the west bank. On 24 November Corbineau's cavalry found the ford at Studianka.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At Krasnoi Kutuzov held back from a general engagement, and Ney’s rearguard escaped by night across the Dnieper ice with half its men.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 662–667"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Chichagov’s van drove Dombrowski out of Borisov on 21 November, and the bridge was burned before the French could retake it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 673–675"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The Russian account says that Chichagov, overestimating the French, pulled his troops out of Borisov to the right bank.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Eblé's pontonniers reached Studianka on the afternoon of 25 November and, working in the icy water, built two trestle bridges from the timbers of the village houses, one for troops and one for wagons and guns, while feints at Borisov and downstream drew Chichagov's attention south; the Russian account says he moved his forces about 25 kilometres south of Borisov, leaving only a small screen at the ford. On 26 November Oudinot's corps crossed; the second bridge opened in the afternoon, and ice floes repeatedly damaged both, forcing repairs in the water. The Guard and the main body crossed on 27 November, but most of the stragglers waited for daylight; Napoleon wrote that day that the river was full of floating ice and the bridges very insecure. On 28 November Victor held off Wittgenstein on the east bank while Oudinot, wounded early in the day, and then Ney contained Chichagov on the west bank, where marshy ground hampered the Russian attack led by Sabaneev; Partouneaux's division, cut off near Borisov, surrendered. At 9 a.m. on 29 November the bridges were set on fire as Cossacks reached the bank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Eblé reached Studianka on the afternoon of 25 November, and the throwing of two bridges began at eight the next morning, the sappers standing chest-deep in the icy water.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 680–682"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Corbineau’s cavalry crossed by wading and swimming to clear the far bank, and Oudinot’s corps crossed first.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 682"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Napoleon wrote on the 27th that he had crossed but that the river was full of floating ice and the bridges very insecure.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 363"
+              },
+              {
+                "source": 5,
+                "locator": "p. 684"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 28 November Victor held off Wittgenstein on the east bank while Oudinot and Ney held Chichagov on the west bank, and Partouneaux’s division, cut off near Borisov, surrendered.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 683–684"
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 362–363"
+            "text": "At nightfall Victor crossed with some three thousand armed men left, and by morning the bridges were set on fire.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 686"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon chose to cross upstream at Studianka and deceived Chichagov with feints at Borisov and farther south. Chichagov concentrated at Borisov, and the force he had left opposite Studianka stayed silent and then withdrew. The order to burn the bridges, carried out two hours later than Napoleon had ordered according to Ganière, protected the army but abandoned those still on the east bank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon chose the crossing at Studianka and had diversions made up and down the river, and Ganière writes that Chichagov concentrated opposite Borisov, leaving only a few Cossacks facing Studianka.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 679–680"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The burning of the bridges protected the army but abandoned those still on the east bank.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 686"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Russians' failure to contest Studianka on 25 and 26 November let the bridges be built and the first troops cross unopposed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Russians’ failure to contest Studianka let the bridges be built and the first troops cross unopposed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 683"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The core of the army escaped across the Berezina and through the marshes toward Zembin. Many thousands of stragglers, sick and wounded were left behind when the bridges burned; Ganière writes that those who could walk were taken prisoner and the others killed. The army had escaped destruction, but as a fighting force it was finished. Napoleon wrote to Maret on 29 November that the army was numerous but in a frightful state of disbandment, that cold and privation had broken it up and that it might not be rallied short of the Niemen. The Russian account concludes that the French army could not be surrounded and destroyed, but suffered heavy losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The core of the army escaped, but Ganière writes that eight to ten thousand stragglers, sick and wounded were still on the east bank when the bridges burned.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 686"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon wrote to Maret on the 29th that the army was numerous but in a frightful state of disbandment, broken by cold and privation, and might not be rallied short of the Niemen.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 363–364"
+              },
+              {
+                "source": 5,
+                "locator": "p. 687"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 3,
-            "locator": "pp. 363–364"
+            "text": "The Russian account concludes that the French army could not be surrounded and destroyed but suffered heavy losses.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The march went on in extreme cold to Vilnius and Kovno, where only a few broken thousands recrossed the Neman. On 5 December, after news of the Malet conspiracy, Napoleon left the army to Murat and hurried to Paris. The cavalry destroyed in Russia could not be replaced, and the French army could no longer absorb new recruits into well-established formations. The exhausted Russians halted at the Vistula.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Twenty thousand men fell between Smorgoni and Vilna, and the remnant streamed on towards Kovno and the Niemen.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 691–692"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 5 December, after the news of the Malet conspiracy, Napoleon left the army to Murat at Smorgoni and reached Paris on the 18th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 690"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3,
+                "locator": "p. 366"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Deception and engineering can open an escape route even in catastrophe; a rearguard that holds both banks buys time for the main body; the cost of a retreat falls heaviest on the stragglers, the sick and the wounded.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Deception and engineering can open an escape route even in catastrophe, and a rearguard holding both banks buys time for the main body.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 679–686"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The cost of a retreat falls heaviest on the stragglers, the sick and the wounded.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 686"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Russian coordination failed: Chichagov was deceived, Ganière describes Kutuzov's army as largely inactive on 28 November, and Britannica notes that Schwarzenberg had failed to pursue Chichagov. The Russian account itself blames Chichagov for overestimating the French and for being misled by their feints. The burning of the bridges, with so many still on the east bank, remains a painful question. Napoleon's 29th Bulletin, issued on 3 December, presented the crossing as a victory and laid the army's ruin on the cold, which killed the horses and left the army without cavalry, artillery teams or transport; its figures are not used. Dates differ slightly: Ganière places the first snow on 3 November and Ney's escape on 18 November, Britannica the first snowstorm on 6 November, and the Russian account dates Partouneaux's surrender to 27 November. The losses of the campaign are estimated very differently and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Russian coordination failed: Chichagov was deceived, Ganière describes Kutuzov’s army as curiously inactive, and the Russian account itself blames Chichagov for overestimating the French.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "p. 683"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Napoleon’s bulletin of 3 December presented the crossing as a victory and laid the army’s ruin on the cold, which it said set in on 7 November and killed the horses in thousands.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 364–365"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Dodge holds that the winter came late that year and that the losses before Smolensk owed little to the weather, against the bulletin’s account.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 629"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 364–366"
+            "text": "Ganière quotes Clausewitz’s judgement that at the Berezina Napoleon not only saved his honour but won new glory.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of the retreat from Moscow gives the outline, and Paul Ganière's article in the Revue du Souvenir Napoléonien the detailed course of the crossing. François-Guy Hourtoulle's biography of Ney adds the rearguard and the fighting of 28 November. The Corsican, R. M. Johnston's compilation of Napoleon's letters and bulletins, gives his own account from the river and of the state of the army. The Boris Yeltsin Presidential Library's account, in Russian, gives the Russian plan and Chichagov's movements.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Paul Ganière’s article gives the detailed course of the crossing, Hourtoulle’s biography of Ney the rearguard, and the Presidential Library’s account, in Russian, the Russian plan and Chichagov’s movements.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Corsican gives Napoleon’s own letters and bulletin, and Dodge’s Napoleon, read for the diagram, the retreat, the bridges and the fighting on both banks.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 362–366"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 655–692"
+              }
+            ]
           }
         ]
       }

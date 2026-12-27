@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C26 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C27 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -70,8 +70,10 @@ it("converts the studies of batches C0 to C26 to sentence-level citations", () =
     "dyrrhachium",
     "eckmuhl",
     "eylau",
+    "first-ypres",
     "fort-donelson",
     "friedland",
+    "gallipoli",
     "gaugamela",
     "gaza-332-bce",
     "gergovia",
@@ -110,6 +112,7 @@ it("converts the studies of batches C0 to C26 to sentence-level citations", () =
     "marathon",
     "marengo",
     "marj-dabiq-raydaniyya",
+    "marne-1914",
     "metaurus",
     "mexico-city-1847",
     "milvian-bridge",
@@ -139,6 +142,7 @@ it("converts the studies of batches C0 to C26 to sentence-level citations", () =
     "salamanca-1812",
     "salsu",
     "saratoga",
+    "second-ypres",
     "sedan",
     "sekigahara",
     "shiloh",
@@ -148,6 +152,7 @@ it("converts the studies of batches C0 to C26 to sentence-level citations", () =
     "spotsylvania",
     "talavera-1809",
     "talikota",
+    "tannenberg",
     "tenochtitlan-1521",
     "teutoburg",
     "thebes-335-bce",
@@ -160,6 +165,7 @@ it("converts the studies of batches C0 to C26 to sentence-level citations", () =
     "tyre",
     "ulm",
     "vendemiaire",
+    "verdun",
     "vicksburg",
     "vitoria-1813",
     "wagram",

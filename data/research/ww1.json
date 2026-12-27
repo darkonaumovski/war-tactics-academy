@@ -26,234 +26,673 @@
         "title": "Crown Prince Wilhelm of Germany, My War Experiences (London: Hurst and Blackett, n.d.)",
         "url": "https://archive.org/details/mywarexperiences00wilh",
         "publisher": "Internet Archive"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa03buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By late 1915 the German chief of staff, Erich von Falkenhayn, believed Germany could not win by military strength alone. He planned to defeat France before British forces were fully deployed, hoping a major French defeat would push its politicians toward peace. In the memorandum he later published as his Christmas 1915 appreciation, he named Britain the central enemy, judged that an advance on Moscow would achieve nothing, and saw France weakened almost to the limit of what it could endure.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By late 1915 the German chief of staff, Erich von Falkenhayn, believed Germany could not win by military strength alone, and planned to defeat France before British forces were fully deployed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "pp. 209–210"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "In the memorandum he later published as his Christmas 1915 appreciation, he named Britain the central enemy, judged that an advance on Moscow would achieve nothing, and saw France weakened almost to the limit of what it could endure.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "p. 217"
+              },
+              {
+                "source": 5,
+                "locator": "p. 540"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Verdun was chosen in December 1915. Its forts had been stripped of guns in August 1915, its supply routes were limited, and the city combined military value with national pride: French leaders declared that morale would not survive its loss.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Verdun was chosen in December 1915; the Mémorial writes that Schmidt von Knobelsdorf, chief of staff of the Fifth Army, persuaded Falkenhayn to attack there rather than at Belfort, and the memorandum weighs the two and prefers Verdun.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 218"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Its forts had been disarmed in August 1915 and their guns sent elsewhere, and its supplies could come only by the road from Bar-le-Duc and a small metre-gauge railway.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 543"
+              },
+              {
+                "source": 5,
+                "locator": "p. 547"
+              }
+            ]
+          },
+          {
+            "text": "The city combined military value with national pride, and French leaders declared that morale would not survive its loss.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Imperial War Museums describes Falkenhayn's concept as using more than 1,200 guns to destroy French units on ground they had to retake, while committing German infantry sparingly. The memorandum states the idea in his own terms: attack an objective the French would defend with their last man, so that France would bleed to death whether or not Germany took it, in a limited operation whose tempo Germany could control; of Belfort and Verdun, Verdun was to be preferred. His memoir adds that he rejected an attack farther west because it would have become a conventional breakthrough, where the French had room to evade the blow and Germany lacked the troops to follow it up; the aim was to do the enemy the greatest harm at the least cost in German lives. Crown Prince Wilhelm, whose army made the attack, wrote that he wanted to take the fortress itself and remove a permanent threat to German communications. The French aimed simply to hold Verdun.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Imperial War Museums describes Falkenhayn’s concept as using more than twelve hundred guns to destroy French units on ground they had to retake, while committing German infantry sparingly.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The memorandum states the idea in his own terms: attack an objective the French would defend with their last man, so that France would bleed to death whether or not Germany took it, in a limited operation whose tempo Germany could control.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "pp. 217–218"
+              },
+              {
+                "source": 5,
+                "locator": "p. 540"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 223–225"
+            "text": "His memoir adds that he rejected an attack farther west because it would have become a conventional breakthrough, and that the aim was to do the enemy the greatest harm at the least cost in German lives.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 223–225"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 165–166"
+            "text": "Crown Prince Wilhelm, whose army made the attack, wrote that he wanted to take the fortress itself and remove a permanent threat to German communications.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 165–166"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The French aimed simply to hold Verdun.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 554"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fortress city lay on the River Meuse, ringed by 19 forts, of which Douaumont was the largest and highest. Heights on the east (right) bank dominated the area; the Mort-Homme and Hill 304 lay on the west bank. A single road from Bar-le-Duc carried most French supply.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fortress city lay on the Meuse, ringed by nineteen forts, of which Douaumont was the largest and highest.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 548"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Heights on the east bank dominated the area, and the Mort-Homme and Hill 304 lay on the west bank.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "p. 89"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The winter rains had swollen the river to a width of a thousand yards behind the French on the right bank, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 547"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The German Fifth Army attacked under Crown Prince Wilhelm, with General Schmidt von Knobelsdorf an influential adviser. Falkenhayn assigned the army nine rested and specially trained divisions for the first attack, with more held for relief, and kept part of the army reserve elsewhere against a British relief offensive. The Crown Prince says he and Knobelsdorf argued for an attack on both banks of the Meuse at once and that their protests were overruled. The French Second Army was commanded from 26 February by Philippe Pétain and later by Robert Nivelle, under Joffre as commander-in-chief.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The German Fifth Army attacked under Crown Prince Wilhelm, with General Schmidt von Knobelsdorf an influential chief of staff.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 165–167"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Falkenhayn assigned the army nine rested and specially trained divisions for the first attack, with more held for relief, and kept part of the army reserve elsewhere against a British relief offensive.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 228–230"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 228–230"
+            "text": "The Crown Prince says he and Knobelsdorf argued for an attack on both banks of the Meuse at once and that their protests were overruled.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 165–167"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 165–167"
+            "text": "The French Second Army was commanded from 26 February by Philippe Pétain and later by Robert Nivelle, under Joffre as commander-in-chief.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 554"
+              },
+              {
+                "source": 6,
+                "locator": "p. 89"
+              }
+            ]
+          },
+          {
+            "text": "The Mémorial counts almost twelve hundred German guns, including heavy mortars, trained on Verdun.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "French positions north of the city were thin. Lieutenant-Colonel Driant, who had warned of the weak defences, held woods in the path of the attack with about 1,200 light infantry; only around a hundred survived unhurt. Falkenhayn writes that feint attacks along the rest of the front kept the French uncertain of the sector, that he believed the secret had leaked through careless talk in Berlin society, and that rain and poor visibility delayed the bombardment until 21 February.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "French positions north of the city were thin, and Colonel Driant, who sat in the Chamber as deputy for Nancy, had protested that the place was in peril.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 543"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 222–223, 231–233"
+            "text": "Driant held the woods in the path of the attack with about 1,200 light infantry, of whom only about a hundred survived unhurt, and he fell in the retreat.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 550"
+              }
+            ]
+          },
+          {
+            "text": "Falkenhayn writes that feint attacks along the rest of the front kept the French uncertain of the sector, and that rain and poor visibility delayed the bombardment until 21 February.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 222–223"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 231–233"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "A massive bombardment opened the battle on 21 February 1916, and Fort Douaumont fell on 25 February. Germany attacked the west bank from 6 March, took Fort Vaux on 7 June and reached Fort Souville on 11–12 July before being pushed back. French counteroffensives retook Douaumont on 24 October and Vaux in November, and the battle ended in December.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A massive bombardment opened the battle on 21 February 1916, and Fort Douaumont fell on 25 February.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 553–554"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Germany attacked the west bank from 6 March, against the Mort-Homme and Hill 304, without breaking through.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "pp. 89–92"
+              }
+            ]
+          },
+          {
+            "text": "The Germans took Fort Vaux in early June and then struck at Fort Souville, which had become the main outwork of Verdun, failing just short of it at Fleury and Froideterre.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 96–99"
+              }
+            ]
+          },
+          {
+            "text": "French counteroffensives under Nivelle and Mangin retook Douaumont on 24 October and Vaux in November, and a last attack in December secured the ground in front of the forts.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 294–306"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Pétain defended in depth with mutually supporting strongpoints, rotated divisions through the battle in a system called the noria and greatly increased French artillery. Falkenhayn attacked the east bank first, accepting flanking fire from French guns across the river, and in March extended the attack to the west bank to reach those batteries, deciding against moving the offensive elsewhere. Crown Prince Wilhelm's staff, by contrast, made seizing ground the priority rather than Falkenhayn's limited concept; the Crown Prince himself writes that he came to favour breaking off the offensive, while his chief of staff Knobelsdorf insisted on continuing it. In May, he says, Knobelsdorf returned from General Headquarters committed to a new attack, the Crown Prince refused to order it on his own responsibility, and General Headquarters ordered it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Pétain defended in depth with mutually supporting strongpoints, rotated divisions through the battle in a system called the noria, and greatly increased the French artillery.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Falkenhayn attacked the east bank first, accepting flanking fire from French guns across the river, and in March extended the attack to the west bank to reach those batteries.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 228–229"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 233–236"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 228–229, 233–236"
+            "text": "Crown Prince Wilhelm’s staff made seizing ground the priority rather than Falkenhayn’s limited concept, Imperial War Museums writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 193–194, 206"
+            "text": "The Crown Prince himself writes that he came to favour breaking off the offensive while Knobelsdorf insisted on continuing it, and that in May General Headquarters ordered a new attack that he refused to order on his own responsibility.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 193–194"
+              },
+              {
+                "source": 4,
+                "locator": "p. 206"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Once both armies fought for ground rather than to destroy the other's units, losses fell equally on both. The Somme offensive from late June then forced Germany to reduce its effort at Verdun and let Nivelle attack. Falkenhayn adds that from July the operation had to be restricted because reserves were needed after the collapse of the Austro-Hungarian front in Galicia.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Once both armies fought for ground rather than to destroy the other’s units, losses fell equally on both.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 285–286"
+            "text": "The Somme offensive from late June then forced Germany to reduce its effort at Verdun and let Nivelle attack.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "pp. 98–100"
+              }
+            ]
+          },
+          {
+            "text": "Falkenhayn adds that from July the operation had to be restricted because reserves were needed after the collapse of the Austro-Hungarian front in Galicia.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 285–286"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "France held Verdun and recovered Douaumont, Vaux and much of the lost ground. Falkenhayn's plan to destroy the French army had failed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "France held Verdun and recovered Douaumont, Vaux and much of the lost ground, and Falkenhayn’s plan to destroy the French army had failed.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 298"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Mémorial counts about seven hundred thousand casualties, the losses of the two sides almost identical; other figures are not repeated here.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Verdun's losses, added to those of the Somme, created a German manpower crisis. In France the battle became the national symbol of the Great War. Nine villages were destroyed and never rebuilt, and the Douaumont Ossuary holds the remains of about 130,000 soldiers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Verdun’s losses, added to those of the Somme, created a German manpower crisis.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In France the battle became the national symbol of the Great War, since three-quarters of the French army fought there.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Buchan judges that the autumn fighting, beyond weakening the enemy’s manpower and morale, had no direct bearing on the main strategy.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 298"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An attritional plan depends on controlling the objective. When commanders pursue ground for its own sake, the attacker can suffer as heavily as the defender.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "An attritional plan depends on controlling the objective, and when commanders pursue ground for its own sake the attacker can suffer as heavily as the defender.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Falkenhayn's postwar claim that he meant to bleed the French army white is debated; other readings stress the capture of the town or drawing in Allied reserves. The Christmas memorandum that states the claim is printed in his own memoir of 1920, from which German History in Documents and Images takes its text, and its editors read it chiefly as a strategy against Britain; the English edition of 1919 introduces it as a document written at Christmas 1915. The memoir defends the battle after his dismissal in August 1916, claiming it wore down the French army and limited its part on the Somme; his comparisons of losses are not repeated here. The Crown Prince's memoir gives a different picture of the German command: he says he was uneasy from the start at Falkenhayn's repeated talk of bleeding the French army white, wanted the fortress rather than a battle of attrition, and blames the continuation of the battle on Knobelsdorf and Falkenhayn. Both memoirs were written after the war by commanders defending their own conduct. The sources differ on the start of the bombardment (4 a.m. or 7.15 a.m.), the end date (15 or 18 December) and when Pétain left (late April or May).",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falkenhayn’s postwar claim that he meant to bleed the French army white is debated, and the Mémorial notes readings that stress the capture of the town instead.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Christmas memorandum that states the claim is printed in his own memoir, from which German History in Documents and Images takes its text, and its editors read it chiefly as a strategy against Britain.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "p. 209"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The memoir defends the battle after his dismissal in August 1916, claiming it wore down the French army and limited its part on the Somme; his comparisons of losses are not repeated here.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 237"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 284–286"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 209, 237, 284–286"
+            "text": "The Crown Prince says he was uneasy from the start at Falkenhayn’s talk of bleeding the French army white, wanted the fortress rather than a battle of attrition, and blames the continuation of the battle on Knobelsdorf and Falkenhayn.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 165–167"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 193–194"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 165–167, 193–194"
+            "text": "Both memoirs were written after the war by commanders defending their own conduct.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 237"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 193–194"
+              }
+            ]
+          },
+          {
+            "text": "The sources differ on the start of the bombardment, 4 a.m. in Imperial War Museums and 7.15 a.m. in the Mémorial, and on the end of the battle, 15 December in Imperial War Museums and 18 December in the Mémorial and Buchan.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 298"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Mémorial de Verdun gives a detailed French chronology, logistics and memory. Imperial War Museums gives the strategic concept and the changing German conduct of the battle. Falkenhayn's Christmas memorandum, in Jeffrey Verhey's translation, gives the German commander's stated reasoning as he published it after the war. His memoir and Crown Prince Wilhelm's, both in contemporary English translations on the Internet Archive, give the two German commanders' accounts of the planning and their disagreement over whether to continue.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Mémorial de Verdun gives a detailed French chronology, logistics and memory, and Imperial War Museums the strategic concept and the changing German conduct of the battle.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Falkenhayn’s Christmas memorandum, in Jeffrey Verhey’s translation, gives the German commander’s stated reasoning, and his memoir and Crown Prince Wilhelm’s the two German commanders’ accounts.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "pp. 209–237"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 165–206"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the French defence and both stages of the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 539–563"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 87–100"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 294–306"
+              }
+            ]
           }
         ]
       }
@@ -346,219 +785,639 @@
         "title": "Alfred Knox, With the Russian Army, 1914–1917: Being Chiefly Extracts from the Diary of a Military Attaché, vol. 1 (London: Hutchinson, 1921)",
         "url": "https://archive.org/details/withrussianarmy101knoxuoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Germany's war plan sent the main blow against France first; Nagornaja explains that the German General Staff expected Russia's slow mobilisation to let a single army hold the east until victory in the west. To ease German pressure on France, the Russian commander-in-chief, Grand Duke Nicholas, urged his First and Second Armies into East Prussia before they were fully ready. General Zhilinsky had earlier pledged to France that Russia would field 800,000 men by the 15th day of mobilisation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments"
+            "text": "Germany’s war plan sent the main blow against France first, leaving a single army, the Eighth under Prittwitz, to hold East Prussia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 182–183"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Russia mobilised faster than the Germans had calculated, and hurried its invasion of East Prussia forward to relieve the pressure on France, interpreting most strictly its duty to its allies, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 182–183"
+              }
+            ]
+          },
+          {
+            "text": "The Grand Duke Nicholas commanded all the Russian armies, and Gilinski, whom Buchan calls a mediocrity, the North-Western group.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 183"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "With more than two-to-one superiority, a combined Russian attack could have destroyed the German Eighth Army. But the two army commanders, Rennenkampf and Samsonov, had quarrelled bitterly since the Russo-Japanese War. The invasion sent a stream of refugees west, and stories of Cossack atrocities spread through German public opinion.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments"
+            "text": "The two Russian armies outnumbered the German troops in East Prussia, but their commanders, Rennenkampf and Samsonov, had fallen out bitterly after Mukden in the Russo-Japanese War.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The invasion sent a stream of refugees west, and the peasants and gentry fled over the Vistula with stories of burnings and slaughter, though Buchan writes that the Russian troops behaved with decorum in the towns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 185"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "East Prussia was one of the oldest lands of the Prussian monarchy, and its overrunning was to the Emperor a personal insult, only less intolerable than a descent on Berlin.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 185"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Zhilinsky's plan had Rennenkampf's First Army attack from the east to draw the Germans on, while Samsonov's Second Army crossed the southern frontier two days later to cut them off from the Vistula. The Germans aimed to break the invasion.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments; Outcome and aftermath"
+            "text": "Rennenkampf’s First Army was to advance west from the Niemen, and Samsonov’s Second Army north from the Narev, in a converging movement that would drive the Germans behind the Vistula.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 183–184"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Ludendorff, rejecting a retreat behind the Vistula, resolved to gamble on the gap between the two Russian armies and bring his whole strength against Samsonov.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 186"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The 80-km chain of the Masurian Lakes separated the two Russian armies, and the Königsberg fortifications narrowed Rennenkampf's approach. The Russians had left their own border country a barrier of poor railways and worse roads, which now slowed Samsonov.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments"
+            "text": "The border country was a chain of lakes and ponds with woods of birch and pine, unfriendly to the invader, and the fortress of Königsberg barred the coast road.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 181–182"
+              }
+            ]
+          },
+          {
+            "text": "The terrain was exceptionally blind and difficult, Buchan writes, so that a converging advance needed close touch between the two Russian armies.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              }
+            ]
+          },
+          {
+            "text": "Samsonov’s army, Postovski told Knox, was attacking through a border region left roadless on purpose, and Rickard writes that it was delayed by the many minor tributaries of the Vistula.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 60–61"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Rennenkampf had six and a half infantry and five cavalry divisions; Samsonov ten infantry and three cavalry divisions, both under Zhilinsky. The German Eighth Army was commanded by Prittwitz, then by Hindenburg, appointed on 22 August, with Ludendorff as chief of staff and Max Hoffmann on the staff.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments"
+            "text": "Rennenkampf had four infantry corps and five cavalry divisions, and Samsonov five infantry corps and a mass of cavalry, against four German corps and a cavalry division.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 183–184"
+              }
+            ]
+          },
+          {
+            "text": "The German Eighth Army was commanded by Prittwitz, then by Hindenburg, appointed on 22 August, with Ludendorff as chief of staff.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 185–186"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Buchan finds the dangers in the countryside, in Gilinski’s inability to provide central direction, and in the weakness of staff and intelligence work in armies so hastily assembled.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Rennenkampf crossed the frontier and pushed back much of the Eighth Army at Gumbinnen on 19–20 August. Samsonov's army, hurried on by Zhilinsky, reached the southern frontier tired, hungry and with its transport incomplete, and spread across a front of nearly 100 km. The British military attaché Alfred Knox travelled to Samsonov's army. On 23 August Zhilinsky told him that Samsonov was moving too slowly and should already be at Allenstein. The next day Samsonov's chief of staff, Postovski, called the advance an adventure: too little time had been allowed for mobilisation, the transport was not up, and the army was attacking through a border region left roadless on purpose.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments; Planning and execution"
+            "text": "Rennenkampf crossed the frontier first and defeated the Germans at Gumbinnen, and Prittwitz fell back on Königsberg.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Samsonov crossed some days later, and a gap at least three days’ march wide opened between the two armies, Rickard writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 23 August Gilinski told Knox that Samsonov was moving too slowly and should already be at Allenstein.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
+          },
+          {
+            "text": "The next day Postovski, Samsonov’s chief of staff, called the advance an adventure: too little time had been allowed for mobilisation, and the transport was not up.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 60–61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 20 August Prittwitz spoke of retreating behind the Vistula, but his staff prepared a move against Samsonov's left; he was replaced two days later. The main battle was fought from 26 to 30 August around Allenstein. On 26 August François's I Corps attacked near Usdau, and on 27 August the Russian left broke. By 29 August the Germans held the road behind the Russian centre, which surrendered in the forests. Knox's diary records the battle from Samsonov's headquarters. On the evening of 25 August, at dinner in Neidenburg, word came that the I Corps at Usdau was hotly engaged, and Samsonov told its commander to hold on to the last man. On the 27th he kept the VI and XIII Corps moving north on Allenstein while his left was being attacked, and Knox feared he had underestimated the German strength from the west. On the morning of the 28th, after learning that his VI Corps had been driven back in disorder, Samsonov told Knox the position was very critical, sent him back, and rode with his staff on Cossack horses to the XV Corps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Initial developments; Planning and execution"
+            "text": "After Gumbinnen Prittwitz spoke of retreating behind the Vistula, and he was replaced by Hindenburg and Ludendorff.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 185–186"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff slipped three corps away from Rennenkampf’s front until only two cavalry brigades faced him, and formed a pocket into which Samsonov’s corps were slowly and carelessly marching.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 186–187"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the evening of 25 August, at dinner in Neidenburg, word came that the I Corps at Usdau was hotly engaged, and Samsonov told its commander to hold on to the last man.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 69"
+              }
+            ]
+          },
+          {
+            "text": "The battle began on the 26th, and for two days the Russians believed their attack was succeeding, while Samsonov kept his centre moving north on Allenstein and his left was attacked.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 70–72"
+              }
+            ]
+          },
+          {
+            "text": "On the morning of the 28th Samsonov told Knox the position was very critical, sent him back, and rode with his staff on Cossack horses to the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 73–74"
+              }
+            ]
+          },
+          {
+            "text": "The Germans struck both Russian wings, the two corps of the centre were driven back into the woods, and by the 30th the Russians were retreating through the narrow outlet towards Ortelsburg.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Hoffmann trusted Russian wireless orders sent uncoded, which his superiors suspected were a deception. Ludendorff took the risk of withdrawing almost everything from in front of Rennenkampf, leaving a cavalry screen, to strike both of Samsonov's flanks. Zhilinsky drove Samsonov forward and diverted Rennenkampf towards Königsberg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Planning and execution"
+            "text": "The Russian orders for the advance were picked up by German wireless, Knox records, for many staffs could not decipher and messages were sent in clear.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 67"
+              },
+              {
+                "source": 4,
+                "locator": "p. 84"
+              }
+            ]
+          },
+          {
+            "text": "Ludendorff took the risk of withdrawing almost everything from in front of Rennenkampf, a hazard that succeeded only because Rennenkampf remained supine and ignorant of the transfer.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 186"
+              }
+            ]
+          },
+          {
+            "text": "Gilinski drove Samsonov forward, and Rickard writes that Samsonov’s push for the Vistula, ignoring the threat to his rear, was a fatal mistake.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "On 27 August the Russian left wing broke under bombardment before the German infantry attacked. François then turned east to Neidenburg, closing the line of retreat of the Russian centre. Knox, writing from Postovski and the army staff, adds that Samsonov learned of the defeat of the VI Corps on his right only on the morning of the 28th, though it had happened on the 26th; that the army staff lost touch with the I Corps that morning and with the VI and XIII Corps that evening; and that German cavalry, artillery and machine-guns poured through the gap between the I Corps and the 2nd Division to retake Neidenburg, held by only half a company, cutting the main line of communication.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Planning and execution"
+            "text": "The attack on the Russian right by the corps brought from Rennenkampf’s front drove a wedge between the two Russian armies, and the attacking line became a crescent closing round Samsonov.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Knox, writing from Postovski and the army staff, adds that the army staff lost touch with the I Corps on the morning of the 28th and with the other corps that evening.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 80–82"
+              }
+            ]
+          },
+          {
+            "text": "Neidenburg, held by only half a company, fell, cutting the main line of communication.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 82"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Russian centre dissolved into exhausted groups that surrendered in large numbers. Samsonov, caught in the retreat, shot himself; Britannica places this early on 30 August, Rickard probably on 29 August. On 31 August Hindenburg thanked the Eighth Army in an order of the day, printed in German newspapers, announcing that the remnants of the Narew Army were fleeing south and that Rennenkampf's army had begun to retreat from Königsberg. Knox heard from the staff officers who escaped how Samsonov died: in the night of 29–30 August, stumbling through the woods north of the Neidenburg–Willenberg railway, he said repeatedly that he could not bear the disgrace and could not face the Emperor, went aside, and a shot was heard; his body was not found.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Planning and execution; Outcome and aftermath"
+            "text": "The Russian centre dissolved into exhausted groups that surrendered in large numbers, and Buchan counts between 80,000 and 90,000 prisoners, about as many as at Sedan.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Samsonov shot himself in the retreat; Rickard places this probably on 29 August.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 82"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On 31 August Hindenburg thanked the Eighth Army in an order of the day, printed in German newspapers, announcing that the remnants of the Narew Army were fleeing south and that Rennenkampf’s army had begun to retreat.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Knox heard from the staff officers who escaped that in the night of 29–30 August, stumbling through the woods, Samsonov said repeatedly that he could not bear the disgrace and could not face the Emperor, went aside, and a shot was heard.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 82"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Reinforced from the west, the Germans drove Rennenkampf out of East Prussia in September. Britannica notes that they could not turn the victory into a strategic one, and that the corps sent east helped make possible the French recovery on the Marne; Nagornaja adds that a second Russian incursion followed in the winter of 1914–1915. For Russia the defeat was a heavy blow to morale, and a commission of inquiry examined its causes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Outcome and aftermath"
+            "text": "Hindenburg then turned on Rennenkampf, who abandoned the attack on Königsberg and retreated behind the Niemen, and the invasion of East Prussia had failed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hindenburg became the idol of the German people and was made a field marshal, and Buchan writes that the moral effect of Tannenberg had a lasting influence on the war.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 188–189"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Buchan ranks it with Caporetto as one of the few battles of the war that in itself was a complete and decisive victory.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Two armies separated by terrain and unwilling to cooperate could be beaten one at a time. Uncoded radio gave the defender the knowledge to take great risks, and railways let it shift forces quickly.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Planning and execution"
+            "text": "Two armies separated by terrain and unwilling to cooperate could be beaten one at a time.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              },
+              {
+                "source": 5,
+                "locator": "p. 186"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Uncoded radio gave the defender the knowledge to take great risks, and railways let it shift forces quickly.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 67"
+              },
+              {
+                "source": 4,
+                "locator": "p. 84"
+              },
+              {
+                "source": 5,
+                "locator": "p. 186"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica gives Hoffmann chief credit for the design and François the essential role, and calls the double envelopment an afterthought rather than a planned second Cannae; Rickard notes that German commanders credited Hindenburg and Ludendorff, and the German History in Documents and Images editors call Ludendorff the architect while Hindenburg became the hero. Hindenburg named the battle after nearby Tannenberg rather than Allenstein, recasting it as revenge for the Teutonic Knights' defeat there in 1410; Nagornaja traces how the name and the idea of a second Cannae became a German national myth, while in Russia the defeat was explained as a sacrifice to save Paris or as Rennenkampf's treachery. Britannica blames Zhilinsky above all, Rickard Samsonov's own push. Dates differ by a day or two. Knox's diary was written as events happened, with notes added after the war from German accounts. Knox himself blamed bad organisation and generalship; Russian General Staff officers told him it had been madness to advance without organising the lines of communication, and Postovski admitted that German intelligence was far superior and that the Russians had not identified the units opposing them. It also shows the bitterness of the fighting among civilians: General Martos told Knox he had bombarded Neidenburg because his cavalry had been fired on by civilians, while a local woman said the shots came from a German military patrol. Knox's timing of Samsonov's death, in the night of 29–30 August, falls between the dates in the other sources.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "Outcome and aftermath"
+            "text": "The German History in Documents and Images editors call Ludendorff the architect of the victory while Hindenburg became its hero, and Rickard writes that Hindenburg and Ludendorff took credit for a plan Prittwitz had put in place.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The editors say Hindenburg chose to name the battle after nearby Tannenberg rather than Allenstein to erase the memory of the Teutonic Knights’ defeat there in 1410, while Buchan says the name was given at Ludendorff’s suggestion.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Buchan compares the battle to Mukden, where a feint against one wing hid a crushing attack on the other.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The sources differ on Samsonov’s death: Buchan writes that no man could tell how or when he died, Knox gives the night of 29–30 August with his body not found, and Rickard says it was recovered and buried on his family estate.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 187"
+              },
+              {
+                "source": 4,
+                "locator": "p. 82"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Knox’s diary was written as events happened, with notes added after the war from German accounts.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 66–67"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 82–84"
+              }
+            ]
+          },
+          {
+            "text": "Russian General Staff officers told Knox it had been madness to advance without organising the lines of communication, and Postovski admitted that German intelligence was far superior.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 82"
+              }
+            ]
+          },
+          {
+            "text": "Knox also shows the bitterness of the fighting among civilians: General Martos bombarded Neidenburg because his Cossacks had been fired on, while a waitress said the shots came from a German military patrol.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 57"
+              },
+              {
+                "source": 4,
+                "locator": "p. 62"
+              }
+            ]
+          },
+          {
+            "text": "The sources’ dates differ by a day or two, and their figures are not repeated beyond Buchan’s.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives a detailed narrative and Rickard a short biography of Samsonov. Nagornaja's article for 1914-1918-online is brief on the fighting but traces the battle's place in German and Russian memory. Hindenburg's order of the day of 31 August, with the German History in Documents and Images introduction, is the victor's announcement; its figures for prisoners and booty are not used. Alfred Knox's diary gives the view from Zhilinsky's and Samsonov's headquarters, the last meeting with Samsonov on 28 August, and the staff officers' account of the collapse and of his death.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plans, the German transfer and the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 180–189"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Rickard gives a short biography of Samsonov, and Hindenburg’s order of the day, with the German History in Documents and Images introduction, the victor’s announcement.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Alfred Knox’s diary gives the view from Gilinski’s and Samsonov’s headquarters, the last meeting with Samsonov and the staff officers’ account of the collapse and of his death.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 57–84"
+              }
+            ]
           }
         ]
       }
@@ -639,239 +1498,583 @@
         "title": "Moltke, Helmuth Graf von (Heinrich Walle, NDB 18, 1997)",
         "url": "https://www.deutsche-biographie.de/sfz64977.html",
         "publisher": "Neue Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Leaders and the public on both sides expected a short war decided by a few great battles. The French offensive plan, Plan XVII, failed in Alsace and Lorraine and was soon abandoned, while the German right wing, following the Schlieffen Plan as modified by the younger Moltke, swept through Belgium. After the Battle of the Frontiers the French armies and the British Expeditionary Force fell back toward the Marne. Cochet stresses that the retreat never became a rout; the British stood at Mons and Le Cateau, and the French Fifth Army struck back at Guise.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Leaders and the public on both sides expected a short war decided by a few great battles, Cochet writes, and LeMO that new weapons brought unexpectedly high losses in the first weeks.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The French offensive plan, Plan XVII, failed and was soon abandoned, while the German right wing, following the Schlieffen Plan as modified by the younger Moltke, advanced through Belgium into northern France.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 196–208"
+              }
+            ]
+          },
+          {
+            "text": "The French armies and the British Expeditionary Force fell back toward the Marne, and Cochet stresses that the retreat never became a rout, while the British stood at Mons and Le Cateau and the French Fifth Army struck back at Guise.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 150–176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Germany's plan depended on defeating France quickly. Moltke weakened his right wing by detaching divisions to besiege Maubeuge and Givet and to watch Antwerp, and on 25 August by sending troops to East Prussia. The Neue Deutsche Biographie adds that Wilhelm II had chosen him as chief of the General Staff chiefly out of friendship, that he had little experience of General Staff work and lacked a commander's charisma, and that his health had been seriously impaired since 1911. The French government left Paris for Bordeaux, and Paris prepared for a siege under its military governor, Gallieni. Coalition command rested on persuasion: on 5 September Joffre had to convince Field Marshal Sir John French to take part in the counter-attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Germany’s plan depended on defeating France first, before turning its armies east.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "News from the Russian front compelled the German Great Headquarters to send reinforcements east, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 180"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Neue Deutsche Biographie adds that Wilhelm II chose Moltke as chief of the General Staff chiefly out of friendship, that he had little experience of General Staff work and lacked a commander’s charisma, and that his health had been seriously impaired since 1911.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
+          },
+          {
+            "text": "The French government left Paris for Bordeaux, and Paris prepared for a siege under its military governor, Gallieni.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 198–200"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Joffre decided to swing back his centre and left with Verdun as the pivot, form a fresh Sixth Army on his left and return to the offensive. His order of the day, written on 5 September and read to the troops on the 6th, told them to attack and, where they could not advance, to hold the ground they had taken. On the German side, the German Historical Museum's LeMO notes that, unlike Schlieffen's plan, the German armies had not pushed on to the Channel coast but had wheeled south east of Paris, so that by September five German armies stood between Paris and Verdun. On 4 September Moltke abandoned the wide sweep beyond Paris for a narrower envelopment of the French centre and right, with his First and Second Armies turning to face any move from Paris.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Joffre held his mass of manoeuvre in readiness, resisting the temptation of a local success like Guise, and waited for the appointed time.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 208"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "His order of the day, written on 5 September and read to the troops on the 6th, told them that a unit unable to advance must hold the ground it had taken at any cost.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 216"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the German side, LeMO notes that, unlike Schlieffen’s plan, the German armies had not pushed on to the Channel coast but had wheeled south east of Paris, so that by September five German armies stood between Paris and Verdun.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The name is misleading: the fighting ran for about 300 kilometres, from Senlis to Verdun, and much of it lay far from the river. In the west were the Ourcq and the approaches to Paris; in the centre, the marshes of Saint-Gond and the height of Mondement; in the east, the ground around Verdun, which Cochet calls of capital importance as the hinge of the front. Britannica notes that rivers crossing the line of advance slowed the Allied push into the gap between the German armies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The name is misleading, Cochet writes: the fighting ran for about three hundred kilometres, from Senlis to Verdun, and much of it lay far from the river.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In the west were the Ourcq and the approaches to Paris, in the centre the marshes of Saint-Gond and the hill of Mondement, and in the east the ground around Verdun, which Cochet calls of capital importance as the hinge of the front.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 217–226"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The marshes, Buchan writes, were a pocket of clay ten miles long in the chalk plateau, a natural barrier commanded on the south by the hill of Mondement.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 225–226"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Joffre commanded the French armies, from Maunoury's Sixth Army near Paris through Franchet d'Espèrey's Fifth and Foch's Ninth to the armies around Verdun, where General Coutanceau held the fortress. Sir John French's British Expeditionary Force fought alongside them but had to be persuaded rather than ordered. Moltke directed the German armies from distant headquarters in Luxembourg; Kluck's First, Bülow's Second and Hausen's Third Armies formed the right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Joffre commanded the French armies, from Maunoury’s Sixth Army near Paris through Franchet d’Espèrey’s Fifth and Foch’s Ninth to Langle and Sarrail, and General Coutanceau held the fortress of Verdun.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 211–214"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Sir John French’s British Expeditionary Force fought alongside them under its own command, and Buchan notes how difficult the several semi-independent commands made the direction of the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 210"
+              },
+              {
+                "source": 5,
+                "locator": "p. 218"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Moltke directed the German armies from distant headquarters, and Kluck’s First, Bülow’s Second and Hausen’s Third Armies formed the right.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 211–213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "By early September Kluck had wheeled inward east of Paris to help Bülow against the French Fifth Army, carrying his flank across the face of the Paris defences into the Marne valley. On 3 September, as the German First Army crossed the Marne, Gallieni saw what the wheel meant and readied Maunoury's Sixth Army to strike the exposed German right; he won Joffre's approval the next day, and Joffre ordered the whole left wing to turn and attack on 6 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By early September Kluck had wheeled inward east of Paris, and on the night of 31 August Maunoury told Gallieni that Kluck seemed to be sheering off from the capital.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 208–209"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "On the evening of 4 September Joffre issued his first orders for battle: on the 6th the Allied armies of the left were to attack the German First Army, with the Sixth Army crossing the Ourcq.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 210"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Maunoury's army moved on 5 September and the general offensive began on the 6th. As pressure grew on his flank, Kluck drew first part and then the rest of his army west against Maunoury, opening a gap of about 48 kilometres between the First and Second Armies, covered only by cavalry. On the 8th Franchet d'Espèrey's Fifth Army widened it with a night attack. In the centre the main German effort fell on Foch's Ninth Army near the marshes of Saint-Gond; Mondement was retaken on the evening of the 9th. The German retreat began on 9 and 10 September, while fighting near Verdun went on until the 12th. In the German sources, Moltke ordered the right wing back behind the Aisne on 9 September as Allied troops pushed into the gap, the British and French followed hesitantly, and on 11 September the other armies of the right wing were also ordered to retreat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Maunoury’s army moved on 5 September and met Kluck’s flank guard far west of the Ourcq, and the general offensive began on the 6th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 217"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Kluck, warned that evening, brought his corps back across the Marne against Maunoury, opening a gap of some thirty miles between his army and Bülow’s, held only by Marwitz’s cavalry.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 218"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 220–222"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Half of a division reached Maunoury’s left in Paris taxi-cabs, and Cochet counts five battalions, about 5,500 men, carried that way.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 221"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In the centre the main German effort fell on Foch’s Ninth Army near the marshes of Saint-Gond, and Mondement was retaken on the evening of the 9th.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 226–229"
+              }
+            ]
+          },
+          {
+            "text": "On 9 September Moltke ordered the right wing back behind the Aisne, and on 11 September the other armies of the right wing were also ordered to retreat, LeMO writes, while fighting near Verdun went on until the 12th.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Three decisions shaped the battle. Joffre abandoned Plan XVII, moved troops by rail to build a new army on his left and returned to the offensive. Kluck, by wheeling inward before Paris was reached, exposed the German right to a counter-envelopment. Moltke, far from the front and out of touch with his armies, left the decisive judgement to his staff officer, Lieutenant Colonel Hentsch, whose decisions Cochet describes as going far beyond his rank. The Neue Deutsche Biographie names the German causes as the inadequate communications between headquarters and the front, the wide independence Moltke allowed his army commanders and his hesitation to intervene when their operations departed from the overall plan.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Joffre had the courage, having failed once, to stake everything a second time on a plan where failure could not be retrieved, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 214"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Kluck, by wheeling inward before Paris was reached, exposed the German right to a counter-envelopment.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 208–209"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Moltke, far from the front, left decisions to his staff officer Lieutenant-Colonel Hentsch, whose authority Cochet describes as going far beyond his rank.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 228"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Neue Deutsche Biographie names the German causes as the inadequate communications between headquarters and the front, the wide independence Moltke allowed his army commanders and his hesitation to intervene when their operations departed from the overall plan.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
+          },
+          {
+            "text": "It records that contemporaries accused Moltke of watering down the Schlieffen Plan by weakening its right wing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The turning point came on 9 September. Reports of British columns advancing into the gap led Bülow to order his Second Army to retreat, and the First Army, whose local advantage over Maunoury was thereby nullified, fell back the same day. Hentsch, sent from Moltke's headquarters, persuaded Kluck that his position was exposed and that he should break off the fight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The turning point came on 9 September, when Franchet d’Espèrey drove Bülow’s right before him and the gap between the German First and Second Armies threatened to become a chasm.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 223"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "About noon Bülow decided to fall back, and Hentsch persuaded Kluck that his position was exposed and that he should break off the fight.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 228"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French and British threw back the German advance and ended German hopes of a quick and total victory in the west. For the Germans it was a strategic but not a tactical defeat: their right wing re-formed on the lower Aisne and the Chemin des Dames ridge, where trench warfare set in after Allied assaults later in September. The Allies could not exploit the gap fast enough to destroy the German armies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The French and British stopped the German advance, and the Germans withdrew some eighty kilometres behind the Aisne, the Allies following hesitantly.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Neue Deutsche Biographie calls the battle a milestone on the way to German military defeat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Allied pursuit was checked on the Aisne, and on 17 September Joffre formed a new army to get around the German flank, the beginning of the 'race to the sea'. Cochet sees the battle as the opening of total, industrial war: the human toll was enormous, junior officers fell in such numbers that lieutenants led companies, and the mourning that followed made a negotiated peace almost unthinkable. Charles Péguy was killed on 5 September and Alain-Fournier later in the month. French periodicals celebrated Joffre as the victor. In Germany, the Neue Deutsche Biographie calls the battle a milestone on the way to military defeat; Moltke, a broken man, handed control of operations to Erich von Falkenhayn on 14 September. From the autumn, LeMO notes, both sides dug in, and the losses of the first weeks drove the search for protection that led to steel helmets.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "From that autumn the front froze from the Channel coast to the Swiss border in a dense system of trenches, and the losses of the first weeks drove the search for protection that led to steel helmets.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Cochet sees the battle as the opening of total, industrial war: junior officers fell in such numbers that lieutenants led companies, and the mourning that followed made a negotiated peace almost unthinkable.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Charles Péguy was killed on the eve of the battle and Alain-Fournier later in the month.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "In Germany Moltke, a broken man, handed control of operations to Falkenhayn on 14 September, the Neue Deutsche Biographie records.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Railways let a defender move armies faster than an attacker could march, and Joffre's calm and 'iron grip', in Cochet's words, held beaten armies together. An advance that outruns its supplies and its commander's knowledge is fragile: Britannica stresses that the German armies outran their timetable and their supplies and that their high command lost touch with the front. Le Gall adds that the French army was already learning, digging and using trenches within weeks of charging in the open.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Railways let a defender move armies faster than an attacker could march, and Joffre’s calm and iron grip, in Cochet’s words, held beaten armies together.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 208–210"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "An advance that outruns its commander’s knowledge is fragile, and the German command lost touch with the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Credit for the counter-stroke is disputed: Britannica says the opportunity was perceived by Gallieni rather than Joffre, while Cochet calls the question pointless and credits Joffre, the only commander with a view of the whole front. The sources date the battle 6–12 or 6–11 September and give different numbers for the troops carried to the front in Paris taxis, though both treat the episode as real. Le Gall argues that the name 'Battle of the Marne', and its memory in France as a 'miracle', express a French national reading that leaves out much of the coalition's part. In Germany the debate turned on Moltke: the Neue Deutsche Biographie records that contemporaries and post-war military historians accused him of watering down the Schlieffen Plan by weakening the right wing, while whether that plan could have worked at all with an army lacking motor transport remains disputed. LeMO puts the gap between the German First and Second Armies at about 40 kilometres, Britannica at about 48.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Credit for the counter-stroke is disputed: Cochet calls the question of Gallieni or Joffre pointless and credits Joffre, the only commander with a view of the whole front, while Buchan describes how Gallieni and Maunoury saw Kluck’s turn first.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 209–210"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The sources date the battle 5–12 September (Buchan) or from the 6th, and give different numbers for the troops carried in Paris taxis, though all treat the episode as real.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 211"
+              },
+              {
+                "source": 5,
+                "locator": "p. 221"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Whether the Schlieffen Plan could have worked at all with an army lacking motor transport remains disputed, the Neue Deutsche Biographie notes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO puts the gap between the German First and Second Armies at about 40 kilometres, and Buchan at thirty miles.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 222"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "François Cochet's article for the French Ministry of the Armed Forces (in French) gives the French command view, the extent of the front and the human cost. Britannica gives the operational sequence from Mons to the Aisne and the German decisions. Erwan Le Gall's 1914-1918-online article covers coalition command, the learning curve of the French army and memory. Thomas Weißbrich's article for the German Historical Museum's LeMO and Heinrich Walle's article on Moltke in the Neue Deutsche Biographie, both in German, give the German plan, the retreat to the Aisne and the German judgement of Moltke.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "François Cochet’s article for the French Ministry of the Armed Forces, in French, gives the French command view, the extent of the front and the human cost.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plans and the course of the battle on each part of the front.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 198–229"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Thomas Weißbrich’s article for LeMO and Heinrich Walle’s article on Moltke in the Neue Deutsche Biographie, both in German, give the German plan, the retreat to the Aisne and the German judgement of Moltke.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "NDB 18 (1997), pp. 17–18"
+              }
+            ]
           }
         ]
       }
@@ -964,218 +2167,621 @@
         "title": "Ypres, 1914: An Official Account Published by Order of the German General Staff [by Otto Schwink], trans. G. C. W., with introduction and notes by the Historical Section, Committee of Imperial Defence (London: Constable, 1919)",
         "url": "https://archive.org/details/ypres1914officia00schwuoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the Marne and the stalemate on the Aisne, each side tried to turn the other's open northern flank, the 'race to the sea'. Castelnau's French flanking attempt came to a stop on the Somme by 24 September, and Maud'huy's new Tenth Army soon found itself struggling to hold Arras. The British Expeditionary Force moved north from the Aisne to shorten its communications with England, and Antwerp fell on 10 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After the Marne and the stalemate on the Aisne, each side tried to turn the other’s open northern flank, in what both treated as a race to the salt water.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 325–330"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By the close of September Castelnau’s line was fixed west of Roye and Maud’huy had taken up ground from the Somme plateau to Lens, while the British Expeditionary Force moved north from the Aisne.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 330"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 325–328"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Antwerp fell in October, and Rawlinson’s force covered the Belgian retreat towards the Yser.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 290–302"
+              },
+              {
+                "source": 5,
+                "locator": "p. 330"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Falkenhayn had taken over the German army after the Marne and tried to turn the tide in the West. Ypres mattered for its position and as a transport hub on the way to the Channel ports of Dunkirk and Calais. Joffre made Foch his deputy in the north to coordinate the Allied flanking move, while King Albert I declined to abandon the coast for an advance inland that he considered rash.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Under Falkenhayn’s inspiration the German Staff decided that the Channel ports must be won at all costs, believing their capture would gravely alarm British opinion.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 341"
+              },
+              {
+                "source": 5,
+                "locator": "p. 329"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Foch was appointed to the general command of the Allied troops north of Maunoury and arranged a plan with Sir John French at Doullens on 8 October.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 330"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "King Albert, with under 50,000 battle-weary men, held the line of the Yser beside French cavalry and Territorials.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 344"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Germans meant to push through to Dunkirk and Calais, and for that they needed Ypres. On 14 October Falkenhayn planned a trap: one army would hold the expected Allied offensive while another, built from troops freed by the fall of Antwerp and four newly raised corps, swept down the Belgian coast to crush the Allied left. The Allies meant to make a third attempt to turn the German flank by attacking from Ypres toward Menin.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Germans sought a counter-offensive that would give them Calais and the Channel ports, and for that they needed Ypres.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 329"
+              },
+              {
+                "source": 5,
+                "locator": "p. 341"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The German account says that the enemy meant to fall on the rear of the German western armies and free northern France and Belgium.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 127"
+              }
+            ]
+          },
+          {
+            "text": "The Allies meant to turn the German flank by attacking from Ypres toward Menin.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 330"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 335–337"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Ypres lies in western Flanders. East of the town the Menin road ran through Gheluvelt; to the south lay the Messines Ridge, Wytschaete and the high ground of Mount Kemmel; to the north the Yser river and canal ran to the sea at Nieuport. The Allied trenches were crude, giving cover against bullets but little protection against artillery.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ypres lies in western Flanders: east of the town the Menin road ran through Gheluvelt, to the south lay the Messines ridge, Wytschaete and Mount Kemmel, and to the north the Yser river and canal ran to the sea at Nieuport.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 334–335"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 338–340"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The German account describes the canal of the lower Yser, which acquired decisive importance once the Belgians let in the sea.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The German Fourth Army under Albrecht, Duke of Württemberg, and the Sixth Army, later joined by an ad hoc force under General von Fabeck, faced the British Expeditionary Force under Sir John French, a French Eighth Army forming beside it, and the Belgian army on the Yser. Lieutenant General Sir Douglas Haig commanded the British I Corps. Foch coordinated the Allied effort for Joffre and committed French reinforcements, but had to persuade rather than command the Belgians. The German General Staff's account describes the new reserve corps, XXII to XXVII, ordered by 16 August 1914: three-quarters of their men were volunteers, the men ranged from sixteen to fifty years of age, some regiments consisted entirely of students, and in their short training they had learnt only the principles of attack. Its British editors note that many of these 'volunteers' were trained men who anticipated their recall.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The German Fourth Army under Duke Albrecht of Württemberg and the Sixth Army, later joined by an army group under General von Fabeck, faced the British Expeditionary Force under Sir John French, French troops forming beside it, and the Belgian army on the Yser.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 335–341"
+              },
+              {
+                "source": 5,
+                "locator": "p. 357"
+              },
+              {
+                "source": 4,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Sir Douglas Haig commanded the British I Corps, and on him, Buchan writes, fell the heaviest task.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 336–338"
+              },
+              {
+                "source": 5,
+                "locator": "p. 367"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The German account describes the new reserve corps, XXII to XXVII, ordered by 16 August 1914, whose men included workmen, students, peasants, teachers and officials who had volunteered.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 4–5"
+              }
+            ]
+          },
+          {
+            "text": "Buchan writes that they ranged from boys of sixteen to stout gentlemen in middle life, and showed themselves as desperate in attack as the most seasoned veterans.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 336"
+              }
+            ]
+          },
+          {
+            "text": "The British editors note that many of these volunteers were trained men who merely anticipated their recall.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. ix–xviii"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Allied corps arrived piecemeal from the south. The British deployed between La Bassée and Ypres, where they joined Rawlinson's IV Corps; beyond them the French Eighth Army was forming, and the Belgians held the line of the Yser to the sea. Falkenhayn held back the troops that had been pursuing the Belgians so as not to alarm the Allied command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allied corps arrived piecemeal from the south, the British deploying between La Bassée and Ypres, where they joined Rawlinson’s IV Corps, and the Belgians held the Yser to the sea.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 335–338"
+              }
+            ]
+          },
+          {
+            "text": "By 18 October the new German reserve corps were on the line Roulers–Menin, while Sir John French was still ignorant of the new army in front of him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 336"
+              },
+              {
+                "source": 4,
+                "locator": "p. 9"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 19 October Sir John French ordered his left to attack toward Menin, just as the German offensive opened on the 20th; for at least a day he believed he was attacking while his troops were barely holding. From 25 October the Belgians began flooding the Yser valley, and on the 29th King Albert ordered the sluices at Nieuport opened. Fabeck's attack drove the British from Zandvoorde on 30 October and took Gheluvelt on the 31st before a counter-attack checked the advance beyond it; Messines Ridge fell on 1 and 2 November. A last attack on 11 November, led by the Prussian Guard astride the Menin road, broke into the Nonne Bosschen wood and was thrown back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sir John French ordered his left to attack toward Menin just as the German offensive opened on 20 October.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 336–340"
+              },
+              {
+                "source": 4,
+                "locator": "p. 9"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In the night of 29–30 October the Belgians let in the sea at flood-tide through the sluices at Nieuport and flooded the battlefield along the lower Yser, and the German attack there failed finally.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 15"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 347–348"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Fabeck’s army group, formed after Falkenhayn came to Sixth Army headquarters on 27 October, attacked from 30 October to break through south of Ypres on the front Werwicq–Warneton.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 60"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 357–358"
+              }
+            ]
+          },
+          {
+            "text": "On 31 October Gheluvelt fell, and the 2nd Worcesters, sent in by Brigadier-General FitzClarence, stopped the German advance west of the village.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 362–363"
+              },
+              {
+                "source": 4,
+                "locator": "p. 75"
+              }
+            ]
+          },
+          {
+            "text": "The Messines ridge fell on 1 and 2 November, and French divisions came up to take over part of the British line.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 363"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 79–81"
+              }
+            ]
+          },
+          {
+            "text": "A last attack on 11 November by a group that included a composite division of the Prussian Guard was thrown back.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 364–365"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Falkenhayn sought a decision in the West with a coastal trap and repeated assaults; Afflerbach writes that the bloody setback at Ypres permanently damaged his reputation. On the Allied side, Britannica calls the battle a 'soldiers' battle': French and Foch misread the situation for days, and local commanders and units decided the outcome. King Albert's refusal to leave the coast, and his decision to flood the Yser, secured the Allied left. The German account gives the genesis of Fabeck's attack: after the failure south of Nieuport, Falkenhayn came to Sixth Army headquarters on 27 October to arrange a strong new army of attack, the II Bavarian and XV Corps with two more divisions and all the Sixth Army's available heavy artillery, to break through south of Ypres on the front Werwicq–Warneton from 30 October.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falkenhayn sought a decision in the West with a coastal attack and repeated assaults, and after the failure south of Nieuport the German General Staff planned a strong new army of attack to break through south of Ypres.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 341"
+              },
+              {
+                "source": 4,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Belgian decision to flood the Yser secured the Allied left, and the German Emperor, Buchan writes, watched the drowning attack fail and turned away.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 15"
+              },
+              {
+                "source": 5,
+                "locator": "p. 348"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "FitzClarence, finding a battalion of another division waiting in support, put it in on his own authority.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 362–363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Three moments decided the battle. The flooding of the Yser from 29 October forced German divisions back and secured the Allied left. On 31 October a counter-attack organised by Brigadier General FitzClarence and delivered by the 2nd Worcestershire Regiment stopped the Germans at Gheluvelt and closed the break in the British line, while French reinforcements sent by Foch held other crises. The failure of the Prussian Guard on 11 November effectively ended the battle. The German account says the attacking troops at first blamed the rising water on the rain before realising that the sluices had been opened, and that the flooding made any extensive operations on the lower Yser out of the question.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The flooding of the Yser from 29 October forced German divisions back and secured the Allied left.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 15"
+              },
+              {
+                "source": 4,
+                "locator": "p. 53"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 347–348"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The German account says the attacking troops at first blamed the rising water on the rain, and that once it kept rising a continuation of the attack was out of the question.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 51"
+              },
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
+          },
+          {
+            "text": "On 31 October the Worcesters’ counter-attack closed the break in the British line west of Gheluvelt.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 363"
+              }
+            ]
+          },
+          {
+            "text": "The failure of the attack of 11 November effectively ended the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 364–365"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The German offensive was brought to a standstill and Ypres stayed in Allied hands, though only as an exposed salient. Neither side broke through, and both settled into the trench warfare that marked the rest of the war on the Western Front. In Britain the battle was celebrated as a victory. The German General Staff's account calls the battle a German victory because it defeated the Allied plan to free Belgium and northern France, but admits that the decisive break-through had failed and that 'the dream of ending the campaign in the west' in 1914 had to be given up; troops were sent east to Hindenburg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The German offensive was brought to a standstill and Ypres stayed in Allied hands, though only as an exposed salient.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 363–366"
+              },
+              {
+                "source": 4,
+                "locator": "p. 127"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The German General Staff’s account calls the battle a German victory because it defeated the Allied plan to free Belgium and northern France, but admits that the decisive break-through had failed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 127"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "It concedes that the dream of ending the campaign in the west in 1914 had to be consigned to its grave, and troops were sent east to Hindenburg.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 127–128"
+              },
+              {
+                "source": 4,
+                "locator": "p. 125"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Both sides suffered heavy losses, and the British casualties effectively destroyed Britain's highly trained pre-war army. The Germans turned to the defensive in the West and sent available troops to Russia; in November Falkenhayn concluded that decisive victory was possible neither in the East nor in the West. Ypres became a centre of remembrance, and on the German side Käthe Kollwitz's sculpture The Grieving Parents was inspired by the loss of her youngest son at First Ypres.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Both sides suffered heavy losses, and the Germans sent strong detachments to the Eastern Front, where they helped Hindenburg at Lodz.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 125"
+              },
+              {
+                "source": 5,
+                "locator": "p. 365"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Both sides settled into the trench warfare that marked the rest of the war on the Western Front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 128"
+              },
+              {
+                "source": 5,
+                "locator": "p. 366"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Even crude entrenchments, defended with rapid rifle, machine-gun and artillery fire, could stop attackers who had more men and more guns. Mobile war in the west ended less by design than because every flanking attempt met a defender who arrived in time. The Belgian inundation showed how a defender could turn the ground itself into an obstacle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Entrenched infantry with rapid rifle fire could stop attackers who had more men and more guns, and the German account took that fire for machine-guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 75"
+              },
+              {
+                "source": 5,
+                "locator": "p. 367"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Belgian inundation showed how a defender could turn the ground itself into an obstacle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 15"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 347–348"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Jones notes that the historiography still rests largely on the British, French and German official histories, and that recent work stresses the many nations involved. The sources frame the battle differently: Britannica as a soldiers' battle decided by personal valour more than by high command, Jones as a demonstration of the strength of entrenched defence. Loss figures differ between accounts because they count different periods and stretches of front. The German account was written in the autumn of 1917 by Captain Otto Schwink of the General Staff, by order of the Chief of the General Staff; its British editors of 1919 observe that it was frankly meant to present the views the General Staff wished to be held, and call it largely an apologia: against its claim of 40 Allied divisions to 25 German, they count about 263 Allied battalions to 426 German, and they argue that the British rifle fire it describes was mistaken for machine-guns, since battalions had only two. The two also disagree with Britannica on Gheluvelt: Britannica has the 2nd Worcesters retaking the village on 31 October, while the German account and the British editors agree that it stayed in German hands and that the counter-attack stopped the advance beyond it.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan calls First Ypres, like Albuera, a soldiers’ battle, won by the dogged fighting quality of the rank and file rather than by tactical brilliance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 367"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The German account was written in the autumn of 1917 by Captain Otto Schwink of the General Staff, by order of the Chief of the General Staff, and its British editors of 1919 call it largely an apologia and a confession of failure.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. ix–xviii"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The editors count the Allied and German forces in battalions against its claim of a great Allied superiority, and argue that the British rifle fire it describes was mistaken for machine-guns, since battalions had only two.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. ix–xviii"
+              },
+              {
+                "source": 4,
+                "locator": "p. 75"
+              }
+            ]
+          },
+          {
+            "text": "Buchan and the German account agree that Gheluvelt stayed in German hands and that the Worcesters stopped the advance beyond it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 362–363"
+              },
+              {
+                "source": 4,
+                "locator": "p. 75"
+              }
+            ]
+          },
+          {
+            "text": "Buchan puts the odds against the British at about eight to one, while the editors’ count in battalions gives a smaller German superiority; loss figures differ between accounts and are not repeated here.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 367"
+              },
+              {
+                "source": 4,
+                "locator": "pp. ix–xviii"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the detailed sequence from the race to the sea to the Prussian Guard attack. Spencer Jones's 1914-1918-online article on the battles of Ypres gives the overview, the significance of the battle and its place in remembrance. Holger Afflerbach's 1914-1918-online biography gives Falkenhayn's view, and Britannica's article on the Marne gives the start of the race to the sea. The German General Staff's monograph Ypres, 1914, in the British translation of 1919 with notes by the Committee of Imperial Defence, gives the German plans and forces, the Fabeck attack and the German verdict, with the British editors' corrections.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the race to the sea, the Yser and the three stages at Ypres.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 325–368"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The German General Staff’s monograph Ypres, 1914, in the British translation of 1919 with notes by the Committee of Imperial Defence, gives the German plans and forces, the Fabeck attack and the German verdict, with the British editors’ corrections.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. ix–xviii"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 1–128"
+              }
+            ]
           }
         ]
       }
@@ -1268,224 +2874,534 @@
         "title": "Gas Warfare (Thomas I. Faith)",
         "url": "https://encyclopedia.1914-1918-online.net/article/gas-warfare/",
         "publisher": "1914-1918-online. International Encyclopedia of the First World War"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the First Battle of Ypres, British and French troops held an exposed salient around the city, a sector of incessant trench warfare. Gas had already been tried without success: French rifle grenades filled with tear gas from August 1914, and German shells filled with irritants at Neuve-Chapelle in October 1914 and at Bolimów in January 1915. The Hague Peace Conference of 1899 had asked nations to abstain from projectiles whose object was to spread asphyxiating or deleterious gases.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the First Battle of Ypres the Allies held an exposed salient around the city, whose real base was the town itself, through which all the roads eastward ran like the spokes of a wheel.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Early in November 1914 the Germans had won gun positions from which they shelled the town intermittently through the winter.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              }
+            ]
+          },
+          {
+            "text": "In April 1915 the British heavy guns had been taken farther south for the artillery preparation there, the French regulars had gone to Artois, and the salient was held in very moderate strength.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In 1915 the Germans stood mostly on the defensive in the West. Their spring attack at Ypres was meant to cover the transfer of German divisions to the Eastern Front for a new offensive in Galicia, to shorten their line by reducing the salient, and to test chlorine as a weapon. Ypres was the last major Belgian town in Allied hands and protected the French Channel ports.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "In 1915 the Germans were attacking Russia in the east and stood mostly on the defensive in the west, though they mounted local attacks where conditions were favourable.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 42"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Their spring attack at Ypres was meant to probe the Allied defences, cover the movement of troops to the Eastern Front, and test chlorine gas as a weapon.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 42–43"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ypres was the last major Belgian town in Allied hands and protected the French Channel ports, and so it had to be held.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Jones stresses that the German objectives were strictly limited and did not include the capture of Ypres itself. Britannica describes a first move to secure a bridgehead across the Yser canal, followed by attacks southward in echelon to roll the British line back west of Ypres.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Germans, Buchan writes, had no elaborate offensive purpose at the start, and the local reserves were brought up without thinning the German line elsewhere.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 43–44"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Canadian War Museum calls it a limited offensive against the salient.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The attack fell on the northern face of the salient, opposite Langemarck, where British, French and Belgian forces met. Behind the line lay the Yser canal, the village of St. Julien and the low rise of Pilckem Ridge; Kitcheners' Wood stood west of St. Julien. Gas released from cylinders needed the wind to blow toward the Allied lines.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was confined to the northern segment of the salient, between the Ypres Canal and the Menin road.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The attack fell opposite Langemarck, where the French Colonial division met the Canadians, with the village of St. Julien and a wood east of it behind the line and the Grafenstafel ridge at the north-eastern point of the salient.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "p. 47"
+              },
+              {
+                "source": 5,
+                "locator": "p. 50"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The trenches taken over from the French were bad and wet, with the dead buried in their bottoms and sides.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 45"
+              }
+            ]
+          },
+          {
+            "text": "Gas released from cylinders needed the wind to blow toward the Allied lines, and on 22 April a light, steady wind blew from the north-east.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The German Fourth Army under Albrecht, Duke of Württemberg, faced, from south to north, Smith-Dorrien's British Second Army, which included the 1st Canadian Division under Alderson, the French 45th (Algerian) and 87th Territorial Divisions under General Putz, and the Belgian 6th Division. Fritz Haber directed the German release of gas. Foch ordered the French counter-attack after the line broke.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The left wing of Duke Albrecht of Württemberg’s Fourth Army faced a French Colonial division, the Canadian Division under General Alderson, and the British 28th and 27th Divisions.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 44–45"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Canadian 3rd Brigade under General Turner held the Canadian left, next to the French 45th (Algerian) Division.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "p. 47"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "As British reinforcements came up, Colonel Geddes of the Buffs commanded a mixed detachment in the gap, and later General Hull and General Prowse each found a dozen or more battalions under them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 48"
+              },
+              {
+                "source": 5,
+                "locator": "p. 51"
+              },
+              {
+                "source": 5,
+                "locator": "p. 53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 14 April British and French headquarters received detailed information that the Germans meant to release gas from cylinders opposite Langemarck, but while the troops were warned to expect an attack, they were not told about the gas. The German assault troops gathered unseen in Houthulst Forest. Mines at St. Eloi and Hill 60 and the bombardment of Ypres from 19 April drew Allied attention elsewhere.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 17 April the British exploded mines on Hill 60 and took the top, and for days the Germans fought back with artillery and asphyxiating bombs.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 45–46"
+              }
+            ]
+          },
+          {
+            "text": "On 20 April the Germans began bombarding Ypres with 42-cm shells, killing children and civilians, and the British command took it as the warning of an attack between the canal and the Menin road.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 5 p.m. on 22 April a greenish-yellow cloud of chlorine drifted onto the French divisions, whose men suffocated or fled. By nightfall the Germans had crossed the canal and taken Pilckem Ridge, leaving the left flank of the Canadian Division exposed. The Canadians shifted to cover the gap and counter-attacked at Kitcheners' Wood that night; British and Canadian counter-attacks on the 23rd had almost no artillery support. On the 24th a second gas attack struck the Canadians directly. The fighting then became a see-saw of attack and counter-attack until 25 May.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the evening of 22 April a green-yellow cloud of chlorine drifted onto the French 45th (Algerian) Division, whose men suffocated or fled.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The French retreat left a breach of some four miles beside the Canadian left, and the 3rd Canadian Brigade refused its flank back towards St. Julien.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 47"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At midnight two Canadian battalions charged through the wood east of St. Julien and recaptured a battery of guns, and two more carried the first German trenches in the gap.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 47"
+              }
+            ]
+          },
+          {
+            "text": "Early on the 23rd British reinforcements from the 28th Division arrived in the gap and formed Geddes’s Detachment.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 48"
+              }
+            ]
+          },
+          {
+            "text": "At half past three on the morning of the 24th the second gas attack struck the Canadians directly, and they fell back to a line south of St. Julien while Colonel Lipsett’s 8th Battalion held Grafenstafel.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 49–50"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "On 3 May the British drew the salient in to a shorter line, and the Germans pushed on until a last gas attack on 24 May.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 54–57"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The German command treated gas as a means to limited ends and had no substantial reserves ready to exploit a breakthrough; Jones writes that the scale of the first success apparently surprised the Germans and that they missed a rare chance to press further. On the Allied side, the decision not to pass the warning about gas down to the troops left them without any protection. The Allies answered the breach with hasty counter-attacks that cost heavily for little ground.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Germans did not push their advantage through the open gap, and Buchan writes that, as in the First Battle of Ypres, they broke the line but could do little in the breach.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 48"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The British threw in reserves as fast as they could be collected, and daylight counter-attacks against an enemy so well provided with guns cost heavily for little ground.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 50–53"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "General Bulfin decided to shorten the front, and the withdrawal of 3 May was carried out in perfect order and without loss.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 54–55"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The first night decided the battle. The gap was open, but no German troops were ready to pass through it, and Canadians, gassed Algerian survivors and reserve battalions formed a flank. By the morning of 23 April a continuous line had been built from the Canadian left to the canal. The Canadians held through the second gas attack on the 24th, giving ground slowly while British reinforcements were rushed forward.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first night decided the battle: the gap was open, but the Canadians and the British reserves formed a flank and stopped the German advance on Ypres.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 47–48"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Canadians held through the second gas attack on the 24th, giving ground slowly while British reinforcements were rushed forward.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 49–51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Germans gained about four kilometres of important ground and narrowed the salient, but Ypres stayed in Allied hands. German artillery now reached the city and reduced it to rubble. The Canadian Division earned a reputation as tough and dependable troops.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Germans narrowed the salient, but Ypres stayed in Allied hands, and the town itself was reduced to ruins.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 55"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 59–61"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "The Canadian Division earned a reputation as tough and dependable troops, at a cost of some six thousand casualties in four days.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Gas warfare spread to every army: the British released chlorine at Loos in September 1915, phosgene followed late in 1915 and mustard gas in 1917, and the armies raced to develop masks and respirators. Jones attributes the heavy Allied losses at Ypres mainly to the initial lack of protection against gas. After the war gas remained a focus of arms control, leading to the Geneva Protocol of 1925. During the battle the Canadian doctor John McCrae wrote 'In Flanders Fields'.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Contemporaries feared the Germans had found a war-winning weapon, but gas masks and other precautions helped counter the advantage, and by 2 May the British had respirators.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 54"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The British released their own chlorine that September, when a change of wind gassed more than two thousand of their own men, and phosgene followed late that year and mustard gas two summers later.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Canadian War Museum counts approximately one million gas casualties to all armies during the war, twelve thousand of them Canadian.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A new weapon used for surprise can open a gap, but without a plan and reserves to exploit it the advantage passes, the defender adapts and the surprise does not come twice. Gas became a permanent hazard for which every army had to organise, from masks and alarms to medical services, and the Canadian War Museum notes that masks and precautions reduced the German advantage.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "A new weapon used for surprise can open a gap, but without reserves to exploit it the advantage passes, and the defender adapts.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 43"
+              },
+              {
+                "source": 5,
+                "locator": "p. 48"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 3
+            "text": "Buchan calls it, like First Ypres, a soldiers’ battle, where rules and text-books were forgotten and the line held by the sheer fighting quality of the men.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources date the start to 21 or 22 April; Britannica and Jones run the battle to 25 May, while the Canadian War Museum's account of the Canadian part covers 22 to 25 April. They give different quantities for the chlorine released. Faith quotes the 1899 Hague declaration, which concerned projectiles; at Ypres the gas was released from cylinders, and the sources read do not settle whether the attack breached it. Canadian accounts centre on the Canadian stand, while Britannica also records the parts played by Algerian, French, British and Belgian troops.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The sources differ on the hour of the first gas attack, 5 p.m. in the Canadian War Museum and about half past six in Buchan, and on the end of the battle, which Buchan dates to 13 May while the Canadian War Museum gives 25 May.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 44"
+              },
+              {
+                "source": 5,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Buchan calls the use of gas a breach of the Hague Convention Germany had accepted, but doubts that it caused more suffering than shell fire, and judges it impolitic rather than barbarous.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Canadian accounts centre on the Canadian stand, which Buchan calls the Thermopylae of Canadian arms, while he also records the parts played by the French, British, Indian and cavalry troops.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 52"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 53–57"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the forces, the warning, the gas attack and the counter-attacks in detail. Spencer Jones's 1914-1918-online article on the battles of Ypres gives the German aims and the result. The Canadian War Museum's pages on Second Ypres and on poison gas give the Canadian part and the spread of gas warfare, and Thomas I. Faith's 1914-1918-online article on gas warfare gives the earlier attempts, the Hague declaration and the later development of gas.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives Hill 60, the gas attacks, the defence of the flank and the shortening of the salient.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 42–61"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Canadian War Museum’s pages on Second Ypres and on poison gas give the Canadian part and the spread of gas warfare.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -1566,255 +3482,600 @@
         "title": "C. E. W. Bean, The Story of ANZAC: From the Outbreak of War to the End of the First Phase of the Gallipoli Campaign, May 4, 1915, Official History of Australia in the War of 1914–1918, vol. 1 (Sydney: Angus & Robertson, 1921)",
         "url": "https://archive.org/details/storyanzacvol1",
         "publisher": "Internet Archive (Google Books copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Weakened by territorial losses between 1911 and 1913, the Ottoman government of the Committee of Union and Progress, led by Enver, invited German advisers under General Otto Liman von Sanders to reform its army. The empire made a secret alliance with Germany and mobilised in August 1914; after a naval sortie against Russia's Black Sea coast it declared war on the Entente on 31 October 1914.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Before the war the Ottoman government invited a German military mission under General Otto Liman von Sanders to reform its army, and the German ambassador, Liman writes, brought about both the mission and the alliance.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1–21"
+              }
+            ]
+          },
+          {
+            "text": "The empire entered the war on the side of the Central Powers in the autumn of 1914.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 31–35"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "By early 1915 the Western Front was deadlocked. In January Britain agreed to stage a demonstration against the Ottoman Empire to relieve the Russians, and Winston Churchill, First Lord of the Admiralty, championed forcing the Dardanelles. Kitchener, Secretary of State for War, agreed to support a joint offensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By early 1915 the Western Front was deadlocked, and the British War Council, with Kitchener, Fisher and Churchill, debated an eastern diversion.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–5"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Winston Churchill, First Lord of the Admiralty, proposed attacking on a new front to bring Allied ships near Constantinople and open Russia’s shipping route from the Black Sea to the Mediterranean.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 1–5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Allies sought to force the straits, bring Constantinople under the guns of the fleet, knock the Ottoman Empire out of the war and open Russia's shipping route between the Black Sea and the Mediterranean. The landing force was to seize the Gallipoli peninsula and the Kilid Bahr plateau above the forts so that the fleet could pass. Success depended on a quick victory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Mediterranean Expeditionary Force was to seize the Gallipoli peninsula so that the Royal Navy could bring Constantinople under fire and, it was hoped, force an Ottoman surrender.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The British were to advance quickly to the high plateau of Kilid Bahr above the Narrows, while the Anzacs gained the Sari Bair range and a hill overlooking the road from the east.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 19"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Success depended on a quick victory.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Dardanelles is a channel about 61 kilometres long that separates the Gallipoli peninsula from the Asian shore. The beaches were small and separated, overlooked by high ground: the Sari Bair range and Chunuk Bair above Anzac Cove, Achi Baba above Cape Helles, and the Anafarta hills behind Suvla Bay. Harsh, scrub-covered slopes and valleys favoured defenders on the heights.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The peninsula measures roughly 30 kilometres from Suvla Bay to Cape Helles, with the Narrows between Kilid Bahr on the European shore and Chanak on the Asian.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 19"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The beaches were small and separated and overlooked by high ground: the Sari Bair range above Anzac Cove, Achi Baba above Cape Helles, and the hills behind Suvla Bay.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 238"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Harsh, scrub-covered slopes and valleys favoured defenders on the heights and led to lengthy trench warfare.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "General Sir Ian Hamilton's Mediterranean Expeditionary Force combined British, Indian, Australian, New Zealand, Newfoundland and French troops and a Royal Navy division; the Australians and New Zealanders formed the ANZAC corps under Birdwood. Liman von Sanders directed the Ottoman defence through the Fifth Army; Esat Pasha's III Corps held the peninsula, Cevat Pasha commanded the fortified area of Çanakkale, and Lieutenant Colonel Mustafa Kemal commanded the 19th Division.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "General Sir Ian Hamilton’s Mediterranean Expeditionary Force combined British, Australian, New Zealand, Indian and French troops, and the Australians and New Zealanders formed the ANZAC corps under Birdwood.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 32–35"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Liman von Sanders accepted command of the new Fifth Army for the defence of the Dardanelles on 24 March, and Esat Pasha commanded the troops in the south of the peninsula.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 57"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 444–445"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lieutenant-Colonel Mustafa Kemal commanded the 19th Division, which lay farthest north on the Ari Burnu front.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 85"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 447–449"
+              }
+            ]
+          },
+          {
+            "text": "Hamilton had no say in the choice of commanders for the new corps landed in August, Buchan writes, and was given Sir Frederick Stopford.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 241"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "An Allied fleet bombarded the forts from 19 February 1915, and on 18 March an attempt to force the narrows failed when ships struck mines. Troops gathered at Mudros on the island of Lemnos. Hamilton planned landings at Cape Helles by the British 29th Division and near Gaba Tepe by the ANZAC, with feints by the Royal Naval Division at Bulair and by the French at Kum Kale on the Asian shore. Liman von Sanders, who accepted command of the new Fifth Army on 24 March, writes that the British gave him four full weeks. He judged the Asian shore around Besika Bay the most dangerous, then the southern tip of the peninsula, the coast on either side of Gaba Tepe and the narrow neck at Bulair, and regrouped his divisions, which had been strung out along the whole coast, into three groups: the 5th and 7th at the head of the Gulf of Saros, the 9th and the newly formed 19th in the south of the peninsula, and the 11th, soon joined by the 3rd, on the Asian side.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allied fleet’s attempt to force the narrows failed on 18 March 1915, when three battleships struck mines and sank and three more were badly damaged.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The landing force gathered at Mudros harbour on the island of Lemnos, a hundred kilometres south-west of Gallipoli.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hamilton planned landings at Cape Helles by the British and north of Gaba Tepe by the ANZAC, with a French feint at Kum Kale on the Asian shore.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 32–35"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 57–61"
+            "text": "Liman writes that the British gave him four full weeks, judged the Asian shore around Besika Bay the most dangerous, and regrouped his divisions, which had been strung out along the coast, into three groups.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 57–61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 25 April the ANZAC landed at Ariburnu, the beach later called Anzac Cove, and the British at Helles; both were held to shallow beachheads. Liman writes that the landings came at the very places his staff had judged most likely, so that his dispositions needed no change, and that he rode to the heights of Bulair, where ships were massing in the Gulf of Saros. British attacks toward Krithia in April, May and June failed, as did a large Ottoman night attack on the Anzac lines on 19–20 May, after which a ceasefire allowed the dead to be buried. In August a new landing at Suvla Bay and attacks at Lone Pine, the Nek and Chunuk Bair broke down; in Liman's account the Ottoman 9th Division, climbing Koja Chemen Tepe as the first British riflemen reached the top, drove them back to the northern slopes, and the corps he brought from the Gulf of Saros arrived too tired to attack on 8 August as ordered. Hamilton was replaced by Monro in October, and the Allies evacuated Anzac and Suvla in December 1915 and Helles in January 1916. Bean's official history describes how the covering force of the ANZAC landed about a mile north of the intended place, at the foot of Ari Burnu, so that an extra ridge stood between it and its objectives: the 400 Plateau, which should have been on the left centre of the landing, lay half a mile to the right front. On the night of 25 April Bridges and Godley, fearing that their exhausted troops could not stand another day of shellfire and a heavy attack, persuaded Birdwood to put the question of re-embarkation to Hamilton.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 25 April the ANZAC landed at the beach later called Anzac Cove and the British at Helles, and both were held to shallow beachheads.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 32–40"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Bean describes how the ANZAC covering force landed about a mile north of the intended place, at the foot of Ari Burnu, so that an extra ridge stood between it and its objectives.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 265–267"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Liman writes that the landings came at the very places his staff had judged most likely, and that he rode to the heights of Bulair, where ships were massing in the Gulf of Saros.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 62–64"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 62–64, 83–86, 96–98"
+            "text": "British attacks toward Krithia failed in the following weeks, as did the Third Turkish Attack on Anzac Cove on 19 May.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 205–210"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In August a new landing at Suvla Bay and attacks at Lone Pine, the Nek and Chunuk Bair broke down; the Wellington Regiment took Chunuk Bair on 8 August but it was lost to an Ottoman counter-attack two days later.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 237–250"
+              }
+            ]
+          },
+          {
+            "text": "In Liman’s account the Ottoman 9th Division, climbing Koja Chemen Tepe as British infantry came up from the north, drove them back, and the corps he brought from the Gulf of Saros was too tired to attack on 8 August.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 83–85"
+              }
+            ]
+          },
+          {
+            "text": "Hamilton was recalled and replaced by Monro, and the Allies evacuated Anzac and Suvla in December 1915 and Helles by 9 January 1916.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 380–392"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Skinner judges that Hamilton's failure to define clear objectives and to supervise Stopford's corps at Suvla wasted his last chance of an operational victory, and that German and Ottoman leaders were generally quicker to see and exploit opportunities. Britannica lists poor leadership in some cases, faulty tactics including a complete lack of surprise, inexperienced troops, inadequate equipment and a shortage of shells. On the Ottoman side, Esat's decision to give Kemal sole control of the Anzac sector cemented the early defence. On the evening of 8 August Liman gave Mustafa Kemal command of all troops in the Anafarta sector; he writes that Kemal, who had attacked on his own initiative on 25 April, delighted in responsibility, and that on 9 and 10 August Kemal pushed the British back toward the coast and secured the commanding heights. Bean reconstructs the decision of that night. Birdwood would not act on his own or recommend withdrawal, but laid his commanders' fears before Hamilton. Aboard the Queen Elizabeth, Admiral Thursby said the troops could not be taken off before dawn, since many boats had been lost and the transports scattered; Hamilton decided on that, and ordered the corps to dig in and hold on, adding the postscript 'dig, dig, dig'. Bean judges that the troops on the ridges had no idea a withdrawal was being considered and that they were not demoralised.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the night of 25 April the divisional commanders, fearing their exhausted troops could not stand another day, persuaded Birdwood to put the question of re-embarkation to Hamilton.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 455–457"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Admiral Thursby said the troops could not be taken off before dawn, and Hamilton ordered the corps to dig in and hold on, adding the postscript ‘dig, dig, dig’.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 457–461"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 85–86"
+            "text": "Bean judges that the troops on the ridges had no idea a withdrawal was being considered and were not demoralised.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 462"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the evening of 8 August Liman gave Mustafa Kemal command of all the troops in the Anafarta section, and writes that Kemal delighted in responsibility.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 85–86"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "On the first day the slow advance of the ANZAC gave Kemal time to deploy the 19th Division on the commanding Sari Bair and Chunuk Bair ridges and contain the landing. In August a gendarmerie group under the German major Willmer delayed the inexperienced troops landed at Suvla until Ottoman reinforcements arrived, and Chunuk Bair, taken by the Wellington Regiment on 8 August, was lost to an Ottoman counter-attack two days later. Bean gives the Ottoman side of the first morning. Kemal's 57th Regiment was already mustered for a field exercise when the news came. Asked to send a single battalion against what was taken for a small landing, Kemal judged that a force heading for Hill 971 was no feint and on his own initiative threw in the whole regiment, leading it himself toward the main range.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bean gives the Ottoman side of the first morning: Kemal’s 57th Regiment was mustered for a field exercise when the news came, and Kemal, judging that a force heading for the main range was no feint, threw in the whole regiment on his own initiative.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 447–449"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "In August the inexperienced troops landed at Suvla were delayed until Ottoman reinforcements arrived, and Chunuk Bair was lost two days after its capture.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 247–250"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 83–86"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The campaign ended in an Ottoman victory and an Allied defeat; the Anzacs gained little beyond the positions taken on the first day. The withdrawal was the best-run part of the Allied effort: carried out in stages, it removed the troops with very few casualties, and Skinner calls it well planned and successfully executed. Liman confirms that the Ottoman side did not detect it: the Fifth Army was preparing an attack in force when, in fog on the night of 19–20 December, the British left the Anzac and Suvla fronts, and the Ottoman troops advancing into the empty trenches were slowed by mines and naval fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The campaign was a failure for the Allies, and the Anzacs gained little beyond the positions taken on the first day.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The withdrawal was the best-run part of the Allied effort, carried out with very few casualties, and Buchan calls it a miraculous exploit.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 380"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3,
-            "locator": "pp. 96–98"
+            "text": "Liman confirms that the Ottoman side did not detect it: the Fifth Army was preparing an attack when, in a dense fog on the night of 19–20 December, the British left the Anzac and Suvla fronts.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 96–98"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Losses were very heavy on every side, and in the summer more men were evacuated because of illness than wounds. The straits stayed closed to the Entente for the rest of the war, a key factor in the breakdown of Russia's war effort, although the campaign drew Ottoman troops away from the Caucasus front. Ottoman success encouraged Bulgaria to mobilise in September 1915. In Britain, Fisher resigned as First Sea Lord, Churchill left the government and Asquith's coalition was discredited. Victory restored the prestige of the Ottoman army and made Mustafa Kemal a national hero.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Losses were very heavy on every side, and in the summer more men were evacuated because of illness than wounds.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The campaign drew Ottoman troops away from the Caucasus front, where Russian and Ottoman soldiers fought bitterly.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Victory restored the prestige of the Ottoman army and made Mustafa Kemal a national hero, and Australia and New Zealand made 25 April their day of national remembrance.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 85–86"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Early naval bombardment, Skinner notes, only spurred the Ottoman defence before any troops landed. Amphibious operations need joint planning, clear objectives and commanders close enough to exploit fleeting chances; at Gallipoli the defenders on the high ground repeatedly recovered before the attackers could press on. The well-run evacuation shows what careful planning could achieve in the same campaign.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The naval attack only warned the defence before any troops landed, and Liman writes that the British gave him four full weeks to prepare.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 57–58"
+              },
+              {
+                "source": 5,
+                "locator": "p. 26"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Amphibious operations need joint planning, clear objectives and commanders close enough to exploit fleeting chances, and the well-run evacuation shows what careful planning could achieve in the same campaign.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 241"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 380–392"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Historians remain divided over the strategic merits of the campaign. Casualty figures vary widely because sources define a casualty differently and Ottoman figures are largely estimates, as the ANZAC Portal explains. Britannica dates the completion of the evacuation to 9 January 1916, the ANZAC Portal to 20 January. Memory diverges: in Turkey, official narratives came to centre on Atatürk and his soldiers while the roles of Esat, other officers and the empire's non-Turkish troops faded; Australia and New Zealand made 25 April their day of national remembrance, Anzac Day; and French participation was overshadowed by the Western Front. Liman von Sanders's account was prepared from notes made in Malta, where he was held after the armistice; it tells the campaign from the Fifth Army's headquarters, stresses his own dispositions and blames the delay of 8 August on a corps commander, while crediting Mustafa Kemal by name. He attributes the British decision to withdraw to Kitchener's inspection of the fronts in November. Bean's volume, the Australian official history, is drawn from the records of the Australian Imperial Force and his own notes and diaries, and ends on 4 May 1915. It differs from Liman von Sanders on the first day: Bean writes that Liman, convinced the real attack would come at Bulair, took the landing near Gaba Tepe for a feint and stayed at Bulair, handing the defence of the south to Esat Pasha, while Liman's memoir says the landings came where his staff had expected them.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Historians remain divided over the strategic merits of the campaign, and Buchan records that the experts differed even over what an evacuation would cost.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 381"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Casualty figures vary widely because sources define a casualty differently and Ottoman figures are largely estimates, as the ANZAC Portal explains.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Liman’s account tells the campaign from the Fifth Army’s headquarters, stresses his own dispositions and blames the delay of 8 August on a corps commander, while crediting Mustafa Kemal by name.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 57–98"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Liman attributes the British decision to withdraw to Kitchener’s inspection of the fronts in November, and the ANZAC Portal writes that Kitchener recommended the evacuation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 97"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bean, whose volume ends on 4 May 1915, differs from Liman on the first day: he writes that Liman, convinced the real attack would come at Bulair, stayed there and left the defence of the south to Esat Pasha, while Liman’s memoir says the landings came where his staff had expected them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 444–445"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 62–64"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Harold Allen Skinner Jr.'s 1914-1918-online article gives the Ottoman and German side, the course of operations, an analysis and the legacy in each country. Britannica gives the Allied decisions, the evacuation and the political repercussions. The ANZAC Portal of the Australian Department of Veterans' Affairs gives the plans, the landings, conditions on the peninsula, the August offensive and the evacuation from the Australian side. The memoir of Liman von Sanders, commander of the Ottoman Fifth Army, in the 1927 English translation, gives the defence from his headquarters: his dispositions, the landings of 25 April, the August battles and the evacuation. Charles Bean's first volume of the Australian official history gives the landing north of the intended place, the Ottoman response and Kemal's decision, and the night conference on re-embarkation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The ANZAC Portal of the Australian Department of Veterans’ Affairs gives the plans, the landings, conditions on the peninsula, the August offensive and the evacuation from the Australian side.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The memoir of Liman von Sanders, in the 1927 English translation, gives the defence from his headquarters, and Charles Bean’s first volume of the Australian official history gives the landing, Kemal’s decision and the night conference on re-embarkation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 57–98"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 265–462"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the naval attack, the landings, the August offensive and the evacuation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 19–40"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 205–250"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 380–392"
+              }
+            ]
           }
         ]
       }

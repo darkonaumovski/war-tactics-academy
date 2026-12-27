@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C21 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C22 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -31,11 +31,13 @@ it("converts the studies of batches C0 to C21 to sentence-level citations", () =
     "ankara",
     "arcole",
     "arsuf",
+    "aspern-essling",
     "assaye-1803",
     "atlanta-campaign",
     "austerlitz",
     "ayacucho",
     "bach-dang-1288",
+    "badajoz-1812",
     "baecula",
     "bailen-1808",
     "bibracte",
@@ -43,6 +45,7 @@ it("converts the studies of batches C0 to C21 to sentence-level citations", () =
     "boyaca",
     "breitenfeld",
     "busanpo",
+    "bussaco-torres-vedras-1810",
     "cannae",
     "carrhae",
     "castiglione",
@@ -58,6 +61,7 @@ it("converts the studies of batches C0 to C21 to sentence-level citations", () =
     "delhi-1857",
     "dien-bien-phu",
     "dyrrhachium",
+    "eckmuhl",
     "eylau",
     "fort-donelson",
     "friedland",
@@ -123,6 +127,7 @@ it("converts the studies of batches C0 to C21 to sentence-level citations", () =
     "shiloh",
     "sogdian-rock",
     "spotsylvania",
+    "talavera-1809",
     "talikota",
     "tenochtitlan-1521",
     "teutoburg",
@@ -137,6 +142,7 @@ it("converts the studies of batches C0 to C21 to sentence-level citations", () =
     "ulm",
     "vendemiaire",
     "vicksburg",
+    "wagram",
     "watling-street",
     "wilderness",
     "yarmouk",

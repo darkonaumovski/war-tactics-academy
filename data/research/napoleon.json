@@ -10635,227 +10635,531 @@
       {
         "title": "Napoleonic Wars: Austria's war of 1809 (Landshut and Eckmühl)",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/The-crisis-of-1811",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La campagne d'Autriche jusqu'à la bataille d'Aspern-Essling, avril-mai 1809 (H. Davey Wright)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/la-campagne-dautriche-jusqua-la-bataille-daspern-essling-avril-mai-1809/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Archduke Charles",
         "url": "https://www.britannica.com/biography/Archduke-Charles",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Jean-Jacques Pelet, Mémoires sur la guerre de 1809, en Allemagne, vol. 2 (Paris, 1824), in French",
         "url": "https://archive.org/details/bub_gb_y0Opw8ND4IUC",
-        "publisher": "Internet Archive (Google Books copy)"
+        "publisher": "Internet Archive (Google Books copy)",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Austria went to war in April 1809, seeing in the French army's involvement in Spain a chance to restore Habsburg rights in Germany and Italy. Since 1805 Archduke Charles had reformed the army: a Landwehr militia was raised in 1808, light infantry and skirmishing tactics were introduced, and the corps system was adopted, although only in principle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Austria went to war in 1809 while much of the French army was engaged in Spain, and Napoleon reached Paris from Spain on 23 January.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 127"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Austrian army had adopted the system of army corps, with its cadres kept full from a hundred and fifty battalions of Landwehr and home reserves.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 131–132"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "News of Austria's preparations brought Napoleon back from Spain in January 1809. His new army held a high proportion of young recruits and foreign troops, and German contingents made up nearly a third of the striking force on the Danube. Austria sent Archduke John into Italy and Archduke Ferdinand against the Duchy of Warsaw, but made its main effort on the Danube under Charles. Russia, although pledged to help France, refused to coerce Austria.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Guard was withdrawn from Spain and headed for the Danube, and the Confederation of the Rhine supplied a large share of Napoleon’s striking force.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 134"
+              }
+            ]
+          },
+          {
+            "text": "Archduke John invaded Venetia while Charles made the main Austrian effort on the Danube.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 218"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Charles had first planned to strike from Bohemia at Davout's corps around Regensburg, but, unwilling to leave Vienna uncovered, he sent most of his army by way of Linz to attack south of the Danube. Napoleon planned to hold the Austrian front with Davout while Masséna came up on its rear and cut it off from Landshut.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first Austrian plan was to debouch from Bohemia and march towards the Rhine, but Charles brought most of his army south of the Danube to the Inn.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 127"
+              },
+              {
+                "source": 5,
+                "locator": "p. 143"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon’s instructions were that if the Austrians attacked early the army should concentrate behind the Lech, with Donauwörth as its central point.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 137"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The campaign was fought in Bavaria between the Danube and the Isar, in a triangle whose apex was the confluence of the two rivers and whose sides ran down to Regensburg and Landshut. Regensburg gave the Austrians a crossing over the Danube; Eckmühl lies south of it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The campaign was fought in the country between the Danube and the Isar, between Regensburg and Landshut, with Eckmühl on the Great Laber on the road from Landshut to Regensburg.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 156"
+              },
+              {
+                "source": 5,
+                "locator": "p. 201"
+              }
+            ]
+          },
+          {
+            "text": "Pelet describes the battlefield seen from the heights of Lintach, rising gently like an amphitheatre beyond the Laber.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon's army on the Danube comprised Davout's corps around Regensburg, Lefebvre's divisions, Masséna's force and Oudinot's troops farther west, and Lannes, who was given command of the centre. The Guard, recalled from Spain, had not yet arrived. Charles commanded the main Austrian army; Hiller led its left-hand columns around Landshut. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s army comprised Davout’s corps about Regensburg, Lefebvre’s Bavarians, the Württembergers under Vandamme, Masséna and Oudinot farther west, and Lannes, just arrived from Spain, who was given command of the centre.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 164–166"
+              },
+              {
+                "source": 5,
+                "locator": "p. 183"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Charles commanded the main Austrian army, with Hiller leading the left wing towards Landshut and the Bohemian corps of Kollowrath and Bellegarde north of the Danube.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 179"
+              },
+              {
+                "source": 5,
+                "locator": "p. 183"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Charles crossed the Inn into Bavaria on 9 April (10 April in the Fondation Napoléon chronology) and reached the French outposts on the Isar only on the 15th. Commanding in Napoleon's absence, Berthier sent Davout's corps first toward Ingolstadt and then back to Regensburg, leaving the French dangerously dispersed. Napoleon reached the front on 17 April.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Wright dates the Austrian crossing of the Inn to 10 April and Linden to the 9th, and Dodge notes that Charles had not got far beyond it by the 14th.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 164"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Commanding in Napoleon’s absence, Berthier strung the army out from Augsburg to Regensburg, sending Davout to Ingolstadt and then back, Linden writes, despite his protests.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 127"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Napoleon reached Donauwörth at four in the morning of 17 April and at once began to draw the army together.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 164–165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 19 April Davout marched along the Danube across the Austrian front; his rear divisions under Friant and Saint-Hilaire were caught at Teugen-Hausen and needed hours of hard fighting to push the Austrians back. On 20 April Lannes struck the Austrian flank at Abensberg, and the Austrian army was split: Charles fell back toward Eckmühl, Hiller toward Landshut. The same day Regensburg capitulated to the Austrians. On 21 April Masséna entered Landshut too late to cut Hiller off. On 22 April Davout attacked the Austrian left at Eckmühl; Napoleon arrived in the afternoon with Lannes and fresh divisions, cuirassiers took the Austrian guns and the infantry seized the village. That night the Austrians crossed the Danube unpursued, and on 23 April Napoleon stormed Regensburg, where he was hit in the heel by a stray ball. Pelet describes the end of the day: toward seven in the evening, in the open ground before Eglofsheim, the French light cavalry and Nansouty's and Saint-Sulpice's cuirassiers met the Austrian cuirassiers and hussars covering the retreat in a night mêlée by moonlight, and the Austrian cavalry broke and was pursued toward Regensburg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 19 April Davout marched along the Danube across the Austrian front, and St. Hilaire and Friant drove the Austrians back at Teugen and Hausen by about six in the evening.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 176–177"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the 20th Napoleon and Lannes broke the Austrian centre at Abensberg and drove the left wing back towards Landshut, and the same evening the French regiment in Regensburg surrendered.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 182"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 190–193"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On the 21st Napoleon took Landshut, and the Austrian left retired towards the Inn with the loss of five thousand men, twenty-five guns and its pontoon train.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 198–199"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the 22nd Davout attacked the Austrian right about the Leuchling villages, and about one o’clock Napoleon came up the road from Landshut and Lannes turned the Austrian left across the Laber.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 201"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 209–210"
+              }
+            ]
+          },
+          {
+            "text": "Linden writes that a charge by Saint-Sulpice’s cuirassiers took the Austrian guns and let the infantry seize Eckmühl.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "Pelet describes the end of the day: towards seven in the evening the French light cavalry and the cuirassiers met the Austrian cavalry before Eglofsheim, and in a night mêlée by moonlight the Austrians were driven back towards Regensburg.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 91–93"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 211–212"
+              }
+            ]
+          },
+          {
+            "text": "On the 23rd Napoleon stormed Regensburg, and Wright records that he was hit in the heel by a stray ball.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 215"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon mistook Hiller's columns around Landshut for the mass of the Austrian army and pressed Masséna toward the Isar, so that Davout and Lefebvre were left facing the main Austrian force. Charles, reinforced after Regensburg fell, turned to attack them, but on 22 April Davout attacked first, and Napoleon marched to his support. General Pelet, who watched the battle from the heights of Lintach with Napoleon's staff and wrote from his own journal and Napoleon's correspondence, adds the decisions of the night of 21–22 April. Napoleon shifted his base from the Danube to the Lech, his line of operations from Ingolstadt to Augsburg, and turned his columns north from Landshut toward Eckmühl to envelop the enemy. Charles, believing Napoleon still on the Isar, twelve leagues away, prepared on the 22nd to attack Davout with columns that Pelet, from Stutterheim's figures, puts at about 80,000 men, but sent more than half of them toward the Danube at Abach and left Bellegarde's corps uselessly on the north bank at Hemau. When Napoleon's columns appeared, Pelet writes, Charles gave his orders too late and drew his corps up in a column parallel to the Regensburg road, more concerned to save his army than to win the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon mistook the Austrian left wing, pursued towards Landshut, for the larger part of the army, leaving Davout and Lefebvre facing Charles, which Dodge likens to his error at Jena.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 195"
+              },
+              {
+                "source": 5,
+                "locator": "p. 203"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Pelet adds that Napoleon shifted his line from the Danube to the Lech, and his line of operations from Ingolstadt to Augsburg.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 65"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Charles planned to fall on Davout’s left with three corps by way of Abach, Pelet giving Stutterheim’s total of 80,400 men, but sent more than half of them towards Abach and left Bellegarde at Hemau.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 206–207"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 71–72"
+              }
+            ]
+          },
+          {
+            "text": "When Napoleon’s columns appeared, Pelet writes, Charles gave his orders too late and drew his troops up in a column parallel to the road, concerned to save his army.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 63"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Napoleon's arrival in the rear of the Austrian left at Eckmühl decided the battle and compelled Charles to retreat. Linden credits Davout's offensive spirit and his use of the ground with fixing the Austrians until then. Pelet reports that, by what was said at the time, Lannes proposed to press on through the night to the Danube and end the war under the walls of Regensburg, and that the other marshals objected: the infantry, much of it marching up from Landshut that day, was exhausted and hungry, the army had large German contingents, night fighting was hazardous, and the Austrians had shown their resolve and could shelter behind the town's ramparts. Napoleon took the cautious course and ordered the troops to bivouac, which let the Archduke cross the Danube during the night.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon’s arrival on the Austrian left at Eckmühl decided the battle, and Linden credits Davout with fixing the Austrians until then.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 209–211"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Pelet reports that Lannes proposed to press on through the night to Regensburg and that the other marshals objected that the infantry, much of it marching from Landshut that day, was exhausted.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 94"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "For the first time, Dodge writes, Napoleon was content with a brilliant victory and did not try to destroy the enemy, and the Austrians crossed the Danube that night.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 213–214"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "A week of operations split Charles's forces into two groups north and south of the Danube. Both were able to retire toward Vienna and reunite north of it by mid-May, so the Austrian army survived as a fighting force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge counts fifteen flags, five thousand prisoners and a dozen guns taken at Eckmühl, with over six thousand Austrians killed and wounded and five thousand French lost.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 213"
+              }
+            ]
+          },
+          {
+            "text": "Charles preferred to retire to protect Vienna rather than fight in the bend of the Danube, and began his retreat at daylight on the 23rd.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 214"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The road to Vienna lay open; Hiller was defeated again at Ebelsberg on 3 May, and Vienna capitulated on 13 May. The Austrian reverse confirmed the Prussian king in his neutrality, although Prussian officers led by Ferdinand von Schill rose against the French on 28 April. Davout was later made prince of Eckmühl.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The road to Vienna lay open, Hiller was beaten again at Ebelsberg on 3 May, and the French marched on the capital.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 218"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Davout was later made prince of Eckmühl, Linden notes.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Clear intent and fast concentration can recover a position compromised by a staff failure; a corps that holds and attacks can fix the enemy until the main army arrives; a victory that splits the enemy without destroying him leaves the campaign open.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon told O’Meara that his manoeuvres at Eckmühl were the greatest he had ever made, and Dodge notes that he found the campaign begun by Berthier on false lines and quickly put it right.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 216"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A victory that splits the enemy without destroying him leaves the campaign open, and Dodge counts the failure to pursue after Eckmühl the one criticism of the campaign.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica's narrative has Napoleon reach Donauwörth on 27 April, evidently a slip for the 17th given in the Fondation Napoléon chronology; it dates Eckmühl to 22 April, while the chronology spans 21–22 April. Britannica treats both Charles's slow advance in mid-April and Napoleon's misreading of Hiller's force as lost opportunities. Casualty figures differ and are not repeated here. Pelet's memoir of 1824 is an admiring French staff officer's account: it sets out to show that Napoleon's moves at Eckmühl followed sound principles and dismisses his critics, while treating the Archduke's conduct as hard to explain. Some of its figures, such as the ratio of Austrian to French dead in the cavalry mêlée, are partisan; its value lies in the eyewitness view of the field and the orders it quotes.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge holds that Charles was overawed by Napoleon and put only fifty thousand men into contact at Eckmühl against eighty thousand.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 214"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Pelet’s memoir of 1824 is an admiring French staff officer’s account that sets out to show Napoleon’s moves followed sound principles, and it complains that Stutterheim and others arranged the Austrian dispositions to suit themselves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 49"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Casualty figures differ, and the bulletin’s hundred and ten thousand Austrians at Eckmühl is not used.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of Austria's war of 1809 gives the operational outline. H. Davey Wright's chronology for the Fondation Napoléon gives the dates, Jean Linden's study of Davout the 3rd Corps' fighting, and Britannica's biography of Archduke Charles his reforms and career. General Pelet's memoir of the 1809 campaign (in French) gives the view from Napoleon's staff: the change of base, the Archduke's dispositions, the battle seen from Lintach, the night cavalry action and the decision not to pursue.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "H. Davey Wright’s chronology for the Fondation Napoléon gives the dates and Jean Linden’s study of Davout the fighting of his corps.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "General Pelet’s memoir, in French, gives the view from Napoleon’s staff, and Dodge’s Napoleon, read for the diagram, the orders and the five days’ campaign.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 49–94"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 127–218"
+              }
+            ]
           }
         ]
       }
@@ -10920,266 +11224,495 @@
       {
         "title": "Napoleonic Wars: Aspern-Essling, Wagram and the Peace of Vienna",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/Aspern-Essling",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La bataille d'Aspern – Essling, 21-22 mai 1809 (Peter Hicks)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-bataille-daspern-essling-21-22-mai-1809/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "La bataille d'Aspern-Essling, 21-22 mai 1809 (dossier)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/bicentenaire-de-la-bataille-daspern-essling-21-22-mai-1809/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Jean Lannes, duc de Montebello",
         "url": "https://www.britannica.com/biography/Jean-Lannes-duc-de-Montebello",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Austria: Conflicts with Napoleonic France",
         "url": "https://www.britannica.com/place/Austria/Conflicts-with-Napoleonic-France",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Archduke Charles",
         "url": "https://www.britannica.com/biography/Archduke-Charles",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "La campagne d'Autriche jusqu'à la bataille d'Aspern-Essling, avril-mai 1809 (H. Davey Wright)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/chronologies/la-campagne-dautriche-jusqua-la-bataille-daspern-essling-avril-mai-1809/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Eckmühl, Charles withdrew north of the Danube while Napoleon advanced on Vienna, aiming for a decision before the Austrian forces in Italy and the Tyrol could intervene. After a fierce action at Ebelsberg on 3 May, Hiller rejoined the archduke. The French entered Vienna on 12 May but found the bridges broken and Charles's army massed on the far bank of the swollen Danube.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After Eckmühl Charles withdrew through Bohemia while Napoleon marched down the Danube, and Hiller fought a sharp action at Ebelsberg on 3 May.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 218"
+              },
+              {
+                "source": 7
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "Vienna surrendered after a bombardment, the garrison breaking the Tabor bridge as it left, and Charles reached the Bisamberg on the far bank on 15 May.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 242–243"
+              },
+              {
+                "source": 8,
+                "locator": "p. 253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Austria's government had appealed to the peoples of the monarchy to go to war in 1809, and the Tyrolese had risen against Bavarian rule in April. Napoleon needed to bring Charles's army to battle before the other Austrian armies could join it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The insurrection in the Tyrol threatened to spread into Bavaria, and Napoleon tried to raise the Hungarians against the Habsburgs with a proclamation of 15 May.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 237"
+              },
+              {
+                "source": 8,
+                "locator": "p. 250"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Dodge notes that Napoleon has been blamed for crossing too soon, before Eugène and the other corps came up, but that every day lost gave Charles time to fortify the crossings.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 244–245"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "To come to grips with Charles, Napoleon decided to cross a little below Vienna, where islands split the river into smaller channels. Charles attacked the French advance guard as soon as it was across.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Napoleon decided to cross below Vienna, where the great island of Lobau split the river, and Charles chose to let part of the French army cross and then attack it with the river at its back.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 246"
+              },
+              {
+                "source": 8,
+                "locator": "p. 255"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The crossing ran from Kaiser-Ebersdorf by way of two small islands, the Schneidergrund and the Lobgrund, to the large island of Lobau, and from there to the north bank, where the villages of Aspern and Essling stood, with Gross-Enzersdorf to the east. The Danube was swollen by melting snow and kept rising.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The crossing ran from Kaiser-Ebersdorf by way of two small islands, the Schneidergrund and the Lobgrund, to Lobau, and from there to the north bank, Hicks writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 8,
+                "locator": "p. 246"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Opposite Lobau lay the Marchfeld, a wide plain, with the stone-built villages of Aspern and Essling standing like two redoubts a mile and a half from the crossing and Gross-Enzersdorf farther east.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 254"
+              }
+            ]
+          },
+          {
+            "text": "The spring floods from the Alpine snows were higher than usual, and the river kept rising.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 247"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon had Masséna's 4th Corps, Lannes's 2nd Corps, Bessières's cavalry and the Guard; Davout's corps was to follow from Vienna. Charles commanded the Austrian main army and attacked in five columns. On the first morning the French on the north bank were heavily outnumbered; strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon crossed with Masséna’s corps, Lannes, Bessières’s cavalry and the Guard, with Davout to follow from Vienna.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 253"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Charles attacked in five columns, and Dodge puts some eighty thousand Austrians with three hundred guns against less than half that number on the first afternoon.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 252"
+              },
+              {
+                "source": 8,
+                "locator": "p. 258"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Work on the bridges began on 19 May under Napoleon's own supervision. On 20 May a ship and debris struck the bridge over the small islands, and soon afterwards the Ebersdorf bridge broke, delaying the crossing by about ten hours. Masséna crossed on 21 May; that morning Molitor's division held Aspern, Bessières's cavalry stood in the centre, and Boudet, Lannes's corps and Saint-Hilaire were around Essling.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Work on the bridges was supervised by Napoleon himself, Hicks writes, and before the crossing a ship and debris struck the bridge over the small islands and the Ebersdorf bridge broke, delaying the passage for hours.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 7
+            "text": "By noon on 20 May the bridges to Lobau were complete, and Molitor and Boudet crossed during the night.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 252"
+              },
+              {
+                "source": 8,
+                "locator": "pp. 254–255"
+              }
+            ]
+          },
+          {
+            "text": "Dodge finds no record that the villages were ordered prepared for defence, a precaution whose neglect he cannot explain.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 256"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 21 May the Austrians attacked: three columns along the river toward Aspern, one toward Essling and one east of it toward Gross-Enzersdorf. More French troops crossed overnight, and on 22 May the fighting resumed under heavy artillery fire. The bridge to the south bank was cut again, so Davout could not cross to support the army. Lannes was struck in the legs by a cannonball. The French were repulsed, and Napoleon withdrew his troops to Lobau, where he was on 23 May.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "About one o’clock on 21 May the Austrian columns came over the ridge, and Hiller and Bellegarde fell on Aspern, which was taken and retaken six times by nightfall.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 260"
+              },
+              {
+                "source": 8,
+                "locator": "p. 264"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Lannes held Essling with Boudet while his own divisions were delayed by a break in the bridge, and at nightfall Essling and half of Aspern were still in French hands.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 262"
+              },
+              {
+                "source": 8,
+                "locator": "p. 264"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Shortly after two in the morning of 22 May Charles renewed the attack on Aspern, and Napoleon sent Lannes with St. Hilaire, Oudinot and Bessières’s cavalry to break the Austrian centre.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 265–266"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "When the main bridge was carried away and ammunition could no longer come up, Napoleon suspended Lannes’s attack and drew him back between the villages.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 268–269"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Linden writes that Davout reached the bank opposite Lobau in the night with Gudin, Friant and Nansouty’s cuirassiers but could not cross when the bridge broke.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
+          },
+          {
+            "text": "Essling was taken and retaken four times, Boudet holding the granary, and towards four o’clock the French withdrew to the wood by the river and that night into Lobau.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 270"
+              },
+              {
+                "source": 8,
+                "locator": "p. 272"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon chose to cross close to Vienna by way of the islands and to fight with only part of his army across a single fragile line of bridges. When the bridge was cut on 22 May he withdrew to Lobau rather than fight on, although Davout argued for an offensive posture at the council that day. Charles chose to attack the bridgehead at once.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dodge blames Napoleon not for crossing but for failing to entrench Aspern and Essling as the first step.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 276"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "At the council that evening, Dodge writes, all the marshals were for giving up Lobau and retiring to the right bank, and Napoleon argued that the army should hold the island and cross again when ready.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 272–273"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The breaking of the bridges was the turning point: it stopped reinforcements and left the troops on the north bank to fight alone against a stronger army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "The breaking of the bridges stopped reinforcements and ammunition, and Dodge writes that the matter was in effect settled.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 268–269"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French were repulsed on 22 May with heavy losses on both sides, and neither side gained ground. The Fondation Napoléon calls it Napoleon's first setback of the campaign; Britannica's history of Austria calls it the first defeat Napoleon suffered on the field of battle. Lannes died on 31 May after a double amputation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The French were repulsed with heavy losses on both sides, and the Fondation’s dossier puts the casualties at at least forty-three thousand, with no gain to either side.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 8,
+                "locator": "pp. 274–275"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 3
+            "text": "Lannes was mortally wounded and died on 31 May of his thirteenth wound.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 272"
+              },
+              {
+                "source": 8,
+                "locator": "p. 279"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The reverse compromised Napoleon's immediate military situation and lessened his standing in Europe. A week later Andreas Hofer's Tyrolese retook Innsbruck. The Austrians did not exploit their victory, and Napoleon regrouped and defeated Charles at Wagram in July. Masséna, credited with a decisive role in the battle, was later made prince d'Essling.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Charles did not attack the island, and by 25 May the bridges were repaired.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 275"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 6
+            "text": "The dossier calls the battle Napoleon’s first reverse, and Masséna, credited with a decisive role, received the title of prince of Essling soon after Wagram.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "River crossings depend on engineering and on the bridges behind the army; an enemy who chooses the moment of contact can strike while only part of the army is across; a defeat that is not exploited can be repaired.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "River crossings depend on the bridges behind the army, and Dodge contrasts the careless crossing in May with the care of the crossing from Lobau six weeks later.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 260"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Why the Austrians did not exploit their victory is an open question; Britannica's history of Austria records only that they did not. Hicks describes a ship and debris carried on the rising river striking the bridges on 20 May; his article breaks off as it begins to list the Austrian objectives, which included sabotage, so the sources read do not show who or what broke the bridges on 22 May. The Fondation's dossier points to a debate over the myth of Lannes's last words to Napoleon. Casualty figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Napoleon wrote that the enemy was in rout when the flood broke his bridges, a claim Dodge sets against the course of the fighting.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 278"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hicks describes a ship and debris striking the bridges before the battle, and his article breaks off as it begins to list the Austrian objectives, which included sabotage, so the sources read do not show who or what broke the bridges on the second day.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Linden writes that at that council only Masséna and Davout argued for keeping an offensive spirit, against Berthier and most of the generals, where Dodge has all the marshals for retiring.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 8,
+                "locator": "pp. 272–273"
+              }
+            ]
+          },
+          {
+            "text": "Dodge rejects Berndt’s figures of ninety thousand French present and forty-two thousand killed and wounded as misleading.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 275"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's narrative of the 1809 war and its biography of Lannes give the outline. Peter Hicks's article for the Fondation Napoléon gives the bridges and the opening Austrian attack but stops there; the Fondation's dossier and H. Davey Wright's chronology add the result, and Jean Linden's study of Davout explains why the 3rd Corps could not cross.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Peter Hicks’s article gives the bridges and the opening Austrian attack, the Fondation’s dossier and H. Davey Wright’s chronology the result, and Jean Linden’s study why Davout could not cross.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 7
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, gives the crossing, the two days’ fighting and the council on Lobau.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 242–281"
+              }
+            ]
           }
         ]
       }
@@ -11244,253 +11777,504 @@
       {
         "title": "Battle of Wagram",
         "url": "https://www.britannica.com/event/Battle-of-Wagram",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "Napoleonic Wars: Aspern-Essling, Wagram and the Peace of Vienna",
         "url": "https://www.britannica.com/event/Napoleonic-Wars/Aspern-Essling",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
       },
       {
         "title": "The Battle of Wagram (timeline)",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-battle-of-wagram/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "210 years ago… the Battle of Wagram",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-battle-of-wagram/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Davout, homme de devoir. 1. Le soldat (Jean Linden, Revue du Souvenir Napoléonien 303)",
         "url": "https://www.napoleon.org/histoire-des-2-empires/articles/davout-homme-de-devoir-1-le-soldat/",
-        "publisher": "Fondation Napoléon"
+        "publisher": "Fondation Napoléon",
+        "kind": "reference"
       },
       {
         "title": "Archduke Charles",
         "url": "https://www.britannica.com/biography/Archduke-Charles",
-        "publisher": "Encyclopaedia Britannica"
+        "publisher": "Encyclopaedia Britannica",
+        "kind": "reference"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Napoleon: A History of the Art of War, vol. 3 (Boston: Houghton Mifflin, 1904)",
+        "url": "https://archive.org/details/napoleonhistoryo03dodg_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Repulsed at Aspern-Essling in May, Napoleon spent six weeks regrouping around Vienna, whose arsenals and stores he held. Eugène's victory at Raab on 14 June kept Archduke John from joining Charles in time.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After Aspern-Essling Napoleon spent six weeks regrouping around Vienna, whose arsenals and stores he held.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 283"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Eugène defeated Archduke John at Raab on 14 June, ending John’s hope of reaching Charles in time, Dodge and the Fondation’s timeline agree.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 283"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "After Aspern-Essling Napoleon needed a victory to prevent a new anti-French coalition from forming. Russia had declared war on Austria only belatedly and did little, while Britain was preparing an expedition to the Low Countries.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "North Germany and the Tyrol threatened trouble, but Napoleon reckoned that a victory at Vienna would settle them, and drew in every corps he could, Marmont from Dalmatia and Bernadotte down the Danube.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 283"
+              },
+              {
+                "source": 6,
+                "locator": "p. 289"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A British expedition landed on Walcheren on 30 July, after the battle, and laid siege to Flushing.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 333"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Napoleon decided to attack before Charles could be reinforced by Archduke John. Charles deployed along a broad front with Wagram in the centre to await the French attack; on 6 July he planned to attack in the south to cut the French off from the Danube and envelop their flank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Napoleon meant to cross in force and attack before John could join Charles, keeping Charles’s left wing from reaching out to him.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 303"
+              },
+              {
+                "source": 6,
+                "locator": "p. 306"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Charles planned on the 6th to strike the French left with Klenau and Kollowrath towards Aspern and Breitenlee, a bid to cut the French from their bridges.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 308"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought on the Marchfeld, a plain north-east of Vienna. Charles held a strong position about 10 km north of the Danube, above Deutsch-Wagram and Aderklaa, along the Russbach stream; the Russbach line was the target of Napoleon's main attack. Neusiedl stood at the eastern end of the Austrian line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought on the Marchfeld, with the Austrian army behind the Russbach on the line from Neusiedl to Wagram and out to the Bisamberg.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 293"
+              },
+              {
+                "source": 6,
+                "locator": "p. 254"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "The Russbach ran deep at the foot of the slope and was fordable at only a few places.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 303"
+              },
+              {
+                "source": 6,
+                "locator": "p. 305"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Napoleon assembled his army on and around Lobau, including the corps of Masséna, Davout, Oudinot and Bernadotte and Macdonald's troops. Charles commanded the Austrian main army, with Klenau, Kolowrat, Rosenberg and Liechtenstein among his commanders; Archduke John's army was on its way. Strengths are given in the sources but not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Napoleon had the corps of Masséna, Oudinot, Davout, Bernadotte and Eugène, with Marmont and Wrede coming up, the Guard and Bessières’s cavalry.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 296"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 300–301"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Dodge puts Charles’s army, with Klenau, Kollowrath, the grenadiers, Liechtenstein, Bellegarde, Hohenzollern and Rosenberg, at a hundred and forty thousand men with four hundred and fifty guns.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 302"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Napoleon built strong bridges and had them patrolled against sabotage. He feinted a repeat of the Aspern crossing, and Charles fortified the north bank expecting an attack there. On the night of 4–5 July, in a violent storm and under artillery cover, Oudinot, Davout and Masséna crossed from the south-eastern corner of the island, below Essling, and by morning several corps were on the north bank.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Bertrand built a bridge of sixty arches across the main stream, and the bridges were protected by a stockade against floating hulks.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 292–293"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 30 June Masséna threw a bridge at the old Essling crossing as a feint, and Charles fortified the north bank expecting the attack there.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 295"
+              },
+              {
+                "source": 6,
+                "locator": "p. 298"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the dark and stormy night of 4–5 July Oudinot, Davout and Masséna crossed from the south-eastern corner of the island under a continuous cannonade, and by morning the army was across.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 297–298"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Charles withdrew to his position on the Russbach heights. On the evening of 5 July Napoleon hastily attacked the thinly stretched line; Dupas's and then Bernadotte's troops briefly broke into Wagram but were driven back. At dawn on 6 July Rosenberg attacked Davout on the French right, while in the south Klenau marched on Aspern and Kolowrat toward Breitenlee to cut the French off from the Danube. Napoleon reinforced the south, and Masséna marched back toward Aspern under fire to block Klenau. Davout's divisions took Neusiedl and reached the plateau, Macdonald's reserves crashed into Liechtenstein's line, and a final assault split the Austrian centre. Archduke John appeared in the late afternoon, when Charles's army was already retreating, and was easily driven off.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At six on the evening of the 5th Napoleon attacked the Russbach line; Bernadotte’s Saxons forced their way into the edge of Wagram but were driven back, and each side lost some four thousand men.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 304–306"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At dawn on the 6th Rosenberg fell on Davout, while Klenau and Kollowrath drove in Masséna on the left and threatened the bridges.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 304"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 308–309"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Napoleon galloped to the left, threw in Bessières’s cavalry and massed about a hundred guns under Lauriston to stop the Austrian advance.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 311–312"
+              }
+            ]
+          },
+          {
+            "text": "Davout took Neusiedl and wheeled onto the plateau, Macdonald’s column was launched towards Süssenbrunn, and Oudinot and Eugène pressed forward to Wagram.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 314–316"
+              }
+            ]
+          },
+          {
+            "text": "Archduke John appeared late in the afternoon and withdrew on learning that the battle was lost.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Napoleon's decision to cross at an unexpected point after a feint, with the bridges secured, reversed the failure at Aspern. On 6 July he held the south while Davout turned the Austrian left, and, according to Linden, launched the general offensive when the smoke showed Davout on the plateau. Charles's plan to strike the French left toward the Danube was hampered by slow subordinates and by John's late arrival.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Napoleon’s choice to cross at an unexpected point after a feint, with the bridges secured, reversed the failure at Aspern.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 298–300"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Watching Davout, he told Macdonald’s aide that the battle was won when the fire of Davout’s troops advanced beyond Neusiedl, and Linden writes that he launched the general offensive when the smoke showed Davout on the plateau.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 316"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Charles’s plan was hampered by his subordinates’ slow response and by John’s late arrival, the timeline says.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Davout's advance onto the plateau at Neusiedl turned the battle. The Fondation Napoléon credits Boudet's gunnery, Masséna's skill and Davout's tenacity with the victory.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Dodge holds that Neusiedl was the tactical and strategic key of the field and that its capture before John arrived decided the battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 322"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Fondation’s close-up credits Boudet’s gunnery, Masséna’s skill and Davout’s tenacity with the victory.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Charles was forced to retreat on 6 July but withdrew in good order toward the Thaya, and the French were slow to pursue. After a last engagement at Znaim on 10–11 July, Napoleon granted an armistice on 12 July.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Charles gave up the field in good order, and Dodge puts the Austrian loss at nearly twenty-five thousand men and the French at no less, each army taking some seven thousand prisoners.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 319"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "After the fighting at Znaim an armistice was concluded.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 326–327"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Peace of Vienna, signed at Schönbrunn on 14 October 1809, cost Austria Salzburg and the Innviertel to Bavaria, its coastal provinces and most of Carinthia and Carniola to Napoleon, and West Galicia to the Duchy of Warsaw; it also had to pay an indemnity and reduce its army. Charles retired that year and took no further part in the wars.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Peace was signed on 14 October, and Austria was to pay an indemnity of eighty-five million francs.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 335"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Dodge judges the anti-Russian flavour of the Treaty of Vienna a grave error, since it led Alexander to suspect that Napoleon would one day restore Poland.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 335"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Preparation and engineering turned a failed crossing into a successful one; massed artillery and very large armies made the battle one of attrition; an army that withdraws in good order can deny the victor a decisive result.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Preparation and engineering turned a failed crossing into a successful one, and Dodge contrasts the care of the Lobau crossing with the carelessness of May.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 300"
+              },
+              {
+                "source": 6,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "An army that withdraws in good order can deny the victor a decisive result, and Dodge notes that Napoleon did not pursue, as he would have in his old form.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 319"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica judges that the French performance showed the decline of the army from the veteran force of 1805, while the Austrians gave a good account of themselves. The Fondation Napoléon presents Wagram as the largest battle fought until then and as war on a new scale. Its pages date the battle 4–6 or 5–6 July, and Britannica places the armistice four days after the battle in one article and on 12 July in another. Casualty figures differ and are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Dodge credits Charles with outfighting the French on the 5th and with showing himself a master tactician on the morning of the 6th.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 306"
+              },
+              {
+                "source": 6,
+                "locator": "p. 310"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Fondation’s close-up presents Wagram as the largest battle fought until then and as war on a new level.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A panic among the camp followers on the evening of the 6th, Dodge writes, testified to a lack of discipline in the French army.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 318"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Napoleon’s anger at Bernadotte’s order of the day praising his Saxons led to his recall, and Napoleon wrote that he had nearly lost him the battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 330"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica's article on the battle and its narrative of the 1809 war give the outline; the Fondation Napoléon's timeline and close-up give the crossing and the second day, and Jean Linden's study of Davout the fighting on the French right.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fondation Napoléon’s timeline and close-up give the crossing and the second day, and Jean Linden’s study of Davout the fighting on the French right.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dodge’s Napoleon, read for the diagram, gives the preparations on Lobau, the two days and the peace.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 283–335"
+              }
+            ]
           }
         ]
       }
@@ -11581,208 +12365,524 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "Wellesley returned to Lisbon in April 1809, drove Soult out of Oporto in May, and then, with the news that Napoleon had been checked at Aspern, decided to march into Spain with Cuesta's Spanish army against Victor, who stood near Talavera covering Madrid with King Joseph behind him. Hicks calls the campaign the final act of Britain's attempt to give Spain direct military help with troops from Portugal.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After driving Soult from Oporto, Wellesley decided, with the news of Aspern, to march into Spain with Cuesta’s army against Victor, who covered Madrid with King Joseph behind him.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Hicks calls the campaign the final act of Britain’s attempt to give Spain direct military help with troops from Portugal.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The plan depended on Spanish co-operation: Cuesta was to cover the pass of Baños on the left flank, the Spanish authorities to supply provisions, and Venegas's army to threaten Madrid from the south. The 1911 Britannica says none of these arrangements was carried out, and that the rest of the campaign turned on that. Napoleon, writing from Austria, had placed the corps of Ney and Mortier under Soult and told him to fall on Wellesley's flank and rear if he advanced by the Tagus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The plan depended on Spanish co-operation: Cuesta was to hold the pass of Baños, the Spanish authorities to supply provisions, and Venegas to threaten Madrid from the south.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
+          },
+          {
+            "text": "The 1911 Britannica says that none of these arrangements was carried out and that the rest of the campaign turned on that.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
+          },
+          {
+            "text": "Napoleon, writing from Austria, had placed the corps of Ney and Mortier under Soult and told him to fall on Wellesley’s flank and rear if he advanced by the Tagus.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wellesley and Cuesta moved against Victor and toward Madrid, while Wilson and Venegas were to keep Joseph occupied near the capital. Joseph and Jourdan wanted to protect the capital. Oman says that on the morning of 28 July Jourdan argued for standing on the defensive until Soult's march on the allied rear forced them to withdraw, while Victor insisted on attacking; news that Venegas was approaching Madrid, and that Soult could not arrive for days, decided Joseph to fight. Jourdan's memoirs, written in the third person, give his advice in full. After reconnoitring on the 28th he told Joseph that the position, defended by a superior army, was unassailable from the front; it could have been turned by the valley north of the hill if the army had moved there by night without warning, but the two attacks had alerted Wellesley; and a defeat would force a retreat over roads impassable to wheels, giving up Madrid. He advised waiting until Soult's march forced the British to separate from the Spaniards. Victor answered that he would take the hill with his three divisions if the 4th Corps attacked the centre, and that if he failed they should give up making war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Oman writes that on the morning of 28 July Jourdan argued for standing on the defensive until Soult’s march on the allied rear forced the allies to withdraw, while Victor insisted on attacking.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 527–528"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Jourdan’s memoirs give his advice in full: the position, held by a superior army, seemed to him unassailable from the front, and a defeat would force a retreat that gave up Madrid.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 258"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Victor answered that he would take the hill with his three divisions if the 4th Corps attacked the centre, Jourdan writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The allied line ran for nearly three miles north from the town of Talavera on the Tagus. Its southern two-thirds lay in flat ground covered with olive groves and gardens, behind the shallow bed of the Portiña brook. Its northern end was the Cerro de Medellín, the highest ground near Talavera, facing the lower Cerro de Cascajal across the Portiña ravine; north of it a narrow valley separated the hill from the Sierra de Segurilla. Oman calls the Medellín the key of the position.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "The allied line ran north from the town of Talavera on the Tagus, its southern part in flat ground behind the stony bed of the Portiña, a brook almost dry in summer.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 507"
+              }
+            ]
+          },
+          {
+            "text": "Its northern end was the Cerro de Medellín, separated from the Sierra de Segurilla by a valley only half a mile broad.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 507–508"
+              }
+            ]
+          },
+          {
+            "text": "Oman calls the Medellín the key of the position.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 542"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The British held the northern part of the line, with Hill's division on the Cerro de Medellín, Sherbrooke's in the centre and Campbell's next to the Spaniards; Cuesta's army held the town and the enclosed ground beside it. The French were commanded by King Joseph, advised by Marshal Jourdan, with Victor's 1st Corps, Sébastiani's 4th Corps and the reserve. Oman counts the allies as somewhat more numerous overall, but the British alone as far fewer than the French; the figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "The British held the northern part of the line, with Hill’s division on the Medellín, Sherbrooke’s in the centre and Campbell’s next to the Spaniards, while Cuesta’s army held the town and the enclosed ground beside it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 507–511"
+              }
+            ]
+          },
+          {
+            "text": "The French were commanded by King Joseph, advised by Jourdan, with Victor’s 1st Corps, Sébastiani’s 4th Corps and the reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 527"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 253–258"
+              }
+            ]
+          },
+          {
+            "text": "Oman counts the allies as somewhat more numerous overall but the British alone as far fewer than the French.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 507–558"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wellesley placed the Spanish army behind walls and enclosures, where Oman says it would be safer than in the open, and took the open ground and the hill for the British. On the evening of 27 July Hill's two brigades had halted half a mile behind the crest of the Medellín, which was held only by pickets and the brigade of the King's German Legion on its slopes. During a French cannonade that evening, four Spanish battalions fired a volley at an enemy still far off, broke and fled to the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Wellesley placed the Spanish army behind walls and enclosures and took the open ground and the hill for the British.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 507–511"
+              }
+            ]
+          },
+          {
+            "text": "On the evening of 27 July Hill’s two brigades had halted half a mile behind the crest of the Medellín.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 511"
+              }
+            ]
+          },
+          {
+            "text": "During a French cannonade that evening four Spanish battalions fired at an enemy still far off, broke and fled to the rear, Oman writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 513–514"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At about nine on the evening of 27 July Victor, without the King's leave, sent Ruffin's division against the Medellín in the dark. One regiment surprised the German brigade and reached the crest, but Hill led Richard Stewart's brigade up and drove it off; of the other two regiments, one lost its way in the dark and the other was held up in the ravine. A second attack at dawn on the 28th also failed. In the afternoon the French attacked along the whole front: Leval's division against Campbell, Sébastiani and Lapisse against Sherbrooke, while Ruffin and part of Villatte's division tried to turn the hill by the northern valley. Jourdan adds that Leval's German division, meant to stand back in echelon on the left, went too far forward in the olive groves and vineyards and was engaged prematurely, losing guns whose horses had been killed, a loss that, he writes, was unpardonably hidden from the King. He denies that the French renewed the night attack of the 27th, as the British and Spanish reports said, attributing the firing at two in the morning to a false alarm. At dawn on the 29th the 1st and 4th Corps withdrew to the Alberche without the King's order, Victor and Sébastiani each claiming that the other had given way first.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "About nine on the evening of the 27th Victor, without the King’s leave, sent Ruffin’s division against the Medellín in the dark, and Hill led Richard Stewart’s brigade up to drive it off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 513–518"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "A second attack at dawn on the 28th also failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 520–522"
+              }
+            ]
+          },
+          {
+            "text": "In the afternoon the French attacked along the whole front, Leval against Campbell, Sébastiani and Lapisse against Sherbrooke, while Ruffin tried to turn the hill by the northern valley.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 530–545"
+              }
+            ]
+          },
+          {
+            "text": "Jourdan adds that Leval’s German division went too far forward in the olive groves and was engaged prematurely.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–263"
+              }
+            ]
+          },
+          {
+            "text": "He attributes the firing at two in the morning to a false alarm, denying that the French renewed the night attack.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 256"
+              }
+            ]
+          },
+          {
+            "text": "At dawn on the 29th the 1st and 4th Corps withdrew to the Alberche without the King’s order.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wellesley chose a defensive position where his allies could fight behind cover, and during the afternoon watched the French dispositions from the Medellín, sending cavalry to the head of the northern valley and asking Cuesta for help; Cuesta lent him a division and heavy guns. On the French side Victor's insistence on attacking, against Jourdan's advice, decided the battle. Oman judges that Joseph and Jourdan gave way partly from fear of what the Emperor would say if they refused. Jourdan writes that Joseph knew that if he followed Jourdan's advice Victor would tell the Emperor a brilliant victory had been thrown away, and that the arrival of a letter from Soult, saying his army would not be assembled at Plasencia until 3–5 August, together with Venegas's threat to Toledo and Madrid, decided him to fight. Once the battle was decided, Victor did not attack the hill with three divisions as he had promised: he sent Ruffin into the northern valley, placed Villatte at its mouth, and left Lapisse to attack the hill alone. Jourdan also blames Victor for halting the cavalry at Alcabón on 26 July, when the beaten Spanish advanced guard could have been routed.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Wellesley chose a defensive position where his allies could fight behind cover, and Cuesta lent him a division and heavy guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 532"
+              },
+              {
+                "source": 0,
+                "locator": "p. 545"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Oman judges that Joseph and Jourdan gave way to Victor partly from fear of what the Emperor would say if battle were refused.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 528"
+              }
+            ]
+          },
+          {
+            "text": "Jourdan writes that a letter from Soult saying his army would not be assembled at Plasencia for some days, together with Venegas’s threat to Madrid, decided Joseph to fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–263"
+              }
+            ]
+          },
+          {
+            "text": "Once the battle was decided, he adds, Victor did not attack the hill with three divisions as he had promised.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 258–263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Sherbrooke's division held its fire until the French were close, broke their first line with one volley and charged, but then pursued far beyond the Portiña, until the French reserves drove it back. Wellesley had foreseen the danger and sent the 1/48th down from the Medellín; it stood firm while the broken brigades rallied behind it, and the French attack in the centre came to a standstill. Lapisse was killed. Campbell's division, by contrast, beat Leval twice and stopped its men before they ran too far.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Sherbrooke’s division broke the French first line with one volley and charged, but pursued far beyond the Portiña until the French reserves drove it back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 538–540"
+              }
+            ]
+          },
+          {
+            "text": "Wellesley sent the 1/48th down from the Medellín, and it stood firm while the broken brigades rallied behind it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 542"
+              }
+            ]
+          },
+          {
+            "text": "Lapisse was killed trying to urge on his men to a final advance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 543"
+              },
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
+          },
+          {
+            "text": "Campbell’s division beat Leval twice, and Oman counts the seventeen guns of Leval’s division taken by Campbell and the Spanish cavalry the only trophies on either side.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 533–536"
+              },
+              {
+                "source": 0,
+                "locator": "p. 556"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The French attacks failed and they fell back toward Madrid. The 1911 Britannica says the British had fought half-starved for want of supplies. Hicks writes that because Wellesley and Cuesta could not work together the victory was at best flawed and at worst pyrrhic, with very heavy losses. The French command hid the loss of guns from Napoleon: Oman follows the correspondence in which Joseph first denied that any had been lost. Jourdan gives the French losses as 944 killed, 6,294 wounded and 150 prisoners or missing, among them General Lapisse. He records that the artillery commander Sénarmont at first admitted only two guns left behind, against Wellesley's claim of seventeen, and raised the figure to eight only when Napoleon, who had read the British report, threatened an inquiry.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The French attacks failed and they fell back towards Madrid, and the 1911 Britannica says the British had fought half-starved for want of supplies.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Hicks writes that because Wellesley and Cuesta could not work together the victory was at best flawed and at worst Pyrrhic, with very heavy losses.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Jourdan gives the French losses as 944 killed, 6,294 wounded and 150 prisoners or missing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 263"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He records that the artillery commander Sénarmont at first admitted only two guns abandoned, against Wellesley’s claim of seventeen, and Oman follows Joseph’s denial that any had been lost.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 263"
+              },
+              {
+                "source": 0,
+                "locator": "p. 664"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Wellesley then learned that Soult, with three corps, had come through the pass of Baños unopposed and was across his line of retreat, while Cuesta was abandoning Talavera. He escaped south across the Tagus at Arzobispo and fell back toward Portugal. He was made Viscount Wellington, and Britannica says that after Talavera he fortified himself in the country around Lisbon, behind the Lines of Torres Vedras. The 1911 Britannica adds that from then on he refused large joint operations with Spanish armies not under his own command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Wellesley then learned that three French corps had come through the pass of Baños unopposed and that Cuesta was abandoning Talavera, and he escaped south across the Tagus at Arzobispo.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He was made Baron Douro and Viscount Wellington for the campaign.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1911 Britannica adds that after Talavera he refused large joint operations with Spanish armies not under his own command.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Talavera shows a coalition battle won on the field and lost in the campaign. A strong defensive position and steady infantry beat superior numbers, but the plan rested on allies who did not carry out their parts, and the army that won had to retreat. Wellesley drew the lesson in his conduct of the rest of the war.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "Talavera shows a coalition battle won on the field and lost in the campaign: steady infantry beat superior numbers, but the plan rested on allies who did not carry out their parts.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "How far the victory counted is disputed. Britannica calls it short-lived; Hicks, writing for the Fondation Napoléon, says its long-term result for British policy in Spain was nil. The 1911 Britannica stresses Spanish failures, and Oman, while recording the panic of the 27th, also credits a Spanish cavalry charge and Cuesta's loan of troops. On the French side, Oman shows Joseph's and Sébastiani's reports concealing the loss of guns, so the French official account of the battle has to be read with care. Jourdan's memoirs, by the King's chief of staff, defend Joseph and himself and blame Victor: for the night attack made without orders, for the broken promise on the 28th and for the unordered retreat. Jourdan argues that the allies, having held their ground, could claim the day but not the great victory they proclaimed, since they had to retreat within days and leave their wounded.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Hicks says the victory’s long-term result for British policy in Spain was nil.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1911 Britannica stresses Spanish failures, while Oman, recording the panic of the 27th, also credits the Spanish cavalry with a share of the guns taken.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              },
+              {
+                "source": 0,
+                "locator": "p. 556"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Oman shows Joseph’s reports concealing the loss of guns, so the French official account has to be read with care.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 664"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 507–558"
-          },
-          {
-            "source": 4
+            "text": "Jourdan’s memoirs, by the King’s chief of staff, defend Joseph and himself and blame Victor for the night attack, the broken promise and the unordered retreat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 253–265"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's second volume gives the battle in detail, from British, Spanish and French accounts. The 1911 Britannica article by Charles Walker Robinson gives the campaign and its consequences, and Britannica's current article its place in the war. Peter Hicks's article for the Fondation Napoléon sets Talavera in British politics of 1809. Marshal Jourdan's memoirs of the war in Spain (in French) give the French command's view: the forces, the council of war on the 28th, Victor's conduct, the French losses and the concealment of the lost guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 507–558"
+            "text": "Oman’s second volume gives the battle in detail from British, Spanish and French accounts, and the 1911 Britannica the campaign and its consequences.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 507–558"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 92"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Peter Hicks’s article sets Talavera in British politics of 1809, and Jourdan’s memoirs give the French command’s view.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 253–265"
+              }
+            ]
           }
         ]
       }
@@ -11868,275 +12968,515 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Wagram Napoleon sent large reinforcements to Spain. Masséna, with the corps of Ney, Junot and Reynier, was to invade Portugal from the north while Soult conquered Andalusia. In the summer of 1810 Masséna took the frontier fortresses of Ciudad Rodrigo and Almeida. Wellington, made a viscount after Talavera, had meanwhile fallen back to Portugal and had begun, in secret, to fortify the hills north of Lisbon: the Lines of Torres Vedras.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After Wagram Napoleon sent large reinforcements to Spain, and Masséna, with the corps of Ney, Junot and Reynier, was to operate from Salamanca against Portugal.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "In the summer of 1810 Masséna took the frontier fortresses of Ciudad Rodrigo and Almeida, while Wellington, falling back into Portugal, had begun in secret to fortify the hills north of Lisbon, the Lines of Torres Vedras.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 341–348"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The 1911 Britannica notes that a party in Parliament was urging the withdrawal of the British army, and that any reverse would strengthen it, so Wellington's policy was cautious and defensive. Oman shows that he meant to defeat the invasion with the Lines and by stripping the country in front of the enemy, not by fighting in the open. The people of the threatened districts were ordered to leave their homes and take or destroy their food, and the Portuguese militia and the armed peasantry of the Ordenança harassed the French foragers and closed the roads behind them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The 1911 Britannica notes that a party in Parliament was urging the withdrawal of the British army, so that Wellington’s policy was cautious and defensive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 390–418"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 341–358"
+            "text": "Oman shows that he meant to defeat the invasion with the Lines and by stripping the country in front of the enemy, while the Portuguese militia and the armed peasantry of the Ordenança harassed the French foragers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 341–348"
+              },
+              {
+                "source": 0,
+                "locator": "p. 353"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Masséna's orders were to take Lisbon and drive the British out of Portugal. When Ney suggested turning aside against Oporto, Masséna answered that the Emperor had ordered him to Lisbon, not Oporto. Wellington's aim was to bring the invader to a stop in front of Lisbon and let hunger finish the campaign. Bussaco was an opportunity he took when Masséna came straight at a strong position; Oman says it was never part of his design to fight the French in open country.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Masséna’s orders were to take Lisbon and drive the British out of Portugal, and when Ney suggested turning aside against Oporto he answered that the Emperor had sent him to Lisbon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 345–346"
+              },
+              {
+                "source": 0,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 390–418"
+            "text": "Wellington’s aim was to bring the invader to a stop in front of Lisbon and let hunger finish the campaign, and Bussaco was an opportunity he took when Masséna came straight at a strong position.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 341–358"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Masséna took the mountain road by Viseu, which Wellington called one of the worst in Portugal, and it led him to the Serra de Bussaco north of Coimbra. Oman describes a single bare ridge of heather and rock, about nine miles long, running from the Mondego to the Serra de Alcoba and crossed near the convent of Bussaco by the main road to Coimbra. Its steep face hid nothing from observers on top, its centre was broad enough to move troops along, and a track behind the crest let them shift out of sight. Further south, the Lines used two ranges of hills across the Lisbon peninsula from the Atlantic to the Tagus.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 341–358"
+            "text": "Masséna took the mountain road by Viseu, which Wellington called one of the worst in Portugal, and it led him to the Serra de Bussaco north of Coimbra.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 352"
+              },
+              {
+                "source": 4,
+                "locator": "p. 104"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Oman describes a single bare ridge some nine miles long, crossed near the convent of Bussaco by the main road to Coimbra, with a track behind the crest by which troops could move out of sight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 357–360"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 419–436"
+            "text": "Farther south the Lines used two ranges of hills across the Lisbon peninsula from the Atlantic to the Tagus.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 408–415"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Masséna's Army of Portugal had three corps, under Reynier (2nd), Ney (6th) and Junot (8th), with Montbrun's reserve cavalry; Oman notes the ill feeling between Masséna and Ney. Wellington's army was British and Portuguese, with Portuguese brigades inside most divisions; the 1911 Britannica says nearly half of it was Portuguese. Behind it stood the Portuguese militia and the Ordenança. The figures for the two armies differ between the sources and are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Masséna’s Army of Portugal had the corps of Reynier, Ney and Junot with Montbrun’s cavalry, and Oman notes the ill feeling between Masséna and Ney.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 358"
+              },
+              {
+                "source": 0,
+                "locator": "p. 365"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The 1911 Britannica puts the French at about sixty thousand and the allies at about fifty thousand, of whom nearly half were Portuguese.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wellington spread his divisions along the whole ridge: Hill above the Mondego on the right, then Leith, Picton at the pass of San Antonio de Cantaro, Spencer on the highest ground, Pack below the convent, Craufurd's Light Division forward on the main road above the village of Sula, and Cole on the left, with the reserves near the convent. Masséna came up only on the afternoon of the 26th. He ordered two separate corps attacks: Reynier first, at the pass, and Ney with two divisions along and beside the main road once Reynier held the crest, with Junot in reserve.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Wellington spread his divisions along the whole ridge, Hill above the Mondego, then Leith, Picton at the pass of San Antonio de Cantaro, Spencer, Pack below the convent, Craufurd’s Light Division forward above Sula, and Cole on the left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 356–364"
+              }
+            ]
+          },
+          {
+            "text": "Masséna ordered two separate corps attacks, Reynier first at the pass and Ney along the main road once Reynier held the crest, with Junot in reserve.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 365–369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At dawn on 27 September, in mist, Merle's division climbed into a gap in Picton's line and reached the crest, where the 88th, a wing of the 45th and Portuguese battalions drove it down. Foy's brigade then gained the summit further south and broke the Portuguese in front of it, until Leith brought Barnes's brigade along the rear track and threw it off. On the main road Loison's division climbed past Sula into the fire of Craufurd's hidden battalions and was routed, and Marchand's was held by Pack's Portuguese and the guns. Masséna then turned the ridge by a track to the north; Wellington fell back through Coimbra and entered the Lines on 10–11 October. Masséna reconnoitred them on 14 October, did not attack, and withdrew to Santarém in mid-November. In Marbot's account Reynier's men reached the crest after an hour's climb and met a hidden line of British infantry that fired at fifteen paces and charged; Reynier then sent Foy's and Sarrut's brigades into a second attack that met the same fate. Ney, ordered to attack at the same time, did not move until half past eight and sent in his divisions without cohesion; General Simon fell wounded among the guns he had taken and was captured.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "At dawn on 27 September, in mist, Merle’s division climbed into a gap in Picton’s line and reached the crest, where the 88th and Wallace’s charge drove it down.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 370–374"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 390–418"
+            "text": "Foy’s brigade then gained the summit farther south until Leith brought Barnes’s brigade along the rear track and threw it off.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 374–376"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 437–481"
+            "text": "On the main road Loison’s division climbed past Sula into the fire of Craufurd’s hidden battalions and was routed, and Marchand’s was held by Pack’s Portuguese and the guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 378–384"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In Marbot’s account Reynier’s men met a hitherto unseen line of British infantry that fired at fifteen paces and charged.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 115"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Masséna then turned the ridge by a track to the north, and Wellington fell back through Coimbra and entered the Lines.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 391–399"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 408–409"
+              }
+            ]
+          },
+          {
+            "text": "A skirmish at Sobral on 14 October showed Masséna what lay before him, and he did not attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 414–415"
+              }
+            ]
+          },
+          {
+            "text": "In mid-November he withdrew to the country around Santarém.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 449–452"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Masséna chose a frontal assault. Oman records that his chief of staff and his artillery commander spoke against it, and that he replied that Wellington at last seemed willing to fight and he meant to take the chance. After the repulse he sent his cavalry to find a way round, which it should have done earlier. Wellington, seeing the French march north on the 28th, did not attack the corps left in front of him or race them to the far end of the pass, but retreated as planned. Before the Lines, Masséna held a council at Alemquer: Junot wanted to attack, Ney and Reynier did not, and he sent Foy to Paris to ask for reinforcements. Marbot, then on Masséna's staff, gives a sharply different version of the decision to attack. He writes that Ney and Reynier, after two days at the foot of the ridge, urged a frontal attack, Ney writing that if he were in command he would attack without a moment's hesitation, and that Masséna, without reconnoitring, rode back to Mortágua for the night. On the way Marbot and other staff officers persuaded him that the ridge might be turned, and they found a monk who described a good road round the allied left to Boialva; but Masséna's aide Pelet, who had seen no pass through his telescope, dissuaded him, and in the morning Ney, Reynier and Pelet pressed for the attack and Masséna gave way. Marbot blames the six days' halt at Viseu, partly on the comfort of a woman travelling with Masséna.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Masséna chose a frontal assault, and Oman records that his chief of staff spoke against it and that he replied that Wellington at last seemed willing to fight.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 390–418"
+            "text": "Wellington, seeing the French march north on the 28th, did not race them to the far end of the pass but retreated as planned.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 391–399"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 437–481"
+            "text": "Before the Lines Masséna held a council at which Junot wanted to attack and Ney and Reynier did not, and he sent Foy to Paris for reinforcements.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 442–447"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Marbot, then on Masséna’s staff, writes that Ney and Reynier urged a frontal attack and that Masséna rode back to Mortágua for the night without reconnoitring.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 106–110"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On the way, he says, the staff found a monk who described a road round the allied left to Boialva, but Pelet dissuaded Masséna, and in the morning he gave way to the marshals.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 110–112"
+              }
+            ]
+          },
+          {
+            "text": "Marbot blames the halt at Viseu, partly on the comfort of a woman travelling with Masséna.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 104–106"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The battle turned on two counter-attacks made at the moment the French reached the crest, exhausted and disordered: Wallace's charge against Merle and Craufurd's volley and charge against Loison. Oman judges that the position, with its hidden road behind the crest and its open view of every French movement, beat Reynier rather than numbers. The campaign turned at Sobral on 14 October, where a skirmish in front of the Lines showed Masséna what lay before him. Pelet, his aide-de-camp, wrote that the army was too weak to attack them, and that even if it broke through it could not take Lisbon.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "The battle turned on counter-attacks made as the French reached the crest, exhausted and disordered: Wallace’s against Merle and Craufurd’s volley and charge against Loison.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 372–374"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 380–382"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 437–481"
+            "text": "Oman judges that the position, with its hidden road behind the crest, beat Reynier rather than numbers.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 386–388"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "At Bussaco the French attacks were beaten off with heavy losses, especially among their officers, while few of Wellington's battalions were engaged. The Lines then stopped the invasion without a general assault. Masséna stayed before them until his men were living on scraps of maize, and in November withdrew to the country around Santarém, still in Portugal. The Fondation Napoléon's biography says the French army, worn out by marching through a deliberately devastated country, had to give up forcing the Lines and went back to Spain, which it did in the spring of 1811. Marbot puts the French losses at more than 5,000 men, including about 250 officers, and the British admitted losses at 2,300. He describes the next morning, when Ney and Reynier, who had answered for victory, loudly blamed Masséna and proposed abandoning Portugal, and Masséna refused.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "At Bussaco the French were beaten off with heavy losses, especially among their officers, and Marbot puts them at more than five thousand men, including two hundred and fifty officers, against two thousand three hundred admitted by the British.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 387–388"
+              },
+              {
+                "source": 4,
+                "locator": "p. 117"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 437–481"
+            "text": "The Lines then stopped the invasion without a general assault, and Masséna stayed before them until his men were living on scraps of maize.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 463"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The Fondation’s biography of Wellington says the French army, worn out by marching through a deliberately devastated country, had to give up forcing the Lines.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Britannica's biography says that Masséna's evacuation of Portugal in 1811 justified Wellington's defensive, scorched-earth policy and confirmed his soldiers' trust in him. Oman notes that after Bussaco Masséna took no more risks of the kind, having learned to respect his enemy, and he quotes Napoleon, talking with Foy, praising Wellington's systematic devastation of the country and turning to a war of attrition in Portugal. The cost fell on the Portuguese. Most of the people of Coimbra were forced to leave in two days, and Oman records burned villages, peasants killed, and the torture and hanging of French stragglers that Wellington forbade but could not prevent.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Oman notes that after Bussaco Masséna took no more risks of the kind, having learned to respect his enemy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 388"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "He quotes Napoleon, talking with Foy, praising Wellington’s systematic devastation of the country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 467"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 437–481"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 390–418"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 341–358"
+            "text": "The cost fell on the Portuguese: most of the people of Coimbra were forced to leave within two days, and Oman records burned villages and the hanging of French stragglers that Wellington forbade but could not prevent.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 401"
+              },
+              {
+                "source": 0,
+                "locator": "p. 406"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 454–457"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Bussaco and Torres Vedras show a defence in depth planned a year ahead: a fortified line built in secret, a country emptied in front of it, and a strong position on the way, used only because the enemy chose to attack it. Masséna's errors were of information and attitude. He kept his cavalry massed instead of exploring, trusted inaccurate maps, and underrated an army he had never fought. Wellington's success rested on refusing every battle that did not suit the plan, and on a civilian population made to bear the price.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 390–418"
-          },
-          {
-            "source": 0,
-            "locator": "pp. 359–389"
-          },
-          {
-            "source": 2
+            "text": "Bussaco and Torres Vedras show a defence planned a year ahead: a fortified line built in secret, a country emptied in front of it, and a strong position on the way, used only because the enemy chose to attack it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 341–358"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Napier wrote that Ney could have attacked on the evening of 25 September, when much of Wellington's army was not yet in line; Oman rejects this, using D'Urban's diary written that night and a note of Ney's dated the 26th. Picton's officers held that Leith only beat off a late, minor attack; Oman, from Reynier's and Foy's own accounts, concludes that Foy's column was a separate and more dangerous attack, defeated by Leith alone. On the turning march, the 1911 Britannica says Sardão was left unoccupied by an error, while Oman says Trant's militia did reach it and fled at the first shot, and that Wellington never meant to fight for the pass. Marbot's memoirs, published long after the events, are the French staff officer's case against Masséna's lieutenants, and in part against Masséna. His claim that the British would have withdrawn without fighting if attacked a day earlier, because some of their best troops were still across the Mondego, echoes the view of Napier that Oman rejects; his loss figures are his own. He calls Bussaco a political battle, fought by Wellington to answer the Parliament that wanted the army withdrawn.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 341–358"
+            "text": "Napier wrote that Ney could have attacked on the evening of 25 September, and Oman rejects this from D’Urban’s diary written that night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 357"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 359–389"
+            "text": "Picton’s officers held that Leith only beat off a minor attack, and Oman concludes from Reynier’s and Foy’s accounts that Foy’s column was a separate and more dangerous attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 388–389"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 390–418"
+            "text": "On the turning march, the 1911 Britannica says Sardão was left unoccupied by an error, while Oman says Trant’s militia reached it and fled at the first shot.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 394–399"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "Marbot’s memoirs are the staff officer’s case against Masséna’s lieutenants, and his claim that the British would have withdrawn if attacked a day earlier echoes the view of Napier that Oman rejects.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 117"
+              },
+              {
+                "source": 0,
+                "locator": "p. 357"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's third volume gives the advance, the battle, the retreat, the Lines and Masséna's stay before them in five chapters, from British diaries and French archives. The 1911 Britannica article by Charles Walker Robinson gives the campaign in outline. Elizabeth Longford's biography of Wellington in Britannica and Guillaume de Bertier de Sauvigny's in the Fondation Napoléon's Dictionnaire Napoléon place it in his career. The memoirs of Baron de Marbot, in A. J. Butler's English translation, give the view from Masséna's staff: the delay at Viseu, the argument over a frontal attack, the road that might have turned the ridge, the battle and its aftermath.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 341–481"
+            "text": "Oman’s third volume gives the advance, the battle, the retreat and the Lines from British diaries and French archives, and the 1911 Britannica the campaign in outline.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 341–481"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 93"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Bertier de Sauvigny’s biography places the campaign in Wellington’s career, and Marbot’s memoirs give the view from Masséna’s staff.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 104–118"
+              }
+            ]
           }
         ]
       }
@@ -12217,220 +13557,498 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "Badajoz, the Spanish fortress on the Guadiana facing the Portuguese frontier, had been taken by Soult in 1811. Its governor, General Armand Philippon, then beat off a siege by Beresford and another by Wellington. In January 1812 Wellington stormed Ciudad Rodrigo, the northern gate into Spain, and at once turned south. He kept a large army on the frontier of Leon until the last moment and stayed at his old headquarters at Freneda until 5 March, so that Marmont should believe his attention was still in the north, while his divisions marched one by one towards Elvas. Badajoz was invested in the middle of March.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "pp. 1754–1755"
+            "text": "Badajoz, the Spanish fortress on the Guadiana facing the Portuguese frontier, had been taken by Soult in 1811, and its governor, General Armand Philippon, then beat off two allied sieges.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1754–1755"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 217–219"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 217–219"
+            "text": "In January 1812 Wellington stormed Ciudad Rodrigo and at once turned south, staying at his old headquarters at Freneda until 5 March so that Marmont should believe his attention was still in the north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Badajoz was invested in the middle of March.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 226"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "With Ciudad Rodrigo and Badajoz the allies would hold, in the 1911 Britannica's phrase, the two great gates into Spain. Oman stresses that Napoleon's own orders had sent Marmont raiding into central Portugal instead of joining Soult. Wellington disregarded that raid: as long as the two French armies stayed apart, he did not much fear either. But by early April Soult was over the Sierra Morena with every man he could gather from Andalusia, and if he came close, part of the besieging army would have to march away to join the covering force under Hill. The siege was a race against that approach.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "With Ciudad Rodrigo and Badajoz the allies would hold, in the 1911 Britannica’s phrase, the two main gates into Spain.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 242–243"
+            "text": "Oman stresses that Napoleon’s own orders had sent Marmont raiding into northern Beira instead of joining Soult.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 223"
+              }
+            ]
+          },
+          {
+            "text": "By early April Soult was coming up from Andalusia, and the siege was a race against his approach.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 229"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 242–243"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Wellington meant to take Badajoz before Soult, or Soult and Marmont together, could relieve it. Philippon's task was to hold out until they came. Lamare, his chief engineer, writes that the garrison knew further resistance would not save it, yet resolved to sacrifice everything rather than ask to capitulate, and to make the enemy pay for the place with the blood of his best soldiers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 242–243"
+            "text": "Wellington meant to take Badajoz before Soult, or Soult and Marmont together, could relieve it, and Philippon’s task was to hold out until they came.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 242–243"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 245–246"
+            "text": "Lamare, his chief engineer, writes that the garrison resolved to sacrifice everything rather than ask to capitulate, and to make the enemy pay for the place with the blood of his best soldiers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 245–246"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The town stands on the left bank of the Guadiana, with its castle on a height above the river and the fort of San Cristóbal on the far bank. Since 1811 the defenders had dammed the Rivillas stream below the castle, flooding the ground in front of the San Pedro and Trinidad bastions and cutting a narrow wet ditch at the foot of the Trinidad; they had built up the old breach, strengthened outworks such as the Picurina fort, the San Roque lunette and the Pardaleras, and driven mines under the glacis of the southern bastions. A French sergeant-major of sappers revealed the mines to the besiegers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 233–235"
+            "text": "The town stands on the left bank of the Guadiana, with its castle on a height above the river and the fort of San Cristóbal on the far bank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 233–234"
+              }
+            ]
+          },
+          {
+            "text": "The defenders had dammed the Rivillas stream below the castle, flooding the ground in front of the bastions, and had strengthened San Cristóbal and the outworks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 234"
+              }
+            ]
+          },
+          {
+            "text": "A French sergeant-major of sappers revealed to the besiegers the mines driven under the glacis of the southern bastions.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 235"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Wellington brought most of his Anglo-Portuguese army south, with Hill covering the siege towards Mérida. His siege train came from Lisbon, with guns from the fleet, but he had very few engineer officers and no trained sappers or miners. Philippon's garrison was made up of French battalions, a Hesse-Darmstadt regiment and a Spanish detachment; Marabel Matos counts the Hessians as a quarter of the garrison, veterans of the Prussian campaigns and of the war in Spain since its beginning. Lamare directed the engineering of the defence. Figures for both sides are left out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 219–225"
+            "text": "Wellington brought most of his Anglo-Portuguese army south, with Hill covering the siege, and his siege train came from Lisbon complete even to pontoons.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 218–224"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 262–263"
+            "text": "He had very few engineer officers and no trained sappers or miners.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 225"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 1754"
+            "text": "Philippon’s garrison was made up of French battalions, a Hesse-Darmstadt regiment and a Spanish detachment, and Marabel Matos counts the Hessians as a quarter of it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 219–225"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1754"
+              }
+            ]
+          },
+          {
+            "text": "Lamare directed the engineering of the defence.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 262–263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Wellington attacked from the south-east. The first parallel was opened on a night of tempestuous rain near the Picurina, which had to be taken before the Trinidad and Santa Maria bastions behind it could be battered. Rain flooded the trenches and swelled the inundation. The Picurina was stormed on the night of 25 March, and breaching batteries were built in its gorge under fire from three bastions, the castle and San Cristóbal.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 236–241"
+            "text": "Wellington attacked from the south-east, opening the first parallel on a night of tempestuous rain near the Picurina, which had to be taken before the bastions behind it could be battered.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 236–239"
+              }
+            ]
+          },
+          {
+            "text": "The Picurina was stormed on the night of 25 March by Kempt and five hundred men, and breaching batteries were built in its gorge.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 239–241"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The breaching batteries opened on 30 and 31 March. Attempts to burst the dam failed, so the breaches could be approached only on a narrow front between the inundation and the Pardaleras slope. On 5 April the breaches in the Trinidad and Santa Maria were practicable, but the garrison was building retrenchments behind them, and Wellington put off the storm for a day while a third breach was opened in the curtain between them. The assault, fixed for 7.30 on 6 April, was delayed until ten. At the breaches the French fired mines and powder barrels in the ditch, and the Light and 4th Divisions spent two hours in repeated, disordered attacks against sword-blade chevaux de frise and musketry before Wellington recalled them. Meanwhile Picton's 3rd Division escaladed the castle, and Walker's brigade of Leith's 5th Division escaladed the river bastion of San Vicente and swept along the ramparts to the rear of the breaches, where the French main body surrendered. Philippon withdrew to San Cristóbal and surrendered at dawn.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 241–255"
+            "text": "Attempts to burst the dam failed, so the breaches could be approached only on a narrow front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 241–245"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 246–253"
+            "text": "A few hours’ battering on the 6th made a third breach in the curtain, and the storm was ordered for half past seven that evening.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 243"
+              }
+            ]
+          },
+          {
+            "text": "The assault was put off until ten, and at the breaches the Light and 4th Divisions spent two hours in repeated attacks against mines, chevaux de frise and musketry before Wellington recalled them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 246–251"
+              }
+            ]
+          },
+          {
+            "text": "Meanwhile Picton’s 3rd Division escaladed the castle, and Walker’s brigade of the 5th Division escaladed the bastion of San Vicente and swept along the ramparts to the rear of the breaches.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–254"
+              }
+            ]
+          },
+          {
+            "text": "Philippon withdrew to San Cristóbal and surrendered at dawn.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 254–255"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 250–253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wellington ordered the storm before the counterscarp had been blown in, because Soult was coming. In a letter to Lord Liverpool, printed by Oman, he blamed the lack of trained sappers and miners: without them he could not approach the place, and once the third breach was made he had either to storm or give up, knowing that he would lose his best officers and men; he called it a cruel situation. Picton asked to try an escalade of the castle, arguing that the garrison would strip it to defend the breaches, and Leith was allowed at the last moment to try San Vicente; Oman observes that these afterthoughts, not the main design, saved the night. Philippon's decision was to refuse terms. Lamare complains that Wellington never summoned the governor, as the custom of war required, because English pride had been wounded by the two earlier sieges.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 244–245, 255–256"
+            "text": "Wellington ordered the storm before the counterscarp had been blown in, because Soult was coming.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 244–245"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 245–246"
+            "text": "In a letter to Lord Liverpool, printed by Oman, he blamed the lack of trained sappers and miners and called it a cruel situation, certain as he was to lose his best officers and men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 255–256"
+              }
+            ]
+          },
+          {
+            "text": "Picton asked to try an escalade of the castle, and Leith was allowed at the last moment to try San Vicente, and Oman observes that these afterthoughts saved the night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 244–245"
+              },
+              {
+                "source": 0,
+                "locator": "p. 255"
+              }
+            ]
+          },
+          {
+            "text": "Lamare complains that Wellington never summoned the governor, as the custom of war required.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 245–246"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The town fell to the escalades, not the breaches. Leith Hay of the 5th Division, quoted by Oman, judged that if Wellington had relied on the breaches alone the town would not have been taken; Picton's capture of the castle, with the garrison's reserve of food and ammunition, made its fall certain, and Walker's sweep along the ramparts ended the fighting. Lamare, from inside, describes the news of the castle reaching the governor just after a false alarm, the reserve sent to retake it arriving too late, and the loss of the castle, which the garrison regarded as its last refuge, suddenly shaking the morale of some officers, after which disorder began.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 251–255"
+            "text": "The town fell to the escalades, not the breaches, and Oman quotes Leith Hay judging that the breaches alone would not have taken it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 251–255"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 250–253"
+            "text": "Lamare describes the loss of the castle, which the garrison regarded as its last refuge, shaking the morale of some officers, after which disorder began.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 250–253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Badajoz was taken, with Soult's pontoon train inside it, and the garrison became prisoners. The losses at the breaches were terrible; Oman and the 1911 Britannica give figures, which are left out here. Philippon was sent to England as a prisoner of war; Marabel Matos records that he broke his parole and escaped to France in June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Badajoz was taken, with Soult’s pontoon train inside it, and the garrison became prisoners.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 250–255"
+              },
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 250–255"
-          },
-          {
-            "source": 3,
-            "locator": "p. 1755"
+            "text": "Philippon was sent to England as a prisoner of war, and Marabel Matos records that he broke his parole and escaped to France.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1755"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The stormers sacked the town. Oman describes looting that was general and systematic, and rape and killing that were deplorably common, in a city of an allied nation, and he rejects the excuses offered at the time, that the troops had an old grudge from 1809 and that the patriotic inhabitants had already fled. Wellington's order that the plunder should cease was issued late on 7 April, after fifteen or eighteen hours of it; Power's Portuguese brigade was sent in and a gallows was set up in the cathedral square, and, as Oman quotes Napier, “the tumult rather subsided than was quelled.” Within three weeks of Wellington's letter the government began turning the Royal Military Artificers into a corps of sappers and miners, too late for Burgos. Strategically, the fall of Badajoz opened the way to the Salamanca campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 256–264"
+            "text": "The stormers sacked the town, and Oman describes looting that was general and systematic, and rape and killing that were deplorably common, in a city of an allied nation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 256–264"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Power’s Portuguese brigade was sent in and a gallows set up in the cathedral square, and Oman quotes Napier that the tumult rather subsided than was quelled.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 264"
+              }
+            ]
+          },
+          {
+            "text": "With both fortresses taken, the allies held the two gates into Spain for the campaign of 1812.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Badajoz shows a commander known for husbanding his army paying heavily to save time, and blaming the price on means his country had never given him. It also shows the value of redundancy in an assault: the plan's main thrust failed, and two subsidiary attacks added late decided the night. And it shows a cost no order controlled: the sack of an allied town by troops whose officers could not or would not stop them, and whose commander ordered a halt only late the following day.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 255–264"
+            "text": "Badajoz shows a commander known for husbanding his army paying heavily to save time, and blaming the price on means his country had never given him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 255–256"
+              }
+            ]
+          },
+          {
+            "text": "It also shows the value of redundancy in an assault: the main thrust failed, and two subsidiary attacks added late decided the night.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 255"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Oman dates the assault to the night of 6 April; the 1911 Britannica to the night of the 7th. The loss of the castle became a dispute among the defeated. Marabel Matos shows that Philippon's report of July 1812 blamed the Hessian garrison of the castle, that Lamare's first journal, written as a prisoner in Lisbon, said only that Hessians and a few French held it, and that his later editions hardened the charge: the 1825 Relation, the one read here, says the Hessian colonel sent no word to the governor and showed an English officer the gate, and calls the castle's fall the result of a lack of vigilance or pusillanimity. Marabel Matos argues that this was a calumny that Spanish historians took over from a 1930s translation of the 1825 text. Oman says instead that Picton had calculated that the castle would be thinly held, and it was. On the sack, Oman sets out the old convention that a garrison which refused to surrender after a practicable breach forfeited quarter and the town its property, quotes Wellington's letter of 1820 to Canning defending that rule, and still calls the sack an outburst of ruffianism, not retribution. Lamare also faults the assault itself, delivered before the counterscarp was overturned. Figures for losses differ between the sources and are left out.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The 1911 Britannica dates the assault to the night of the 7th, while Oman has the 6th.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              },
+              {
+                "source": 0,
+                "locator": "p. 243"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 1754–1759"
+            "text": "Marabel Matos shows that Philippon’s report blamed the Hessian garrison of the castle and that Lamare’s later editions hardened the charge, and he argues that it was a calumny later taken over by Spanish historians.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1754–1759"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 249–252"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 249–252"
+            "text": "On the sack, Oman sets out the old convention that a garrison refusing to surrender after a practicable breach forfeited quarter, quotes Wellington’s letter of 1820 to Canning defending it, and still calls the sack an outburst of ruffianism.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 257"
+              },
+              {
+                "source": 0,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 245–261"
+            "text": "Lamare also faults the assault itself, delivered before the counterscarp was overturned.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 249–252"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Oman's fifth volume gives the siege and the storm in two chapters, built from the engineers' journals, the memoirs of officers from every attacking division and the French accounts, with a section on the sack. The 1911 Britannica article by Charles Walker Robinson places the siege in the campaign of 1812. Lamare's Relation, read in French in its 1825 edition, is the defenders' account by their chief engineer. Marabel Matos's article, in Spanish, examines the French reports on the defence and the place of the Hesse-Darmstadt regiment in it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 217–264"
+            "text": "Oman’s fifth volume gives the siege and the storm from the engineers’ journals and the memoirs of officers of every attacking division, with a section on the sack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 217–264"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2,
-            "locator": "pp. 245–253"
-          },
-          {
-            "source": 3
+            "text": "The 1911 Britannica places the siege in the campaign of 1812, Lamare’s Relation gives the defenders’ account, and Marabel Matos examines the French reports on the defence.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "vol. 21, p. 94"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 245–253"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 1754–1759"
+              }
+            ]
           }
         ]
       }

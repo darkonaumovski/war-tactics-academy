@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C24 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C25 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -63,6 +63,7 @@ it("converts the studies of batches C0 to C24 to sentence-level citations", () =
     "danghangpo",
     "dara",
     "delhi-1857",
+    "dennewitz",
     "dien-bien-phu",
     "dresden",
     "dyrrhachium",
@@ -79,6 +80,7 @@ it("converts the studies of batches C0 to C24 to sentence-level citations", () =
     "hakata-bay-1281",
     "haldighati",
     "halicarnassus-334-bce",
+    "hanau",
     "hansan-island",
     "hastings",
     "hattin",
@@ -93,7 +95,10 @@ it("converts the studies of batches C0 to C24 to sentence-level citations", () =
     "jerusalem-70",
     "karnal",
     "katzbach",
+    "la-rothiere",
     "lake-trasimene",
+    "laon",
+    "leipzig",
     "leuthen",
     "lodi",
     "lutzen-1813",
@@ -135,6 +140,7 @@ it("converts the studies of batches C0 to C24 to sentence-level citations", () =
     "sedan",
     "sekigahara",
     "shiloh",
+    "six-days-campaign",
     "smolensk-1812",
     "sogdian-rock",
     "spotsylvania",

@@ -4168,230 +4168,571 @@
         "title": "Reinhard Scheer, Germany's High Sea Fleet in the World War (London: Cassell, 1920)",
         "url": "https://archive.org/details/germanyshighsea00schegoog",
         "publisher": "Internet Archive (Google Books copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa03buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "When war broke out, most people expected a decisive battle in the North Sea. Instead both fleets stayed on the defensive for fear of losing important parts of their forces. Britain's Grand Fleet established a distant blockade that cut Germany off from the Atlantic, stopping ships bound for German ports and seizing raw materials and food, and Germany retaliated against shipping bound for Britain. The German High Seas Fleet could not challenge the larger Grand Fleet without risking severe losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "From the opening of the war British seamen hoped to meet the German High Sea Fleet in battle on the open sea, but the German fleet made only occasional excursions from the mine-strewn waters around Heligoland.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 32–33"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Britain’s Royal Navy guarded the North Sea and stopped ships bound for German ports, seizing raw materials and food, and Germany retaliated against shipping bound for Britain.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The German hope was to wear down the superior British strength by attrition or some happy accident, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "For the Royal Navy, command of the sea was paramount, and so long as the German fleet stayed in port that command was secure; the British welcomed battle on the open sea but not in German home waters, with their submarines and torpedo boats. The Germans hoped to whittle the Grand Fleet down piece by piece. In January 1916 Vice Admiral Reinhard Scheer replaced the cautious Admiral Hugo von Pohl at the head of the High Seas Fleet and sought a more offensive policy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "For Jellicoe the Grand Fleet, so long as it kept the sea, already fulfilled its purpose, and its crippling would mean the loss of the main Allied armoury, so he meant to bring the enemy to battle only on his own terms.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 34–35"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Scheer hoped to destroy a portion of the British fleet isolated from the rest, for German public opinion demanded some proof of naval activity once the submarine campaign had languished.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 34"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 133–135"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Scheer meant to lure out and destroy part of the Grand Fleet. Hipper's battlecruisers would steam north toward the Norwegian coast to draw Beatty's battlecruiser force into pursuit, while the High Seas Fleet, following about 80 kilometres behind, closed in to destroy it before Jellicoe's main fleet could arrive from Scapa Flow; submarines were placed in strategic positions. The British aimed to bring the German fleet to battle on the open sea, where they believed their numbers and firepower would tell. Scheer's own account shows that the sortie began as a different plan. His order of 18 May 1916 was for cruisers to bombard Sunderland to compel the British to send out forces, with the High Seas Fleet south of the Dogger Bank and sixteen U-boats, besides boats from Flanders, waiting off the British bases. That advance needed long-range airship reconnaissance, and when the weather kept the airships grounded day after day he decided on 30 May to strike toward the Skagerrak instead, where the Jutland coast gave cover; the cruisers were to show themselves off Norway so that the British would hear of them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The German High Sea Fleet hoped to weaken the Royal Navy by an ambush, luring out Beatty’s battlecruisers and Jellicoe’s Grand Fleet and destroying Beatty’s force before Jellicoe’s arrived.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Scheer’s own account shows that the sortie began as a different plan: cruisers were to bombard Sunderland to call out British forces, with sixteen U-boats and boats from Flanders waiting off the British bases.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 134–135"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "When the weather kept the airships needed for reconnaissance grounded, he struck toward the Skagerrak instead, with the cruisers to show themselves off Norway so that the British would hear of them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 135"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought in the North Sea near the Skagerrak, about 97 kilometres off the west coast of Jutland in Denmark. It began on a clear, calm afternoon, but visibility worsened through the evening, with mist and smoke over the sea. The German minefields off Horns Reef offered the High Seas Fleet a way home.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The German fleet sailed north a hundred miles or so off the Jutland coast, and the battle was fought in the North Sea off Denmark.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 34"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The sea was dead calm in the afternoon under a light haze, but visibility worsened through the evening, with mist and smoke over the water.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 35"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 43–44"
+              }
+            ]
+          },
+          {
+            "text": "The German minefields off Horns Reef offered the High Sea Fleet a way home.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 159"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Admiral Sir John Jellicoe commanded the Grand Fleet, with Vice Admiral Sir David Beatty's battlecruisers and the attached 5th Battle Squadron as its scouting force. Scheer commanded the High Seas Fleet, with Vice Admiral Franz von Hipper's battlecruisers scouting ahead. The British fleet was considerably larger. It was the only time the two fleets of dreadnought battleships met in battle. Scheer took the old pre-dreadnought battleships of Squadron II with him, though they could not stand against dreadnoughts; he writes that their crews would have felt bitterly disappointed to be left behind, and admits that his own former connection with the squadron weighed with him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Admiral Sir John Jellicoe commanded the Grand Fleet, with Vice-Admiral Sir David Beatty’s battle cruisers and the 5th Battle Squadron as its scouting force.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 33–34"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Scheer commanded the High Sea Fleet, with fifteen dreadnoughts and six older vessels, and Hipper’s five battle cruisers scouted ahead.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Imperial War Museums counts two hundred and fifty ships and around a hundred thousand men, the only time the two fleets of dreadnought battleships came to blows.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Scheer took the old battleships of Squadron II with him, though they could not stand against dreadnoughts, and admits that his former connection with the squadron weighed with him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 133–134"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The German signal of 30 May to put the plan into operation was intercepted by British listening stations; its exact details were not understood, but its wide distribution showed that a large sortie was coming, and by 10.30 that evening the whole Grand Fleet was at sea, before the German scouting group had left the Jade. On the 31st, because the German flagship's call sign was still being heard from Jade Bay, Jellicoe believed that the High Seas Fleet was still in port; he did not know that the call sign was routinely transferred ashore when the fleet sailed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The British were warned by their codebreakers and put both forces to sea early, Imperial War Museums writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Beatty, having completed his sweep south, turned north about 2 p.m. on 31 May to rejoin Jellicoe, his light cruisers screening ahead.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Light cruisers sent to investigate a Danish steamer met at about 2.20 p.m. on 31 May. In the battlecruiser action that followed, Indefatigable and Queen Mary blew up. When Goodenough's light cruisers sighted the High Seas Fleet, Beatty turned north and drew the Germans toward Jellicoe. At about 6.15 p.m. Jellicoe deployed his fleet across the German line of advance, crossing the German 'T'; Hood's flagship Invincible blew up. Scheer escaped with a 180-degree turn, ran into the Grand Fleet again, and turned away a second time behind a massed attack by his battlecruisers and torpedo boats. In the night his fleet crossed astern of the British battleships and reached the Horns Reef minefields early on 1 June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "At 2.20 p.m. the Galatea signalled enemy vessels to the east, and Beatty turned towards Hipper.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 35"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "In the battle-cruiser action that followed, Indefatigable and Queen Mary blew up, both when German shells hit their magazines.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 37"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "At 4.38 the Southampton reported the German battle fleet ahead, and Beatty swung north to lead the combined German fleets towards Jellicoe.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 38–39"
+              }
+            ]
+          },
+          {
+            "text": "About 6.15 Jellicoe deployed his fleet across the German line of advance, and Hood’s flagship Invincible blew up.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 41–42"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "About 7.15, when the main German torpedo attack came, Jellicoe turned away, and Scheer turned well to starboard, so that contact between the battle fleets was lost.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 45"
+              }
+            ]
+          },
+          {
+            "text": "In the night the German fleet slipped past the British, losing ships to the light craft, and reached Horns Reef early on 1 June.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 46"
+              },
+              {
+                "source": 4,
+                "locator": "p. 159"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Britannica calls Jellicoe's deployment, ordered seconds after he learned where the German fleet was, the most vital decision of the battle. His turn away from the German torpedo attack, because he overrated its danger, let the fleets separate when the High Seas Fleet was most vulnerable, and he avoided a night action because of the Grand Fleet's weakness in night fighting. Scheer's turn-aways, relying on the seamanship of his captains, and his readiness to sacrifice battlecruisers and torpedo boats to cover the second one, saved his fleet. Scheer gives his reasons for the second turn toward the British line. It was too early to break away under cover of night; holding his course would have looked like a retreat and forced him to sacrifice any damaged ships at the rear. He chose to force a second clash by a determined advance, which he expected to surprise Jellicoe, upset his plans and make it easier to break loose in the dark, and he hoped also to save the crew of the crippled Wiesbaden. After the third turn he ordered the fleet to make for Horns Reef by the shortest route, holding its course against every attack, so as to keep his freedom of decision for the next morning.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "At 3.30 Beatty chose to engage closely and hang on even after Hipper joined Scheer, rather than fight a half-hearted running battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 36"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Jellicoe turned away from the German torpedo attack, which he regarded as the most serious danger, and refused a night action in a sea swarming with torpedo craft.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 45"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 49–50"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Scheer gives his reasons for the second turn toward the British line: it was too early to break away under cover of night, and holding his course would have looked like a retreat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 155–156"
+              }
+            ]
+          },
+          {
+            "text": "After the third turn he ordered the fleet to make for Horns Reef by the shortest route and to keep that course against every attack.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 159"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The crisis came at about 7.15 p.m., when Scheer's battlecruisers and torpedo boats charged to cover his second turn-away and Jellicoe turned his battleships away from the torpedoes; the battle fleets did not meet again. In the night the Admiralty failed to tell Jellicoe that Scheer had asked for airship reconnaissance off Horns Reef at dawn, and erroneous signals and misunderstandings let the German fleet slip past.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The crisis came at about 7.15, when the German destroyers attacked and Jellicoe turned his battleships away from the torpedoes; the battle fleets did not meet again.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 45"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By nine the whole British fleet lay between Scheer and his ports, a situation which, but for fog and night, would have meant his destruction, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The British lost more ships and men; Britannica calls it the bloodiest day in British naval history, and the German press published the figures in triumph. Yet the balance of power in the North Sea was unchanged: the British still dominated it, and the Grand Fleet was ready for action again the next day. Epkenhans concludes that even if Jutland is called a German tactical victory, it did not change the strategic situation. Scheer put German losses at about 2,400 killed and estimated the British at over 7,000. He writes that the Naval Staff withheld the news that Lützow had sunk, not at his request, and that the secrecy gave the impression that the success had been enlarged.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The British lost fourteen ships and over 6,000 men, the Germans eleven ships and over 2,500, Imperial War Museums writes, and the British fleet was ready for action again the next day.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–48"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Scheer put German losses at 2,400 killed and estimated the British at over 7,000, and wrote that the Naval Staff suppressed the news of the Lützow’s loss, not at his request.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 167–168"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "Buchan judges that Germany’s strategic intention signally failed, for the British fleet held the sea and the blockade was drawn tighter than ever.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The German fleet never again seriously challenged British control of the North Sea, and the blockade, which the Imperial War Museums say contributed to Germany's defeat in 1918, continued. Scheer put to sea again in August 1916 to lure the Grand Fleet into a submarine trap, but both fleets turned back. Scheer and Falkenhayn doubted that submarine warfare restricted out of regard for the United States could do decisive damage, and early in 1917 Germany decided to wage unrestricted submarine warfare from 1 February. Scheer's report to the Kaiser of 4 July 1916 drew the strategic conclusion himself: the fleet would be ready again by mid-August, but even the most successful battle would not force Britain to make peace, and a victorious end to the war could come only from crushing British economic life by U-boat warfare against commerce, which he urged should not be waged in too lenient a form.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The German fleet never again seriously challenged British control of the North Sea, and the blockade, which Imperial War Museums says contributed to Germany’s defeat in 1918, continued.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 49"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Scheer’s report to the Kaiser of 4 July 1916 drew the strategic conclusion himself: even the most successful battle would not compel Britain to make peace, and victory could come only from crushing British economic life by U-boat warfare against commerce.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 168–169"
+              },
+              {
+                "source": 4,
+                "locator": "p. 177"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Germany began unrestricted U-boat warfare on 1 February 1917.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 194"
+              },
+              {
+                "source": 4,
+                "locator": "p. 197"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Intelligence gathered but misread or not passed on can waste an advantage: the British learned of the sortie in time, then misjudged where the German fleet was and missed the clue to its route home. The loss of three battlecruisers to exploding magazines showed the cost of weaknesses in design and ammunition handling, and Britannica adds that the German ships were well built and the British shells poor. A fleet whose loss would mean losing command of the sea may accept a smaller result rather than risk everything.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The loss of three battle cruisers to exploding magazines showed the cost of weaknesses in design and ammunition handling.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 37"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 41–42"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A fleet whose loss would mean losing command of the sea may accept a smaller result rather than risk everything, as Buchan says Jellicoe’s trusteeship required.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 35"
+              },
+              {
+                "source": 5,
+                "locator": "p. 50"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Who won has been argued since 1916. The Germans claimed victory on the losses; the Imperial War Museums and Epkenhans stress that the battle confirmed British naval dominance and did not change the strategic situation. In Germany the battle became a myth, with streets named after it and a Skagerrak Day that faded only in the mid-1960s; in Britain it was seen as a missed chance to annihilate the enemy. The sources give different numbers for the ships engaged. Scheer's memoir, which he says keeps strictly to his official report, is the defeated fleet's commander arguing his case: it praises the German ships and gunnery, credits the battleships' heavy guns with most of the British losses, and charges Jellicoe with exaggerating German losses. Yet his own report to the Kaiser conceded that no battle at sea could decide the war.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Who won has been argued since 1916: the Germans claimed victory on the losses, while Imperial War Museums and Buchan stress that the battle confirmed British naval dominance.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–49"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Buchan sets out the disputed points, Jellicoe’s deployment, his turn away from the torpedoes and his refusal of a night battle, and finds expert opinion with him on the first and third and evenly balanced on the second.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 49–50"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He asks whether Jutland was fought in the Trafalgar tradition, and grants that the destruction of the High Sea Fleet would have been of incalculable value to the Allies.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 50"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Scheer’s memoir, which he says keeps strictly to his official report, is the defeated fleet’s commander arguing his case, and charges Jellicoe with exaggerating German losses, yet his report to the Kaiser conceded that no battle at sea could decide the war.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 135"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 168–169"
+              }
+            ]
+          },
+          {
+            "text": "The sources give different numbers for the ships engaged and the losses.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 48"
+              },
+              {
+                "source": 4,
+                "locator": "p. 168"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Imperial War Museums give the overview, the blockade and the result. Britannica gives the plans, the intelligence and the course of the battle in detail. Michael Epkenhans's 1914-1918-online article gives the German side, the question of who won and the German myth. Dennis Showalter's Britannica account of 1916 gives the German debate over submarine warfare that followed. Reinhard Scheer's memoir gives the German plan and its change, his reasons for the turns and the night course for Horns Reef, the losses as he counted them and his report to the Kaiser.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Imperial War Museums gives the overview, the blockade and the result.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the battle-cruiser action, the deployment, the night and the dispute that followed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 32–50"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Reinhard Scheer’s memoir gives the German plan and its change, his reasons for the turns and the night course for Horns Reef, the losses as he counted them and his report to the Kaiser.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 133–177"
+              }
+            ]
           }
         ]
       }
@@ -4484,230 +4825,575 @@
         "title": "Sir Douglas Haig's Despatches (December 1915–April 1919), ed. J. H. Boraston (London: J. M. Dent, 1919)",
         "url": "https://archive.org/details/sirdouglashaigsd00haiguoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa03buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Fighting had come to Picardy in 1914, and trench lines formed along the Somme during the race to the sea. The British relieved the French north of the river in the summer of 1915 and inherited German positions that had been heavily strengthened. For 1916 the Allies planned a 'Big Push' to coincide with Russian and Italian attacks; the British wanted to attack in Belgium, but the French insisted on the Somme, where the two armies met.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After failing in 1914–15 to break the muddy stalemate, the Allies planned a ‘Big Push’ on the Western Front for 1916, to coincide with Russian and Italian attacks, and the plan was settled at Chantilly in February.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 155"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The British wanted to attack in Belgium, but the French demanded an operation where the two armies met, on a front of about forty kilometres on the Somme.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Picardy, Buchan writes, was an old cockpit of war, a rolling tableland crossed by the Somme and the Ancre.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 152–153"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Somme was the Anglo-French part of a general Allied offensive meant to overstretch and wear down the Central Powers. When the Germans attacked at Verdun on 21 February, the plan shrank and so did the French share, leaving the British the main role; the attack was launched earlier than planned to help the French. As the senior partner, the French had to be accommodated. Haig's despatch of 23 December 1916 explains the timing from his side: he wanted to delay the attack as long as possible, because his armies were growing and many officers and men were still far from fully trained, but the pressure at Verdun and the Austrian offensive in the Trentino led him and Joffre to agree that it should not be put off beyond the end of June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "When the Germans attacked at Verdun, the British launched their attack earlier than planned to help their ally, and the French share of the operation shrank.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The French were the senior partner in the alliance, so Haig had to accommodate their views.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Haig’s despatch says he wanted to delay the attack while his armies grew and trained, but that he and Joffre agreed it should not be put off beyond the end of June.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 19–20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Haig hoped for a breakthrough: the Fourth Army would break in at the centre, the Reserve Army with cavalry would exploit any gap, and the cavalry was to ride through to Bapaume on the first morning. Rawlinson favoured more modest 'bite-and-hold' attacks and had little confidence in a breakthrough; Britannica describes the resulting plan as a compromise suited neither to a swift penetration nor to a siege attack. The despatch states the object of the offensive as threefold: to relieve the pressure on Verdun, to stop any further transfer of German troops from the Western Front, and to wear down the forces opposed to the Allies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig’s plan had the Fourth Army break through in the centre, with the Reserve Army and its cavalry to exploit the gap and roll up the German line.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Rawlinson, who commanded the Fourth Army, advocated modest ‘bite-and-hold’ tactics and had little confidence in a breakthrough, while Haig was more optimistic.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The despatch states the object of the offensive as threefold: to relieve the pressure on Verdun, to stop any further transfer of German troops from the Western Front, and to wear down the forces opposed to the Allies.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 20"
+              }
+            ]
+          },
+          {
+            "text": "Buchan describes the Allied purpose as a steady and continued pressure on a section of the German front, with the relief of Verdun and the holding of German troops in the west as subsidiary aims.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 156–157"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fighting was concentrated on the Thiepval Ridge north of a bend in the Somme and on the Santerre Plain south of it, west of Péronne. The British attacked north of the river, on a front from Serre and Beaumont-Hamel past Thiepval and Fricourt to Maricourt; the French attacked mainly south of it, where the German defences were less developed. Villages and woods such as Guillemont, High Wood and Delville Wood became German strongpoints, and the autumn rains turned the battlefield to mud.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The British attacked north of the Somme, on a front from Gommecourt and Serre past Thiepval and Fricourt to Maricourt, and the French astride the river.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 159"
+              },
+              {
+                "source": 5,
+                "locator": "p. 163"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The German first line followed the high ground in front of Serre and Beaumont Hamel, with Thiepval strongly fortified, and the slopes north of the Ancre were tunnelled with old catacombs.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 163"
+              },
+              {
+                "source": 5,
+                "locator": "p. 209"
+              }
+            ]
+          },
+          {
+            "text": "Villages and woods such as Guillemont, High Wood and Delville Wood became German strongpoints, and the autumn rains turned the ground to a sponge of mud.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 178–188"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 201–203"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Sir Douglas Haig commanded the British, with Rawlinson's Fourth Army making the main attack and Gough's Reserve (later Fifth) Army to the north; many of the British infantry were inexperienced volunteers of the New Armies. General Ferdinand Foch led the French, with Fayolle's Sixth Army astride the river and later Micheler's Tenth to the south. On the German side, Max von Gallwitz took command of the Second Army on the Somme on 19 July 1916, with the First Army also under his army group until the end of August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sir Douglas Haig commanded the British, with Rawlinson’s Fourth Army making the main attack and Gough’s Reserve Army, later the Fifth, behind it.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 159"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Many of the British infantry were inexperienced volunteers of the New Armies, raised in 1914–15.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 162"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Foch led the French, with Fayolle’s Sixth Army astride the river and later Micheler’s Tenth to the south.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 159"
+              },
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
+          },
+          {
+            "text": "On the German side, Max von Gallwitz took command of the Second Army on the Somme on 19 July 1916.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "NDB 6 (1964), pp. 56–57"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "A seven-day bombardment began on 24 June. It was meant to destroy the German defences and guns and cut the wire so that the infantry could simply walk over, but the guns were spread too thinly, many shells were shrapnel or defective, and the deep German dugouts survived. Allied intelligence had underestimated the German defences, and the long, unconcealed preparations gave away any chance of surprise.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A seven-day bombardment began on 24 June, meant to destroy the German defences and guns and cut the wire.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 160–161"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The National Army Museum notes estimates that as many as 30 per cent of the shells failed to explode, and Buchan that the deep German shelters for machine guns undid the British attack north of Thiepval.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 164"
+              }
+            ]
+          },
+          {
+            "text": "The Germans had guessed the area of the attack from Arras to Albert, Buchan writes, but south of the Somme they were caught napping.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 163"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 1 July the British attack failed along most of its front, while the French took their objectives. Haig then turned to limited attacks to wear down the Germans. On 14 July a surprise attack before dawn took the German second position on the southern edge of the Thiepval Ridge; from late July into September, costly local attacks were made against fortified villages and woods. In September Foch organised a renewed offensive by four armies: tanks were used for the first time at Flers–Courcelette on 15 September, and Thiepval fell on 26 September. In October and November the offensive bogged down in rain and mud, ending with the capture of Beaumont Hamel in the Battle of the Ancre in mid-November. According to the despatch, at the end of the first day Haig decided to press the attack on the right, from the junction with the French to a point between La Boisselle and Contalmaison, to limit the left to a slow and methodical advance, and to put the two northern corps under Gough so that Rawlinson could concentrate on the main effort.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 1 July the British attack failed along most of its northern front, while south of Fricourt and on the French front the first German position was taken.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 164–167"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "According to the despatch, Haig then pressed the attack on the right, limited the left to a methodical advance, and put the two northern corps under Gough.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 26–27"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 14 July a dawn attack took the German second position from Bazentin to Longueval, and costly fighting for Delville Wood, High Wood, Pozières and Guillemont followed into September.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 174–188"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 15 September tanks were used for the first time, at Flers–Courcelette, and Thiepval and Combles fell later in the month.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 193–199"
+              }
+            ]
+          },
+          {
+            "text": "In October the offensive bogged down in rain and mud, and the Battle of the Ancre took Beaumont Hamel in mid-November.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 200–214"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Haig's confidence in a breakthrough shaped the plan: he overruled Rawlinson's preference for a short advance and, despite warnings, stretched his guns by setting distant objectives. Britannica, drawing on the British Official History, judges that headquarters did not appreciate that the task was one of 'storming a fortress'. The National Army Museum argues that once the battle had begun Haig had no option but to fight on while the French were under pressure at Verdun, and Philpott credits Foch with coordinating French and British operations after 1 July.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Haig overruled Rawlinson’s preference for limited attacks and planned for a breakthrough.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The National Army Museum argues that once the battle had begun Haig had no option but to fight on while the French were under pressure at Verdun.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The decision to make a night attack on 14 July with an army raised largely since the start of the war was, Haig wrote, the highest tribute to the quality of the troops.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 175"
+              }
+            ]
+          },
+          {
+            "text": "The tanks were used in September mainly to find out their weak points, and Buchan writes that their moral effect was greater than the damage they did.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 193"
+              },
+              {
+                "source": 5,
+                "locator": "p. 196"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The first morning decided the shape of the battle. The British infantry could not cross no-man's-land before the barrage lifted, and German machine guns and artillery stopped most of the attack, while the French south of the river, with more heavy artillery and more effective artillery-centred tactics, took their objectives. The capture of Thiepval on 26 September, with a concentrated bombardment and new assault tactics, showed how far British methods had improved.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first morning decided the shape of the battle: the British infantry could not keep up with the barrage, and German machine guns and artillery stopped most of the attack.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 164–165"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "The attack of 25 September, the most perfect advance yet in Buchan’s judgement, took Morval, Lesboeufs and Gueudecourt, and Thiepval fell the next day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The offensive ended on 18 November with an advance of about 12 kilometres and no breakthrough. Losses were vast on both sides. The German army suffered losses it could not afford and a serious crisis of morale, and never fully recovered from the loss of experienced junior and non-commissioned officers. Haig's despatch closes with the claim that all three of his main objects had been achieved: Verdun had been relieved, the main German forces held in the west and the enemy's strength very considerably worn down. Any one of these results, he wrote, would in itself justify the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig shut down the offensive on 18 November with an advance of only about twelve kilometres and no breakthrough.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 189"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The German army never fully recovered from the loss of so many experienced junior and non-commissioned officers, and a German officer called the Somme the muddy grave of the German field army.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Haig’s despatch closes with the claim that all three of his main objects had been achieved, and that any one of them would in itself justify the battle.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In spring 1917 the Germans withdrew to the shorter Hindenburg Line, a result of the manpower shortage caused by the Somme. The battle relieved pressure on the French at Verdun. The British army that emerged was more professional, and tactics such as the creeping barrage and the tank laid foundations for Allied success in 1918. Heavy losses among the Pals battalions plunged British communities into grief, and the Thiepval Memorial to the missing became a place of pilgrimage.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The next spring the Germans withdrew to the shorter Hindenburg Line, a direct consequence of the troop shortages the Somme caused.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The British army that emerged was more professional, and the tank and the creeping barrage laid some of the foundations of the Allied successes of the last year of the war.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The huge losses among the Pals battalions plunged British communities into grief, and the Thiepval Memorial commemorates the missing.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Artillery had to be concentrated and coordinated with the infantry; a bombardment spread too thinly could not do the infantry's work for them. Plans and reports more optimistic than the facts cost lives: Britannica notes that reports from behind the front were rosier than the facts warranted. The battle also shows an army learning under fire, from the failure of 1 July to the methods that took Thiepval.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Artillery had to be concentrated and coordinated with the infantry, for a bombardment that left the dugouts intact could not do the infantry’s work for them.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 164"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "The battle shows an army learning under fire, from the failure of 1 July to the methods of 14 July and 25 September.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 175–176"
+              },
+              {
+                "source": 5,
+                "locator": "p. 199"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Somme is central to Britain's 'lions led by donkeys' view of the war, in which the first day stands for futile slaughter; Philpott and the National Army Museum argue that it shifted the war of attrition in the Allies' favour and taught the British army to fight a large-scale war. The sources end the battle on 13 or 18 November, and the scale of German losses is still disputed. Philpott notes that France's major and relatively successful part has been all but forgotten, and that in France and Germany Verdun, not the Somme, symbolises the war of attrition. Haig's own despatch, published in the London Gazette at the end of 1916, presents the offensive as a wearing-out battle from the start (Boraston's edition titles it 'The Opening of the Wearing-Out Battle') and sets out objects of relief and attrition rather than the breakthrough that the other sources describe in his plans. It speaks of the first day's success taking the enemy by surprise and, in the passages read, gives no figure for British losses on 1 July. It is the commander's public account, written while the war went on.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "For many the battle exemplified the futile slaughter and military incompetence of the war, while the National Army Museum argues that it gave a tough lesson in how to fight a large-scale war.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The National Army Museum counts 57,000 British casualties on 1 July, the bloodiest day in the army’s history; Haig’s despatch, in the passages read, gives no figure for that day.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 23–27"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Haig’s despatch, the commander’s public account written while the war went on, presents the offensive as a wearing-out battle from the start and speaks of the first day’s success taking the enemy by surprise.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 19"
+              },
+              {
+                "source": 4,
+                "locator": "p. 23"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Buchan, writing after the war, likewise describes the aim as steady pressure rather than a breakthrough, while the National Army Museum describes a plan to break through.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 156"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National Army Museum gives the plan, the bombardment, the first day and the debate over success or failure. William Philpott's 1914-1918-online article gives the Anglo-French campaign as a whole, its phases and its memory. Britannica gives the critical account drawn from the British Official History, and Hanns Möller's Neue Deutsche Biographie entry (in German) gives Gallwitz's command. Haig's despatch of 23 December 1916, in J. H. Boraston's edition of 1919, gives the commander's account of the timing, his stated objects, his decisions after 1 July and his verdict on the battle.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Army Museum gives the plan, the bombardment, the first day and the debate over success or failure.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the ground, the plan and each stage of the battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 152–214"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Haig’s despatch of 23 December 1916 gives the commander’s account, and Hanns Möller’s article on Gallwitz in the Neue Deutsche Biographie the German command.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 19–51"
+              },
+              {
+                "source": 3,
+                "locator": "NDB 6 (1964), pp. 56–57"
+              }
+            ]
           }
         ]
       }
@@ -4800,224 +5486,549 @@
         "title": "Conrad von Hötzendorf, Franz Xaver Josef Graf (Oskar Regele, NDB 3, 1957)",
         "url": "https://www.deutsche-biographie.de/sfz31584.html",
         "publisher": "Neue Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa03buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the retreats of 1915 the Eastern Front was quiet over the winter. Falkenhayn turned to the Western Front, and Conrad concentrated on Italy, which he called 'the true enemy', moving some of his best divisions from Galicia and leaving fortified positions in the east manned largely by raw recruits. In Russia the war minister Polivanov rebuilt the army's supply, training and junior officer corps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the failure of the Russian advance at Lake Narotch in the spring, quiet reigned on the Eastern Front while Russia prepared for the combined Allied offensive, drilling her reserves and improving her communications through a long winter.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 66"
+              }
+            ]
+          },
+          {
+            "text": "Too many Austrian batteries had gone west to the Trentino, Buchan writes, and the Austrian infantry had not the fighting value of the Russian.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 69"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "A Russian attack at Lake Naroch in March to draw German strength from Verdun failed at great cost. When the Austro-Hungarian offensive in the Trentino threatened Italy in May, the Italians appealed to Russia, and the Russians brought their timetable forward. The main blow was to be struck by Evert's armies in the centre, with Brusilov's Southwestern Front making a supposedly diversionary attack. The German Historical Museum's LeMO places the offensive in the Entente's plan to wear down the Central Powers in 1916 by coordinated offensives on both fronts. On the other side, the Neue Deutsche Biographie notes that the Central Powers had no common plan: disagreement between Conrad and Falkenhayn led to the separate German attack at Verdun and Austro-Hungarian offensive from the Tyrol, neither of which could mature once the Brusilov offensive began.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "LeMO places the offensive in the Entente’s plan to wear down the Central Powers that year by coordinated great offensives on both fronts.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "When the Austrian offensive in the Trentino pressed Italy hard in May, the Russians resolved to strike a preliminary blow against the Austrian front to ease the pressure.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 66–67"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The main Russian blow was to fall in the north under Evert, while Brusilov’s attack in the south was meant only as a diversion, LeMO writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Neue Deutsche Biographie notes that the disagreements between Conrad and Falkenhayn led to the separate German attack at Verdun and Austro-Hungarian offensive at Asiago, neither of which could mature once the Brusilov offensive began.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 3 (1957), pp. 336–339"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Brusilov offered to attack along his whole front from Kovel to Czernowitz with all four of his armies, to draw Austro-Hungarian reserves away from Italy; Evert's attack was to follow ten days later. Britannica notes that Brusilov's attack, meant as a diversion, became by far the more important operation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan describes Brusilov’s plan as at first strictly a reconnaissance, made on an immense scale and with desperate resolution, to test the strength of the enemy line before vital points like Kovel and Lemberg.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 69"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The attack, meant as a diversion, became the greatest Russian victory of the war, in LeMO’s words.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Southwestern Front ran for about 480 kilometres from the Kovel and Lutsk area in the north, through Tarnopol and Buchach, to Czernowitz near the Romanian border. The broad spaces of the Eastern Front stretched the lines thin. Behind the Russian front, poor lateral communications and an undeveloped supply network limited how fast reserves could move.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "LeMO puts the front of attack at three hundred kilometres, from the Romanian border to the Styr.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Buchan divides it into five sections, from the marshes of the Pripet in the north, through the Volhynian Triangle around Lutsk and the Tarnopol front, to the corridor between the Dniester and the Pruth in the south.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 70"
+              }
+            ]
+          },
+          {
+            "text": "The Austro-German front there was not the makeshift affair it was assumed to be in the West, he writes, though in the woods and swamps of the Pripet there was no continuous line.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Brusilov's four armies, from north to south the Eighth under Kaledin, the Eleventh under Sakharov, the Seventh and the Ninth under Lechitski, faced Austro-Hungarian armies and the mixed Austro-German Südarmee in deep, hardened positions, with nearly equal manpower and firepower. Conrad, commanding the Austro-Hungarian army, had sent his best units to the Trentino offensive. Alekseyev was the Russian chief of staff.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Brusilov had four armies: the Eighth under Kaledin, the Eleventh under Sakharov, the Seventh under Tcherbachev and the Ninth under Lechitski, reaching to the Romanian border.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 68"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "They faced Linsingen, the Austrian IV Army, Boehm-Ermolli, Bothmer’s Südarmee and Pflanzer-Baltin.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 70"
+              }
+            ]
+          },
+          {
+            "text": "LeMO writes that the forces were evenly balanced.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Brusilov's troops dug assembly areas behind ramparts, communication trenches and saps to within about 60 metres of the Austrian lines, and rehearsed their assaults on replicas built from aerial photographs. Commanders chose attack sectors from the photographs, painted false trenches and built dummy batteries to hide them. Volkov stresses that the attack struck many points rather than one, with short bombardments and approaches made by night.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Russians sapped up to close distance and ploughed alleys in the Austrian wire before the attack, and the bombardments were short.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 69–70"
+              },
+              {
+                "source": 5,
+                "locator": "p. 73"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Brusilov struck all along his front, so that the Austrian command could not bring its reserves to the points of breakthrough, LeMO writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 70"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Brusilov struck on 4 June after short bombardments; on the 5th Kaledin's army attacked toward Lutsk, the defences crumbled and the Russians pushed between two Austrian armies. Austrian commanders fed their reserves piecemeal into each gap and lost them. By 10 June Lutsk had fallen, and in the south the Russians took Czernowitz and reached the Carpathians. German reinforcements arrived from mid-June and a counterstroke by Linsingen checked the advance at Lutsk; renewed Russian attacks in July and August, including the Guards Army's attempt on Kovel, stalled, and by early September the chance had gone. LeMO describes the later phases from the German side: a second offensive from 8 August in Galicia and Bukovina aimed at Lemberg and Hungary, which the Germans held at Kovel while the Austro-Hungarian armies had to give ground, and a third from October in support of Romania, broken off in December.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lechitski’s infantry attacked on the evening of 4 June, and on the morning of the 5th the waves of Russian infantry crossed their parapets between the Pripet and the Pruth.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 70"
+              },
+              {
+                "source": 5,
+                "locator": "p. 76"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kaledin’s army reached Lutsk, whose Austrian commander fled, and the Russian vanguard entered the town on the evening of the 6th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 71"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In the south Lechitski broke the Dobronovstse line and took Czernowitz, and by 23 June the Bukovina was again in Russian hands.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 76–77"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "German reinforcements came from the north and from France, a German corps moving from Verdun to Kovel in six days, and a counter-stroke by Linsingen kept the Kovel road blocked.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              },
+              {
+                "source": 5,
+                "locator": "p. 74"
+              }
+            ]
+          },
+          {
+            "text": "The new Guard Army broke through on the Stokhod in late July but failed to take Kovel, while Sakharov took Brody and Lechitski Stanislau in August.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 82–85"
+              },
+              {
+                "source": 5,
+                "locator": "p. 234"
+              }
+            ]
+          },
+          {
+            "text": "LeMO describes a second offensive in August aimed at Lemberg and Hungary, and a third from October in support of Romania, broken off in December.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Brusilov's choice to attack on a broad front, with thorough preparation, short bombardments and many attack points, denied the Austrians a single place to send their reserves. The failure of Evert and Kuropatkin to attack as agreed, and the poor Russian lateral railways, let the Germans move reserves south. Conrad's earlier decision to send his best divisions to Italy had left the line in the east weakly held.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Brusilov’s choice to attack on a broad front denied the Austrians a single place to send their reserves.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 70"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "After the first stage he had to straighten his front before moving on his objectives, carrying the Stokhod line and taking Brody, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 78"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In August, Buchan judges, he might have succeeded had he concentrated on Lemberg or on the Carpathian flank, but he could not sustain two campaigns in two distinct areas.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 236"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The collapse of the Austrian Fourth Army near Lutsk in the first days opened the front. LeMO calls the weak morale of the national units within the Habsburg army decisive, many of the losses being prisoners, and notes that Brusilov's broad front made it impossible for the Austrian command to bring reserves to the points of breakthrough. The arrival of German divisions from 14 June, and German officers taking over Austro-Hungarian units, turned the battle: without surprise, heavy artillery or time to dig forward, the Russian commanders fell back on the costly methods of 1914.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The collapse of the Austrian front in the first days opened the way, and LeMO calls the weak morale of the national units within the Habsburg army decisive, almost half the losses being prisoners.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 71"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "The arrival of German divisions after 16 June, and the placing of Austrian units under German direction, stopped the advance west of the Styr.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              },
+              {
+                "source": 5,
+                "locator": "p. 235"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The offensive regained nearly all the ground lost on the Southwestern Front in 1915, drove the Austrians from Bukovina and much of eastern Galicia and took very large numbers of prisoners; Dowling writes that it virtually ended the Habsburg military effort. Russian losses were also enormous, and many of them were deserters or prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By 23 June the Russians had retaken Lutsk and Dubno and the whole Bukovina, and Buchan counts 4,031 officers and 194,041 men taken in that first stage.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 77"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Over 300,000 prisoners had been taken by August, and the enemy’s front had been lengthened by at least two hundred miles.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 86"
+              }
+            ]
+          },
+          {
+            "text": "LeMO counts a million Habsburg losses in the three offensives, many of them prisoners and deserters, about three hundred and fifty thousand German and a million and a half Russian.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Germans had to move divisions from the Western Front, where they were needed at Verdun and on the Somme, and Conrad withdrew divisions from Italy. Hindenburg and Ludendorff took command of the whole Eastern Front, and German officers came to control Austro-Hungarian units; the Neue Deutsche Biographie adds that the joint supreme war command formed after the battle gave Austria-Hungary, at Conrad's insistence, a special right of veto. The offensive hastened Romania's entry into the war on 27 August, followed by a rapid Romanian defeat that, in LeMO's words, stabilised the Central Powers' position in the east. The losses, the Romanian campaign and mutinies in December 1916 broke the Imperial Russian Army, and Britannica writes that the offensive's ultimate achievement was to sound the death knell of the Russian monarchy; LeMO similarly concludes that the losses decisively undermined the Russian population's will to fight.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Germany had to move divisions east from the Western Front while the Somme was beginning, and German commanders became the true directors of Austrian operations.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 86"
+              },
+              {
+                "source": 5,
+                "locator": "p. 235"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Neue Deutsche Biographie adds that the joint supreme war command formed after the battle gave Austria-Hungary, at Conrad’s insistence, a special right of veto.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "NDB 3 (1957), pp. 336–339"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The offensive’s success moved Romania to enter the war on the side of the Entente, and the Central Powers’ campaign against Romania then stabilised their position in the east.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 232–234"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "LeMO concludes that the enormous losses decisively undermined the Russian population’s will to fight.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Surprise and preparation could break a strong defence even without overwhelming firepower, and attacking on a broad front kept the defender guessing. But a breakthrough needs reserves and transport to exploit it; without them the advance slowed and the defender recovered. Volkov notes that many of Brusilov's methods remained in wide use in the Second World War.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Surprise, preparation and a broad front could break a strong defence even without overwhelming firepower.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 69–71"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "But a breakthrough needs reserves and transport to exploit it, and the defender’s railways brought German divisions to the danger point faster than the attacker could advance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 72"
+              },
+              {
+                "source": 5,
+                "locator": "p. 236"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Historians disagree about Brusilov himself: some see him as an outstanding commander responsible for Russia's greatest victory of the war, while critics argue that several commanders prepared the operation and that his name is undeservedly attached to it. LeMO calls it the greatest Russian victory of the whole war. The sources date the end differently: Britannica says the chance was lost by early September, Dowling has the offensive peter out in mid-August, Volkov dates it from May to August, and LeMO counts three offensives running into December. They also date the fall of Lutsk differently, to 7 June (LeMO) or by 10 June (Britannica). The sources explain the Austro-Hungarian collapse differently: Dowling through Conrad's transfer of his best divisions to Italy, LeMO through the morale of the empire's national units. The Neue Deutsche Biographie's article on Conrad, written in 1957 by Oskar Regele, who had published a book on him two years earlier, presents him as a great commander and does not discuss the weakening of the eastern front. LeMO's figures for forces and losses are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The sources differ on the opening: LeMO dates the great attack to 4 June, while Buchan has Lechitski attack that evening and the rest of the front on the 5th.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 70"
+              },
+              {
+                "source": 5,
+                "locator": "p. 76"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "They differ by a day on Lutsk, taken on the evening of 6 June in Buchan and on 7 June in LeMO.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 71"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Buchan presents the first attack as a reconnaissance in force whose strategy was not yet determined, and LeMO as a diversion that became the greatest Russian victory of the war.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 69"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The figures for prisoners and losses differ and are not repeated beyond those given above.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 77"
+              },
+              {
+                "source": 5,
+                "locator": "p. 86"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dennis Showalter's Britannica account of the Eastern Front in 1916 gives the Allied context, the course of the offensive and its results. Timothy Dowling's 1914-1918-online article on the Eastern Front gives Brusilov's preparations, the Austrian collapse and the consequences for both empires. Evgenii Volkov's 1914-1918-online biography of Brusilov gives his career, his methods and the debate over his reputation. Manfred Wichmann's article for the German Historical Museum's LeMO and Oskar Regele's article on Conrad in the Neue Deutsche Biographie, both in German, give the view from the Central Powers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plan, the five sectors, the first stage and the later thrusts.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 66–86"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 234–237"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The German Historical Museum’s LeMO, in German, gives the three Brusilov offensives from the Central Powers’ side, and Oskar Regele’s article on Conrad in the Neue Deutsche Biographie the Austro-Hungarian command.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "NDB 3 (1957), pp. 336–339"
+              }
+            ]
           }
         ]
       }
@@ -5103,242 +6114,589 @@
         "title": "Conrad von Hötzendorf, Franz Xaver Josef Graf (Oskar Regele, NDB 3, 1957)",
         "url": "https://www.deutsche-biographie.de/sfz31584.html",
         "publisher": "Neue Deutsche Biographie (Deutsche Biographie), in German"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Italian and Austro-Hungarian forces had been stalemated on the Isonzo for two and a half years. In the Eleventh Battle of the Isonzo, from August 1917, Capello's Second Army took much of the Bainsizza Plateau north of Gorizia. By the end of the fighting the Austro-Hungarian command concluded that it could not repel another Italian attack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After eleven costly battles on the Isonzo, LeMO writes, the Austro-Hungarian Italian front was close to collapse by the autumn.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the Eleventh Battle of the Isonzo the Italians had taken the Bainsizza plateau, and Buchan notes that it had taken twenty days of hard fighting to capture.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 53"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 481–482"
+              }
+            ]
+          },
+          {
+            "text": "During the summer, Buchan writes, Ludendorff trained picked divisions in a new kind of open warfare.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 47–48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Austria-Hungary asked Germany for help; LeMO notes that the request came from the Emperor Karl. The Germans at first regarded the Italian front as secondary, but feared an Austro-Hungarian collapse; in Ludendorff's words, it became necessary to attack Italy to prevent it. His memoirs add that after the Eleventh Battle of the Isonzo the Austro-Hungarian authorities were convinced their armies could not stand a twelfth, that he would have preferred an offensive in Moldavia against Russia, and that the general opinion was that an attack on Italy would not produce a crisis there. With Russia not yet out of the war and the British attacking in Flanders, he could spare only his small general reserve. It was the first time the Germans sent help to their ally on the Italian front; the Neue Deutsche Biographie notes that Conrad had long proposed a joint decisive blow against Italy, which neither Falkenhayn nor Hindenburg accepted until the autumn of 1917.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Emperor Karl asked Germany for help, LeMO writes, and the quiet on the Western Front and the revolution in Russia let the German Supreme Command send seven divisions to the Isonzo.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff writes that after the Eleventh Battle of the Isonzo the Austro-Hungarian authorities were convinced their armies could not stand a twelfth, and that he would have preferred an offensive in Moldavia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 481–482"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Neue Deutsche Biographie notes that Conrad had long proposed a joint blow against Italy, which neither Falkenhayn nor Hindenburg accepted until the autumn of 1917.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "NDB 3 (1957), pp. 336–339"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 481–482"
-          },
-          {
-            "source": 5
+            "text": "Buchan writes that the German General Staff took over the actual direction of the Italian front, the strategy being wholly in Ludendorff’s hands.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The aim was to force the Italians back and relieve the weakened Austro-Hungarian army. An Austrian plan for a breakthrough at Tolmino was expanded under Ludendorff: the new Fourteenth Army would penetrate the Julian Alps on a line from the Rombon and Bovec area past Tolmino, with Caporetto roughly opposite the middle, while Boroević's armies advanced on the Bainsizza and near the Adriatic. The planners expected the left of Capello's Second Army to be weak. Ludendorff explains the choice: with the forces available an attack from the Tyrol would have been absurd, so the blow had to fall where the enemy was weak and not expecting it, and on ground that allowed a breakthrough to be exploited; if the attackers surprised the Italians between Flitsch and Canale and burst over the mountains north of Cividale toward Udine, the whole Isonzo line would totter.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The aim was to force the Italians back and relieve the weakened Austro-Hungarian army, an experiment which, Buchan writes, Ludendorff hoped would return to Austria her old western boundaries.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 484–485"
+              },
+              {
+                "source": 6,
+                "locator": "p. 56"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff explains that an attack from the Tyrol would have been absurd with the forces available, so the blow had to fall where the enemy was weak and not expecting it, between Flitsch and Canale.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 484–485"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 484–485"
+            "text": "The Italian front between Tolmino and Plezzo was ill-sited, zigzagging across the Isonzo, Buchan writes, and Ludendorff chose to surprise Cadorna there.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The attack crossed the mountain barrier of the Julian Alps on the upper and middle Isonzo, between Plezzo (Bovec) and Tolmino (Tolmin), with Caporetto (Kobarid) in the valley. Beyond the mountains lay the plain of Friuli with Cividale and Udine, and further west the rivers Tagliamento and Piave. Guns had to be brought up mostly by hand and at night, and supplies on pack animals.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The attack crossed the Julian Alps on the upper and middle Isonzo, between Plezzo and Tolmino, with Caporetto in the valley.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 49"
+              },
+              {
+                "source": 6,
+                "locator": "p. 52"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Caporetto section was a bridgehead guarding the approaches to the valley of the Natisone, which led to Cividale, Udine and the Friulian plain.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 52"
+              }
+            ]
+          },
+          {
+            "text": "Behind lay the rivers Tagliamento, Livenza and Piave, and the Piave, Buchan writes, was not a front a general would choose had he any choice.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 59–60"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Fourteenth Army of German and Austro-Hungarian divisions was commanded by Otto von Below, with Konrad Krafft von Dellmensingen, an expert in mountain warfare, as chief of staff; Boroević's Austrian armies attacked further south. Luigi Cadorna, chief of staff and supreme commander, led the Italian army, and Luigi Capello commanded the Second Army opposite the breakthrough. Among the German officers was Erwin Rommel, whose striking successes at Caporetto and in the capture of Longarone brought him promotion to captain in January 1918.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Otto von Below’s Fourteenth Army of German and Austro-Hungarian divisions attacked between Tolmino and Plezzo in four groups, with Boroević’s armies on its right.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 49"
+              },
+              {
+                "source": 6,
+                "locator": "p. 52"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Luigi Cadorna led the Italian army, and Capello commanded the Second Army, which Buchan writes had been heavily tried in the recent fighting.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 54–55"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Among the German officers was Erwin Rommel, whose striking successes at Caporetto and in the capture of Longarone brought him promotion to captain in January of the next year.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "LeMO notes that the Central Powers were here superior in numbers.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The concentration went undiscovered, thanks to careful precautions and limited Italian air reconnaissance; the Germans hid the Fourteenth Army's arrival and did not fire ranging shots in advance. On 18 September Cadorna ordered the army onto the defensive and repeated the order a month later, but his directives were vague and their execution was not checked; Capello ignored them and underestimated the warnings of an imminent attack. Ludendorff describes how hard the deployment was, on two mountain roads so narrow in places that traffic could move only one way, with artillery, mortars and ammunition brought up first and the infantry last.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Ludendorff describes how hard the deployment was, on mountain roads so narrow that traffic could move only one way, with the artillery brought up first and the infantry last.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 500"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "By 21 October it was known that German and Austrian reserves had arrived on the Isonzo, but scepticism about a serious offensive prevailed, even in the High Command, Buchan writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 51"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "p. 499"
+            "text": "Cadorna realised early in October that an attack was coming in the Rombon–Tolmino sector, and decided to hold his front, but took no steps to ensure that it would stand.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 54"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 2 a.m. on 24 October an intense bombardment with high explosive and gas cut Italian communications. In fog, small, independent platoons infiltrated deep behind the Italian lines and seized the heights; some troops advanced 25 kilometres on the first day. In Ludendorff's account the German 12th Division pushed along the valley through Caporetto while the other divisions climbed the range, which was in German hands on the 25th, when Mount Matajur was taken. Cividale fell on the 27th and Udine on the 28th, and the attackers reached the Tagliamento by the end of the month; LeMO adds the recapture of Gorizia on 28 October. Cadorna ordered a retreat, and by 9 November all Italian forces were behind the Piave. Austro-German attacks on the Piave and Monte Grappa went on until the snows ended them on 19 December.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the night of 23 October a heavy bombardment, mainly with gas shells, broke out on a twenty-five-mile front, and LeMO counts more than three thousand guns.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 52"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 24 October the attackers broke through, and LeMO writes that by evening they had advanced twenty-seven kilometres and taken about fifteen thousand prisoners.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "pp. 52–53"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In Ludendorff’s account the German 12th Division pushed along the valley through Caporetto while the other divisions climbed the range, and Mount Matajur was taken.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 497"
+              },
+              {
+                "source": 4,
+                "locator": "p. 500"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 499–500"
+            "text": "By the 26th the Italian line was back behind the frontier crest and the Bainsizza had been lost; on the 27th Below was in Cividale, and Boroević re-entered Gorizia.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 53"
+              },
+              {
+                "source": 6,
+                "locator": "p. 56"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "The Italian Third Army won the race to the Tagliamento, the Germans crossed it at Pinzano on 3 November, and the line was abandoned on the 7th for the Piave.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 57"
+              },
+              {
+                "source": 6,
+                "locator": "p. 60"
+              }
+            ]
+          },
+          {
+            "text": "Austro-German attacks on the Piave and in the mountains went on into December, and Buchan writes that the situation was eased by the close of the year.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 63–65"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Austro-German planners chose surprise and infiltration over a long bombardment and struck where they expected the Italian defence to be weakest. On the Italian side, Cadorna's unclear defensive orders, Capello's failure to follow them, the lack of trained reserves and the absence of any plan for a retreat left the front unable to react; Grillini notes that the first orders went out many hours after the line broke. Cadorna then saved his wings by a precipitate retreat to the Piave.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff chose surprise and a new kind of open fighting, attacking from one of the most unpromising sections of the front.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 47–49"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 484–485"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan places the responsibility mainly on Cadorna and the High Command, both for the break and for the later collapse.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 54"
+              }
+            ]
+          },
+          {
+            "text": "The Italian government of Orlando refused to contemplate a withdrawal to the Adige or the Mincio, and Plumer’s resolution helped keep the stand on the Piave.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The cutting of Italian communications in the first hours, and infiltration behind the lines, broke the front between Plezzo and Tolmino on 24 October; with the attackers on the mountains overlooking Friuli, the Italian position east of the Isonzo could not be held. Ludendorff complains that Boroević's armies further south did not follow up with enough energy, so that more Italians escaped than should have. The Italian stand on the Piave, where the invaders had outrun their transport, ended the advance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The break at Caporetto uncovered the Duke of Aosta’s flank and seemed to imprison the Italian Third Army between the invaders and the Adriatic.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 55"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff complains that Boroević’s armies further south did not follow up with enough energy, so that more Italians escaped than should have.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 500"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "p. 500"
+            "text": "The Italian stand on the Piave, with French and British help, ended the advance.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "pp. 61–65"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Caporetto remains the worst defeat in the history of the Italian army. Very large numbers of Italian soldiers were captured, and the stream of retreating men became a symbol of the battle. The Italians held on the Piave, covering Venice; the attackers, surprised by their own success, lacked the forces to exploit it fully.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In two weeks the Central Powers advanced about a hundred and fifty kilometres into Italy and broke two armies, and LeMO counts almost three hundred thousand Italian prisoners and nearly as many who fled.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan writes that Ludendorff had not planned so wholesale a conquest, and that when he came to it the golden opportunity had gone.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 56"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Cadorna was replaced by Armando Diaz on 9 November; Grillini notes that the new government of Vittorio Emanuele Orlando had already decided on the change. French and British divisions came to Italy's aid, and the Allied conference at Rapallo led to the Supreme War Council at Versailles and, eventually, a unified command. Britannica judges that Caporetto damaged Italy but also brought a change of command and a reorganised home front, and that the Central Powers' victory was ephemeral because the attack lacked a strategic context. LeMO notes that Italy mobilised all its strength once more, that with Allied support its rebuilt army drove back the disintegrating Austro-Hungarian forces in October 1918, and that because the Allies did not keep all their territorial promises many Italians came to see the victory as “mutilated”.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Cadorna was transferred to Versailles and replaced by General Diaz, with Badoglio as chief of the General Staff.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "French and British divisions came to Italy’s aid, and the Allied conference at Rapallo followed.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 47"
+              },
+              {
+                "source": 6,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan writes that the disaster brought more gain than loss to the Allies, welding Italy into a closer union and compelling reforms in her commands and on the civil front.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 66"
+              }
+            ]
+          },
+          {
+            "text": "LeMO notes that Italy mobilised all its strength once more, and that in October of the following year its rebuilt army drove back the disintegrating Austro-Hungarian forces.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Surprise, a short and intense bombardment and infiltration by small units could break a front that relied on rigid lines and slow communications. A defence without depth, reserves or a plan for retreat collapses quickly once its communications are cut. A victory in a secondary theatre does not change a war's course unless it serves a wider strategy.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Surprise and new infantry tactics could break a strong mountain front, and the German High Command took the merit of the new tactics as an encouragement for a greater venture.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 47–48"
+              },
+              {
+                "source": 6,
+                "locator": "p. 66"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A front ordered onto the defensive must be prepared for it, and Cadorna’s guns, Buchan notes, were still placed for an advance.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 54"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "On 27 October Cadorna issued a report accusing the Second Army of surrendering to the enemy without fighting, while Grillini's account places much of the responsibility on the Italian command itself. The sources describe the bombardment differently: Grillini stresses that it was short and intense, with gas, while Britannica describes four hours of shelling with gas followed by an hour of general bombardment. They also date the end of the battle differently and give different numbers of prisoners, and LeMO dates the fall of Udine to 30 October rather than the 28th. They disagree on surprise: Britannica and Grillini say the concentration went undiscovered, but Ludendorff writes that the deployment, which took days, was betrayed to the Italians and that Cadorna seems to have taken no steps, perhaps thinking an attack hopeless. LeMO's and Ludendorff's figures are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources differ on surprise: Ludendorff writes that the deployment, which took days, was betrayed to the Italians and that Cadorna seems to have taken no steps, perhaps thinking an attack hopeless.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 500"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan likewise has Cadorna realise early in October that an attack was coming, and the enemy guns firing ranging shots for several days, though he writes that nothing was suspected of Ludendorff’s summer preparations.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 51–52"
+              },
+              {
+                "source": 6,
+                "locator": "p. 54"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "They differ on the fall of Udine, the 29th in Buchan and two days after Gorizia, on the 30th, in LeMO.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 57"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "p. 499"
+            "text": "Buchan records tales of treachery and of Italian troops greeting the Germans with white flags, and judges that treason had in some degree contributed to the disaster, while laying the main blame on the High Command.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 53–55"
+              }
+            ]
+          },
+          {
+            "text": "LeMO notes that because the Allies did not keep all their territorial promises many Italians came to see their eventual victory as mutilated.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Anna Grillini's 1914-1918-online article gives the preparation, the infiltration tactics, the Italian command failures and the aftermath. Britannica gives the German planning, the course of the offensive and its consequences. The Holocaust Encyclopedia of the United States Holocaust Memorial Museum gives Rommel's part. Andreas Mix's article for the German Historical Museum's LeMO, in German, gives the Austro-German advance to the Piave and its aftermath in Italy; Ludendorff's war memoirs give the German high command's reasons, plan and view of the operation; the Neue Deutsche Biographie's article on Conrad gives his long-standing proposal for a joint blow against Italy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plan, the break, the retreat and the defence of the Piave.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 47–66"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff’s memoirs give the German decision, the choice of the sector and the deployment, and LeMO, in German, the Central Powers’ view.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 481–500"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The United States Holocaust Memorial Museum’s biography of Rommel and the Neue Deutsche Biographie’s article on Conrad add the commanders.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "NDB 3 (1957), pp. 336–339"
+              }
+            ]
           }
         ]
       }
@@ -5419,257 +6777,551 @@
         "title": "Sir Douglas Haig's Despatches (December 1915–April 1919), ed. J. H. Boraston (London: J. M. Dent, 1919)",
         "url": "https://archive.org/details/sirdouglashaigsd00haiguoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. III (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa03buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The Belgian city of Ypres sat in a salient that had been fought over since 1914 and gave its name to three major battles; the third, in 1917, was the largest. The British had wanted to attack in Flanders in 1916 but joined the French on the Somme instead. In the spring of 1917 a large French offensive failed and parts of the French army mutinied, and after the British offensive at Arras Field Marshal Sir Douglas Haig decided that the British Army would make the next major effort, from the Ypres salient.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "British positions in Belgium had been around Ypres since the beginning of the war, in a salient surrounded by the Germans on three sides and overlooked by high ground.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 103"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The British had wanted to attack in Flanders the year before but conceded to the French desire for a joint assault on the Somme.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "After the Arras offensive of 1917, Haig planned a major attack in the Ypres salient, the third and largest battle there in three years.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 570"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Germany had resumed unrestricted submarine warfare, and the U-boats operated in part from ports on the Belgian coast. Haig had to win the war cabinet's approval in London in June. Britannica records that Prime Minister David Lloyd George feared heavy casualties that would be hard to replace, that Haig did not pass on his own staff's warnings about the ground and the weather, and that Admiral Sir John Jellicoe's warning that the war could not go on without capturing the submarine bases helped bring the cabinet round.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The offensive aimed to drive the Germans from the Channel ports and eliminate the U-boat bases on the coast, the Canadian War Museum writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Germany’s unrestricted submarine campaign had brought more neutrals into the war against her, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 566"
+              }
+            ]
+          },
+          {
+            "text": "Haig’s despatch records that operations had to wait on the French offensive in the spring, and that he continued at Arras until its results had declared themselves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 98–101"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Haig meant to take the high ground around Ypres, including the Passchendaele ridge, break through, and advance to the Belgian coast to eliminate the submarine bases. He expected an early breakthrough and told his army commanders that there might be opportunities to use cavalry in masses; the National Army Museum notes that he believed such a breakthrough would win the war. Haig's despatch of 25 December 1917 describes the purpose in terms of ground: the British positions in the salient were overlooked and costly to hold, and would be much improved by taking the Messines–Wytschaete Ridge and the high ground running north-east to Broodseinde and Passchendaele. He had planned the attack since 1916 and had railways built for it from early that year, but it was made to wait on the French offensive of 1917. In the passages read the despatch does not name the submarine bases; a note in the 1919 edition says that operations along the coast were intended had the weather let the offensive go faster.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig aimed to capture the high ground around Ypres, including the Passchendaele ridge, break through, and conquer the Belgian coast, believing such a breakthrough would win the war.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "His despatch describes the purpose in terms of ground: the positions in the salient were overlooked, and would be much improved by taking the Messines–Wytschaete ridge and the high ground to Passchendaele.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 103–105"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "He had planned the attack since the late autumn of 1916 and had begun a large railway programme for it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 103"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Ypres area was reclaimed marshland. British headquarters knew that it would revert to swamp if prolonged bombardment destroyed its drainage, and its intelligence staff found that the Flanders weather usually broke early in August. The attack went in across a bare plain, so the preparations were in full view of German observers. Abnormally heavy rain and the shelling turned the battlefield into a quagmire of water-filled craters, which hampered the attackers far more than the defenders and made it almost impossible to move men, guns and supplies. Haig's despatch describes the effect: rain began on the afternoon of 31 July and fell for four days without stopping, the low-lying clay soil, torn by shells, turned into a succession of muddy pools, the stream valleys became bogs crossed only by a few tracks that the German artillery marked, and men and pack animals drowned when they left them. He called that August the wettest for many years.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The heavy, waterlogged clay of the flats where the British front lay became a bottomless swamp in rain, Buchan writes, and any attack had to start from a bad jumping-off ground.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 571"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Haig’s despatch describes the effect: rain began on the afternoon of 31 July and fell for four days without stopping, the shell-torn ground became a succession of muddy pools, and men and pack animals drowned when they left the tracks.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 116"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He called that August the wettest for many years.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 117"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The National Army Museum writes that the rain hampered the attackers far more than the German defenders, and made moving the guns forward virtually impossible.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Haig's offensive was launched by the Fifth Army under General Sir Hubert Gough and the Second Army under General Sir Herbert Plumer, with a French contingent, against the German Fourth Army in the army group of Crown Prince Rupprecht of Bavaria. It was the largest army Britain had fielded and included Australian, New Zealand, Canadian, South African and other Dominion and imperial troops; the Canadian Corps was commanded by Lieutenant-General Sir Arthur Currie. The German defence rested on concrete pillboxes and specialist counter-attack formations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Haig’s offensive was made by Gough’s Fifth Army and Plumer’s Second Army, with the French on the left.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 584–588"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 101–106"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "It was the largest army Britain had fielded, with men from Canada, Australia, New Zealand, South Africa, India, Newfoundland and the Caribbean alongside the British.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Canadian Corps, a formation of a hundred thousand men, came in mid-October under Sir Arthur Currie.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The German defence rested on concrete pill-boxes and on an elastic defence in which the forward lines were held thinly and strong forces were kept back for counter-attack.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 583"
+              },
+              {
+                "source": 4,
+                "locator": "p. 120"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 7 June Plumer's Second Army took the Messines Ridge south of the salient in a strictly limited attack prepared for a year, helped by the surprise of huge mines fired at the same moment. The main offensive followed nearly two months later. The Germans regarded an attack at Ypres as certain and judged its pattern accurately, and by early July Rupprecht was satisfied that he had enough troops and ammunition to meet it; a two-week bombardment gave further warning.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On 7 June Plumer’s Second Army took the Messines ridge, prepared for a year with deep mines, the despatch giving him the highest credit for the arrangements.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 104–106"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 573–581"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A two-week bombardment by some three thousand guns preceded the main offensive.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The attack began at 3.50 a.m. on 31 July. On the left the objectives, including Pilckem Ridge, were taken, but on the vital right the attack failed, and afternoon rain blinded the artillery observers so that German counter-attacks retook ground. The next major attack, at Langemarck on 16–18 August, also failed. Plumer's army then took the leading role: in drier weather, limited attacks on 20 September (Menin Road), 26 September (Polygon Wood) and 4 October (Broodseinde) drove the Germans back toward the top of the ridge. Deeper attacks in rain on 12 and 22 October failed. The Canadian Corps attacked from 26 October, occupied the site of Passchendaele village on 6 November and took the remaining high ground on 10 November, when Haig halted the offensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The great offensive began at 3.50 a.m. on 31 July, and some gains were made at Pilckem Ridge, but in the afternoon heavy rain blinded the artillery observers and German counter-attacks retook ground.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 113–116"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The attack at Langemarck on 16–18 August took some ground, but German counter-attacks forced the British back.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 588–591"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Plumer’s bite-and-hold attacks at the Menin Road from 20 September, and at Polygon Wood and Broodseinde, drove the Germans back to the top of the ridge.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 120–127"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 592–597"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Attacks in rain in October gained little, and the Canadian Corps attacked from 26 October.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 128–131"
+              }
+            ]
+          },
+          {
+            "text": "On 6 November the Canadians carried the whole of Passchendaele, and four days later the offensive closed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 601"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 132–133"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The sources disagree about the opening plan. Spencer Jones writes that Haig rejected the careful, methodical offensive Plumer proposed in favour of a more ambitious operation under Gough; Britannica says Gough favoured a step-by-step approach for the first day and Plumer urged going all out, and that Haig agreed with Plumer. Either way Haig counted on an early breakthrough. After Gough's repeated attacks gained little, he gave Plumer the leading role for the limited attacks of September. In October, with the weather breaking, he ordered deeper objectives and kept the offensive going; Currie protested at the order to attack Passchendaele but then prepared methodically, building roads, tramlines and gun positions before he attacked. The despatch gives Haig's reasons at each stage. After the August failures he put the attack on the high ground across the Menin Road under Plumer as a single self-contained operation, and changed the method to meet the German elastic defence, chiefly, a note explains, by limiting the depth of objectives. After Broodseinde on 4 October he weighed the doubtful chance of taking the rest of the ridge before winter against the signs of German confusion and discouragement, judged that there was no reason to expect an abnormally wet October, and decided to go on, partly to help the French attack at Malmaison on 23 October. By mid-October, he wrote, there was no hope of taking the rest of the ridge that year, but limited attacks could reach Passchendaele and keep the Germans concentrated in Flanders while the surprise attack at Cambrai, fixed for 20 November, was prepared.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the August failures Haig gave Plumer the attack on the high ground across the Menin Road as a single self-contained operation, and changed the method to meet the German elastic defence.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 119–120"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "After Broodseinde he weighed the doubtful chance of taking the rest of the ridge before winter against the signs of German confusion, judged that there was no reason to expect an abnormally wet October, and decided to go on, partly to help the French attack at Malmaison.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 127–128"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Currie objected to the attack on Passchendaele, fearing its cost, but Haig insisted, and Currie prepared carefully, building roads, gun pits and tramlines before he attacked.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Haig wrote that the policy of activity was further emphasised by developments in Italy and by the approaching German power to draw reinforcements from Russia.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 132"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The rain that began on the first afternoon decided the course of the battle: on destroyed drainage the ground became a swamp, and a rapid breakthrough became virtually impossible. Plumer's limited attacks under overwhelming artillery support, known as bite and hold, won ground and broke up German counter-attacks in late September; Britannica notes that the farthest objective on 20 September was less than 1.6 kilometres deep. Haig took these successes as a sign that the enemy was close to collapse, and the deeper attacks of October failed in the mud.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The rain that began on the first afternoon decided the course of the battle, turning the landscape into a swampy quagmire.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 116"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Plumer’s limited attacks, each stopping about fifteen hundred yards in under the cover of massed artillery, broke up the German counter-attacks in late September.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The British took the high ground around Ypres and advanced about 8 kilometres, but they came no nearer to the coast, and the offensive did not remove the U-boat threat. Both sides suffered very heavy losses in a battle of attrition. Haig regarded it as a success that had brought the German armies closer to destruction, although it was not the breakthrough he had sought.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The British took the high ground around Ypres but came no nearer to the coast.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 601"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Canadian War Museum estimates two hundred and seventy-five thousand British and two hundred and twenty thousand German casualties, and counts some fifteen thousand seven hundred Canadian, very close to Currie’s own estimate of sixteen thousand.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 1
+            "text": "Haig’s general review claims that the enemy had used up seventy-eight divisions, and that the weather rather than German resistance had prevented the capture of the whole ridge.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 133"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "In the spring of 1918 the British gave up the Passchendaele ridge without a fight before the German offensive. Jones notes that a German General Staff appreciation judged that the losses in Flanders had brought Germany to the brink of destruction, and that during the battle the German army had turned to an elastic defence based on shell craters and concrete bunkers. Lloyd George later condemned the campaign, and Passchendaele became the symbol of the suffering of the Western Front and the centre of British and Commonwealth commemoration at Ypres, where the Menin Gate records soldiers who have no known grave.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle delivered a blow to the morale of the British Expeditionary Force, the Canadian War Museum writes, and Passchendaele remains synonymous with the costly fighting on the Western Front.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "It is often remembered as the low point of the British war effort.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Limited objectives within the range of massed artillery won ground and defeated counter-attacks where deep objectives did not. A plan that relies on surprise and on rapid movement cannot succeed on ground known to flood, attacked in full view of the defender. Above all, the battle shows the cost of persisting after the conditions for success have gone, when optimistic assessments of enemy morale replace evidence.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Limited objectives within the range of massed artillery won ground and defeated counter-attacks where deep objectives did not.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 119–120"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "A plan that relied on rapid movement could not succeed on ground known to flood once its drainage was destroyed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 571"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Jones notes that the historiography of Third Ypres remains especially controversial and divided on whether the British Army conducted the offensive appropriately. The National Army Museum asks whether the gains were worth the cost and whether the battle should have been stopped earlier; Britannica stresses that Haig's assurances about German losses and morale were not borne out. The Canadian War Museum argues that the more populous Allies could better absorb such losses, and Jones cites the German General Staff's own view of its losses. The sources give different casualty figures for both sides, and they disagree on whether Gough or Plumer favoured the more cautious plan. Haig's despatch, written in December 1917 and published in January 1918, presents the offensive as a struggle against the weather and the ground in which each attack wore the enemy down. The 1919 edition adds in a note the fuller reasons that Major-General Sir John Davidson gave to the House of Commons in 1919: Russia had ceased to fight, the French army was weakened by grave internal troubles, Italy had suffered a great reverse, the Americans were not yet ready, and only the British army could keep the initiative from the Germans.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The National Army Museum writes that the plan did not learn the lessons of the Somme, and asks whether the battle was worth its cost.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Canadian War Museum argues that the more populous Allies could better absorb such losses, especially with the United States now in the war.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Haig’s despatch, written in December 1917, presents the offensive as a struggle against the weather and the ground in which each attack wore the enemy down.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 127"
+              },
+              {
+                "source": 4,
+                "locator": "p. 133"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "A note in the 1919 edition adds fuller reasons: the Russian armies had ceased to be a fighting force, the French army was weakened, Italy had suffered a great reverse, and only the British army could keep the initiative.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 127"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The sources give different casualty figures for both sides.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National Army Museum gives the course of the offensive, Plumer's bite-and-hold method and the debate over its cost. Spencer Jones's 1914-1918-online article gives the strategic aims, the command changes, the German defence and the historiography. Britannica gives the planning, the cabinet's decision, the ground and weather, and the Canadian attack. The Canadian War Museum gives Currie's objection, preparations and assault. Haig's despatch of 25 December 1917, in J. H. Boraston's edition of 1919, gives the commander's account of the purpose, the weather, the change to Plumer's method and his reasons for continuing into November.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Army Museum gives the course of the offensive, Plumer’s bite-and-hold method and the debate over its cost, and the Canadian War Museum Currie’s objection, preparations and assault.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Haig’s despatch of 25 December 1917, in J. H. Boraston’s edition of 1919, gives the commander’s account of the purpose, the weather, the change to Plumer’s method and his reasons for continuing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 98–133"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Buchan’s History of the Great War, read for the diagram, gives Messines and the stages of the main battle.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 570–601"
+              }
+            ]
           }
         ]
       }
@@ -5767,251 +7419,555 @@
         "title": "Erich Ludendorff, My War Memories, 1914–1918, vol. 2 (London: Hutchinson, 1919)",
         "url": "https://archive.org/details/mywarmemories19102lude",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Seeing that tanks were useless in the Flanders swamps, officers of the British Tank Corps looked for ground where they could succeed. Their chief staff officer, Colonel J. F. C. Fuller, drew up a plan for a large raid into a pocket of rolling downland south-west of Cambrai, enclosed by canals, where a swarm of tanks would attack without any preparatory bombardment. With Passchendaele showing the need for new tactics, the British command adopted the scheme.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "While the struggle at Passchendaele dragged on, the National Army Museum writes, the British command approved a plan to attack and encircle the German-held railhead of Cambrai.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Buchan writes that the idea originated with Sir Julian Byng, who worked out the scheme with Major-General Hugh Elles of the Tank Corps in September, and that Haig consented on 20 October.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 88"
+              }
+            ]
+          },
+          {
+            "text": "Passchendaele had made the Germans concentrate in Flanders and thin other sectors, so a blow struck at once in an unexpected quarter might gain real surprise.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 87"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The command turned the raid into a full offensive with far-reaching aims, including the capture of Cambrai and a thrust toward Valenciennes, partly to relieve pressure on the French front. Britannica notes that the resources for those aims had been drained by Passchendaele. Cambrai was a German-held railhead behind the Hindenburg Line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan writes that the Allied command, like the German General Staff, was looking for a way to break the rigidity of trench warfare.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 87"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Haig hoped a success would give the enemy an uneasy winter, and he was mindful of the Italian situation after Caporetto.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 87"
+              },
+              {
+                "source": 5,
+                "locator": "p. 96"
+              }
+            ]
+          },
+          {
+            "text": "Cambrai was a main railway centre behind the Hindenburg Line, and an advance would bring it and the great lateral railway under British guns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The attack was to break the Hindenburg Line on a front of about 16 kilometres some 13 kilometres west of Cambrai and encircle the town. It was planned as an all-arms battle of tanks, cavalry, aircraft, artillery and infantry, with the cavalry to exploit any breakthrough.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The operation was planned as an all-arms battle of tanks, cavalry, aircraft, artillery and infantry, meant to break the Hindenburg Line and encircle the town.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Haig’s despatch, quoted by Buchan, hoped to take the Bourlon ridge on the first day, secure the right flank toward Rumilly, and pass masses of cavalry through to disorganise the enemy’s rear.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 89–90"
+              }
+            ]
+          },
+          {
+            "text": "Buchan argues that the plan contemplated a limited raid which in the nature of things could not be limited or easily broken off.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Unlike Flanders, the rolling downland of the sector suited tanks. The Hindenburg Line had three lines of defences with wide ditches, so many tanks carried fascines, bundles of brushwood, to fill them for tanks and infantry to cross.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The sector was very thinly held and gave cover for assembling tanks unseen, Buchan writes, and its downland suited tanks better than the Flanders mud.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 88–89"
+              },
+              {
+                "source": 5,
+                "locator": "p. 87"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The German defences were complicated and very strong, with outposts, the Siegfried Line proper and a reserve line behind.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Many tanks carried fascines, huge bundles of sticks, to drop into the deep ditches of the German lines as bridges for the tanks and infantry behind.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "General Sir Julian Byng's Third Army made the attack, with the largest number of tanks yet assembled, five cavalry divisions and squadrons of the Royal Flying Corps; at the point of attack the British heavily outnumbered the defenders. The sector was held by the German Second Army under General Georg von der Marwitz.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Byng’s Third Army made the attack with six infantry divisions on a six-mile front, Elles leading the tanks.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              },
+              {
+                "source": 5,
+                "locator": "p. 92"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Imperial War Museums count four hundred and seventy-six tanks, three hundred and seventy-eight of them in combat roles, and LeMO gives the same split, with ninety-eight supply tanks.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The sector was held by the German Second Army under Marwitz.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 98"
+              },
+              {
+                "source": 4,
+                "locator": "p. 497"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The tanks were brought up by rail and moved into position at night to escape German air reconnaissance, and cloudy weather limited flying by day. The artillery did not register its targets beforehand, so that the barrage would come as a surprise, in keeping with Fuller's idea of attacking without warning. On the German side, Ludendorff writes that the Siegfried (Hindenburg) position here was only weakly held: to meet the fighting in Flanders, Crown Prince Rupprecht's army group had, with the high command's consent, thinned it to tired or Landwehr divisions, and a fresh division from the east had only just begun to arrive. He admits that the British, concentrating tanks and cavalry by night under cover of Havrincourt Wood, took the Germans by surprise.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "There was to be no preliminary bombardment: the tanks were to break the wire, and the guns were to fire on unregistered targets.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 89"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff writes that the Siegfried position was only weakly held by tired or Landwehr divisions, the 107th Division had just begun to arrive from the east, and the British had concentrated under cover of darkness and Havrincourt Wood.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 494"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 493–494"
+            "text": "Buchan writes that the enemy took prisoners before the attack but learned little from them, and the low grey skies of late November favoured Byng.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 92"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At dawn on 20 November a brief, intense bombardment fell on the whole front, and the tanks advanced with the infantry behind a creeping barrage while aircraft attacked trenches, convoys and gun positions. All three lines of the Hindenburg defences were penetrated and some units advanced about 8 kilometres, taking several villages and many prisoners; LeMO notes that British cavalry reached the outskirts of Cambrai, whose people had been ordered out by the German authorities. By evening more than half the tanks were out of action. Ludendorff says the first German reinforcements could not arrive by train before the 21st and enough troops to stop the attack not before the 23rd, and that the advance was parried on 22 and 23 November along the line Moeuvres–Bourlon–Fontaine–Noyelles–Masnières. Progress slowed in heavy fighting, and by 28 November the British held a salient on the crest of Bourlon Ridge; the offensive was halted the next day. On 30 November the German Second Army struck both flanks of the salient, with its main effort in the south toward Banteux and Gouzeaucourt. In the north the attack was held; in the south it broke through, and a counter-attack by the Guards Division and then a tank brigade averted disaster. By 5 December the British had been driven back almost to their starting line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At twenty past six on 20 November a single gun gave the signal, and the tanks crept forward into the fog with the infantry behind them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 92"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By evening over 5,000 prisoners had been brought in, but Flesquières, Rumilly and the Bourlon ridge had not been taken, and more than half the tanks were out of action.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 93–94"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "LeMO writes that British cavalry reached the outskirts of Cambrai, whose people had been ordered out by the German authorities.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ludendorff writes that the first German reinforcements could not reach Cambrai by train before the 21st, and that the blow was parried on the 22nd and 23rd on the line Moeuvres–Bourlon–Fontaine–Noyelles–Masnières.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 496"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 494–497"
+            "text": "Bourlon village and wood changed hands in heavy fighting from 23 to 27 November, and the British held a strong position on the ridge without establishing it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "At 7.30 a.m. on 30 November the German counter-stroke broke on the southern flank between Masnières and Vendhuille and overwhelmed the line, while the northern attack west of Bourlon failed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 99–101"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The British withdrew step by step in early December, and the battle went on until 5 December.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 101"
+              },
+              {
+                "source": 4,
+                "locator": "p. 497"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The British command's decisive choice was to turn a raid into an offensive with distant objectives without the reserves to pursue them; no adequate reserves were set aside to exploit a breakthrough, because so many troops were committed at Passchendaele. On the first morning Ludendorff ordered rested divisions railed to Cambrai and asked Rupprecht's group to move troops north of the town, and once the attack was checked he decided to strike the British in the flank; he credits the Second Army's chief of staff, Lieutenant Colonel Stapff, and Marwitz's energy for the counter-stroke. The German command answered on 30 November with intense artillery, mortars, gas and infiltrating storm troops against the flanks of the salient rather than its point.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the forty-eight hours of grace Haig decided to go on until Bourlon was won, which Buchan judges unwise, since his force was too small to win it and hold his gains.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 95–96"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ludendorff decided at once to take the British attack in the flank, and credits the Second Army’s chief of staff, Lieutenant-Colonel Stapff, and its commander’s energy for the counter-stroke.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 496–497"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 494–496"
+            "text": "The German attack of 30 November used the new tactics first practised at Caporetto, with no advancing barrage to warn the defenders.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 99"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The first morning decided what the attack could achieve: it broke deep into the defences at little cost, but tank breakdowns and losses, bad weather that kept the cavalry from exploiting, isolated units and poor communications left the gap unexploited. Ludendorff writes that the British commander did not exploit his great initial success, or the Germans could not have limited the gap, and credits the newly arrived 107th Division with the early check. The German counter-stroke of 30 November then reversed most of the gains, although it too lost momentum when reinforcements and supplies could not be brought up and its command and communications broke down; Ludendorff adds that a good division stopped to go through a British supply depot instead of pressing on.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The check at Flesquières village and the destruction of the bridge at Masnières kept the cavalry from passing through on the first day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 94"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ludendorff credits the newly arrived 107th Division with the early check, and writes that a good division stopped on 30 November to go through a British supply depot.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 496–497"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4,
-            "locator": "pp. 495–497"
+            "text": "Many tanks broke down or were destroyed, the National Army Museum notes, and adequate reserves had not been set aside for a breakthrough.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The British kept only the ground they had taken around Havrincourt, Ribécourt and Flesquières, and losses on the two sides were about equal. The Imperial War Museums judge that the battle had little strategic effect on the fighting on the Western Front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The British kept the ground around Havrincourt, Ribécourt and Flesquières, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan reckons that the British retained sixteen square miles of enemy territory, including seven miles of the Siegfried Line, against seven won by the Germans, with losses much the same on both sides.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 102"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Viewed in the light of the central strategy of the war, he writes, Cambrai effected nothing.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 102"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Cambrai was the first large-scale massed use of tanks and aircraft in battle, and it showed that the British could break deep into German defences quickly and at relatively low cost. In their tactics both sides foreshadowed the fighting of 1918: the British combination of tanks, unregistered artillery fire, infantry and aircraft, and the German counter-attack by infiltrating storm troops. Both applied these lessons in the following year.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Cambrai showed that the British could break deeply and quickly into German defences with relatively few casualties, but also that better communications were needed to exploit success.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "The first massed use of tanks and aircraft and the speed of the German counter-stroke pointed to a new form of offensive, which both sides tried to apply the following year.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Surprise and the combination of arms could break into the strongest defences; breaking out needed reserves, reliable vehicles and communications that could keep pace with success. Objectives must match the forces available, and an attack launched while another offensive absorbs the reserves can win ground but not hold it. The defender's problem was time: Ludendorff notes that a division ordered to Cambrai generally took two or three days and some thirty trains to arrive, and that the lack of motor transport was much felt.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Surprise and the combination of arms could break into the strongest defences, but breaking out needed reserves and communications that could keep pace.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 94"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 4,
-            "locator": "p. 495"
+            "text": "The defender’s problem was time: Ludendorff writes that a division ordered to Cambrai took some thirty trains to arrive, and that the lack of motor transport was much felt.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 495–496"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources weigh the battle differently. Britannica concludes that it showed armour was the key to a decision on the Western Front; the Imperial War Museums stress its limited strategic effect and its place as a forerunner of combined-arms warfare; the National Army Museum stresses the need for better communications to exploit success. They also explain the failure to exploit differently: Britannica points to the weather and late infantry reinforcements, the National Army Museum to breakdowns, the commitment at Passchendaele, isolated units and poor communications. They give slightly different depths of advance. The German sources differ among themselves: LeMO dates the German counter-attack from 23 November and concludes that the Germans had no effective defence against tanks, while Ludendorff dates it to 30 November, calls it a complete victory over a considerable part of the British Army and a source of lessons for 1918, and argues that the tanks succeeded at Cambrai only because they met a lightly held position manned by older men with little artillery. LeMO's figures for prisoners and losses are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan answers the criticism that the battle should have been broken off on 22 November, when the hours of grace had passed, and judges that Haig took a legitimate risk.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 102"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "LeMO dates the German counter-attack from 23 November and concludes that the Germans had no effective defence against tanks, while Ludendorff puts it on 30 November and calls it a complete victory over a considerable part of the British Army.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 497"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff later argues that the tanks succeeded at Cambrai only because they met a lightly held position.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 576"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4,
-            "locator": "pp. 497, 576"
+            "text": "The Imperial War Museums stress the battle’s limited strategic effect and its place as a forerunner of combined-arms warfare.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The National Army Museum gives the plan, the first day, the German counter-attack and the battle's significance. Britannica gives Fuller's original idea, the British command's aims, the forces and the course of the battle to 5 December. The Imperial War Museums give the tanks' preparation, the unregistered barrage, the fighting for Bourlon Ridge and the ground that was kept. Manfred Wichmann's article for the German Historical Museum's LeMO, in German, and Ludendorff's war memoirs give the German side: the weakly held line, the surprise, the arrival of reserves and the counter-stroke.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Army Museum gives the plan, the first day, the counter-attack and the battle’s significance, and the Imperial War Museums the tanks, the unregistered barrage, the fight for Bourlon and the ground kept.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plan, the course of the battle and its judgment.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 87–102"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO, in German, and Ludendorff’s memoirs give the German side: the weakly held line, the surprise, the reserves and the counter-stroke.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 494–497"
+              }
+            ]
           }
         ]
       }

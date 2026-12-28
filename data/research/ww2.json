@@ -31,198 +31,553 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After rapid Japanese expansion, the Combined Fleet planned an operation against Midway in June 1942.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first phase of Japanese operations, the seizure of Malaya, Singapore, the Dutch East Indies, the Philippines and island groups in the central and western Pacific, was virtually complete by March 1942, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 81–83"
+              }
+            ]
+          },
+          {
+            "text": "On 16 April Admiral Isoroku Yamamoto, commander in chief of the Combined Fleet, convinced the Imperial General Staff to agree to his Midway and Aleutians strategy.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 88–91"
+              }
+            ]
+          },
+          {
+            "text": "The Doolittle raid of 18 April reinforced the Japanese sense that they needed an extended first line of defence and advanced the date of the operation.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Yamamoto hoped to draw American carriers into a decisive engagement. U.S. intelligence identified Midway as the principal objective.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Yamamoto believed that the operation would draw out the American carriers and destroy them in a decisive battle, the Naval War College study writes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 89–90"
+              }
+            ]
+          },
+          {
+            "text": "American cryptanalysts tentatively identified the designator AF as Midway in March, and on 22 May, after a radio deception, its meaning was confirmed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 110–117"
+              }
+            ]
+          },
+          {
+            "text": "Hypo then predicted an attack on Midway on 4 June, and Nimitz used the estimate to plan his countermeasures, including the reinforcement of the island.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 116–123"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Japan sought a favorable fleet battle; Nimitz sought to protect Midway while exploiting advance warning. Nagumo's battle report sets out his estimate before the battle: the enemy was unaware of the plan, no American force built around carriers was believed to be near, and after destroying Midway's air strength he expected still to be able to destroy any task force that came out to fight.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese plan was a feint toward Alaska followed by the invasion of Midway, with carrier and battleship forces waiting unseen to the west to destroy the Pacific Fleet when it responded.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 96–97"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Nagumo’s estimate before the battle was that the enemy was not aware of the plan, and that after destroying Midway’s air strength he would still be able to destroy any task force that came out to fight.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 3"
+              }
+            ]
+          },
+          {
+            "text": "The Naval War College study writes that the planners properly took the American carrier striking force as the ultimate objective of the operation.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 155"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The engagement spread across open ocean around the atoll. Scouting aircraft connected widely separated forces.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The engagement spread across open ocean around the atoll, and scouting aircraft connected widely separated forces.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 135–145"
+              }
+            ]
+          },
+          {
+            "text": "The Americans’ presence at French Frigate Shoals prevented the Japanese from refuelling flying boats to reconnoitre Pearl Harbor, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 125–126"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Nagumo led four Japanese fleet carriers. Fletcher and Spruance commanded three American carriers under Nimitz's operational direction. His report also records that turnover had left most new aircrew barely able to land on a carrier by day, and that no joint training had been possible before the operation.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nagumo’s Carrier Strike Force comprised the four large carriers Akagi, Kaga, Sōryū and Hiryū with 229 aircraft, while Yamamoto followed with the Main Body in the battleship Yamato.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 93–94"
+              },
+              {
+                "source": 2,
+                "locator": "p. 126"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Rear Admiral Raymond A. Spruance’s Task Force 16, with Enterprise and Hornet, and Rear Admiral Frank Jack Fletcher’s Task Force 17, with Yorktown, joined north-east of Midway on 2 June, and Fletcher took tactical command.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 133–135"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Nagumo’s report records that turnover had left inexperienced fliers barely able to land on a carrier by day, and that no joint training had been possible.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 5–6"
+              }
+            ]
+          },
+          {
+            "text": "The study notes that the senior seagoing commanders, Nagumo and Kondō, were not consulted at all in the planning.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 108"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "American carrier groups waited northeast of Midway; the Japanese carrier force approached to support the island attack. Fog on the approach forced Nagumo to break radio silence to change course on 3 June (Tokyo date); his report presumes that this gave the enemy a chance to detect him.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Fog on the approach forced Nagumo to break radio silence to change course on 3 June, Tokyo date, his report records.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 6"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Japanese radio intelligence suggested that at least one American task force was at sea, but the information was withheld from the strike force because of Yamamoto’s strict radio silence, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Fletcher’s carriers waited at Point Luck, in position to ambush the Japanese carriers while their Midway strike was recovering, Cox writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 2,
+                "locator": "p. 135"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The 4 June island strike was followed by unsuccessful American attacks, devastating dive-bomber strikes and Japanese counterattacks.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 3 June land-based aircraft from Midway found and attacked the Japanese transports, without effect.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 133–135"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Early on 4 June Japanese carrier aircraft bombed Midway, and over the next two hours the attacks by Midway-based aircraft on the carriers were beaten off with heavy losses.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 137–139"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Between 0930 and 1030 the torpedo bombers from the three American carriers were nearly wiped out, but they drew off the defending fighters, and dive bombers from Enterprise and Yorktown wrecked Kaga, Akagi and Sōryū.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 139–142"
+              }
+            ]
+          },
+          {
+            "text": "Hiryū’s aircraft disabled Yorktown and then forced her abandonment, and Enterprise’s dive bombers mortally damaged Hiryū at about 1700.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 142–144"
+              }
+            ]
+          },
+          {
+            "text": "On 6 June American dive bombers sank the cruiser Mikuma, and the submarine I-168 torpedoed Yorktown, which sank on 7 June.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 145–146"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Fletcher authorized Spruance's early strike while retaining aircraft pending better information. Nagumo faced conflicting demands to rearm aircraft and recover the island strike. Nagumo's report gives the sequence from his side, in Tokyo time and dates, a day ahead of American reckoning. He had held torpedo planes ready against ships, but when the leader of the Midway strike signalled that a second attack was needed he ordered them rearmed with land bombs. His search plane's report of enemy ships, filed at 0428, reached him at about 0500 without the ship types, and a carrier was first mentioned at 0520. With the planes being rearmed, he decided to recover the returning strike and then attack in strength; the enemy struck while the carriers were still preparing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Spruance’s decision to launch full strike packages from Enterprise and Hornet as early and at as long range as he did cast the die, Cox writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Cox argues that the valour of the American attackers and the anti-aircraft defence convinced Nagumo that Midway was a serious threat to be dealt with immediately, setting in motion a chain of decisions that led to disaster.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Nagumo ordered his reserve rearmed with land bombs for a second attack on Midway before he knew American carriers were present, in violation, Cox writes, of Yamamoto’s orders to keep it armed against ships.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 4,
+                "locator": "p. 7"
+              },
+              {
+                "source": 2,
+                "locator": "p. 138"
+              }
+            ]
+          },
+          {
+            "text": "His search plane’s report of enemy ships, filed at 0428, reached him at about 0500 without the ship types, and a carrier was first mentioned at 0520.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 7"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "American dive bombers disabled three Japanese carriers in the morning; Hiryū was mortally damaged later that day. His report blames the search as much as anything: the cruiser Tone's plane on the line that found the Americans took off twenty to thirty minutes late, and the plane on the next line, which should have seen them, did not, perhaps because of cloud.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "American dive bombers disabled three Japanese carriers in the morning, and Hiryū was mortally damaged later that day.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 139–144"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nagumo’s report blames the search: Tone’s plane on the line that found the Americans took off twenty to thirty minutes late, and the plane on the next line, which should have seen them, did not, perhaps because of cloud.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–42"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Cox writes that the battle could easily have gone the other way: had Akagi survived the one bomb that hit her, her counterstrike might have taken out all three American carriers.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Japan abandoned the invasion. Four Japanese carriers and the American Yorktown were lost. Nagumo's report claims two carriers of the Enterprise class sunk by Hiryū's aircraft; Yorktown was the only American carrier lost, and the American translators note that a later Japanese sighting of four carriers counted the same ships twice.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The destruction of the Carrier Strike Force compelled Yamamoto to abandon the invasion of Midway.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "pp. 143–150"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Against the loss of one American carrier the Japanese lost four, all of which had taken part in the attack on Pearl Harbor, and over a hundred trained pilots who could not be replaced.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Nagumo’s report claims that two carriers of the Enterprise class were sunk by Hiryū’s aircraft; Yorktown was the only American carrier lost.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 8"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The result materially altered the carrier balance, but did not end the Pacific War.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Japanese plans to advance on New Caledonia, Fiji and Samoa were postponed, and the balance of sea power in the Pacific began to shift, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Naval War College study calls Midway the turn of the tide in the Pacific and the beginning of the end for the Japanese navy, whose aura of invincibility was shattered.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 153"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Intelligence created opportunity without removing uncertainty. Scouting, carrier deck operations, navigation and command decisions shaped whether it could be exploited. Nagumo drew his own lessons: stronger searches, flexibility in concentrating and dispersing the carriers, and speedy launches once the enemy is sighted. He also concluded that bombing could not put airfields like those on Midway out of action.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Naval War College study concludes that the Japanese plans were overly complex and rigidly timed, and that operation plans should be simple and flexible.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 154"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Yamamoto committed all the available strength of the Combined Fleet, observing the principle of mass but grossly violating the principle of economy of effort, the study argues.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 155"
+              }
+            ]
+          },
+          {
+            "text": "Nagumo drew his own lessons: stronger searches, flexibility in assembling and dispersing the carriers, and speedy take-offs once the enemy is sighted.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
+          },
+          {
+            "text": "Intelligence set the stage for victory, Cox writes, but the battle still had to be fought and won.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "A simple luck-versus-genius explanation obscures interacting causes. The schematic illustrates sequence, not verified ship tracks. Nagumo's own report, dated 15 June 1942 and written for the highest levels of the Japanese navy, attributes the defeat chiefly to the late and incomplete contact report, the failed search and the clouds, rather than to his rearming order. It is the defeated commander's account, written after the war diaries and charts of many of the ships had been lost, though the American editors who published it in 1947 found nothing to suggest it was not frank.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Naval History and Heritage Command credits the victory to communications intelligence, astute analysis, judicious carrier tactics and more than a little luck.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Cox argues that Nagumo, far from being indecisive as many accounts portray him, moved aggressively and in accordance with doctrine, and that his offensive mentality arguably cost him the battle.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Nagumo’s own report, written for the highest levels of the Japanese navy, lays the defeat chiefly on the late and incomplete contact report and the clouds; the American editors who published it found nothing to suggest it was not frank.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 1"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 40–42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "NHHC provides chronology and intelligence context; the Naval War College study supports analysis of command decisions and incomplete information. Nagumo's detailed battle report, translated by the Office of Naval Intelligence in 1947, gives the Japanese estimate, the approach, the search, the rearming and the commander's lessons.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Naval History and Heritage Command gives the intelligence, the forces and the battle, and Samuel J. Cox’s overview and remarks the decisions on both sides.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Naval War College study gives the Japanese planning and its lessons, and Nagumo’s detailed battle report gives his estimate, the search, the rearming and his lessons.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 81–160"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 1–58"
+              }
+            ]
           }
         ]
       }
@@ -4462,224 +4817,593 @@
         "title": "Japanese Navy Ministry, “Reply to a Questionnaire Concerning the Pearl Harbor Attack” (22 October 1945), in Pearl Harbor Attack: Hearings before the Joint Committee on the Investigation of the Pearl Harbor Attack, part 13 (Washington, 1946), pp. 415 ff.",
         "url": "https://archive.org/details/pearlharborattac13unit",
         "publisher": "Internet Archive"
+      },
+      {
+        "title": "Homer N. Wallin, Pearl Harbor: Why, How, Fleet Salvage and Final Appraisal (Washington: Naval History Division, 1968)",
+        "url": "https://www.ibiblio.org/hyperwar/USN/Wallin/index.html",
+        "publisher": "HyperWar (ibiblio)"
+      },
+      {
+        "title": "Stetson Conn, Rose C. Engelman and Byron Fairchild, Guarding the United States and Its Outposts (Washington: Office of the Chief of Military History, 1964), United States Army in World War II",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-WH-Guard/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Relations between Japan and the United States worsened through the 1930s over China. Japan took Manchuria in 1931 and began a war to conquer China in 1937; in 1940 it joined the Axis and by 1941 it had occupied all of Indochina. The United States aided China, strengthened its forces in the Pacific and, in July 1941, froze Japanese assets and embargoed oil and other war materials.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The road to war between Japan and the United States began in the 1930s, when differences over China drove the two nations apart, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 9–22"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Japan conquered Manchuria in 1931, began its war to conquer the rest of China in 1937, allied itself with Germany in 1940 and in the following year occupied all of Indochina.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 13–19"
+              }
+            ]
+          },
+          {
+            "text": "The United States increased its aid to China, strengthened its forces in the Pacific and cut off the shipment of oil and other raw materials to Japan.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Wallin dates the American oil embargo to 1 August 1941, after Japan had taken bases in southern Indochina.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Japan, poor in natural resources, saw the embargo on oil as a threat to its survival and resolved to seize the resource-rich territories of Southeast Asia, although this would mean war with the United States. The Japanese records trace the decision step by step: on 6 September 1941 an Imperial Conference resolved, in the name of “self-existence and self-preservation”, to complete preparations for war with the United States, Britain and the Netherlands by the end of October while negotiating, and to go to war if its demands were not met by early October. Negotiations continued through the autumn, but after the Hull Note of 27 November Prime Minister Tōjō Hideki's government gave up hope of a settlement, and on 1 December an Imperial Conference decided on war; Tōjō argued that war was the only way out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Japan, poor in natural resources, saw the embargo on oil as a threat to its survival and resolved to seize the resource-rich territories of Southeast Asia, though this meant war with the United States.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 6 September 1941 an Imperial Conference resolved, for Japan’s self-existence and self-preservation, to complete preparations for war with Britain and the United States by the end of October while negotiating, and to go to war if its demands were not met by early October.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 19–20"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The JACAR commentary writes that after the Hull Note, which Wallin dates 26 November, the government dismissed any possibility of a breakthrough, and the Imperial Conference of 1 December formally decided on war.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 20–22"
+              },
+              {
+                "source": 4,
+                "locator": "p. 392"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Prime Minister Tōjō explained to the conference that war was the only choice left to Japan, JACAR writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Admiral Isoroku Yamamoto, commander of the Combined Fleet, planned a surprise attack to immobilise the US Pacific Fleet at Pearl Harbor at the outset of the war, so that the Japanese conquest of Southeast Asia and the East Indies could proceed unhindered. Its key elements were meticulous preparation, surprise, and carriers and naval aviation used on an unprecedented scale. The orders as reconstructed for the congressional investigation give the aim in Yamamoto's order of 22 November: to attack the main strength of the United States Fleet in Hawaiian waters at the opening of hostilities and inflict crippling damage on it, with the first attack at dawn, and then to withdraw at once to Japan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Admiral Isoroku Yamamoto, commander of the Japanese fleet, devised a plan to immobilise the US fleet at the outset of the war with a surprise attack, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The key elements of the plan were meticulous preparation, surprise, and carriers and naval aviation used on an unprecedented scale.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Combined Fleet order as reconstructed for the congressional investigation told the task force to attack the main strength of the United States Fleet in the Hawaii area at the opening of hostilities and inflict crippling damage on it, the first attack at dawn, and then to withdraw.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 417–418"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Pearl Harbor on Oahu was the base of the Pacific Fleet, with its battleships moored along Battleship Row by Ford Island and Army and Navy airfields around the island. The Japanese task force crossed the North Pacific away from normal shipping lanes to a point north of Oahu.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Seven of the eight battleships in harbour were moored on Battleship Row along the south-east shore of Ford Island, while Pennsylvania lay in dry dock across the channel.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 100–109"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The task force crossed the North Pacific away from normal shipping lanes and approached undetected to a point slightly more than 200 miles north of Oahu.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 85–88"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Vice Admiral Chūichi Nagumo commanded the striking force of six heavy aircraft carriers with supporting ships, and submarines were deployed to attack any ships that escaped. At Pearl Harbor command was shared by Admiral Husband E. Kimmel and Lieutenant General Walter C. Short. The US aircraft carriers were away: Enterprise and Lexington were ferrying aircraft to Wake and Midway, and Saratoga was on the West Coast.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Vice Admiral Chūichi Nagumo commanded the striking force, built around six heavy carriers with 24 supporting vessels, while a group of submarines was to sink any warships that escaped.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 88"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Admiral Husband E. Kimmel had succeeded to command of the Pacific Fleet on 1 February 1941, and Lieutenant General Walter C. Short commanded the Army in Hawaii.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 42"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 158–170"
+              }
+            ]
+          },
+          {
+            "text": "The American carriers were away: Enterprise had delivered fighters to Wake, Lexington left on 5 December to take scout bombers to Midway, and Saratoga was on the West Coast.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 53–54"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Kimmel and Short had been warned of the possibility of war, with a war warning on 27 November. Short ordered an alert against sabotage and parked his aircraft close together; Kimmel did not extend reconnaissance to the north-west and kept most of the fleet in harbour. Neither expected the base itself to be attacked. Nagumo's fleet left the Kurile Islands in secrecy on 26 November, five days before the Imperial Conference formally decided on war. The force was to turn back if the negotiations with the United States reached an agreement; on 2 December a dispatch order set the day of attack as 8 December, Japanese date.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The final warning from Washington, sent on 27 November, was designated a war warning and expected an aggressive Japanese move within days, probably to the south, Wallin writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 78"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Short ordered Alert No. 1, against sabotage and internal unrest but no threat from without, and under it the aircraft were bunched rather than dispersed, Conn and his co-authors write.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 169–180"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Wallin calls the decision to keep reconnaissance on a moderate scale in peacetime a command decision based on calculated risks, so that there was a minimum of air reconnaissance on Sunday, 7 December.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 44–48"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Nagumo’s fleet left Hitokappu Bay in the Kuriles on 26 November and was to return at once if agreement was reached in the negotiations; the order of 2 December fixed the opening of hostilities for 8 December, Japanese date.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 392–395"
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 6 a.m. on 7 December the carriers launched the first wave. Early warnings, a submarine attacked by the destroyer Ward and a radar sighting at Opana, were not acted on. Shortly before 8 a.m. the aircraft struck the airfields, destroying many aircraft on the ground, and the battleships: Arizona exploded, Oklahoma capsized and West Virginia and California sank. A second wave at about 8.50 attacked Nevada as she tried to leave the harbour; she was beached to keep the channel clear. The attack ended before 10 a.m., and the Japanese task force withdrew without being attacked.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first wave took off at 0600, and early warnings, a submarine attacked by the destroyer Ward and the Opana radar’s sighting, were not acted on.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 88"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 186–187"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Opana station reported a mass flight approaching from the north at 7.20, but the information centre had officially closed down, Conn and his co-authors write.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
+          },
+          {
+            "text": "Shortly before 8 a.m. the aircraft struck the airfields and the fleet; West Virginia sank, Oklahoma capsized, and at about 8.10 Arizona was destroyed when a bomb ignited her forward magazine.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 100–109"
+              }
+            ]
+          },
+          {
+            "text": "The second wave found Nevada moving down the channel, and on orders from the control tower she beached herself at Hospital Point, keeping the channel clear.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 100–109"
+              }
+            ]
+          },
+          {
+            "text": "The attack ended shortly before ten in the morning, less than two hours after it began.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Yamamoto's plan staked everything on surprise and carrier aviation. Kimmel's decision to send carriers to Wake and Midway saved them; Short's anti-sabotage precautions left aircraft packed together and easy to destroy. The Japanese left the shore facilities of the naval base and the oil storage undamaged; the Naval History and Heritage Command notes that the shore facilities played an important role in the Allied victory. Nagumo's air plan, as reconstructed, gave the first wave not more than four battleships and four carriers as targets, battleships first, with hangars and grounded aircraft on the airfields; the second wave was to seek four or five carriers, then cruisers and battleships. Shore installations and fuel storage were not among the listed targets. Repeated attacks were to follow if the land-based air power had been completely knocked out, but any powerful enemy force approaching was to be attacked instead, and the carriers were to withdraw northward once the second wave had taken off.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kimmel’s sending of the carriers to Wake and Midway saved them, while Short’s alert against sabotage left the aircraft packed together.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "p. 169"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Nagumo’s air plan, as reconstructed, gave the first attack not more than four battleships and four carriers, battleships first, and the second four or five carriers; repeated attacks were to follow only if land-based air power had been completely knocked out.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 421"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Asked after the war why the air assault was not continued, Fuchida recalled that the aim could be met by air attack alone, and that with the American carriers unlocated and some fifty large aircraft left on Hawaii the advantages of a quick withdrawal were apparent.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 410"
+              }
+            ]
+          },
+          {
+            "text": "Wallin writes that Nagumo felt his mission completed and that he should return to Japan as ordered, leaving intact the fuel oil reserve, the shops and the dry docks.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 288"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Complete surprise in the first minutes decided the attack: most of the damage to the battleships was done in the first half hour. What was not hit proved equally important: the carriers were absent, and the shore installations survived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Complete surprise decided the attack: within the first minutes all the battleships beside Ford Island had been hit, and most of the battleship damage was done in the first half hour.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The carriers were absent, the Naval History and Heritage Command writes, and the shoreside facilities of the naval base, which played an important role in the Allied victory, were left undamaged.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Twenty-one ships of the Pacific Fleet were sunk or damaged and a great many aircraft were destroyed, most before they could take off; Japanese losses were light. Americans killed included civilians. All but three of the damaged ships, Arizona, Oklahoma and Utah, were eventually raised or repaired.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Twenty-one ships of the Pacific Fleet were sunk or damaged, 188 aircraft were destroyed and 2,403 Americans were killed, 68 of them civilians.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 100–109"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Twenty-nine Japanese aircraft failed to return, Fuchida recalled.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 410"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "All but three of the ships sunk or damaged, Arizona, Oklahoma and Utah, were raised and repaired.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The attack united a divided nation and swept away support for neutrality; on 8 December Congress declared war on Japan. Kimmel and Short were relieved, and the disaster led to numerous investigations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 8 December the President addressed Congress, which declared war on Japan; Germany and Italy declared war on the United States four days later.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 114"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The President relieved Kimmel and Short without waiting for the Roberts Commission, which reported on 23 January 1942.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 115–117"
+              }
+            ]
+          },
+          {
+            "text": "The shock and anger caused by the attack united a divided nation, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 290"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A brilliant tactical surprise can be a strategic error: the attack brought into the war an enemy whose industrial and political strength Japan could not match. What a strike leaves untouched, carriers, fuel and repair yards, can matter more than what it destroys. Warnings are only useful if they are interpreted correctly.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A brilliant tactical surprise can be a strategic error: the attack brought into the war an enemy whose strength Japan could not match.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 288–290"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "What a strike leaves untouched, carriers, fuel and repair yards, can matter more than what it destroys.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 288"
+              }
+            ]
+          },
+          {
+            "text": "Warnings are useful only if they are interpreted correctly.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 186–187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Britannica records a wide divergence of opinion on responsibility: the Roberts Commission blamed Kimmel and Short, the army and navy boards blamed the War and Navy Departments, and the 1946 congressional majority stressed the lack of preparation in Hawaii. It reports that the “back door to war” theory, that Roosevelt invited the attack, found little support among mainstream historians and was further undermined by declassified code-breaking documents, and that there is substantial evidence that he sought to postpone a clash. The Japanese conference records published by JACAR show the decision for war taking shape over three months, with a deadline set in September and the final decision taken after the Hull Note. The question of a third strike can be set against the plan: the reconstructed orders named ships and airfields, not shore facilities or oil, as targets, allowed repeated attacks only once land-based air power was destroyed, and called for prompt withdrawal; the sources read do not record why no further attack was made. Those orders were burned at the surrender, and the Navy Ministry's reply of October 1945 gives their essentials from the recollections of Rear Admirals Tomioka Sadatoshi and Kuroshima Kameto and Captain Fuchida Mitsuo, then commander of Akagi's air unit; they should be read as recollection, not as the documents themselves.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Roberts Commission found that the Army’s preparations had rested on fear of sabotage and the Navy’s on fear of submarine attack, Wallin quotes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 116"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On a third strike, Wallin cites Nimitz’s letter of 1965 that Nagumo missed a great chance by not following up, while the Japanese reply recalls the reasons for a quick withdrawal.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 290"
+              },
+              {
+                "source": 4,
+                "locator": "p. 410"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The orders were burned at the surrender, and the Navy Ministry’s reply of October 1945 rests on the recollections of Tomioka, Kuroshima and Fuchida, so it should be read as recollection, not as the documents themselves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 399–410"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The JACAR commentaries show the decision for war taking shape over three months, with a deadline set in September and the final decision taken after the Hull Note.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Naval History and Heritage Command's overview gives the background, the plan, the approach, the attack, the losses and the salvage. Britannica gives the diplomatic background, the warnings and responses, the attack and the investigations. Two of JACAR's commentaries on Japanese government documents give the Imperial Conferences of 6 September and 1 December 1941. The Japanese Navy Ministry's reply of 22 October 1945, printed in part 13 of the congressional hearings, gives the essentials of the naval orders for the attack, reconstructed from memory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Naval History and Heritage Command gives the plan, the approach, the attack and the losses, Wallin the warnings, the investigations and a final appraisal, and Conn and his co-authors the Army’s alert and the radar.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 9–290"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 150–196"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The JACAR commentaries give the Imperial Conferences, and the Navy Ministry’s reply in part 13 of the congressional hearings gives the orders reconstructed from memory.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 391–421"
+              }
+            ]
           }
         ]
       }
@@ -4760,220 +5484,545 @@
         "title": "Interrogation Nav No. 77 (USSBS No. 387): Captain Sonokawa Kameo, Operations of 22nd Air Flotilla in Malaya, Tokyo, 14 November 1945",
         "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-77.html",
         "publisher": "U.S. Strategic Bombing Survey, Interrogations of Japanese Officials (HyperWar)"
+      },
+      {
+        "title": "S. Woodburn Kirby, The War Against Japan, vol. I: The Loss of Singapore (London: HMSO, 1957) (History of the Second World War, United Kingdom Military Series)",
+        "url": "https://archive.org/details/war-against-japan-vol-1",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the First World War Britain built a naval base at Singapore and emplaced coastal guns against attack from the sea, but no permanent fleet was based there; a fleet was to be sent only when a threat was imminent. Newspapers and politicians called the island an impregnable fortress, the Gibraltar of the East, although its defences had been underfunded for years.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "From the end of the First World War Britain built a naval base at Singapore and emplaced coastal guns against attack from the sea, but no permanent fleet was based there; one was to be sent only when a threat was imminent, the National Library Board writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Newspapers and political leaders called the island a fortress, impregnable, the Gibraltar of the East, although, the Imperial War Museums write, its defences had been underfunded for years.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bogged down in China and cut off from American, British and Dutch oil, Japan resolved to seize the resources of the Dutch East Indies, and it needed Singapore as a base for that advance. The attack on Malaya was part of a wider offensive launched at the same time as Pearl Harbor. Most senior British planners accepted that the island could not be held if the Malayan mainland was lost.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Bogged down in China and cut off from American, British and Dutch oil, Japan resolved to seize the resources of the Dutch East Indies, and it needed Singapore as a jumping-off point, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The attack on Malaya was part of a wider offensive launched at the same time as Pearl Harbor.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 180–190"
+              }
+            ]
+          },
+          {
+            "text": "Most senior British planners accepted that the island could not be held if the Malayan mainland was lost.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Japanese aimed to advance down the Malay Peninsula and take Singapore from the landward side. The Twenty-Fifth Army's units, drawn from Japan, Manchuria and China, were first assembled on Hainan, carried some 2,000 kilometres by sea to land at the northern end of the peninsula, and were then to fight their way some 1,100 kilometres to Singapore; the plan allowed a hundred days. The British planned a pre-emptive move into Thailand, Operation Matador, which political considerations prevented from being launched in time, and otherwise relied on the jungle and on defence of the peninsula.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The National Institute for Defense Studies writes that the Twenty-Fifth Army’s units were first assembled on Hainan, carried about 2,000 kilometres by sea to the northern end of the peninsula, and were then to break through some 1,100 kilometres to Singapore.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The British had planned a pre-emptive move into Thailand, Operation Matador, which political considerations prevented from being launched until it was too late, the National Library Board writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 169–186"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "Yamashita"
+            "text": "Otherwise British planners relied on the jungle and on the belief that the Japanese would come to grief in it, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Malay Peninsula is long and covered by jungle, and the main Japanese advance came down its western side. Singapore island is separated from the mainland by the Johor Strait, crossed by the Causeway; the island's coastal guns faced the sea, and the Bukit Timah heights held its supply depots and, with the reservoirs, its water.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The main Japanese force moved swiftly down the western side of the peninsula with motor vehicles and bicycles, the National Library Board writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Singapore island is separated from the mainland by the Johor Strait, crossed by the Causeway, and Bukit Timah, its highest point, held the British petrol, oil and supply depots.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Lieutenant General Tomoyuki Yamashita commanded the Japanese Twenty-Fifth Army, well trained and with many more tanks and aircraft. Lieutenant General Arthur Percival commanded British, Australian, Indian and Malay troops who outnumbered the attackers but had little experience, especially of jungle warfare; the IWM notes that British planning was also shaped by racist stereotypes of the Japanese. Force Z, the battleship Prince of Wales and the battlecruiser Repulse, had been sent as a deterrent without the aircraft carrier meant to accompany it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Lieutenant General Tomoyuki Yamashita commanded the Twenty-Fifth Army, and the Imperial War Museums write that he had been offered four divisions but decided that three would be more than enough.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Lieutenant General Arthur Percival’s British, Australian, Indian and Malay troops outnumbered the attackers but had little fighting experience, especially of the jungle.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Imperial War Museums write that British mistakes were also informed by widespread racist stereotyping of the Japanese.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Force Z, the battleship Prince of Wales and the battlecruiser Repulse, was to have been joined by the carrier Indomitable, which ran aground near Jamaica.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 193–198"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Percival spread his troops across the whole peninsula, so that the Japanese outnumbered them at the landing places. On Singapore island he expected the attack east of the Causeway, where the naval base lay, and placed his strongest forces there.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Percival spread his troops across the whole peninsula, so that the Japanese outnumbered them at the landing places, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the island he believed the attack would come east of the Causeway, where the naval base lay, and placed his strongest forces there.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 8 December 1941 Japanese troops landed at Singora and Patani in Thailand and at Kota Bharu in Malaya, and bombs fell on Singapore. Japanese aircraft attacked the RAF airfields, and on 10 December sank Prince of Wales and Repulse, which had no air cover; Captain Sonokawa, who led one of the naval air groups based near Saigon, later said that a submarine had reported the ships the day before, that his aircraft had been loading bombs for an attack on Singapore and were re-armed with torpedoes, and that a night attack was tried because it was feared the ships would attack the invasion transports. Using bicycles, motor vehicles and light tanks, the Japanese outmanoeuvred the defenders down the length of the peninsula, and the last British troops crossed the Causeway on 31 January 1942. On the night of 8 February, after a heavy bombardment, Japanese divisions crossed the Johor Strait in the north-west against the Australian sector, and the Imperial Guards followed at Kranji. They took Bukit Timah on 11 February. On 14–15 February Japanese troops massacred patients and staff at the Alexandra Military Hospital. With the reservoirs lost and water and food running out, Percival and his commanders decided to surrender, and he signed at the Ford Factory on 15 February.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 8 December 1941 Japanese troops landed at Singora and Patani in Thailand and at Kota Bharu in Malaya, and bombs fell on Singapore.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 180–190"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Without air cover, Prince of Wales and Repulse were sunk by bombers and torpedo bombers on 10 December.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 193–198"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Sonokawa recalled that a submarine’s report reached the air flotilla at 1600 on 9 December, while his aircraft were loading bombs for Singapore, and that a night torpedo attack was tried for fear the ships would attack the invasion transports.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 334"
+              }
+            ]
+          },
+          {
+            "text": "The last British troops crossed the Causeway on 31 January 1942, and it was demolished behind them.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 340–342"
+              }
+            ]
+          },
+          {
+            "text": "On the night of 8 February, after a heavy bombardment, the 5th and 18th Divisions crossed the Johor Strait in the north-west against the Australian sector, and the Imperial Guards followed at Kranji the next day.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 375–381"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese took Bukit Timah on 11 February, and on 14–15 February they massacred patients and staff at the Alexandra Military Hospital.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 387–395"
+              }
+            ]
+          },
+          {
+            "text": "With the reservoirs lost and water and rations running out, Percival’s commanders decided on 15 February to surrender, and he signed at the Ford Factory that day.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 409–415"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Percival's dispersal of his forces down the peninsula and his misreading of where the Japanese would land on the island let the attackers concentrate where it mattered. Yamashita chose to attack with three divisions rather than four and drove his troops on at speed; by the end, the IWM notes, he had outrun his supplies and was short of ammunition, and he insisted on unconditional surrender for fear that the British would discover his weakness. Churchill ordered Singapore held to the last man, a political rather than a military imperative.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Percival’s dispersal of his forces and his misreading of where the Japanese would land on the island let the attackers concentrate where it mattered.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By the end Yamashita had outrun his supplies and was short of ammunition, and he insisted on unconditional surrender for fear the British would discover his weakness, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 414"
+              }
+            ]
+          },
+          {
+            "text": "Churchill’s instruction to hold Singapore to the last man, the Imperial War Museums write, was a political rather than a military imperative.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of Prince of Wales and Repulse on 10 December and of air cover over Malaya decided the campaign's course; on the island, the landing in the north-west on 8 February and the loss of Bukit Timah, with its depots and water, left Percival unable to hold out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The loss of Force Z and of air cover over Malaya decided the campaign’s course, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 193–198"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "On the island, the loss of Bukit Timah, with the supply depot and the water supply, left Percival unable to hold out.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Singapore fell on 15 February 1942 in the largest surrender in British history. Malaya had been lost in under two months; the Japanese National Institute for Defense Studies notes that Singapore was taken in 70 days, earlier than the hundred the plan had allowed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Singapore fell on 15 February 1942 in the largest surrender in British history.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 409–415"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3,
-            "locator": "Yamashita"
+            "text": "The National Institute for Defense Studies notes that the Twenty-Fifth Army took Singapore in 70 days, earlier than the hundred the plan allowed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "From 21 February to 4 March 1942, in Operation Sook Ching, Chinese men aged 18 to 50 were ordered to screening centres across the island on the directive of Yamashita, and those whom the Kempeitai or the Imperial Guards judged anti-Japanese, often arbitrarily, were taken to beaches and remote places such as Changi, Punggol and Bedok and machine-gunned; thousands were killed, and the true number is unknown. The prisoners taken at Singapore were treated brutally; many were held at Changi, and others were sent to build the Burma–Thailand railway. Civilians suffered food shortages and conscription under the occupation. The loss began the long decline of British prestige in Asia, and Australia turned increasingly to the United States.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "In the weeks after the surrender, in Operation Sook Ching, Chinese men between the ages of eighteen and fifty were summoned to screening centres on Yamashita’s directive, the National Library Board writes.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The screening was unsystematic and arbitrary, and thousands suspected of being anti-Japanese were taken to places such as Changi, Punggol and Bedok and machine-gunned.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The prisoners taken at Singapore were treated brutally; most were held at Changi, and some were sent to build the Burma–Thailand railway.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "Civilians suffered food shortages and mass conscription, and Australian politicians, feeling betrayed, turned increasingly to the United States.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Speed and initiative can defeat a larger but inexperienced and dispersed defender. Capital ships without air cover are vulnerable to aircraft. A fortress that exists mainly in propaganda, without the fleet, aircraft and landward defences it depends on, cannot be held once its approaches are lost.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Speed and initiative can defeat a larger but inexperienced and dispersed defender.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Capital ships without air cover are vulnerable to aircraft.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 333–335"
+              }
+            ]
+          },
+          {
+            "text": "A fortress that exists mainly in propaganda cannot be held once its approaches are lost.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The IWM argues that Percival made mistakes but was badly let down by superiors who had underfunded the defences for years. The sources qualify the popular idea that Singapore's guns pointed the wrong way: the IWM notes that the coastal artillery was designed against attack from the sea and had few high-explosive shells, while the National Library Board notes that the British army had anticipated a landward attack and planned Operation Matador to meet it. The sources give different strengths for the two armies, and Sonokawa's figures for the attack on Force Z are not used. The National Library Board notes that the death toll of the Sook Ching is unknown, with estimates differing widely.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Imperial War Museums argue that Percival made mistakes but was badly let down by superiors who had underfunded the defences for years.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On the guns that pointed the wrong way, the Imperial War Museums note that the coastal artillery was designed against attack from the sea and had few high-explosive shells, while the National Library Board notes that the British army had anticipated a landward attack.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The sources give different strengths, and the National Library Board notes that the death toll of the Sook Ching is unknown, the official Japanese figure being far lower than the number believed killed.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Imperial War Museums' account by Stephen Walton gives the strategic background, the forces, the campaign, the surrender and its consequences. The National Library Board of Singapore's Infopedia gives the battle for the island, the Alexandra Hospital massacre and the surrender, and, in a separate article, Operation Sook Ching and its aftermath. The Japanese side comes from the National Institute for Defense Studies of Japan's Ministry of Defense, in Japanese, which outlines the Twenty-Fifth Army's plan from its own record of the operation, and from the U.S. Strategic Bombing Survey's interrogation of Captain Sonokawa on the sinking of Force Z.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s official history gives the landings, the loss of Force Z, the retreat, the battle for the island and the surrender.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 169–415"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Stephen Walton’s account for the Imperial War Museums gives the background, the forces and the consequences, the National Library Board the battle for the island and Sook Ching, and the Japanese side comes from the National Institute for Defense Studies and Sonokawa’s interrogation.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 333–337"
+              }
+            ]
           }
         ]
       }
@@ -5054,239 +6103,507 @@
         "title": "Interrogation Nav No. 10 (USSBS No. 53): Captain Yamaoka M., Tokyo, 19 October 1945",
         "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-10.html",
         "publisher": "U.S. Strategic Bombing Survey, Interrogations of Japanese Officials (HyperWar)"
+      },
+      {
+        "title": "Reports of General MacArthur, vol. I: The Campaigns of MacArthur in the Pacific (Washington: Department of the Army, 1966)",
+        "url": "https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/index.html",
+        "publisher": "HyperWar (ibiblio)"
+      },
+      {
+        "title": "Office of Naval Intelligence, The Battle of the Coral Sea, May 4–8, 1942 (Combat Narrative, 1943)",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Coral/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Pearl Harbor Japanese forces expanded rapidly across the Pacific and South-east Asia. By April 1942 Japan had established a defensive perimeter and sought to extend it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By April 1942 the Japanese had formed a defensive perimeter from the Kuriles through the Marshalls to New Britain and west to Java, Sumatra, the Andamans and Burma, the Australian War Memorial writes.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 45–46"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Doolittle raid on Tokyo stirred them to extend the perimeter and cut communications between Australia and the United States.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Japan planned to advance south-east from the Bismarcks and Solomons and seize control of the Coral Sea between Australia and New Caledonia, establishing air bases at Port Moresby in New Guinea and Tulagi in the Solomons. Allied signals intelligence uncovered the plan to take Port Moresby, and all available Allied sea and air power was alerted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese plan of early 1942 advanced south and south-east from Truk and Rabaul, with Tulagi in the Solomons and Port Moresby in New Guinea as the immediate objectives, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 46–47"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The plans were uncovered by signals intelligence, and the Allies countered with a force built around the carriers Yorktown and Lexington.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 47"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Japanese aimed to take Tulagi and then land at Port Moresby, with a carrier strike force to find and destroy the Allied naval forces that came to oppose them. Captain Yamaoka, a staff officer aboard Zuikaku, later gave the fleet carriers three tasks: to cover the Port Moresby invasion group, to attack the American fleet expected to appear, and to raid Townsville in Australia; the light carrier Shōhō was to guard the transports against submarines and air attack. The Allies aimed to stop the invasion of Port Moresby.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese Carrier Strike Force was to find and destroy the Allied naval forces that came to oppose the advance.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Captain Yamaoka, a staff officer aboard Zuikaku, later gave the fleet carriers three tasks: to cover the invasion of Port Moresby, to attack the American fleet expected to appear, and to raid Townsville.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Allies aimed to stop the invasion of Port Moresby.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 46–49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought over the Coral Sea, between New Guinea, the Solomons and Australia. The opposing carrier forces searched for each other over wide areas of ocean, and their ships never came within sight of each other.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The battle was fought over the Coral Sea, between New Guinea, the Solomons and Australia.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 46–49"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The carrier forces searched for each other over wide areas of ocean, and their ships never came within sight of each other.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 2–45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Two US carrier task forces, built around Yorktown and Lexington under Rear Admiral Frank J. Fletcher, and a combined US–Australian cruiser force that included HMAS Australia and Hobart, faced the Japanese Carrier Strike Force with the fleet carriers Shōkaku and Zuikaku, supporting units and the invasion force from Rabaul, and the light carrier Shōhō.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Two US carrier task forces under Rear Admiral Frank J. Fletcher and a combined US–Australian cruiser force faced the Carrier Strike Force with the fleet carriers Shōkaku and Zuikaku, the invasion force and the light carrier Shōhō.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "pp. 2–16"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The cruiser force included the Australian cruisers Australia and Hobart, the Australian War Memorial writes.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "When the Japanese landed at Tulagi on 3 May, aircraft from Fletcher's task force struck the landing group on 4 May. The invasion force left Rabaul for Port Moresby, and its covering units took a route that invited a clash with Fletcher. The Allied cruisers were detached to guard against the Port Moresby invasion force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Over the last days of April and the first of May the Japanese occupied Tulagi, although several of their warships were surprised by aircraft from Yorktown.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 7–9"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Australian cruisers were detached to guard against the Port Moresby invasion force, and were attacked by Japanese aircraft without success.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "pp. 16–20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 5 and 6 May the carrier groups searched for each other; Yamaoka says the Japanese knew from the attack on Tulagi that an American force was in the area but not where. On the morning of 7 May Japanese scout planes reported the oiler Neosho and the destroyer Sims as the American carriers, and Japanese carrier aircraft sank them, while Fletcher's aircraft sank the light carrier Shōhō and a cruiser. A Japanese dusk strike found nothing and, returning in the dark, passed over the American carriers; some of its planes tried to land on them before realising their mistake. On 8 May both sides struck at each other's carriers: Japanese aircraft sank Lexington, which was abandoned after explosions and fires, and damaged Yorktown, while US aircraft damaged Shōkaku so badly that she had to retire. With its air cover weakened and under attack by Allied land-based bombers, the Port Moresby invasion force turned back to Rabaul.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Yamaoka recalled that after the attack on Tulagi the Japanese knew an American force was in the area but not where.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 54"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On the morning of 7 May Japanese carrier aircraft attacked the oiler Neosho and the destroyer Sims, and Fletcher’s aircraft sank Shōhō.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 54"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 16–20"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A Japanese dusk strike found nothing, and returning in the dark some of its aircraft mistook the American carriers for their own and tried to land on them.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 54"
+              },
+              {
+                "source": 3,
+                "locator": "p. 29"
+              },
+              {
+                "source": 6,
+                "locator": "p. 18"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 8 May both sides struck at each other’s carriers: Japanese aircraft damaged Yorktown and Lexington, which was abandoned after explosions and uncontrollable fires, and US aircraft damaged Shōkaku.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 6,
+                "locator": "pp. 21–44"
+              }
+            ]
+          },
+          {
+            "text": "With its air groups too battered to support a further advance, the invasion force turned back, the Australian War Memorial and the Naval History and Heritage Command write.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Acting on intelligence, the Allies committed their carriers to meet the Japanese advance. Both sides made many mistakes in the new kind of fighting; the Naval History and Heritage Command quotes Samuel Eliot Morison calling it a battle of errors in which the enemy made more and failed to profit by them. On the night of 7 May the Japanese, without radar and unsure how many American ships there were, declined a night action and retired north to attack in the morning; Yamaoka says he had wanted to attack that night. Sekino and Okumiya say the invasion force turned back because the American task force had not been destroyed and the remaining Japanese force, with the main fleet just back from the Indian Ocean, was not strong enough to attempt the landing. That decision, once the air groups were too battered to cover the landing, decided the outcome.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Acting on intelligence, the Allies committed their carriers to meet the Japanese advance.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 47"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Naval History and Heritage Command quotes Samuel Eliot Morison calling it a battle of errors in which the enemy made more mistakes and failed to profit by them.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On the night of 7 May the Japanese, without radar and unsure how many American ships there were, did not want a night action and retired north to attack in the morning, though Yamaoka says he had wanted to attack that night.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 54"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Sekino and Okumiya said the landing was not attempted because the Japanese were not strong enough, with the main fleet just back from the Indian Ocean.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 29"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The heavy losses of Japanese aircraft and the damage to Shōkaku left the Japanese unable to cover the landing at Port Moresby, and the invasion was called off.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The losses of aircraft and pilots and the damage to Shōkaku left the Japanese unable to cover the landing at Port Moresby.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "pp. 29–30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese sank more ships, and the Naval History and Heritage Command calls the battle a Japanese tactical victory. But Port Moresby remained in Allied hands, and Britannica calls the battle a strategic Allied victory. It was the first time since Pearl Harbor that the Japanese advance had been checked.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese sank Lexington, Sims and Neosho and lost only the small carrier Shōhō, and the Naval History and Heritage Command calls the battle a Japanese tactical victory.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Port Moresby remained in Allied hands, and the Japanese advance was brought to a standstill.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Shōkaku was too badly damaged to join the force for Midway, and Zuikaku, having lost pilots and aircraft, did not take part either; Coral Sea reduced the carriers available to Japan for Midway by a third. The Japanese officers interrogated in 1945 confirmed that the damage weakened the air striking force at Midway and that the sea-borne attack on Port Moresby was given up, so that the army tried to take it overland from the north coast of New Guinea. It was the first naval battle in which the ships never sighted or fired at each other, and it foreshadowed the carrier warfare of the rest of the Pacific War.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Shōkaku could not join the Midway force, and Zuikaku, having lost pilots and aircraft, did not take part either, so that Coral Sea reduced the carriers available for Midway by a third.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3,
+                "locator": "p. 30"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The officers interrogated confirmed that the seaborne attack on Port Moresby was abandoned, forcing the army to try overland.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 29"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 51–54"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The damage to the Japanese carriers weakened their air strength at Midway, the interrogators’ summary of Yamaoka records.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A tactical draw, or even a tactical defeat, can be a strategic victory if it stops the enemy's purpose. Intelligence that reveals the enemy's objective allows a weaker force to be in the right place. In carrier warfare, reconnaissance under uncertainty decides who strikes first and at what.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A tactical defeat can be a strategic victory if it stops the enemy’s purpose.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Intelligence that reveals the enemy’s objective allows a weaker force to be in the right place.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
+          },
+          {
+            "text": "In carrier warfare, reconnaissance under uncertainty decides who strikes first and at what.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 54"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 16–20"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources judge the outcome differently: the Naval History and Heritage Command calls it a Japanese tactical victory that nonetheless stopped the advance, Britannica a strategic Allied victory. The Naval History and Heritage Command dates the operations from 29 April, Britannica and the Australian War Memorial the battle from 4 May. The Japanese officers' answers were given to American interrogators in October 1945 and are recollections: they differ in details, Yamaoka misdates the 7 May attack to June, and their figures for losses are not used. Sekino was not sure why no night attack was made, while Yamaoka says it was rejected for lack of information about American strength.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Naval History and Heritage Command calls the battle a Japanese tactical victory that nonetheless brought the advance to a standstill.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Naval History and Heritage Command dates the operations from 29 April, while the Australian War Memorial dates the battle from 4 May.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 6,
+                "locator": "pp. 7–9"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Japanese officers’ answers are recollections given in October 1945: Yamaoka misdates the attack of 7 May to June, and Sekino was not sure why no night attack was made.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 54"
+              },
+              {
+                "source": 3,
+                "locator": "p. 30"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Naval History and Heritage Command gives the Japanese plan, the air strikes, the losses and the battle's effect on Midway. Britannica gives the intelligence, the course of the battle and its strategic result. The Australian War Memorial gives the Allied forces, including the Australian cruisers, and the turning back of the invasion force. The interrogations of Commanders Sekino and Okumiya and of Captain Yamaoka by the U.S. Strategic Bombing Survey in October 1945, transcribed by HyperWar, give the Japanese side.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Office of Naval Intelligence’s combat narrative gives the American side, and MacArthur’s reports the Japanese plan and its consequences for New Guinea.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 2–45"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 45–54"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Naval History and Heritage Command and the Australian War Memorial give the plan, the forces and the result, and the interrogations of Sekino, Okumiya and Yamaoka the Japanese side.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "pp. 29–31"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 53–56"
+              }
+            ]
           }
         ]
       }
@@ -5367,239 +6684,519 @@
         "title": "Interrogation Nav No. 60 (USSBS No. 252): Captain Toyama Yasumi, Tokyo, 1 November 1945",
         "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-60.html",
         "publisher": "U.S. Strategic Bombing Survey, Interrogations of Japanese Officials (HyperWar)"
+      },
+      {
+        "title": "John Miller, jr., Guadalcanal: The First Offensive (Washington: Historical Division, Department of the Army, 1949), United States Army in World War II",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Pearl Harbor Japan occupied islands across the western Pacific as a defensive buffer. The victories at the Coral Sea and Midway in the spring of 1942 meant that the Japanese navy could no longer mount major offensives, and the Allies could begin their own. In July 1942 Japanese troops and labourers began building an airfield on Guadalcanal in the southern Solomons.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 2 July 1942 the Joint Chiefs of Staff ordered Allied forces in the South and Southwest Pacific to take the offensive, Miller writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Rabaul, with the best harbour in the archipelago and excellent sites for airfields, was the key Japanese base for dominating eastern New Guinea and the Solomons.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 4–6"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese had built a chain of airfields in the Solomons in the spring of 1942 so that their aircraft could island-hop to the south.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Aircraft based on the new airfield would threaten Allied bases in the New Hebrides and New Caledonia, Port Moresby and the supply routes to Australia and New Zealand. The Allies took immediate steps to eject the Japanese with the forces available in the South Pacific.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Japanese aircraft based in the southern Solomons would threaten the Allied bases in the New Hebrides and New Caledonia and the line of communications to Australia.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–21"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The landings on Guadalcanal and Tulagi were the US Navy’s first offensive amphibious operation in the Pacific, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 59–81"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Allies aimed to seize the airfield on Guadalcanal and the harbour at Tulagi and hold them. The Japanese aimed to retake the airfield, reinforcing the island by sea and bombarding the field, and to defeat the American naval forces that supported it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allies aimed to seize the airfield on Guadalcanal and the harbour at Tulagi and hold them.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 22–58"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Japanese aimed to retake the airfield, reinforcing the island by sea and bombarding the field, and to defeat the naval forces that supported it.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 140–169"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Guadalcanal is a jungle-covered island in the southern Solomons. The airfield, renamed Henderson Field, lay at Lunga Point; across the sound lay Florida Island and Tulagi. Rabaul, the main Japanese base in the region, lay some 1,050 kilometres to the north-west, while aircraft at Henderson Field could strike ships in the surrounding waters. The jungle, the weather and the lack of infrastructure made supply and movement extremely difficult.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Tulagi Harbor was the best anchorage in the southern Solomons, and the airfield on Guadalcanal, named Henderson Field, lay near Lunga Point across the sound.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 5–6"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 83–87"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The jungle, the climate and the lack of roads made supply and movement extremely difficult, and malaria weakened the troops of both sides.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 209–227"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The 1st Marine Division under Major General Alexander Vandegrift made the landing, supported by naval task forces; it was later reinforced and in December relieved by US Army divisions. Vice Admiral Robert Ghormley commanded the naval forces in the South Pacific until Vice Admiral William Halsey succeeded him on 18 October. The aircraft at Henderson Field, the “Cactus Air Force”, combined Marine, Navy and Army aviators. On the Japanese side, the Seventeenth Army fought on the island, supported by the fleet; Rear Admiral Tanaka Raizō's destroyers ran the night reinforcement convoys known as the Tokyo Express.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The 1st Marine Division under Major General Alexander A. Vandegrift made the landing, supported by naval task forces.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 59–81"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Vice Admiral Robert L. Ghormley commanded the South Pacific until 18 October, when Admiral William F. Halsey succeeded him, Miller writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 170"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 9 December Major General Alexander M. Patch relieved Vandegrift, and the evacuation of the 1st Marine Division began the same day.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 210–213"
+              }
+            ]
+          },
+          {
+            "text": "The aircraft at Henderson Field were known by the island’s code name, Cactus, and the Japanese destroyers and cruisers that ran reinforcements down from Rabaul at night as the Tokyo Express.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 58"
+              },
+              {
+                "source": 5,
+                "locator": "p. 95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 7–8 August 1942 the Marines landed on Guadalcanal, Tulagi and neighbouring islands in the US Navy's first offensive amphibious operation in the Pacific. They met little resistance on Guadalcanal and took the almost complete airfield within about a day and a half, while the Japanese defenders of Tulagi fought almost to the last man. Vandegrift formed a tight perimeter around Henderson Field.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 7–8 August 1942 the Marines landed on Guadalcanal and Tulagi, eight months after Pearl Harbor.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 59–81"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "They met little resistance on Guadalcanal and took the airfield, while the defenders of Tulagi fought on, Miller writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 59–81"
+              }
+            ]
+          },
+          {
+            "text": "The rapid completion of the airfield was of the utmost importance, for aircraft were needed there at once to protect the supply ships.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 83"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the night of 8–9 August Japanese cruisers surprised the Allied screening force off Savo Island, sank three American cruisers and crippled an Australian one, the worst defeat in a single fleet action suffered by the US Navy. The Japanese then counterattacked on land, at the Tenaru in August and at Edson's Ridge on 13–14 September, and at sea, in the carrier battle of the Eastern Solomons on 24 August, after which a Japanese reinforcement convoy that had lost its air support was ordered back. Cape Esperance on 11–12 October and the carrier battle of Santa Cruz on 26 October, a Japanese tactical victory that cost them heavily in aircrew, accompanied a major Japanese ground offensive against the Henderson perimeter on 23–26 October, which failed. In the Naval Battle of Guadalcanal on 12–15 November the US Navy blocked Japan's last major attempt to retake the island from the sea. At Tassafaronga on 30 November Tanaka's destroyers, surprised by American cruisers while preparing to land supplies, turned away and fired a mass torpedo attack, damaging American cruisers and losing one destroyer. From then on American reinforcements outpaced Japanese ones, and at the end of December the Japanese high command accepted the case for evacuation, which began in late January; the last troops were taken off by destroyers on the night of 7 February 1943.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the night of 9 August Japanese cruisers attacked the ships screening the landing off Savo Island, in what the Naval History and Heritage Command calls the worst defeat in a single fleet action suffered by the US Navy.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 79–81"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Early on 21 August the Ichiki Force attacked across the sand bar at the mouth of the Ilu and was destroyed, Miller writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 95–97"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The carrier battle of the Eastern Solomons followed on 23–25 August, and on the nights of 12 to 14 September the Japanese attacked along Bloody Ridge south of the airfield and were thrown back.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 99–101"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 113–128"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Cape Esperance on 11 October and the carrier battle of Santa Cruz on 26 October accompanied a major Japanese ground offensive against the Henderson Field perimeter, which was fought to a standstill.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 140–169"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In the Naval Battle of Guadalcanal on 12–15 November American naval forces prevented the Japanese bombardment of Henderson Field and sank most of the enemy troop transports.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 170–189"
+              }
+            ]
+          },
+          {
+            "text": "At Tassafaronga on 30 November the Japanese inflicted heavy damage on the American ships but could not complete their resupply mission.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 254"
+              }
+            ]
+          },
+          {
+            "text": "By the end of December the Japanese high command had accepted the evacuation, which began in late January, and the last Japanese were taken off by destroyers on the night of 7 February 1943.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 336–350"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Vandegrift's decision to concentrate his Marines in a tight perimeter around the airfield kept the key to the campaign in American hands, and warning from code-breakers helped him meet the first attacks. Japanese commanders, believing after Savo Island that most Americans had withdrawn, underestimated the garrison. At Savo Island itself, Rear Admiral Matsuyama, a passenger aboard the cruiser Tenryū, later said the mission had been to attack the transports, but the orders were simply to pass around Savo Island, fire on the ships and go home. Captain Toyama, Tanaka's chief of staff, says the August convoy was ordered back because the loss of Ryūjō left it without air support, and that at Tassafaronga he ordered his destroyers not to open fire with guns unless necessary and to make a mass torpedo attack. Halsey concentrated his carriers for Santa Cruz, and in November the US Navy accepted heavy losses in night actions to stop the reinforcement convoys.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Vandegrift’s decision to hold a defensive position around the airfield kept the key to the campaign in American hands.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 82–104"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 113–128"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ichiki apparently decided to attack at once, Miller writes, because his force had been discovered, without waiting for his second echelon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 95"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At Savo Island, Rear Admiral Matsuyama, a passenger aboard the cruiser Tenryū, said the mission had been to attack the transports, but that the orders were simply to pass around Savo Island, bombard the ships and go home.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 255"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Captain Toyama, chief of staff to Rear Admiral Tanaka, said the August convoy was ordered back after the loss of Ryūjō and the damage to Shōkaku left it without air support.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 249–252"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "At Tassafaronga, Toyama said, he signalled the destroyers not to open fire with guns unless necessary.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 254"
+              }
+            ]
+          },
+          {
+            "text": "On taking command, Miller writes, Halsey had at once to decide whether Guadalcanal should be evacuated or held.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 170"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The repulse of the October ground offensive and the Naval Battle of Guadalcanal in November decided the campaign: after November the Japanese could no longer seriously threaten Henderson Field, and the Tokyo Express could no longer operate with impunity. A Japanese officer reportedly called the November battle the fork in the road.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The repulse of the October ground offensive and the Naval Battle of Guadalcanal in November decided the campaign.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 140–189"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Guadalcanal was in Allied hands by February 1943, and the American positions in the southern Solomons were never again seriously threatened. Both sides lost many ships in the waters off the island, which became known as Ironbottom Sound; the Japanese also lost aircraft and experienced aircrew they could not replace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Guadalcanal was in Allied hands by February 1943, and both sides lost many ships in the waters off Tassafaronga, known as Ironbottom Sound.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 336–350"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Together with Midway, the Naval History and Heritage Command judges, the victory on Guadalcanal was probably the turning point of the Pacific War, and Japan was now on the defensive. It was the first step in the Allied advance that went on through the Gilbert, Marshall and Mariana Islands to Iwo Jima and Okinawa. American troops suffered heavily from malaria and other tropical diseases, and the Japanese troops on the island were weakened as their supply failed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Together with Midway, the Naval History and Heritage Command judges, the Allied victory on Guadalcanal was likely the turning point of the Pacific War, and Japan was now on the defensive.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Miller calls Guadalcanal the first offensive of the Allied forces in the Pacific.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An island base is only as strong as its air cover and the ability to supply it; whoever could reinforce faster would hold Guadalcanal. In a campaign of attrition the stronger industrial power gains by accepting battle repeatedly, as long as it holds the key position. Intelligence, surface night-fighting skill and the use of a single airfield shaped the outcome as much as any one battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "An island base is only as strong as its air cover and the ability to supply it; whoever could reinforce faster would hold Guadalcanal.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 83–104"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Intelligence, surface night-fighting skill and the use of a single airfield shaped the outcome as much as any one battle.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 170–189"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources date the end differently: the Naval History and Heritage Command gives the last evacuation on the night of 7 February, Britannica the elimination of the last pocket on 8 February. They also give different totals for losses on both sides. The National WWII Museum stresses early American mistakes in moving supplies inland, while Britannica stresses the success of the initial landing. The Japanese officers' accounts were recorded by American interrogators in late 1945. Matsuyama had no access to the battle plans, and the interrogators noted that part of his account came from conversation after the battle; why the cruisers left without attacking the transports is not explained by it.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Naval History and Heritage Command dates the last evacuation to the night of 7 February, while Miller gives the final operations of the following days.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 336–350"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Japanese officers’ accounts were recorded by American interrogators in late 1945; Matsuyama had not had access to the battle plans, and part of his account came from discussion after the battle.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 256"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Why the cruisers left without attacking the transports is not explained by Matsuyama, who said he did not know.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 255"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the naval and land campaigns in detail, from the landings to the evacuation. The National WWII Museum gives the strategic setting, the October offensive and the campaign's significance. The Naval History and Heritage Command gives the naval battles, the Japanese decision to evacuate and its judgment of the campaign. The U.S. Strategic Bombing Survey's interrogations of Rear Admiral Matsuyama on Savo Island and of Captain Toyama, chief of staff of Tanaka's destroyer squadron, transcribed by HyperWar, give the Japanese side at sea.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Miller’s Army history gives the strategic decision, the invasion, the defence of the airfield, the October offensive, the naval battles of November and the final operations.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–350"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Naval History and Heritage Command gives the naval battles and its judgment of the campaign, and the interrogations of Matsuyama and Toyama the Japanese side at sea.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3,
+                "locator": "pp. 255–256"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 249–254"
+              }
+            ]
           }
         ]
       }
@@ -7221,230 +8818,522 @@
         "title": "Richard W. Bates, The Battle for Leyte Gulf, October 1944: Strategical and Tactical Analysis, vol. V: Battle of Surigao Strait, October 24th–25th (Newport: Naval War College, 1958)",
         "url": "https://archive.org/details/DTIC_ADA003030",
         "publisher": "Internet Archive (Defense Technical Information Center copy)"
+      },
+      {
+        "title": "Reports of General MacArthur, vol. I: The Campaigns of MacArthur in the Pacific (Washington: Department of the Army, 1966)",
+        "url": "https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By the autumn of 1944 the Japanese had been driven from many outposts in the south-west and central Pacific, and American and British naval power had grown enormously. The Allied offensive of 1944 was to culminate in an invasion of the Philippines.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By the autumn of 1944 the Allied advances across the central and south-west Pacific had brought them within reach of the Philippines, MacArthur’s reports write.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 196–203"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kurita told his interrogators that if the Americans seized the Philippines the fuel supply to Japan would be cut off, and that the islands were vital to the continuation of the war.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The invasion aimed to cut Japan's supply lines to the East Indies and win bases for further operations. King, Nimitz and Marshall had favoured other routes, but General Douglas MacArthur, determined to return to the Philippines, prevailed. The assault on Leyte joined the central Pacific advance under Admiral Chester Nimitz and the south-west Pacific advance under MacArthur.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The assault on Leyte joined the central Pacific advance under Admiral Chester W. Nimitz and the south-west Pacific advance under General Douglas MacArthur.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 196–203"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Japanese answered with the Sho plan, in which their fleet would strike at the invasion of the Philippines.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 202–209"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 219–221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Japanese responded with Sho-Go, the Victory Operation: a decoy force of carriers would draw Admiral William Halsey's Third Fleet north, while three surface forces converged on Leyte Gulf to destroy the landing. Kurita told his interrogators in 1945 that his mission was to destroy the landing forces at daybreak on 25 October; Ozawa said the decoy was basically Admiral Toyoda's idea and that he expected his fleet to be destroyed. The Americans aimed to protect the landing and, in Halsey's orders, to destroy the major part of the Japanese fleet if the chance arose.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kurita told his interrogators in 1945 that his mission was to attack and destroy the landing forces at Leyte at daybreak on 25 October.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ozawa said the idea of using his carriers as a lure was basically Admiral Toyoda’s, that his primary mission was to act as a decoy, and that the main mission was all sacrifice.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 220–221"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Americans aimed to protect the landing and to destroy the Japanese fleet if it came out.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 203–217"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Leyte, in the central Philippines, had an undefended approach from the east and good anchorages. The Japanese central force had to pass through the Sibuyan Sea and the San Bernardino Strait north of Samar; the southern forces through the Surigao Strait. The battle was fought in several widely separated engagements.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Japanese Central Force had to pass through the Sibuyan Sea and the San Bernardino Strait north of Samar, and the southern forces through the Surigao Strait.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 208–216"
+              }
+            ]
+          },
+          {
+            "text": "The battle was fought in several widely separated engagements.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 203–223"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "MacArthur had overall command of the Leyte operation; Vice Admiral Thomas Kinkaid's Seventh Fleet, his principal naval force, supported the landings, while Halsey's Third Fleet, with the fast carriers and battleships, reported to Nimitz. No single commander controlled both fleets. On the Japanese side Vice Admiral Kurita Takeo led the central force with the battleships Yamato and Musashi, Vice Admirals Nishimura Shōji and Shima Kiyohide the southern forces, and Vice Admiral Ozawa Jisaburō the decoy carriers, which had few aircraft: Ozawa said many of his carrier aircraft had been sent to Formosa on Toyoda's orders. The Japanese forces were coordinated only through Toyoda, by radio. The Naval War College's analysis of Surigao Strait finds the two Japanese southern forces separate and uncoordinated, with no unity of command, no common battle plan and poor intelligence of the Allied strength in Leyte Gulf. The Allies there had a single command, overwhelming numbers and better radar, but their ships were loaded with ammunition for shore bombardment, short of armour-piercing shells, and without torpedo reloads.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "MacArthur commanded the Leyte operation, with Vice Admiral Thomas C. Kinkaid’s Seventh Fleet supporting the landings, while Admiral William F. Halsey’s Third Fleet, with the fast carriers and battleships, came under Nimitz.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 196–203"
+              },
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "MacArthur’s reports write that under this divided command he had no effective control over the Third Fleet.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Central Force under Vice Admiral Kurita Takeo had five battleships, including Yamato and Musashi, with twelve cruisers and fifteen destroyers.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 208–209"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 32–36"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ozawa said that about 150 of his carrier aircraft had been sent to Formosa on Toyoda’s order, leaving only 110.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 220"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Bates finds the two Japanese southern forces separate and entirely uncoordinated, with no battle plan and no unity of command.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 217"
+              }
+            ]
+          },
+          {
+            "text": "The Allied ships in the strait, he writes, were loaded for shore fire support, short of armour-piercing shells and without torpedo reloads.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 216"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 20 October American troops landed on the east coast of Leyte almost unopposed, and MacArthur waded ashore. The Japanese had chosen to defend farther inland. Their fleet was already moving under Sho-Go.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 20 October American troops landed on the east coast of Leyte, and MacArthur waded ashore.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 198–203"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Japanese fleet was already moving under the Sho plan.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 202–209"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 32–36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 23 October American submarines found Kurita's force off Palawan and sank two heavy cruisers, including his flagship. On 24 October Third Fleet aircraft sank the battleship Musashi in the Sibuyan Sea, while a Japanese bomb set the light carrier Princeton ablaze; Kurita turned west, then resumed his course. That night Nishimura's force was annihilated in the Surigao Strait by the battleships and cruisers of the Seventh Fleet and an Australian task force, and Shima turned back. Halsey, sighting Ozawa's carriers, took the whole Third Fleet north. At dawn on 25 October Kurita's battleships came out of the San Bernardino Strait off Samar and met Taffy 3, a group of escort carriers, destroyers and destroyer escorts, which fought back so fiercely, with aircraft from other task groups, that Kurita broke off and withdrew. Off Cape Engaño Halsey's aircraft sank all four of Ozawa's carriers. On 25 October the first kamikaze attack sank an escort carrier.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Before sunrise on 23 October the submarines Darter and Dace sank the heavy cruisers Atago, Kurita’s flagship, and Maya off Palawan.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 207–208"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 36–38"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 24 October Third Fleet aircraft attacked the Central Force repeatedly in the Sibuyan Sea and sank Musashi.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 209–212"
+              }
+            ]
+          },
+          {
+            "text": "That night the Japanese southern force was destroyed in the Surigao Strait by the battleships and cruisers of the Seventh Fleet.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 213–215"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 216–224"
+              }
+            ]
+          },
+          {
+            "text": "Halsey took the Third Fleet north against Ozawa’s carriers, and at dawn on 25 October Kurita came out of the San Bernardino Strait off Samar and fell on the escort carriers.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 215–220"
+              }
+            ]
+          },
+          {
+            "text": "The escort carriers, destroyers and destroyer escorts fought back until Kurita broke off the engagement.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 217–222"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 44–46"
+              }
+            ]
+          },
+          {
+            "text": "The Japanese air units launched kamikaze strikes against the carriers off Samar, their first appearance, MacArthur’s reports write.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 220–224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Halsey's decision to take the whole Third Fleet north after Ozawa's decoy, without leaving a force to guard the San Bernardino Strait, left the landing area exposed; Nimitz's signal asking where Task Force 34 was, with its padding misread as a rebuke, finally turned him back. Kurita's decision to withdraw off Samar, when he was close to the transports, saved the Seventh Fleet. Kurita told his interrogators that he expected heavy air attack inside the Gulf and judged that he could do no good there, so he turned north to join Ozawa against the American carriers; fuel, he said, was no consideration in that choice, though it governed his later withdrawal. Ozawa accepted that his force was meant to be sacrificed; he had little confidence in the lure and put its chances at even. In the south, Nishimura learned on the evening of 24 October that Kurita had turned back for a time, yet held to his schedule. Bates reconstructs his reasoning from his dispatches, since Nishimura and his staff died in the night action: arriving off the transports in darkness offered the best chance, and facing the superior Allied forces by daylight without Kurita would be suicidal. Bates judges the decision to continue correct. Shima's force followed about two hours behind under a separate command.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Through fatal misunderstandings attributed to divided command, ambiguous messages and poor communication, the San Bernardino Strait was left unguarded, MacArthur’s reports write.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kinkaid appealed to Halsey, and Nimitz asked where Task Force 34 was.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 220–221"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Kurita said he expected very heavy air attack from Leyte inside the Gulf, that the schedule was badly delayed, and that in the narrow waters of the Gulf he could not use his ships’ manoeuvre, so he turned north to seek the American carriers.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 45–46"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "He said there was no consideration of fuel in that choice, but that fuel was primarily what governed his later withdrawal through the San Bernardino Strait.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 45–47"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Ozawa said he had not much confidence in the lure and put its chances at fifty-fifty, and that he would have been satisfied even if totally destroyed had Kurita reached the transports.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 221–223"
+              }
+            ]
+          },
+          {
+            "text": "Bates reconstructs Nishimura’s reasoning from his dispatches: facing the superior Allied forces by daylight without the Main Body would be suicidal, and he judges the decision to continue correct.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 219–221"
+              }
+            ]
+          },
+          {
+            "text": "Nishimura learned that the Second Striking Force under Shima would be two hours behind.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The destruction of the southern force at Surigao Strait, the resistance of Taffy 3 off Samar and Kurita's withdrawal decided the battle: Sho-Go failed to reach the landing area. Japanese communications failed at the decisive moment: according to an officer from Ozawa's flagship, questioned with Kurita, the reports Ozawa sent on 24 October never reached Kurita, who therefore did not know that the decoy had worked, while Ozawa believed it was failing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The destruction of the southern force, the resistance of the escort carriers and Kurita’s withdrawal decided the battle, and the Sho plan failed to reach the landing area.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 213–223"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Captain Ohmae of Ozawa’s staff, questioned with Kurita, said that four reports from the northern fleet on 24 October were never received, and that the failure of the operation depended on that failure of communication.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 49"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Sho-Go failed to disrupt the Leyte landings and cost Japan most of what remained of its fleet, including four carriers and the battleship Musashi. The National WWII Museum calls the result a decisive American victory that ended the Japanese navy as a strategic force; Britannica writes that it crippled the Combined Fleet and reinforced Allied control of the Pacific.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The Sho plan failed to disrupt the landings on Leyte and cost Japan most of what remained of its fleet.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 221–224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "MacArthur's campaign went on to Luzon and Manila, and the way opened to Okinawa. Organised kamikaze attacks, first met off Samar, killed thousands of Allied personnel in the remaining months of the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "MacArthur’s campaign went on to Mindoro and Luzon.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 224–241"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The kamikaze attacks that began at Leyte forced the carriers to commit their aircraft to their own protection at the expense of support to the troops ashore.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 224"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Divided command over forces fighting the same battle invites failure; at Leyte the lack of a single commander over Halsey and Kinkaid nearly cost the landing. Ambiguous orders and signals shape decisions as much as the enemy does. A fleet without air cover is helpless, as Samuel Eliot Morison concluded from the battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Divided command over forces fighting the same battle invites failure; at Leyte the lack of a single commander over Halsey and Kinkaid nearly cost the landing.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ambiguous orders and signals shape decisions as much as the enemy does.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 217–221"
+              }
+            ]
+          },
+          {
+            "text": "Bates’s list of the southern forces’ weaknesses, from the lack of a battle plan to inadequate communications, shows how separate forces can be destroyed piecemeal.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 217"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Halsey's decision has been debated from the moment it was made; the National WWII Museum lists his ambiguous orders, his wish to sink carriers, his belief that Kurita was retreating and poor intelligence on Japanese air losses. Kurita's reasons for withdrawing are also disputed: he may have taken the escort carriers for fleet carriers, could not know that the decoy had worked, and later said he feared air attack in the gulf; some officers called him a coward. His own account, given to American interrogators in October 1945, stresses the air threat and his judgment that he could not be effective in the Gulf, and plays down fuel; it should be read as testimony given to the victors after the war. For Surigao Strait, Bates's analysis, written for the Naval War College from Allied and Japanese records, can only infer Nishimura's reasoning from his dispatches and his force's movements.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Kurita’s own account, given to American interrogators in October 1945, stresses the air threat and his judgment that he could do better against the carriers than in the Gulf; it should be read as testimony given to the victors after the war.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 44–47"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ohmae puts the failure on the lost reports, while MacArthur’s reports stress the American divided command; the two explanations are not exclusive.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 49"
+              },
+              {
+                "source": 5,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "For Surigao Strait, Bates’s analysis, written for the Naval War College from Allied and Japanese records, can only infer Nishimura’s reasoning, since Nishimura and his staff died in the night action.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 219–221"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Britannica gives the strategic setting, the landings, Sho-Go and each engagement in detail, with Nimitz's signal and its aftermath. The National WWII Museum gives the command arrangements, the Japanese plan, the course of the battle and the debates over Halsey's and Kurita's decisions. The U.S. Strategic Bombing Survey's interrogations of Kurita and Ozawa in Tokyo in October 1945 give the two Japanese commanders' own accounts of their missions and decisions. Commodore Richard W. Bates's Naval War College analysis of the battle of Surigao Strait (1958) gives the strengths and weaknesses of both sides and Nishimura's and Shima's decisions on the night of 24 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "MacArthur’s reports give the landing, each engagement, the command arrangements and the kamikaze attacks.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 196–241"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The interrogations of Kurita and Ozawa in October 1945 give the two Japanese commanders’ own accounts, and Commodore Richard W. Bates’s analysis gives the strengths, weaknesses and decisions at Surigao Strait.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 32–53"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 219–227"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 216–224"
+              }
+            ]
           }
         ]
       }

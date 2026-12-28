@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C33 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C34 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -68,6 +68,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "chancellorsville",
     "chilcheollyang",
     "constantinople",
+    "coral-sea",
     "corunna-1809",
     "crete-a-pierrot",
     "cynoscephalae",
@@ -95,6 +96,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "gettysburg",
     "granicus",
     "gross-beeren",
+    "guadalcanal",
     "hakata-bay-1281",
     "haldighati",
     "halicarnassus-334-bce",
@@ -123,6 +125,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "laon",
     "leipzig",
     "leuthen",
+    "leyte-gulf",
     "liberation-of-serbia-1918",
     "ligny",
     "lodi",
@@ -139,6 +142,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "metaurus",
     "meuse-argonne",
     "mexico-city-1847",
+    "midway",
     "milvian-bridge",
     "mohi",
     "mojkovac",
@@ -157,6 +161,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "panipat",
     "panipat-1761",
     "passchendaele",
+    "pearl-harbor",
     "persian-gate",
     "petersburg",
     "pharsalus",
@@ -180,6 +185,7 @@ it("converts the studies of batches C0 to C33 to sentence-level citations", () =
     "sekigahara",
     "serbian-retreat-1915",
     "shiloh",
+    "singapore-1942",
     "six-days-campaign",
     "smolensk-1812",
     "sogdian-rock",

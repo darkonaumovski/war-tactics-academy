@@ -8048,253 +8048,644 @@
         "title": "Erich Ludendorff, My War Memories, 1914–1918, vol. 2 (London: Hutchinson, 1919)",
         "url": "https://archive.org/details/mywarmemories19102lude",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Sir Douglas Haig's Despatches (December 1915–April 1919), ed. J. H. Boraston (London: J. M. Dent, 1919)",
+        "url": "https://archive.org/details/sirdouglashaigsd00haiguoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By the end of 1917 Russia's revolution and collapsing war effort had freed German divisions in the east, giving Germany a numerical advantage on the Western Front. The United States had been at war with Germany since April 1917 and was training a huge army, and the National Army Museum notes that Germany knew its submarine campaign had failed. Germany had one brief chance to win in the west before American troops arrived in strength.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Russia’s withdrawal from the war released large numbers of German troops for the west, and Germany knew that its submarine campaign had failed and that American troops would soon arrive.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "p. 177"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Haig’s despatch records that the transfer of German divisions from the Russian to the Western Front had begun in November 1917, and that numerical superiority would pass to the enemy.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 177"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan writes that the German High Command did not believe seriously in the Americans, reckoning their arrival slow, but that Ludendorff saw that what he would do he must do quickly.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 180"
+              }
+            ]
+          },
+          {
+            "text": "LeMO notes that the Central Powers, concentrating all their forces in the west, gained numerical superiority there for the first time in four years.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "General Erich Ludendorff, First Quartermaster General and the German army's de facto commander, began to consider a renewed offensive in October 1917. On the British side, Haig's divisions were under strength; the government would not send more troops, so he reduced the number of infantry battalions in each division, and Gough's Fifth Army held a long front south of Cambrai with comparatively few divisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig’s divisions were all under strength, and since the government would not send more troops he had to reduce the infantry battalions in each division from twelve to nine, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At the French request the British took over more line as far as Barisis, south of the Oise, and Haig puts the additional front at over twenty-eight miles.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 178"
+              },
+              {
+                "source": 5,
+                "locator": "p. 186"
+              }
+            ]
+          },
+          {
+            "text": "Buchan writes that Britain now held 130 miles of line with about the numbers she had had two years before, when her front was eighty miles long.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 186"
+              }
+            ]
+          },
+          {
+            "text": "Haig could not give ground near the Channel coast, so his northern front was most heavily held, while between Arras and the Oise, Buchan writes, twenty miles might be given up without strategic disaster.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 187"
+              },
+              {
+                "source": 6,
+                "locator": "p. 183"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Ludendorff chose an 80-kilometre front from La Fère to Arras held by the British, whom he regarded as less skilled than the French. He hoped to break through at the boundary between the British and French armies, then turn north and roll up the British line, expecting troops schooled only in trench warfare to collapse under mobile war. He refused to set final territorial objectives. In his memoirs he explains the choice: he weighed an attack in Flanders toward the Channel ports, which offered a great but limited objective, and one at Verdun, but favoured the centre because the enemy was weakest there, the ground posed no difficulty and it could be attacked in any season; with the main effort between Arras and Péronne toward the coast, success might separate the bulk of the British army from the French and crowd it against the sea. Tactics, he writes, had to come before purely strategic aims. LeMO gives the strategic aim as the capture of Amiens and the separation of the British and French armies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff writes that three sectors were considered, Flanders between Ypres and Lens, Arras to St Quentin or La Fère, and both sides of Verdun.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 589"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He favoured the centre because of the time factor and the weakness of the enemy there, hoping to separate the bulk of the British army from the French and crowd it up with its back to the sea, and wrote that tactics had to come before purely strategic aims.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 590"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan sums up his purpose as to split the Allied forces, hem in the British and defeat the French by breaking the British right centre, leaving circumstances to decide the methods as the battle developed.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 181–182"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 589–591"
+            "text": "Haig expected an attack there to aim at separating the French and British armies and taking the communications centre of Amiens, and LeMO gives Amiens and the separation of the two armies as the strategic aim.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 183"
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The attack fell north of the Somme between Arras and La Fère and opened in dense fog. Behind the British front lay the rail hubs of Amiens and, farther north, Hazebrouck, on which the British army depended. As the Germans advanced they had to move men, supplies and guns across a shattered landscape.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The sixty miles held by the British Third and Fifth Armies were in the main a series of bare plateaux, split by broad valleys running east and west, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Eleven miles of the Fifth Army’s front, between Moy and the Oise, were thought to be protected by the river and its marshes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 188"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The German advance had to move men, supplies and guns across the shattered landscape of the old battlefields, the National Army Museum notes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The attack struck Byng's Third Army and Gough's Fifth Army. The German assault divisions had the best equipment, horses and fittest men and four weeks' special training in infiltration tactics. Ludendorff inserted two new army headquarters, the Seventeenth Army under Otto von Below opposite Arras and the Eighteenth under Hutier opposite St Quentin and La Fère, beside the Second Army, and divided them between two army groups, Crown Prince Rupprecht's and the German Crown Prince's, partly so that he could influence the battle himself. The French became engaged as the battle developed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Gough’s Fifth Army held about forty-two miles from Barisis to north of Gouzeaucourt, and Byng’s Third Army stood on its left.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In mid-February, the National Army Museum writes, eighty-one German divisions faced Haig’s fifty-nine.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff inserted two new army headquarters, the Seventeenth under Otto von Below opposite Arras and the Eighteenth under Hutier opposite St Quentin, with the Seventeenth and Second Armies under Crown Prince Rupprecht and the Eighteenth under the German Crown Prince.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 591"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 591–592"
+            "text": "Haig counts at least sixty-four German divisions in the first day’s fighting, more than the whole British army in France, against nineteen British divisions in line.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 185"
+              },
+              {
+                "source": 5,
+                "locator": "p. 193"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Great care was taken to achieve surprise. The bombardment was a short hurricane of fire aimed at artillery and machine-gun positions, headquarters, telephone exchanges, railways and communication centres, and storm troops were to infiltrate weak points, bypass resistance and leave following waves to mop up.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan describes the method: no preliminary massing, divisions brought up by night marches just before zero hour, and a short, intense bombardment with gas instead of a long preparation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 183"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The British defence was organised in depth, with a forward zone of outposts and redoubts, a battle zone behind it and a rear zone not finished when the battle began.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 189"
+              },
+              {
+                "source": 6,
+                "locator": "p. 184"
+              }
+            ]
+          },
+          {
+            "text": "British aircraft had reported a big concentration as early as 14 March, and the Third and Fifth Armies were warned.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 190"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 4.20 a.m. on 21 March the bombardment began, and five hours later the infantry advanced in fog after the British trenches had been shelled and gassed. The British first and second lines quickly fell; Gough's line, lacking reserves, gave way, and by 22 March the Fifth Army was in retreat and had lost contact with the French to the south. In Ludendorff's account the Seventeenth Army, facing the strongest defence, lost its barrage and stalled at the British second line, so that the British in the Cambrai salient were not cut off, while the Eighteenth Army in the south advanced as planned. By the evening of 23 March the Germans had advanced up to 19 kilometres in some sectors, and panic spread along parts of the Allied front; LeMO notes that Paris was shelled by long-range guns. On 26 March Haig agreed to Foch's appointment to command on the Western Front. As resistance north of the Somme hardened, Ludendorff turned the main weight of the attack toward Amiens. By 28 March new Allied troops had checked the advance east of Amiens, renewed German attacks on 30 March and 4 April were indecisive, and when the offensive ended on 5 April the Germans had advanced as much as 64 kilometres.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The bombardment opened shortly before five on 21 March, at a quarter to five in Buchan and just before 4 a.m. in Ludendorff, and the infantry advanced in thick fog.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 186"
+              },
+              {
+                "source": 5,
+                "locator": "p. 190"
+              },
+              {
+                "source": 4,
+                "locator": "p. 598"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff writes that the Seventeenth Army, facing the strongest defence, lost its barrage and reached only the second line, while with the Eighteenth Army everything went as intended.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 598"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By noon the German infantry had reached the battle zone almost everywhere, and by the evening of the 23rd, the National Army Museum writes, it had advanced up to nineteen kilometres in some sectors.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 192"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan writes that on the 23rd Ludendorff had done little more than reach the positions he had promised himself for the night of the 21st, and had worn the British line to a shadow without breaking it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 199"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 597–600"
+            "text": "On 26 March, at Doullens, Foch was given the coordination of the Allied armies.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 208"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 204–205"
+              },
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "As resistance hardened north of the Somme, Ludendorff turned the main weight toward Amiens, and on 28 March a German attack at Arras, without the fog, failed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 599"
+              },
+              {
+                "source": 6,
+                "locator": "p. 211"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 210–211"
+              }
+            ]
+          },
+          {
+            "text": "Attacks on 30 March and 4 April were indecisive, and Ludendorff writes that the battle was over by 4 April, though Buchan has it renewed on the 5th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 600"
+              },
+              {
+                "source": 5,
+                "locator": "p. 213"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Watson identifies Ludendorff's choices as the cause of the operational failure: he set no final objective, missed the British army's dependence on Amiens and Hazebrouck, and, believing the British beaten, reinforced the southernmost army to keep the French away and then dispersed his strength in several directions, reinforcing tactical successes rather than pursuing a goal. Ludendorff's own account describes the same turn as a necessary modification of the plan, and the decision to give up the attack on Amiens for good, taken with the commanders concerned, as the refusal to be drawn into a battle of exhaustion. On the Allied side, Haig accepted Foch's appointment in exchange for reinforcements.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff writes that the original idea had to be modified and the main weight directed on Amiens, where resistance seemed weaker.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 599"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He then refused to be drawn into a battle of exhaustion, which he said would accord with neither the strategic nor the tactical situation.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 600"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 599–601"
+            "text": "On the night of the 22nd Gough, his right in danger and with no hope of reinforcements, decided to fall back, and Buchan judges that he did all that man could do in an impossible situation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 190"
+              },
+              {
+                "source": 5,
+                "locator": "p. 196"
+              }
+            ]
+          },
+          {
+            "text": "Haig agreed to Foch’s appointment in exchange for reinforcements, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The breakthrough of 21–23 March did not become a strategic victory. The Germans did not reach Amiens, did not destroy the British army and did not split it from the French, while Allied reserves under a unified command arrived to close the gap. The attackers were exhausted and lacked the transport to turn local gains into a strategic victory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The breakthrough of the first days did not become a strategic victory: the Germans were too exhausted to sustain it and lacked the transport to exploit it, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Buchan notes that by the 28th the German army had marched thirty-eight miles from its start, was short of food and munitions, and was far ahead of its heavy guns.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 209"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "It was the largest territorial gain on the Western Front since 1914, and the Germans took many prisoners. Britannica concludes that the Allied lines were bent but not broken; Watson that the Germans captured nothing of value. They were held east of Amiens in an exposed salient. Ludendorff called it a brilliant feat but admitted that strategically it had not achieved what the first days had promised, that the failure to take Amiens was especially disappointing, and that troops had lost time when they stopped at captured food depots and were not always under their officers' firm control.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Germans had advanced as much as sixty-four kilometres but were held east of Amiens, the National Army Museum writes, and LeMO notes that their farthest troops stopped seventeen kilometres from the city.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Ludendorff called it a brilliant feat, but admitted that strategically it had not achieved what the first days had promised and that the failure to take Amiens was especially disappointing.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 600"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4,
-            "locator": "pp. 600–601"
+            "text": "He added that the troops had not always been under their officers’ firm control, and had lost time when they stopped at captured food depots.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 601"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ludendorff repeated the pattern. Operation Georgette in Flanders in April failed to take Hazebrouck, although it took the Messines Ridge and much of the Passchendaele salient. Operation Blücher on the Chemin des Dames on 27 May, meant as a diversion, was expanded after its tactical success and brought German troops within 90 kilometres of Paris, but created another salient. The Gneisenau attack on the Matz in June was inconclusive and the Marne-Reims offensive of 15 July failed. On 18 July a French-led counter-attack took the initiative for the Allies. The German army had lost its best troops and had no reserves, while American soldiers arrived in large numbers and the Allies had placed Foch in coordinating command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In April the Germans attacked again south of Ypres, and the offensive known as Georgette took the Messines ridge and much of the Passchendaele salient before it lost momentum.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "pp. 219–223"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Attacks on the French followed from late May to mid-July, and on the eighteenth of July a French counter-attack on the Marne forced the Germans back, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The crisis brought the Allies a single command, and Buchan records that Pershing offered Foch every man, gun and lorry America had in Europe.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 204–205"
+              },
+              {
+                "source": 5,
+                "locator": "p. 214"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Tactical excellence, surprise and infiltration can break a front, but without an operational objective they only use up the attacker's strength; an offensive must aim at what the enemy cannot afford to lose, such as the rail hubs behind the British front. An attack that outruns its transport stalls, however deep it goes, and a crisis can force the defender into a better system of command.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan notes the drawback of the new tactics: they needed the highest training, and unless decisive success came at once the men to use them would be gone.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "An attack that outran its transport stalled however deep it went, and a defender who could give ground in one sector could save the whole.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "After the war the offensives provoked bitter controversy in Germany: critics accused Ludendorff of throwing away a chance of a negotiated peace on an operation doomed to fail. Watson weighs his command errors alongside the German army's limits in material, manpower and mobility; Britannica sees tactical virtuosity unconnected to any strategic concept; the National Army Museum stresses exhaustion and the lack of transport. Ludendorff's memoirs, published in 1919, defend as a principle the very choice the critics condemn, that a strategic plan which ignores tactics is doomed to fail. The sources measure the advance differently (the area overrun in Watson, its depth in Britannica and the National Army Museum), give different loss figures, and date the opening of Georgette to 7 April (National Army Museum) or 9 April (Watson, LeMO). They also differ on the frontage, 80 kilometres in Watson and 70 in Ludendorff and LeMO; on the aim, which LeMO gives as Amiens from the start and Ludendorff as the coast, with Amiens only later; and on the end, which Ludendorff puts on 4 April. LeMO's figures for prisoners and guns are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The sources measure the front differently: about fifty-four miles in Haig, seventy kilometres in Ludendorff and LeMO, and fifty odd miles in Buchan.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 185"
+              },
+              {
+                "source": 4,
+                "locator": "p. 598"
+              },
+              {
+                "source": 5,
+                "locator": "p. 190"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "They date Georgette to 7 April in the National Army Museum and to 9 April in LeMO and Haig’s despatch, and Buchan defends Ludendorff against the charge of having no plan, since the German habit was to fix a strategic aim and leave the objectives open.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 219"
+              },
+              {
+                "source": 5,
+                "locator": "p. 181"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff’s memoirs, published in 1919, defend the choice of tactics over purely strategic aims that his critics condemned.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 590"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The National Army Museum gives British losses of about a hundred and seventy-eight thousand, French of seventy-seven thousand and German of two hundred and forty thousand, and the other sources give different figures.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Alexander Watson's 1914-1918-online article gives Ludendorff's planning, the course of the offensives and the reasons for their failure. The National Army Museum gives the British situation, the bombardment and infiltration tactics, Foch's appointment and the later offensives. Britannica gives the attack in fog, the British retreat and the Allied recovery east of Amiens. Manfred Wichmann's article for the German Historical Museum's LeMO, in German, and the second volume of Ludendorff's war memoirs give the German side: the choice of front, the organisation of the attack, its course army by army and Ludendorff's own judgement of the result.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plan, the British dispositions and the course of the retreat.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 180–214"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Haig’s despatch of 20 July 1918 gives the British commander’s account, and Ludendorff’s memoirs the German plan and his own judgement of the result.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 177–211"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 589–601"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The National Army Museum gives the British situation, the bombardment and infiltration and the later offensives, and LeMO, in German, the German aims and the advance.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -8387,251 +8778,563 @@
         "title": "Erich Ludendorff, My War Memories, 1914–1918, vol. 2 (London: Hutchinson, 1919)",
         "url": "https://archive.org/details/mywarmemories19102lude",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Sir Douglas Haig's Despatches (December 1915–April 1919), ed. J. H. Boraston (London: J. M. Dent, 1919)",
+        "url": "https://archive.org/details/sirdouglashaigsd00haiguoft",
+        "publisher": "Internet Archive (University of Toronto copy)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The German failure to take Amiens in Operation Michael left the German Second Army under General Georg von der Marwitz holding an overstretched salient east of the city. In May Haig began planning a counter-attack there by General Sir Henry Rawlinson's Fourth Army. In July the French and Americans halted and drove back the last German offensive on the Marne, and the exhausted German army lost the initiative. Ludendorff writes that by early August the German army had gone over to the defensive along the whole front. He expected the Allies to make only isolated local attacks, since they too were tired, and as late as the first days of August he told General von Boehn, who was to take over a new army group including the Second Army, that he hoped to hand him a well-consolidated line. Bridgeheads on the Ancre and Avre were given up on 3 and 4 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Germany’s spring offensives had exhausted its army, and the initiative passed back to the Allies after the French counter-attack on the Marne on 18 July, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 318"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan notes that by early August the German Crown Prince had used up his reserves, Ludendorff had at best twenty-six reserve divisions, and every German division was under strength.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 318"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Ludendorff expected only isolated local attacks, since the enemy was also tired, and as late as the first days of August told General von Boehn that he hoped to hand him a well-consolidated line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 678"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The German bridgeheads on the Ancre and Avre were evacuated on 3 and 4 August.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 679"
+              },
+              {
+                "source": 6,
+                "locator": "p. 260"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Foch, now the Allied generalissimo, planned a general offensive of repeated, relatively shallow attacks on different parts of the German line, allowing the Germans no time to recover. Britannica describes the Amiens attack as part of a limited offensive to secure strategic transit hubs, planned to protect the Paris–Amiens railway. At this stage Foch and most other senior Allied commanders expected the war to last well into 1919.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig had given Rawlinson preliminary instructions to prepare an attack east of Amiens on 13 July, and on 28 July Foch placed Debeney’s French First Army under Haig’s orders for it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Most Allied commanders had expected the war to continue well into the next year and possibly the year after, the Canadian War Museum writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan presents the attack as one of Foch’s series of blows along the front after the Marne.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 319–320"
+              },
+              {
+                "source": 5,
+                "locator": "p. 323"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Fourth Army was to break the German front east of Amiens and seize critical points on the Amiens Outer Defence Line beyond it, protecting the city and its railway, while the French First Army attacked alongside to the south.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig’s despatch gives the plan as to strike east and south-east with the Somme covering the left flank, first gaining the Amiens outer defences between Le Quesnel and Méricourt and so freeing the main Paris–Amiens railway.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 258"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The attack was then to press on toward the railway junction of Chaulnes, cutting the communications of the Germans around Lassigny and Montdidier.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 259"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The attack was made south of the Somme on a front of about 30 kilometres east of Amiens, in fog and morning mist. The German defences were three lines of trenches with poor communications and few good dugouts. Beyond them lay the wasteland of the 1916 Somme battlefield, and the tanks struggled on boggy ground.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Fourth Army’s front ran for over eleven miles from just south of the Amiens–Roye road to Morlancourt, with the French attacking on four to five miles beside it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Canadians and Australians advanced along the two Roman roads east of Amiens, Buchan writes, and heavy mist soaked out of the ground on the night of the 7th.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 321"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By 12 August the attack had reached the derelict battle area of the old 1916 Somme defences, seared by trenches and pitted with shell holes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 262"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Rawlinson's Fourth Army, almost doubled in strength, comprised the British III Corps, the Canadian Corps under Lieutenant-General Sir Arthur Currie and the Australian Corps, with an American division in reserve, most of the Tank Corps, including the new, faster Whippet tanks, and the Cavalry Corps. The French First Army under General Marie-Eugène Debeney was placed under Haig's command, and British and French aircraft supported the attack. Marwitz's Second Army held the front with weak divisions; Badsey judges that the Allies were superior in numbers, equipment and morale.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rawlinson’s Fourth Army attacked with the Canadian Corps under Currie on the right, the Australian Corps under Monash in the centre and III Corps north of the Somme, with the Cavalry Corps behind.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 260"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Haig had accumulated not less than 400 tanks, Buchan writes, and the German front, the left of Marwitz’s Second Army and the right of Hutier’s Eighteenth, was held by seven divisions without great depth of reserves.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 320"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The National Army Museum counts over two thousand guns, four hundred and fifty tanks and nineteen hundred aircraft supporting thirteen divisions.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The concentration was prepared in great secrecy. Troops moved to the front by night, false radio traffic supported the deception, and a counter-intelligence operation misled the Germans about where the Canadian and Australian assault troops were. There was no preliminary bombardment, so the attack would come as a surprise.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "To mislead the Germans, Haig writes, Canadian battalions were put into line on the Kemmel front, wireless activity was kept up and tank training was staged near St Pol, so that the enemy expected an attack in Flanders.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 259"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Canadian War Museum notes a major counter-intelligence operation to deceive the Germans about where the Canadian and Australian shock troops were.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Canadians had been brought down secretly from the north and went into line just before the battle, and there was to be no bombardment except at the moment of advance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 320"
+              },
+              {
+                "source": 6,
+                "locator": "p. 260"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "At 4.20 a.m. on 8 August the British attacked in fog behind a creeping barrage; the French, with fewer tanks, followed at 5.05 a.m. after a short bombardment. The German first lines were taken by 7.30 a.m., and Whippet tanks, armoured cars and cavalry then pushed on to seize points on the Outer Defence Line. By mid-afternoon the Canadians and Australians in the centre had advanced almost 12 kilometres on a front of 22 kilometres, and many Germans surrendered. III Corps, disrupted by a German attack on 6 August, was stopped short of the Chipilly spur. The Canadians gained another 5 kilometres on 9 August and the French took Montdidier on 10 August, but German reinforcements arrived and the attackers moved beyond the range of their guns. By 12 August few tanks were still working and Haig closed the battle down. Ludendorff's account of the morning: in dense fog thickened by artificial means, the attackers came with strong squadrons of tanks; between the Somme and the Luce the divisions in line were completely overwhelmed and divisional staffs were surprised in their headquarters by tanks. Reserves were rushed in, many by lorry, and on the night of 9–10 August the Eighteenth Army swung back its right to Roye.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The British attacked at 4.20 a.m. on 8 August under a heavy ground mist, and the French about an hour later in Haig’s account, some twenty minutes later in Buchan’s.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 260–261"
+              },
+              {
+                "source": 5,
+                "locator": "p. 321"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The first objectives were gained rapidly, and after a halt of two hours infantry, cavalry and light tanks went on, completing an advance of six to seven miles by the close of the day.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 261"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "North of the Somme the Germans held Chipilly, which III Corps and an American regiment took on the 9th.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 261–262"
+              },
+              {
+                "source": 5,
+                "locator": "p. 322"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff writes that the Eighteenth Army swung back its right to Roye on the night of 9–10 August, and Montdidier fell to the French on the 10th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 682"
+              },
+              {
+                "source": 6,
+                "locator": "p. 262"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By 12 August the infantry had reached the old Somme defences, and Haig, finding the enemy heavily reinforced, broke off the battle and shifted the attack north of the Somme.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 262–263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Allied commanders chose surprise over a long bombardment, and secrecy over a visible build-up, to break the front on the first morning. When resistance stiffened, Haig stopped the battle rather than force it; Britannica notes that Currie urged consolidating the gains. Haig began preparing the next attack further north, in line with Foch's plan of repeated attacks in different sectors.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig chose surprise and deception over a long bombardment, and reinforced the Fourth Army with the Canadian Corps.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 259"
+              },
+              {
+                "source": 5,
+                "locator": "p. 320"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "When the old Somme defences proved strong, he broke off the battle rather than press it, and transferred the attack to the Third Army toward Bapaume.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 263"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Ludendorff created a new army group under Boehn and began shortening his front on the Lys and the Ancre, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 324"
+              },
+              {
+                "source": 4,
+                "locator": "p. 678"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The morning of 8 August decided the battle: the German front broke, a wide gap opened south of the Somme, and the large-scale surrenders were unprecedented. Once the attack reached the old Somme battlefield and the German reserves, the advance slowed. Badsey notes that coordinating the mechanised break-through proved difficult: cooperation between tanks and cavalry failed, and the Royal Air Force attacked bridges in the German rear rather than supporting the attack directly.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff writes that between the Somme and the Luce the divisions in line allowed themselves to be completely overwhelmed, and divisional staffs were surprised in their headquarters by tanks.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 680"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He brought reserves from every side, many in motor lorries, but days passed before troops from distant areas could arrive.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 680"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan finds the German machine-gunners no longer showing their old tenacity.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 322"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Amiens was a decisive British-led victory. The Canadian War Museum calls 8 August the most successful day of fighting for the Allies on the Western Front, and the Allies took large numbers of prisoners and guns; the Germans held a new line in front of Noyon and Péronne.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Over 13,000 prisoners and between 300 and 400 guns were taken on the first day, Haig writes, and the National Army Museum notes the first such large-scale capitulations of the war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 261"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In five days, he reckons, Amiens and its railway had been freed and twenty German divisions defeated, with nearly 22,000 prisoners and over four hundred guns taken and the line pushed forward some twelve miles.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 263"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Canadian War Museum calls 8 August the most successful day of combat for the Allies on the Western Front, with the Canadians advancing thirteen kilometres.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "p. 321"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Ludendorff called 8 August the black day of the German army. The National Army Museum notes that he and the Kaiser privately concluded that Germany could no longer win, and Badsey that the German High Command accepted soon after that it had lost the war on the Western Front, something most Allied commanders did not see until early October. Amiens opened the Hundred Days, a series of Allied offensives that broke through the Hindenburg Line at the end of September and ended with the armistice on 11 November. Ludendorff records that he asked Hindenburg to replace him and was refused, and that at Spa on 13 and 14 August he told the Chancellor and the Foreign Secretary, von Hintze, that the enemy could no longer be forced to make peace by an offensive and that the war would have to be ended by diplomacy. He later wrote that the Kaiser told him that after 8 August he knew the war could no longer be won.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff called 8 August the black day of the German Army, the worst experience he had to go through.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 679"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "He wrote that it put the decline of German fighting power beyond doubt, and that the war must be ended.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 684"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At Spa on 13 and 14 August he told the Chancellor and Hintze that the enemy could no longer be forced to sue for peace by an offensive, and that the end would have to come by diplomacy.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 686–687"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Amiens began the Hundred Days, a series of offensives along the line that drove the Germans back until the armistice of 11 November, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 6,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "The battle shows the integration of infantry, artillery, tanks and aircraft into one surprise attack, and how far the British army had improved since 1916: Badsey contrasts Rawlinson's Fourth Army at Amiens with the same commander and army on the Somme. It also shows the value of stopping once returns diminish and striking again elsewhere, rather than pressing a stalled attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan calls Amiens an occasion for Foch’s tactics in their purest form: no bombardment until the moment of advance, ground reconnoitred from the air, ambitious but defined objectives and picked troops.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 320"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "Haig credits the success to the co-operation of all arms and to good staff work, and the battle shows the value of stopping once returns diminish and striking again elsewhere.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 261"
+              },
+              {
+                "source": 6,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Badsey calls the casualty figures for both sides disputed, and the sources give different numbers of prisoners, guns, tanks and aircraft. They date the end of the battle to 11 August (Britannica, the Canadian War Museum) or 12 August (Badsey), and differ on who planned it: Badsey has Haig planning a Fourth Army counter-attack from May, while Britannica describes Foch planning an attack to protect the Paris–Amiens railway. Britannica attributes the end of the battle to Currie's urging that the gains be consolidated, Badsey to Haig's decision as German resistance stiffened. Ludendorff's memoir, published in 1919, is the German commander's account. He says the Allies attacked with strong tank forces but otherwise in no great superiority, against Badsey's judgement that they were superior in numbers, equipment and morale, and he describes the defences at the point of attack as organised in depth, though he admits the Second Army had done less work on its positions than its neighbour. He lays much of the defeat on the troops' morale, telling of men surrendering to single troopers and of retreating soldiers shouting 'blackleg' and 'you're prolonging the war' at a division going forward, and passes on a battalion commander's view that the spirit of insubordination came from home.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ludendorff writes that the Allies attacked with strong squadrons of tanks but otherwise in no great superiority, and that the defences there were organised in depth, though the Second Army had done less work on its positions than the Eighteenth.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 679–680"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "He lays much of the defeat on morale, telling of men surrendering to single troopers and of a battalion commander who blamed the spirit of insubordination brought back from home.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 683–684"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The sources date the end of the battle differently, 11 August in the Canadian War Museum and 12 August in Haig.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 258"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "They also give different numbers of tanks and prisoners: four hundred and twenty tanks in the Canadian War Museum, for instance, against Haig’s some four hundred.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 263"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Stephen Badsey's 1914-1918-online article gives the planning, the forces, the course of the battle and its aftermath. The National Army Museum gives the all-arms attack, the scale of the German surrender and the Hundred Days. Britannica gives the deception, the German defences and Currie's part in ending the battle. The Canadian War Museum gives the secrecy, the Canadian advance and the battle's effect on German and Allied expectations. Erich Ludendorff's memoir gives the German expectation before the attack, his account of 8 August and its aftermath, the conference at Spa and his explanation of the defeat.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Haig’s despatch of 21 December 1918 gives the plan, the deception, the forces and the results, and Buchan’s History of the Great War, read for the diagram, the setting and the course of the battle.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 258–263"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 318–324"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Ludendorff’s memoirs give the German expectation, his account of 8 August, the conference at Spa and his explanation of the defeat.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 678–687"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The National Army Museum and the Canadian War Museum give the all-arms attack, the Canadian advance and the battle’s effect on expectations.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -8729,257 +9432,574 @@
         "title": "Atatürk (Mustafa Kemal)",
         "url": "https://www.awm.gov.au/articles/encyclopedia/ataturk",
         "publisher": "Australian War Memorial"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Otto Liman von Sanders, Five Years in Turkey, trans. Carl Reichmann (Annapolis: United States Naval Institute, 1927)",
+        "url": "https://archive.org/details/in.ernet.dli.2015.24341",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "The British Egyptian Expeditionary Force was formed in 1916 to defend the Suez Canal and advanced across Sinai into Palestine. After two failed attacks on Gaza in the spring of 1917, General Sir Edmund Allenby replaced General Sir Archibald Murray in June. He reorganised the force into three corps, two of infantry and the Desert Mounted Corps under Lieutenant-General Sir Harry Chauvel, broke the Ottoman Gaza–Beersheba line in the autumn and entered Jerusalem on 9 December 1917.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After two failed attacks on Gaza in the spring of the previous year, Murray was replaced by General Sir Edmund Allenby, whose ride on Beersheba broke the deadlock and opened the road to Jerusalem, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In the first months of 1918 Allenby took Jericho and secured his right flank on the Jordan, Buchan writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 347–348"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Two raids across the Jordan toward Amman and Es Salt, in March and at the end of April, failed.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 350–351"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In the spring of 1918, after the German offensive in France, most of Allenby's British infantry was sent to the Western Front and replaced by Indian units, many newly recruited; the summer was spent training them. Two attempts to reach Amman and cut the Hejaz railway in support of the Arab Revolt failed. On the Ottoman side, the German general Otto Liman von Sanders took command of the Yildirim Army Group in March, with the task of holding Lebanon and Syria and the communications with the Hejaz, but the Ottoman army was depleted by disease and shortages of men and materiel.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the German offensive in France much of Allenby’s British infantry was sent to the Western Front and replaced by Indian units, so that the summer could see no large British offensive.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 352"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Liman von Sanders wrote that Turkey’s resources no longer allowed operations in two theatres as far apart as Palestine and the Caucasus, and that Constantinople’s supply promises had no effect.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 255"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 268–269"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Buchan notes that much of Liman’s summer was spent quarrelling with Constantinople over supplies.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 352"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Allenby planned to trap the Ottoman armies on the plains around Megiddo, block their lines of retreat and destroy them with cavalry, infantry, artillery, armoured vehicles and aircraft acting together. Infantry would open a gap on the coastal plain north of Jaffa, and the mounted troops would ride through it into the Ottoman rear to cut the routes for supplies and reinforcements.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Allenby aimed to trap the Ottoman forces on the plains of Megiddo and block their escape, with cavalry, infantry, artillery, armoured vehicles and aircraft acting together, the National Army Museum writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Buchan writes that he meant to break up the Eighth Army in the Plain of Sharon and open a road for the cavalry, playing not for a local success but for final victory.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 355"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Ottoman line ran inland from the coast north of Jaffa toward the Jordan. Behind the coastal plain the defiles of the Carmel range led to the plains around Megiddo; inland lay the Judean hills around Nablus and the Wadi el Fara road down to the Jordan valley, and east of the river the hills of Moab with Es Salt and Amman. The open country gave mounted troops room to manoeuvre, and the cavalry advanced more than 50 kilometres within a day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Ottoman line ran from the coast to the Jordan, with the Plain of Sharon on the coast, the mountains of Samaria around Nablus and the Jordan valley on the left.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 355–356"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 270–271"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In the Jordan valley, Liman writes, the heat often rose above 130 degrees Fahrenheit, and troops could not move between 8 a.m. and late afternoon.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 266"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The cavalry crossed the Samarian hills to the plain of Esdraelon, and in less than twenty-four hours one brigade rode fifty miles to Nazareth.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 356"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Egyptian Expeditionary Force was a multinational imperial army of British, Indian, Australian, New Zealand and West Indian troops, with French and Arab units fighting under Allenby's command and British and Australian aircraft in support. Chauvel's Desert Mounted Corps was the striking force, with two infantry corps and Chaytor's Force on the Jordan. Liman von Sanders's Yildirim Army Group, drawn from Ottoman armies and the German Asia Corps, was much weaker in infantry, mounted troops and artillery. Mustafa Kemal, the defender of Gallipoli, was at the head of the Seventh Army in Palestine; the Fourth Army held the front east of the Jordan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan puts Allenby’s force at 12,000 sabres, 57,000 rifles and 540 guns against some 32,000 rifles, 4,000 sabres and 400 guns in the Ottoman line.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Liman von Sanders records that each Turkish division averaged about 1,300 rifles, that eight of ten divisions had been in the line six months without relief, and that desertions in the Eighth Army reached 1,100 in a month.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 270–271"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Bulfin’s XXI Corps faced the Eighth Army on the coast, Chauvel’s Desert Mounted Corps waited behind it, and Chetwode’s XX Corps lay astride the Nablus road.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 355"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 4
+            "text": "Mustafa Kemal took command of the Seventh Army in the summer, Liman writes, and the Australian War Memorial notes that he was at its head in Palestine during the final offensive.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 264"
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Allenby led the Ottoman high command to believe that his next offensive would be launched across the Jordan, while he secretly concentrated his forces on the coastal plain. From early September the Ottomans expected a British offensive and stood on the defensive along the whole front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Allenby’s plan led the Ottoman high command to believe that his next offensive would come across the Jordan, while he secretly concentrated on the coastal plain, the Anzac Portal writes.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Chaytor’s force demonstrated eastward beyond the Jordan, and British command of the air kept Turkish aircraft from seeing that four-fifths of the force had been massed on one-fifth of the front.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 355"
+              }
+            ]
+          },
+          {
+            "text": "Liman writes that the German aviators had only five machines fit for use on 19 September, and that on the 17th an Indian deserter warned of an attack in the coast sector.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 272–274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 19 September Arab forces attacked the Ottoman lines of communication, and after a hurricane bombardment and creeping barrages the infantry of XXI Corps, British and Indian, broke through on the coastal plain. The Desert Mounted Corps passed through the gap into the Ottoman rear, took Afulah, Beisan and Jenin, and secured Nazareth, Haifa and Samakh; it held the defiles of the Carmel range to complete the encirclement. XX Corps attacked in the Judean hills while Chaytor's Force took the crossings of the Jordan. British and Australian aircraft attacked the retreating columns, most famously on the Wadi el Fara road, and by 21 September the Ottoman forces around Nablus had broken. East of the Jordan, Chaytor's Force took Es Salt and Amman, and the retreating Fourth Army, blocked by the Anzac Mounted Division and pursued by Arab irregulars, surrendered. The mounted troops then advanced on Damascus, which they entered on 1 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The attack opened on 19 September, with drumfire from 3.30 a.m. in Liman’s account and the infantry attack at 4.45 in Buchan’s, and the attackers swept through the defences in the Plain of Sharon.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 275"
+              },
+              {
+                "source": 6,
+                "locator": "p. 355"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Liman writes that the 7th Division in the coast sector had disappeared after two hours of drumfire, before the infantry attacked.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 276–277"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By 5.30 a.m. on the 20th British cavalry reached Nazareth, and Liman von Sanders, whose headquarters were there, escaped by the Tiberias road.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 356"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 282–285"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Beisan and Jenin fell the same day, and in thirty-six hours the trap had been shut, Buchan writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 356"
+              }
+            ]
+          },
+          {
+            "text": "The Ottoman Fourth Army east of the Jordan began its retreat on the 23rd, and Es Salt and Amman fell to Chaytor’s horsemen.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 357"
+              },
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Damascus was entered on 1 October, the twelfth day from the opening of the attack.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 358"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Allenby's decisive choices were to deceive the Ottomans about where he would attack, to concentrate in secret on the coast, and to use the infantry only to open the door for a deep mounted envelopment, with aircraft attacking the retreat. Kitchen notes that he valued the Hashemite Arab forces fighting on his right flank more for their political than their military weight. Liman von Sanders, expecting an offensive but not where it fell, kept his armies on the defensive and, after the collapse, defended Damascus with what remained.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Allenby’s decisive choices were to deceive the Ottomans about where he would attack, to concentrate in secret on the coast, and to use the infantry to open the door for the cavalry.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 355"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Liman considered a voluntary retirement to a line from the Lake of Tiberias to the Yarmouk, but gave it up because of Enver’s orders to hold Palestine and the danger of abandoning the Hejaz railway.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 273–274"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "He admits that he had reckoned on a step-by-step retreat of units, not on the collapse of whole divisions.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The break-in on the coast on the first morning, followed by the mounted corps' ride into the Ottoman rear and its seizure of the Carmel defiles, closed the escape routes within days. Air attacks on the columns retreating down the Wadi el Fara completed the destruction of the armies west of the Jordan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "British aircraft bombed the Ottoman headquarters and telephone exchange at Afule on the first morning, Liman writes, and Arab raiders cut the lines, so that he lost touch with his armies.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 275"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "British fliers, relieved every half hour, kept up a continuous bombardment of the roads of retreat, which they covered with dead men and horses and wrecked wagons.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 280"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Liman writes that behind the divisions in line lay a space more than 200 kilometres deep with no combat troops.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 281"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Within days the cavalry had encircled the bulk of the Ottoman army in northern Palestine and taken very large numbers of prisoners; the Yildirim Army Group lost most of its artillery. Kitchen calls Megiddo the war's most successful large-scale use of cavalry on the battlefield, and the National Army Museum notes Allenby's combined use of mounted troops, infantry, artillery and aircraft.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan counts over 60,000 prisoners and between 300 and 400 guns by the fall of Damascus, and three Turkish armies melted away.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 358"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The National Army Museum puts the Ottoman losses at over twenty-five thousand killed, wounded or captured.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The cavalry’s ride, Buchan writes, used the arm as it had not been used since the outbreak of war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 355"
+              },
+              {
+                "source": 6,
+                "locator": "p. 358"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Damascus fell on 1 October, and the advance went on to Homs and Aleppo. On 30 October the Ottoman Empire signed the Armistice of Mudros, surrendering its forces and garrisons and opening the Straits to Allied occupation. Liman von Sanders was recalled, and Mustafa Kemal took over the Yildirim Army Group until 7 November. Kitchen judges that the campaign contributed to the end of Ottoman rule in the Levant but was not the main reason the Ottoman government ended its war: the collapse of Bulgaria, which cut the link to Germany, was decisive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Homs fell in October and Aleppo was occupied on the 26th, by which time the front had moved 300 miles north and over 75,000 prisoners had been taken.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 358–359"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Ottoman government sought an armistice, and the Armistice of Mudros, signed on 30 October 1918, surrendered its forces and garrisons and gave the Allies the Straits.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 360"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Bulgaria’s surrender had already cut the direct link between Germany and Turkey, Buchan notes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 346"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Deception that fixes the enemy's attention on the wrong sector, a concentrated break-in and rapid exploitation by mobile troops can destroy an army rather than merely push it back. Air power used against a retreating force can turn a retreat into a rout. A weak and under-supplied defender, holding a long line with no depth, is especially vulnerable to such an attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Deception that fixed the enemy’s attention on the wrong sector, a concentrated break-in and rapid exploitation by mounted troops destroyed an army rather than pushing it back.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 355–358"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "A weak, under-supplied defender with no depth was especially vulnerable: Liman’s divisions held over-extended fronts with almost no reserve.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 270"
+              },
+              {
+                "source": 7,
+                "locator": "p. 281"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Kitchen records the military historian Basil Liddell Hart's judgment that Megiddo was among the most completely decisive battles in history, but notes that the Ottoman army's acute shortage of men and resources explains how a defeat became a rout. The role of the Arab Revolt is debated: Kitchen judges its military effect minimal, while the National Army Museum and the Anzac Portal record its attacks on communications and the political tension over who entered Damascus first, which upset T. E. Lawrence. The sources give different prisoner figures and different dates for the fall of Aleppo and for the armistice.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan, writing in 1922, presents the campaign as perfectly planned and perfectly executed, among the most dramatic tales of the war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 353"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Liman von Sanders, the defeated commander, blames the starving and ragged state of his army and Constantinople’s neglect, and admits his own errors of judgment.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 266–270"
+              },
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The sources dispute who entered Damascus first: the Anzac Portal gives the honour to Australian light horsemen, Buchan has Feisal and Chaytor enter the city, and the National Army Museum notes T. E. Lawrence’s annoyance.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 6,
+                "locator": "p. 358"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 2
+            "text": "The National Army Museum has Aleppo fall on 25 October, while Buchan has the cavalry reach it that day and occupy it the next, and the prisoner figures differ.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 6,
+                "locator": "p. 359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "James E. Kitchen's 1914-1918-online articles on the Egyptian Expeditionary Force and on Allenby give the army's development, the battle and its assessment. Odile Moreau's article on the Yildirim Army Group gives the Ottoman command. The National Army Museum gives the plan, the commanders and the course of the battle; the Anzac Portal of the Australian Department of Veterans' Affairs gives the deception, the air attacks, Damascus and the armistice; the Australian War Memorial gives Mustafa Kemal's command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the plan, the forces and the ride to Damascus.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 347–360"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Liman von Sanders’s memoir gives the state of the Ottoman army, the first day as seen from his headquarters and the surprise at Nazareth.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 255–285"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The National Army Museum, the Anzac Portal and the Australian War Memorial give the plan, the deception, the air attacks, Damascus, the armistice and Mustafa Kemal’s command.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -9077,242 +10097,586 @@
         "title": "Final Report of Gen. John J. Pershing, Commander-in-Chief, American Expeditionary Forces (Washington: Government Printing Office, 1920)",
         "url": "https://archive.org/details/finalreportofgen00unit",
         "publisher": "Internet Archive"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. IV (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa04buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "When the United States entered the war in April 1917 it had a small army with no combat divisions. General John J. Pershing, commander of the American Expeditionary Forces, resisted Allied pressure to place American soldiers in British and French units and pressed for an American sector of the front under American command. On 10 August 1918 he took command of the new American First Army, and on 12 September it cut out the St. Mihiel salient in its first independent operation, catching the Germans as they withdrew.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By the end of August 1918 the American First Army had been created under Pershing’s own command, with twenty divisions fit for the line, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 333"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan judges the experiment bold, since these troops had had at most six months on the battlefield, but right, because America’s effort had to culminate in her own armies under her own generals.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 333"
+              }
+            ]
+          },
+          {
+            "text": "On 12 September the First Army attacked the St Mihiel salient, catching the Germans in the act of withdrawal.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 332–333"
+              },
+              {
+                "source": 4,
+                "locator": "p. 39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "After the German retreat from the Marne in July, Marshal Ferdinand Foch and the Allied high command planned a series of converging, almost simultaneous offensives along the Western Front. After a sharp disagreement, Pershing agreed with Foch to end the St. Mihiel operation and move the First Army to a new sector between the Argonne Forest and the Meuse, where it would attack with the French Fourth Army west of the Argonne toward the rail centres of Mézières and Sedan. Pershing's final report gives his side of the dispute. On 30 August Foch proposed dividing the American divisions between an attack by the French Second Army between the Meuse and the Argonne and a Franco-American attack west of the Argonne; Pershing refused, as contrary to the principle of a distinct American army, and on 2 September the use of the American army as a unit was conceded. He records that no one at the conference expressed the view that victory could be won in 1918, and that the French high command thought the attack could not be pushed much beyond Montfaucon before winter. Given the choice of sector, he took the Meuse-Argonne, judging that no other Allied troops had the morale to overcome its difficulties.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "On 30 August Foch proposed dividing the American divisions between French attacks, and Pershing refused to see the First Army broken up.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 39–40"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "At a conference on 2 September the use of the American army as a unit was conceded, and the Americans were to attack toward Sedan and Mézières.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              },
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Pershing records that no one present expressed the opinion that the final victory could be won in 1918, and that the French high command thought the attack could not be pushed much beyond Montfaucon before winter.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–41"
+              }
+            ]
+          },
+          {
+            "text": "Given the choice of sector, he took the Meuse–Argonne, judging that no other Allied troops had the morale or the offensive spirit to overcome its difficulties.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
+          },
+          {
+            "text": "Buchan credits Haig with advising Foch against eccentric attacks and urging the American advance down the Meuse.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 364"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The First Army's mission was to defeat the German forces between the Meuse and the Argonne Forest and advance northward to Sedan, cutting the railway there on which the German armies further west depended. The report sets the first task as breaking through to the Kriemhilde-Stellung, part of the Hindenburg Line, on the front Brieulles–Romagne–Grandpré, a penetration of 12 to 15 kilometres through almost continuous defences. Pershing stresses why the sector mattered: the German positions converged on it to cover the railway through Sedan, 50 kilometres from the front, so that an advance of 18 kilometres there was worth one of 65 kilometres farther west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The ABMC brochure gives the First Army’s mission as defeating the German forces between the Meuse and the Argonne Forest northward to Sedan.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Pershing’s report sets the first task as breaking through the successive fortified zones to the Kriemhilde-Stellung, part of the Hindenburg Line, on the front Brieulles–Romagne–Grandpré.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 43"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "He stresses why the sector mattered: the railway through Carignan, Sedan and Mézières, essential to German movements, lay only 50 kilometres from the front, so that an advance of 18 kilometres there was worth one of 65 farther west.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The sector lay between the dense Argonne Forest, the most difficult natural obstacle on the front, and the Meuse. Montfaucon, the highest point in the region, the heights of Romagne and Cunel, and the heights around Barricourt dominated the ground in between. The terrain was ideally suited for defence, and the Germans had built multiple defensive positions in depth that extended for miles behind their front line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The ground lay between the wooded upland of the Argonne and the blind hollows toward the Meuse, where the Kriemhilde positions stood, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Pershing describes the German defences as a practically continuous series of positions twenty kilometres or more in depth, with the heights east of the Meuse giving the enemy flanking fire.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 44–45"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Montfaucon, the ABMC notes, was the highest point in the region, and Buchan adds that the front of eighteen miles was miserably supplied with roads.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              },
+              {
+                "source": 5,
+                "locator": "p. 387"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Pershing commanded the First Army while remaining commander-in-chief of the whole American force, with American corps and French troops under him. Most of his divisions were inexperienced; Grotelueschen notes that their quality varied more than in any other army, and that the American doctrine of open warfare, with distant first- and second-day objectives, was anachronistic. They faced German divisions in strong prepared positions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nine American divisions led the attack in three corps, Bullard’s III, Cameron’s V and Liggett’s I, each with one division in reserve and three more in army reserve.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 46"
+              },
+              {
+                "source": 5,
+                "locator": "p. 364"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "About 2,700 guns, 189 small tanks and 821 aeroplanes supported them, Pershing writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "On the eve of the battle the Germans had ten divisions in line and ten in reserve on the front, and the ABMC counts more than 1.2 million American troops in the whole offensive.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The St. Mihiel offensive closed on 16 September, and in ten days American staff officers had to replace the French troops in the new sector with a far larger American force, a nearly impossible logistical task; Colonel George C. Marshall is credited with much of the planning that brought the First Army into position on time. Pershing writes that fifteen divisions, seven of them engaged at St. Mihiel, had to be concentrated over a few roads by night in the fourteen days between the two attacks. On the eve of the battle the Germans had ten divisions in line and ten in reserve on the front, and ruses and a French screen made the attack a tactical surprise. About 2,700 guns, 189 light tanks and 821 aircraft supported nine American divisions in the first line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Only fourteen days separated the two attacks, and fifteen divisions, seven of them engaged at St Mihiel, had to be concentrated over a few roads by night.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Ruses between the Meuse and Lunéville and a French screen kept in front until the night before made the attack a tactical surprise.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The assault began at 5.30 a.m. on 26 September after intense artillery barrages, and the next day the 79th Division took Montfaucon. Some units advanced more than 8 kilometres in the first two days, but German reinforcements arrived, resistance stiffened and the advance slowed; by 3 October the First Army was consolidating its gains, and divisions became disorganised and had to be replaced. Between 2 and 7 October a battalion of the 77th Division, the Lost Battalion, held out encircled in the Argonne. The second phase opened on 14 October and took the heights of Romagne and Cunel. Pershing then handed the First Army to General Hunter Liggett, who halted the piecemeal attacks and reorganised. By 31 October American and French troops had cleared the Argonne. The final phase opened on 1 November: V Corps took the heights around Barricourt, the German line broke, and American divisions crossed the Meuse. By 7 November I Corps held the heights above Sedan, and on 10 November the Allies reached Sedan and cut the railway. The armistice took effect at 11 a.m. on 11 November. In Pershing's account the maximum advance was 11 kilometres by the evening of 28 September. When the attack was renewed on 4 October the German divisions in line had risen from ten to sixteen, and by 31 October the divisions met in line and reserve had grown from twenty to thirty-one. Early in October his combat units needed about 90,000 replacements, and no more than 45,000 would be available before 1 November. For the attack of 1 November, he writes, the army for the first time prepared under normal conditions, holding its own front with its own services and experienced staffs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After three hours of artillery preparation the infantry advanced at 5.30 a.m. on 26 September, and the 79th Division took Montfaucon the next day.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 46"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              },
+              {
+                "source": 5,
+                "locator": "p. 365"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "By the evening of the 28th the maximum advance was 11 kilometres, and the enemy threw six new divisions into the line.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 46"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "When the attack was renewed on 4 October the German divisions in line had grown from ten to sixteen.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 47"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The attack of 14 October broke the Hindenburg Line at the Côte Dame Marie and took Cunel and Romagne.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 49"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
+          },
+          {
+            "text": "By 31 October the Argonne Forest had been cleared, and the German divisions met had risen from twenty to thirty-one.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 49"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
+          },
+          {
+            "text": "On 1 November, after two hours of artillery preparation, V Corps broke through and took the heights of Barricourt, and by the 7th the left held the heights dominating Sedan.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 51–52"
+              },
+              {
+                "source": 5,
+                "locator": "p. 404"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
+          },
+          {
+            "text": "The armistice took effect at 11 a.m. on 11 November.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              },
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Pershing's agreement with Foch to fight two offensives less than two weeks apart, the second some 70 kilometres from the first, created serious problems for the second. In the battle he replaced worn-out divisions and ordered his corps to keep pushing, while doctrine and rigid divisional boundaries isolated units and drained the momentum of the first assault. His decision in mid-October to give up command of the First Army to Liggett, who reorganised it for a methodical renewed attack, made the November breakthrough possible. Pershing explains the handover in terms of scale: by mid-October the First Army held more than 120 kilometres of front with over a million men, and the burden of command was too heavy for one commander and staff. On 12 October part of the front passed to a new Second Army under Bullard, and on 16 October the First Army went to Liggett while Pershing commanded the group of armies.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Pershing accepted two offensives fourteen days apart, which he calls one of the most delicate and difficult problems of the war.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Early in October his units needed some 90,000 replacements, and not more than 45,000 would be available before 1 November.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 48"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By mid-October the First Army held more than 120 kilometres of front with over a million men, and, judging the burden too heavy for one commander, Pershing formed a Second Army on 12 October and handed the First to Liggett.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 48"
+              }
+            ]
+          },
+          {
+            "text": "Buchan defends the hurried attacks: with so few roads, waiting for the engineers meant dragging the war into 1919, so the infantry had to be used in spite of all disadvantages.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 387"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "After the first two days the advance slowed against defences in depth and German reserves, and October became a grinding battle. The attack of 1 November, prepared methodically and using tactical and technical improvements, broke the German lines and forced a rapid retreat across the Meuse.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By 28 September the Americans were seven miles inside the German lines, and it took them eleven days to go two miles further, Buchan writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 387"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 2
+            "text": "For the attack of 1 November, Pershing writes, the army for the first time prepared under normal conditions, on its own front with its own services and experienced staffs.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "By the armistice the First Army had advanced about 64 kilometres, cleared the Argonne and reached the Meuse above Sedan, with American divisions across the river. Grotelueschen calls the offensive bloody but successful and the largest and deadliest battle in American history; Forney notes that the final breakthrough helped unhinge the German defences on the Western Front. Pershing's own reckoning is that between 26 September and 11 November twenty-two American and four French divisions engaged forty-seven German divisions, for a First Army loss of about 117,000 killed and wounded and the capture of 26,000 prisoners and 847 guns.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Pershing reckons that between 26 September and 11 November twenty-two American and four French divisions engaged forty-seven German divisions.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The First Army lost about 117,000 killed and wounded and took 26,000 prisoners and 847 guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 53"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Pershing writes that the enemy, recognising that only a cessation of hostilities could save his armies, appealed for an armistice on 6 November.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 52"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Forney writes that St. Mihiel had shown the American army capable of operating as a full coalition partner, and that the bloodier, more controversial Meuse-Argonne muddied Pershing's operational legacy. He credits Pershing with modernising the army, building its staff system on the Leavenworth Staff College and incorporating tanks, aircraft and motor vehicles, and notes that many American commanders of the Second World War served under him. At the war's end Pershing argued against an armistice and for an advance into Germany, a position he later retracted.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan writes that on 5 November the enemy’s resistance was finally broken, and that the two wings of the German armies were separated for ever.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 406"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He also judges that Foch had set Pershing and Gouraud too hard a task, so that they were not far enough forward to close the trap when the Hindenburg zone fell.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 375"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Expanding an army rapidly gives it mass but not skill; staff work, logistics and experience matter as much as numbers and spirit. A doctrine that ignores the defender's depth wastes the first assault. Pausing to reorganise and attack methodically can achieve what repeated hurried attacks cannot.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan compares the First Army with the British on the Somme: it suffered from lack of experience and too audacious gallantry, and had not yet learned caution by bitter experience.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 387"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Pershing’s report shows the cost of mass without system: divisions were held in line until incapable of further effort, and the army improved only through experience.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 49–50"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Forney notes that many scholars see the American Expeditionary Forces' very high casualty rate and the attritional fighting in the Meuse-Argonne as evidence of Pershing's naivety or overconfidence, and that others credit American money, equipment and food more than its combat performance for the Allied victory; he argues that both views neglect the work of building the army. Grotelueschen judges the American army not the most tactically or logistically competent on the Western Front, but its numbers and willingness to fight essential to victory in 1918. Britannica stresses the disorganisation of its inexperienced formations. Figures for the forces engaged and for losses are given differently in the sources. Pershing's final report, dated September 1919 and published in 1920, is the commander's account to the Secretary of War. It treats the battle as one continuous success that drew German divisions from the rest of the front, and says that the enemy appealed for an armistice on 6 November because only a cessation of hostilities could save his armies. It is frank about the strain: divisions were kept in line and pushed to attack until they could do no more, and many batteries lost nearly all their horses. It gives the handover to Liggett as a matter of the size of the command, where the other sources credit the methodical reorganisation that followed with making the November breakthrough possible.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Pershing’s final report, the commander’s account to the Secretary of War, treats the battle as one continuous success that drew German divisions from the rest of the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 45"
+              },
+              {
+                "source": 4,
+                "locator": "p. 53"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "It is frank about the strain: many batteries fought until practically all their animals were casualties and the guns were towed out by lorry.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 49"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "It gives the handover to Liggett as a matter of the size of the command, and Buchan calls the decision to attack in spite of everything bold but essentially wise.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 48"
+              },
+              {
+                "source": 5,
+                "locator": "p. 387"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The sources give the forces and losses differently.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 53"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mark E. Grotelueschen's 1914-1918-online article gives the American army's creation, the agreement with Foch, the course of the offensive and its assessment. Andrew J. Forney's article on Pershing gives his command and the debate over his legacy. Britannica gives Foch's general offensive, the terrain and the outcome. The American Battle Monuments Commission gives the mission and the dated phases of the offensive. Pershing's final report gives the dispute with Foch, the plan and its strategic reasoning, the forces, the phases with the growing number of German divisions, the replacement shortage and his own figures for the result.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Pershing’s final report gives the dispute with Foch, the plan, the forces, the phases and his own figures for the result.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 39–53"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War, read for the diagram, gives the setting in Foch’s general offensive and a British judgement of the American effort.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 332–335"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 362–375"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 386–389"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 401–411"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The American Battle Monuments Commission’s brochure gives the mission and the dated phases.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1"
+              }
+            ]
           }
         ]
       }
@@ -9410,266 +10774,753 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "A force from India landed at the head of the Persian Gulf in November 1914 and during 1915 pushed up the Tigris. In November 1915 Major-General Charles Townshend’s 6th (Poona) Division attacked the Ottoman position at Ctesiphon, near Baghdad. It lost about 4,600 men and could not go on. Nurettin Bey’s army, itself badly shaken, followed as it retreated, and on 3 December the division reached the river town of Kut al-Amara.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "pp. 74–76"
+            "text": "A force from India landed at the head of the Persian Gulf in November 1914 and during 1915 pushed up the Tigris.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 74–76"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 98–99"
+            "text": "In November 1915 Major-General Charles Townshend’s 6th (Poona) Division attacked the Ottoman position at Ctesiphon, near Baghdad.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 98–99"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 74–76"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 112"
+            "text": "It lost about 4,600 men and could not go on.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 98–99"
+              }
+            ]
+          },
+          {
+            "text": "Nurettin Bey’s army, itself badly shaken, followed as it retreated, and on 3 December the division reached the river town of Kut al-Amara.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 125"
+              },
+              {
+                "source": 3,
+                "locator": "p. 112"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "A British commission of inquiry later found that the advance on Baghdad had been made with tired and insufficient troops and inadequate transport. On the other side Enver Pasha sent fresh divisions and made the old German field marshal Colmar von der Goltz commander of the Sixth Army. Nurettin objected to serving under a foreigner, and in January 1916 he was replaced by Enver’s young uncle, Halil Bey.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 158–187"
+            "text": "A British commission of inquiry later found that the advance on Baghdad had been made with tired and insufficient troops and inadequate transport.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 158–187"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 77–80"
+            "text": "On the other side Enver Pasha sent fresh divisions and made the old German field marshal Colmar von der Goltz commander of the Sixth Army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 77–80"
+              },
+              {
+                "source": 3,
+                "locator": "p. 112"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 112, 132–134"
+            "text": "Nurettin objected to serving under a foreigner, and in January 1916 he was replaced by Enver’s young uncle, Halil Bey.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 77–80"
+              },
+              {
+                "source": 3,
+                "locator": "p. 133"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Townshend meant to block the Tigris and gain time for reinforcements arriving at Basra; he and General Nixon both expected relief within two months. The relief force under Lieutenant-General Fenton Aylmer had to reach him before his food ran out. The Ottoman command first tried to storm the town, then to starve it and hold off the relief.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 158–187"
+            "text": "Townshend meant to block the Tigris and gain time for reinforcements arriving at Basra.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 7–8"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 7–8"
+            "text": "He and General Nixon both expected relief within two months.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 160"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 7–8"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 77–81"
+            "text": "The relief force under Lieutenant-General Fenton Aylmer had to reach him before his food ran out.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 158–187"
+              }
+            ]
+          },
+          {
+            "text": "The Ottoman command first tried to storm the town, then to starve it and hold off the relief.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 175"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 77–81"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Kut stands in a loop of the Tigris about two miles long and a mile wide, so that only the north side was open to attack by land. The defenders also held a village with a wool press across the river. Downstream the relief force had to advance along narrow strips between the river and marshes. Rain turned the silt to mud, and in March the floods came. They made an assault on the town impossible and the relief force’s way harder.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 157–163, 439–442"
+            "text": "Kut stands in a loop of the Tigris about two miles long and a mile wide, so that only the north side was open to attack by land.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 78–79"
+            "text": "The defenders also held a village with a wool press across the river.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 161"
+              }
+            ]
+          },
+          {
+            "text": "Downstream the relief force had to advance along narrow strips between the river and marshes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 439–442"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 78–79"
+              }
+            ]
+          },
+          {
+            "text": "Rain turned the silt to mud, and in March the floods came.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 439–442"
+              }
+            ]
+          },
+          {
+            "text": "They made an assault on the town impossible and the relief force’s way harder.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 439–442"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 78–79"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Townshend had the British and Indian soldiers of four infantry brigades, 9,185 effective combatants on 20 December, with several thousand sick and followers and about 6,000 townspeople. The Ottoman army round Kut and downstream grew to about 25,000 men and 50 guns by the end of December, in Türkmen’s figures. Later most of it faced the relief force: Liman von Sanders heard that only about 2,000 infantry were left round the town.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 161–163, 173–176"
+            "text": "Townshend had the British and Indian soldiers of four infantry brigades, 9,185 effective combatants on 20 December, with several thousand sick and followers and about 6,000 townspeople.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 161–163"
+              },
+              {
+                "source": 1,
+                "locator": "p. 174"
+              },
+              {
+                "source": 1,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 78–79"
+            "text": "The Ottoman army round Kut and downstream grew to about 25,000 men and 50 guns by the end of December, in Türkmen’s figures.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 78–79"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 133"
+            "text": "Later most of it faced the relief force: Liman von Sanders heard that only about 2,000 infantry were left round the town.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 133"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The defenders dug three lines across the neck of the loop, with a mud fort at the north-east corner. The cavalry was sent away on 6 December and the ring closed the next day. Townshend considered turning out the townspeople, but Sir Percy Cox warned that women and children would die in the desert, and only about 700 strangers were expelled.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 158–163"
+            "text": "The defenders dug three lines across the neck of the loop, with a mud fort at the north-east corner.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 161"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 112"
+            "text": "The cavalry was sent away on 6 December and the ring closed the next day.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 158–163"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 7–8"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 7–8"
+            "text": "Townshend considered turning out the townspeople, but Sir Percy Cox warned that women and children would die in the desert, and only about 700 strangers were expelled.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 163"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Ottoman attacks in December failed. The heaviest, on Christmas Eve, broke into the fort and was thrown out again with loss. The besiegers then settled down to wait. In January Aylmer drove them from Shaikh Saad and the Wadi but failed at Hanna on the 21st. On 8 March he marched by night against the Dujaila redoubt, reached it before it was fully manned, waited for his guns and lost his chance. In April Gorringe took Hanna and Fallahiya and was stopped three times at Sannaiyat. The steamer Julnar, loaded with 270 tons of food, was taken on the night of 24 April. Townshend surrendered on the 29th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 176–182, 243–277, 310–349, 422–459"
+            "text": "Ottoman attacks in December failed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 176–182"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 79–86"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 79–86"
+            "text": "The heaviest, on Christmas Eve, broke into the fort and was thrown out again with loss.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 176–182"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 83–86, 158–160"
+            "text": "The besiegers then settled down to wait.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 176–182"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 79–86"
+              }
+            ]
+          },
+          {
+            "text": "In January Aylmer drove them from Shaikh Saad and the Wadi but failed at Hanna on the 21st.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 243–277"
+              }
+            ]
+          },
+          {
+            "text": "On 8 March he marched by night against the Dujaila redoubt, reached it before it was fully manned, waited for his guns and lost his chance.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 310–349"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 158–160"
+              }
+            ]
+          },
+          {
+            "text": "In April Gorringe took Hanna and Fallahiya and was stopped three times at Sannaiyat.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 422–459"
+              }
+            ]
+          },
+          {
+            "text": "The steamer Julnar, loaded with 270 tons of food, was taken on the night of 24 April.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 435"
+              }
+            ]
+          },
+          {
+            "text": "Townshend surrendered on the 29th.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 459"
+              },
+              {
+                "source": 3,
+                "locator": "p. 133"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Townshend chose to stand at Kut; General Delamain, one of his brigadiers, thought the men fit to march on after a day’s rest. He reported food for about two months, and in late January found much more: grain hidden in the town and 3,000 horses and mules that could be eaten. The first figure drove Aylmer into attacks before his force was complete. At Dujaila the decision to wait for a planned bombardment, when the redoubt looked almost empty, gave Halil’s men time to cross the river.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 158–161, 186–187, 324–349"
+            "text": "Townshend chose to stand at Kut; General Delamain, one of his brigadiers, thought the men fit to march on after a day’s rest.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 160"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 83–86, 95–96"
+            "text": "He reported food for about two months, and in late January found much more: grain hidden in the town and 3,000 horses and mules that could be eaten.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 83–86"
+              },
+              {
+                "source": 1,
+                "locator": "p. 307"
+              }
+            ]
+          },
+          {
+            "text": "The first figure drove Aylmer into attacks before his force was complete.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 186–187"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 95–96"
+              }
+            ]
+          },
+          {
+            "text": "At Dujaila the decision to wait for a planned bombardment, when the redoubt looked almost empty, gave Halil’s men time to cross the river.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 324–349"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The failure at Dujaila on 8 March was the last good chance before the floods. After it, Townshend wrote, there was little hope of relief. From then on the garrison’s fate depended on rations: the bread ration was cut again and again, and many Indian soldiers refused horseflesh for reasons of religion until April.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 158–162"
+            "text": "The failure at Dujaila on 8 March was the last good chance before the floods.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 310–349"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 310–349, 439–443"
+            "text": "After it, Townshend wrote, there was little hope of relief.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 158–162"
+              }
+            ]
+          },
+          {
+            "text": "From then on the garrison’s fate depended on rations: the bread ration was cut again and again, and many Indian soldiers refused horseflesh for reasons of religion until April.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 439–443"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 158–162"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "On 29 April 1916 the garrison, 13,309 people of whom 3,248 were followers, went into captivity after destroying its guns. It had lost 3,776 men in the siege, and 247 townspeople had been killed. The relief force had lost more than 23,000 in under four months. Before the end the British offered Halil a million pounds, later two, to let the garrison go on parole. He refused.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 437–438, 452–459"
+            "text": "On 29 April 1916 the garrison, 13,309 people of whom 3,248 were followers, went into captivity after destroying its guns.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 459"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 84–86"
+            "text": "It had lost 3,776 men in the siege, and 247 townspeople had been killed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 459"
+              }
+            ]
+          },
+          {
+            "text": "The relief force had lost more than 23,000 in under four months.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 437–438"
+              }
+            ]
+          },
+          {
+            "text": "Before the end the British offered Halil a million pounds, later two, to let the garrison go on parole.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 452–456"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 84–86"
+              }
+            ]
+          },
+          {
+            "text": "He refused.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 452–459"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 84–86"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "More than 4,000 of the prisoners died, many on the march to Baghdad and across the desert in the summer heat, from hunger, sickness and the blows of their guards. The officers were sent separately and fared better, and Townshend lived in comfort near Constantinople. Several townspeople who had helped the British were hanged. The victory was celebrated in the towns of the Ottoman Empire. The British improved their river and land communications, and a larger army retook Kut in February 1917 and Baghdad in March.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 459–463"
+            "text": "More than 4,000 of the prisoners died, many on the march to Baghdad and across the desert in the summer heat, from hunger, sickness and the blows of their guards.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 459–463"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 262–263"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "pp. 262–263, 310–312"
+            "text": "The officers were sent separately and fared better, and Townshend lived in comfort near Constantinople.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 310–312"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 264–267"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 264–267"
+            "text": "Several townspeople who had helped the British were hanged.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 459–463"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 86, 91"
+            "text": "The victory was celebrated in the towns of the Ottoman Empire.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 86"
+              },
+              {
+                "source": 3,
+                "locator": "p. 134"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "p. 134"
+            "text": "The British improved their river and land communications, and a larger army retook Kut in February 1917 and Baghdad in March.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 459–463"
+              },
+              {
+                "source": 2,
+                "locator": "p. 91"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A besieged commander’s report of his supplies is an operational fact: wrong, it can cost the relieving army more than the garrison. A plan that waits for its timetable can miss what the enemy has left open. And the victor’s duty does not end with the surrender: he must be able to feed and move the men he takes.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "pp. 186–187, 324–349, 459–463"
+            "text": "A besieged commander’s report of his supplies is an operational fact: wrong, it can cost the relieving army more than the garrison.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 186–187"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 83–86"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "pp. 83–86"
+            "text": "A plan that waits for its timetable can miss what the enemy has left open.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 324–349"
+              }
+            ]
+          },
+          {
+            "text": "And the victor’s duty does not end with the surrender: he must be able to feed and move the men he takes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 459–463"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Townshend’s book defends every choice he made and blames his superiors; Moberly corrects him politely on the state of his men and his food. Türkmen presents Kut as a victory of Turkish officers and has little to say about the prisoners’ deaths, on which Moberly is severe and Sandes tries to be fair. Liman von Sanders calls Halil anything but an army leader and says that he wasted the success by turning to Persia. Even Goltz’s death is dated differently, 6 April by Liman von Sanders and the night of 18–19 April by Türkmen; Moberly gives the 19th.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "pp. 7–8, 158–162"
+            "text": "Townshend’s book defends every choice he made and blames his superiors; Moberly corrects him politely on the state of his men and his food.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 7–8"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 158–162"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 159–161"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "pp. 159–161, 459–463"
+            "text": "Türkmen presents Kut as a victory of Turkish officers and has little to say about the prisoners’ deaths, on which Moberly is severe and Sandes tries to be fair.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 78–86"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 459–463"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 262–263"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 310–312"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "pp. 78–86"
+            "text": "Liman von Sanders calls Halil anything but an army leader and says that he wasted the success by turning to Persia.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 133–134"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "pp. 133–134"
-          },
-          {
-            "source": 4,
-            "locator": "pp. 262–263, 310–312"
+            "text": "Even Goltz’s death is dated differently, 6 April by Liman von Sanders and the night of 18–19 April by Türkmen; Moberly gives the 19th.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 133"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 78–86"
+              },
+              {
+                "source": 1,
+                "locator": "p. 426"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Moberly’s official history used British, Indian and some Turkish and German accounts. Townshend wrote in 1920 from his diary and telegrams. Türkmen, a Turkish military historian, cites the General Staff archive and Halil’s memoirs and writes in praise of the army. Liman von Sanders was not in Mesopotamia. Sandes, an engineer officer, was in the siege and in captivity. No account by an Indian soldier or by a townsman of Kut was found.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Moberly’s official history used British, Indian and some Turkish and German accounts.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 157–463"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Townshend wrote in 1920 from his diary and telegrams.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 7–8"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Türkmen, a Turkish military historian, cites the General Staff archive and Halil’s memoirs and writes in praise of the army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 74–91"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Liman von Sanders was not in Mesopotamia.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 133–134"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Sandes, an engineer officer, was in the siege and in captivity.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 262–263"
+              }
+            ]
+          },
+          {
+            "text": "No account by an Indian soldier or by a townsman of Kut was found.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 157–463"
+              }
+            ]
           }
         ]
       }

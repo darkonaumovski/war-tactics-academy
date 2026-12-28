@@ -3240,218 +3240,382 @@
         "title": "Montenegro (Radoslav Raspopović)",
         "url": "https://encyclopedia.1914-1918-online.net/article/montenegro/",
         "publisher": "1914-1918-online. International Encyclopedia of the First World War"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Cyril Falls, Military Operations: Macedonia, vol. 1 (London: HMSO, 1933)",
+        "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "By late November 1915 the Serbian army had been driven into Kosovo, cut off from the Allies at Salonika by the Bulgarian advance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "By November 1915 the Serbian armies from the north and east were falling back to the plain of Kosovo, Falls writes, while two divisions defended the Kačanik defile against the Bulgarians.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 19 November word came that the Bulgarians were at Tetovo, closing the last route south to the French, and the last chance lay in a march across Albania to the Adriatic.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The choice was between capitulation and leaving the country to continue the war beside the Allies. The government, the king and the army all went.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the fall of Niš, Buchan writes, Mackensen had what he wanted and left the campaign to the Bulgarians.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The British and French decided that the Serbians must move south to Durazzo and Valona, since San Giovanni di Medua was too small and too close to the Austrian fleet at Kotor.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 35–36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The aim was to reach the Adriatic coast and be carried by Allied ships to safety, keeping the army and the state in being.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The aim was to reach the Adriatic and be carried by Allied ships to safety, keeping the army in being.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 34–36"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 369–370"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The routes led west across the high mountains of Montenegro and Albania to Scutari (Shkodër) and the coast, in winter snow.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls describes three routes, none of them roads: by Peć and Podgorica to Scutari, by the White Drin from Prizren, and by Debar to Tirana.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The tracks were deep in snow, the cold was bitter, and the Albanian villagers would give food only in exchange for clothes.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 34–35"
+              },
+              {
+                "source": 7,
+                "locator": "p. 369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Supreme Command, the government of Nikola Pašić, the king and the army moved together with refugees and Austro-Hungarian prisoners. Putnik, ill, was carried in a sedan chair. Numbers given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Putnik was carried in a sort of sedan chair, taking ten days on the journey, Falls writes.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "King Peter travelled by cart to Prizren and then on muleback through the Albanian hills to Scutari, Buchan writes, reaching Salonika on New Year’s Day.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 370"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Mišić’s First Army went by the Ibar and Peć through Montenegro to Scutari, while the Third and Second Armies concentrated on Prizren and went down the Drin.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 25 November the Supreme Command issued the order to retreat through Montenegro and Albania; the Montenegrin army covered the withdrawal.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 6
+            "text": "The troops left behind the thousands of women and children who had followed them and who could go no further.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The columns crossed the Albanian mountains in snow, poorly clothed, without food or medical supplies, and sometimes through hostile villages. Hunger, cold, disease and attacks killed thousands of soldiers, and civilians and prisoners suffered the same. The Serbian Supreme Command took over Scutari, and Pašić reached Cetinje on 22 December to discuss the Montenegrin army's future. A French-led mission under General Piarron de Mondésir organised the rescue from 12 December, and French and Italian ships carried the survivors from the Albanian coast to Corfu, Bizerte and Italy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The remnant reached Scutari during December in scattered bands, often without arms, the tracks strewn with frozen corpses.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 35"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The first officers of the British Adriatic Mission reached Scutari on 24 November, four days before the Serbian headquarters, and a French mission under General de Mondésir came to reorganise the army.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 36"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Austrians raided San Giovanni di Medua on 5 December and sank most of the shipping in the harbour.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 36"
+              }
+            ]
+          },
+          {
+            "text": "After further marches the Serbians reached Durazzo and Valona and were taken off in British, French and Italian ships, most of them to Corfu and some to Bizerta.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 36–37"
+              }
+            ]
+          },
+          {
+            "text": "The Austrians overran Montenegro in January and entered Scutari on the 21st, not long after the last Serbians had left it.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Supreme Command chose retreat over surrender, accepting enormous losses to save the army as a fighting force.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian command chose to march the army out of the country rather than surrender it, and the British and French missions overcame Italian reluctance to let it move south.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 34"
+              },
+              {
+                "source": 8,
+                "locator": "p. 36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Allied evacuation from the Albanian coast, coordinated by an inter-Allied commission in Rome, turned the retreat from a collapse into a recovery.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "British engineers improved the ferries between Medua and Durazzo, a service without which, Falls writes, the Serbians would never have escaped.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 36"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The army survived. Many of its records were destroyed or only partly saved, so the fate of thousands who did not reach the coast could not be established.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The numbers at Scutari were first estimated at about 100,000 and rose to about half as many again, Falls writes; Buchan puts those brought to the coast at nearly 130,000.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 35"
+              },
+              {
+                "source": 7,
+                "locator": "p. 370"
+              }
+            ]
+          },
+          {
+            "text": "The Serbians brought out 24,000 Austrian prisoners captured in 1914.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Greek island of Corfu was occupied to receive the army. There the troops recovered and were reorganised, and the Serbian state continued to function until the liberation. In 1916 the rebuilt army sailed from Corfu to the Salonika front. Annual commemorations are held at the mausoleum on the island of Vido and at sea at the place called the Blue Tomb.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On Corfu General de Mondésir took the reorganisation of the Serbian army in hand, and by the end of May 1916, Falls writes, 125,000 re-equipped men faced the Germans and Bulgarians in Macedonia.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 37"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The Serbian state continued to function on Corfu until the liberation, and the army sailed from there to the Salonika front, the Serbian prime minister recalled at a recent commemoration on the island.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 1
+            "text": "Commemorations are held at the mausoleum on Vido, at the Naval Cross and at sea at the place called the Blue Tomb.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army can be preserved by leaving its country when the alternative is surrender, but only at a terrible cost in lives and with allies able to receive it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "An army can be preserved by leaving its country when the alternative is surrender, but only at a terrible cost and with allies able to receive it.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 35–37"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The retreat, called the Albanian Golgotha in Serbian memory, is commemorated by the Serbian state; the sources read here do not agree on the numbers lost or rescued, and Bjelajac notes that records were destroyed. Albanian attacks on the columns appear in the Serbian-perspective sources; the Albanian perspective is not represented in the sources read. One British field hospital led by Mabel St Clair Stobart reached the coast without losses.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "Falls writes that the Serbian losses cannot be computed with certainty: the ration strength before the offensive was put at 420,000, and the invaders took 170,000 prisoners and some 900 guns.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 35"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Serbian Ministry of Defence presents the retreat, the Albanian Golgotha, as a path of both suffering and resurrection, the brightest and bloodiest chapter of Serbian military history.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "The Albanian perspective is not represented in the sources read here.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 35"
+              },
+              {
+                "source": 7,
+                "locator": "p. 369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mile Bjelajac's 1914-1918-online article gives the most detailed account; Dmitar Tasić's, Richard C. Hall's and Radoslav Raspopović's articles in the same encyclopedia, Britannica's account of the Salonika expedition and its biography of Putnik, and the Serbian Ministry of Defence's report on the Vido commemoration add context and memory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls’s British official history gives the routes, the missions and the evacuation, and Buchan the armies’ routes and King Peter’s journey.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 34–37"
+              },
+              {
+                "source": 7,
+                "locator": "pp. 368–371"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The Serbian Ministry of Defence report on the Vido commemoration gives the memory of the retreat.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -3532,209 +3696,387 @@
         "title": "Österreich-Ungarns letzter Krieg 1914–1918, vol. 4: Das Kriegsjahr 1916, part 1, ed. Edmund Glaise-Horstenau for the Austrian Bundesministerium für Landesverteidigung and the Kriegsarchiv (Vienna: Verlag der Militärwissenschaftlichen Mitteilungen, 1930), in German",
         "url": "https://archive.org/details/sterreichungar04austuoft",
         "publisher": "Internet Archive (University of Toronto copy)"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Montenegro entered the war beside Serbia in 1914, and two-thirds of its army was placed under the Serbian Supreme Command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Serbia having fallen, Buchan writes, it remained for Austria to overrun Montenegro, the last of the Balkan allies still in the field.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
+          },
+          {
+            "text": "By the end of 1915 the plain of Peć, Pljevlja and Bijelo Polje were in Austrian hands, and the Austrians were advancing up the Tara and the Lim.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "By late 1915 King Nicholas's government was exploring a separate peace with Austria-Hungary, while the Montenegrin army covered the Serbian withdrawal. Raspopović describes it as the Serbian army's strategic protector during the retreat. The Austro-Hungarian official history shows the decision on the other side. Conrad's plan of late November 1915 to seize Mount Lovćen by surprise grew within weeks into a decision to overrun Montenegro and northern Albania; on 20 December, against the wishes of the German high command, he took General Kövess's Third Army out of Mackensen's army group for the purpose. Shortly before the battle, after bitter Montenegrin complaints about requisitioning and plundering by Serbian troops, the Serbian government agreed on 4 January to King Nicholas's request to withdraw its remaining combat units from Montenegro, so that the Austro-Hungarians met almost only Montenegrins.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Austro-Hungarian official history shows how Conrad’s plan of late November 1915 to seize Mount Lovćen by surprise grew within weeks into a decision to overrun Montenegro and northern Albania.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 20 December, against the wishes of the German high command, Conrad took Kövess’s Third Army out of Mackensen’s army group for the purpose.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 33"
+              }
+            ]
+          },
+          {
+            "text": "After bitter Montenegrin complaints about requisitioning and plundering by Serbian troops, the Serbian combat units still in Montenegro were withdrawn early in January.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 39"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The task was to prevent Austro-Hungarian troops from cutting off the Serbian retreat to the Adriatic. The Austro-Hungarian plan was an encircling attack: the main blow from the Bay of Kotor over Lovćen toward Podgorica under General Sarkotić, while in the north-east the VIII Corps was to take Berane with at least three brigades and the 62nd Infantry Division was to support it with a strong left wing from Mojkovac. The force at Mojkovac was to tie down as many Montenegrin troops as possible.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austro-Hungarian plan was an encircling attack: the main blow from the Bay of Kotor over Lovćen, while in the north-east the VIII Corps was to take Berane and the 62nd Infantry Division to take the heights of Mojkovac.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 33"
+              },
+              {
+                "source": 4,
+                "locator": "p. 39"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "The force at Mojkovac was to tie down as many Montenegrin troops as possible, the official history writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought in Montenegro on the line of the Serbian retreat, on the heights around Mojkovac above the Tara river. The Austro-Hungarian official history describes snowstorms on the heights, roads turned to mud, and supply carried by wagon for up to 200 kilometres over icy tracks; many of the attacking Landsturm troops still lacked winter clothing.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle was fought on the snow-covered heights around Mojkovac above the Tara.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–41"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The official history describes heavy snowfall and fog, roads without bottom and mountains under metre-deep snow, and many Landsturm troops still without protection against the cold.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "General Janko Vukotić, chief of the Montenegrin Supreme Command headquarters, commanded the Montenegrin troops. The Austro-Hungarian official history gives the Montenegrin Mojkovac group as 6,500 rifles and 25 guns, and the neighbouring Vasojević group, facing the VIII Corps toward Berane, as 4,600 rifles and 14 guns. The attack on Mojkovac was made by a group under Major General Wilhelm von Reinöhl of the 62nd Infantry Division: three battalions of the 205th Landsturm Infantry Brigade and three of the Hungarian Landsturm Infantry Regiment 6, part of General Kövess's Third Army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The official history gives the Montenegrin Mojkovac group as 6,500 rifles and 25 guns, and the Vasojević group facing the VIII Corps as 4,600 rifles and 14 guns.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 39"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The attack on Mojkovac was made by Major-General Wilhelm von Reinöhl’s group of the 62nd Infantry Division: three battalions of the 205th Landsturm Infantry Brigade and three of the Hungarian Landsturm Infantry Regiment 6.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Serdar Janko Vukotić commanded on the Montenegrin side.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Montenegrin army had helped the Serbian army withdraw to Kosovo and Metohija and then covered part of it as it crossed Montenegro toward Scutari.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Reinöhl’s group assembled only on 5 January and deployed the next day for the attack on Mojkovac, while the VIII Corps was already advancing over the snowy Bihor toward Berane.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 6 and 7 January 1916 Vukotić's troops dealt the Austro-Hungarians a heavy blow at Mojkovac. Meanwhile Austro-Hungarian forces from the Bay of Kotor attacked Mount Lovćen; Montenegro lost its positions there on 8 and 9 January, and Cetinje was taken after Lovćen fell on 11 January. The Austro-Hungarian account of the fighting: on 6 January the Hungarian Landsturm took a saddle north-east of Mojkovac and held it against Montenegrin counter-attacks only with all its reserves. On 7 January its renewed attack on the heights south-east of the town stalled, and at midday the Montenegrins attacked on a broad front, their main thrust going north from Mojkovac and breaking into the Austrian positions in places; in snow and fog Reinöhl led his last reserves in the counter-attack, and the Montenegrins broke off at nightfall. A renewed attack on 8 January failed to take Mojkovac or the heights. Meanwhile the VIII Corps took Berane on 10 January.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 6 January the Hungarian Landsturm took a saddle north-east of Mojkovac and held it against Montenegrin counter-attacks only with all its reserves.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 7 January its renewed attack stalled, and at midday the Montenegrins attacked on a broad front, breaking into the Austrian positions in places.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In snow and fog Reinöhl led his last reserves in the counter-attack, and the Montenegrins broke off at nightfall.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
+          },
+          {
+            "text": "A renewed attack on 8 January failed to take Mojkovac or the heights south-east of it, and the VIII Corps took Berane on the 10th.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
+          },
+          {
+            "text": "Lovćen fell on 10 January to an infantry attack supported by ships’ fire, Buchan writes, and three days later the Austrians entered Cetinje.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Montenegrin command stood and fought on the line of the Serbian retreat rather than withdrawing with the Serbs.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Reinöhl decided not to attack again without thorough artillery preparation, and the official history judges that he had already fulfilled his task of tying down Montenegrin forces.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The stand at Mojkovac kept the Austro-Hungarians from cutting off the Serbian retreat; but the breakthrough at Lovćen, where heavy artillery fire from warships was crucial, decided Montenegro's fate.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The stand at Mojkovac held the Austro-Hungarians in the north-east, but the fall of Lovćen, Buchan writes, sealed the fate of Cetinje and of the kingdom.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              },
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Serbian retreat was not cut off. Montenegro itself was overrun. The Austro-Hungarian history records that Reinöhl's Landsturm lost over 700 men, 224 of them killed, and was close to exhaustion; 205 Montenegrin dead were found in the ground the Montenegrins gave up. Reinöhl decided not to attack again without thorough artillery preparation, and the official history judges that he had fulfilled his task of tying down Montenegrin forces; a decisive success there had not been expected. Around 13 January, when Cetinje had already fallen, the Montenegrins still held the Tara and the heights south of Mojkovac.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Reinöhl’s Landsturm lost over 700 men, 224 of them killed, and showed signs of general exhaustion; 205 Montenegrin dead were found in the ground the Montenegrins gave up.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Reinöhl was awarded the Knight’s Cross of the Military Order of Maria Theresa for the action.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 40"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "King Nicholas left the country and made a separate peace, going into exile in Italy. On 18 January Vukotić ordered the last forces to Scutari, leaving each soldier free to go home; on 21 January the government decided to dismiss the army, and the terms of surrender of arms were signed on 25 January. Tasić dates the surrender to 16 January. Thousands of Montenegrin soldiers and civilians were interned in Austria-Hungary. Raspopović argues that the failure to withdraw the army with the Serbs sealed the Montenegrin state's fate. The Austro-Hungarian history explains the dates of the surrender: a Montenegrin note of 16 January accepted the army's submission as the condition for peace talks; the negotiators left on the 17th, Vienna threatened to resume hostilities, an agreement was reached on 23 January and signed on 25 January, although the army had in fact been laying down its arms for days. It attributes the delays to King Nicholas's wavering.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "King Nicholas tried to make a separate peace, Buchan writes, but finding the terms harsh he fled the country on 19 January.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The official history explains the dates of the surrender: a Montenegrin note of 16 January accepted the army’s submission as the condition for peace talks, an agreement was reached on 23 January and it was signed on 25 January, although the army had been laying down its arms for days.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "It attributes the delays to King Nicholas’s wavering.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A rearguard can save an ally's army while its own country is lost; a small army's success depends on decisions made elsewhere.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A rearguard can hold its own ground while its country is lost elsewhere: Mojkovac held, but Lovćen and Cetinje fell.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              },
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The Austro-Hungarian official history, published by the Austrian Kriegsarchiv in 1930, now supplies the course of the fighting, the commanders and the strengths, from the attacker's side. It presents Mojkovac as a holding attack that did its job of tying down Montenegrin forces, while Tasić and Raspopović describe a heavy blow dealt to the Austro-Hungarians; the two are compatible in that the Montenegrins kept Mojkovac and the attack stopped. Its dating of the note of 16 January and the signature of 25 January explains why the sources give different dates for the surrender. Whether the surrender was a capitulation is disputed, since those who signed lacked authority, and Montenegrin and Serbian accounts differ over the advice a Serbian delegate gave King Nicholas on 1 January.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austro-Hungarian official history, published by the Austrian Kriegsarchiv in 1930, presents Mojkovac as a holding attack that did its job, from the attacker’s side.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 41"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan calls the end of the Montenegrin resistance a sordid tale, charging King Nicholas with keeping interest in both camps and his son Peter with surrendering Lovćen after a mere show of resistance.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The sources date the surrender differently because, as the official history shows, the note of 16 January and the signature of 25 January were days apart.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 58"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dmitar Tasić's and Radoslav Raspopović's 1914-1918-online articles give the battle and its political setting; Britannica's biography of Nicholas I and its 1916 chronology give the outcome. The Austro-Hungarian official history (in German) gives the plan, the forces on both sides, the fighting at Mojkovac from 6 to 8 January, the losses and the surrender negotiations.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austro-Hungarian official history, in German, gives the plan, the forces on both sides, the fighting at Mojkovac and the surrender negotiations.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 33–58"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Buchan’s History of the Great War gives a British account of the fall of Lovćen and the king’s flight.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       }
@@ -3820,218 +4162,335 @@
         "title": "Analysis of operations on the Salonika Front 1916–1918",
         "url": "https://mod.gov.rs/eng/13016/analiza-operacija-na-solunskom-frontu-1916-1918-13016",
         "publisher": "Ministry of Defence of the Republic of Serbia"
+      },
+      {
+        "title": "Cyril Falls, Military Operations: Macedonia, vol. 1 (London: HMSO, 1933)",
+        "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After recovering on Corfu, the Serbian army was shipped to Salonika in 1916 and given the central part of the Allied front in Macedonia, which by then ran from the Albanian coast to the Aegean.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Serbian army was shipped from Corfu to Salonika by the end of May 1916 without any loss, Falls writes, and camped in six divisional camps south-east of the city.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 120"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "It numbered 120,000 men in six divisions, each of the old three armies now only the size of a small corps, and Bojović had succeeded the ailing Putnik as chief of staff.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 120"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "In the summer of 1916 Romania was about to join the Entente. The Entente prepared an offensive in Macedonia to divert the Central Powers, and Germany lifted its ban on a Bulgarian advance into Greece so that Bulgaria could strike first.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Sarrail’s plan was to cover the mobilisation of the Romanian army, with the principal effort made by the Serbians, who from 17 July took over the front toward Florina.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 145"
+              }
+            ]
+          },
+          {
+            "text": "Romania declared war on Austria-Hungary on 27 August.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 139"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Bulgarian offensive aimed to pre-empt the Allied attack; the Serbian aim, once it was stopped, was to drive the Bulgarians off the mountain heights and open the way back toward Serbian territory around Bitola.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
-          },
-          {
-            "source": 1
+            "text": "Once the Bulgarian advance had been stopped, Sarrail made his principal effort with the Serbian divisions astride the road from Salonika through Gornichevo and Banitsa toward Monastir.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Kajmakčalan lies in the Nidže range, on today's border between Greece and North Macedonia; its peak, Sveti Ilija, rises to about 2,520 metres and dominates the heights around it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Kajmakčalan was a magnificent buttress and observation post overlooking the bend of the Crna, Falls writes, in wild and almost roadless country.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              },
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Serbian Ministry of Defence gives the summit of Saint Ilija on Nidže as two thousand five hundred and twenty-one metres high, where the chapel and ossuary stand.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Serbian First Army attacked the summit; the memorial there is dedicated to its Drina Division. The Bulgarian army held the heights. Maurice Sarrail commanded the Allied armies at Salonika. Commanders' names below army level and strengths are not given in the sources read here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The Serbian divisions bore the old territorial titles, Danube, Drina, Šumadija, Timok and Morava, with a new Vardar Division, and the First Serbian Army took the summit.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 120"
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Sarrail commanded the Allied armies, and after the first reverses relieved General Jurišić-Šturm of the Serbian Third Army.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 158"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 17 August 1916 the Bulgarians attacked south of Monastir into the Florina region of Greek Macedonia, catching the Allied command and the Serbian forces by surprise while they were on the march.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 17 August the Bulgarian First Army made a swift advance along the Monastir–Salonika railway, driving in the Serbian posts.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 157"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Danube Division was heavily attacked at Banitsa and by the evening of the 20th had fallen back to the ridge west of Lake Ostrovo.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 158"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Serbian troops halted the Bulgarian offensive, winning the battle of Gorničevo near Kela, and went over to the attack. From 12 September the First Army fought for the summit of Kajmakčalan, which it took on 30 September after heavy losses; Bulgarian forces were pushed back to the next mountain chain.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "By the end of August the front near Florina had been stabilised, and the Serbians repulsed their old enemy coolly once enough infantry and artillery had come up, Falls writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 161"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "The Serbian counter-offensive began some ten days after the Bulgarian attack came to a halt on 1 September.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By 20 September the Serbians appear to have held the mountain, but a counter-attack drove them off the summit, and on the 30th they stormed it again.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Ministry of Defence dates the battle from 12 to 30 September, when the First Army took the Saint Ilija peak with great losses.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Allied command turned the defence against the Bulgarian offensive into a counteroffensive, giving the Serbian army the task of taking the dominant peaks.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "Falls writes that Sarrail pushed his troops into action in hasty fashion, short of supplies and ammunition.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The capture of the summit gave the Serbian army the dominant heights and opened the way for the advance toward Bitola.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "The loss of Kajmakčalan, with a Serbian advance on Starkov Grob and French pressure north of Florina, forced the Bulgarians back on 2 October to a fortified line along the bend of the Crna.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Bulgarian offensive in the centre was stopped and turned back, and Kajmakčalan was taken.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 3
+            "text": "The feel of their own soil, Falls writes, gave the Serbians new resolution, and on the night of 7 October they forced a crossing of the Crna.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The volunteer detachment that included many former irregulars lost so heavily on Kajmakčalan that its survivors were dispersed among regular units. The Serbian Ministry of Defence presents Gorničevo, Kajmakčalan and Bitola together as the recovery of the Serbian army after the retreat through Albania. A memorial chapel and ossuary stand on the summit in memory of the Drina Division.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian Ministry of Defence presents Gorničevo, Kajmakčalan and Bitola together as the recovery of the Serbian army after the Albanian Golgotha.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 4
+            "text": "A memorial chapel and ossuary stand on the summit in memory of the Drina Division.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army rebuilt in exile could regain its fighting capacity within months; mountain summits that dominate a front repay their high cost.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
-          },
-          {
-            "source": 1
+            "text": "An army rebuilt in exile regained its fighting capacity within months, and the summit that dominated the front repaid its high cost.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 161"
+              },
+              {
+                "source": 6,
+                "locator": "p. 187"
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Serbian commemorations describe the victory as militarily inexplicable without the soldiers' will to return home, a national framing. The sources read here do not name the First Army's commander or give the course of the counterattacks on the summit; Tasić groups Gorničevo, Kajmakčalan and the Crna valley as one series of battles from 17 August to 20 November.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "A Serbian minister called the victory militarily inexplicable without the soldiers’ desire for freedom, a national framing of the battle.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Falls, the British official historian, covers the Serbian fighting only in summary and with hedged dates, writing that the Serbians appear to have held the mountain by 20 September.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dmitar Tasić's, Mile Bjelajac's and Richard C. Hall's 1914-1918-online articles and Britannica's account of the Salonika expedition give the narrative and context. Two Serbian Ministry of Defence pages give the dates, the units and the memorial.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls’s British official history gives the Serbian army’s arrival, the Bulgarian offensive and the counter-stroke.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 120–187"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Two Serbian Ministry of Defence pages give the dates, the units and the memorial.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -4117,209 +4576,363 @@
         "title": "Analysis of operations on the Salonika Front 1916–1918",
         "url": "https://mod.gov.rs/eng/13016/analiza-operacija-na-solunskom-frontu-1916-1918-13016",
         "publisher": "Ministry of Defence of the Republic of Serbia"
+      },
+      {
+        "title": "Cyril Falls, Military Operations: Macedonia, vol. 1 (London: HMSO, 1933)",
+        "url": "https://archive.org/details/military-operations-macedonia-vol-1",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In August 1916 the Bulgarians invaded the Florina region; the Allies stopped them and, with the Serbian capture of Kajmakčalan at the end of September, went over to a counteroffensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Bulgarian offensive of August had been stopped by the beginning of September, and the Allied counter-offensive followed some ten days later, Falls writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 184"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 1
+            "text": "After Kajmakčalan the Bulgarians fell back on 2 October to a fortified line along the bend of the Crna, through Kenali and Negochani.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Romania had entered the war on 27 August. The Allied offensive in Macedonia was meant to divert the Central Powers from it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The offensive was meant to help Romania, and Sarrail ended it in December knowing that nothing more he could do would avail her, Falls writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 145"
+              },
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The objective was Monastir (Bitola), the main town of the region, from which the Bulgarians had launched their August offensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The objective was Monastir, after Salonika the principal town of Macedonia, with some sixty thousand inhabitants at the outbreak of war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 238"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The advance led north from Florina and the mountains toward Bitola, through the valley of the Crna river (Crna reka).",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Bulgarian position in the plain of Monastir lacked cover for an attacker, so the decision came from the hills inside the bend of the Crna, as craggy as the rest.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              },
+              {
+                "source": 6,
+                "locator": "p. 234"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Falls compares the conditions with the Kolubara two years before: snow driven by howling winds in the mountains, and men up to their knees in mud and water in the plain.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 237"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Maurice Sarrail commanded the Allied armies at Salonika, which included French, Serbian, British, Italian and Russian troops. The Central Powers' line here was held mainly by Bulgarian forces, with the German Eleventh Army under German command. Strengths are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Sarrail commanded French, Serbian, Russian and Italian troops, and relieved Cordonnier of the French command in October.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              },
+              {
+                "source": 6,
+                "locator": "p. 234"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Germans, without means at first, reinforced the Monastir front with eighteen battalions and much artillery.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 234"
+              },
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "After Kajmakčalan the Serbian army held the dominant peaks, and the Bulgarians had been pushed back to a second mountain line.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 16 October the French were held at Kenali and Negochani, while the Serbians fought to secure the left bank of the Crna between Brod and Skočivir.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 234"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Through the autumn the Allies drove the Bulgarians north. The sources read here describe the fighting in the Crna valley only in outline. In November the Allies took Monastir, and Tasić writes that the Central Powers were pushed some forty kilometres north by 20 November.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Cordonnier, ordered to attack the plain frontally against his judgement, was repulsed on 6 and 14 October.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 187"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Sarrail then adopted Cordonnier’s own proposal of turning the position through the hills, and on 23 October put French troops at the disposal of the Serbian headquarters inside the bend.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 234"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "On 14 November the French attacked the Kenali defences again, and the Bulgarians fell back that night behind the Bistrica, some three miles south of Monastir.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 237"
+              }
+            ]
+          },
+          {
+            "text": "On 18 November the Danube Division took Hill 1378, the dominating height of the region, and that night the enemy abandoned Monastir.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 237–238"
+              }
+            ]
+          },
+          {
+            "text": "French and Serbian cavalry entered the town on the morning of 19 November, the fourth anniversary of its capture by the Serbians from the Turks.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 238"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Allied command used the success on Kajmakčalan to continue the advance rather than stop on the heights, accepting a long autumn campaign in the mountains.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Falls writes that a swift attack by fresh troops might have taken Prilep, but none were available and the roads and railway were broken.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 238"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In December Sarrail decided to cease his attacks and regroup, with the Greek menace developing in his rear.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The fall of Monastir ended the advance with a symbolic gain: in Bjelajac's words, the first Serbian ground liberated.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The capture of Hill 1378 in the bend of the Crna turned the defences of the plain and decided the fall of Monastir.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 237–238"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Monastir was taken; the National Army Museum judges the gains limited.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Falls calls the manoeuvre of Monastir an incontestable success, though without achieving nearly all that had been hoped for.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Bulgarians lost the gains of their August march and some four hundred square miles of Serbian territory.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
+          },
+          {
+            "text": "The National Army Museum’s timeline says the offensive ended in limited gains.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "More ambitious Allied operations from March to May 1917 failed, and the front was quiet for nearly two years. Britannica notes that it tied down a large Allied army without seriously troubling the Central Powers. The Serbian Ministry of Defence counts Bitola, with Gorničevo and Kajmakčalan, as the recovery of the Serbian army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The enemy could still shell Monastir from the heights to the north, Falls writes, so the French headquarters was set up at Florina.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 239"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 5
+            "text": "The Serbian Ministry of Defence counts the liberation of Bitola, with Gorničevo and Kajmakčalan, as the recovery of the Serbian army after the Albanian Golgotha.",
+            "refs": [
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A coalition offensive in mountains can win ground and symbols but stall short of decisive results when it cannot exploit its successes.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "A coalition offensive in mountains can win ground and symbols but stall short of decisive results when it has no fresh troops and broken communications.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 238–239"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources read here disagree on the offensive's span (12 September to 11 November in the National Army Museum's timeline; 17 August to 20 November in Tasić, including the Bulgarian offensive) and do not give the exact day Monastir fell. They describe the Crna bend fighting only briefly. Serbian sources stress the liberation of Bitola; British and general accounts stress the limited gains.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "The National Army Museum’s timeline places the offensive from 12 September to 11 November 1916, while Falls has the town entered on 19 November and the attacks continued into December.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 6,
+                "locator": "pp. 238–239"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Serbian sources stress the liberation of Bitola, while Falls and the National Army Museum stress the limits of the success.",
+            "refs": [
+              {
+                "source": 5
+              },
+              {
+                "source": 6,
+                "locator": "p. 239"
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dmitar Tasić's, Mile Bjelajac's and Richard C. Hall's 1914-1918-online articles and Britannica's account of the Salonika expedition give the narrative. The National Army Museum's timeline and the Serbian Ministry of Defence's report give the dates and assessments.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls’s British official history gives the course of the offensive, the fall of Monastir and its assessment.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 184–239"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The National Army Museum’s timeline and the Serbian Ministry of Defence give the dates and assessments.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5
+              }
+            ]
           }
         ]
       }
@@ -4400,207 +5013,256 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the 1915 defeat, Serbia was divided between an Austro-Hungarian military government and a Bulgarian zone in the south and east, with a German zone along the railways. Occupation brought internment, forced labour and requisitions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "After the defeat of 1915, Kuršumlija and the Toplica region of southern Serbia lay under Bulgarian occupation, Bojović writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bulgaria treated the territory it occupied as already annexed and its people as Bulgarian: it banned the Serbian Cyrillic alphabet, Serbian names and customs, introduced Bulgarian schools and priests, and interned teachers and priests. Bulgarian attempts in the winter of 1916–1917 to conscript Serbian young men set off the revolt.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "When the Bulgarians formed an auxiliary gendarmerie of Albanian mercenaries in Kuršumlija, the people fled into the surrounding woods and formed armed companies.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Serbian Supreme Command wanted a mass uprising to be prepared for the moment of an Allied breakthrough in Macedonia; in September 1916 it flew Kosta Pećanac into Toplica to organise it. Local leaders insisted on immediate action.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Bojović describes the rising as the only revolt behind the front lines in the war, apart from a rebellion that lasted a single day.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Toplica lies in southern Serbia around Prokuplje and Kuršumlija; its woods gave armed peasants places to gather. The revolt also spread into the southern part of the Austro-Hungarian zone.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "The rising centred on Kuršumlija and the surrounding villages, with the woods as the gathering places of the armed peasants, and spread toward Prokuplje.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The insurgents were led by Pećanac, Kosta Vojinović and other chetnik leaders, with former Montenegrin officers among them. Colonel Alexander Protogerov, head of the Bulgarian military authorities in southern Serbia and a leader of the Internal Macedonian Revolutionary Organization, directed the suppression; Austro-Hungarian battalions and Albanian irregular units also took part. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rade Vlahović, calling himself the leader of the people of Kuršumlija, started the uprising with the companies already formed, and Kosta Pećanac and Kosta Vojinović came to its aid.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "They faced Bulgarian forces, later joined by Austro-Hungarian troops.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In Kuršumlija, after the Bulgarians formed an auxiliary gendarmerie of Albanian mercenaries, local people fled into the woods and formed armed companies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Vlahović started the rising on 24 February 1917 with the armed companies in the woods.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The uprising broke out at the end of February 1917, its most intense phase running from 21 February to 25 March. Near Kuršumlija, on the night of 25–26 February, armed peasants attacked a Bulgarian patrol plundering the village of Mačkovac and drove it back. Vojinović took Kuršumlija, and Pećanac, at his request, defeated a Bulgarian company at Pločnik. The insurgents liberated several small towns and wide rural areas. Bulgarian and Austro-Hungarian forces then counterattacked; Bojović dates their re-entry into Kuršumlija to 16 March, after which they killed, hanged, raped and burned villages without distinction of age or sex.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the night of 25–26 February a Bulgarian patrol began robbing houses in the village of Mačkovac, and the armed peasants drove it back toward Kuršumlija, as did the peasants of the surrounding villages.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Vojinović hurried to Kuršumlija, broke the resistance of the Albanians and Bulgarians there and organised an authority in the town.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "At Vojinović’s request Pećanac crushed a Bulgarian company at the village of Pločnik and drove it toward Prokuplje.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
+          },
+          {
+            "text": "On 16 March Bulgarian and Austro-Hungarian forces crushed the rebellion and entered Kuršumlija.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The insurgent leaders rose before the Allied breakthrough they had been sent to wait for. The occupying powers answered with overwhelming force and reprisals against the population.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "The leaders took up arms against the occupier as soon as the plundering began, without waiting.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The arrival of Bulgarian and Austro-Hungarian reinforcements and the insurgents' lack of weapons and ammunition decided the outcome.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "The rebels could not keep power in their hands for long, Bojović writes, because they did not have enough weapons and ammunition.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The uprising was crushed by late March 1917 with what Ristović calls huge civilian casualties.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The rising, which broke out at the end of February 1917, was crushed by the middle of March.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The suppression was marked by brutality against civilians, and the deportation of civilians to internment camps increased after the uprising. Pećanac and other leaders escaped and continued a guerrilla campaign that helped the Allied offensive in September 1918.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "After entering Kuršumlija the occupiers began killings, hangings, rapes and the burning of whole villages, choosing their victims without regard to sex or age.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A rising behind enemy lines can draw off troops, but if it comes too early and without arms it exposes the population to reprisal.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A rising behind enemy lines without enough arms exposes the population to reprisal once the occupier brings up forces.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The death toll is reported differently by different sources and is not repeated here. Ristović says the uprising was crushed after two months, Tasić and Bojović by the second half of March. Bojović notes that Serbian historiography long gave the uprising little attention; her article draws on testimonies of survivors and their descendants. Pećanac's later collaboration with the occupiers in the Second World War complicates his memory. The Bulgarian perspective is not represented in the sources read here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Bojović notes that Serbian historiography long gave the rising little attention, and her article draws on testimonies of rebels, memories of those who were children at the time and stories handed down by descendants.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "The death toll is not repeated here, and the Bulgarian perspective is not represented in the source read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Dmitar Tasić's 1914-1918-online article and his biography of Pećanac give the course of the uprising, and Milan Ristović's article on occupation gives its setting and toll. Stojanka Bojović's article for the Historical Archives of Niš records the events in Kuršumlija.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Stojanka Bojović’s article for the Historical Archives of Niš, read in its English summary, records the events in Kuršumlija.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 61"
+              }
+            ]
           }
         ]
       }
@@ -4696,218 +5358,378 @@
         "title": "Analysis of operations on the Salonika Front 1916–1918",
         "url": "https://mod.gov.rs/eng/13016/analiza-operacija-na-solunskom-frontu-1916-1918-13016",
         "publisher": "Ministry of Defence of the Republic of Serbia"
+      },
+      {
+        "title": "Cyril Falls, Military Operations: Macedonia, vol. 2 (London: HMSO, 1935)",
+        "url": "https://archive.org/details/military-operations-macedonia-vol-2",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Monastir the Macedonian front stood largely still for nearly two years. Sarrail was replaced at the end of 1917 by Guillaumat, and in the summer of 1918 by Louis Franchet d'Espèrey. In June a Greek and French attack on the fortified ridge of Skra di Legen showed how far Bulgarian morale had fallen.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "After Monastir the Macedonian front stood largely still, and in the spring of 1918 Guillaumat’s Greek and French attack on the Skra di Legen showed how much a well-planned action could do, Falls writes.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 88–91"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 5
+            "text": "Franchet d’Espèrey succeeded Guillaumat, whose departure after six short months was widely regretted, and took over the command the morning after he arrived.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 102"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "With the Germans retreating on the Western Front, a breakthrough in Macedonia offered the Entente a back door into Austria-Hungary and toward Constantinople, and a way to divert Central Powers resources. Bulgaria's soldiers lacked food and clothing, and its relations with its allies were strained.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 5
+            "text": "Falls warns against the common picture of one side burning with ardour and the other sunk in dejection, noting that war-weariness touched both sides and that the Bulgarians were not at their last gasp.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 133–134"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The aim was to break the Bulgarian line at Dobro Pole, reach the flatter ground behind it and the Vardar valley, and go on to Skopje and into Serbia. Hall writes that the idea came from a Serbian staff officer as early as 1916.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The plan was to break the front on the Vetrenik–Dobro Pole–Sokol ridge and press on at once to the second position on the Kozyak, then to exploit into the loop of the Vardar and the Crna toward Gradsko and Krivolak.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
+          },
+          {
+            "text": "If Gradsko and Krivolak were swiftly seized, Falls writes, the enemy would be split in two and his main line of communication cut.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 125"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Dobro Pole is a mountain ridge in the centre of the Macedonian front, on today's border between Greece and North Macedonia. The Bulgarians had fortified it since 1916 with two main trench lines, barbed wire and artillery behind; beyond it lay the more open ground that gave it its name.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls describes the ridge falling abruptly to the Moglenica basin, with the broken region of Dobro Pole, the Pyramid peak and a marshy depression behind it, and the Bulgarian defences deepening on the Kravica plateau.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 148"
+              }
+            ]
+          },
+          {
+            "text": "The Serbians call the battle that of the Moglenica, and Dobro Pole is the French official title.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 147"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Franchet d'Espèrey attacked with six Serbian and two French divisions against a seven-mile front held by a single Bulgarian division; Bjelajac describes the Serbian Second Army, reinforced by two French divisions in the first line, making the main breach. Živojin Mišić was chief of the Serbian High Command. By the summer the Entente had a clear superiority in men and equipment. Detailed figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Mišić commanded the attack, with two French divisions and 80 heavy guns placed at his disposal; the first assault fell to Stepanović’s Second Army, with three Serbian divisions and the French 17th Colonial and 122nd Divisions in the first line.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Bojović’s First Army, with the Morava, Drina and Danube Divisions, was to follow once the heights were taken.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On the front of the two Serbian armies the Allies massed a threefold superiority, 75 battalions against 26, while on the whole front the two sides were almost equal.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Entente had built up its forces in front of Dobro Pole through the summer. A French report of 15 September described the Bulgarian army and people as overcome by a desire for peace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Mišić fixed the day and hour of the bombardment, and on 14 September fire opened at 8 a.m. along the whole front from the Vardar to Monastir.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 147"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "After a night bombardment, the assault opened on the morning of 15 September (Hall dates the start to the 14th), and by nightfall on the 16th a penetration of five miles had been made. The next day the Serbs advanced twenty miles while French and Greek forces widened the breach. A British and Greek attack at Lake Doiran from 18 September held Bulgarian troops in place, although the Bulgarians repulsed it. By 19 September Serbian cavalry had reached Kavadarci, and two days later the Bulgarian front west of the Vardar had collapsed. Bulgarian units on either side withdrew to avoid being cut off, and disorderly groups of soldiers headed home.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "At 5.30 a.m. on 15 September the Serbian Second Army went forward to the assault, and by the end of the day the crest had been gained and the breach opened.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 148"
+              },
+              {
+                "source": 8,
+                "locator": "p. 152"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Stepanović pushed his pursuit divisions through the French that evening, and as they set foot on their own soil the Serbians embraced the French soldiers and marched on singing the Marseillaise.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 152"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Anglo-Greek attack at Dojran on 18 September held Bulgarian troops in place, while west of the Vardar the breach grew to thirty miles wide and eighteen deep.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 193"
+              }
+            ]
+          },
+          {
+            "text": "The National Army Museum’s timeline dates the offensive from 15 to 29 September 1918.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 8,
+                "locator": "p. 246"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Franchet d'Espèrey concentrated the attack on a narrow mountain sector where the Serbian army had long wanted to strike, and used the Doiran attack to keep Bulgarian reserves from the breach.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Franchet d’Espèrey insisted that the capture of the Kozyak be part of the break-through, carried out automatically without the higher command intervening, and had the Serbian orders rewritten.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "He refused the Bulgarian request for an armistice on 27 September while the operations went on, agreeing only to receive qualified delegates.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 250"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The breach at Dobro Pole could not be sealed: the Bulgarian army, its morale already broken, could not regroup, and the Serbian armies pursued it and crushed every attempt by its reserves.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "French cavalry took Skopje on 29 September, cutting off the German Eleventh Army’s troops on the Tetovo road, and Franchet d’Espèrey could tell the Bulgarian delegates so that evening.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 246"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "On 25 September the Bulgarian government decided to seek an armistice. On 29 September, as French cavalry took Skopje, Bulgaria signed an armistice at Salonika, the first of the Central Powers to leave the war. The National Army Museum calls the offensive the decisive attack on the Salonika front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The armistice with Bulgaria was signed on 29 September, and Falls counts about 15,000 prisoners before it and 77,000 after the surrender of the troops west of Skopje.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 251–252"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 6
+            "text": "The National Army Museum calls the Vardar offensive the decisive attack against the Bulgarians on the Salonika front.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Mutinous soldiers proclaimed a republic at Radomir on 27 September; German troops, cadets and IMRO forces turned them back near Pernik on 30 September, and Tsar Ferdinand abdicated on 3 October. The way into Serbia and toward the Danube lay open; Britannica credits Franchet d'Espèrey with opening the road to Vienna for the Allies.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "A republic was proclaimed at Radomir and up to 8,000 men marched on Sofia, until cadets, the Tsar’s guard and the German 217th Division scattered them.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 250–251"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Tsar Ferdinand was forced to abdicate on 3 October, and Bulgaria alone of the defeated nations kept its monarchy.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 252"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Serbian Ministry of Defence writes that the breakthrough announced a quick liberation of the homeland and a turning point for the end of the war.",
+            "refs": [
+              {
+                "source": 7
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A front held by a demoralised and poorly supplied army can collapse at a single well-prepared breach, and the collapse can spread far beyond the battlefield.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 5
+            "text": "A front can break at a single well-prepared point when the attacker masses a local superiority it does not have along the whole line.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 128"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Hall dates the assault to 14 September, Britannica to the 15th; the armistice was signed on 29 September (Hall, Britannica) and is sometimes dated 30 September (Tasić). Hall stresses that hunger, poor equipment and strained alliances were as effective as Serbian infantry and French artillery; Serbian commemorations present the breakthrough above all as a Serbian victory. The sources read here do not name the Serbian army commanders at Dobro Pole.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls criticises the exaggeration, fostered by German writers seeking excuses for defeat, of Bulgarian demoralisation.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 133"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Falls shows why the battle is dated both 14 and 15 September, the bombardment opening on the 14th and the assault going in on the 15th, and he gives the armistice as signed on 29 September but dated 30 September.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 147–148"
+              },
+              {
+                "source": 8,
+                "locator": "p. 252"
+              },
+              {
+                "source": 8,
+                "locator": "p. 256"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 7
+            "text": "Serbian commemorations present the breakthrough above all as a Serbian victory, while the British official history stresses Franco-Serbian co-operation and French artillery.",
+            "refs": [
+              {
+                "source": 7
+              },
+              {
+                "source": 8,
+                "locator": "p. 128"
+              },
+              {
+                "source": 8,
+                "locator": "p. 152"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Richard C. Hall's 1914-1918-online articles on the war in the Balkans and on Bulgaria give the fullest account, with Mile Bjelajac's and Dmitar Tasić's articles in the same encyclopedia. Britannica's account of the Balkan front in 1918 and its biography of Franchet d'Espèrey give the sequence and assessment; the National Army Museum's timeline and the Serbian Ministry of Defence add dates and framing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls’s British official history gives the plan, the forces, the battle, the armistice and its aftermath in Bulgaria.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 102–252"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
+            "text": "The National Army Museum’s timeline and the Serbian Ministry of Defence give the dates and framing.",
+            "refs": [
+              {
+                "source": 6
+              },
+              {
+                "source": 7
+              }
+            ]
           }
         ]
       }
@@ -4998,218 +5820,332 @@
         "title": "Serbia 1914: exhibition catalogue (Miloš Ković, Nebojša Damnjanović, Vuk Obradović and Sanja Veljković)",
         "url": "https://imus.org.rs/wp-content/uploads/2020/03/Srbija-1914-Katalog.pdf",
         "publisher": "Historical Museum of Serbia and Military Museum, Belgrade"
+      },
+      {
+        "title": "Cyril Falls, Military Operations: Macedonia, vol. 2 (London: HMSO, 1935)",
+        "url": "https://archive.org/details/military-operations-macedonia-vol-2",
+        "publisher": "Internet Archive"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Serbia had been occupied for three years, divided between Austria-Hungary and Bulgaria. The breakthrough at Dobro Pole opened the way north from Macedonia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "The museum catalogue calls the Serbian-French breakthrough at Salonika on 15 September 1918 one of the crucial events of the war, which knocked first Bulgaria and then Austria-Hungary out of it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 14–15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "With Bulgaria out of the war, the German High Command hoped to build a new Balkan front to save Austria-Hungary. The Serbian advance was also a political event: news of it gave momentum to the movement for South Slav unification.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Germany and Austria-Hungary did not recognise the Bulgarian armistice, Falls writes, and Germany hastily brought troops toward the Balkans, among them the Alpine Corps at Niš.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 254"
+              },
+              {
+                "source": 7,
+                "locator": "p. 256"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Serbian armies and their allies aimed to liberate Serbia before the Central Powers could form a new front, then cross the Drina, Sava and Danube into Austria-Hungary.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Franchet d’Espèrey allotted the Serbian armies the Vardar–Morava corridor as their zone of advance, without a railway behind them.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 258"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Danube was the only goal announced to the armies, but he told his senior subordinates that he meant to go on to Budapest.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 277"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The advance followed the Vardar valley north through Macedonia to Skopje, then the Morava valley through Niš to Belgrade on the Danube.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "The advance followed the Vardar–Morava corridor north toward the Danube, along a railway already cut in dozens of places.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 258"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Serbian First Army led the pursuit with French cavalry beside it; Živojin Mišić was chief of the Serbian High Command, and Franchet d'Espèrey commanded the Allied armies. German and Austro-Hungarian units opposed the advance, and the sources read here do not give their strength.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 10 October Field-Marshal Kövess, the Austrian commander against Serbia in 1915, assumed supreme command in the Balkans and at once decided to withdraw behind the Danube and the Sava.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Serbian First Army led the pursuit, and Franchet d’Espèrey brought the Second Army across from the Bulgarian frontier to its left.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 274–275"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "By late September Serbian troops were already north of the broken front, taking Veles and Štip on 26 September, while French cavalry took Skopje on 29 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "The Austrians lost three thousand prisoners and fell back some sixty or seventy miles in six days, and a rearguard at Leskovac was hustled out on 7 October.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Serbian First Army and French cavalry pushed rapidly into the Morava valley. Niš was taken on 10 October (Hall) or 12 October (Tasić), cutting the land route to the Ottoman Empire. Insurgents in occupied Serbia joined in: Kosta Pećanac began full-scale guerrilla warfare and captured many prisoners. German and Austro-Hungarian troops withdrew from Serbia and Montenegro by the end of October, and Serbian troops reached Belgrade on 31 October; all of pre-war Serbia was free by 1 November. Franchet d'Espèrey then ordered small detachments across the Drina, Sava and Danube, and Serbian troops moved into southern Hungary.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The battle of Niš began on 10 October, and by midday the Serbians were in the town.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The First Army renewed its attack at Paraćin on 20 October and took the town on the 23rd.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 276"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Germans crossed the Danube and the Sava in good order between Smederevo and Šabac from 25 October, completing the passage by 1 November.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 276"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Voivode Bojović made a triumphal entry into Belgrade, and on the same day patrols of the Second Army reached the Drina; Serbia was completely cleared of the enemy.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 276–277"
+              }
+            ]
+          },
+          {
+            "text": "Franchet d’Espèrey entered Belgrade beside the Crown Prince of Serbia on 7 November, and the Serbian First Army crossed the Danube unopposed.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 280"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "From 3 November Franchet d'Espèrey's instructions, in line with Mišić's orders to his army commanders, directed the Serbian army to support the South Slav movements in Bosnia, Croatia and Vojvodina; Franchet d'Espèrey also wanted troops to keep order along the railways and in the main cities.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls defends Franchet d’Espèrey’s cross-movement of the Serbian Second Army and a French contingent, partly because the Serbians could not be sent through Bulgaria owing to the animosity between the two nations.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 275"
+              }
+            ]
+          },
+          {
+            "text": "The Supreme War Council preferred an Italian concentration against Bavaria to his advance across the Danube.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 277"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The capture of Niš destroyed German hopes of forming a new Balkan front and cut communications with the Ottoman Empire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The Serbians took Niš before the arriving German and Austrian divisions could form a front, and Kövess then decided to withdraw behind the rivers.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Serbia was liberated by 1 November 1918. Hungary signed an armistice in Belgrade on 13 November, the last of the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Serbia was completely cleared of the enemy by the beginning of November.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 277"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hungary signed its convention on 13 November, the last of the Central Powers’ belligerents to capitulate, with General Henrys and Mišić signing for the Allies.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 281"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "On 1 December 1918 the Kingdom of Serbs, Croats and Slovenes was proclaimed in Belgrade. The museum catalogue notes that Serbia suffered the greatest demographic loss of any belligerent in proportion to its population; Tasić writes that the exact civilian toll, from hunger, occupation and the influenza pandemic, remains unknown.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The catalogue writes that Serbia suffered, in proportion to its population, the greatest demographic loss of all the belligerents, and that few Serbian families did not lose at least one member.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 14–15"
+              }
+            ]
           },
           {
-            "source": 6
-          },
-          {
-            "source": 1
+            "text": "It also notes that the breakthrough, with the situation in the West, led the German High Command to ask for a truce.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 14–15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A pursuit that keeps moving can prevent a defeated enemy from forming a new front; local insurgents can multiply its effect.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 5
+            "text": "A pursuit that keeps moving can prevent a beaten enemy from forming a new front, even without a railway behind it.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 258"
+              },
+              {
+                "source": 7,
+                "locator": "p. 274"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The dates for Niš (10 or 12 October) and Belgrade (31 October or 1 November) differ between the sources. Bjelajac stresses that Franchet d'Espèrey's orders had political as well as military aims. The museum catalogue and Bjelajac present the advance as the culmination of Serbia's war; Britannica emphasises Franchet d'Espèrey's thrust to the Danube.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The museum catalogue presents the breakthrough as a crucial event that even academic historiography forgets, while Falls treats the advance to the Danube as a pursuit against delaying actions.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 14–15"
+              },
+              {
+                "source": 7,
+                "locator": "p. 276"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 6
+            "text": "Falls records Franchet d’Espèrey’s intention to march on Budapest and even Dresden, in conflict with the Supreme War Council.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 277"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mile Bjelajac's, Dmitar Tasić's and Richard C. Hall's 1914-1918-online articles, with Tasić's biography of Pećanac, give the course of the liberation. Britannica's account of the Balkan front and its biography of Franchet d'Espèrey give the Allied side, and the Historical Museum of Serbia and Military Museum catalogue the cost of the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falls’s British official history gives the pursuit, the fall of Niš, the crossing of the rivers and the Hungarian armistice.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 254–281"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the Serbian view of the breakthrough and the cost of the war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 14–15"
+              }
+            ]
           }
         ]
       }

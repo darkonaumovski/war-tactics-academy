@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C30 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C31 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -72,6 +72,7 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "delhi-1857",
     "dennewitz",
     "dien-bien-phu",
+    "dobro-pole",
     "dresden",
     "drina-1914",
     "dyrrhachium",
@@ -105,6 +106,7 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "jena-auerstedt",
     "jerusalem-70",
     "jutland",
+    "kajmakcalan",
     "karnal",
     "katzbach",
     "kolubara",
@@ -114,6 +116,7 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "laon",
     "leipzig",
     "leuthen",
+    "liberation-of-serbia-1918",
     "ligny",
     "lodi",
     "lutzen-1813",
@@ -130,6 +133,8 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "mexico-city-1847",
     "milvian-bridge",
     "mohi",
+    "mojkovac",
+    "monastir-1916",
     "montenotte",
     "munda",
     "myeongnyang",
@@ -161,6 +166,7 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "second-ypres",
     "sedan",
     "sekigahara",
+    "serbian-retreat-1915",
     "shiloh",
     "six-days-campaign",
     "smolensk-1812",
@@ -176,6 +182,7 @@ it("converts the studies of batches C0 to C30 to sentence-level citations", () =
     "thebes-335-bce",
     "ticinus",
     "tondibi",
+    "toplica-uprising",
     "toulon",
     "trebia",
     "tsushima",

@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C29 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C30 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -43,6 +43,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "baecula",
     "bailen-1808",
     "bautzen",
+    "belgrade-1915",
     "berezina",
     "bibracte",
     "blenheim",
@@ -59,6 +60,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "carrhae",
     "castiglione",
     "catalaunian-plains",
+    "cer",
     "chancellorsville",
     "chilcheollyang",
     "constantinople",
@@ -71,6 +73,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "dennewitz",
     "dien-bien-phu",
     "dresden",
+    "drina-1914",
     "dyrrhachium",
     "eckmuhl",
     "eylau",
@@ -95,6 +98,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "ilerda",
     "ilipa",
     "imjin-river-1951",
+    "invasion-of-serbia-1915",
     "isandlwana",
     "issus",
     "jaxartes",
@@ -103,6 +107,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "jutland",
     "karnal",
     "katzbach",
+    "kolubara",
     "kut",
     "la-rothiere",
     "lake-trasimene",
@@ -146,6 +151,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "pyramids",
     "red-cliffs",
     "rivoli",
+    "romanija-1914",
     "rymnik",
     "sabis",
     "sacheon-1592",
@@ -161,6 +167,7 @@ it("converts the studies of batches C0 to C29 to sentence-level citations", () =
     "sogdian-rock",
     "somme",
     "spotsylvania",
+    "syrmia-1914",
     "talavera-1809",
     "talikota",
     "tannenberg",

@@ -36,215 +36,448 @@
         "title": "Commemoration of the 105th anniversary of the Battle of Cer in Tekeriš",
         "url": "https://mod.gov.rs/eng/14294/na-tekerisu-obelezeno-105-godina-od-cerske-bitke-14294",
         "publisher": "Ministry of Defence of the Republic of Serbia"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Austria-Hungary declared war on Serbia on 28 July 1914 and shelled Belgrade the same day. Its officers expected a short punitive campaign that would free troops for the war against Russia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Serbia mobilised on the evening of 25 July 1914, when the Austro-Hungarian minister left Belgrade, and the Austro-Hungarian forces for Serbia and Montenegro began mobilising on 28 July under Oskar Potiorek.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 74–77"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Vienna later presented the first campaign as a punitive expedition, Buchan writes.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 402"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Serbia's plan was to stay on the defensive until the direction of the main invasion became clear, and to draw in as many Austro-Hungarian troops as possible to weaken the effort against Russia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Serbia’s war plan, the catalogue writes, envisaged no Serbian action until the Austro-Hungarian invasion plan had shown itself.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The main Austro-Hungarian forces were expected from the north and the auxiliary troops from Bosnia, and the Serbian armies were concentrated accordingly.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
+          },
+          {
+            "text": "Buchan notes that Austria’s first-line corps had been withdrawn from Bosnia and sent north, so that she attempted the conquest with second-line troops.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 194"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Oskar Potiorek, governor of Bosnia and Herzegovina, commanded the invasion. His Fifth Army crossed the Drina to break into north-west Serbia, while the Second Army on the Sava threatened Šabac and Belgrade. The Serbian Supreme Command under Radomir Putnik had expected the main attack from the north and had to shift its forces west.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Austria-Hungary assigned the Balkan Force of the Fifth and Sixth Armies, grouped in Bosnia, and the Second Army on the Sava and Danube.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 5
+            "text": "The force from Bosnia under Potiorek crossed the Drina to pen the Serbians in the triangle between the Sava, the Drina and the Jadar, Buchan writes.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 194"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Cer is a mountain ridge in north-west Serbia between the Jadar valley and the plain of Mačva, with Šabac to the north-east and Loznica on the Drina to the west. The Austro-Hungarian corps advanced along both the ridge and the Jadar valley.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austro-Hungarian 13th Corps advanced up the valley of the Jadar while the 8th Corps moved onto the slopes of Mount Cer.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              }
+            ]
           },
           {
-            "source": 6
+            "text": "The Serbian Third Army stood around Valjevo and in the Jadar valley, with strong outposts along the border.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Putnik's Supreme Command directed three armies: the First under Petar Bojović, the Second under Stepa Stepanović and the Third under Pavle Jurišić Šturm. On the Austro-Hungarian side the Fifth Army's 8th and 13th Corps led the invasion, with the Sixth Army in Bosnia and the Second Army on the Sava. The Second Army was redirected toward Galicia on 18 August, so the invasion went ahead with fewer troops than planned. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The First Army was commanded by Petar Bojović, the Second by Stepa Stepanović and the Third by Pavle Jurišić Šturm.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–77"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Austro-Hungarian Fifth Army consisted of the 8th and 13th Corps, and the Sixth Army was under Potiorek’s direct command.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–77"
+              }
+            ]
+          },
+          {
+            "text": "The Second Army was redirected toward Galicia on 18 August, the catalogue writes, to meet the Russians.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Austro-Hungarian attack began on the morning of 12 August, and after two days the corps were across the Drina, pressing the Serbian Third Army's outposts. Šabac was bombarded and taken. Stepanović's Second Army was ordered west to support the Third, sending its Combined Division and 1st Morava Division toward Cer.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The attack began on the morning of 12 August, when the 8th and 13th Corps crossed the Drina and met the Third Army’s outposts; after two days of heavy fighting they were across.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
+          },
+          {
+            "text": "The same day the Second Army was ordered to support the Third, and Šabac was bombarded and quickly taken.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              },
+              {
+                "source": 7,
+                "locator": "p. 194"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On the night of 15–16 August a regiment of the Combined Division met the Austro-Hungarian 21st Division near Tekeriš and drove it back toward the Drina. The next day the 9th Division struck the Combined Division's flank and forced it back, until the 1st Morava Division arrived and Stepanović himself came to the front line. Meanwhile the Third Army was pushed back up the Jadar valley. On 17 and 18 August both sides attacked along the ridge; the 2nd Morava Division restored the Third Army's position. Under constant attack, the 9th Division gave way, exposing the 13th Corps in the Jadar valley, and on the night of 19–20 August the Fifth Army withdrew across the Drina. Šabac was retaken on 24 August.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the night of 15–16 August a regiment of the Combined Division met the Austro-Hungarian 21st Division near Tekeriš and drove it back toward the Drina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The next day the 9th Division struck the Combined Division’s flank and forced it back, until the 1st Morava Division arrived and Stepanović came to the front line.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              }
+            ]
+          },
+          {
+            "text": "On 17 and 18 August both sides attacked along the ridge, and the 2nd Morava Division restored the Third Army’s position.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              }
+            ]
+          },
+          {
+            "text": "The 9th Division gave way, exposing the 13th Corps in the Jadar valley, and on the night of 19–20 August the Fifth Army withdrew across the Drina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              }
+            ]
+          },
+          {
+            "text": "The First Army entered Šabac on 24 August.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              },
+              {
+                "source": 7,
+                "locator": "p. 195"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Putnik and Stepanović committed the Second Army against the flank of the invasion on Cer instead of holding a line farther east. Its cavalry cut the Šabac–Lešnica railway, and the 1st Šumadija Division was sent to Šabac to cover the troops on Cer and keep Austro-Hungarian support from reaching the Fifth Army.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian command committed the Second Army against the flank of the invasion on Cer.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Its cavalry cut the Šabac–Lešnica railway, and the 1st Šumadija Division was sent to Šabac to cover the troops on Cer and keep support from reaching the Fifth Army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The arrival of the 1st Morava Division and Stepanović's presence on 16 August stopped the crisis on the ridge; the retreat of the 9th Division on 19 August left the 13th Corps in the Jadar valley exposed and forced the whole Fifth Army back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The arrival of the 1st Morava Division and Stepanović’s presence stopped the crisis on the ridge, and the retreat of the 9th Division forced the whole Fifth Army back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 84–85"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The invasion was thrown back across the Drina. Britannica and Tasić call Cer the first Allied victory of the war; the Serbian Ministry of Defence counts it among the Serbian army's greatest victories, won under Stepanović's command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The invasion was thrown back across the Drina, and by 24 August, Buchan writes, the Serbians could claim that they had cleared their country.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              },
+              {
+                "source": 7,
+                "locator": "p. 195"
+              }
+            ]
           },
           {
-            "source": 6
-          },
-          {
-            "source": 2
+            "text": "The Serbian Ministry of Defence counts Cer among the greatest victories of the Serbian army in the war, won under Stepanović’s command.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "During the invasion Austro-Hungarian troops killed civilians in Šabac and across Mačva and the Jadar. R. A. Reiss, a University of Lausanne professor commissioned by the Serbian government, investigated in the autumn of 1914: he documented killings of old people and children, burned villages, hostage-taking and sexual violence, and concluded that some acts were ordered or encouraged by officers. Tasić notes that the violence took place against a background of anti-Serbian propaganda and fear of Serbian irregulars, who looked no different from civilians. The victory raised Serbia's standing with its allies and ended Austro-Hungarian hopes of an easy campaign.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Buchan puts the invaders’ losses at nearly 40,000, eight thousand of them dead, and some fifty guns.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 402"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The victory raised Serbia’s standing with its allies and ended Austro-Hungarian illusions of an easy victory, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 88–89"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "R. A. Reiss, a professor at Lausanne charged by the Serbian prime minister with an enquiry, travelled through the invaded districts in September to November 1914 and documented massacres of prisoners and civilians and the burning of houses.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. vii–viii"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 24–146"
+              },
+              {
+                "source": 4,
+                "locator": "p. 147"
+              }
+            ]
+          },
+          {
+            "text": "He found that officers had schooled their men to expect Serbian atrocities, and records soldiers who burned villages as reprisal for shots from unknown hands.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 174"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 177–178"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A defender who waits for the direction of the main attack and then strikes its flank with a concentrated army can defeat an invader who has split his forces between fronts and valleys.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A defender who waits for the direction of the main attack and then strikes its flank with a concentrated army can defeat an invader who has split his forces.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–85"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The battle is dated 15–20 August by Britannica, 16–20 August by Bjelajac and 17–19 August by Tasić; the fighting for Šabac ran to 24 August. Reiss's report, written at the Serbian government's request and published in wartime, records the Austro-Hungarian explanations of shots fired from houses and irregulars among civilians alongside his own findings; its figures, which he says understate the toll, are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan, writing from the first reports, credits the Serbian Crown Prince with the attack on the 19th and calls the fighting the battles of Shabatz and the Jadar, while the catalogue dates the decisive fighting on Cer to 16–19 August.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 194–195"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 84–89"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Ministry of Defence calls Cer a shining example of a tactically well-conceived and executed operation.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Reiss’s report, submitted to the Serbian government in April 1915 and published in wartime, gives the Austro-Hungarian explanations, such as comitadjis and shots from houses, alongside his own findings.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. vi"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 172–185"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Historical Museum of Serbia and Military Museum catalogue gives the order of battle and the day-by-day narrative. Britannica's account of the 1914 campaign and its biography of Putnik, and the 1914-1918-online articles by Dmitar Tasić and Mile Bjelajac, place the battle in the war. Reiss's 1916 report documents the violence against civilians, and the Serbian Ministry of Defence page records the memorial at Tekeriš.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the order of battle and the day-by-day narrative.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–89"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan’s History of the Great War gives a British account written from the first reports, and Reiss’s report the violence against civilians.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 194–195"
+              },
+              {
+                "source": 4,
+                "locator": "pp. vii–viii"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
+            "text": "The Serbian Ministry of Defence page records the commemoration at Tekeriš.",
+            "refs": [
+              {
+                "source": 6
+              }
+            ]
           }
         ]
       }
@@ -320,194 +553,352 @@
         "title": "World War I: The Serbian campaign, 1914 (Dennis E. Showalter)",
         "url": "https://www.britannica.com/event/World-War-I/The-Serbian-campaign-1914",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the victory on Cer, Serbia went over to the offensive. Syrmia, the Austro-Hungarian land between the Sava and the Danube, lay across the Sava from the First Army's positions around Obrenovac.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "After the Austro-Hungarian offensive of August failed, Lampersberger writes, the Habsburg troops withdrew across the Sava and the Drina.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Syrmia, the land between the Sava and the Danube, lay across the Sava from the Serbian First Army’s positions around Obrenovac.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The offensive was undertaken under pressure from Serbia's allies, to relieve the Russians in Galicia. Bjelajac stresses that the Serbian army was still waiting for promised rifles, ammunition and bridging equipment when the Allies insisted on it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Under pressure from its allies, Serbia attacked across the Sava into Syrmia to relieve the Russians in Galicia, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Lampersberger adds that the success of August and Russian urging led the Serbian command to plan the offensive.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The aim was to take Syrmia. The Timok Division I was to cross the Sava near Mitrovica, supported by parts of the First Army west of Belgrade.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "An attack by the Timok Division I near Mitrovica and by parts of the First Army west of Belgrade was to take possession of Syrmia.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Sava, about 410 m wide at the crossing, separated Serbia from flat Syrmian farmland. Fields of standing maize limited visibility around Šašinci.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Lampersberger gives the Sava at the crossing as four hundred and ten metres wide, with steep banks and flat country on both sides.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "Maize standing two and a half metres high limited visibility around Šašinci, and the weather was hot and dry.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The First Army was commanded by Petar Bojović; the Timok Division I by Vladimir Kondić. On the Austro-Hungarian side the 29th Infantry Division met the crossing. Strengths and the prisoner figures given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The First Army was commanded by Petar Bojović, and the Timok Division I by Lieutenant-General Vladimir Kondić.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–77"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Austro-Hungarian Twenty-ninth Infantry Division under Krauß met the crossing.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Kondić received the order at 7 a.m. on 5 September to cross between Mitrovica and Jarak that night. His division was about 35 km from the river and tired by a night march, and its bridging material was incomplete.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Kondić received the order at seven in the morning to cross between Mitrovica and Jarak that same night.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "His division was thirty-five kilometres from the river, no crossing point had been reconnoitred and its bridging equipment was only partly ready, Lampersberger writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The First Army crossed the Sava on the night of 5–6 September. At Šašinci the first boats of the Timok Division I crossed at 7.40 a.m. on 6 September and a pontoon bridge was begun, but Austro-Hungarian regiments counterattacked through the afternoon and evening; at night their guns fired on the bridge, which collapsed under the weight of retreating troops, and many Serbian soldiers were captured. Farther east, by 11 September the First Army's units had reached the line Nova Pazova–Vojka–Popinci–Budjanovac. The offensive was then broken off because of the Austro-Hungarian attack on the Drina, and the First Army was moved south toward Ljubovija.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The First Army crossed the Sava on the night of 5–6 September, and Buchan records a Serbian detachment taking Semlin on the night of the 6th.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 402–403"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "At Šašinci the first boats crossed only in daylight, at twenty to eight in the morning, and a pontoon bridge was begun.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Austro-Hungarian regiments counter-attacked through the afternoon, and at night a captured Serbian gun damaged the bridge, which collapsed under the weight of retreating troops.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "By 11 September the First Army’s units farther east had reached the line Nova Pazova–Vojka–Popinci–Budjanovac.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
+          },
+          {
+            "text": "The offensive was then broken off because of the Austro-Hungarian attack on the Drina, and the First Army was moved toward Ljubovija.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Serbian Supreme Command accepted an offensive it had reason to think premature. Once the second Austro-Hungarian invasion began on the Drina, it gave priority to the defence of Serbia and pulled the First Army back.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Serbian command accepted an attack that Lampersberger judges unpromising from the start, given the short time to prepare.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "Once the second invasion began on the Drina, it recalled the First Army to defend Serbia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The repulse at Šašinci on 6 September ended the attempt to take Syrmia; the Theresian Military Academy's account says it also cost the First Army its bridgehead at Kupinovo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Lampersberger credits the independent decisions of Lieutenant-Colonel Lutschounig and Major-General Schön to attack at once with the success at Šašinci.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The repulse ended the attempt to take Syrmia and also cost the First Army its bridgehead at Kupinovo.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The offensive was aborted. The Timok Division I was not destroyed and was soon back in action after reinforcement.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The offensive was aborted, though Lampersberger notes that the Timok Division I was not destroyed and was soon back in action after reinforcement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The First Army reinforced the Third on the Drina, where its arrival on Mount Soko helped ease a crisis on 17 September.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The First Army reinforced the Third on the Drina, where its arrival on Mount Soko on 17 September eased a crisis.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A river crossing made in haste, without reconnaissance, rested and close-up troops or complete bridging equipment, is vulnerable to a prompt local counterattack; coalition pressure can push an army into operations it is not ready for.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "A river crossing made in haste, without reconnaissance, rested troops or complete bridging, is vulnerable to a prompt local counter-attack.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Serbian and Austrian accounts frame the operation differently: the Serbian catalogue stresses the First Army's advance and its recall for the Drina, the Austrian academy's account the victory at Šašinci, for which Austro-Hungarian officers received the Military Order of Maria Theresa. The end date of the offensive is not given in the sources read here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian catalogue stresses the First Army’s advance and its recall for the Drina, the Austrian academy’s account the victory at Šašinci, for which three officers received the Military Order of Maria Theresa.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan, writing from wartime reports, presents the crossing as a raid to silence the batteries bombarding Belgrade rather than a serious advance.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 402–403"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The prisoner figures given by Lampersberger are not repeated here.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Historical Museum of Serbia and Military Museum catalogue gives the Serbian narrative, and Thomas Lampersberger's article for the Theresian Military Academy the Austro-Hungarian account of Šašinci (in German). Mile Bjelajac's 1914-1918-online article and Britannica's account of the 1914 campaign give the context.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the Serbian narrative, and Thomas Lampersberger’s article for the Theresian Military Academy, in German, the Austro-Hungarian account of Šašinci.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Buchan’s History of the Great War gives a British account from the first reports.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 402–403"
+              }
+            ]
           }
         ]
       }
@@ -588,203 +979,323 @@
         "title": "Spomen-kosturnica na Mačkovom kamenu (Miodrag Sokolović, Saopštenja XVI, 1984)",
         "url": "https://www.heritage.gov.rs/cirilica/Download/Saopstenja/Saopstenje-XVI-1984/Saopstenje_XVI_1984_Spomen_kosturnica_na_Mackovom_kamenu.pdf",
         "publisher": "Republic Institute for the Protection of Cultural Monuments, Belgrade"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the defeat on Cer, Austria-Hungary prepared a second invasion with the Fifth and Sixth Armies on the middle and lower Drina, leaving smaller forces on the upper Drina and in Syrmia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "For a new offensive Austria-Hungary again planned to use the Fifth and Sixth Armies on the middle and lower Drina, with smaller forces on the upper Drina and in Syrmia, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Buchan writes that the Serbian threat against Bosnia drove the Austrians to a fresh offensive.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Serbia was meanwhile attacking into Syrmia under Allied pressure and, with Montenegro, into eastern Bosnia. A new invasion would force it back onto the defensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Serbia was meanwhile attacking into Syrmia under Allied pressure and, with Montenegro, preparing to enter eastern Bosnia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              },
+              {
+                "source": 5,
+                "locator": "p. 402"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Austro-Hungarian plan was to encircle and destroy the main Serbian force in the Jadar valley. The Serbian Second and Third Armies and Colonel Mišić's detachment were deployed along the Drina near Ljubovija to repel the crossings and, if possible, go over to the offensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austro-Hungarian plan was to surround and destroy the main Serbian force in the valley of the Jadar.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
+          },
+          {
+            "text": "The Serbian Second and Third Armies and Colonel Mišić’s detachment were sent along the Drina near Ljubovija to repel the crossings and, if possible, go over to the offensive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The fighting ran along the Drina and into the mountains of western Serbia: the ridge of Gučevo, Mount Soko and Mačkov Kamen, a summit of the Jagodnja range near Krupanj.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The fighting ran along the Drina and up into the ridge of Gučevo, Mount Soko and Mačkov Kamen.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "By October, Buchan writes, Serbia held a line of nearly a hundred miles along the river and the heights of Jagodnja and Gučevo, beyond the power of her small army to hold.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Putnik's Supreme Command commanded the Serbian armies; Potiorek the Austro-Hungarian Fifth and Sixth Armies, whose 15th and 16th Corps took Gučevo. Strengths and losses given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Potiorek commanded the Fifth and Sixth Armies, and the Sixth Army’s 15th and 16th Corps took Gučevo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 76–77"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "When the attack came on 8 September, the Serbian First Army was across the Sava in Syrmia and the Užice Army was preparing to enter Bosnia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "When the attack came on 8 September, the Serbian First Army was across the Sava in Syrmia and the Užice Army was on the upper Drina, ordered into eastern Bosnia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 8 September the Fifth and Sixth Armies attacked across the Drina. By 15 September the Sixth Army's 15th and 16th Corps had driven the Serbian Third Army off Gučevo and Mount Soko. The First Army, recalled from Syrmia, reached the Sokolska area on 17 September and eased the pressure on the Third Army's left. The 16th Corps fell back to Mačkov Kamen, which changed hands in seven days of attacks and counterattacks and was taken by the Austro-Hungarians on 24 September. The fronts then settled into trench warfare in October, before a new Austro-Hungarian general attack on 6 November forced the Serbian army to retreat toward Ub and Valjevo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 8 September the Fifth and Sixth Armies attacked across the Drina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–99"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "By 15 September the 15th and 16th Corps had driven the Serbian Third Army off Gučevo and Mount Soko.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The First Army, sent to Mount Soko, eased the Third Army’s left on 17 September, and the 16th Corps fell back to Mačkov Kamen.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
+          },
+          {
+            "text": "For seven days Mačkov Kamen was the scene of attacks and counter-attacks, and the Austro-Hungarians took it on 24 September.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
+          },
+          {
+            "text": "A renewed general attack, preceded by heavy artillery, opened on 6 November, and the Serbian command ordered a retreat toward Ub and Valjevo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Serbian Supreme Command broke off the Syrmian offensive and sent the First Army to the Drina, and ordered the Užice Army into Bosnia to threaten the Sixth Army's flank. In November it ordered a retreat to gain time to reinforce its units.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian command broke off the Syrmian offensive and sent the First Army to the Drina, and sent the Užice Army into Bosnia to threaten the Sixth Army’s flank.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–99"
+              }
+            ]
+          },
+          {
+            "text": "In November, given the poor state of its troops, it ordered a retreat to allow reinforcement.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The arrival of the First Army on 17 September stopped the Austro-Hungarian advance from Gučevo; the battle for Mačkov Kamen then exhausted both sides without a breakthrough.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The arrival of the First Army on 17 September stopped the advance from Gučevo, and the fight for Mačkov Kamen then wore down both sides without a breakthrough.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The invasion was held near the river after heavy losses on both sides, and the front settled into a short period of trench warfare. In the museum catalogue's account, the battle ended with the Serbian retreat of November that led into the Kolubara.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan describes much inconclusive fighting on the Drina in the first half of September.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "In the catalogue’s account the battle, one of the worst and bloodiest the Serbian army fought, ended with the retreat that led into the Kolubara.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Serbian artillery ammunition ran short during the long entrenched fighting, which Bjelajac puts at fifty-five days before the retreat. Sokolović calls Mačkov Kamen one of the bloodiest battles the Serbian army fought in the war; among the dead was Lieutenant-Colonel Dušan Purić, commander of the 4th Regiment. A memorial ossuary designed by Momir Korunović was built on the summit between 1924 and 1936.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Buchan writes that the third Austrian offensive matured toward the end of October, encouraged by Turkey’s entry into the war and the hope of a junction with the Ottoman armies.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Mountain fighting along a river line favours the defender but consumes men and ammunition; a defender with limited industry can win battles and still lose the contest of supply.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Mountain fighting along a river line favours the defender but consumes men and ammunition, and a defender who cannot replace them can win battles and still have to fall back.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              },
+              {
+                "source": 5,
+                "locator": "p. 404"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources frame the battle differently. Britannica describes a second offensive ending in weeks of deadlock; Tasić a series of smaller clashes and a stalemate in October; the museum catalogue a long battle ending with the Serbian retreat in November. Mačkov Kamen is dated 14–22 September in a source Tasić cites and taken on 24 September in the catalogue. Sokolović's figures are not repeated here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "The catalogue treats the September fighting and the November attack as one long battle of the Drina, while Buchan separates an inconclusive September from a third offensive in November.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–99"
+              },
+              {
+                "source": 5,
+                "locator": "p. 403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Historical Museum of Serbia and Military Museum catalogue gives the narrative. Dmitar Tasić's and Mile Bjelajac's 1914-1918-online articles and Britannica's account of the 1914 campaign give the context and the dates. Miodrag Sokolović's article for the Republic Institute for the Protection of Cultural Monuments (in Serbian) covers Mačkov Kamen and its ossuary.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the narrative, and Buchan’s History of the Great War a British view from the first reports.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–99"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 402–404"
+              }
+            ]
           }
         ]
       }
@@ -860,188 +1371,270 @@
         "title": "Montenegro (Radoslav Raspopović)",
         "url": "https://encyclopedia.1914-1918-online.net/article/montenegro/",
         "publisher": "1914-1918-online. International Encyclopedia of the First World War"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "In August 1914 two-thirds of the Montenegrin army was placed under the Serbian Supreme Command under a joint plan drawn up by Putnik. Montenegro kept most of its army on the Herzegovina front and at Mount Lovćen, with a smaller force around Pljevlja cooperating with the Serbs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "At the start of the war the Užice Army was grouped at Užice to support the Montenegrin army, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 82–83"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Serbia decided, Buchan writes, that the wisest defence of its exposed north-west was an offensive aimed at Sarajevo, which might raise the Bosnian Slavs.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 402"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Bjelajac writes that Serbia's allies insisted on offensives across its borders; the move into eastern Bosnia ran in parallel with the crossing into Syrmia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "The move into eastern Bosnia ran in parallel with the crossing into Syrmia, both made while the Austro-Hungarians prepared a new invasion.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "With the offensive into Bosnia, the Serbian command wanted to threaten the flank of the Austro-Hungarian Sixth Army fighting on the Drina.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "With the offensive in Bosnia the Serbian command wanted to threaten the flank of the Austro-Hungarian Sixth Army fighting on the Drina.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The advance led from the upper Drina into the mountains of eastern Bosnia, toward Srebrenica, Vlasenica and Sarajevo, up to Pale and Mount Romanija on the eastern approaches to Sarajevo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The advance led from the upper Drina into the mountains of eastern Bosnia, toward Srebrenica, Vlasenica and Sarajevo, as far as Pale.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Serbian Užice Army attacked alongside the Montenegrin Sanjak Army. The sources read here do not name their commanders. Strengths are not given.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "The Serbian Užice Army attacked together with the Montenegrin Sanjak Army; the sources read here do not name their commanders or give strengths.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The Užice Army had been grouped at Užice at the start of the war to support the Montenegrin army, and was positioned on the upper Drina for the offensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Užice Army, on the upper Drina, was ordered to attack into eastern Bosnia together with the Montenegrin Sanjak Army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 96–97"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 13 September the Užice Army and the Sanjak Army crossed the Drina. Tasić dates the capture of Višegrad to 25 September; by the same date, in the museum catalogue's account, the Serbian and Montenegrin troops stood before Pale, Srebrenica and Vlasenica, where they remained into October. Once the front on the middle and lower Drina had stabilised, the Austro-Hungarians reinforced and counterattacked. After the battle of Glasinac the Serbian and Montenegrin units were driven back across the Drina, and by 24 October they had left Bosnia.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 13 September the Užice and Sanjak Armies crossed the Drina toward Srebrenica, Sarajevo and Vlasenica.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan records the capture of Višegrad, the frontier post approached in August, on 14 September.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 402"
+              }
+            ]
+          },
+          {
+            "text": "By 25 September the Serbian and Montenegrin troops stood before Pale, Srebrenica and Vlasenica, and they stayed there until early October.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
+          },
+          {
+            "text": "The Austro-Hungarians counter-attacked from 4 October, and by 24 October the Užice and Sanjak Armies had been driven out of Bosnia.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Serbian Supreme Command used the Užice Army, together with Montenegrin forces, as an offensive flank guard, threatening the Sixth Army rather than reinforcing the main front on the Drina.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian command used the Užice Army with the Montenegrins as an offensive flank guard, threatening the Sixth Army rather than reinforcing the main front.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Austro-Hungarian counteroffensive in October, which followed the stabilisation of the main front, ended the advance; Glasinac was the decisive engagement.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "Once the front on the middle and lower Drina was stable, the Austro-Hungarians reinforced and turned against the Serbian and Montenegrin troops in Bosnia to secure the right flank of their main force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Serbian and Montenegrin forces withdrew across the Drina. Tasić notes that the offensive forced a redeployment of Habsburg troops before the counteroffensive.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "The Serbian and Montenegrin forces were ejected from Bosnia by 24 October.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Austria-Hungary could turn to a third invasion of Serbia in November. The offensive also showed the strains in Serbian–Montenegrin cooperation that Raspopović describes, with Montenegro keeping most of its army for its own fronts.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "Buchan writes that the threat against Bosnia helped drive the Austrians to a fresh offensive, and the third invasion followed in November.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 403"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A diversion against an enemy's flank can draw off troops while the main front holds, but it lasts only until the enemy can spare forces to deal with it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
+            "text": "A diversion against an enemy’s flank can draw off troops while the main front holds, but it lasts only until the enemy can spare forces to deal with it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources read here are brief: they give the outline and dates but not the commanders, strengths or the course of the battle of Glasinac. Tasić says the troops took Pale, the museum catalogue that they stood before it. Tasić dates the counteroffensive to mid-October, the museum catalogue to 4 October. Raspopović's article shows that Serbian and Montenegrin aims in Bosnia and Herzegovina were not identical.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "The sources read here are brief: they give the outline and dates but not the commanders, the strengths or the course of the fighting on Romanija.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              },
+              {
+                "source": 4,
+                "locator": "p. 402"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Historical Museum of Serbia and Military Museum catalogue and Dmitar Tasić's 1914-1918-online article give the narrative. Mile Bjelajac's and Radoslav Raspopović's articles in the same encyclopedia give the Serbian and Montenegrin context.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the narrative, and Buchan’s History of the Great War the Serbian aim and the capture of Višegrad.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 402–403"
+              }
+            ]
           }
         ]
       }
@@ -1127,218 +1720,381 @@
         "title": "Radomir Putnik",
         "url": "https://www.britannica.com/biography/Radomir-Putnik",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. I (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa01buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the Drina fighting, Austria-Hungary launched its third offensive against Serbia on 6 November 1914. Short of artillery ammunition and outnumbered, the Serbian army fell back toward Ub and Valjevo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Austro-Hungarian general attack of 6 November, after the Drina fighting, forced the Serbian army to retreat toward Ub and Valjevo, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 98–99"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Buchan gives the reasons for the third offensive: German activity in Poland freed Austria’s hands, her people demanded Serbia’s punishment, and Turkey had entered the war.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 403"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "A Serbian defeat would have opened the whole country to occupation. Bjelajac stresses that the army had spent its artillery ammunition in weeks of entrenched fighting and was still waiting for supplies its allies had promised.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Buchan notes that Serbia’s supplies, above all of ammunition, were terribly depleted, and that the only port for munitions was the Montenegrin Antivari.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 404–405"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Potiorek's Fifth and Sixth Armies, reinforced and resupplied, aimed to break the Serbian line on the Kolubara. The Austro-Hungarian command believed the Serbs held only weak lines on the Kolubara and the Ljig, with their main force in the rear.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Austrian objective, in Buchan’s account, was Niš and the railway to Bulgaria, with Valjevo and the Serbian arsenal at Kragujevac as the first objectives.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 404"
+              }
+            ]
+          },
+          {
+            "text": "The Austro-Hungarians assumed that the Serbs held only weak lines on the Kolubara and the Ljig, with their main force in the rear, the catalogue writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–103"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Kolubara and its tributary the Ljig run north through western Serbia toward the Sava; to the south rises Mount Suvobor, and Valjevo lies to the west. Belgrade stands where the Sava meets the Danube.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Kolubara runs north to enter the Sava at Obrenovac, and south of Valjevo the range of Maljen and Suvobor forms the watershed toward the Western Morava, Buchan writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 404–405"
+              }
+            ]
+          },
+          {
+            "text": "The ridges of Rudnik and Maljen are barren even in midsummer, with screes and shale, and a powdering of snow lay on them in December.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 407"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Putnik concentrated all three Serbian armies, the Užice Army and the Obrenovac Detachment on the Kolubara, and organised the defence of Belgrade. Živojin Mišić commanded the First Army. On the other side Potiorek commanded the Fifth and Sixth Armies, with the 13th, 15th and 16th Corps. Strengths and prisoner figures given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbs concentrated all three armies, the Užice Army and the Obrenovac Detachment on the Kolubara and organised the defence of Belgrade.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–103"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Buchan puts the Austrian force at some 265 battalions against a Serbian army of no more than a quarter of a million, with some 200 weak battalions of infantry.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 404"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "Crown Prince Alexander was commander-in-chief with Putnik as chief of staff, and Živojin Mišić commanded the First Army.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 405"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 16 November the Fifth Army, supported by the 13th Corps, reached the Kolubara and attacked, but for two days could not break through.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 16 November the Fifth Army, supported by the 13th Corps, reached the Kolubara and attacked, but for two days could not break through.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–103"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 20 November the Sixth Army struck the Serbian First Army and drove it back across the Ljig to Mount Suvobor. To shorten an over-extended front, the Serbian Supreme Command withdrew to new positions and gave up Belgrade, moving its defenders to Mount Kosmaj; Britannica dates the evacuation to 30 November, and Hall the Austro-Hungarian occupation to 2 December. While the Austro-Hungarian armies regrouped, the Fifth taking Belgrade and the Sixth replacing it in the line, all three Serbian armies attacked on the morning of 3 December. Mišić's First Army took the enemy by surprise; its 1st Danube Division broke through on Suvobor and took Valjevo on 8 December. The 16th Corps' retreat exposed the Austro-Hungarian right and the 15th and 13th Corps fell back in turn. Potiorek ordered the Sixth Army back across the Sava; on 11 December the Serbs attacked the Fifth Army before Belgrade, and on 15 December they entered the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 20 November the Sixth Army struck the Serbian First Army and drove it back across the Ljig to Mount Suvobor.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–103"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "To shorten the front the Serbian command withdrew to new positions and gave up Belgrade, moving its defenders to Mount Kosmaj, while the Austro-Hungarian Fifth Army took the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–103"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Buchan writes that for a fortnight the Austrians lay in Valjevo, and that Potiorek, thinking the Serbian resistance over, sent three corps to the Carpathians.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 405–406"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Fresh ammunition reached the Serbians from the Western Allies, and King Peter joined the army on the ridges.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 406"
+              }
+            ]
+          },
+          {
+            "text": "On the morning of 3 December all three Serbian armies attacked, and Mišić’s First Army caught the enemy by surprise.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              },
+              {
+                "source": 6,
+                "locator": "p. 406"
+              }
+            ]
+          },
+          {
+            "text": "The 1st Danube Division broke through on Suvobor and took Valjevo on 8 December, and the other Austro-Hungarian corps fell back in a chain retreat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              }
+            ]
+          },
+          {
+            "text": "The Serbs attacked the Fifth Army before Belgrade on 11 December and entered the city on 15 December.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              },
+              {
+                "source": 6,
+                "locator": "p. 407"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Supreme Command chose to shorten the front and abandon Belgrade rather than hold everywhere, then struck while the Austro-Hungarian armies were regrouping.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Serbian command chose to shorten the front and abandon Belgrade, then struck while the Austro-Hungarian armies were regrouping.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–105"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Buchan quotes King Peter releasing his men from their oath to him, and writes that not a man left the ranks.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 406–407"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The First Army's surprise attack from Suvobor on 3 December, and the breakthrough of the 1st Danube Division, unhinged the Austro-Hungarian right and forced the chain retreat of the other corps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "On the 5th the Austrian left centre broke down the Ljig valley, and at dawn on the 6th, Buchan writes, the whole Austrian line had given way.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 407"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The invading armies were driven out of Serbia for the third time in 1914 and many Austro-Hungarian soldiers were taken prisoner. Britannica notes that mud and exhaustion kept the Serbs from turning the retreat into a rout.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Buchan reckons that of the 200,000 Austrians who crossed the Sava not 100,000 returned, and compares the disaster to Tannenberg.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 407–408"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Potiorek was removed from his command.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 408"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The victory gave Serbia a long respite from invasion, but its army was exhausted. In the first months of 1915 an epidemic, typhus in Bjelajac's account and typhoid fever in Tasić's, killed many soldiers, wounded men, civilians and Austro-Hungarian prisoners. On 7 December 1914, at Niš, Prime Minister Nikola Pašić first set out a war aim beyond defence: a state uniting the South Slavs.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The catalogue calls the victory the greatest success of the Serbian army in the first year of the war, which further raised Serbia’s reputation among its allies.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 0
+            "text": "At Niš on 7 December 1914 Nikola Pašić first set out a war aim beyond defence: a new state based on the Yugoslav idea.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 106–107"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A defender who trades ground, even the capital, for a shorter front and time to resupply can catch an over-extended attacker in the act of regrouping.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "Buchan calls it a well-equipped army inveigled into a country where a weaker force operating under familiar conditions could catch it at a disadvantage.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 407"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The museum catalogue calls the battle a rare example of a heavy counteroffensive under extreme conditions without reinforcements, a judgment typical of the national narrative. The dates of Belgrade's loss differ (30 November in Britannica, 2 December in Hall), and accounts differ on whether the 1914 invasions numbered two or three. The sources read here do not describe how the Serbian army was resupplied before the counteroffensive.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The catalogue calls the battle a rare example of a heavy counter-offensive under extreme conditions without reinforcements, while Buchan stresses the ammunition that arrived from the Allies before it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              },
+              {
+                "source": 6,
+                "locator": "p. 406"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 2
+            "text": "Buchan credits the victory to the young Crown Prince, and the catalogue to Mišić’s First Army.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 408"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 104–105"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Historical Museum of Serbia and Military Museum catalogue gives the detailed narrative. Mile Bjelajac's, Dmitar Tasić's and Richard C. Hall's 1914-1918-online articles and Britannica's account of the 1914 campaign and its biography of Putnik give the context, dates and consequences.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "The Historical Museum of Serbia and Military Museum catalogue gives the detailed narrative, and Buchan’s History of the Great War the setting, the forces and the counter-stroke.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 102–107"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 402–408"
+              }
+            ]
           }
         ]
       }
@@ -1424,212 +2180,428 @@
         "title": "Remembering World War I: 1915",
         "url": "https://www.britannica.com/topic/Remembering-World-War-I-1954306/1915",
         "publisher": "Encyclopaedia Britannica"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
+      },
+      {
+        "title": "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914–1918 (Vienna: Böhlau, 2014), pp. 463–467",
+        "url": "https://austria-forum.org/web-books/firstworldwar01en2014isds/000466",
+        "publisher": "Austria-Forum"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After ten months of relative quiet, the Central Powers prepared a new invasion of Serbia in the autumn of 1915. Belgrade, the capital, stood on the frontier where the Sava meets the Danube.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan writes that life in Belgrade during the spring and summer of 1915 had been curiously peaceful for a frontier city, with Admiral Troubridge’s naval mission raiding the Austrian monitors at night.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rauchensteiner notes that Serbia had overcome the typhus epidemic in the spring but could not make good its losses of the previous year.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 466"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The invasion's main targets were Belgrade and the Morava valley, through which the Central Powers meant to link up with Bulgaria and the Ottoman Empire and cut the supply route from Salonika.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Mackensen’s aim was a way to Constantinople by the Danube and the Ottoman railway, and Buchan notes that once Belgrade fell the British naval mission’s work on the river would be at an end.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 360"
+              }
+            ]
+          },
+          {
+            "text": "Rauchensteiner writes that Belgrade was poorly protected and that the Serbs relied on British, Russian and French guns brought in to guard the Danube front.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 466"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Kövess's Austro-Hungarian Third Army aimed at the capital, crossing the Sava and the Danube at Belgrade; Gallwitz's German Eleventh Army crossed farther east toward the Morava valley.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "Kövess’s Austro-Hungarian Third Army faced Belgrade and the lower Sava, aiming at the capital, while Gallwitz’s German Eleventh Army aimed at the Morava valley.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 361"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              },
+              {
+                "source": 1,
+                "locator": "p. 135"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Belgrade's fortress and lower town face the confluence of the Sava and the Danube, with the island of Ciganlija on the Sava upstream. The rivers were the defenders' moat, but the north banks gave the attackers room for heavy batteries.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Kövess attempted crossings at Šabac, Obrenovac and especially at Ciganlija island in the Sava just above Belgrade.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 363"
+              },
+              {
+                "source": 1,
+                "locator": "p. 135"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Belgrade Fortress page places the defenders near the railway embankment on the Danube, from where they met attacks from both rivers.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Serbian defenders included Major Dragutin Gavrilović's men near the railway embankment on the Danube. Russian marine engineers, gunners and mine and torpedo batteries, with British and French guns and men, had come to strengthen the river defences, and a French aviation mission had arrived. Mackensen commanded the Central Powers' offensive. Strengths given in the sources are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Buchan writes that Belgrade was held by less than two Serbian divisions.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Major Dragutin Gavrilović commanded the defenders near the railway embankment, the Belgrade Fortress page records.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Mackensen commanded the offensive, with Kövess’s Third Army, including two German divisions, opposite the city.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 361"
+              },
+              {
+                "source": 7,
+                "locator": "p. 466"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Kövess's batteries opened on Belgrade on 19 September, but at first Serbian artillery and the guns of British sailors prevented a crossing. Heavy guns brought from Poland began a full bombardment on 3 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Kövess’s batteries opened against Belgrade on 19 September, but at first the Serbian artillery and the guns of the British sailors prevented a crossing.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
+          },
+          {
+            "text": "Heavy guns arrived from Poland, and the real bombardment began on 3 October.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The offensive across the rivers opened on 6 or 7 October. Under heavy fire the Sava and the Danube were crossed, the Danube at Belgrade itself. Artillery made the city untenable, and the Serbs began to evacuate it on 8 October; fighting went on along the quays and in the lower town, where Gavrilović's men held off attacks from both rivers until he ordered them to counterattack. By evening the citadel and the royal palace had fallen, and street fighting continued until Kövess held the whole city on the morning of 9 October.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On the 7th both the Sava and the Danube were crossed, the Danube at Belgrade itself.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The weight of artillery made the city untenable, and on the 8th the Serbians began to evacuate it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Fighting went on at the quays and in the lower town, and by evening the citadel and the royal palace had been taken.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 5
+            "text": "After a desperate struggle in some streets, Kövess held the whole city on the morning of the 9th.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
+          },
+          {
+            "text": "When it became clear that the capital was lost, Gavrilović called on his soldiers to charge the enemy, the Belgrade Fortress page writes.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Serbian command defended the river line at Belgrade but evacuated the city once the crossings succeeded, keeping its army in the field for the campaign to the south.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "The Serbian centre fell back from Belgrade to the ridge of Avala, seven miles south, Buchan writes, keeping the army in the field.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 364"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The arrival of heavy artillery, against which the Serbs had no guns of comparable calibre, made the crossings possible and the city untenable.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The arrival of heavy artillery, against which the Serbs had nothing of comparable calibre, made the crossings possible and the city untenable.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              },
+              {
+                "source": 7,
+                "locator": "p. 466"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Belgrade fell on 9 October 1915. Gavrilović was severely wounded, and many of the defenders were killed and buried along the fortress walls.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 5
+            "text": "The Belgrade Fortress page puts the Serbian dead at about four thousand and records that Gavrilović was severely wounded.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "Kövess found little booty, since the British naval mission’s guns had been destroyed or got away, and the railway station was left intact.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "With Belgrade lost, the Serbian army fell back into the interior as Bulgaria joined the attack from the east. After the war the defenders' remains were gathered in an ossuary beside the Jakšić Tower in the fortress, marked by a cross of cannon barrels, and a memorial built in 1931 at the New Cemetery holds the remains of Belgrade's defenders and liberators.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Fallen defenders were buried along the fortress walls, and after the war their remains were placed in the ossuary beside the Jakšić Tower, marked by a cross of cannon barrels.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The memorial to Belgrade’s defenders at the New Cemetery, built in nineteen thirty-one to a design by a Russian architect, holds the remains of its defenders and liberators, the Ministry of Defence writes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A river line can delay a better-equipped attacker, but once heavy artillery can reach the far bank, a capital on the frontier cannot be held for long.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
-          },
-          {
-            "source": 0
+            "text": "A river line can delay a better-equipped attacker, but once heavy artillery can reach the far bank a capital on the frontier cannot be held for long.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 363"
+              },
+              {
+                "source": 7,
+                "locator": "p. 466"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The opening date is given as 6 October (Bjelajac, Hall) or 7 October (Britannica's chronology and the contemporary Nelson's History). Britannica's chronology says the Germans captured Belgrade; Nelson's History credits Kövess's Austro-Hungarians. Nelson's History is a wartime British account. Gavrilović's famous address to his men does not appear in the sources read here and is not quoted.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan and Nelson’s History, his own wartime text, have Kövess hold the whole city on 9 October, while Rauchensteiner writes that General Živković had to give up Belgrade on 11 October.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "p. 363"
+              },
+              {
+                "source": 7,
+                "locator": "p. 467"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Rauchensteiner notes that both German and Austro-Hungarian troops took part in the conquest, and that a black-yellow flag was hoisted on the Kalemegdan.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 467"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 1
+            "text": "Gavrilović’s famous address to his men does not appear in the sources read here and is not quoted.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mile Bjelajac's and Richard C. Hall's 1914-1918-online articles give the context and Allied help. The contemporary Nelson's History of the War, read in the Belgrade University Library's digital library, gives the course of the crossings. The Belgrade Fortress and the Serbian Ministry of Defence describe the defenders and their memorials, and Britannica's chronology gives the date of the fall.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Nelson’s History of the War, read in the Belgrade University Library’s digital library, and Buchan’s later History of the Great War give the course of the crossings.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 135"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 360–364"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
+            "text": "Rauchensteiner gives the Austro-Hungarian side, and the Belgrade Fortress and the Serbian Ministry of Defence describe the defenders and their memorials.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 466–467"
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -1735,275 +2707,449 @@
         "title": "R. G. D. Laffan, The Guardians of the Gate: Historical Lectures on the Serbs (Oxford: Clarendon Press, 1918)",
         "url": "https://archive.org/details/guardiansofgateh00laffuoft",
         "publisher": "Internet Archive"
+      },
+      {
+        "title": "John Buchan, A History of the Great War, vol. II (Boston: Houghton Mifflin, 1922)",
+        "url": "https://archive.org/details/historyofgreatwa02buch_0",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the defeats of 1914, the Central Powers wanted to finish with Serbia, for prestige and to secure rail communications with the Ottoman Empire. In September 1915 Bulgaria joined them in return for Serbian territory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Serbia’s losses in 1914, then pestilence and famine in the spring of 1915, had brought its armed strength below 200,000, and its enemies could more than double that, Buchan writes.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 358"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Germany, Austria-Hungary and Bulgaria signed a military convention at Pless on 6 September 1915, Falkenhayn records, with Mackensen to command.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Serbia proposed to strike Bulgaria before it finished mobilising, but its western allies opposed this. Among the Central Powers the campaign was Germany's: Erich von Falkenhayn, chief of the German General Staff, chose Mackensen to command it over the objections of Conrad von Hötzendorf, who wanted an Austro-Bulgarian command, and Rauchensteiner writes that his first order to Mackensen already went past the Austro-Hungarian headquarters. Britain and France sent troops to Salonika, but the Greek prime minister who invited them fell from power the day they arrived.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Mackensen’s motive, in Buchan’s words, was to win a way to Constantinople by the Danube and the Ottoman railway.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 360"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Rauchensteiner writes that Conrad insisted on an Austro-Bulgarian high command, but that Germany decided, and that Falkenhayn’s first order to Mackensen already bypassed the Austro-Hungarian headquarters.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "pp. 464–465"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 8,
-            "locator": "pp. 463–465"
+            "text": "Buchan writes that the Serbians looked for Allied help even on the northern front, but that the Allies were too few and too far away.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 359–360"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Mackensen's plan was to attack from the north along the Morava valley while Bulgarian armies struck from the east, to link up with Bulgaria and the Ottoman Empire and cut Serbia off from Salonika.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Falkenhayn describes the plan: Kövess’s Third Army to cross at Belgrade and advance toward Kragujevac, Gallwitz’s Eleventh Army to cross at Ram and Semendria and advance up the Morava, and the Bulgarians to move on Niš and cut the Salonika railway in the Vardar valley.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 164–165"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The German plan, Buchan writes, was one of converging attacks from at least nine directions.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 361–362"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The northern armies crossed the Danube and the Sava, then advanced up the Morava valley; the Bulgarians attacked eastern Serbia and the Vardar valley in Macedonia. The Serbian army was pushed back toward the plain of Kosovo.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Serbia was a salient with the enemy on three sides: a northern front of some 150 miles, an eastern flank of nearly 300 miles along Bulgaria, and Bosnia and Albania to the west.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 359"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the south the Bulgarian frontier came within fifty miles of Skopje, the nodal point of the railway to the sea.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 359"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Falkenhayn writes that rain and the lack of roads slowed all the armies, and Rauchensteiner that artillery could move only a few hundred metres an hour.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 176"
+              },
+              {
+                "source": 8,
+                "locator": "p. 467"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Mackensen commanded the Austro-Hungarian Third Army, the German Eleventh Army and two Bulgarian armies, with Sarkotić's troops from Bosnia. Hermann Kövess led the Third Army and Max von Gallwitz the Eleventh. Putnik's Supreme Command faced them with the First, Second and Third Armies, supported by the Montenegrin army. Stepa Stepanović, with the Second Army, guarded the Bulgarian frontier with some of the best Serbian divisions. Tasić puts the Serbs at half the attackers' strength; detailed figures are not repeated here.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Rauchensteiner puts the Central Powers at around 500,000 men against 250,000 Serbs, with crushing superiority in artillery.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 466"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Putnik had less than half his enemy’s strength: Mišić’s First Army held the angle of the Sava and the Drina, the Third Army the Morava valley, and Stepanović’s Second Army protected Niš.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 5
-          },
-          {
-            "source": 7,
-            "locator": "pp. 164–165"
-          },
-          {
-            "source": 8,
-            "locator": "pp. 464–466"
-          },
-          {
-            "source": 9,
-            "locator": "p. 211"
+            "text": "Laffan writes that five of the best Serbian divisions guarded the Bulgarian frontier under Stepanović.",
+            "refs": [
+              {
+                "source": 9,
+                "locator": "p. 211"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "In the fighting that followed, the First and Third Armies met the attack from the north and the Second Army the Bulgarian First Army in the east.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Falkenhayn records that 6 October was fixed for the Austro-German armies and 11 October for the Bulgarians, the crossings having been reconnoitred in detail since the spring.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The Austro-German offensive crossed the rivers on 6 or 7 October and took Belgrade on 9 October. Bulgaria attacked eastern Serbia on 11 October and Macedonia on 14 October. In two weeks the northern armies advanced only about thirty kilometres against the First and Third Armies, and the Second Army held the Bulgarian First Army. Laffan has the Serbs throw back every attack in the Timok and Nišava districts for ten days, though the Second Army had given up two of its divisions to the north. Reinforced by the German Alpine Corps, the attack pushed forward again at the end of October. The Bulgarian Second Army took Skopje on 22 October, cutting the road to Salonika, and turned toward Kosovo. Niš fell on 6 November. The Serbian army, followed by refugees, withdrew into Kosovo, escaping several attempts to encircle it; Hall writes that it tried to make a stand there but could not hold. On 25 November the Supreme Command ordered a retreat through Montenegro and Albania.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kövess’s batteries opened on 19 September, the real bombardment began on 3 October, and on the 7th the Sava and the Danube were crossed; Belgrade was in Austro-German hands on the 9th.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 363"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Bulgaria entered the war, and on the 12th its armies attacked toward Zaječar and Knjaževac.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 364"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Laffan writes that for ten days the Serbs threw back every attack in the Timok and Nišava districts.",
+            "refs": [
+              {
+                "source": 9,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Bulgarians took Veles on the 20th and Skopje on the 22nd, cutting the Vardar and Morava valleys apart.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 365"
+              }
+            ]
           },
           {
-            "source": 9,
-            "locator": "p. 217"
+            "text": "Falkenhayn decided on 20 October to bring reinforcements, the Alpine Corps among them, from the French theatre.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 177"
+              }
+            ]
+          },
+          {
+            "text": "On the 26th the Austro-Germans from Orsova and the Bulgarians joined hands, opening the Danube, and Kragujevac fell on the 30th.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 365–366"
+              }
+            ]
+          },
+          {
+            "text": "After the stands at the Kačanik and Babuna passes, the Serbian armies retreated through Montenegro and Albania to the Adriatic.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 367–369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "On 25 November the Supreme Command judged the army unfit for a counteroffensive but capitulation worse, and chose to take the army out of the country to fight on with the Allies. On the other side Falkenhayn, worried by the slow advance of Kövess's army and the delay in opening the Danube, decided on 20 October to bring troops from France; the Alpine Corps was put in on the right of Kövess's army.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan writes that Mackensen moved slowly at first so as not to press the Serbians south before Bulgaria could take them in flank and rear.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 364"
+              }
+            ]
           },
           {
-            "source": 7,
-            "locator": "pp. 177–178"
+            "text": "Laffan argues that it would have been better to sacrifice northern Serbia and retreat early to join hands with the Allies, preserving the army.",
+            "refs": [
+              {
+                "source": 9,
+                "locator": "p. 215"
+              }
+            ]
+          },
+          {
+            "text": "Falkenhayn, worried by the slow progress of the Third Army, brought in the Alpine Corps.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 177–178"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Bulgarian capture of Skopje on 22 October cut the Serbian army off from the Allies in Salonika and decided the campaign.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "The loss of Skopje, Buchan writes, was a misfortune of the first magnitude: it cut off communication between the Vardar and Morava valleys and blocked the routes south.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 365"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Serbia was overrun by the end of November. The Allied force that advanced up the Vardar could not reach the Serbs and fell back into Greece in December.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Buchan doubts that more than 150,000 weary and famished soldiers reached the shelter of the highlands, an army still in being but only a shadow of 1914.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "After the fall of Niš, he writes, Mackensen had what he wanted, the Danube route and the Ottoman railway.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 368"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Allied force on the Vardar fell back to the Greek frontier in December.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 374"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Central Powers opened the Danube route and the railway to Constantinople. Serbia was divided into an Austro-Hungarian military government and a Bulgarian zone, where the Bulgarian authorities treated the population as Bulgarian and suppressed Serbian schools, names and the Cyrillic alphabet. The Montenegrin army covered the Serbian withdrawal, at heavy cost to itself.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "Monastir was evacuated on 5 December and handed over to the Bulgarians, Buchan writes.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 374"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 6
+            "text": "The retreat over the snow-covered Albanian mountains, among hostile tribes and on few roads, was a nightmare in which few guns got away.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 369"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army attacked from two sides with no reachable ally can still save itself by retreating, if it moves before it is encircled.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "An army attacked from two sides with no reachable ally can still save itself by retreating, if it moves before it is encircled.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 366–369"
+              },
+              {
+                "source": 9,
+                "locator": "p. 215"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Bulgaria's entry is dated 11 October (Britannica), 12 October (Bjelajac) or 14 October (Tasić, and Britannica's chronology for the declaration of war). Bjelajac argues that the Allies arrived too slowly and did not engage on a larger scale. Rauchensteiner writes that Putnik thought the time had come to negotiate and that Pašić threatened to resign sooner than surrender, where Bjelajac has the Supreme Command itself reject capitulation. Falkenhayn calls the Serbs often brave but nowhere really determined in resistance, and says that supply slowed his armies more than the enemy did; Laffan, writing in 1918 as a friend of Serbia, describes a desperate resistance. Hall's stand on the old Kosovo battlefield is described only briefly in the sources read here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Falkenhayn calls the Serbs often brave but nowhere really determined in resistance, and says supply slowed his armies more than the enemy did; Laffan, writing in 1918 as a friend of Serbia, describes a desperate resistance.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "p. 176"
+              },
+              {
+                "source": 9,
+                "locator": "p. 217"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Rauchensteiner writes that Putnik thought the time had come to negotiate and that Pašić threatened to resign sooner than surrender.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 467"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Buchan judges that Serbia’s chief effort was made on the wrong front, and that the Bulgarian conquest might have miscarried had Serbia been allowed to follow her own instincts.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "p. 374"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 8,
-            "locator": "p. 467"
-          },
-          {
-            "source": 7,
-            "locator": "p. 176"
-          },
-          {
-            "source": 9,
-            "locator": "p. 217"
+            "text": "Rauchensteiner dates Bulgaria’s declaration of war to 14 October.",
+            "refs": [
+              {
+                "source": 8,
+                "locator": "p. 467"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Mile Bjelajac's 1914-1918-online article gives the most detailed account; Dmitar Tasić's, Richard C. Hall's and Radoslav Raspopović's articles in the same encyclopedia, Britannica's account of the Salonika expedition, its 1915 chronology and its biography of Mackensen give the setting and dates. Falkenhayn's memoir and Rauchensteiner's history give the German and Austro-Hungarian command, and Laffan's lectures the defence in the east.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Buchan’s History of the Great War gives the Serbian position, the plan and the course of the campaign.",
+            "refs": [
+              {
+                "source": 10,
+                "locator": "pp. 358–374"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
-          },
-          {
-            "source": 5
-          },
-          {
-            "source": 6
-          },
-          {
-            "source": 7
-          },
-          {
-            "source": 8
-          },
-          {
-            "source": 9
+            "text": "Falkenhayn’s memoir and Rauchensteiner’s history give the German and Austro-Hungarian command, and Laffan’s lectures the defence in the east.",
+            "refs": [
+              {
+                "source": 7,
+                "locator": "pp. 160–178"
+              },
+              {
+                "source": 8,
+                "locator": "pp. 463–467"
+              },
+              {
+                "source": 9,
+                "locator": "pp. 211–217"
+              }
+            ]
           }
         ]
       }

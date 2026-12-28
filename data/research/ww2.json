@@ -1564,236 +1564,544 @@
         "title": "Mirosław Szumiło, “Z bolszewikami nie walczyć…” (Do not fight the Bolsheviks…), 16 September 2022 (in Polish)",
         "url": "https://przystanekhistoria.pl/pa2/teksty/29173,Z-bolszewikami-nie-walczyc.pdf",
         "publisher": "Przystanek Historia, Institute of National Remembrance (IPN), Poland"
+      },
+      {
+        "title": "Robert M. Kennedy, The German Campaign in Poland (1939), Department of the Army Pamphlet 20-255 (Washington: Department of the Army, 1956)",
+        "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Hitler's racial worldview called for territorial expansion, living space, in the east. By the summer of 1939 Germany had annexed Austria, the Sudetenland and the rest of Czechoslovakia, and Poland was next. Germany withdrew from its 1934 non-aggression pact with Poland in April 1939, and on 23 August it signed a pact with the Soviet Union whose secret protocol divided Poland between them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Hitler signed a non-aggression pact with Poland in January 1934 and announced Germany’s withdrawal from it on 28 April 1939, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 1–46"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "After the Germans dismantled Czechoslovakia in March 1939, Britain and France guaranteed the integrity of the Polish state.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 1–46"
+              }
+            ]
+          },
+          {
+            "text": "LeMO writes that the destruction of ‘Jewish Bolshevism’ and the conquest of living space in the east were among Hitler’s basic aims from the start, and that a war against Poland was their precondition.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Britain and France had followed a policy of appeasement but were now bound to Poland by a military alliance, and Poland expected them to attack Germany from the west if it was invaded; they did not. The German Historical Museum's LeMO describes the German side: Poland refused the demand to hand the Free City of Danzig to the Reich and to allow extraterritorial routes across the Corridor to East Prussia; in April 1939 Hitler told the Wehrmacht to prepare a campaign; and in August the press and radio reported almost daily on alleged Polish border violations and violence against the German minority, so that the attack would appear a just punishment. On the night of 31 August the SS staged an attack on a German radio station near the border, at Gleiwitz, to make Poland appear the aggressor, and Hitler used it to justify the invasion the next morning.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Poland refused the German demand to hand the Free City of Danzig to the Reich and to allow extraterritorial routes across the Corridor to East Prussia, LeMO writes, and Hitler told the Wehrmacht in April 1939 to prepare a campaign.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 1–46"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In August the German press and radio reported almost daily on alleged Polish border violations, so that the attack would appear a just punishment.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The SS, in collusion with the German military, staged a phony attack on a German radio station, and Hitler used it to launch a retaliatory campaign, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 45–46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Germany's plan, Case White, was to destroy Poland and gain living space in the east, with armies advancing from north and south to encircle the Polish forces and converge on Warsaw. LeMO calls a war against Poland the precondition for Hitler's basic aims, the destruction of “Jewish Bolshevism” and the conquest of living space in the east, and notes that the Wehrmacht's leaders, told of his decision at the Berghof on 22 August, carried it out without objection. The war against Poland was planned as one of destruction from the start: in a speech to his commanders on 22 August Hitler called for merciless warfare, Einsatzgruppen and police battalions were formed to kill Poles who might resist, and lists of prominent Poles were drawn up for execution. The Holocaust Encyclopedia describes the aim of German policy as the destruction of the Polish nation and culture, reducing Poles to a leaderless population of labourers.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Germany’s plan, Fall Weiss, was for a concentric attack converging on Warsaw from north and south, Kennedy writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 58–77"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "At the Berghof on 22 August Hitler told the commanders of his decision to attack, which the Wehrmacht carried out ten days later without objection, LeMO writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–77"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
+            "text": "The Holocaust Encyclopedia describes the aim of German policy as the destruction of the Polish nation and culture and the reduction of the Poles to a leaderless population of peasants and workers.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Poland's long borders lay open to attack from three sides: from East Prussia and Germany in the north and across the Polish Corridor, and from Silesia and Slovakia in the south. Central Poland is crossed by the Vistula and the Bzura, with Warsaw on the Vistula, and the Soviet Union lay to the east.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "German units attacked from East Prussia and Germany in the north and from Silesia and Slovakia in the south, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 58–77"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "LeMO describes the Polish deployment along a border without natural obstacles as strategically unfavourable.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Army Group North under Fedor von Bock attacked from East Prussia and the Corridor, and Army Group South under Gerd von Rundstedt from Silesia toward Łódź, Kraków and Warsaw, with Slovak units in a smaller attack from the south and strong air support. LeMO judges the attackers roughly equal to the Polish army in numbers but far superior in equipment and mobility, with armoured formations operating for the first time as concentrated forces in close cooperation with the Luftwaffe. The Polish army, under Marshal Edward Rydz-Śmigły, was only partly mobilised, had few armoured or motorised units and older weapons, and its small air force was largely destroyed in the first days. The National WWII Museum credits Heinz Guderian with the combination of tanks and air support later called Blitzkrieg.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Army Group North under Fedor von Bock attacked from Pomerania and East Prussia, and Army Group South under Gerd von Rundstedt from Silesia and Slovakia.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 58–77"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "LeMO judges the attackers equal in numbers to the Polish army but far superior in equipment and mobility, with armour operating for the first time in concentrated formations.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Polish army lacked modern arms, had few armoured and motorised units and little more than three hundred aircraft, most of which were destroyed in the first days, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "The Polish high command was under Marshal Edward Rydz-Śmigły.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–77"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Poland mobilised late, and political considerations forced its army into a disadvantageous deployment: it concentrated its forces in the west to meet the attack at the frontier, counting on its allies to open a second front. LeMO describes the deployment along a border of about 1,900 kilometres without natural obstacles as strategically unfavourable, and notes that although the Polish leadership knew of the German preparations and the massing of troops, the attack in the early hours of 1 September came as a surprise; at 4.45 a.m. the battleship Schleswig-Holstein opened fire on the Polish depot on the Westerplatte at Danzig.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Poland mobilised late, and political considerations forced its army into a disadvantageous deployment, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Polish leadership knew of the German preparations, LeMO writes, but the attack in the early hours of 1 September came as a surprise; at 4.45 a.m. the battleship Schleswig-Holstein opened fire on the Westerplatte.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 78–89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Germany attacked at dawn on 1 September, and in the first days its aircraft bombed towns and villages across Poland; Wieluń was flattened on the first day. Army Group North joined Pomerania to East Prussia on 3 September, and within a week, LeMO writes, all the Polish frontier lines had been broken and strong Polish forces destroyed in a pocket at Radom. German forces advanced on Warsaw, reaching its outskirts on 8 and 9 September, where the defenders threw back the first tank attacks. Polish units fought hard, as at Mokra, where a cavalry brigade armed with anti-tank rifles fought German tanks. In the largest battle of the campaign the Poles counterattacked from the Bzura into a German flank, but by 19 September they were encircled. By mid-September, according to the Institute of National Remembrance's article, Rydz-Śmigły meant to make a last stand on the “Romanian bridgehead” along the Dniester and Stryj. On 17 September the Soviet Union invaded from the east, a complete surprise to the Polish high command, and the Polish government left the country. Warsaw, bombed and shelled, surrendered at the end of the month; Germany and the Soviet Union partitioned Poland along the Bug on 29 September, and the last Polish resistance ended on 6 October after the battle of Kock.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Germany attacked at dawn on 1 September, and Army Group North established the first land connection between Pomerania and East Prussia on 3 September.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 78–92"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Within a week, LeMO writes, all the Polish lines on the frontier had been broken and strong Polish forces destroyed in a pocket at Radom.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 85–88"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "German troops reached the outskirts of Warsaw on 8 and 9 September.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 94–104"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Poles attacked from the Bzura into the German flank, and were encircled between the Vistula and the Bzura, Kennedy writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 102–106"
+              }
+            ]
+          },
+          {
+            "text": "Rydz-Śmigły meant to make a last stand on the so-called Romanian bridgehead along the Dniester and the Stryj, Szumiło writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 5"
+              }
+            ]
+          },
+          {
+            "text": "On 17 September the Soviet Union invaded eastern Poland, and the Polish government fled the country the same day.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "p. 1"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 108–120"
+              }
+            ]
+          },
+          {
+            "text": "Warsaw surrendered after heavy shelling and bombing, Germany and the Soviet Union partitioned Poland along the Bug on 29 September, and the last Polish resistance ended on 6 October.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 113–119"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Poland's forward deployment, imposed by political considerations, exposed its armies to encirclement, and its strategy rested on an Allied attack in the west that never came. Germany concentrated armour and aircraft at the decisive points. The Soviet invasion, agreed in the secret protocol, removed any possibility of a prolonged stand in the east. On the evening of 17 September Rydz-Śmigły, after hesitating all day, crossed into Romania with the government and president, having issued a general directive: withdraw to Romania and Hungary by the shortest routes, do not fight the Bolsheviks unless they attack or try to disarm units, and let towns they reach negotiate the departure of their garrisons. The Institute of National Remembrance's article calls the directive confusing and its consequences tragic: some commanders fought, as the Border Protection Corps did under General Wilhelm Orlik-Rückemann, while others surrendered, as Lwów did on 22 September after negotiating with the Soviets.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On the evening of 17 September Rydz-Śmigły issued a general directive to withdraw to Romania and Hungary and not to fight the Bolsheviks unless they attacked, then crossed into Romania with the government and president, Szumiło writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 5"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "Szumiło calls the directive unclear: General Wilhelm Orlik-Rückemann’s Border Protection Corps fought the Soviets fiercely, while the commander at Lwów negotiated and surrendered on 22 September.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 5–6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The encirclement of the Polish counterattack on the Bzura and the Soviet invasion of 17 September, which left Poland fighting on two fronts, decided the campaign. Warsaw's defence held out under bombardment until the end of September but could not change the outcome.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Soviet invasion of 17 September, LeMO writes, had already sealed the Polish defeat.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 1"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The encirclement on the Bzura destroyed the largest Polish force still in the field.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 102–106"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Polish army was defeated within weeks, although it fought tenaciously. Poland never formally surrendered, but the Second Polish Republic ended. Many Polish soldiers escaped to fight on other fronts, and those who stayed built the largest underground army in occupied Europe.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Despite fighting tenaciously and inflicting serious casualties, the Polish army was defeated within weeks, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "With the partition, LeMO writes, Poland lost its existence as a state, and General Władysław Sikorski formed the Polish government in exile in Paris.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Germany annexed western Poland as the Reich districts of Danzig-West Prussia and the Wartheland and placed the rest of its zone, including Warsaw and Kraków, under a General Government headed by Hans Frank. In the weeks after the invasion German SS, police and military units shot thousands of Polish civilians, including nobility, clergy and intelligentsia, and Jews; in the spring of 1940 the AB-Aktion killed teachers, priests and other intellectuals and sent many more to concentration camps, among them Auschwitz. Hundreds of thousands of Poles were deported from the annexed regions to make way for German settlers. Violence against Jews escalated, and Germans murdered millions of Polish Jews during the war. The Polish leaders were interned in Romania under German pressure, and General Władysław Sikorski formed a government in exile in Paris. In the Soviet zone mass deportations followed, and Polish officers were murdered at Katyn and elsewhere; the Institute of National Remembrance notes that almost all the officers from Lwów who had laid down their arms on a Soviet promise of free departure ended in NKVD camps and execution pits.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Germany annexed western Poland and placed the rest of its zone, including Warsaw and Kraków, under a General Government headed by Hans Frank.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the weeks after the attack German SS, police and military units shot thousands of Polish civilians, and in the spring of the following year the AB-Aktion set out to eliminate those Poles seen as the leadership class, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Hundreds of thousands of Poles were deported from the annexed regions to make room for German settlers.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Szumiło notes that almost all the officers from Lwów who had laid down their arms on a Soviet promise of free departure ended in NKVD camps and execution pits.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 6"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Concentrated mechanised forces and air power could overwhelm an army spread along a long frontier. Geography and the failure of alliances shaped Poland's defeat as much as weapons did. The campaign also shows that from the first days the German war in the east was a war against civilians as well as armies.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Concentrated mechanised forces and air power could overwhelm an army spread along a long frontier, and the failure of alliances shaped Poland’s defeat as much as weapons did.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 130–135"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "From the first days the German war in the east was a war against civilians as well as armies, LeMO writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The National WWII Museum describes the Polish cavalry's charge against tanks with sabres as a myth: its brigades fought with rifles, machine guns and anti-tank rifles. The term Blitzkrieg is used by both sources, but the National WWII Museum notes that it was applied to the German method later; LeMO puts it in quotation marks. The sources date the surrender of Warsaw differently, to 27 September (National WWII Museum, LeMO) or 28 September (Holocaust Encyclopedia); LeMO dates Modlin's surrender to the 28th. The sources explain the Polish deployment differently: LeMO calls it strategically unfavourable, the National WWII Museum a choice forced by political considerations. In Poland, the Institute of National Remembrance's article notes, historians still dispute whether Rydz-Śmigły was right to leave for Romania; its author argues, following the historian Apoloniusz Zawilski, that a longer stand on the Romanian bridgehead was possible and that the government's failure to declare a state of war with the Soviet Union weakened Poland's position with its allies. The article is openly critical, and its judgements are given here as the author's. LeMO's figures for forces and losses are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "LeMO puts the word “Blitzkrieg” in quotation marks, and the Holocaust Encyclopedia says the world adopted the term to describe the German method.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 130–135"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The sources date Warsaw’s surrender to 27 September in LeMO and to 28 September in the Holocaust Encyclopedia.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 113"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Szumiło argues, following the historian Apoloniusz Zawilski, that a longer stand on the Romanian bridgehead was possible.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 7"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "LeMO’s figures for forces and losses are not used.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Holocaust Encyclopedia of the United States Holocaust Memorial Museum gives the invasion, the Soviet invasion, the partition and the occupation, and, in a separate article, German policy toward the Poles and the killings of 1939 and 1940. The National WWII Museum gives the background, the German plan, the course of the fighting, the Bzura, the siege of Warsaw and the occupation. Arnulf Scriba's article for the German Historical Museum's LeMO, in German, gives the German preparation and conduct of the campaign. Mirosław Szumiło's article for the Polish Institute of National Remembrance, in Polish, gives the Soviet invasion and the Polish high command's response.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kennedy’s Army pamphlet gives the German plan and operations, and the Holocaust Encyclopedia the invasion, the partition and the occupation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–135"
+              },
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO, in German, gives the German side, and Szumiło’s article for the Institute of National Remembrance, in Polish, the Soviet invasion and the Polish command’s response.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 1–7"
+              }
+            ]
           }
         ]
       }
@@ -1874,236 +2182,515 @@
         "title": "Vorstoß durch die Ardennen (10. bis 13. Mai 1940) (in German)",
         "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/vorstoss-durch-ardennen-1940",
         "publisher": "LeMO, Deutsches Historisches Museum (Arnulf Scriba)"
+      },
+      {
+        "title": "L. F. Ellis, The War in France and Flanders, 1939–1940 (London: HMSO, 1953) (History of the Second World War, United Kingdom Military Series)",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Britain and France declared war on Germany in September 1939 after the invasion of Poland, but for months little happened in the west, the so-called phoney war. France, like Britain, expected a defensive war like that of 1914–1918 and placed great faith in the Maginot Line on its border with Germany. In April 1940 Germany occupied Denmark and Norway; on 10 May, as its attack in the west began, Winston Churchill replaced Neville Chamberlain as British prime minister.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Britain and France declared war on Germany in September 1939, but from then until April 1940, the Phoney War, very little happened in western Europe, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 1–13"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "France, like Britain, expected a defensive war like the First World War and placed great faith in the Maginot Line.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Allies believed that Germany would repeat the Schlieffen Plan of 1914 and attack through central Belgium, and they planned to advance into Belgium to meet it. Belgium and the Netherlands were neutral and almost fully mobilised, but there was a gap between their defence lines. The French, whose commander in chief was General Maurice Gamelin, believed the Ardennes impassable to armour and relied on it to secure the right flank of their advance. The German army command shared much of that view: the German Historical Museum's LeMO notes that the Army High Command (OKH) under Walther von Brauchitsch at first rejected an armoured thrust through the roadless, densely wooded Ardennes as impracticable, and that Hitler held to the plan despite its doubts.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Allied plan was to advance into Belgium to the line of the Dyle to meet the German attack, Ellis writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 23–46"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO notes that the traditionally minded generals of the Army High Command had strong doubts about an armoured thrust through the Ardennes, but that Hitler held to the plan.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "After an earlier plan along Schlieffen lines was rejected, Hitler accepted Erich von Manstein's alternative, worked out since the autumn of 1939 and known as “Sichelschnitt” (sickle cut). Army Group B under Fedor von Bock would invade the Netherlands and Belgium and draw the Allied armies forward; Army Group C under Wilhelm von Leeb would demonstrate against the Maginot Line; and Army Group A under Gerd von Rundstedt would make an armoured thrust through the Ardennes, bypassing the Maginot Line and the best Allied divisions, toward the Meuse and the sea. LeMO describes two stages: first to encircle the Allied troops in Belgium and northern France, then to turn south to meet a French counterstroke and envelop the main French forces.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Manstein’s plan, Sichelschnitt, worked out since the previous autumn, sent Army Group B into the Netherlands and Belgium, Army Group A through the Ardennes to the Channel coast, and Army Group C against the Maginot Line in feints, LeMO writes.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "It had two stages: first to encircle the Allied troops in Belgium and northern France, then to turn south and envelop the main French forces.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The forested Ardennes led to the Meuse at Sedan, where the Maginot Line proper ended, and at Dinant and Monthermé. Beyond the river lay open country and the valley of the Somme down to the Channel at Abbeville. In the north the Channel ports, and finally Dunkirk with its gently shelving beaches and long East Mole, became the Allies' only way out.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Ardennes, with few roads and dense forest, were thought impassable to motorised formations, LeMO writes.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Beyond the Meuse the French hinterland lay open to the lower Somme and the Channel coast.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At Dunkirk the gently shelving beaches meant that large warships could take off soldiers only from the East Mole, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Germany concentrated its tanks in panzer divisions; the Allies had a comparable number of tanks, but they were dispersed among infantry units and many lacked radios. The Luftwaffe dominated the skies throughout the campaign. The British Expeditionary Force under General Lord Gort stood on the Belgian border beside the French armies; the Dutch and Belgian armies were large but much of their equipment was obsolete. Among the German commanders, Heinz Guderian led XIX Panzer Corps and Erwin Rommel the 7th Panzer Division.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "LeMO writes that the German divisions defeated an opponent of equal military strength in a few weeks, helped by surprise.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Luftwaffe dominated the skies throughout the campaign and was a key contributor to the German victory, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "The British Expeditionary Force under Lord Gort stood beside the French armies on the Belgian frontier.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–46"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "When the attack began, British and French troops left their prepared positions and hurried north into Belgium, and the French Ninth Army moved north from near Sedan. The troops holding the Ardennes sector, where the French command expected no attack, were almost without anti-tank and anti-aircraft guns. On the German side the developed routes through the Ardennes were reserved for the armour, with the infantry following on side roads; Luxembourg's lightly armed police, who had set up roadblocks, were under orders not to oppose the invaders, and the main Belgian forces were fighting in the north-east of the country.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The best routes through the Ardennes were reserved for the armour, with the infantry following on side roads, LeMO writes.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "Luxembourg’s lightly armed police had orders not to oppose the invaders, and the main Belgian forces were fighting in the north-east of the country.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "On 10 May German airborne troops seized bridges, airfields and the fortress of Eben Emael, and the Netherlands surrendered on 14 May after Rotterdam was bombed. On 13 May German armour crossed the Meuse at Sedan, further north near Charleville and Monthermé, and with Rommel's division at Dinant; after a two-day battle at Sedan, Guderian broke through on 15 May and reached the Channel at Abbeville on 20 May, cutting the Allied armies in two. Gamelin was replaced by Maxime Weygand. A British counterstroke at Arras on 21 May shook the Germans but could not be exploited. On 24 May Hitler halted the armour short of Dunkirk; the evacuation, Operation Dynamo, ran from 26 May to 4 June, and Belgium surrendered on 28 May. On 5 June the Germans attacked the new French line on the Somme and the Aisne, broke through and, as LeMO describes the plan, wheeled south-east to encircle the mass of the French army in the east and take the Maginot Line from the rear; they entered Paris, declared an open city, on 14 June. France asked for an armistice on 17 June and signed it at Compiègne on 22 June, and fighting ended on 25 June.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "On 10 May Germany launched air and ground attacks against Belgium and Holland, and the Netherlands capitulated within days.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 35–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 13 May German armour crossed the Meuse at Sedan, and further troops crossed near Charleville and Monthermé, LeMO writes.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "pp. 35–58"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A two-day battle at Sedan ended in defeat for the French, and the Germans advanced swiftly to the coast, reaching Abbeville on 19 May and the Channel a day later in LeMO’s account.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 75–85"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The British counter-attack at Arras on 21 May is reported by a tank officer whose account Ellis prints.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 87–101"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The evacuation from Dunkirk, Operation Dynamo, began on 26 May, and Belgium capitulated on the 28th.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 171–214"
+              }
+            ]
+          },
+          {
+            "text": "The last British troops left on 3 June, with French forces covering their escape, and all resistance in Dunkirk ended on the morning of 4 June.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "p. 239"
+              }
+            ]
+          },
+          {
+            "text": "On 5 June the second phase began on the Somme and the Aisne, and the Germans entered Paris, declared an open city, on 14 June.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 259–305"
+              }
+            ]
+          },
+          {
+            "text": "France asked for an armistice on 17 June, and it was signed on 22 June at Compiègne.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 295–314"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Hitler's choice of Manstein's plan put the German main effort where the Allies did not expect it, and the Allied advance into Belgium played into it. Guderian, characterising his advance as reconnaissance in force, kept moving when his superiors wanted to pause to secure the flanks. Gort began to consider evacuation by sea as early as 19 May. Hitler's halt order of 24 May, which Britannica attributes chiefly to Göring's assurance that the Luftwaffe alone could destroy the trapped armies and to Hitler's hope of a peace with Britain, gave the Allies time to strengthen the Dunkirk perimeter.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Hitler’s choice of Manstein’s plan put the German main effort where the Allies did not expect it, and the Allies recognised too late, LeMO writes, that it came through Luxembourg and the Ardennes.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
+          },
+          {
+            "text": "Ellis shows from the German records that the decision to halt the armour on the canal line on 24 May was originally Rundstedt’s, taken the day before Hitler visited him and endorsed it.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 138–139"
+              }
+            ]
+          },
+          {
+            "text": "Rather than counter-attack, the decision was made to evacuate from Dunkirk, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
+          },
+          {
+            "text": "On 19 May the Chief of the Imperial General Staff told the War Cabinet of the situation that set the first step toward the evacuation, Ellis writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 84"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The crossings of the Meuse on 13 May and the breakthrough at Sedan on 15 May decided the campaign. The race to the sea that followed cut off the northern Allied armies from the rest of France, and the French command could not close the corridor.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The crossings of the Meuse on 13 May and the defeat at Sedan opened the French hinterland to the Channel coast.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 35–58"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cut off from their communications by the sickle cut, LeMO writes, the Allied troops north of the Somme had only evacuation at Dunkirk as a way out.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "In just over six weeks Germany overran the Netherlands, Belgium and France and drove the British army from the Continent. The evacuation from Dunkirk saved far more men than Churchill had expected, a third of them French, but the British left behind most of their tanks and heavy guns, and many troops were captured.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "In six weeks Germany overwhelmed the Allied defence, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
+            "text": "More than 338,000 British and French soldiers were rescued from Dunkirk, a third of them French, against the twenty to thirty thousand Churchill had expected, but the British left behind most of their tanks and heavy guns.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 238–248"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "France surrendered and was occupied; Philippe Pétain's government had been formed to bring the war to an end. LeMO notes that the Germans chose to sign the armistice at the place in the forest of Compiègne where the defeat of 1918 had been sealed, and that Hitler, who visited Paris the next day, stood at the height of his prestige at home, while Charles de Gaulle called from London for resistance. Britain fought on alone, and the evacuation became a source of national morale. In the occupied Netherlands the German administration murdered hostages and deported most of the Jewish population to extermination camps.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "LeMO notes that the Germans chose to sign the armistice where the defeat of 1918 had been sealed, and that Hitler, who visited Paris the next day, stood at the height of his prestige at home.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 315–328"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Charles de Gaulle called from London for resistance, and the evacuation created the Dunkirk spirit that helped Britain fight on.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An attack at the seam the defender believes impassable, carried on at a pace the defender cannot match, can break a front and paralyse a command. Concentration matters more than numbers: the Allies had comparable tank strength but spread it out. A defensive plan built on assumptions about the enemy's intentions is only as good as those assumptions.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "An attack at the seam the defender believes impassable, carried on at a pace the defender cannot match, can break a front.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "A defensive plan built on assumptions about the enemy’s intentions is only as good as those assumptions.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The halt order of 24 May remains debated; Britannica gives Göring's assurance and Hitler's hope of peace with Britain as reasons and notes that Hitler stopped the armour again after lifting the order. The Imperial War Museums use the term Blitzkrieg for the German method; Britannica stresses Allied doctrine and command, with comparable tank numbers poorly employed, rather than equipment. LeMO puts the word “Blitzsieg” (lightning victory) in quotation marks and calls the plan very risky: its success rested on surprise against an opponent of equal military strength, and on the Allies recognising too late that the main effort came through Luxembourg and the Ardennes. The sources differ on dates: LeMO gives the Dutch capitulation on 15 May rather than 14 May and the arrival at Abbeville on 19 May, with the coast reached a day later; the start of the evacuation is dated to 26 May or, in earnest, 27 May. LeMO's loss figures are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Imperial War Museums use the term Blitzkrieg for the German method, while LeMO puts ‘Blitzsieg’ in quotation marks and calls the plan very risky.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "LeMO dates the Dutch capitulation to 15 May, and the Imperial War Museums date the evacuation from 26 May in one article and from 27 May in another.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 2
+              },
+              {
+                "source": 5,
+                "locator": "pp. 171–182"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO’s loss figures are not used.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Basil Liddell Hart's Britannica article gives the plans, the course of the campaign from the Netherlands to the armistice, and the halt order. The Imperial War Museums give the Ardennes attack, Paris and the armistice, and, in a separate article, the Dunkirk evacuation. Two articles by Arnulf Scriba for the German Historical Museum's LeMO, in German, give the German side: Manstein's plan and the army command's doubts, the advance through the Ardennes to the Meuse crossings, the second phase on the Somme and the Aisne, and the armistice.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ellis’s British official history gives the campaign of the British Expeditionary Force, and the Imperial War Museums the Ardennes attack, Paris, the armistice and the evacuation.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 1–328"
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Two articles by Arnulf Scriba for LeMO, in German, give Manstein’s plan, the Ardennes and the armistice.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -2196,266 +2783,525 @@
         "title": "Die Luftschlacht um England – The Battle of Britain (research guide, in German)",
         "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-luftschlacht-um-england/",
         "publisher": "Bundesarchiv (German Federal Archives)"
+      },
+      {
+        "title": "Basil Collier, The Defence of the United Kingdom (London: HMSO, 1957), ch. IX–XV (History of the Second World War, United Kingdom Military Series)",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/index.html",
+        "publisher": "HyperWar (ibiblio)"
+      },
+      {
+        "title": "Denis Richards, Royal Air Force 1939–1945, vol. I: The Fight at Odds (London: HMSO, 1953)",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the evacuation from Dunkirk and the fall of France, Britain stood alone. Hitler expected the British government to accept a compromise peace, and Germany had made no plans to invade Britain. When Churchill's government fought on, Hitler ordered on 16 July that preparations begin for an invasion, Operation Sea Lion. The German sources add the motive: LeMO and the Bundesarchiv both say the German leadership wanted Britain defeated quickly to have its back free for the war it intended against the Soviet Union.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Hitler had expected the British to seek a peace settlement after the defeat of France, but Britain was determined to fight on, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "A directive of 16 July set the German air arm the task of preventing air attacks on the invading forces and destroying the British defences, Collier writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 160"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO and the Bundesarchiv both say the German leadership wanted Britain beaten quickly so as to have its back free for the intended war against the Soviet Union.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The German army was unprepared for a crossing, and the German navy feared the Royal Navy and insisted that the Luftwaffe take responsibility; according to the Bundesarchiv, the naval leadership was very sceptical of the planned landing and demanded total air superiority over southern England as an essential condition. Hermann Göring was confident that his air force could drive the RAF from the sky. On the British side, Air Chief Marshal Sir Hugh Dowding had argued in May 1940 that sending more fighters to France would lead to Britain's defeat, and his warning had been heeded, though only after heavy losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Bundesarchiv writes that the German naval leadership was sceptical of the planned landing in southern England.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In May 1940 Dowding urged his superiors to stop the wastage of fighters in France, warning in a letter that defeat there would mean the complete defeat of Britain, the RAF Museum records.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 4
+            "text": "The German naval staff recommended at the end of July that the invasion be put off until the spring of 1941, Collier writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 176"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The Luftwaffe's aim was to gain air superiority over southern England and destroy RAF Fighter Command, so that an invasion could follow; LeMO adds that the defence network of southern England was to be smashed within a few weeks or, at best, Britain forced to capitulate. Its targets were British naval forces, the armament industry, anti-aircraft positions and RAF bases; the Bundesarchiv notes that attacks on cities and civilian targets were not at first intended. Fighter Command's aim was to remain an effective force, denying the Germans control of the air.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "To invade, the Germans needed control of the skies over southern England and had to remove the threat posed by the Royal Air Force, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "LeMO writes that the great attacks concentrated on British naval forces, armament industries, anti-aircraft positions and RAF bases in southern England, and the Bundesarchiv that attacks on cities and civilian targets were not at first intended.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "A German staff officer reported to Halder on 11 July that it would take between a fortnight and a month to smash the British air force, Richards writes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 155"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The battle was fought largely over southern England and the Channel. German air bases lay in an arc from Norway to the Cherbourg peninsula, and the Messerschmitt Bf 109 escort fighter operated at the limit of its range over England. The south-east and London, defended by No. 11 Group, were the most hard-pressed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The battle was fought largely over southern England, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Bundesarchiv records that most of the Luftwaffe’s flying units were concentrated on airfields along the French, Belgian and Dutch Channel coast.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Fighter Command, under Dowding, was divided into four groups, each divided into sectors: No. 11 Group in the south-east under Air Vice-Marshal Keith Park, No. 12 in the Midlands, No. 10 in the south-west and No. 13 in the north. Its pilots flew Hurricanes and Spitfires and came from Britain, the Commonwealth and occupied Europe, including Polish and Czech squadrons. Göring's Luftwaffe attacked with three air fleets: Luftflotte 2 under Albert Kesselring, from the Low Countries and France as far as the mouth of the Somme, against south-east England and London; Luftflotte 3 under Hugo Sperrle, from France west of the Somme, against the west of England; and Luftflotte 5 under Hans-Jürgen Stumpff, from Norway, against the north. Thousands of volunteers of the Observer Corps and members of the Women's Auxiliary Air Force worked as observers, radar operators and plotters.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Fighter Command was established in July 1936 under Sir Hugh Dowding, and its pilots flew Hurricanes and Spitfires.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The RAF organised the defence into four groups divided into sectors, and two of the group commanders, Keith Park of No. 11 Group and Sir Quintin Brand of No. 10, came from New Zealand and South Africa.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 164–168"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Bundesarchiv lists the three air fleets: Luftflotte 2 under Kesselring against the south-east and London, Luftflotte 3 under Sperrle against the west, and Luftflotte 5 under Stumpff from Norway against the north.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "p. 161"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Nearly three thousand men of the RAF, Churchill’s Few, took part, from Britain, the Commonwealth and occupied Europe, including Polish and Czech squadrons.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Britain's advantage was its air defence system, known as the Dowding System. Radar, the most advanced in the world, gave early warning; the Observer Corps tracked raids over land; information was filtered at Fighter Command headquarters at Bentley Priory and passed to group headquarters and sector stations, which scrambled and directed the fighters by radio. Dowding had built it on the London air defence system of 1917 and had backed the development of radar and of the Hurricane and Spitfire in the 1930s.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Dowding System brought radar, ground defences and fighters into one network, with raids tracked by radar and the Observer Corps and passed through Bentley Priory to group and sector stations.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Dowding had built it on the control system created in 1917 for the defence of London, and had backed the ordering of the Hurricane and Spitfire prototypes in 1934, the RAF Museum records.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "From 10 July the Luftwaffe attacked convoys and ports. On 13 August, the date the German sources give for the start of the battle, it opened its main offensive, Eagle Attack, against airfields, radar stations and aircraft factories. In the critical phase, from the last week of August to the first week of September, the airfields of the south-east were badly damaged, and 31 August was Fighter Command's worst day. After British bombers raided Berlin, Hitler ordered the Luftwaffe to switch its attacks to London, which was bombed from 7 September. On 15 September Fighter Command repelled another massive attack, and LeMO writes that the large-scale German attacks were stopped in mid-September after heavy losses. Hitler ordered the invasion shipping dispersed on 19 September and on 12 October postponed the operation for the winter, while the Luftwaffe turned to night raids on London and, from mid-October, the industrial Midlands, aimed, LeMO writes, at Britain's economic and defensive strength and the morale of its people.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Germans began with attacks on coastal targets and Channel shipping, and Collier dates the preliminary phase from 10 July.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 163–174"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The main offensive began on 13 August, the date the German sources give for the start of the battle, and moved inland against airfields and communications centres.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 183–191"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The last week of August and the first week of September were the critical phase, and from 31 August to 6 September Fighter Command lost 161 aircraft and the Luftwaffe 189, Collier writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 215"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "After British bombers were sent against Berlin, the Germans opened their series of big raids on London on 7 September.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 233–234"
+              },
+              {
+                "source": 0
+              }
+            ]
+          },
+          {
+            "text": "On 15 September Fighter Command repelled another massive assault, and LeMO writes that the German large-scale attacks were stopped in mid-September after heavy losses.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 242–245"
+              }
+            ]
+          },
+          {
+            "text": "Night attacks on London and other industrial cities continued, LeMO writes, and in mid-October were extended to the industrial Midlands.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Dowding's defence of his fighter strength in May and his management of limited resources through the control system allowed Fighter Command to fight on; Britannica notes that Hurricanes were used against the bombers and Spitfires against the escorts. Hitler's decision to switch the attack to London, in anger at the raid on Berlin, relieved the pressure on No. 11 Group's airfields. The Luftwaffe had no consistent plan and changed targets repeatedly. Both German sources blame its leadership: LeMO writes that Göring, in a wholly mistaken assessment of British air defence and aircraft production, pictured a Luftwaffe superior in almost every field, and the Bundesarchiv that the Luftwaffe command under Göring had completely misjudged the situation.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Dowding System let Fighter Command manage its valuable and relatively limited resources so that they were not wasted.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The German shift to London on 7 September, the Imperial War Museums write, was an error of critical importance that gave the defences time to recover.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 233–234"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "LeMO writes that Göring, in a wholly mistaken assessment of British air defence and aircraft production, pictured a Luftwaffe superior in almost every field, and the Bundesarchiv that the Luftwaffe command had completely misjudged the situation.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The switch to London on 7 September gave the British defences time to recover, and the repulse of the attacks of 15 September showed that the Luftwaffe could not gain air superiority. By mid-September British fighters were destroying German bombers faster than German industry could replace them. The German sources point to the same imbalance: British fighter production ran at about twice the German rate, the RAF made good its losses far better than the Luftwaffe, German pilots were often poorly trained in escorting bombers in formation, and German fighters lacked range.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Airfields in the south-east were badly damaged but most remained operational, and the Luftwaffe wrongly concluded that the RAF was on its last legs.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The German sources point to the imbalance: British fighter production ran at twice the German rate, the RAF made good its losses far better, and German pilots were often poorly trained in escorting bombers.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Luftwaffe failed to secure control of the skies over southern England, and Hitler postponed the invasion indefinitely. The Imperial War Museums call the outcome a decisive but defensive victory: Britain stayed in the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Luftwaffe failed to secure the air superiority needed for invasion, and Hitler indefinitely postponed Sealion.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 12 October Hitler postponed Operation Sealion until the spring of 1941, Richards writes, the Royal Air Force being as far from defeat as ever.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 190"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The night raids of the Blitz on London, Coventry, Liverpool and other cities went on for months, causing many civilian deaths and great hardship, but did little to further an invasion. After the raid that almost destroyed Coventry on the night of 14–15 November, LeMO notes, the cynical word “coventrieren” entered the language of German officers. Germany turned to a blockade by submarine and, in the spring of 1941, largely stopped the air war against Britain to move the bulk of the Luftwaffe east for the invasion of the Soviet Union. Britain remained the base from which the Allies would launch the invasion of Europe in 1944. Dowding was relieved of his command in November 1940, criticised for not using the larger fighter formations known as the Big Wing, for the weakness of night defence and for failing to resolve the quarrel between Park and Leigh-Mallory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The night bombing of London and other cities went on, and after the raid that almost destroyed Coventry in November, LeMO notes, the cynical word ‘coventrieren’ entered the language of German officers.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "In the spring of the following year the air war against England was largely stopped, and most of the Luftwaffe was moved east for the war against the Soviet Union, the Bundesarchiv writes.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Dowding was relieved of his post in November 1940, criticised for not using the larger Big Wing formations, for the weakness of night defence and for failing to settle the quarrel between Park and Leigh-Mallory, the RAF Museum records.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 5"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An integrated system of detection, communication and control can multiply a smaller force by putting it in the right place at the right time. Preserving that force, rather than spending it in a lost battle, can be decisive. The attacker's overestimation of the damage it was causing, and its changes of target, show the cost of poor intelligence and an inconsistent plan.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "An integrated system of detection, communication and control can multiply a smaller force by putting it in the right place at the right time.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 2,
+                "locator": "p. 3"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "The attacker’s overestimation of the damage it was causing, and its change of target, show the cost of poor intelligence.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "How close Fighter Command came to defeat is debated. Britannica writes that by late August it was losing fighters and experienced pilots at an unsustainable rate and that No. 11 Group was fighting for its life; the Imperial War Museums stress that the Luftwaffe overestimated the damage it caused and that Fighter Command was bruised but not broken. The RAF Museum describes the Big Wing dispute that contributed to Dowding's removal. The British sources explain the result largely through the Dowding System, the German ones through the Luftwaffe's own failings: Göring's misjudgment, inadequate training, short-ranged fighters and weaker production. The sources end the battle in September (Britannica) or October (Imperial War Museums), while LeMO and the Bundesarchiv begin it on 13 August and treat the bombing of British cities until the spring of 1941 as part of it; LeMO dates the first release of London as a target to the night of 5–6 September. The Bundesarchiv warns that the Luftwaffe's records survive only in fragments, and the German sources' loss figures are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The British sources explain the result largely through the Dowding System, the German ones through the Luftwaffe’s own failings, Göring’s misjudgment, inadequate training, short-ranged fighters and weaker production.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Imperial War Museums date the battle from July to October, while LeMO and the Bundesarchiv begin it on 13 August and treat the bombing of British cities until the spring of 1941 as part of it.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              },
+              {
+                "source": 5,
+                "locator": "p. 183"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The German sources’ loss figures are not used.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Imperial War Museums give the German plan, the Dowding System, the phases of the battle and its significance. Britannica gives the German decisions, the forces, the course of the battle and the Blitz. The RAF Museum's account of Dowding gives his preparation of the air defences, his letter of May 1940 and his removal. Arnulf Scriba's article for the German Historical Museum's LeMO and the Bundesarchiv's research guide, both in German, give the German aims and targets, the air fleets and their commanders, the German explanations of the defeat and the end of the air war against Britain in 1941.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Collier’s British official history of home defence and Richards’s history of the RAF give the course of the battle, and the Imperial War Museums the German plan, the Dowding System and the phases.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 147–250"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 151–197"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The RAF Museum’s account of Dowding gives his preparation, his letter of May 1940 and his removal, and LeMO and the Bundesarchiv, in German, the German side.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 3–5"
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -2536,251 +3382,510 @@
         "title": "George E. Blau, The German Campaign in Russia: Planning and Operations (1940–1942), Department of the Army Pamphlet 20-261a (Washington: Department of the Army, 1955)",
         "url": "https://archive.org/details/PAM20-261A",
         "publisher": "Internet Archive"
+      },
+      {
+        "title": "Earl F. Ziemke and Magna E. Bauer, Moscow to Stalingrad: Decision in the East (Washington: Center of Military History, 1987), Army Historical Series",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Since the 1920s the destruction of the Soviet Union and the seizure of its land as living space for German settlement had been core Nazi aims. Hitler treated the 1939 pact with the Soviet Union as a temporary expedient. In July 1940, weeks after the fall of France, he decided to attack the following year, and on 18 December 1940 he signed Directive 21 for Operation Barbarossa. The Army's 1955 study, written from captured German records and the monographs of former generals, shows how the plan took shape. In July 1940 Halder concluded that an attack toward Moscow offered the best chance, and Erich Marcks's plan of 5 August named Moscow as the principal objective. Hitler declared on 31 July that the Soviet Union had to be smashed in one blow; the campaign would start in May 1941 and be over in five months.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Since the 1920s the destruction of the Soviet Union and the seizure of its land as living space had been core Nazi aims, and Hitler treated the pact of August 1939 as a temporary manoeuvre, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 3–24"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "In July 1940, weeks after the fall of France, Hitler decided to attack within the following year, and on 18 December 1940 he signed Directive 21.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 4,
+                "locator": "pp. 21–22"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "At a conference on 31 July Hitler said the campaign made sense only if the Soviet Union was smashed in one blow, and that it should start in May 1941 and be finished within five months, Blau writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 5"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Erich Marcks submitted his campaign plan on 5 August 1940.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 6–12"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The German military and police planned a war of annihilation against the Soviet state and its citizens, especially Jews. Einsatzgruppen, mobile killing units, were arranged to operate behind the front, occupation policy foresaw the starvation of vast numbers of Soviet civilians, and the conquest and enslavement of the Slavic population was to follow victory. The Imperial War Museums record the Commissar Order, which sanctioned the execution of captured political officers. The invasion, planned for May, was delayed to late June by the campaigns in Yugoslavia and Greece.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "From the beginning of planning, the Holocaust Encyclopedia writes, German military and police authorities intended a war of annihilation against the Soviet government and its citizens, particularly the Jews.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Imperial War Museums write that the conquest and enslavement of the Slavic population was to be part of a grand plan of Germanisation and economic exploitation.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "After a five-week delay while operations in Greece and Yugoslavia were completed, the invasion was launched on 22 June 1941.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "The German plan was to destroy the Red Army in the west of the country and advance to a line from Archangel to Astrakhan within about ten weeks. Army Group North was to take the Baltic states and Leningrad, Army Group Centre Minsk, Smolensk and Moscow, and Army Group South Ukraine, Kiev and the Donets Basin. Hitler and the army command expected the Soviet state to collapse within months. According to the Army study, Hitler and his military advisers seriously believed the Soviet Union could be defeated in three to four months, and in June 1941 they were already drafting directives for the period after victory.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Directive 21 called for an advance to a line from Archangel to Astrakhan, the Imperial War Museums write, bringing most of the Soviet population and economy under German control.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 21–22"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Army Group North was to take the Baltic states and Leningrad, Army Group Centre Minsk, Smolensk and Moscow, and Army Group South Ukraine, Kiev and the Donbas, and Hitler expected all this in about ten weeks.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Blau writes that Hitler and his military advisers were convinced the campaign would end before the onset of bad weather.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The front stretched from the Baltic to the Black Sea, divided by the Pripet Marshes. Beyond lay vast distances, forests, marshes and rivers, and dirt roads that turned to mud after rain. Soviet railways used a different gauge, so German rolling stock could not run on them. The autumn mud, the rasputitsa, and an early and severe winter later stopped the advance.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The vast distances and the logistical difficulties dissipated the shock of the first blow, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The autumn rains turned the dirt roads into rivers of mud, the rasputitsa, in which wheeled and horse-drawn transport stuck fast.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Three army groups attacked: Wilhelm von Leeb's in the north, Fedor von Bock's in the centre with the panzer groups of Heinz Guderian and Hermann Hoth, and Gerd von Rundstedt's in the south with Ewald von Kleist's panzer group, joined by Finnish and Romanian troops and later by Italian, Hungarian, Slovak and Croatian units. It was the largest invasion force to date. The Red Army had large forces on the frontier, many obsolete aircraft and tanks but also the new T-34 and KV-1. German intelligence badly underestimated the reserves that the Soviet Union could raise. The study gives the German estimate in June 1941: 170 infantry divisions, 20 cavalry divisions and 46 motorized and armoured brigades, most of them in the western border regions, and 6,000 aircraft in Europe. German intercept stations could not reach far into the interior, and reports from Luftwaffe experts who had seen a large aircraft programme in factories in the Urals were not heeded.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "More than three million German soldiers attacked in three army groups, supported by troops from Germany’s allies, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 25–46"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Imperial War Museums count 148 divisions, 80 per cent of the German army, with seventeen panzer divisions in four panzer groups as the vanguard.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 25–46"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "Leeb commanded in the north, Bock in the centre with the panzer groups of Guderian and Hoth, and Rundstedt in the south with Kleist’s panzer group.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 25–46"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "German intelligence estimated the Soviet air force at eight thousand aircraft, six thousand of them in Europe, Blau writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Stalin did not believe that Hitler would attack so soon and ignored warnings of the German build-up; Soviet troops were under orders not to provoke the Germans. The invasion achieved almost complete tactical surprise, and much of the Soviet air force was destroyed on the ground on the first day.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Stalin did not believe Hitler would attack so soon despite the build-up and a stream of intelligence warnings, and his troops were under orders not to provoke the Germans.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The invasion began at 0300 on 22 June, Blau writes.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 44"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Luftwaffe quickly won air superiority, destroying great numbers of Soviet aircraft on the ground on the first day, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "The invasion began on 22 June. By 28 June the panzer groups had encircled Soviet armies around Białystok and Minsk, and in July they closed another pocket at Smolensk, although Soviet troops escaped from both. Resistance stiffened, and a Soviet counterattack retook the German salient at Yelnya. On 21 August Hitler gave priority to Ukraine, sending Guderian's armour south; by the end of September Kiev had fallen and five Soviet armies had been destroyed in the pocket. In the north Leningrad was cut off and besieged. Operation Typhoon against Moscow opened on 2 October with huge encirclements at Vyazma and Bryansk, but the autumn mud slowed the advance. A final attack in frozen ground brought German units within sight of Moscow in early December, where they were stopped. On 5–6 December the Red Army, under Georgy Zhukov on the Moscow front, launched its first great counteroffensive. The Army study adds the cost to the Germans: by 31 August the army in the east had lost about 410,000 men, 11 percent of its average strength, and on 4 September only 47 percent of its tanks were ready for action. It dates the opening of the Moscow offensive to 30 September, when Guderian's panzer group attacked, two days ahead of the other armies; the pockets at Vyazma and Bryansk yielded 658,000 prisoners.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "By 28 June Guderian’s and Hoth’s panzer groups had encircled three Soviet armies in the Białystok–Minsk pockets, and they linked up beyond Smolensk on 27 July.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 25–46"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Soviet resistance stiffened, and the German salient at Yelnya was retaken in a costly Soviet counter-attack.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "On 21 August Hitler gave priority to the Crimea and the Donets Basin, and by the end of September Kiev had fallen with five Soviet armies trapped in the pocket.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 68–70"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–68"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "In September, with the Finns, the Germans cut Leningrad off, and Hitler ordered it starved into submission.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–68"
+              }
+            ]
+          },
+          {
+            "text": "Operation Typhoon against Moscow opened on 2 October, and the Soviet counter-offensive came in early December.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–87"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Hitler's diversion of armour from Army Group Centre to Kiev and Leningrad in August won a vast victory in Ukraine but, the Imperial War Museums judge, threw away Germany's only real chance of an outright victory by taking Moscow early. Stalin's refusal to allow retreats led to huge encirclements. In November Bock and the army command chose to press on toward Moscow instead of halting for the winter, believing the Soviets near collapse. The Soviet decision to evacuate industry eastward and destroy what could not be moved sustained the war effort. The study sets out the August dispute. On 18 August Halder sent Hitler a memorandum arguing that Army Group Centre should be kept together for a drive on Moscow in September and October, and Warlimont, of the armed forces operations staff, endorsed it the same day. On 20 August Hitler declared that he was not interested in Moscow, and his order of the 21st gave priority to the Crimea, the Donets Basin and Leningrad. In November the army command weighed the case for halting for the winter, with tank losses of 65 to 75 percent and the 136 divisions in the east judged worth only 83, against the hope that the Soviets were exhausted and Moscow only 40 miles away, and it decided to risk the attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Blau writes that on 18 August Halder sent Hitler a memorandum for keeping Army Group Centre together for a drive on Moscow, and that Hitler declared on 20 August that Moscow did not interest him.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 62–69"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Imperial War Museums judge the diversion to an extent militarily sensible, since it surprised the Soviets and destroyed huge forces around Kiev, but say it threw away Germany’s only real chance of outright victory.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Stalin refused to sanction withdrawal from the Kiev salient before the pocket was sealed.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The Red Army's ability to raise new armies after catastrophic losses, its stiffening resistance from mid-August, the August diversion, the autumn mud and the winter combined to stop the Germans short of Moscow. The Soviet counteroffensive of early December showed that the campaign had failed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The shock of the first blow was dissipated by distance, logistics and Soviet numbers, which caused attritional losses the Germans could not sustain, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Soviet war production expanded dramatically in the second half of the year despite the evacuation of industry eastward.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–68"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Germany conquered vast territory and inflicted catastrophic losses on the Red Army, but it failed to destroy Soviet fighting power or force a capitulation. Army Group Centre was driven back from Moscow, and the war in the east became a long one that Germany was not prepared for.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Despite serious losses inflicted and vast territorial gains, the aim of destroying Soviet fighting power and forcing a capitulation was not achieved.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 2
+            "text": "Blau puts German losses by 26 November at about 743,000, some 23.5 per cent of the force in the east.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 88"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The invasion began the Holocaust by shooting. Einsatzgruppen shot Jewish men, Communist officials and Roma behind the advance, and from late July SS and police units, with locally recruited auxiliaries, shot entire Jewish communities; the Holocaust Encyclopedia records that Hitler's decision of October 1941 to deport German Jews to the occupied east began the policy that became the Final Solution. Soviet prisoners of war died in vast numbers in German captivity, mainly through deliberate starvation and exposure; the Holocaust Encyclopedia calls their death toll a deliberate policy of the Nazi state. Leningrad was besieged and starved for nearly two and a half years. Millions of Soviet civilians died under German occupation. Hitler's order of 12 October 1941, given in the Army study, laid down that a capitulation of Moscow was not to be accepted even if offered, that no German soldier was to enter Moscow or Leningrad, and that civilians trying to escape toward the German lines were to be turned back with fire.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Einsatzgruppen began mass shootings of Jewish men, Communist officials and Roma, and from late July SS and police units with local auxiliaries shot entire Jewish communities, the Holocaust Encyclopedia writes.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Hitler decided to deport German Jews to the occupied Soviet Union from October 1941, a decision the Holocaust Encyclopedia links to the advance and to the murder of Soviet Jews.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 47–68"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Holocaust Encyclopedia calls the death toll of Soviet prisoners of war a deliberate policy of the Nazi state.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The siege of Leningrad, the Imperial War Museums write, lasted eight hundred and ninety days.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A campaign planned on the assumption of a quick collapse, without the logistics, intelligence or winter equipment for a long war, overreached itself. Underestimating the enemy's capacity to regenerate turned tactical victories into a strategic failure. The campaign also shows that a war waged as a war of annihilation brought mass murder from its first days. The Army study's own critique lists political mistakes, underestimation of Soviet strength, the change of strategy in August, too few vehicles and too little fuel for so vast a theatre, and a failure to plan for the weather: winter clothing had been ordered only for the sixty divisions meant to stay on as an occupation force. By 26 November German losses had reached about 743,000, 23.5 percent of the force in the east.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "The Imperial War Museums put poor strategic planning first: the Germans assumed a short campaign and a Soviet collapse after the first defeats.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "Blau notes that winter clothing had been ordered only for the 60 divisions meant to remain in Russia as an occupation force after victory.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources weigh the causes of failure differently. The Imperial War Museums argue that the August diversion was to an extent militarily sensible but cost Germany its best chance, and they rank Soviet resistance as perhaps the most important reason; Britannica stresses the weeks lost in argument in August, the five-week delay caused by the Balkans and the severe winter. The Holocaust Encyclopedia traces the invasion to long-standing Nazi aims, not to any Soviet threat. The sources date the Soviet counteroffensive to 5 December (Imperial War Museums) or 6 December (Britannica, Holocaust Encyclopedia). The Army study of 1955 reflects its German sources. It relays Jodl's description of the invasion as a preventive war, which the Holocaust Encyclopedia's account of long-standing Nazi aims contradicts, and in explaining the defeat it lays the weight on Hitler's strategy, the weather and logistics, while the war of annihilation appears only as an occupation policy that stiffened resistance. On the August diversion it is careful: the Germans may have lost their chance of a knockout by a direct thrust on Moscow, but there is no way of proving it. Its dating of Hitler's decision to 20 August, with the order of the 21st, reconciles the date the other sources give.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3
+            "text": "Blau, writing in 1955 from captured German records, relays Jodl’s statement that Hitler had decided on a preventive war, which the Holocaust Encyclopedia’s account of long-standing Nazi aims contradicts.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 4"
+              },
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "The Imperial War Museums weigh the August diversion as partly sensible but fatal, while Blau’s German sources lay the weight on Hitler’s strategy, the weather and logistics.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 4,
+                "locator": "pp. 88–89"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Holocaust Encyclopedia of the United States Holocaust Memorial Museum gives the aims, the war of annihilation, the mass shootings and, in a separate article, the fate of Soviet prisoners of war. Britannica gives the plan, the forces and the course of the campaign to the Soviet counteroffensive. The Imperial War Museums give the plan, the campaign, the treatment of prisoners and an analysis of why it failed. George Blau's study for the Department of the Army gives the German planning, the intelligence estimate, the August dispute, the debate in November, the losses and a German-records critique of the failure.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Blau’s Army study and Ziemke and Bauer give the German planning and operations, and the Imperial War Museums the campaign and why it failed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 4–89"
+              },
+              {
+                "source": 5,
+                "locator": "pp. 3–87"
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Holocaust Encyclopedia gives the war of annihilation, the mass shootings and the fate of Soviet prisoners of war.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       }
@@ -2878,246 +3983,393 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "Operation Barbarossa had won vast encirclements in the summer of 1941, but the Red Army kept raising new armies and Soviet resistance stiffened from mid-August. In August Hitler diverted armour from the central front to Kiev and Leningrad. With Kiev taken and Leningrad besieged, he turned again to Moscow, believing the Red Army fatally weakened.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "After the summer encirclements Soviet resistance stiffened, and Hitler diverted armour from the central front to Kiev and Leningrad, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "With Kiev taken and Leningrad cut off, Hitler resumed the battle for Moscow, believing the Russians fatally weakened.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The Germans had to end the war in the east before the winter; Britannica writes that some German officers thought Moscow unattainable but saw no choice but to press on. Stalin chose to stay in Moscow and appeared at the annual celebrations in Red Square, while much of the Soviet leadership was evacuated to Kuybyshev on the Volga.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "At a conference at Orsha in November, Ziemke and Bauer write, Halder argued that carrying the offensive at least to a minimum line before winter was necessary.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 43–44"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Stalin reviewed the troops in Red Square on 7 November, most of whom went straight to the front.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 41–42"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Operation Typhoon was to destroy the Soviet armies in front of Army Group Centre and take Moscow before winter. The Soviets aimed to hold the capital behind layered defences while bringing up reserves, and then to strike back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Operation Typhoon was meant to take the capital in one more push that Hitler believed would bring victory, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The approaches to Moscow ran through forests and along dirt roads that the autumn rains, the rasputitsa, turned into mud in which wheeled and horse-drawn transport became stuck. Frost in November hardened the ground but froze weapons, vehicles and men; the winter of 1941 was the most severe in decades, and the Germans had no winter clothing.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The autumn rains turned the dirt roads into rivers of mud, the rasputitsa, in which wheeled and horse-drawn transport stuck fast.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 40–43"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "In mid-November the ground froze hard, and the depleted German units ended frozen into inactivity in the deep snow.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Fedor von Bock's Army Group Centre, reinforced with three infantry armies and three panzer groups, attacked with the Luftwaffe already weakened by months of operations. The Red Army's defence was reinforced throughout the battle by fresh divisions, including reservists and Siberian troops from the eastern frontier; Georgy Zhukov commanded on the Moscow front. Soviet air defence fought costly duels with the Luftwaffe over the city. Ziemke and Bauer, writing from German records and Soviet histories, give the scale of the Soviet build-up. At the Orsha conference in November the German staff counted 160 Soviet divisions and 40 brigades, at less than half their combat value; by Soviet figures there were 279 divisions and 93 brigades on 1 December. By then 70 divisions had come from the Far East and 27 from Central Asia and the Transcaucasus, at least 30 percent of the strategic reserves committed in 1941. Moscow's workers had formed 12 militia divisions.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Army Group Centre attacked with three infantry armies and three panzer groups, the Imperial War Museums write, while the Luftwaffe was weak after three months of operations.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Almost a million Soviet troops were in place, with few tanks and aircraft, and were reinforced through the battle by reservists and troops from Siberia.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "At Orsha the German staff counted 160 Soviet divisions and 40 brigades and rated their combat effectiveness below 50 per cent, Ziemke and Bauer write.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "A multi-layered ring of defences was built around Moscow, and its citizens were mobilised. The German panzer groups were to open the offensive with new encirclements of the Soviet armies in front of the capital. Ziemke and Bauer note that Stalin, unlike in the summer, held his new reserve armies back under the Stavka during the November fighting, releasing First Shock, Twentieth and Tenth Armies to Zhukov only on 29 November, for the counterattack.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "A multi-layered ring of defences was built around Moscow and its citizens were mobilised, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "The spy Richard Sorge, Ziemke and Bauer write, had given the Soviet command enough information on Japanese plans to begin shifting forces west.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 48"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Typhoon opened on 2 October, Britannica dating the battle from 30 September. The panzers encircled huge Soviet forces at Vyazma and Bryansk, but the Soviet troops in the pockets fought on and delayed the advance. The autumn mud then stopped the Germans, who paused. In mid-November, with the ground frozen, they launched a final pincer attack; German units came within sight of the Kremlin, and on 2 December a reconnaissance unit got within 8 kilometres of Moscow. The advance halted on 4 December. On 5–6 December the Soviet counteroffensive struck both flanks and the centre of Army Group Centre, and by January the Germans had been driven back as much as 250 kilometres in places; Britannica ends the battle on 7 January 1942. They add the crisis of 27 November, when the panzer groups' advance past Klin and Solnechnogorsk opened a gap of twenty-seven miles between Dmitrov and Krasnaya Polyana, twelve miles north of Moscow; the next day Third Panzer Group took a bridgehead over the Moscow–Volga Canal at Yakhroma. On the night of 4 December the temperature plunged. Kalinin Front attacked on 5 December and West Front and the right of Southwest Front on the 6th. On 15 January 1942 Hitler at last agreed to a general retreat to a shorter line, the first major withdrawal he had ordered in the war.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Hitler unleashed Operation Typhoon on 2 October, and the panzers captured huge numbers of Soviet soldiers in encirclements near Bryansk and Vyazma.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 30–37"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The autumn mud slowed the German formations to a crawl on the approaches to Moscow, and they halted.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 40–43"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "In mid-November the panzers attempted a final pincer attack; the northern pincer came within twelve miles of the city, and German officers could see the Kremlin.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On 29 November the Third and Fourth Panzer Groups met elements of the Soviet First Shock and Twentieth Armies at Yakhroma, Ziemke and Bauer write.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 60"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "On 2 December a German reconnaissance unit came within five miles of Moscow, the limit of the advance.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 60–68"
+              }
+            ]
+          },
+          {
+            "text": "On 5 December the Soviets launched a surprise counter-offensive, and Army Group Centre was pushed back up to a hundred and fifty miles.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 69–87"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Bock, supported by the army command and Hitler, chose to press on toward Moscow in November rather than halt for the winter, believing the Soviets to be on the verge of collapse. Stalin's decision to stay in the capital steadied its defence. When the counteroffensive came, Hitler called for every foot of ground to be held, dismissed generals who advised withdrawal, Guderian among them, and replaced the army's commander-in-chief, Walther von Brauchitsch, with himself. Ziemke and Bauer record that on 1 December Bock told the army command that the belief in a Soviet collapse had proved a fantasy and that the offensive had lost all sense and purpose, yet he kept attacking for several more days. Zhukov's plan of 30 November aimed first at removing the immediate threat to Moscow. On 16 December Hitler told Bock there was only one correct decision, not to go a step back, and the written order demanded fanatical resistance; Bock went on leave and handed over to Kluge, and Hitler accepted Brauchitsch's resignation on 19 December and took command of the army himself.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "On 1 December Bock reported that the belief in a Soviet collapse had proved a fantasy and that the offensive had lost all sense and purpose, Ziemke and Bauer write.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 61"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "When the counter-offensive came, Hitler called for every foot of ground to be held and sacked Guderian and other generals who advised withdrawal.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 69–87"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 4
+            "text": "Brauchitsch had already decided to resign, Ziemke and Bauer write, and Hitler dismissed him and appointed himself in his place.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 78"
+              },
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The German advance ran out of strength on the approaches to the city in early December, exhausted, frozen and short of supplies, while Soviet reserves had arrived. The counteroffensive of 5–6 December, launched against an enemy that believed the Soviets had nothing left, turned the German failure into a defeat. Ziemke and Bauer judge that, even without the eight armies still in reserve, the Soviet forces facing Army Group Centre on 5 December were relatively stronger than in October, while the Germans had not replaced their losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "Ziemke and Bauer judge that even without the reserve armies the Soviet forces facing Army Group Centre were relatively stronger on 5 December than in October.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The delay gave the Soviets time to bring in reinforcements, the Imperial War Museums write, and when Typhoon resumed it was too late.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Moscow held, and the Germans lost their chance of a quick victory. The Red Army failed to encircle and destroy the attackers but drove them back from the capital, and the line was stabilised only after weeks east of Smolensk. Both sides suffered very heavy losses.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 2
+            "text": "Moscow held, and the mission of destroying Soviet fighting power and forcing a capitulation was not achieved.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The defeat ended German hopes of winning the war in the east in one campaign. In 1942 Germany turned to a new offensive toward Stalingrad and the Caucasus. Behind the front the war of annihilation went on: the shootings of Jews by the Einsatzgruppen and the mass deaths of Soviet prisoners of war continued through the battle. Soviet assessments of the general offensive that Stalin ordered in January 1942 differ: Zhukov regarded it as a mistake born of the optimism that the success at Moscow had given Stalin, and the Soviet official history concluded that the Red Army lacked the reserves and arms to support offensives on every front.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Behind the front the war of annihilation went on, the Holocaust Encyclopedia writes, with the Einsatzgruppen shooting Jews and Communist officials.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Red Army struck back in the winter, and the Soviet general offensive of January 1942 followed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 88–104"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An offensive that continues past its culmination point, with exhausted troops at the end of long supply lines and without winter equipment, invites a counterstroke. A defender who can keep raising reserves and commit them at the right moment can turn a near-defeat into a victory. Intelligence failures, such as the German belief that the Soviets had no reserves left, compound the error.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "An offensive that continues past its culmination point, with exhausted troops at the end of long supply lines and without winter equipment, invites a counterstroke.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 61"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "German intelligence failures, the Imperial War Museums write, played a large part on several levels.",
+            "refs": [
+              {
+                "source": 2
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources weigh weather and Soviet resistance differently. Britannica stresses the mud, the severe winter and the lack of winter clothing, together with the steady arrival of fresh Soviet divisions; the Imperial War Museums rank Soviet resistance and German intelligence failures as the most important causes. The sources date the battle differently, from 30 September or 2 October, and the counteroffensive to 5 or 6 December; their loss figures are given as wide ranges. Ziemke and Bauer write that the spy Richard Sorge apparently gave enough information on Japanese plans for some forces to begin moving west before June, and that through him Stalin knew of Japan's decision of 30 June 1941 to keep its neutrality treaty; by the autumn Stalin was moving more troops from the east. On the weather, they report that the Germans believed Zhukov timed the counteroffensive to the cold, while Soviet accounts deny it; they judge the link coincidental up to 4 December and more likely thereafter. They also show how the Soviet figures for the strength of the two sides changed between postwar histories and do not bear out the claim of Soviet numerical inferiority. In their account the panzer spearheads north of the city stopped near Krasnaya Polyana, twelve miles from Moscow; the 8 kilometres reached on 2 December refers to a reconnaissance unit. Their dating of the counteroffensive, Kalinin Front on 5 December and West Front on the 6th, explains why the sources give either day.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The Imperial War Museums rank poor strategic planning and German intelligence failures among the main causes, while Ziemke and Bauer, from German and Soviet records, stress the growing relative strength of the Soviet forces.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "p. 67"
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 1
-          },
-          {
-            "source": 4
+            "text": "The sources date the counter-offensive to 5 or 6 December.",
+            "refs": [
+              {
+                "source": 2
+              },
+              {
+                "source": 4,
+                "locator": "pp. 69–87"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "John Swift's Britannica article gives the battle's dates, the weather, Stalin's decision and the counteroffensive. Britannica's article on Barbarossa gives Bock's decision and Zhukov's command. The Imperial War Museums give Operation Typhoon, the final attacks, the counteroffensive and its consequences. The Holocaust Encyclopedia gives the German lack of winter preparation and the war of annihilation. Ziemke and Bauer's volume in the Army Historical Series gives the Soviet reserves and Sorge, the November crisis, the German and Soviet decisions, the timing of the counteroffensive and Hitler's stand-fast order.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Ziemke and Bauer’s volume in the Army Historical Series gives the Orsha conference, the Soviet reserves, Bock’s report and the counter-offensive, and the Imperial War Museums the campaign and why it failed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 40–87"
+              },
+              {
+                "source": 2
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Holocaust Encyclopedia gives the war of annihilation behind the front.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       }
@@ -4445,236 +5697,415 @@
         "title": "U-Boote der Kriegsmarine im Zweiten Weltkrieg (research guide, in German)",
         "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/u-boote-der-kriegsmarine-im-zweiten-weltkrieg/",
         "publisher": "Bundesarchiv (German Federal Archives)"
+      },
+      {
+        "title": "S. W. Roskill, The War at Sea, 1939–1945, vol. II: The Period of Balance (London: HMSO, 1956) (History of the Second World War, United Kingdom Military Series)",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/index.html",
+        "publisher": "HyperWar (ibiblio)"
       }
     ],
     "sections": [
       {
         "title": "Historical background",
-        "text": "Britain depended on supplies from North America and the Empire carried across the Atlantic in merchant ships, which German submarines (U-boats) and surface warships could attack. The German navy had begun building a modern U-boat arm in 1936, and the German Historical Museum's LeMO notes that its task under Karl Dönitz was to sink the convoys carrying supplies and war material to Britain, but a total blockade was never achieved. The first Atlantic convoy sailed on 2 September 1939. After the fall of France in June 1940 the U-boats gained bases on the French Atlantic coast, and from August 1940, when unrestricted submarine warfare was declared in the waters around the British Isles as part of the plans to invade England, British shipping losses became heavy. Churchill coined the name the Battle of the Atlantic in March 1941.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Britain depended on supplies from North America and the Empire carried in merchant ships, which German submarines and warships could attack, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "LeMO writes that the German navy began building a modern U-boat arm in the mid-thirties, whose main task under Karl Dönitz was to sink the convoys supplying Britain, though a total blockade was never achieved.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The fall of France gave the U-boats bases on the Atlantic coast, and Churchill coined the phrase ‘Battle of the Atlantic’ to echo the Battle of Britain.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "For the Allies the battle meant blockading the Axis, securing their own sea movements and being able to project military power across the ocean; Churchill saw it as Germany's best chance to defeat the Western powers. Any invasion of Europe depended on carrying troops and supplies across the Atlantic. When the United States entered the war, U-boats sank many unescorted ships off its east coast in early 1942 until convoys were introduced.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "When the United States entered the war, U-boats were sent at once to attack shipping off its east coast, and the first months of the next year were what the Germans called the Second Happy Time, the Naval History and Heritage Command writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 91–113"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Cox writes that the period cost the Allies more lives, and many more ships, than Pearl Harbor.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Grand Admiral Karl Dönitz, commander of the U-boat arm and later of the whole German navy, aimed to frustrate the Allied use of the Atlantic by sinking merchant shipping. The Allies aimed to deliver their convoys safely and, increasingly, to destroy the U-boats attacking them.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The U-boats’ main task, LeMO writes, was to sink enemy convoys and cut off the supply of goods and war material to Britain.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The Allies grouped merchant ships into convoys escorted by warships and, where possible, aircraft.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Atlantic covers more than 100 million square kilometres, so that a convoy was hard to find. In the mid-Atlantic, beyond the reach of most land-based aircraft, lay the air gap where convoys had no air cover and were most vulnerable. U-boats returning to the French bases had to cross the Bay of Biscay.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The Atlantic covers over a hundred million square kilometres, so that finding a convoy was harder than finding a single ship, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The mid-Atlantic gap, where convoys had no air cover, was shrinking by late 1942 as longer-range aircraft came into service, Cox writes.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "p. 373"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The Allies grouped merchant ships into convoys escorted by warships and, where possible, aircraft; British, Canadian and, from 1941, American navies and air forces shared the escort of the North Atlantic. Dönitz, head of the U-boat arm since 1936, directed his U-boats by radio from his headquarters, assembling them into groups, the wolf packs, on patrol lines across the convoy routes. The Bundesarchiv's guide shows how his operations staff directed the boats in the North Sea, the Atlantic and the Indian Ocean from successive headquarters, at Kernevel near Lorient from 1940 to 1942, then Paris, Berlin and, from 1943, Bernau near Berlin. LeMO adds that the navy had no reconnaissance aircraft of its own, so the boats had to find their targets by forming a patrol line, and that once a group attacked, each commander had full freedom of action. Both sides fought a war of intelligence: German code-breakers read British convoy codes from 1941 into 1943, while the British read naval Enigma traffic until a fourth rotor was added in February 1942.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Dönitz commanded the U-boats from before the war and directed them in the North Sea, the Atlantic and the Indian Ocean through his operations staff, the Bundesarchiv records.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "LeMO writes that the navy had no reconnaissance aircraft of its own, so the boats formed a patrol line, about twelve gathering in an area and attacking together with each commander free to act.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Raeder resigned in January 1943 and Hitler appointed Dönitz to command the navy, Roskill writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 354"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "By May 1941 a fully escorted transatlantic convoy system was in place, and the loss of the battleship Bismarck that month ended German surface raids. The expansion of convoys in the western hemisphere forced the U-boats back into the mid-Atlantic by late 1942, where the battle reached its climax.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "The first Atlantic convoy sailed on 2 September 1939, and the loss of the Bismarck in May 1941 ended surface raids, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "pp. 91–113"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 1
+            "text": "Intelligence successes allowed the Allies to route convoys away from danger, and losses fell.",
+            "refs": [
+              {
+                "source": 0
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "From January to July 1942, LeMO writes, the U-boats operating off the American east coast, where coastal defences were weak, had the most successful period of the war, sinking ships even off New York and the mouth of the Mississippi. The crisis peaked in March 1943, when the Allies again lost the ability to read U-boat signals for a time and U-boats sank great numbers of ships in a few weeks. By then decisions of the Casablanca Conference had begun to push naval and air reinforcements into the North Atlantic. In April and May improving weather, very-long-range Liberator aircraft that closed the air gap, escort carriers, roving support groups, centimetric radar, high-frequency direction-finding and new weapons such as the Hedgehog and an air-dropped homing torpedo came together. In early May the escorts of convoy ONS-5 beat off repeated attacks. U-boat losses became unsustainable, and on 24 May Dönitz withdrew his U-boats from the North Atlantic, while ordering the war to continue in the South Atlantic and the Indian Ocean. Renewed attacks with acoustic torpedoes in the autumn failed, and for the rest of the war the Allies controlled the Atlantic sea-lanes.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "LeMO writes that between January and July 1942 the U-boats off the American east coast, where coastal defences were weak, had their most successful period of the war.",
+            "refs": [
+              {
+                "source": 3
+              },
+              {
+                "source": 5,
+                "locator": "pp. 91–113"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The naval Enigma gained a fourth rotor in February 1942, Cox writes, and convoy losses in the second half of that year were three times those of the same period of 1941.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 199–218"
+              }
+            ]
           },
           {
-            "source": 0
+            "text": "The peak of the convoy battles came in March 1943, when Cox puts the U-boats’ sinkings at 567,000 tons.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 5,
+                "locator": "pp. 351–382"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "On 29 April the U-boats made contact with convoy ONS 5, whose surface escorts inflicted grave losses on an exceptionally strong concentration of attackers, Roskill writes.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 373–375"
+              }
+            ]
+          },
+          {
+            "text": "The U-boats lost forty-one boats during May, and Dönitz declared the withdrawal from the convoy routes only temporary.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 377"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "The Allied decision to give anti-submarine production top priority, and the decisions at Casablanca to reinforce the North Atlantic, provided the ships, aircraft and escort carriers that turned the battle. Dönitz's central control of the wolf packs by radio, which the Germans believed secure, exposed them to direction-finding even when their codes could not be read. His recall order of 24 May accepted that his losses were no longer matched by sinkings.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The anti-submarine production effort was given top priority, and in time American shipyards were producing far more than the Germans could sink, Cox writes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Dönitz’s close radio control of the wolf packs exposed them to direction-finding even when their messages could not be read, the Naval History and Heritage Command notes.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "May 1943, known as Black May, was the turning point: U-boat losses rose sharply while sinkings fell. The Naval History and Heritage Command notes that by then American shipyards were producing far more ships than the Germans could sink, while the Germans were losing more submarines than they could replace.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Cox writes that many factors caused the turn of that May and that none alone was decisive: air power, escort carriers and the Very Long Range Liberators that closed the gap, sheer numbers, new weapons and better tactics.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 0
+            "text": "Roskill records that the air gap had narrowed sharply by the time of the decisive convoy battles of that spring.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "p. 373"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The U-boats never regained the initiative and were almost constantly on the defensive from the autumn of 1943; LeMO calls the continued campaign increasingly hopeless and notes that most of the U-boats lost in the war were sunk after May 1943. Shipping losses fell sharply, and supplies and troops crossed to Britain for the invasion of 1944.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2
+            "text": "The introduction of aircraft carriers, Very Long Range aircraft and support groups eventually defeated the U-boats at the end of May 1943, the Imperial War Museums write.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 5,
+                "locator": "p. 377"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 0
-          },
-          {
-            "source": 3
+            "text": "LeMO calls the continuing U-boat war increasingly hopeless and notes that most of the German U-boats lost in the war went down after that spring.",
+            "refs": [
+              {
+                "source": 3
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The Atlantic was the longest campaign of the war, from September 1939 to May 1945. Victory there, with the opening of the Mediterranean to through traffic, brought significant reductions in shipping losses and allowed the build-up for the invasion of Normandy. The Naval History and Heritage Command also notes the importance of the Arctic convoys to the Soviet Union, which came at a critical time.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "The Germans did not resume a concerted campaign in the Atlantic until the autumn, Cox writes, and from then on they were almost constantly on the defensive.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Cox also stresses the Arctic convoys, whose supplies reached the Soviet Union at a critical time.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Success in a campaign against shipping is measured in ships delivered and ships built, not only in submarines sunk. Technology, intelligence, numbers and tactics improved by experience and scientific analysis combined to turn the battle; none alone was decisive. A side that believes its communications secure may expose itself in ways it does not suspect.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Success against shipping is measured in ships delivered and ships built, not only in submarines sunk, and technology, intelligence, numbers and tactics together turned the battle.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "A side that believes its communications secure may expose itself in ways it does not suspect.",
+            "refs": [
+              {
+                "source": 1
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The relative weight of code-breaking against technology, air power and industry is debated. The Naval History and Heritage Command argues that no single factor was decisive and that Allied intelligence against the U-boats was at its weakest during the turning point of May 1943; Britannica lists the repenetration of the U-boat codes among the causes of the May defeat. The German Historical Museum's account explains the turn by the closing of the air gap with long-range bombers and escort carriers and by radar and sonar, and does not mention code-breaking at all. The Naval History and Heritage Command also warns that statistics for the battle should be treated with caution because sources count them differently; LeMO's figures for boats, ships and men are not used. The Bundesarchiv notes that the records of the U-boat command survive at its military archive in Freiburg and that only a few have been digitised.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 1
+            "text": "Cox argues that Allied intelligence against the U-boats was at its weakest at the turning point that May, while LeMO explains the turn by the closing of the air gap and by radar and sonar without mentioning code-breaking.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Cox warns that statistics for the battle should be taken with caution, since sources count them differently, and LeMO’s figures are not used.",
+            "refs": [
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              }
+            ]
           },
           {
-            "source": 0
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Bundesarchiv notes that the records of the U-boat command survive at its military archive in Freiburg and that only a few have been digitised.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Imperial War Museums give the convoy system and the course of the battle to May 1943. Samuel J. Cox's account for the Naval History and Heritage Command gives the intelligence war, the technologies, the production race and Dönitz's withdrawal. Thomas A. Hughes and Marc Milner's Britannica article gives the phases of the whole battle and its strategic importance. Arnulf Scriba's article for the German Historical Museum's LeMO and the Bundesarchiv's research guide, both in German, give the German side: the U-boat arm's aims, its tactics and the organisation and headquarters of Dönitz's command.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Roskill’s British naval history gives the campaign in American waters, the convoy battles of 1942 and the triumph of the escorts in 1943.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "pp. 91–382"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The Imperial War Museums give the convoy system, Samuel J. Cox’s account for the Naval History and Heritage Command the intelligence war and the production race, and LeMO and the Bundesarchiv, in German, the German side.",
+            "refs": [
+              {
+                "source": 0
+              },
+              {
+                "source": 1
+              },
+              {
+                "source": 3
+              },
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }

@@ -7434,246 +7434,574 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "In the first week of July 1940, a month after Italy entered the war, Italian forces took the Sudanese frontier posts of Kassala, Gallabat and Kurmuk. Playfair writes that by the end of August the British had lost these posts, British Somaliland and Moyale on the Kenya border, while the Patriot movement against Italian rule was gaining strength inside Ethiopia. In September the 5th Indian Division and a squadron of tanks began to reach the Sudan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "In the first week of July 1940, a month after Italy entered the war, Italian forces took the Sudanese frontier posts of Kassala, Gallabat and Kurmuk.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 25"
+              },
+              {
+                "source": 1,
+                "locator": "p. 391"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Playfair writes that by the end of August the British had lost these posts, while the Patriot movement against Italian rule was gaining strength inside Ethiopia, and the Indian history adds Moyale and British Somaliland.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 391"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 25–26"
+              }
+            ]
+          },
+          {
+            "text": "A squadron of the 6th Royal Tank Regiment arrived in early September and the 5th Indian Division, less a brigade, in the second half of that month.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 26"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Wavell ordered step-by-step action on the Sudan front, not a general offensive. At a meeting in Khartoum beginning on 28 October, the day Italy attacked Greece, the Secretary of State for War, Anthony Eden, proposed that Gallabat should be attacked early in November and Kassala early in January. Retaking the frontier posts would open an entry into Ethiopia through which to foster the revolt. The 1942 Ministry of Information account calls Gallabat the gate of the Abyssinian rebellion and of the province of Amhara, whose capital was Gondar.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Wavell ordered step-by-step action on the Sudan front, not a general offensive.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 392"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "At a meeting in Khartoum beginning on 28 October, the Secretary of State for War, Anthony Eden, proposed that Gallabat should be attacked early in November and Kassala early in January.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 392"
+              },
+              {
+                "source": 0,
+                "locator": "p. 31"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The capture of Gallabat had made it harder for the British to reach the Patriots in Gojjam, the Indian history notes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 25"
+              }
+            ]
+          },
+          {
+            "text": "The 1942 Ministry of Information account calls Gallabat the gate of the Abyssinian rebellion and of the province of Amhara, whose capital was Gondar.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "On Wavell's instructions Major-General Heath of the 5th Indian Division planned an attack by the 10th Indian Infantry Brigade under Brigadier W. J. Slim, with a squadron of the 6th Royal Tank Regiment. In a first phase the 3rd Royal Garhwal Rifles, led by the tanks, were to take Gallabat Fort and if possible win a bridgehead over the dry river bed beyond it; in a second phase the 1st Essex were to attack Metemma. The aim, as the 1942 account puts it, was to break Metemma and open the caravan routes into Gojjam to support the Patriots.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "On Wavell’s instructions Major-General Heath of the 5th Indian Division planned an attack by the 10th Indian Infantry Brigade under Brigadier W. J. Slim, with a squadron of the 6th Royal Tank Regiment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 31–32"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 397–398"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "In a first phase the 3rd Royal Garhwal Rifles, led by the tanks, were to take Gallabat Fort; in a second phase the 1st Essex were to attack Metemma.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 32–33"
+              },
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1942 account says the Italian purpose was partly to deny the British the caravan routes past Metemma into Gojjam.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 25"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Gallabat Fort stood on a ridge on the Sudanese side of a dry river bed with steep banks, the Boundary Khor, which marked the frontier; the post and village of Metemma lay beyond it. Clearings had been burnt round the fort for a field of fire. The ground was open, rocky and hard, with long grass that hid boulders and mines, and there was little cover from the air.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Gallabat Fort stood on the Sudanese side of a dry river bed with steep banks, which marked the frontier, and the post and village of Metemma lay beyond it.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 33–34"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The ground was open and rocky, with long grass that hid boulders and mines, and there was no cover from the air.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Slim's brigade combined one British and two Indian battalions, as each brigade of the 5th Indian Division then did, with field artillery and a squadron of cruiser and light tanks. Both Italian posts had good field defences: Gallabat was held by a colonial battalion and Metemma by two more colonial battalions and irregular bande, with pack artillery and anti-tank weapons. The 1942 account names the Italian commander at Gallabat–Metemma as Lieutenant-Colonel Castagnola and the commander at Gondar, who promised him air support, as General Martini. Only a few bombers, fighters and army co-operation aircraft of the Royal Air Force were available, flying from temporary strips, against Italian fighters and bombers within range of the area.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Slim’s brigade comprised the 1st Essex, the 4th Baluch and the 3rd Royal Garhwal Rifles, with B Squadron of the 6th Royal Tank Regiment.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 32"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "Both Italian posts had good field defences: Gallabat was held by a colonial battalion and Metemma by two more colonial battalions and bande, with some pack artillery and anti-tank weapons.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              },
+              {
+                "source": 0,
+                "locator": "p. 32"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1942 account names the Italian commander at Gallabat–Metemma as Lieutenant-Colonel Castagnola and the commander at Gondar as General Martini.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 26–27"
+              }
+            ]
+          },
+          {
+            "text": "Six Wellesleys, nine Gladiators and army co-operation aircraft, flying from temporary strips, faced about seventeen Italian fighters and thirty-two bombers thought to be within range, Playfair writes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The attack was planned for 8 November, but reports at the end of October of Italian reinforcements moving up from Gondar brought it forward to 6 November. The 4th Baluch held the outpost line and stayed in reserve. The 1942 account says that the brigade assembled within a mile or two of the Italian lines without the Italian commander learning of it. Rain on the evening of 5 November made the forward landing ground unusable until mid-morning on the 6th.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The 4th Baluch held the outpost line before the attack and stayed in brigade reserve throughout.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The 1942 account says that the brigade assembled within a mile or two of the Italian lines without the Italian commander learning of it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 26–27"
+              }
+            ]
+          },
+          {
+            "text": "Rain on the evening of 5 November made the forward landing ground at Saraf Said unusable until nine the next morning.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Air and artillery bombardment opened at 5.30 on 6 November, and at 6.15 the Garhwalis attacked behind the tanks. The tanks failed to break the stockade, but two riflemen cut the wire and the fort was overrun by about 7.30; an Italian counter-attack towards the river bed was repulsed. By then most of the tanks were out of action. From mid-morning Italian bombers, with their fighters in command of the air, attacked the fort repeatedly; there was little cover and no anti-aircraft guns. The bombing continued on 7 November, and Slim withdrew from the fort to less exposed ground; Wavell's despatch says that artillery fire then made Metemma untenable for the Italians, though it could not be occupied. The Italians withdrew from Gallabat and Metemma towards Gondar on the night of 31 January 1941.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The attack began early on 6 November, and the Garhwalis attacked behind the tanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 33"
+              },
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "The tanks failed to break the stockade of Dog’s Head, but two riflemen cut the wire and the fort was overrun; an Italian counter-attack toward the river bed was repulsed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 33–34"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "By then four of the six cruisers and five of the six light tanks were out of action, mainly through mines and boulders, Playfair writes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The British fighters were quickly shot down, and the troops were then bombed deliberately and accurately in the open, Gallabat Fort itself most heavily.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
+          },
+          {
+            "text": "The bombing went on the next morning, and that afternoon Slim decided to withdraw to less exposed ground about three miles west of Gallabat, which was done without interference.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 399"
+              },
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
+          },
+          {
+            "text": "Wavell’s despatch says that British artillery afterwards made Metemma untenable for the Italians, though it could not be occupied.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3532"
+              }
+            ]
+          },
+          {
+            "text": "The Italians stood at Gallabat until the night of 31 January 1941, when they withdrew toward Gondar, pursued by a detachment of the 9th Indian Infantry Brigade.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 401"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "With only one cruiser tank still running and the wire round Metemma intact, Slim decided on 6 November not to go on with the attack on Metemma and to consolidate the ground gained; Playfair describes the attack as postponed until the tanks could be repaired. The next day, with the tank workshop vehicle destroyed, no hope of repairs and the bombing continuing, Slim decided to evacuate Gallabat and withdraw to positions within artillery range of Metemma. Playfair places the decision in the afternoon of 7 November and the new position about three miles west of Gallabat; the withdrawal was not interfered with.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "With only one cruiser tank running and the wire round Metemma intact, the attack on Metemma was postponed until the tanks could be repaired.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 34"
+              },
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "The lorry carrying the spare parts for the tanks was destroyed, which put off any renewal of the attack, Playfair writes.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 398–399"
+              }
+            ]
+          },
+          {
+            "text": "On 7 November, with no hope of improvement and the bombing continuing, Slim decided to evacuate Gallabat.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              },
+              {
+                "source": 1,
+                "locator": "p. 399"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of the tanks and the loss of the air decided the action. The Indian official history names the mechanical breakdown of the tanks and Italian air superiority as the two reasons for failure; Playfair says the tanks were disabled mainly by mines and boulders in the grass, and that the British fighters, inferior to the Italian ones, were shot down early. On the afternoon of 6 November the casualties of the bombing caused confusion, and elements in the rear began to withdraw without orders before the situation was brought under control.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The Indian official history names the breakdown of the tanks and Italian air superiority as the two reasons for failure.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "By the middle of the afternoon of 6 November the casualties of the bombing caused some demoralisation, and elements in the rear began to withdraw before the situation was brought under control.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 398–399"
+              },
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Gallabat was taken but not held, and Metemma was not attacked. Playfair states plainly that the operation failed of its object; Wavell's despatch calls it a minor attack and a partially successful action. The Indian official history judges the results disappointing, though losses were inflicted on the Italians.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Gallabat was taken but not held, and Metemma was not attacked.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              },
+              {
+                "source": 1,
+                "locator": "p. 399"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Playfair states plainly that the operation failed of its object; Wavell’s despatch calls it a minor attack and a partially successful action.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 393"
+              },
+              {
+                "source": 2,
+                "locator": "p. 3528"
+              },
+              {
+                "source": 2,
+                "locator": "p. 3531"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The Indian official history judges the results rather disappointing, though losses were inflicted on the Italians and the Patriots were encouraged.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Wavell decided in early December to keep up the pressure at Gallabat without large-scale operations there and to make Kassala the main attack. Patrolling in November and December gave the 5th Indian Division the upper hand in no man's land and led the Italians to overestimate its strength. Playfair and the 1942 account agree that the attack encouraged the Patriots, who saw Italian posts attacked with modern weapons. When the Italians withdrew at the end of January, a detachment of the 9th Indian Infantry Brigade followed them towards Gondar.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "At a conference on 2 December Wavell set the policy of keeping up pressure at Gallabat without large-scale operations, and preparing to take the Kassala triangle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 3531"
+              },
+              {
+                "source": 1,
+                "locator": "p. 393"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The 5th Indian Division’s patrolling in November and December let it dominate the area, and the Italian intelligence could not assess its strength correctly.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 35–36"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. III"
-          },
-          {
-            "source": 3
+            "text": "Playfair writes that the effect on the Patriots was on the whole good, since they saw the Italians attacked with modern weapons.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 399"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Taking an objective is not the same as being able to hold it: a position won in the open could not be kept once the enemy controlled the air and the attackers had no anti-aircraft defence. An attack that depended on a few tanks to break wire failed when the tanks broke down and there were no spares or reserves. The Indian official history draws the lesson that all forward troops needed protection against air attack.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "Taking an objective is not the same as being able to hold it: a position won in the open could not be kept once the enemy controlled the air.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 398–399"
+              },
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "The Indian official history draws the lesson that all forward troops needed protection against air attack.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources differ on why the tanks failed (mechanical causes, or mines and boulders), on the losses on both sides, which are not given here, and on the result: the 1942 account says the action was fought to a standstill but served its purpose, Wavell's despatch calls it partially successful, and Playfair says it failed. The 1942 account was wartime official publicity and its detail of the Italian side, including the commanders' names, is not confirmed by the other sources read. None of the sources describes the action from Italian records, and none names the unit that began to withdraw without orders.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The sources differ on why the tanks failed, mechanical causes in the Indian history and mines and boulders in Playfair.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 35"
+              },
+              {
+                "source": 1,
+                "locator": "p. 398"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "They differ on the result: the 1942 account says the action was fought to a standstill but served its purpose, Wavell’s despatch calls it partially successful, and Playfair says it failed.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 26"
+              },
+              {
+                "source": 2,
+                "locator": "p. 3531"
+              },
+              {
+                "source": 1,
+                "locator": "p. 393"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The 1942 account was wartime official publicity, and its detail of the Italian side is not confirmed by the other sources read.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 26–27"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "The Indian official history, written from the war diaries, gives the plan, the forces, the attack hour by hour and the decisions. Playfair's British official history gives the strategic setting, the air situation and the result. Wavell's despatch gives the commander-in-chief's view of the action and the policy that followed. The Ministry of Information's 1942 account gives a vivid narrative, with Italian names, written as wartime publicity.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. III"
+            "text": "The Indian official history, written from the war diaries, gives the plan, the forces and the attack hour by hour.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 31–36"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. XXI"
+            "text": "Playfair’s British official history gives the strategic setting, the air situation and the result, and Wavell’s despatch the commander-in-chief’s view.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 391–401"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 3528–3532"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "The Ministry of Information’s 1942 account gives a vivid narrative, with Italian names, written as wartime publicity.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 25–27"
+              }
+            ]
           }
         ]
       }
@@ -7764,237 +8092,601 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After invading southern Burma, the Japanese Fifteenth Army occupied Rangoon on 8 March 1942; the weekly Shashin Shuho put its troops entering the city on the cover of its issue of 1 April. Kirby describes the first air raids on Rangoon in December 1941 as starting a general exodus: the city's large Indian population set out to reach India overland. Alexander, who arrived to command the Army in Burma on 5 March, asked India for a corps commander, and Lieutenant-General W. J. Slim took command of the new Burma Corps on 19 March.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 4
+            "text": "After invading southern Burma, the Japanese Fifteenth Army occupied Rangoon on 8 March 1942, and the weekly Shashin Shuho put its troops entering the city on the cover of its issue of 1 April.",
+            "refs": [
+              {
+                "source": 4
+              },
+              {
+                "source": 0,
+                "locator": "pp. 81–104"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. IX"
+            "text": "Kirby describes the first air raids on Rangoon in December 1941 as starting a general exodus of the city’s large Indian population, which set out for India overland.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 24"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Alexander, paras. 19–23"
+            "text": "Alexander, who arrived to command the Army in Burma on 5 March, asked India for a corps commander, and Lieutenant-General W. J. Slim took over the new Burma Corps on 19 March.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1698"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 146–148"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "After Rangoon the defence was meant to cover the road to China, the new base around Mandalay and the oilfields at Yenangyaung, on which the Allied forces depended for fuel. Chinese armies under Stilwell held the Sittang valley, but Kirby writes that Chiang Kai-shek was never prepared to commit them wholeheartedly to Burma, and Newell that he distrusted British motives and would fight there only long enough to keep the supply line open. The Japanese, with more divisions than the Allies had estimated, planned to advance north on three axes and fight the decisive battle for Mandalay by the middle of May. Kirby judges that most Burmese were neither pro-British nor pro-Japanese, though many helped the invader once he seemed to be winning; Newell writes that sympathetic Burmese gave the Japanese detailed information on Allied movements.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. IX, XII"
+            "text": "After Rangoon the defence was meant to cover the road to China, the base around Mandalay and the oilfields at Yenangyaung.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 145–146"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Chinese armies under Stilwell held the Sittang valley, but Kirby writes that Chiang Kai-shek was never prepared to commit them wholeheartedly to Burma, and Newell that he distrusted British motives.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 214"
+              },
+              {
+                "source": 3,
+                "locator": "p. 16"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. I"
+            "text": "The Japanese planned to advance north and fight the decisive battle for Mandalay by the middle of May.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 145–146"
+              }
+            ]
+          },
+          {
+            "text": "Kirby judges that most Burmese were neither pro-British nor pro-Japanese, and Newell writes that sympathetic Burmese gave the Japanese detailed information on Allied movements.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 6"
+              },
+              {
+                "source": 3,
+                "locator": "p. 18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Burma Corps was to hold the Irrawaddy valley and the oilfields while the Chinese held the Sittang valley, the two fronts separated by the Pegu Yomas. When central Burma could no longer be held, Alexander decided, and told Slim on 26 April, that his main object must be the defence of India: as much of the army as possible was to be brought out for reorganization, keeping touch with the Chinese and a position from which to re-enter Burma.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "Burma Corps at Prome on the Irrawaddy and the Chinese at Toungoo on the Sittang were to hold the two valleys, Newell writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 16–17"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "On 26 April Alexander gave Slim a letter embodying his plan: to get as much as possible of the force back to India so that it could be reorganised.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1704"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 180–182"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The Irrawaddy valley north of Prome was dry and very hot in April; water was scarce, and the chaungs, stream beds running down to the river, gave the defensive lines; the Pin Chaung, north of Yenangyaung, had a single ford usable by wheeled traffic. North of Mandalay the only route for the army was a narrow sandy track from Yeu to Shwegyin on the Chindwin, through innumerable chaungs and over flimsy bridges, and from there by river steamer to Kalewa and on through the malarial Kabaw valley to Tamu. The monsoon, due in mid-May, would turn the tracks to quagmires.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. X, XII"
+            "text": "The Pin Chaung, north of Yenangyaung, was believed to be the only suitable exit for motor transport in the area.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 125"
+              },
+              {
+                "source": 0,
+                "locator": "p. 165"
+              }
+            ]
+          },
+          {
+            "text": "North of Mandalay the army’s route ran by a track from Yeu to Shwegyin on the Chindwin, then by river to Kalewa and through the malarial Kabaw valley to Tamu.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 199–202"
+              },
+              {
+                "source": 0,
+                "locator": "p. 210"
+              }
+            ]
+          },
+          {
+            "text": "The monsoon, due in mid-May, would turn the tracks to quagmires.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 182"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1707"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Burma Corps comprised the 1st Burma Division under Bruce Scott, the 17th Indian Division under Cowan and the 7th Armoured Brigade; its staff and signals had to be found in Burma and it was never fully staffed. Stilwell commanded the Chinese Fifth and Sixth Armies under the Generalissimo's restrictions, and Lieutenant-General Sun Li-jen's 38th Division was placed under Slim's command in April. Iida's Fifteenth Army had four divisions. After the Japanese destroyed many Allied aircraft at Magwe on 22 March, the remaining air forces left Burma, and the Japanese had the air almost to themselves.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. IX–X"
+            "text": "Burma Corps comprised the 1st Burma Division under Bruce Scott, the 17th Indian Division under Cowan and the 7th Armoured Brigade, and its staff and signals were never complete.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 148"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1703"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Stilwell commanded the Chinese Fifth and Sixth Armies, and Major-General Sun Li-jen’s 38th Division came under Slim in April.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 13"
+              },
+              {
+                "source": 2,
+                "locator": "p. 125"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1703"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "After the Japanese struck the airfield at Magwe in March the remaining Allied air forces left Burma, and the Japanese had virtually unlimited air reconnaissance, Newell writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 149–151"
+              },
+              {
+                "source": 3,
+                "locator": "p. 18"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On 19 March the corps was gathering in the Irrawaddy valley around Prome, with the 1st Burma Division coming across from the Sittang after relief by the Chinese 200th Division. The Chinese 200th Division held Toungoo, in the Sittang valley, unsupported; Newell calls its stand the longest defensive action of any Allied force in the campaign. Japanese road blocks and the action at Shwedaung at the end of March made Prome untenable, and on 1 April Alexander, with Wavell's approval, ordered Burma Corps back to the Allanmyo area.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. IX–X"
+            "text": "On 19 March the corps was gathering in the Irrawaddy valley around Prome.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 148"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The Chinese 200th Division held Toungoo for twelve days against repeated assaults, the longest defensive action of any Allied force in the campaign, Newell writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 18"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 154–157"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Japanese road blocks and the action at Shwedaung made Prome untenable, and on 1 April Burma Corps was ordered back toward Allanmyo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 158–160"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "In April the corps fell back up the Irrawaddy towards Magwe while the Japanese 33rd Division worked round its flanks. On 15 April Slim gave the signal to destroy the Yenangyaung oilfields. A Japanese regiment, moving unobserved, blocked the Pin Chaung ford behind the 1st Burma Division, which fought for two days in great heat without water; on 19 April it broke out to the east, abandoning its vehicles and guns, while the Chinese 38th Division attacked from the north too late to help. Lashio fell on 29 April, closing the Burma Road. Burma Corps crossed the Irrawaddy at the Ava bridge, fought at Monywa at the beginning of May, and raced the Japanese and the monsoon to the Shwegyin ferry, where the rearguard fought its last action on 10 May. The first heavy rains fell on 12 May; the rearguards reached Tamu by 19 May, and on 20 May IV Corps took command of the troops from Burma.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. X, XII"
+            "text": "In April the corps fell back up the Irrawaddy toward Magwe while the Japanese 33rd Division worked round its flanks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–167"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. IV"
+            "text": "The great Yenangyaung oilfields were burned on Slim’s order on 15 April.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 125"
+              },
+              {
+                "source": 0,
+                "locator": "p. 167"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "A Japanese force blocked the Pin Chaung behind the 1st Burma Division, which fought for two days in great heat without water and broke out on 19 April, abandoning its vehicles and guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 168–172"
+              }
+            ]
+          },
+          {
+            "text": "Lashio fell at the end of April, closing the Burma Road.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 185"
+              },
+              {
+                "source": 3,
+                "locator": "p. 21"
+              }
+            ]
+          },
+          {
+            "text": "Burma Corps crossed the Irrawaddy by the Ava bridge, fought at Monywa at the beginning of May and raced the Japanese and the monsoon to the Shwegyin ferry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 183–184"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 200–208"
+              }
+            ]
+          },
+          {
+            "text": "The rearguard reached Tamu on 19 May, and IV Corps took command of the troops from Burma.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 210"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Slim delayed the demolition of the oilfields until 15 April because the Allied armies needed petrol until the last moment. He told Bruce Scott to hold on the Yin Chaung to give the Chinese time to strike, and when the 1st Burma Division was cut off he refused Bruce Scott's request to abandon his transport and break out, because the Chinese were to attack at dawn. Kirby records that a false report of Japanese in Kyaukpadaung led corps headquarters to recall troops that had crossed the Pin Chaung, losing the last chance of opening the road. In the withdrawal Slim sent the whole of the 2nd Burma Brigade up the Myittha valley to block a Japanese thrust, a change Alexander confirmed on 28 April. Alexander was determined not to abandon the wounded or the refugees on the Yeu–Shwegyin track; at Shwegyin, with too few steamers, the guns, tanks and nearly all the vehicles were destroyed.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. X, XII"
+            "text": "Slim delayed the demolition of the oilfields to the last moment because the Allied armies needed the petrol.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 167"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. IV"
+            "text": "When the 1st Burma Division was cut off, Alexander told the corps commander that it must fight its way out and if necessary abandon its wheeled transport.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1701"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 170–171"
+              }
+            ]
+          },
+          {
+            "text": "Kirby records that a false report of Japanese in Kyaukpadaung led to the recall of troops across the Pin Chaung, losing the chance of opening the road.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 172–173"
+              }
+            ]
+          },
+          {
+            "text": "Alexander was not prepared to abandon the refugees on the road west of Yeu; at Shwegyin, with too few steamers, the guns, tanks and nearly all the vehicles were destroyed.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1707"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 206–209"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The loss of the air at Magwe left the army without reconnaissance or cover. The loss of Toungoo opened the road into the Shan States and to Lashio, so that the whole Allied defence could be turned; Kirby calls Toungoo the key to it. The Yenangyaung action cost the 1st Burma Division much of its strength and its irreplaceable transport and guns. Alexander's decision of 25 April to retreat across the Irrawaddy, and of 26 April to make the defence of India his main object, turned the campaign into a race for the Chindwin.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. X, XII"
+            "text": "The loss of the air left the army without reconnaissance or cover.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 18"
+              },
+              {
+                "source": 0,
+                "locator": "p. 151"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "The loss of Toungoo opened the road into the Shan States and to Lashio, and Kirby calls it the key to the Allied defence.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 214"
+              }
+            ]
+          },
+          {
+            "text": "The Yenangyaung action cost the 1st Burma Division much of its strength and its irreplaceable transport and guns.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 171–172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Burma was lost and China's land route was cut. Kirby writes that the Army in Burma retreated nearly a thousand miles in some three and a half months without once losing its cohesion, the longest retreat ever carried out by a British army, but that very little of its armament and equipment was brought out. Wavell's despatch names Slim, Cowan and Bruce Scott as good and resolute commanders to whose efforts it was largely due that the final withdrawal was so skilfully conducted. Stilwell, Newell records, said that they had been run out of Burma and ought to find out why and go back.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "Burma was lost and China’s land route was cut.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 210"
+              },
+              {
+                "source": 3,
+                "locator": "p. 21"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Wavell, para. 35"
+            "text": "Kirby writes that the Army in Burma retreated nearly a thousand miles without losing its cohesion, but that very little of its armament and equipment was brought out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 210"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Wavell’s despatch names Slim, Cowan and Bruce Scott among the commanders whose leadership was high.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1674"
+              }
+            ]
+          },
+          {
+            "text": "Stilwell, Newell records, said that they had been run out of Burma and ought to find out why and go back and retake it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 21"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The troops reached India exhausted, and dysentery and malaria took a heavy toll in the Kabaw valley; Kirby judges that another week east of the Chindwin might have led to complete disaster. Part of the Chinese force went back to China, but three divisions went west into India, where Stilwell began to prepare training bases. The Indian exodus left Burma without the labour and staff that had run its public services, and India had to become the base for any return.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "Kirby judges that another week east of the Chindwin might have led to complete disaster.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 210"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Part of the Chinese force went back to China, but three divisions went west into India, Newell writes, and Sun Li-jen marched his division to India.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 21"
+              },
+              {
+                "source": 0,
+                "locator": "p. 212"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Alexander, para. 90"
+            "text": "Alexander reported that the exodus of the Indian population made labour almost impossible to obtain.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1710"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "An army can lose a campaign and keep its cohesion if its commanders keep it fighting, keep it supplied on the way and accept the loss of what it cannot carry; but cohesion was bought with the abandonment of guns, tanks and transport, and the retreat's cost fell hardest on those who could not keep up. A coalition whose partners have different aims cannot fight one plan, and an army without air cover and with weak intelligence will be outflanked by an enemy who moves unobserved.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "An army can lose a campaign and keep its cohesion, but only by abandoning its guns, tanks and transport.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 209–210"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "An army without air cover will be outflanked by an enemy who can see where it is going.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 18"
+              },
+              {
+                "source": 0,
+                "locator": "p. 151"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources differ on small and large points. Romanus and Sunderland date the start of the oilfield demolitions to 1 a.m. on 15 April, Kirby to Slim's signal at 1 p.m. that day. Kirby explains the late Chinese attack at the Pin Chaung by delays; Romanus and Sunderland say Sun refused to attack again on 18 April without further reconnaissance. Alexander's report holds that an army's needs must come before those of refugees, but that the Indian population, which felt it must get out or be murdered, had to be evacuated if the public services were not to break down; no source read records the refugees' own experience of the march, and their losses are not given here. The casualty figures in Kirby are also left out. The Japanese side is told here mostly through Kirby's use of Japanese records; the Japanese army's own monograph on this phase was not readable.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. X, XII"
+            "text": "Romanus and Sunderland date the start of the oilfield demolitions to one in the morning of 15 April, Kirby to Slim’s signal at 1 p.m. that day.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 125"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 167–168"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. IV"
+            "text": "Romanus and Sunderland say that Sun’s division refused to attack again without further reconnaissance, which Kirby explains as delay.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 126"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 170–172"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "Alexander, para. 90"
-          },
-          {
-            "source": 4
+            "text": "Alexander’s report holds that an army’s needs must come before those of refugees, but that failure to evacuate them would have broken down the public services.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1710"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kirby's British official history gives the narrative, the Japanese plans from their records and the review of the campaign. Wavell's despatch carries Hutton's and Alexander's reports, with their views on the Chinese, the refugees and the commanders. Romanus and Sunderland give the American and Chinese side at Yenangyaung, and Newell's brochure the theatre, the Chinese command and Stilwell's walk out. The JACAR timeline gives the Japanese wartime record of Rangoon's fall.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s British official history gives the narrative and the Japanese plans from their records, and Wavell’s despatch carries Hutton’s and Alexander’s reports.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 145–220"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 1667–1713"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Romanus and Sunderland give the American and Chinese side at Yenangyaung, and Newell’s brochure the theatre and Stilwell’s walk out.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "pp. 118–149"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 13–21"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "The JACAR timeline gives the Japanese wartime record of Rangoon’s fall.",
+            "refs": [
+              {
+                "source": 4
+              }
+            ]
           }
         ]
       }
@@ -8080,215 +8772,482 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After the retreat from Burma in May 1942 Wavell planned to return in the next dry season. His despatch records that the heavy monsoon, malaria and the Congress disturbances of August and September in India delayed preparations, and that operations in Madagascar took the troops, ships and landing craft needed for a seaborne expedition. By the middle of November he had abandoned hope of taking Akyab from the sea and decided to try an advance from Chittagong down the Arakan coast to the Mayu peninsula, from which the island could be attacked at short range.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "paras. 28–31"
+            "text": "After the retreat from Burma Wavell planned to return in the next dry season, but his despatch records that the Congress disturbances of August in India threw a fresh strain on the army.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4666"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "The operations in Madagascar delayed reinforcements and took the means for a seaborne expedition, Wavell writes.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4665"
+              },
+              {
+                "source": 2,
+                "locator": "p. 4667"
+              }
+            ]
+          },
+          {
+            "text": "By the middle of November he had abandoned hope of a seaborne expedition against Akyab and decided to try an advance from Chittagong down the Arakan coast to the Mayu peninsula, from which Akyab could be attacked at short range.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 4669"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Wavell writes that the operations had one objective only, Akyab island, and that he would not have committed troops to the unhealthy Arakan jungles had he had the naval and air forces and landing craft for a seaborne assault; sooner than keep his troops idle, he took the risk with troops who were not fully trained or equipped. He expected the Chinese in Yunnan and IV Corps in Assam to keep the Japanese in Upper Burma busy, but the Chinese made no move and IV Corps could do little, so the Japanese could reinforce Arakan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "paras. 15–16"
+            "text": "Wavell writes that the operations had one objective only, Akyab island, and that he would not have committed troops to the unhealthy Arakan jungles had he had the forces and landing craft for a seaborne assault.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "para. 31"
+            "text": "Sooner than keep his troops idle, he took the risk with troops who were not fully trained or equipped.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
+          },
+          {
+            "text": "He expected the Chinese in Yunnan and IV Corps in Assam to keep the Japanese in Upper Burma busy, but the Chinese made no move and IV Corps could do little, so the Japanese could reinforce Arakan.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Under the plan Wavell gave Irwin's Eastern Army on 19 November, the 14th Indian Division under Lloyd was to advance overland down the Mayu peninsula, from whose tip a short-range assault on Akyab could be made with small craft. When Slim's XV Corps took command on 14 April 1943, the aim had become defensive: Slim's first operation instruction made it his object to hold the Maungdaw–Tunnels area, with Buthidaung to be held unless that endangered the main object.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XX"
+            "text": "The 14th Indian Division was to advance down the Arakan coast to take the airfields on Akyab island at the end of the Mayu peninsula, Wavell’s despatch records.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 253–255"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. II, VII"
+            "text": "When Slim’s XV Corps took command on 14 April 1943, the aim had become defensive: to hold the Maungdaw area and the road through the tunnels.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 345–348"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2513"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Kirby describes Arakan as densely forested parallel hill ranges separated by narrow valleys of ricefields cut by tidal chaungs. The coastal strip of the Mayu peninsula narrows to a few hundred yards in the south between Donbaik and Foul Point and is flanked by the steep Mayu Range, crossed in 1942 by a single metalled road from Maungdaw to Buthidaung through two tunnels. The tidal chaungs were obstacles to tanks and, at high tide, to infantry. In the monsoon wheeled traffic stopped.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "Kirby describes Arakan as densely forested parallel hill ranges separated by narrow valleys, and Wavell as extremely difficult country with poor communications and an unhealthy climate.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 253"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              }
+            ]
+          },
+          {
+            "text": "The coastal strip of the Mayu peninsula narrows toward Foul Point, and the Mayu Range was crossed by a single road from Maungdaw to Buthidaung through two tunnels.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 253"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "The advance was made by the 14th Indian Division, reinforced brigade by brigade, with Irwin giving Lloyd his orders. Slim's XV Corps, responsible for the defence of Bengal, took command in Arakan only on 14 April 1943; Kirby records that when Irwin ordered XV Corps to send forward a few Valentine tanks for the attack on Donbaik in February, Slim pointed out that they were too few, a view that was not accepted. On the Japanese side Koga's 55th Division, Kirby notes, had fought throughout the 1942 campaign. Madan says most of the Indian brigades had had practically no anti-malarial training and that reinforcements arrived untrained.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XX"
+            "text": "The advance was made by the 14th Indian Division, reinforced brigade by brigade, under Irwin’s Eastern Army.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 255–260"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. VII"
+            "text": "Kirby records that when Irwin ordered a few Valentine tanks forward for the attack on Donbaik, Slim pointed out that they were too few.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 266–267"
+              }
+            ]
+          },
+          {
+            "text": "Koga’s 55th Division held the Japanese side, and Madan writes that most Indian brigades had had practically no anti-malarial training and that reinforcements arrived untrained.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 265–266"
+              },
+              {
+                "source": 1,
+                "locator": "p. 81"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "The advance began in the autumn of 1942. The Japanese withdrew from the Maungdaw–Buthidaung line, which the British occupied in mid-December, and the 14th Division pushed down both sides of the Mayu Range. In January it reached the Japanese positions at Donbaik, near the tip of the peninsula, and at Rathedaung on the Mayu River, which the Japanese had fortified and held.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "paras. 3–8"
+            "text": "The Japanese withdrew from Maungdaw and Buthidaung, which were occupied on 16 and 17 December 1942, and the division pushed down both sides of the Mayu.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XV"
-          },
-          {
-            "source": 1,
-            "locator": "ch. III"
+            "text": "When the advance resumed on 6 January, the enemy had built strong defences at Donbaik and Rathedaung.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 23–51"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Repeated attacks on Donbaik and Rathedaung from January to mid-February failed against well-sited, concealed bunkers, including the February attack with tanks. At the end of February Irwin accepted Lloyd's view that further attacks were unjustified, but at Wavell's wish a last attack on Donbaik was made on 18 March and failed. The reinforced Japanese then crossed the Mayu River and the range and struck the exposed flank of the troops on the peninsula; on 29 March Irwin countermanded Lloyd's order to withdraw, relieved him, and took command until Lomax arrived. Lomax extricated one brigade by the beach road; another broke into small groups and made its way out through the jungle without its equipment. In April the Japanese drove north; XV Corps took command on 14 April, and in early May the Japanese broke through on the range, Buthidaung was abandoned and Maungdaw was then given up. The British ended in May back where they had started in October 1942.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XIX, XX"
+            "text": "Attacks on Donbaik in January and February failed, one on 1 February with tanks, two of the six being ditched and two knocked out.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "paras. 9–14"
+            "text": "At Wavell’s wish a last attack on Donbaik was made on 18 March and failed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 338"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2513"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. IV–VII"
+            "text": "The reinforced Japanese crossed the Mayu River and the range and struck the flank of the troops on the peninsula, and at the end of March Lomax took over the 14th Division.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 339–342"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 65–73"
+              }
+            ]
+          },
+          {
+            "text": "XV Corps took command on 14 April, and in May the Japanese broke through on the range, so that Buthidaung and then Maungdaw were given up.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 348–355"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 73–92"
+              }
+            ]
+          },
+          {
+            "text": "By the middle of May the British were back on the positions from which they had started, Wavell writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Wavell chose to attempt Akyab overland rather than wait for the means of a seaborne attack, and then to renew the attack on Donbaik in March. Irwin held on in the peninsula after its flank was exposed and countermanded Lloyd's withdrawal. Slim, taking over with troops whose morale he judged generally poor and in some units very low, wrote in an appreciation of 24 April that lines of defence in such country could always be turned, and that what was needed were strong, well-stocked pivots from which striking forces could destroy the enemy; he proposed to withdraw to the open Cox's Bazar area and let the Japanese string themselves out, writing: “Let him. Pursuing this policy we give the Japanese all the dirty work.” Irwin insisted that Maungdaw be held; on 8 May they compromised on giving up Maungdaw but holding a line from Bawli Bazar to Taung Bazar.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "para. 15"
+            "text": "Wavell chose to attempt Akyab overland rather than wait for the means of a seaborne attack.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2512"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XIX, XX"
+            "text": "Slim wrote in an appreciation of 24 April that what was needed were strong, well-stocked pivots from which striking forces could destroy the enemy, and proposed to let the Japanese string themselves out toward Cox’s Bazar.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 350"
+              }
+            ]
+          },
+          {
+            "text": "“Let him,” he wrote. “Pursuing this policy we give the Japanese all the dirty work.”",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 351"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Kirby identifies the failures at Donbaik and Rathedaung, which gave the Japanese time to bring up a well-trained division, as the turning point. Koga avoided frontal attacks and, using the central position and his control of the rivers, manoeuvred first the 14th and then the 26th Division out of their positions by deep outflanking attacks on their communications. In early May Lomax's plan to trap the advancing Japanese in a box on the Mayu Range failed; Slim reported to Irwin that the sides of the box had crumbled and the lid had opened without adequate reason, mainly because of the very low morale of units long in Arakan without relief.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XX"
+            "text": "Koga avoided frontal attacks and manoeuvred the 14th and then the 26th Division out of their positions by deep outflanking moves, Kirby writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 352"
+              },
+              {
+                "source": 0,
+                "locator": "p. 357"
+              }
+            ]
+          },
+          {
+            "text": "In May Lomax’s plan to trap the Japanese in a box on the Mayu Range failed, and Slim reported that the sides of the box had crumbled and the lid had opened, mainly through the low morale of units long in Arakan.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 352–353"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Wavell's despatch concedes that strategically the army failed to reach Akyab and finished where it started, that the capture of Akyab overland was always a gamble, and that the serious loss was in prestige and morale; the greatest gain was experience of the enemy's methods and of the army's own defects in training and organization. On 20 May Wavell replaced Irwin, who had been in ill health for some time, with Giffard.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "paras. 14, 19"
+            "text": "Wavell’s despatch concedes that the capture of Akyab overland was always a gamble, and that the serious loss was in prestige and morale.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
+          },
+          {
+            "text": "The greatest gain, he writes, was experience of the enemy’s methods and of the army’s own defects in training and organisation.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
+          },
+          {
+            "text": "Irwin, who had been suffering from ill health, was replaced by General Sir George Giffard.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              },
+              {
+                "source": 0,
+                "locator": "p. 362"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The campaign left the army in Arakan with its morale low, malaria widespread and the Japanese confirmed in their belief that British and Indian troops could be levered out of any position by cutting their communications. Slim's XV Corps held the monsoon line in 1943, and Madan records his instructions in June and October for the next season's operations. Kirby judges that the well-conceived plans prepared by Slim and Lomax might have succeeded with determined troops, and that morale could have been restored only by withdrawing the units that had been in Arakan too long.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XX"
+            "text": "Slim’s XV Corps held the monsoon line, and Madan records the instructions for the next season’s operations.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 93–97"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. VIII"
+            "text": "Kirby judges that morale could have been restored only by withdrawing the units that had been in Arakan too long.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 358–359"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "Kirby draws the lesson that frontal attacks on well dug-in and skilfully sited positions never succeeded in Burma without overwhelming artillery or close support by tanks and aircraft, and that troops too dependent on their communications were levered out by an enemy who went round them. An offensive begun with partly trained troops at the end of a weak line of communication, and continued for prestige after its object had gone, cost more than the ground was worth. A commander who arrives at the end of a failing campaign can conduct its withdrawal and draw its lessons, but cannot reverse it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XX"
+            "text": "Kirby draws the lesson that frontal attacks on well dug-in positions did not succeed without overwhelming support, and that troops too dependent on their communications were levered out by an enemy who went round them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 357–359"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "para. 19"
+            "text": "Wavell admits that the tactics were not always appropriate, owing to inexperience, while the enemy’s counter-offensive was skilfully planned.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "Wavell wrote that on balance he would never regret ordering the campaign despite the lack of resources. Kirby, writing later with access to the records, judges that Wavell might have been well advised to cancel the attempt on Akyab once the initiative passed to the Japanese, that his order for a further attack on Donbaik in March was courting disaster, and that Irwin's instructions to Lomax showed how far his views were from the realities of the situation. Madan's Indian history emphasizes the troops' fatigue, malaria and lack of training. The casualty figure Wavell gives is not used here, and the Japanese side is told through Kirby's use of Japanese records.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "para. 19"
+            "text": "Wavell wrote that on balance he would never regret ordering the campaign despite the lack of resources.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XX"
+            "text": "Kirby, writing later with access to the records, judges the March attack on Donbaik courting disaster and Irwin’s instructions to Lomax far from the realities of the situation.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 358–359"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. VII"
+            "text": "Madan’s Indian history emphasises the troops’ fatigue, malaria and lack of training, and the casualty figure Wavell gives is not used here.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 81"
+              },
+              {
+                "source": 3,
+                "locator": "p. 2514"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kirby's British official history gives the terrain, the narrative from both sides, Slim's appreciation and a critical review of the campaign. Madan's Indian official history gives the operations brigade by brigade and the troops' condition. Wavell's two despatches give the commander-in-chief's reasons for the campaign and his verdict on it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s British official history gives the terrain, the narrative from both sides, Slim’s appreciation and a critical review.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 253–362"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Madan’s Indian official history gives the operations brigade by brigade, and Wavell’s two despatches the commander-in-chief’s reasons and verdict.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 11–97"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 4663–4671"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 2511–2514"
+              }
+            ]
           }
         ]
       }
@@ -8695,225 +9654,447 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Orde Wingate's first long-range penetration expedition into Burma in 1943, Kirby writes, the Prime Minister and the Chiefs of Staff at the Quadrant conference at Quebec in August 1943, deeply impressed by his theories, decided to increase his long-range penetration brigades from two to six. Auchinleck, then Commander-in-Chief India, protested that this broke up divisions needed for the main campaign and that such forces could not win decisive results on their own; he was overruled, and had to break up a battle-experienced British division and take a brigade from the newly arrived African division to find the men.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXII"
+            "text": "At the Quadrant conference in August 1943, Kirby writes, the Prime Minister and the Chiefs of Staff, deeply impressed by Wingate’s theories, decided to increase the long-range penetration brigades from two to six.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 442"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Auchinleck protested that this broke up divisions needed for the main campaign, and had to break up a division and take a brigade from the newly arrived African division to find the men.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 442–443"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "By early 1944 the plans for a concentric offensive into Burma had shrunk. Kirby writes that Special Force was given the task of helping Stilwell's Chinese–American advance on Myitkyina by cutting the communications of the Japanese 18th Division, while Fourteenth Army made limited advances. Slim expected a Japanese offensive across the Chindwin and planned to fight it on the Imphal plain. Romanus and Sunderland write that Wingate's own hopes went much further: to concentrate brigades around Indaw, force the Japanese out of northern Burma and open the way for IV Corps to advance to the Chindwin, aims they call far different from Slim's plan to lure the Japanese to Imphal.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII, XXXII"
+            "text": "Special Force was given the task of helping Stilwell’s advance on Myitkyina by cutting the communications of the Japanese 18th Division.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 169–172"
+              },
+              {
+                "source": 0,
+                "locator": "p. 442"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "SEAC’s intelligence accepted that a Japanese offensive was imminent, and Wingate was advised of its probability on 16 January 1944, Romanus and Sunderland write.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 166"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Special Force was to fly into clearings named Broadway, Piccadilly and Chowringhee north-east of Indaw, establish defended strongholds with airstrips, and from them cut the railway and roads running north to the 18th Division. Wingate planned that each brigade would choose a stronghold inaccessible to armour and heavy artillery as a base for raiding columns. Slim agreed, but told him to learn from IV Corps' method of keeping mobile detachments outside defended areas. When Wingate asked for four extra battalions to garrison the strongholds, Slim agreed to have one battalion ready and three more trained, but kept the decision whether and when to fly them in to himself.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "Special Force was to fly into clearings named Broadway, Piccadilly and Chowringhee east of Indaw and from strongholds there cut the railway and roads running north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 172–175"
+              },
+              {
+                "source": 0,
+                "locator": "p. 179"
+              }
+            ]
+          },
+          {
+            "text": "Wingate wrote to Mountbatten that Slim had agreed to put four battalions at his disposal for garrison purposes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "The landing grounds lay in jungle clearings between the Irrawaddy and the railway from Mandalay to Myitkyina, which carried supplies to the Japanese in the north. Strongholds were meant to be in country the enemy could not reach with tanks and guns; White City, the block on the railway near Mawlu, was not. Monsoon rains began in May and turned the operation into a struggle with disease and exposure as well as the enemy.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII, XIV, XXXII"
+            "text": "The landing grounds lay east of Indaw near the railway from Mandalay to Myitkyina, which carried supplies to the Japanese in the north.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 172–175"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "Broadway was some twenty-seven miles south-east of Hopin on the Myitkyina–Mandalay railway, Giffard writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Special Force, given the cover name of 3rd Indian Division though it included few Indian troops, had five brigades in action, largely drawn from the British 70th Division, with a West African brigade and Kachin levies; No. 1 Air Commando of the U.S. Army Air Forces gave it fighters, bombers and transports. It was under Slim's command until it passed to Stilwell on 17 May. Against it the Japanese at first gathered scratch units under Mutaguchi's Fifteenth Army, then battalions drawn from several divisions, an independent mixed brigade and the arriving 53rd Division; the new 33rd Army was formed in April partly to deal with it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "Special Force had the cover name of 3rd Indian Division, though it contained Gurkha but no Indian units, Giffard writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1350"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "paras. 106–115"
+            "text": "No. 1 Air Commando, a composite American force of some 250 aircraft, was formed to work with it.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Japanese 15th Army sent battalions from several divisions toward the area of the landings, the Japanese monograph records.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 94–95"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "On the afternoon of 5 March Slim, Wingate and the air commanders met at Lalaghat to see the 77th Brigade off. Half an hour before take-off, photographs from a reconnaissance flight sent without Wingate's knowledge showed Piccadilly blocked with tree trunks. Fearing betrayal, they considered calling the operation off; Calvert, commanding the brigade, was willing to go on, and the final decision lay with Slim. He judged that the blocking did not necessarily mean the Japanese knew the plan, that cancelling would throw his campaign plan out of gear, and that he had promised Stilwell to cut the 18th Division's communications. The whole brigade was sent to Broadway that night, just over an hour late.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII"
+            "text": "On the afternoon of 5 March, half an hour before take-off at Lalaghat, photographs from a reconnaissance aircraft sent without Wingate’s knowledge showed Piccadilly obstructed by tree trunks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 179"
+              }
+            ]
+          },
+          {
+            "text": "The immediate reaction was that the plan had been betrayed, but reflection suggested otherwise, and the operation began at 6.12 p.m., just over an hour behind schedule.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 179–180"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "Many gliders crashed on the rutted strip at Broadway, but American engineers had it ready for transports, and the fly-in of the 77th and 111th Brigades was complete by 11 March, with a third brigade marching in from Ledo. The 77th Brigade set up White City on the railway near Mawlu and held it against repeated attacks. On 24 March Wingate was killed when the American bomber carrying him crashed in the mountains west of Imphal; Slim appointed Lentaigne, the most experienced of his brigadiers, to succeed him. In April the force was moved north to support Stilwell, and on 17 May it passed to his command. Between 22 and 26 June the 77th Brigade and the Chinese 114th Regiment took Mogaung, and both claimed the credit. The exhausted brigades were then withdrawn.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "The landings at Broadway and later at Chowringhee achieved complete surprise, and nearly six hundred Dakota and a hundred glider sorties carried the 77th and 111th Brigades in, Giffard writes.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XIV, XX"
+            "text": "The fly-in of the 77th and 111th Brigades was complete by 11 March, with the 16th Brigade marching in from Ledo.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 182"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. VI"
+            "text": "The 77th Brigade set up White City on the railway near Mawlu and held it against repeated attacks.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 206–213"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "para. 115"
+            "text": "When it was confirmed that all on board Wingate’s aircraft had been killed, Slim appointed Lentaigne, who had greater experience of active operations, to succeed him.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 212"
+              }
+            ]
+          },
+          {
+            "text": "In April the force was moved north to support Stilwell, and Stilwell’s plan counted on the Chindits to draw off the Mogaung garrison.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 279–296"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 204–205"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Slim's decision of 5 March to go ahead despite the blocked landing ground kept the operation alive. Mutaguchi, told on 9 March of the landings, judged them a diversion heralding a counter-attack and held to his Imphal offensive, though the chief of staff of the 5th Air Division and some Fifteenth Army staff officers urged that it be reconsidered. Kirby judges that after the landings Wingate abandoned his own precepts, using his brigades to attack strongly defended places as if they were normal formations, with Indaw airfield an obsession. When Wingate gave the 14th Brigade orders that cut across Slim's plan, Kirby says he either misread Slim's wishes again or deliberately pursued his own; Slim ordered the brigade used as planned. Slim's choice of Lentaigne, and the transfer of the force to Stilwell, decided how the rest of it was spent.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII, XIV, XXXII"
+            "text": "Slim’s decision on 5 March to go ahead despite the blocked landing ground kept the operation alive.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 179–180"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "Mutaguchi, told on 9 March of the landings, judged them a diversion and held to his Imphal offensive, though the chief of staff of the 5th Air Division urged that it be reconsidered.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 94"
+              }
+            ]
+          },
+          {
+            "text": "Kirby judges that Wingate abandoned his own precepts after the landings and made Indaw airfield an obsession.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 219"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 443–444"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The cutting of the railway was the operation's main effect. Romanus and Sunderland write that the Japanese had suspended supply to the 18th Division in January to build up stocks for Imphal, so that when the Chindits cut the line the division had to live on what it had, its supply position fundamentally compromised. The battalions sent against the Chindits were drawn from their parent units at key places. When the force came under Stilwell and was used as ordinary infantry through the monsoon, Kirby writes, malaria, exertion on short rations and exposure wore it down until it became completely ineffective.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "The cutting of the railway was the operation’s main effect, and the Japanese had to send battalions from their parent units against it.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 95"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXXII"
+            "text": "Used as ordinary infantry through the monsoon, Kirby writes, the force was worn down by malaria and exposure until it became completely ineffective.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 444"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "The Japanese communications to the north were cut for months, and Mogaung fell. Giffard wrote in June 1945 that the operations had less effect than he had hoped: they did not affect the launching of the Japanese offensive against Assam, had little effect on its communications, delayed only a few battalions of the 15th Division on their way to Imphal, and drew off only one battalion from Stilwell's front, so that the results did not prove commensurate with the manpower and material spent.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 3,
-            "locator": "para. 114"
+            "text": "The Japanese communications to the north were cut for months.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1362–1363"
+              },
+              {
+                "source": 4,
+                "locator": "p. 149"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. VI"
+            "text": "Giffard wrote that events showed these operations had less effect than he had hoped.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 1362–1363"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "Kirby judges that the operation did little to help Fourteenth Army defeat the Japanese offensive, and even hampered it, because supplying five brigades by air aggravated the shortage of aircraft; a fresh Japanese division brought in partly to deal with the Chindits provided reinforcements for the Fifteenth Army. The Japanese monograph draws a different conclusion: that the airborne force upset the Fifteenth Army's timetable, kept its headquarters from moving forward until late April, cut the supply routes of two of its divisions and eventually led to the abandonment of northern Burma.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXII"
+            "text": "Kirby judges that the operation did little to help Fourteenth Army defeat the Japanese offensive, and that had the brigades been kept at their original size the experienced 70th British Division would have been available.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 444–445"
+              }
+            ]
           },
           {
-            "source": 4
+            "text": "The Japanese monograph records operations against the airborne force, the activation of the 33rd Army and the commitment of the 53rd Division, and assesses the results of the invasion.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 144–149"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A force behind enemy lines can cut communications when air supply and air cover hold, but it cannot hold ground against an enemy who brings up guns and armour, and it wears out quickly if it is used as ordinary infantry. A subordinate with a direct line to the head of government, whose aims differ from his commander's, can be employed only by setting firm limits on what he is given; Slim kept the decision on reinforcements to himself. The cost fell on the men who marched through the monsoon on short rations and on the aircraft taken from the main battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII, XXXII"
+            "text": "A force behind enemy lines can cut communications while air supply holds, but it wears out quickly if used as ordinary infantry.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 444"
+              },
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "Slim kept the decision on reinforcements to himself, and Kirby records that Wingate’s claim of four battalions at his disposal went beyond what Slim had agreed.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 172"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The value of the operation is disputed in the sources themselves. Kirby, writing for the British official history, is severe on Wingate's methods and finds that Auchinleck's objections were proved sound; Giffard found the results not worth the cost. The Japanese monograph credits the airborne force with upsetting the Imphal offensive and losing the Japanese northern Burma, and Romanus and Sunderland call the diversion a great aid to Stilwell. Kirby records that after his meeting with Slim in January Wingate told Mountbatten that Slim had agreed to put four battalions at his disposal, which Slim's own messages of the time do not bear out. Giffard's tribute called Wingate a rare combination of the dreamer and the man of action. Troop figures in the sources are not used here.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XII, XXXII"
+            "text": "Kirby, writing for the British official history, is severe on Wingate’s methods and finds Auchinleck’s objections borne out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 442–445"
+              }
+            ]
           },
           {
-            "source": 3,
-            "locator": "para. 114"
+            "text": "The Japanese monograph records that the 15th Army came to see the airborne force as a greater threat than it had first thought, while Giffard found its results less than he had hoped.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "pp. 94–95"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 1362–1363"
+              }
+            ]
           },
           {
-            "source": 4
-          },
-          {
-            "source": 1,
-            "locator": "ch. V"
+            "text": "Troop figures in the sources are not used here.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 1362"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kirby's British official history gives the planning, the Slim–Wingate exchanges, the fly-in, Wingate's death and a critical retrospect. Romanus and Sunderland give the American view of Wingate's aims, the effect on the Japanese 18th Division and the fall of Mogaung. Giffard's despatch gives the army group commander's verdict, and Monograph No. 134 the Fifteenth Army's reaction and its own assessment.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s British official history gives the planning, the fly-in, Wingate’s death and a critical retrospect.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 169–224"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 439–446"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Romanus and Sunderland give the American view, Giffard’s despatch the army group commander’s, and Monograph No. 134 the Fifteenth Army’s reaction.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 160–203"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 204–256"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 1349–1381"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 94–149"
+              }
+            ]
           }
         ]
       }
@@ -9004,228 +10185,486 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "After Imphal and Kohima the Fourteenth Army followed the Japanese across the Chindwin. Its plan for the 1944–1945 dry season, Operation CAPITAL, was to bring the Japanese armies to battle and destroy them on the Shwebo plain between the Chindwin and the Irrawaddy, north of Mandalay. Kimura, the new commander of the Burma Area Army, decided not to defend so far north, reasoning, MacGarrigle writes, that the Allies' supply problems would grow as they advanced south while his own eased; early in December Slim began to suspect it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "After Imphal and Kohima the Fourteenth Army followed the Japanese across the Chindwin, and its plan for the dry season, Operation Capital, was to destroy them on the Shwebo plain north of Mandalay.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 163"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1883"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Kimura, the new commander of the Burma Area Army, decided not to defend so far north, reasoning, MacGarrigle writes, that the Allies’ supply problems would grow as they advanced south while his own eased.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 7"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Early in December Slim began to suspect it, Kirby writes.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 163"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "Allied priorities were set elsewhere: Slim's revised plan of 17 and 20 December assumed that combat cargo squadrons would be moved from Burma to China and that no formation could be moved by air. Its object remained the destruction of the Japanese forces in Burma; its immediate aim was to make them fight in central Burma, where his own communications were shorter, and, for administrative reasons, to take a port in south Burma between March and May, before the monsoon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "Slim’s revised plan of 17 and 20 December assumed that combat cargo squadrons would be moved from Burma to China.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 164"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Japanese 15th Army had begun evacuating the munitions it had gathered north-west of the Irrawaddy, the Japanese monograph records.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 165"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "Under the new plan, which Slim called EXTENDED CAPITAL, XXXIII Corps was to close up to the Irrawaddy and encircle Mandalay, while IV Corps moved up the Myittha valley, crossed the Irrawaddy near Pakokku and seized Meiktila and Thazi. Kirby explains why: Meiktila and Thazi were the key points on the road and railway from Mandalay to Rangoon and the main Japanese administrative area in central Burma, so the Japanese would have to fight to clear them. Leese's despatch adds that Meiktila held their principal airfields and that all their communications radiated from it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "Under the new plan XXXIII Corps was to threaten Mandalay from the north while IV Corps moved down the Gangaw valley, seized a bridgehead near Pakokku and took Meiktila and its airfields.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1893"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 164–165"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "paras. 67, 102"
+            "text": "Leese calls Meiktila the focal point of all Japanese communications to their 15th Army, and the blow at it the basis of the enemy’s destruction.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1893–1894"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "Below Mandalay lies what Leese calls the more open country of the Dry Belt, with Meiktila set among large lakes that narrowed the approaches. The Irrawaddy was wide: at the Nyaungu crossing more than a mile, with a wide sandy beach on the far side. IV Corps' route lay down the Gangaw and Myittha valleys, a long approach on which its divisions made their own roads. Mandalay's Fort Dufferin was a walled enclosure a mile square.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 1,
-            "locator": "paras. 1, 67"
+            "text": "Leese describes the Dry Belt, containing Mandalay and Meiktila, as flat and open country.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1883"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXIII, XXV"
+            "text": "IV Corps’ route lay down the Gangaw valley for 320 miles, its divisions making their own roads.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1894"
+              }
+            ]
+          },
+          {
+            "text": "Mandalay’s Fort Dufferin was a walled enclosure that the Japanese held into March.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 285–292"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 299–301"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Slim commanded the Fourteenth Army under Leese's Allied Land Forces South-East Asia. XXXIII Corps under Stopford and IV Corps under Messervy each had tank brigades; the 17th Indian Division under Cowan made the dash to Meiktila. Kimura's Burma Area Army had the 15th Army under Katamura holding the Irrawaddy front, the 33rd Army under Honda to the north-east and the 28th Army in the south-west, with units of the Indian National Army on the river near Pagan.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XXIII"
+            "text": "Slim commanded the Fourteenth Army under Leese, with XXXIII Corps under Stopford and IV Corps under Messervy, and the 17th Indian Division made the dash to Meiktila.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1896"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 253–274"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kimura’s Burma Area Army had the 15th Army under Katamura on the Irrawaddy front and the 33rd Army under Honda to the north-east, with Indian National Army divisions among his forces.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 186–188"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1886"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "XXXIII Corps crossed the Irrawaddy north of Mandalay in January and west of it in February, drawing the Japanese counter-attacks. Meanwhile IV Corps moved south through the Gangaw valley. Leese describes the deception measures meant to persuade the Japanese that IV Corps was still on XXXIII Corps' left and that movement in the Gangaw valley was a small demonstration. On 14 February the 7th Indian Division began crossing near Nyaungu; at Pagan an Indian National Army company that had been left to hold the town surrendered to the Sikhs crossing to it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIII"
+            "text": "XXXIII Corps crossed the Irrawaddy north and west of Mandalay, drawing the Japanese counter-attacks, while IV Corps moved down the Gangaw valley under deception meant to hide its move.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1893–1896"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 253–262"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "para. 67"
+            "text": "The 7th Indian Division crossed at Nyaungu between 13 and 19 February, practically unopposed, and Pagan was taken on the 15th.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1896–1897"
+              }
+            ]
+          },
+          {
+            "text": "At Pagan, Kirby writes, an Indian National Army force left to hold the town surrendered to the Sikhs crossing to it.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 257–258"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "By 16 February the Nyaungu bridgehead was clear. On 21 February the 17th Division and a tank brigade broke out for Meiktila, supplied by air, and on 3 March cleared the town against a garrison that included hospital patients put into the defences. The Japanese then concentrated every unit they could to retake it, and through March Meiktila was besieged while its garrison struck out. In the north XXXIII Corps reached Mandalay early in March; on 20 March, after the remnants of the garrison had withdrawn in the night, Burmese civilians came out of Fort Dufferin under a white flag to say that no Japanese were left. On 28 March the Burma Area Army's chief of staff agreed to abandon the counter-offensive at Meiktila, and by the end of the month the battles were over.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIII, XXV, XXVI"
+            "text": "The 17th Division and a tank brigade broke out for Meiktila, supplied by air, and cleared the town on 3 March.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 269"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 284–289"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "paras. 103–105"
+            "text": "MacGarrigle writes that the drive on Meiktila and Thazi cut some 30,000 Japanese troops to the north off from their supplies and their best route of escape.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 15"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "The Japanese then concentrated every unit they could to retake it, and through March Meiktila was besieged while its garrison struck out.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 297–314"
+              }
+            ]
+          },
+          {
+            "text": "In the north XXXIII Corps reached Mandalay in March, and on 20 March Burmese civilians came out of Fort Dufferin under a white flag to say that no Japanese were left.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 300"
+              }
+            ]
+          },
+          {
+            "text": "By the end of March the Japanese had abandoned the counter-offensive at Meiktila and the battles were over.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 312–313"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Slim's decision of mid-December to scrap CAPITAL for EXTENDED CAPITAL was the decisive one: having concluded from air reconnaissance, captured documents and reports from villagers that the Japanese meant to withdraw, he moved his main blow south. Kirby gives the main credit for the crossing at Nyaungu to Messervy and his commanders, who took risks and let nothing delay them. On the Japanese side, Kimura agreed in February to Katamura's plan for a counter-offensive against the expected thrust near Mandalay, and a conference at Meiktila judged that any thrust from Nyaungu would be on the scale of a Chindit raid. Katamura gave up the defence of Mandalay in mid-March when Meiktila made it pointless.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XXIII, XXV"
+            "text": "Slim’s decision of mid-December to scrap Capital for Extended Capital, after concluding from air reconnaissance, captured documents and villagers’ reports that the Japanese meant to withdraw, was the decisive one.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–164"
+              }
+            ]
+          },
+          {
+            "text": "Kirby gives much of the credit for the crossing at Nyaungu to Messervy and his commanders, who took risks and let nothing delay them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 266"
+              }
+            ]
+          },
+          {
+            "text": "A Japanese conference judged that any thrust from Nyaungu would be on the scale of a Chindit raid.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 272"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "Kirby attributes the swift success at Nyaungu to the thrust striking the junction of the 15th and 28th Armies and to deception that fixed Japanese attention on Mandalay and made them think the Myittha valley threat was a diversion west of the river. The fall of Meiktila on 3 March cut the communications of the Japanese armies to the north; MacGarrigle writes that the drive on to Thazi cut off the Japanese troops north of it from their supplies and their best line of retreat. Saunders adds that fighters kept Japanese reconnaissance aircraft away from the Gangaw valley to hide IV Corps' move. The failure of the Japanese counter-offensive, in which their divisions lost most of their guns, decided the battle.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIII, XXVI"
+            "text": "Leese writes that Nyaungu was chosen partly because it lay on the boundary between the Japanese 15th and 28th Armies, and Kirby that deception fixed Japanese attention on Mandalay.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "p. 1897"
+              },
+              {
+                "source": 0,
+                "locator": "p. 267"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "Saunders adds that fighters covered IV Corps from dawn till dusk to keep Japanese reconnaissance aircraft away from the Gangaw valley.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 354"
+              }
+            ]
           },
           {
-            "source": 4,
-            "locator": "ch. XVI"
+            "text": "The failure of the Japanese counter-offensive, in which their divisions lost most of their guns, decided the battle.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 312–313"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Kirby writes that the 15th and 33rd Armies suffered a major defeat and that the Burma Area Army had virtually ceased to exist as a fighting force. Mandalay was occupied on 20 March. The road south to Rangoon lay open, and the Fourteenth Army turned to race the monsoon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVI"
+            "text": "Kirby writes that the Burma Area Army had virtually ceased to exist as a fighting force.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 313"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Mandalay was occupied on 20 March, and the road south to Rangoon lay open.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 300"
+              },
+              {
+                "source": 0,
+                "locator": "p. 313"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "With the Japanese armies in central Burma broken, the Fourteenth Army could advance down the railway and the Irrawaddy towards Rangoon before the monsoon closed the airfields and the roads. By the time Mandalay fell, MacGarrigle notes, the American Mars Task Force and the Chinese forces had finished fighting in Burma and began to return to China.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVI"
+            "text": "With the armies in central Burma broken, the Fourteenth Army could race the monsoon toward Rangoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 313"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1883"
+              }
+            ]
           },
           {
-            "source": 2
+            "text": "MacGarrigle notes that the American Mars Task Force and the Chinese forces had by then finished their fighting in Burma.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 15"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A plan built for one enemy course of action can be changed in time if the commander reads the signs early and his army can move faster than the enemy can read the change; the change here depended on air supply, engineers who built roads and ferries, and deception. Striking at a base the enemy must recover forces him to fight on ground he did not choose. The success also depended on Japanese misjudgements, and it was won at the cost of towns and villages fought over in central Burma.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV, XXIII"
+            "text": "A plan built for one enemy course of action can be changed in time if the commander reads the signs early, and here the change rested on air supply, road-building and deception.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–164"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1894"
+              },
+              {
+                "source": 4,
+                "locator": "p. 352"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "para. 67"
+            "text": "Striking at a base the enemy must recover forces him to fight on ground he did not choose.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1893–1894"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources tell the plan differently. Kirby prints Slim's telegrams and appreciation and credits the change of plan to him; Leese's despatch, written as army group commander, presents the selection of Meiktila in his own voice. MacGarrigle's American brochure emphasizes that the armoured column was supplied entirely by air and that aerial resupply played a decisive role, and Saunders's air history argues that without air supremacy the plan could not but have failed; Saunders also praises the speed and skill with which Kimura concentrated against the crossings at Myinmu before IV Corps confounded him. The Japanese side is told through Kirby's use of Japanese records; the monographs on the 1945 operations were not readable here, and the Fifteenth Army's monograph ends in January 1945. Loss and prisoner figures in the sources are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XV"
+            "text": "Kirby credits the change of plan to Slim, while Leese’s despatch, written as army group commander, presents the selection of Meiktila in his own voice.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–164"
+              },
+              {
+                "source": 1,
+                "locator": "p. 1894"
+              }
+            ]
           },
           {
-            "source": 1,
-            "locator": "para. 67"
+            "text": "Saunders argues that without air supremacy such a plan could not but have failed.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "p. 352"
+              }
+            ]
           },
           {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4,
-            "locator": "ch. XVI"
+            "text": "The Fifteenth Army’s monograph ends in January 1945, and loss and prisoner figures in the sources are not used.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "pp. 163–167"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kirby's British official history gives Slim's plan, the crossings, Meiktila, Mandalay and the Japanese conferences and orders from their records. Leese's despatch gives the army group view of the plan and the battle. MacGarrigle's brochure gives the American and Chinese context and the air supply. Monograph No. 134 gives the Fifteenth Army's withdrawal to the Irrawaddy up to January 1945. Saunders's air history gives the air supply, the air cover over IV Corps' approach and a view of Kimura's generalship.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s British official history gives Slim’s plan, the crossings, Meiktila, Mandalay and the Japanese side from their records.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 163–170"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 253–314"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
-          },
-          {
-            "source": 4
+            "text": "Leese’s despatch gives the army group view, MacGarrigle the American context, Monograph No. 134 the 15th Army’s withdrawal and Saunders the air side.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1883–1900"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 7–15"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 163–167"
+              },
+              {
+                "source": 4,
+                "locator": "pp. 342–354"
+              }
+            ]
           }
         ]
       }
@@ -9311,218 +10750,442 @@
     "sections": [
       {
         "title": "Historical background",
-        "text": "By the end of March 1945 the Japanese armies in central Burma had been defeated at Meiktila and Mandalay. Rangoon, the capital and the port through which the Fourteenth Army hoped to be supplied in the monsoon, lay some three hundred miles to the south. Kirby writes that from its commander downwards the army sensed that victory lay close ahead and that Rangoon could be reached in the short time left before the rains.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVI, XXVIII"
+            "text": "By the end of March 1945 the Japanese armies in central Burma had been defeated at Meiktila and Mandalay.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 312–313"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Kirby writes that from its commander downward the army sensed that victory lay close ahead and that Rangoon could be reached before the rains.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 313"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Political and strategic context",
-        "text": "The advance depended on air supply, and Saunders writes that the capture of Rangoon had to be achieved by the end of May, when the American transport aircraft were to be withdrawn. Burmese politics were changing behind the Japanese lines: the Anti-Fascist Organization and the Burma National Army, commanded by Aung San, who had collaborated with the Japanese, began to rise against the Japanese about 27 March. Kirby records that Slim and Leese wanted the rising supported as an operational priority and that Mountbatten agreed, while the War Cabinet insisted that its leaders, as former collaborators, be told they would have to work their passage home and must not be treated as liberators of their country.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "The capture of Rangoon had to be effected by the end of May, Saunders writes, when the American transport aircraft were to be withdrawn.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 351"
+              },
+              {
+                "source": 2,
+                "locator": "p. 361"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXVIII"
+            "text": "The Burma National Army under Aung San, who had collaborated with the Japanese, rose against them at the end of March, and Kirby records the War Cabinet’s insistence that its leaders must work their passage home.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 333–338"
+              },
+              {
+                "source": 0,
+                "locator": "p. 341"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Campaign objectives",
-        "text": "IV Corps was to drive south down the railway from Meiktila through Pyawbwe and Toungoo to Pegu and Rangoon, and XXXIII Corps down the Irrawaddy valley. On 19 March Slim warned that the delays at Meiktila might stop him reaching Rangoon overland before the monsoon and recommended an amphibious attack on the city early in May as an insurance; Kirby notes that the initiative for a modified Operation DRACULA came from the Fourteenth Army. Mountbatten decided on 2 April to carry it out, with XV Corps' 26th Indian Division landing from the sea and a parachute battalion dropping at Elephant Point. Slim also ordered a fifteen-day stockpile built as far forward as Myingyan in case Rangoon could not be taken before the monsoon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVIII"
+            "text": "IV Corps was to drive south down the railway from Meiktila through Pyawbwe and Toungoo to Pegu and Rangoon, and XXXIII Corps down the Irrawaddy valley.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 321–328"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 17–19"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Slim recommended an amphibious attack on Rangoon early in May as an insurance, and Mountbatten decided on 2 April to carry out the modified Operation Dracula.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 327–328"
+              }
+            ]
+          },
+          {
+            "text": "Mountbatten replied that the timing of Dracula depended mainly on the Fourteenth Army capturing the Toungoo group of airfields before D-day.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 330"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Geography and terrain",
-        "text": "From Meiktila the road and railway ran south through the Sittang valley to Toungoo, Pegu and Rangoon, with the Pegu Yomas, a forested range, between them and the Irrawaddy valley. The airfields at Toungoo were vital to the air support of the advance and of DRACULA. In April came the first pre-monsoon showers; when the monsoon proper broke it would flood rivers and airfields and stop movement off the all-weather roads.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVIII, XXXII"
+            "text": "From Meiktila the road and railway ran south through the Sittang valley to Toungoo, Pegu and Rangoon, with the Pegu Yomas between them and the Irrawaddy.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–380"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 17–19"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "The Toungoo airfields were vital to the air support of the advance and of Dracula.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 330"
+              },
+              {
+                "source": 0,
+                "locator": "p. 381"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Opposing forces and command structures",
-        "text": "Slim's Fourteenth Army advanced with IV Corps under Messervy, led by the 17th and 5th Indian Divisions with a tank brigade, and XXXIII Corps under Stopford; Christison's XV Corps in Arakan mounted DRACULA under Leese's land forces command. On the Japanese side Kimura's Burma Area Army had the remnants of the 15th and 33rd Armies in the east and the 28th Army in the Irrawaddy valley, with a Rangoon Defence Force formed from rear-area units, convalescents and trainees.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXX–XXXII"
+            "text": "Slim’s Fourteenth Army advanced with IV Corps and XXXIII Corps, while XV Corps in Arakan mounted Dracula under Leese’s land forces command.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1916–1927"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 321–340"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "The Japanese formed a Rangoon Defence Force from rear-area units and convalescents.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 387"
+              },
+              {
+                "source": 0,
+                "locator": "p. 391"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Initial deployment",
-        "text": "Kimura planned to hold a line from Loikaw through Toungoo to Prome, with the 33rd Army covering the 15th Army's withdrawal from the Mandalay battlefield. The 17th Division attacked the Japanese positions at Pyawbwe, which was surrounded by the evening of 9 April and taken in the only large action of the advance. Kirby writes that the speed of the Allied advance made Kimura's plans ineffective: Pyinmana was overrun before the 15th Army could reach it.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVIII, XXX"
+            "text": "As early as 7 April Messervy had the 5th Division ready to take up the pursuit as soon as Pyawbwe was clear, with orders to seize Toungoo and its all-weather airfield at all costs.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 381"
+              }
+            ]
+          },
+          {
+            "text": "Pyawbwe was taken in the only large action of the advance, and the speed of the advance made the Japanese plans ineffective.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–368"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Chronological phases",
-        "text": "After Pyawbwe the advance went south down the main road; Toungoo airfield was taken on 22 April, three days ahead of schedule, and aircraft were soon flying from it. The headquarters of the Burma Area Army left Rangoon for Moulmein on 23 April. The 17th Division reached Pegu at the end of April, found it held, and cleared it on 1 May. On the night of 2 May continuous torrential rain began, flooding the approaches to the new bridge over the Pegu River and the airfields at Toungoo. On 1 May a Gurkha parachute battalion took Elephant Point; on 2 May the seaborne landings went in unopposed, and the 26th Division entered Rangoon on 3 May. On 6 May it met the leading troops of the Fourteenth Army north of the city.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXIX, XXXII"
+            "text": "The Toungoo airfields were opened in time for the supply of the advance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 381–388"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "The headquarters of the Burma Area Army left Rangoon for Moulmein on 23 April, and wireless communication with it ceased.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 378"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Torrential rain from 2 May flooded the approaches to Pegu and the airfields behind the advance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 393"
+              }
+            ]
+          },
+          {
+            "text": "The seaborne landings went in unopposed, the 26th Division entered Rangoon on 3 May, and on 6 May it met the leading troops of the Fourteenth Army north of the city.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 394–400"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Important command decisions",
-        "text": "Slim's recommendation of 19 March, taken up by Leese and Mountbatten, gave the campaign its insurance. Slim decided early in April that he ought to meet Aung San so that the Burma National Army's activities could be co-ordinated with his own and kept under his orders. On the Japanese side Kimura ordered the 28th Army to defend Rangoon to the last, an order that could not be carried out; the 28th Army's commander, learning that Area Army headquarters had gone, moved his army into the Pegu Yomas, and the Japanese did not defend Rangoon.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVIII, XXXI, XXXII"
+            "text": "Slim’s recommendation of an amphibious insurance, taken up by Leese and Mountbatten, gave the campaign its second string.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 327–330"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "The commander of the Japanese 28th Army, learning that Area Army headquarters had gone, moved his army into the Pegu Yomas, and the Japanese did not defend Rangoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 378"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Decisive turning points",
-        "text": "The capture of the Toungoo airfields ahead of time kept air support and supply moving south; the Japanese defence at Pegu and the rain of 2 May stopped the Fourteenth Army short of the city. The Japanese decision to abandon Rangoon meant that DRACULA met almost no resistance. The air history records that a Mosquito pilot, Wing Commander A. E. Saunders, landed at Mingaladon on 2 May, found the airfield deserted and reached the gaol, where Allied prisoners of war had been left by their guards.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXXII"
+            "text": "The Japanese decision to leave Rangoon meant that Dracula met almost no resistance.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "p. 378"
+              },
+              {
+                "source": 0,
+                "locator": "pp. 394–400"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Saunders records that a Mosquito pilot, Wing Commander A. E. Saunders, landed at the deserted Mingaladon airfield and reached the gaol, where Allied prisoners had been left by their guards.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 361"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Outcome",
-        "text": "Rangoon was reoccupied before the monsoon. Saunders quotes Mountbatten's despatch: though the Fourteenth Army had technically lost the race, it was their drive that had really won the battle. MacGarrigle writes that by the end of May the Japanese forces in Burma were split into three groups, with the 28th Army trapped between the Irrawaddy and the Sittang.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Rangoon was reoccupied before the monsoon.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 399–400"
+              },
+              {
+                "source": 2,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 3
+            "text": "Saunders quotes Mountbatten’s despatch: though the Fourteenth Army had technically lost the race, it was their drive that had really won the battle.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 362"
+              }
+            ]
+          },
+          {
+            "text": "MacGarrigle writes that the Japanese forces in Burma were then split into three groups, with most of the 28th Army in the hills between the Irrawaddy and the Sittang.",
+            "refs": [
+              {
+                "source": 3,
+                "locator": "p. 19"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Consequences",
-        "text": "The port could now supply the army through the monsoon. The Japanese left in the Pegu Yomas tried to break out across the Sittang in July and were destroyed, while Burmese guerrillas organized by Force 136 attacked the escaping troops. Aung San's forces had fought on the Allied side in the last weeks, and the questions the War Cabinet had raised about their place in a post-war Burma remained open.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "The port could now supply the army through the monsoon, and the Japanese left in the Pegu Yomas faced the problem of breaking out across the Sittang.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 398–400"
+              },
+              {
+                "source": 3,
+                "locator": "p. 19"
+              }
+            ]
           },
           {
-            "source": 3
-          },
-          {
-            "source": 0,
-            "locator": "ch. XXVIII"
+            "text": "The questions the War Cabinet had raised about Aung San’s forces and their place in post-war Burma remained open.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 336–341"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historical lessons",
-        "text": "A commander racing a deadline can ask for an insurance he hopes not to need; here the seaborne landing that Slim proposed took the city when the overland advance was stopped by rain a few days short. Speed broke the enemy's plans for successive defensive lines faster than he could man them. The rising of the Burmese resistance showed that an army returning to a colony could not settle on its own who would rule it.",
         "evidence": "interpretation",
-        "refs": [
+        "sentences": [
           {
-            "source": 0,
-            "locator": "ch. XXVIII, XXX"
+            "text": "A commander racing a deadline can ask for an insurance he hopes not to need: here the seaborne landing took the city when the overland advance was stopped a few days short.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 327–330"
+              },
+              {
+                "source": 2,
+                "locator": "p. 362"
+              }
+            ]
           },
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Speed broke the enemy’s plans for successive defensive lines faster than he could man them.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 355–368"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Historiographical debates",
-        "text": "The sources differ on who won the race and on details of its end. Saunders, writing the air force's history, gives Mountbatten's verdict that the Fourteenth Army's drive won the battle and stresses air supply; Leese's despatch tells the operation from the army group's view. Saunders dates the departure of the gaol guards to 25 April, while Kirby gives 29 April and prints the note they left. Kirby's narrative of the Burmese rising follows British official papers, which treated Aung San as a former collaborator; neither the resistance's own records nor Burmese accounts were read for this study. Figures in the sources for losses and prisoners are not used.",
         "evidence": "uncertainty",
-        "refs": [
+        "sentences": [
           {
-            "source": 2,
-            "locator": "ch. XVI"
+            "text": "Saunders, writing the air force’s history, gives Mountbatten’s verdict and stresses air supply, while Leese’s despatch tells the operation from the army group’s view.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 362"
+              },
+              {
+                "source": 1,
+                "locator": "pp. 1916–1927"
+              }
+            ]
           },
           {
-            "source": 0,
-            "locator": "ch. XXVIII, XXXII"
+            "text": "Saunders dates the departure of the gaol guards to 25 April, while Kirby gives 29 April and prints the note they left.",
+            "refs": [
+              {
+                "source": 2,
+                "locator": "p. 361"
+              },
+              {
+                "source": 0,
+                "locator": "p. 396"
+              }
+            ]
           },
           {
-            "source": 1
+            "text": "Kirby’s narrative of the Burmese rising follows British official papers, which treated Aung San as a former collaborator.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 333–341"
+              }
+            ]
           }
         ]
       },
       {
         "title": "Source references",
-        "text": "Kirby's British official history gives the planning, the Burmese rising, the advance, the Japanese orders and the landings. Leese's despatch gives the army group commander's account. Saunders's air history gives the race with the monsoon, the air supply and the scene at Rangoon. MacGarrigle's brochure gives the position of the Japanese armies after the city fell.",
         "evidence": "fact",
-        "refs": [
+        "sentences": [
           {
-            "source": 0
+            "text": "Kirby’s British official history gives the planning, the Burmese rising, the advance, the Japanese orders and the landings.",
+            "refs": [
+              {
+                "source": 0,
+                "locator": "pp. 321–400"
+              }
+            ]
           },
           {
-            "source": 1
-          },
-          {
-            "source": 2
-          },
-          {
-            "source": 3
+            "text": "Leese’s despatch gives the army group account, Saunders the race with the monsoon and the scene at Rangoon, and MacGarrigle the Japanese armies’ position after the city fell.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "pp. 1916–1927"
+              },
+              {
+                "source": 2,
+                "locator": "pp. 351–362"
+              },
+              {
+                "source": 3,
+                "locator": "pp. 17–19"
+              }
+            ]
           }
         ]
       }

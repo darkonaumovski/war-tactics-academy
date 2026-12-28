@@ -16,7 +16,7 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C31 to sentence-level citations", () => {
+it("converts the studies of batches C0 to C32 to sentence-level citations", () => {
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
@@ -52,6 +52,7 @@ it("converts the studies of batches C0 to C31 to sentence-level citations", () =
     "breitenfeld",
     "brusilov-offensive",
     "burgos-1812",
+    "burma-1942",
     "busanpo",
     "bussaco-torres-vedras-1810",
     "cambrai-1917",
@@ -78,9 +79,11 @@ it("converts the studies of batches C0 to C31 to sentence-level citations", () =
     "dyrrhachium",
     "eckmuhl",
     "eylau",
+    "first-arakan",
     "first-ypres",
     "fort-donelson",
     "friedland",
+    "gallabat",
     "gallipoli",
     "gaugamela",
     "gaza-332-bce",
@@ -128,6 +131,7 @@ it("converts the studies of batches C0 to C31 to sentence-level citations", () =
     "marj-dabiq-raydaniyya",
     "marne-1914",
     "megiddo-1918",
+    "meiktila-mandalay",
     "metaurus",
     "meuse-argonne",
     "mexico-city-1847",
@@ -143,6 +147,7 @@ it("converts the studies of batches C0 to C31 to sentence-level citations", () =
     "noryang",
     "okpo",
     "operation-michael",
+    "operation-thursday",
     "orakau",
     "panipat",
     "panipat-1761",
@@ -154,6 +159,7 @@ it("converts the studies of batches C0 to C31 to sentence-level citations", () =
     "pratapgad",
     "pydna",
     "pyramids",
+    "rangoon-1945",
     "red-cliffs",
     "rivoli",
     "romanija-1914",

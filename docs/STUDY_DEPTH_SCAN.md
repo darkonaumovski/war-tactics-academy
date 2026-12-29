@@ -174,3 +174,24 @@ Belgrade 1915, the invasion of 1915, the retreat and Mojkovac. Every section now
 - **The other side.** Rauchensteiner gives Conrad's resentment of German command and the plans of Falkenhayn and Conrad to the invasion (pp. 461–473, the study's source range widened). To the retreat he gives the Allied officers' view that the Serbian command had lost the will to resist and the fate of the prisoners (pp. 467–470). To Mojkovac he gives the quarrel over the Montenegrin operation (pp. 473–475). For Mojkovac the Montenegrin case is Whitney Warren's _Montenegro: The Crime of the Peace Conference_ (1922), a partisan defence of King Nicholas (pp. 13–18), set against Buchan's "sordid tale".
 - **Debates.** Belgrade now sets out five dates for the city's fall, from 8 October to the 15th, and three different accounts of its garrison. The retreat sets Falls's 24,000 and Laffan's 22,000 prisoners brought out against Rauchensteiner's two-thirds lost of more than 70,000. The invasion sets Gordon-Smith's criticism of the Allied advice to retreat slowly against Laffan, who thought it necessary.
 - **Not used.** The _Times History_'s vol. VIII has no chapter on Montenegro. No Albanian account was found, and the retreat says so.
+
+## R3, done
+
+Kajmakčalan, Monastir 1916, Dobro Pole, the liberation of 1918 and the Toplica uprising. With R3 the 14 Serbian Front studies of the scan are done. Every section now runs to 45 words or more, and the five studies grow from 2,919 to 5,361 words.
+
+| Study       | Cited / books, before | Cited / books, after | Words, before → after |
+| ----------- | --------------------- | -------------------- | --------------------- |
+| Kajmakčalan | 3 / 1                 | 6 / 4                | 580 → 1,074           |
+| Monastir    | 3 / 1                 | 6 / 4                | 605 → 1,056           |
+| Dobro Pole  | 3 / 1                 | 6 / 3                | 755 → 1,214           |
+| Liberation  | 2 / 2                 | 5 / 4                | 581 → 1,020           |
+| Toplica     | 1 / 1                 | 5 / 4                | 398 → 997             |
+
+- **Sources added.** Owen's _Salonica and After_ (Owen edited the British army's _Balkan News_) to the four battles. It covers the Bulgarian offensive, Kajmakčalan and Monastir (pp. 209–214), and the plan, strengths and breakthrough of 1918 (pp. 239–247). It also covers the pursuit, the Serbs' arrival in Belgrade and the Bulgarian surrender (pp. 260–268). Reiss's _The Kingdom of Serbia_ (1919), his wartime letters from the Salonika front, gives the Bulgarian occupation and bombardment of Monastir (pp. 22–36) and a soldier's testimony from Kajmakčalan (p. 45). It also gives Bulgarian prisoners' accounts and a rebel's letter on the Toplica rising (pp. 41–43, 60–63). Laffan (pp. 247–248) and Gordon-Smith (pp. 232–237) go to Toplica.
+- **The other side.** Ludendorff's memoirs give the German Supreme Command's view: the Bulgarian attack on the Malka Nidže and Monastir in vol. I (pp. 250–253, 293), and the Bulgarian collapse and the attempt to rebuild a front in Serbia in vol. II (pp. 712–717). Rauchensteiner gives the occupation regime and the partisan movement (pp. 732–734). He also gives the Austro-Hungarian view of the Bulgarian collapse and Kövess's hopeless command in Belgrade (pp. 985–987).
+- **Debates.**
+  - **Dobro Pole:** Ludendorff, who blames Entente money and propaganda for a Bulgarian "defection", is set against Owen, who calls the defeat military rather than political, and Falls, who warns against German exaggeration of Bulgarian demoralisation.
+  - **Kajmakčalan:** three dates for the capture, from Owen, Falls and Reiss's witness.
+  - **Toplica:** the insurgent numbers and the mutinous regiments differ between Reiss and Laffan, and the rebel letter's unverifiable rumours are flagged.
+  - **Reiss:** his partisanship is now noted wherever he is cited.
+- **Not used.** No Bulgarian account was found. The Bulgarian voices in Reiss and Laffan are prisoners questioned on the Serbian side, and the Toplica study says so.

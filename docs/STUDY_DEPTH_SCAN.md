@@ -1,0 +1,138 @@
+# Study depth: Phase 0 scan
+
+Scan of 29 December 2026. It prepares the part of `docs/PRODUCT_ROADMAP.md`, Priority 1.1, that the citation round left open: "add contrasting scholarship, and expand the brief study sections." The historian review named in the same item needs outside reviewers and is not part of this work. Nothing on the site changes with this scan.
+
+## What the studies hold now
+
+Every study now cites each sentence (`docs/CITATION_SCAN.md`). That round also made the studies shorter. A claim that rested only on a source that cannot be read here was dropped rather than left uncited, and the commonest such sources were _Britannica_ and the _1914-1918-online_ encyclopedia.
+
+| Measure                                                    | Count   |
+| ---------------------------------------------------------- | ------- |
+| Studies                                                    | 213     |
+| Sentences                                                  | 9,379   |
+| Words                                                      | 220,286 |
+| Words when the citation round began (23 December)          | 231,834 |
+| Sources listed                                             | 1,255   |
+| Sources listed but cited nowhere                           | 225     |
+| Sections under 45 words                                    | 534     |
+| Studies under 1,000 words                                  | 97      |
+| Studies that cite four sources or fewer                    | 98      |
+| Studies that cite three or fewer                           | 32      |
+| Studies that cite no book or numbered text, only web pages | 4       |
+
+A study now runs to a median of 1,036 words, in 45 sentences. Its sentences cite a median of five of its sources, three of them books or numbered texts, and in the median study 89 per cent of the sentences carry a page or other locator.
+
+Of the 225 uncited sources, 146 are _Britannica_ articles, 60 are _1914-1918-online_ articles and 9 are National WWII Museum pages. The rest are single pages that were down or blocked when read. All of them stay in the source lists, as the citation round decided. So a study's source list can look longer than what its text actually rests on.
+
+## How the thin studies were found
+
+Each study was scored on six measures, from 0 (none of them thin) to 18:
+
+- **Sources cited:** 2 points for each source below five.
+- **Books or numbered texts cited:** 2 points for each below two.
+- **Length:** 2 points under 1,000 words, 1 under 1,200.
+- **Located sentences:** 2 points if under 40 per cent carry a page or locator, 1 if under 55 per cent.
+- **Short sections:** 2 points for five or more sections under 45 words, 1 for three or four.
+- **Debate:** 1 point if the historiographical debates section has under 60 words.
+
+Fifty-two studies score 6 or more, and they are the subject of this scan. Seventy score 5 or more and a hundred score 4 or more. Studies below 6 are not urgent: most have four to six cited sources, at least two of them books, and run to about a thousand words.
+
+The 52 fall into four groups:
+
+- **Serbian Front (14).** These rested most on _1914-1918-online_ and lost most in the citation round. Toplica now runs to 398 words on one cited source; Romanija, the Drina and the Kolubara rest on two.
+- **Napoleon (14).** Most rest on Dodge's _Napoleon_ and pages from napoleon.org, with one or two books. The campaign histories of F. Loraine Petre, which cover 1806 to 1813 campaign by campaign, are open and unused.
+- **Other periods (11).** Five study texts rest on web pages alone or nearly so (Blenheim, Chancellorsville, Gettysburg, Tsushima, Breitenfeld). Six already rest on primary sources but are short: Yarmouk, Mohi, Ain Jalut, Danghangpo, Yehuling and Crête-à-Pierrot.
+- **World Wars (13).** Three First World War and ten Second World War studies, where the citation round added one official history but read only a few of its chapters.
+
+## Candidate sources, checked
+
+Every source below was found on the Internet Archive or HyperWar on 29 December 2026. For the Archive items, the metadata was checked for searchable text, page-number data and lending restrictions. None of those checked is lending-only. Four have text but no page data, so their pages must be read from the scan: Gordon-Smith, Laffan, Reiss 1916 and Semenoff.
+
+| Source                                                                                     | Where                                                                      | For                                         |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------- |
+| R. A. Reiss, _Report upon the atrocities … first invasion of Serbia_ (1916)                | IA `cu31924027863657`                                                      | Cer, the Drina, Syrmia                      |
+| R. G. D. Laffan, _The Guardians of the Gate_ (1918)                                        | IA `cu31924028607731`                                                      | 1914 and 1915 campaigns                     |
+| Gordon Gordon-Smith, _Through the Serbian Campaign_ (1916)                                 | IA `throughserbianca00gord`                                                | 1915 invasion and retreat                   |
+| Cyril Falls, _Military Operations: Macedonia_, vol. II (1935)                              | IA `military-operations-macedonia-vol-2`                                   | Dobro Pole, liberation of 1918              |
+| H. Collinson Owen, _Salonica and After_ (1919)                                             | IA `salonicaaftersid00owen`                                                | Salonika front, 1916–18                     |
+| R. A. Reiss, _The Kingdom of Serbia: Infringements … by the Austro-Bulgaro-Germans_ (1919) | IA `kingdomofserbiai00reisuoft`                                            | Toplica uprising, occupation                |
+| F. Loraine Petre, _Napoleon's Conquest of Prussia, 1806_                                   | IA `napoleonsconque00petrgoog`                                             | Jena–Auerstedt                              |
+| F. Loraine Petre, _Napoleon's Campaign in Poland, 1806–7_                                  | IA `dli.ministry.04661`                                                    | Eylau, Friedland                            |
+| F. Loraine Petre, _Napoleon and the Archduke Charles_ (1909)                               | IA `napoleon-the-archduke-charles`                                         | Aspern-Essling, Wagram                      |
+| F. Loraine Petre, _Napoleon's Last Campaign in Germany, 1813_ (1912)                       | IA `napoleonslastcam00petr`                                                | Lützen, Dresden                             |
+| Ségur, _History of the Expedition to Russia_, vol. II                                      | IA `historyofexpedit02sguoft`                                              | Borodino, Maloyaroslavets                   |
+| Bourrienne, _Private Memoirs of Napoleon Bonaparte_ (1830)                                 | IA `india.history.resource.70696`                                          | Rivoli, the Pyramids, Acre                  |
+| _Memoirs of Baron de Marbot_, vols. I–II                                                   | IA `dli.ernet.163002`, `TheMemoirsOfBaronDeMarbotVolII`                    | 1805–1813, an eyewitness on the French side |
+| William Coxe, _Memoirs of the Duke of Marlborough_                                         | IA `memoirsofdukeofm01coxe`                                                | Blenheim                                    |
+| Frank Taylor, _The Wars of Marlborough, 1702–1709_, vol. I (1921)                          | IA `taylor-the-wars-of-marlborough-1702-1709-v-1`                          | Blenheim                                    |
+| _Battles and Leaders of the Civil War_, vol. III                                           | IA `battles-and-leaders-of-the-civil-war-vol.-iii-retreat-from-gettysburg` | Chancellorsville, Gettysburg                |
+| _The War of the Rebellion: Official Records_                                               | IA (the volumes for the two battles to be identified in the batch)         | Chancellorsville, Gettysburg                |
+| Vladimir Semenoff, _The Battle of Tsu-shima_ (1917)                                        | IA `battleoftsushima027406mbp`                                             | Tsushima, the Russian side                  |
+| _Official History, Naval and Military, of the Russo-Japanese War_                          | IA `officialhistoryn03grea`                                                | Tsushima                                    |
+| al-Balādhurī, _The Origins of the Islamic State_, trans. Hitti (1916)                      | IA `originsofislamic00balarich`                                            | Yarmouk                                     |
+| J. E. Edmonds, _Military Operations: France and Belgium, 1914_, vol. II                    | IA `militaryoperatio02edmo`                                                | First Ypres                                 |
+| J. E. Edmonds, _Military Operations: France and Belgium, 1915_, vol. I                     | IA `in.ernet.dli.2015.210675`                                              | Second Ypres                                |
+| Alfred Knox, _With the Russian Army, 1914–1917_                                            | IA `withrussianarmy01alfr`                                                 | Brusilov offensive                          |
+| S. W. Roskill, _The War at Sea_, vols. I and III part 1                                    | IA `worldat-sea-1939-1945-vol-1`, `war-at-sea-1939-1945-vol-3-part-1`      | Battle of the Atlantic                      |
+| John L. Zimmerman, _The Guadalcanal Campaign_ (1949)                                       | HyperWar `USMC/USMC-M-Guadalcanal`                                         | Guadalcanal                                 |
+| M. Hamlin Cannon, _Leyte: The Return to the Philippines_ (1954)                            | HyperWar `USA/USA-P-Return`                                                | Leyte Gulf                                  |
+| Joseph H. Alexander, _Closing In: Marines in the Seizure of Iwo Jima_ (1994)               | HyperWar `USMC/USMC-C-Iwo`                                                 | Iwo Jima                                    |
+| Charles S. Nichols and Henry I. Shaw, _Okinawa: Victory in the Pacific_ (1955)             | HyperWar `USMC/USMC-M-Okinawa`                                             | Okinawa                                     |
+| Thomas M. Huber, _Japan's Battle of Okinawa_ (1990)                                        | HyperWar `CSI/CSI-Okinawa`                                                 | Okinawa, the Japanese side                  |
+
+Several studies can also be deepened from sources they already cite, by reading more of them:
+
+- **Ziemke and Bauer and Ziemke's _Stalingrad to Berlin_:** more chapters for Moscow, Stalingrad, Kursk and Bagration.
+- **Ellis:** more of the book for France 1940.
+- **Dodge's _Gustavus Adolphus_:** for Breitenfeld.
+- **The Korean annals, Yi Sun-sin's reports and diary, the _Jin shi_ and _Yuan shi_, and Lacroix and Madiou:** for Danghangpo, Yehuling and Crête-à-Pierrot.
+- **Rogerius's _Carmen miserabile_, Rashīd al-Dīn and al-Maqrīzī:** for Mohi and Ain Jalut.
+
+Not found or not usable:
+
+- **Austrian official history:** the volume for 1914 is not on the Archive; volumes III, IV and VI are.
+- **Clausewitz's _Campaign of 1812_:** only modern editions turned up.
+- **Crawfurd Price's _Serbia's Part in the War_:** not found.
+- **Gutenberg:** its search service failed during the scan, so Gutenberg texts were not checked.
+- **Never attempted, as before:** _1914-1918-online_, the CGSC library and Britannica. HyperWar's index links Huber's Okinawa study at CGSC, but the scan uses only HyperWar's own copy.
+
+## Proposed batches
+
+Eleven batches of three to six studies, by period, in the same cycle as the earlier rounds: start, commit, push. Each batch adds the sources named, cited sentence by sentence as before. It lengthens the short sections from those sources, and adds or sharpens a contrasting view where the new source gives one, such as a German, Russian, Japanese or Serbian voice against a British or French one.
+
+| Batch | Studies                                                                       | Main additions                                                                                                              |
+| ----- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| R1    | Cer, Syrmia 1914, the Drina, Romanija, the Kolubara                           | Reiss 1916, Laffan                                                                                                          |
+| R2    | Belgrade 1915, invasion of Serbia 1915, the retreat, Mojkovac                 | Gordon-Smith, Laffan                                                                                                        |
+| R3    | Kajmakčalan, Monastir 1916, Dobro Pole, liberation of 1918, Toplica           | Falls vol. II, Owen, Reiss 1919                                                                                             |
+| R4    | Rivoli, the Pyramids, Acre, Ulm, Jena–Auerstedt                               | Bourrienne, Petre 1806, Marbot vol. I                                                                                       |
+| R5    | Eylau, Friedland, Aspern-Essling, Wagram                                      | Petre 1806–7, Petre 1809, Marbot                                                                                            |
+| R6    | Smolensk 1812, Borodino, Maloyaroslavets, Lützen 1813, Dresden                | Ségur vol. II, Petre 1813, Marbot vol. II                                                                                   |
+| R7    | Blenheim, Breitenfeld, Chancellorsville, Gettysburg, Tsushima                 | Coxe, Taylor, _Battles and Leaders_ III, the _Official Records_, Semenoff, the British official history; Dodge read further |
+| R8    | Yarmouk, Mohi, Ain Jalut, Danghangpo, Yehuling, Crête-à-Pierrot               | al-Balādhurī in full; the primary sources already listed read further                                                       |
+| R9    | First Ypres, Second Ypres, the Brusilov offensive                             | Edmonds 1914 II and 1915 I, Knox                                                                                            |
+| R10   | France 1940, the Battle of the Atlantic, Moscow, Stalingrad, Kursk, Bagration | Roskill I and III; Ellis, Ziemke and Bauer and Ziemke read further                                                          |
+| R11   | Guadalcanal, Leyte Gulf, Iwo Jima, Okinawa                                    | Zimmerman, Cannon, Alexander, Nichols and Shaw, Huber                                                                       |
+
+The scores of the 52, from the scan's measures (sources cited, of them books or numbered texts, words, sections under 45 words, score):
+
+| Batch | Study (cited / books / words / short sections / score)                                                                                        |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| R1    | Cer 4/3/797/5/6; Syrmia 3/2/569/12/9; Drina 2/2/534/9/11; Romanija 2/2/401/12/11; Kolubara 2/2/667/7/11                                       |
+| R2    | Belgrade 5/1/651/8/6; invasion 4/3/836/5/6; retreat 3/2/701/7/8; Mojkovac 2/2/759/7/10                                                        |
+| R3    | Kajmakčalan 3/1/580/8/11; Monastir 3/1/605/8/11; Dobro Pole 3/1/755/5/10; liberation 2/2/581/9/11; Toplica 1/1/398/12/15                      |
+| R4    | Rivoli 5/1/710/7/6; Pyramids 4/1/773/4/7; Acre 6/1/756/6/6; Ulm 4/2/904/5/6; Jena–Auerstedt 4/1/837/5/8                                       |
+| R5    | Eylau 4/1/787/5/8; Friedland 4/2/926/5/6; Aspern-Essling 5/1/850/6/6; Wagram 4/1/811/6/8                                                      |
+| R6    | Smolensk 4/2/833/7/6; Borodino 5/1/734/5/7; Maloyaroslavets 4/1/687/7/9; Lützen 3/1/737/8/11; Dresden 4/1/901/3/7                             |
+| R7    | Blenheim 4/0/1,260/0/8; Breitenfeld 3/1/1,184/1/7; Chancellorsville 5/0/1,044/0/7; Gettysburg 5/0/1,309/0/6; Tsushima 3/0/1,042/0/11          |
+| R8    | Yarmouk 4/1/892/2/7; Mohi 3/1/1,483/0/7; Ain Jalut 3/1/1,249/1/6; Danghangpo 4/3/875/5/6; Yehuling 3/3/1,009/3/6; Crête-à-Pierrot 4/4/756/5/6 |
+| R9    | First Ypres 2/2/1,142/2/7; Second Ypres 3/1/1,065/2/7; Brusilov 3/1/1,050/1/7                                                                 |
+| R10   | France 1940 5/1/901/3/7; Atlantic 5/1/864/4/7; Moscow 3/1/705/9/11; Stalingrad 4/1/944/6/8; Kursk 4/2/805/6/6; Bagration 3/1/936/3/10         |
+| R11   | Guadalcanal 4/3/978/5/6; Leyte Gulf 4/4/991/5/6; Iwo Jima 3/3/698/4/8; Okinawa 3/1/689/7/10                                                   |
+
+## Decisions to take
+
+1. **The target for a deepened study.** Recommended: at least five cited sources, at least two of them books or numbered texts, about 1,000 words or more, and no section under 45 words where the sources allow. A study whose sources are exhausted stays shorter rather than padded.
+2. **Contrasting scholarship.** Recommended: each batch adds a source from the other side where an open one exists, and the debates section names the disagreement. Where no open source from the other side exists, the doc for the batch says so.
+3. **Order.** Recommended: R1–R3 first, since the Serbian Front lost most in the citation round and is one of the site's own collections; then R7 (four studies that cite no book), R10 and R11, then the Napoleonic batches, then R8 and R9.
+4. **Scope.** Recommended: the 52 studies scoring 6 or more. The 48 studies scoring 4 or 5 can follow in a second scan once these are done.

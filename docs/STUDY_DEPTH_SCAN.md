@@ -158,3 +158,19 @@ Cer, Syrmia 1914, the Drina, Romanija and the Kolubara. Every section now runs t
 - **Debates.** Cer now sets Laffan, who argues from Reiss that the violence in the Mačva was the high command's policy, against Rauchensteiner. He judges that Reiss examined one side's allegations only and records hostages and the killings at Šabac as well as inhumanity on both sides. The Kolubara sets three sets of strengths side by side: Gordon-Smith's 100,000 Serbs against 400,000 Austrians, the _Times History_'s invading army of 300,000, and Rauchensteiner's 200,000 Serbs against just over 80,000. The Drina sets Laffan's Rožanj against the _Times History_'s Mačkov Kamen.
 - **Not used.** Sokolović's article on the Mačkov Kamen ossuary still returns an error page (403) and stays listed but uncited. The _Times History_'s vol. IV and the Cornell copy without a volume number have no chapter on the Serbian campaigns of 1914 that a search for their place names finds.
 - **Romanija** stays a little under 1,000 words. The sources read give the outline and the Austrian and British judgments, but not the commanders, strengths or course of the fighting on Romanija.
+
+## R2, done
+
+Belgrade 1915, the invasion of 1915, the retreat and Mojkovac. Every section now runs to 45 words or more, and the four studies grow from 2,947 to 5,270 words.
+
+| Study    | Cited / books, before | Cited / books, after | Words, before → after |
+| -------- | --------------------- | -------------------- | --------------------- |
+| Belgrade | 5 / 1                 | 8 / 4                | 651 → 1,369           |
+| Invasion | 4 / 3                 | 6 / 5                | 836 → 1,322           |
+| Retreat  | 3 / 2                 | 7 / 5                | 701 → 1,344           |
+| Mojkovac | 2 / 2                 | 7 / 6                | 759 → 1,235           |
+
+- **Sources added.** Gordon-Smith's _Through the Serbian Campaign_ to all four. He was a correspondent with the Serbian army: the armies (pp. 20–39), the bombardment of Belgrade and the Morava front (pp. 50–60), Bagrdan (pp. 78–79), the decision at Prizren and the march to Scutari (pp. 149–188), and the evacuation and Corfu (pp. 220–231). _The Times History of the War_, vol. VII, chapter CXVIII (pp. 349–388), on the international force at Belgrade, the defence of the river front, the invasion and the retreat, to all four. Laffan (pp. 203–228) to Belgrade, the retreat and Mojkovac.
+- **The other side.** Rauchensteiner gives Conrad's resentment of German command and the plans of Falkenhayn and Conrad to the invasion (pp. 461–473, the study's source range widened). To the retreat he gives the Allied officers' view that the Serbian command had lost the will to resist and the fate of the prisoners (pp. 467–470). To Mojkovac he gives the quarrel over the Montenegrin operation (pp. 473–475). For Mojkovac the Montenegrin case is Whitney Warren's _Montenegro: The Crime of the Peace Conference_ (1922), a partisan defence of King Nicholas (pp. 13–18), set against Buchan's "sordid tale".
+- **Debates.** Belgrade now sets out five dates for the city's fall, from 8 October to the 15th, and three different accounts of its garrison. The retreat sets Falls's 24,000 and Laffan's 22,000 prisoners brought out against Rauchensteiner's two-thirds lost of more than 70,000. The invasion sets Gordon-Smith's criticism of the Allied advice to retreat slowly against Laffan, who thought it necessary.
+- **Not used.** The _Times History_'s vol. VIII has no chapter on Montenegro. No Albanian account was found, and the retreat says so.

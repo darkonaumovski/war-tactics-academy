@@ -1363,20 +1363,27 @@ test("a converted study cites each sentence and its notes lead to the sources", 
   await chronology.getByRole("link", { name: "Note 1" }).first().click();
   await expect(page).toHaveURL(/#s7-note-1$/);
   const note = page.locator("#s7-note-1");
-  await expect(note).toContainText("George Thompson, The War in Paraguay, p. 143");
+  await expect(note).toContainText(
+    "George Thompson, The War in Paraguay, p. 143",
+  );
   await note.getByRole("link").click();
   await expect(page).toHaveURL(/#source-1$/);
   await expect(page.locator("#source-1")).toContainText("Primary source");
 });
-test("study sections link to their sources and perspectives show every field", async ({
+test("study sections cite their sources by note and perspectives show every field", async ({
   page,
 }) => {
-  // A study still cited section by section; the World War II studies are converted last.
+  // Every study now cites sentence by sentence; Admin Box, converted last, stands for them.
   await page.goto("/battles/admin-box");
   const terrain = page.locator(".analysis-section").filter({
     has: page.getByRole("heading", { name: "Geography and terrain" }),
   });
-  await terrain.getByRole("link", { name: /\[1\].*ch\. X\b/ }).click();
+  await expect(terrain.locator(".section-refs")).toHaveCount(0);
+  await terrain.getByRole("link", { name: "Note 1" }).first().click();
+  await expect(page).toHaveURL(/#s4-note-1$/);
+  const note = page.locator("#s4-note-1");
+  await expect(note).toContainText("pp. 137–140");
+  await note.getByRole("link").click();
   await expect(page).toHaveURL(/#source-1$/);
   await expect(page.locator("#source-1")).toContainText("Kirby");
   await page.goto("/battles/austerlitz");

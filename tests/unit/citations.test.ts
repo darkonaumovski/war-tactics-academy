@@ -16,11 +16,13 @@ import { Sources } from "../../components/ui";
 const studies = researchSchema.parse(research);
 const converted = studies.filter(isConverted);
 
-it("converts the studies of batches C0 to C35 to sentence-level citations", () => {
+it("converts every study, in batches C0 to C36, to sentence-level citations", () => {
+  expect(converted).toHaveLength(studies.length);
   expect(converted.map((s) => s.slug).sort()).toEqual([
     "aboukir-1799",
     "acre",
     "actium",
+    "admin-box",
     "adrianople",
     "adwa",
     "agincourt",
@@ -46,9 +48,11 @@ it("converts the studies of batches C0 to C35 to sentence-level citations", () =
     "barbarossa",
     "battle-of-britain",
     "battle-of-the-atlantic",
+    "battle-of-the-bulge",
     "bautzen",
     "belgrade-1915",
     "berezina",
+    "berlin-1945",
     "bibracte",
     "blenheim",
     "borodino",
@@ -110,9 +114,11 @@ it("converts the studies of batches C0 to C35 to sentence-level citations", () =
     "ilerda",
     "ilipa",
     "imjin-river-1951",
+    "imphal-kohima",
     "invasion-of-serbia-1915",
     "isandlwana",
     "issus",
+    "iwo-jima",
     "jaxartes",
     "jena-auerstedt",
     "jerusalem-70",
@@ -159,6 +165,7 @@ it("converts the studies of batches C0 to C35 to sentence-level citations", () =
     "new-carthage",
     "normandy",
     "noryang",
+    "okinawa",
     "okpo",
     "operation-michael",
     "operation-thursday",
@@ -248,9 +255,20 @@ it("leaves every other study's sections as they were", () => {
 });
 
 it("rejects a section with both text and sentences, and one with neither", () => {
-  // Any study whose first section is still a block of text will do.
-  const study = research.find((r) => "text" in r.sections[0])!;
-  const section = study.sections[0];
+  // Every study is now converted, so build a block-of-text section from the
+  // first study's first section, with section-level refs.
+  const study = research[0];
+  const first = study.sections[0] as {
+    title: string;
+    evidence: string;
+    sentences: { text: string; refs: object[] }[];
+  };
+  const section = {
+    title: first.title,
+    evidence: first.evidence,
+    text: first.sentences.map((x) => x.text).join(" "),
+    refs: first.sentences[0].refs,
+  };
   const bad = (s: object) =>
     researchSchema.safeParse([
       { ...study, sections: [s, ...study.sections.slice(1)] },

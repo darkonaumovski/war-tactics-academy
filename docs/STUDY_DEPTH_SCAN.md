@@ -136,3 +136,25 @@ The scores of the 52, from the scan's measures (sources cited, of them books or 
 2. **Contrasting scholarship.** Recommended: each batch adds a source from the other side where an open one exists, and the debates section names the disagreement. Where no open source from the other side exists, the doc for the batch says so.
 3. **Order.** Recommended: R1–R3 first, since the Serbian Front lost most in the citation round and is one of the site's own collections; then R7 (four studies that cite no book), R10 and R11, then the Napoleonic batches, then R8 and R9.
 4. **Scope.** Recommended: the 52 studies scoring 6 or more. The 48 studies scoring 4 or 5 can follow in a second scan once these are done.
+
+## Decisions taken
+
+The four decisions were taken as recommended when batch R1 was started on 29 December 2026: the target of five cited sources, two of them books, about 1,000 words and no section under 45 words where the sources allow; a source from the other side in each batch where an open one exists; the order R1–R3, R7, R10, R11, R4–R6, R8, R9; and the 52 studies scoring 6 or more.
+
+## R1, done
+
+Cer, Syrmia 1914, the Drina, Romanija and the Kolubara. Every section now runs to 45 words or more, and the five studies grow from 2,968 to 6,415 words.
+
+| Study    | Cited / books, before | Cited / books, after | Words, before → after |
+| -------- | --------------------- | -------------------- | --------------------- |
+| Cer      | 4 / 3                 | 7 / 5                | 797 → 1,736           |
+| Syrmia   | 3 / 2                 | 6 / 4                | 569 → 1,244           |
+| Drina    | 2 / 2                 | 5 / 4                | 534 → 1,176           |
+| Romanija | 2 / 2                 | 6 / 5                | 401 → 953             |
+| Kolubara | 2 / 2                 | 6 / 5                | 667 → 1,306           |
+
+- **Sources added.** Laffan's _Guardians of the Gate_ (pp. 189–202) to all five. _The Times History of the War_, vol. II, chapter XL (pp. 291–310), a day-by-day account of Cer, to Cer and Romanija; vol. III, chapter LX (pp. 361–394), on Syrmia, the second and third invasions and the Kolubara, to the other four. Gordon-Smith's introduction (pp. 7–9) to the Kolubara.
+- **The other side.** Manfried Rauchensteiner's _The First World War and the End of the Habsburg Monarchy_, read on Austria-Forum (printed page = URL number less two), gives the Austro-Hungarian command for all five. It covers the plan of operations and Potiorek's quarrel with Conrad over the Second Army (pp. 163–191), the second offensive and the 21st Landwehr Division (pp. 191, 273–274), the push toward Sarajevo by the Romanija Planina (p. 274), and the third offensive, the occupation of Belgrade, the defeat and Potiorek's fall (pp. 274–280).
+- **Debates.** Cer now sets Laffan, who argues from Reiss that the violence in the Mačva was the high command's policy, against Rauchensteiner. He judges that Reiss examined one side's allegations only and records hostages and the killings at Šabac as well as inhumanity on both sides. The Kolubara sets three sets of strengths side by side: Gordon-Smith's 100,000 Serbs against 400,000 Austrians, the _Times History_'s invading army of 300,000, and Rauchensteiner's 200,000 Serbs against just over 80,000. The Drina sets Laffan's Rožanj against the _Times History_'s Mačkov Kamen.
+- **Not used.** Sokolović's article on the Mačkov Kamen ossuary still returns an error page (403) and stays listed but uncited. The _Times History_'s vol. IV and the Cornell copy without a volume number have no chapter on the Serbian campaigns of 1914 that a search for their place names finds.
+- **Romanija** stays a little under 1,000 words. The sources read give the outline and the Austrian and British judgments, but not the commanders, strengths or course of the fighting on Romanija.

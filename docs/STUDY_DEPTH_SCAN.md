@@ -313,3 +313,29 @@ Rivoli, the Pyramids, Acre, Ulm and Jena–Auerstedt. The planned French memoirs
   - Petre (1914, pp. 171–179) gives the verdict on Bernadotte, Hohenlohe's dispersal and Davout outflanking a force twice his size.
   - Müffling's _Passages from My Life_ (1853, pp. 12–20) is the Prussian voice. It covers Brunswick's opinion of his generals and the Erfurt council of 5 October, and says plainly that Müffling wrote in defence of the Prussian army.
   - Marbot (pp. 225–229) tells of the priest who showed the path up the Landgrafenberg.
+
+## R5, done
+
+Eylau, Friedland, Aspern-Essling and Wagram. The planned sources, both Petre histories and Marbot, were read. The four studies grow from 3,374 to 4,797 words, and no section is now under 45 words.
+
+| Study          | Cited / books, before | Cited / books, after | Words, before → after |
+| -------------- | --------------------- | -------------------- | --------------------- |
+| Eylau          | 4 / 1                 | 7 / 4                | 787 → 1,206           |
+| Friedland      | 4 / 2                 | 6 / 4                | 926 → 1,239           |
+| Aspern-Essling | 5 / 1                 | 7 / 3                | 850 → 1,223           |
+| Wagram         | 4 / 1                 | 6 / 3                | 811 → 1,129           |
+
+- **Eylau.**
+  - Petre's _Campaign in Poland_ (1901, pp. 199–203): the failure to call Ney on the night of the 7th, the four hours of danger to the centre, the losses, and the false bulletins.
+  - Marbot (vol. 1, pp. 254–259) heard Napoleon say he had not meant to take the town that evening, and puts the French loss at 20,000 or more.
+  - Wilson (pp. 104–109), already a source for Friedland, now gives the Russian view of Eylau too. He describes Lestocq at Kutschitten and Bennigsen's decision to retreat against his generals' advice. Petre's doubts about Wilson are recorded.
+- **Friedland.**
+  - Petre (pp. 322–326) quotes Bennigsen's own admission that he should not have fought, and asks why there was no pursuit.
+  - Marbot (pp. 276–281) gives the Marengo anniversary and the signal at one o'clock. He also claims all the Russian guns were taken, which Wilson denies.
+- **Aspern-Essling.**
+  - Petre's _Napoleon and the Archduke Charles_ (1909, pp. 265–266, 296–298, 396–398): the single unprotected bridge, the Austrian returns, "distinctly a victory for the Austrians", and Charles's neglect of the centre. The scan's text layer has one letter per word. I rebuilt the words from the letter positions on the page and read the page numbers from the running heads.
+  - Marbot (pp. 425–440) gives the second day from Lannes's side. He rebuts Rogniat's claim of a prearranged destruction of the bridges, and dates Lannes's death a day earlier than Dodge.
+- **Wagram.**
+  - Petre (pp. 375–379, 396–401): the Austrian counsels, the deception, the losses and trophies, and his defence of Berthier against Jomini.
+  - Marbot (vol. 2, pp. 26–31) gives the burning corn, the Archduke leading Vincent's dragoons and Bernadotte dismissed on the field. That account is set against Dodge's.
+- **Not used.** No Austrian or Russian memoir could be read for 1809. Varnhagen von Ense's _Die Schlacht von Deutsch-Wagram_ and the other German accounts found are in Fraktur, and their OCR is unusable. The Kriegsarchiv's _Krieg 1809_ volumes found end before Aspern.

@@ -339,3 +339,33 @@ Eylau, Friedland, Aspern-Essling and Wagram. The planned sources, both Petre his
   - Petre (pp. 375–379, 396–401): the Austrian counsels, the deception, the losses and trophies, and his defence of Berthier against Jomini.
   - Marbot (vol. 2, pp. 26–31) gives the burning corn, the Archduke leading Vincent's dragoons and Bernadotte dismissed on the field. That account is set against Dodge's.
 - **Not used.** No Austrian or Russian memoir could be read for 1809. Varnhagen von Ense's _Die Schlacht von Deutsch-Wagram_ and the other German accounts found are in Fraktur, and their OCR is unusable. The Kriegsarchiv's _Krieg 1809_ volumes found end before Aspern.
+
+## R6, done
+
+Smolensk 1812, Borodino, Maloyaroslavets, Lützen 1813 and Dresden. The five studies grow from 3,892 to 5,577 words, and no section is now under 45 words. Ségur and Petre were read as planned. Marbot was not at these battles, so the allied side comes instead from Sir Robert Wilson, the British commissioner with the Russian and allied armies. Two of his books are used: the _Narrative_ of 1812 and the _Private Diary_ of 1813.
+
+| Study           | Cited / books, before | Cited / books, after | Words, before → after |
+| --------------- | --------------------- | -------------------- | --------------------- |
+| Smolensk 1812   | 4 / 2                 | 5 / 3                | 833 → 1,203           |
+| Borodino        | 5 / 1                 | 7 / 3                | 734 → 1,005           |
+| Maloyaroslavets | 4 / 1                 | 6 / 3                | 687 → 1,032           |
+| Lützen 1813     | 3 / 1                 | 5 / 3                | 737 → 1,049           |
+| Dresden         | 4 / 1                 | 7 / 4                | 901 → 1,288           |
+
+- **Smolensk.** Wilson's _Narrative_ (1860, pp. 80–92) covers the Russian side:
+  - Barclay's 30,000 men in the town, and the walls.
+  - The assault of the 17th and the night evacuation.
+  - The "most critical" retreat by cross-roads.
+  - His claim to the battery that saved the bridges, marked as his own.
+- **Borodino.**
+  - Ségur (vol. 1, pp. 347–359) gives Napoleon ill and refusing the Guard, Uvarov's raid as "more noisy than formidable", and 20,000 French wounded.
+  - Wilson (pp. 145–156) gives the raid as decisive for the Russian left, the main position intact, 40,000 lost on each side, and "bataille dérangée".
+- **Maloyaroslavets.** Ségur (vol. 2, pp. 112–115) and Wilson (pp. 221–236) give two versions of the council at which Kutuzov chose to retreat. They also give the "bridge of gold" exchange between Wilson and Kutuzov. Ségur's version is the more dramatic; Wilson's adds Kutuzov's remark about British sea power.
+- **Lützen.**
+  - Petre (pp. 84–90) gives "once more master of Europe", Wittgenstein's misconception, the blame on Ney, Bertrand and Lauriston, and the losses after von Caemmerer.
+  - Wilson's diary (vol. 1, pp. 354–360) gives the Prussians "slaughtered from mismanagement" and a much higher count of allied losses.
+- **Dresden.**
+  - Petre (pp. 222–226) gives Napoleon's double envelopment, the allied errors and von Caemmerer's "undeniable victory".
+  - Wilson's diary (vol. 2, pp. 90–97) gives the sovereigns' opposition to the assault, the redoubt, Strehlen and Moreau's wound. His dates run a day late.
+  - Müffling (p. 299) gives the allied expectation of a battle at Dresden.
+- **Napoleonic batches done.** R4–R6 are complete. R8 and R9 remain.

@@ -195,3 +195,28 @@ Kajmakčalan, Monastir 1916, Dobro Pole, the liberation of 1918 and the Toplica 
   - **Toplica:** the insurgent numbers and the mutinous regiments differ between Reiss and Laffan, and the rebel letter's unverifiable rumours are flagged.
   - **Reiss:** his partisanship is now noted wherever he is cited.
 - **Not used.** No Bulgarian account was found. The Bulgarian voices in Reiss and Laffan are prisoners questioned on the Serbian side, and the Toplica study says so.
+
+## R7, done
+
+Blenheim, Breitenfeld, Chancellorsville, Gettysburg and Tsushima. These were long already. What they lacked was books (four cited none) and a voice from the other side. The new sentences go into the existing sections, and the five studies grow from 5,839 to 8,954 words.
+
+| Study            | Cited / books, before | Cited / books, after | Words, before → after |
+| ---------------- | --------------------- | -------------------- | --------------------- |
+| Blenheim         | 4 / 0                 | 6 / 2                | 1,260 → 1,908         |
+| Breitenfeld      | 3 / 1                 | 5 / 3                | 1,184 → 1,845         |
+| Chancellorsville | 5 / 0                 | 7 / 2                | 1,044 → 1,673         |
+| Gettysburg       | 5 / 0                 | 7 / 2                | 1,309 → 1,816         |
+| Tsushima         | 3 / 0                 | 5 / 2                | 1,042 → 1,712         |
+
+- **Blenheim.**
+  - **Taylor:** _The Wars of Marlborough_ (pp. 203–243) gives the full narrative. It quotes the French side: Tallard's "instant in which the battle was gained" and Mérode-Westerloo. Taylor defends Tallard's order of battle against Feuquières.
+  - **Coxe:** the _Memoirs_ (pp. 191–212) add Marlborough's own figures, and Tallard's inflated count of the allied army.
+- **Breitenfeld.**
+  - **Klopp:** _Tilly im dreißigjährigen Kriege_ (in German, pp. 328–337) is the Catholic, pro-imperial counter to Dodge. Klopp argues that Tilly never meant to fight and was dragged in by Pappenheim, and that the battle was fought by Germans against Germans. He calls it one of the most disastrous days for the German nation, and prints Tilly's own letter.
+  - **Schiller:** his history (pp. 170–175) gives the Protestant tradition and Tilly's three mistakes.
+- **Chancellorsville.** _Battles and Leaders_ vol. III gives Couch's damning account of Hooker (pp. 154–171) and Hooker's own defence as told to Bates (pp. 215–223). The _Official Records_ (vol. 25, part 1, pp. 795–803) give Lee's report.
+- **Gettysburg.** The _Official Records_ (vol. 27, part 1) give Meade's report (pp. 114–119), his dispatches and the minutes of his council of 2 July (pp. 72–75). _Battles and Leaders_ gives Longstreet's account of his disagreements with Lee, including "no fifteen thousand men" (pp. 339–349), marked in the debates as a self-defence.
+- **Tsushima.**
+  - **Semenoff:** _The Battle of Tsu-shima_ gives the Russian view from the flagship Suvorov.
+  - **The British official history:** vol. III (pp. 746–800) reconstructs the battle and defends Rozhestvensky's decision to fight while faulting his approach.
+- **Method.** The new sentences were added to the existing sections, keeping the earlier text and its citations. Where a study had said that no contemporary account was read, that sentence now says which contemporary voices are quoted, and through whom.

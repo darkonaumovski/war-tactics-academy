@@ -369,3 +369,37 @@ Smolensk 1812, Borodino, Maloyaroslavets, Lützen 1813 and Dresden. The five stu
   - Wilson's diary (vol. 2, pp. 90–97) gives the sovereigns' opposition to the assault, the redoubt, Strehlen and Moreau's wound. His dates run a day late.
   - Müffling (p. 299) gives the allied expectation of a battle at Dresden.
 - **Napoleonic batches done.** R4–R6 are complete. R8 and R9 remain.
+
+## R8, done
+
+Yarmouk, Mohi, Ain Jalut, Danghangpo, Yehuling and Crête-à-Pierrot. Al-Balādhurī was read in full as planned. Each study also gains a second account, mostly from the other side or from outside the main tradition. The six studies grow from 6,264 to 7,814 words, and no section is under 45 words.
+
+| Study           | Cited / books, before | Cited / books, after | Words, before → after |
+| --------------- | --------------------- | -------------------- | --------------------- |
+| Yarmouk         | 4 / 1                 | 6 / 3                | 892 → 1,198           |
+| Mohi            | 3 / 1                 | 5 / 3                | 1,483 → 1,681         |
+| Ain Jalut       | 3 / 1                 | 5 / 3                | 1,249 → 1,486         |
+| Danghangpo      | 4 / 3                 | 5 / 3                | 875 → 1,105           |
+| Yehuling        | 3 / 3                 | 5 / 5                | 1,009 → 1,306         |
+| Crête-à-Pierrot | 4 / 4                 | 5 / 5                | 756 → 1,038           |
+
+Books here count both page-cited books and texts cited by their parts, as in the table above.
+
+- **Yarmouk.**
+  - Hitti's full translation of al-Balādhurī (vol. 1, 1916, pp. 174–212) adds Ajnadayn, Fihl and Hims, and Hitti's note on the confused dating.
+  - Michael the Syrian (Chabot, vol. 2, 1901, pp. 418–421) is the Syriac Christian account: Gabita on the Yarmuka, forty thousand Romans dead against al-Balādhurī's seventy thousand, and the drowning in the river.
+- **Mohi.**
+  - D'Ohsson (vol. 2, 1834, pp. 142–146; page = leaf − 7) combines Roger and Thomas of Split, including the catapults at the bridge.
+  - Matthew Paris (Giles, vol. 1, pp. 341–343) preserves Frederick II's letter of 1241, written from the report of the Hungarian envoy, the bishop of Vác.
+- **Ain Jalut.**
+  - D'Ohsson (vol. 3, pp. 337–340) compares the Egyptian, Persian and Armenian accounts, including the dispute over Kitbuqa's death and Wassaf's white flags.
+  - Hayton's _Flor des estoires_ (RHC _Documents arméniens_, vol. 2, 1906, pp. 172–175) gives the Armenian view.
+- **Danghangpo.** Lee Jang-hee's biography of Yi in the Encyclopedia of Korean Culture adds a second modern account with the fleet's strength.
+  - No book was found. Aston's chapters in the Transactions of the Asiatic Society of Japan do not cover the naval battles of 1592. Hulbert's vol. 2 begins later, and his vol. 1 on the Internet Archive is a later edition still under copyright. No Japanese account was found.
+- **Yehuling.**
+  - D'Ohsson (vol. 1, pp. 128–132, 154; page = leaf − 77) gives the frontier warning, Alaqush's treachery, Mingan's defection and his warning about Rashid al-Din's dates.
+  - The Yuan Shi annals of Taizu (ch. 1, on Wikisource) date the campaign month by month, and disagree with the Jin Shi and with d'Ohsson on when Yehuling and Huan'erzui were fought.
+- **Crête-à-Pierrot.** Ardouin's _Études_ (vol. 5, 1853, pp. 81–109) adds:
+  - the outlawing of Toussaint and Christophe alone, and the siege lines;
+  - Rochambeau's failed assault, the ring sent to signal the evacuation, and Leclerc's understated losses;
+  - Ardouin's reply to Madiou on Pétion.

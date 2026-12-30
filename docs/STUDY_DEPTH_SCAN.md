@@ -282,3 +282,34 @@ Guadalcanal, Leyte Gulf, Iwo Jima and Okinawa. The planned American histories we
   - Huber (pp. 21–24, 89–122) is the Japanese side for Okinawa. He covers the Cho–Yahara contest in a staff where the commander's role was symbolic, the cost of the 4 May offensive, and the atrocities against civilians. He argues that the full American toll was about 72,000.
   - Nichols and Shaw (pp. 1–8, 258–275) give the island and its people, and the losses at sea and ashore.
 - **Not used.** Huber was read at the Internet Archive; the CGSC site remains off limits. HyperWar was fetched with certificate checks off, because its chain fails here. No Japanese memoir of these battles was found in an open copy.
+
+## R4, done
+
+Rivoli, the Pyramids, Acre, Ulm and Jena–Auerstedt. The planned French memoirs and Petre were read, together with a source from the other side for four of the five studies. The five studies grow from 3,980 to 6,115 words, and no section is now under 45 words.
+
+| Study          | Cited / books, before | Cited / books, after | Words, before → after |
+| -------------- | --------------------- | -------------------- | --------------------- |
+| Rivoli         | 5 / 1                 | 6 / 2                | 710 → 1,101           |
+| Pyramids       | 4 / 1                 | 6 / 3                | 773 → 1,176           |
+| Acre           | 6 / 1                 | 8 / 3                | 756 → 1,248           |
+| Ulm            | 4 / 2                 | 6 / 4                | 904 → 1,229           |
+| Jena–Auerstedt | 4 / 1                 | 7 / 4                | 837 → 1,361           |
+
+- **Rivoli.** Marmont's memoirs (vol. 1, 1857, in French, pp. 249–256) replace Bourrienne, who joined Bonaparte only after Rivoli. Marmont was Bonaparte's aide-de-camp in the battle.
+  - He gives Alvinczi's plan and five columns with their strengths, which supports the Fondation's count against Dodge's six.
+  - He also gives Bonaparte's twenty-four hours of hesitation, the plateau as the key, and his contempt for Rey.
+  - He dates the battle a day later than Dodge.
+  - No Austrian account was readable: Clausewitz's _Feldzug von 1796_ is in a Fraktur scan whose OCR is unusable.
+- **Pyramids.** Two sources are added:
+  - The Egyptian side: al-Jabarti's journal and Nakoula el-Turk's précis, in Cardin's French translation of 1838 (pp. 12–14; précis pp. 9–10). Jabarti says no chief thought to send spies, a wind blew sand into the Egyptians' eyes, and the entrenchments fell in three quarters of an hour; Nakoula says two hours. The précis has its own pagination, marked in the locators.
+  - Bourrienne (pp. 141–143, from the running heads) was on the flotilla, not at the battle. He gives Chebreisse and Bonaparte's own figure of two thousand enemy killed and wounded.
+- **Acre.** Two sources are added:
+  - Bourrienne (pp. 180–196) gives the Jaffa prisoners, shot on 10 March after three days of councils, and the retreat. He affirms the potion given to the incurable plague patients while admitting he did not see it given; this is set against Dodge.
+  - Barrow's life of Sidney Smith (vol. 1, 1848, pp. 277–290) prints Smith's dispatches. They cover Phélypeaux's death, the Chifflick regiment and the night of 7–8 May.
+- **Ulm.**
+  - Mayerhoffer von Vedropolje's _1805_ (Vienna, 1905, in German, pp. 14–20) gives the Austrian verdict on Mack. Mack is said to have reached "absurd" conclusions; the history also covers the lost 12 October and the capitulation signed on the 17th. It quotes Napoleon's "by marches alone" from a letter to Joseph, where Dodge cites one to Josephine. The OCR is rough but readable.
+  - Marbot (vol. 1, pp. 176–177) adds a French officer's judgment of Mack.
+- **Jena–Auerstedt.**
+  - Petre (1914, pp. 171–179) gives the verdict on Bernadotte, Hohenlohe's dispersal and Davout outflanking a force twice his size.
+  - Müffling's _Passages from My Life_ (1853, pp. 12–20) is the Prussian voice. It covers Brunswick's opinion of his generals and the Erfurt council of 5 October, and says plainly that Müffling wrote in defence of the Prussian army.
+  - Marbot (pp. 225–229) tells of the priest who showed the path up the Landgrafenberg.

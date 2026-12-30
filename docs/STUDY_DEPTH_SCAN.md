@@ -253,3 +253,32 @@ France 1940, the Battle of the Atlantic, Moscow 1941, Stalingrad, Kursk and Bagr
   - Vol. I (pp. 343–356): the French bases, the night surface attacks and the wolf packs, and why the escorts were unprepared.
   - Vol. III, part 1 (pp. 15–41): Dönitz's own explanation of May 1943, the Schnorkel and the Type XXI, the acoustic torpedo and the new Allied cypher. Roskill's 1960 silence about the code-breaking is set against Cox.
 - **Not used.** Zhukov's vol. 1 was searched, but the Moscow battle falls in vol. 2. Copies of Dönitz's memoir on the Internet Archive are lending-only or of unclear origin, so his own words come through Roskill. Loss figures given by one side only are not used.
+
+## R11, done
+
+Guadalcanal, Leyte Gulf, Iwo Jima and Okinawa. The planned American histories were read. They are joined by two works for the Japanese side: the Japanese record compiled for MacArthur, and Huber's study from Japanese sources. The four studies grow from 3,356 to 5,659 words, and no section is now under 45 words.
+
+| Study       | Cited / books, before | Cited / books, after | Words, before → after |
+| ----------- | --------------------- | -------------------- | --------------------- |
+| Guadalcanal | 4 / 3                 | 6 / 5                | 978 → 1,538           |
+| Leyte Gulf  | 4 / 4                 | 6 / 6                | 991 → 1,497           |
+| Iwo Jima    | 3 / 3                 | 5 / 5                | 698 → 1,292           |
+| Okinawa     | 3 / 1                 | 5 / 3                | 689 → 1,332           |
+
+- **_Reports of General MacArthur_, vol. II.** This is the Japanese record, compiled from the Demobilization Bureaux' monographs.
+  - Part I is used for Guadalcanal (pp. 146–149, 183, 193–198). It covers the first misreading of the landing as a reconnaissance in force, the directives of 13 and 31 August, and the decision of 31 December to evacuate. It also gives the evacuation of 10,572 men and the record's own warning that the wartime figures contradict each other.
+  - Part II is used for Leyte (pp. 365–402). It covers the alert from Suluan and the false belief in an American defeat off Formosa. It also covers Yamashita's shock at the order to fight on Leyte, Kurita's turn north at 12.36, Combined Fleet's indignation and the count of losses.
+- **Zimmerman (1949).** For Guadalcanal: Turner's withdrawal of the transports (pp. 49–50), and the conclusions with the Japanese testimony that Guadalcanal was the turning point (pp. 165–167).
+- **Cannon.** For Leyte:
+  - Leyte Valley (p. 11).
+  - The Japanese "serene assurance" after Formosa (p. 85).
+  - The Sixth Army–Halsey disagreement over what Kurita could have done (p. 92).
+  - The campaign's cost and results (pp. 367–369).
+- **Garand and Strobridge (USMC vol. IV, 1971), with Alexander (1994).** For Iwo Jima:
+  - Kuribayashi's abandonment of beach defence and the tunnelling (pp. 453–455), and the end of the battle (pp. 701–712).
+  - Alexander (pp. 4–5, 49–51) adds the navy's insistence on beach casemates and the garrison twice the American estimate. He also gives the two lasting controversies, the bombardment and piecemeal replacements.
+  - The two give different counts of B-29 emergency landings (2,251 against about 2,400).
+- **Huber, _Japan's Battle of Okinawa_ (1990), with Nichols and Shaw (1955).**
+  - Huber (pp. 21–24, 89–122) is the Japanese side for Okinawa. He covers the Cho–Yahara contest in a staff where the commander's role was symbolic, the cost of the 4 May offensive, and the atrocities against civilians. He argues that the full American toll was about 72,000.
+  - Nichols and Shaw (pp. 1–8, 258–275) give the island and its people, and the losses at sea and ashore.
+- **Not used.** Huber was read at the Internet Archive; the CGSC site remains off limits. HyperWar was fetched with certificate checks off, because its chain fails here. No Japanese memoir of these battles was found in an open copy.

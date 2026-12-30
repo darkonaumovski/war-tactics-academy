@@ -368,7 +368,7 @@ Smolensk 1812, Borodino, Maloyaroslavets, Lützen 1813 and Dresden. The five stu
   - Petre (pp. 222–226) gives Napoleon's double envelopment, the allied errors and von Caemmerer's "undeniable victory".
   - Wilson's diary (vol. 2, pp. 90–97) gives the sovereigns' opposition to the assault, the redoubt, Strehlen and Moreau's wound. His dates run a day late.
   - Müffling (p. 299) gives the allied expectation of a battle at Dresden.
-- **Napoleonic batches done.** R4–R6 are complete. R8 and R9 remain.
+- **Napoleonic batches done.** R4–R6 are complete.
 
 ## R8, done
 
@@ -403,3 +403,38 @@ Books here count both page-cited books and texts cited by their parts, as in the
   - the outlawing of Toussaint and Christophe alone, and the siege lines;
   - Rochambeau's failed assault, the ring sent to signal the evacuation, and Leclerc's understated losses;
   - Ardouin's reply to Madiou on Pétion.
+
+## R9, done
+
+First Ypres, Second Ypres and the Brusilov offensive, the last batch. The three studies grow from 3,257 to 5,067 words, and no section is under 45 words. Each gains the German side from Falkenhayn's memoir, and the two Ypres studies print the Reichsarchiv's figures and account as the British official history gives them.
+
+| Study              | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------------ | --------------------- | -------------------- | --------------------- |
+| First Ypres        | 2 / 2                 | 5 / 5                | 1,142 → 1,749         |
+| Second Ypres       | 3 / 1                 | 5 / 3                | 1,065 → 1,639         |
+| Brusilov offensive | 3 / 1                 | 5 / 3                | 1,050 → 1,679         |
+
+- **First Ypres.**
+  - Edmonds, 1914 vol. II (1925), adds the Worcestershire counter-attack and the withdrawal west of Gheluvelt that night (pp. 327–331; the OCR reads pp. 3xx as 8xx), the retrospect (pp. 460–465) and both sides' loss returns (pp. 466–468).
+  - Falkenhayn (1919, pp. 33–35) gives the German verdict and the turn to the defensive in the West.
+  - French's _1914_ (1919, pp. 254–258) gives the half-hour at the White Château.
+  - The debates now set French and Edmonds, who have Gheluvelt retaken, against Buchan and the German account.
+- **Second Ypres.**
+  - Edmonds and Wynne, 1915 vol. I (1927), print the Reichsarchiv's account of the German plan and first day (pp. 188–192), Edmonds's note on the law and the German literature of gas (pp. 193–194), the end of the battle and the losses on both sides (pp. 351–356).
+  - Falkenhayn (pp. 84–85) places the attack in the cover for Gorlice–Tarnów and admits that no reserves were ready to exploit it.
+- **Brusilov offensive.**
+  - Knox, vol. II (1921, pp. 433–447), gives the Russian order of battle, the preparations, the 8th and 7th Army attacks and the views of Kaledin and others.
+  - Falkenhayn (pp. 244–253) gives the German view: the "reconnaissance", the thirty-mile gap at Lutsk, Linsingen's group and the dispute with the Austrian command.
+
+## The round, done
+
+All eleven batches are complete. Across the site the studies now hold 10,235 sentences and 246,079 words, against 9,379 and 220,286 when the scan was made. Measured as in the first table:
+
+| Measure                          | At the scan | Now |
+| -------------------------------- | ----------- | --- |
+| Sections under 45 words          | 534         | 267 |
+| Studies under 1,000 words        | 97          | 58  |
+| Studies that cite four or fewer  | 98          | 55  |
+| Studies that cite three or fewer | 32          | 8   |
+
+The studies still under these marks were not among the 52 the scan chose. The historian review in the same roadmap item still needs outside reviewers.

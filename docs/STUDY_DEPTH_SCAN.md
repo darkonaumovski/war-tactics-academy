@@ -220,3 +220,36 @@ Blenheim, Breitenfeld, Chancellorsville, Gettysburg and Tsushima. These were lon
   - **Semenoff:** _The Battle of Tsu-shima_ gives the Russian view from the flagship Suvorov.
   - **The British official history:** vol. III (pp. 746–800) reconstructs the battle and defends Rozhestvensky's decision to fight while faulting his approach.
 - **Method.** The new sentences were added to the existing sections, keeping the earlier text and its citations. Where a study had said that no contemporary account was read, that sentence now says which contemporary voices are quoted, and through whom.
+
+## R10, done
+
+France 1940, the Battle of the Atlantic, Moscow 1941, Stalingrad, Kursk and Bagration. The plan was to read Ellis and Ziemke further. Instead the batch reads open books that give the commanders' own voices, from both sides. The new sentences go into the existing sections, and the six studies grow from 5,155 to 8,703 words. No section is now under 45 words.
+
+| Study                  | Cited / books, before | Cited / books, after | Words, before → after |
+| ---------------------- | --------------------- | -------------------- | --------------------- |
+| France 1940            | 5 / 1                 | 6 / 2                | 901 → 1,399           |
+| Battle of the Atlantic | 5 / 1                 | 7 / 3                | 864 → 1,425           |
+| Moscow 1941            | 3 / 1                 | 6 / 4                | 705 → 1,365           |
+| Stalingrad             | 4 / 1                 | 7 / 4                | 944 → 1,713           |
+| Kursk                  | 4 / 2                 | 7 / 5                | 805 → 1,389           |
+| Bagration              | 3 / 1                 | 5 / 3                | 936 → 1,412           |
+
+- **Liddell Hart, _The Other Side of the Hill_ (1948).** This is the German voice for France, Moscow, Stalingrad and Kursk. It records Liddell Hart's interviews with Rundstedt, Kleist, Blumentritt, Tippelskirch and others.
+  - France (pp. 119–143): Manstein's plan, the halt on the Oise and the halt before Dunkirk. The halt is set against Ellis's finding that the decision was first Rundstedt's. Blumentritt's political reading of the halt is included, with Liddell Hart's own caution about where it comes from.
+  - Moscow (pp. 186–200): Blumentritt on the turn to Kiev, Vyazma and the last push. Tippelskirch and Rundstedt disagree about Hitler's stand-fast order.
+  - Stalingrad (pp. 197–218): Kleist's view that the city was a flank objective, the missed chance of July and Blumentritt's warnings about the Don flank.
+  - Kursk (p. 221): Kleist's view of Citadel.
+- **Rokossovsky, _A Soldier's Duty_.** This adds a Soviet commander who differs from Zhukov.
+  - Moscow: the Istra telegram (pp. 77–78).
+  - Stalingrad: the encirclement, the 2nd Guards Army dispute, the ultimatum and the surrender (pp. 146–172).
+  - Kursk: the counter-barrage and Ponyri (pp. 175–202). He also rejects the claim that the Central Front held because it faced the weaker German group.
+  - Bagration: the two strikes on the right wing and Bobruisk (pp. 234–245).
+- **Zhukov, _Reminiscences and Reflections_, vol. 2.**
+  - Moscow: Typhoon, the counteroffensive and the January 1942 offensive (pp. 21–60).
+  - Stalingrad: the September plan (pp. 93–97) and his verdict on the battle (pp. 141–143).
+  - Kursk: his self-criticism of the counter-preparation (pp. 180–197).
+  - Bagration: his rebuttal of Rokossovsky's account of the two blows (pp. 266–278). The disagreement is set out in the debates section.
+- **Roskill, _The War at Sea_, vol. I and vol. III, part 1.**
+  - Vol. I (pp. 343–356): the French bases, the night surface attacks and the wolf packs, and why the escorts were unprepared.
+  - Vol. III, part 1 (pp. 15–41): Dönitz's own explanation of May 1943, the Schnorkel and the Type XXI, the acoustic torpedo and the new Allied cypher. Roskill's 1960 silence about the code-breaking is set against Cox.
+- **Not used.** Zhukov's vol. 1 was searched, but the Moscow battle falls in vol. 2. Copies of Dönitz's memoir on the Internet Archive are lending-only or of unclear origin, so his own words come through Roskill. Loss figures given by one side only are not used.

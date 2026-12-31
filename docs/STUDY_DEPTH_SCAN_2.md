@@ -1,0 +1,163 @@
+# Study depth, second round: Phase 0 scan
+
+Scan of 31 December 2026. The first study depth round (`docs/STUDY_DEPTH_SCAN.md`) deepened the 52 studies that scored 6 or more on its measures. Its fourth decision left the studies that scored 4 or 5 for a second scan once those were done. This is that scan. It belongs to the same roadmap item, Priority 1.1: "add contrasting scholarship, and expand the brief study sections." The historian review named in that item still needs outside reviewers and is not part of this work. Nothing on the site changes with this scan.
+
+## What the studies hold now
+
+The figures are measured the same way as in the first scan, after its eleven batches.
+
+| Measure                                                    | At the first scan | Now     |
+| ---------------------------------------------------------- | ----------------- | ------- |
+| Studies                                                    | 213               | 213     |
+| Sentences                                                  | 9,379             | 10,235  |
+| Words                                                      | 220,286           | 246,079 |
+| Sources listed                                             | 1,255             | 1,380   |
+| Sources listed but cited nowhere                           | 225               | 225     |
+| Sections under 45 words                                    | 534               | 267     |
+| Studies under 1,000 words                                  | 97                | 58      |
+| Studies that cite four sources or fewer                    | 98                | 55      |
+| Studies that cite three or fewer                           | 32                | 8       |
+| Studies that cite no book or numbered text, only web pages | 4                 | 0       |
+
+A study now runs to a median of 1,152 words, in 47 sentences. It cites a median of five of its sources, three of them books or numbered texts. In the median study, 89 per cent of the sentences carry a page or other locator. The 225 uncited sources are the same as before: mostly _Britannica_ and _1914-1918-online_ articles, kept in the source lists as the citation round decided.
+
+## How the studies were scored
+
+The six measures and their points are those of the first scan, so the two scans can be compared:
+
+- **Sources cited:** 2 points for each source below five.
+- **Books or numbered texts cited:** 2 points for each below two.
+- **Length:** 2 points under 1,000 words, 1 under 1,200.
+- **Located sentences:** 2 points if under 40 per cent carry a page or locator, 1 if under 55 per cent.
+- **Short sections:** 2 points for five or more sections under 45 words, 1 for three or four.
+- **Debate:** 1 point if the historiographical debates section has under 60 words.
+
+No study now scores 6 or more. Eighteen score 5 and thirty score 4. These 48 are the studies the first scan named for this one, and none of the 52 it deepened is among them. Thirty-three score 3, and the remaining 114 score 2 or less.
+
+The 48 are where most of what is still thin now sits:
+
+- 145 of the 267 sections under 45 words;
+- 30 of the 58 studies under 1,000 words;
+- 30 of the 55 studies that cite four sources or fewer;
+- all eight studies that cite three or fewer.
+
+They fall into four groups:
+
+- **Napoleon (16).** The four shortest studies on the site are from the Italian campaign of 1796: Lodi, Arcole, Castiglione and Montenotte, at 532 to 677 words, with seven to ten short sections each. With Toulon (787 words) they rest on Dodge, pages from napoleon.org and, for Toulon, Rose's study of Lord Hood. None gives the Austrian or Piedmontese side from more than a biographical dictionary. The 1814 studies rest on Dodge and Petre's _Napoleon at Bay_. Badajoz and Burgos rest mainly on Oman and cite four sources each.
+- **Ancient (3).** Cannae, Gaza and the Sogdian Rock rest on the ancient texts and encyclopedia articles, with no modern military history. Cannae cites three sources.
+- **Other periods (20).** Most already rest on books or primary texts, and the main lack is a fifth source. Often it would be a voice from the other side, or from a side the study does not yet hear: the Afghan side of Panipat, the Vijayanagara side of Talikota, the Mughal historian of Pratapgad, Nader Shah's court historian on Karnal, the Ethiopian court on Adwa, and a French knight who fought at Agincourt. Hastings, Adwa, Nagashino, Constantinople and Leuthen carry a page or other locator on only 20 to 51 per cent of their sentences, since much of their text rests on web pages.
+- **World Wars (9).** Four First World War studies (the Marne, Jutland, Passchendaele and the Meuse-Argonne) rest on Buchan, museum pages and at most one commander's account. Barbarossa and Market Garden rest on museum pages and U.S. Army histories, with no German or Soviet commander's account. The three Burma studies rest on Kirby and the despatches; they are short, and only Meiktila cites a Japanese monograph.
+
+## Candidate sources, checked
+
+Every source below was found on the Internet Archive, Wikisource, Livius or HyperWar on 31 December 2026. For the Archive items, the metadata was checked for searchable text, page-number data and lending restrictions, and the text was searched for the battles it is proposed for. None of those listed is lending-only. Seven have text but no page data, so their pages must be read from the scan: the Clausewitz translation, Rose's first volume, Corbett's third, Elliot and Dowson's seventh, Krishnaswami Aiyangar, Keene and Kincaid.
+
+| Source                                                                                        | Where                                                                                   | For                                                                        |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Clausewitz, _La campagne de 1796 en Italie_, French trans. (1899)                             | IA `lacampagnedeeni00claugoog`                                                          | Montenotte, Lodi, Castiglione, Arcole                                      |
+| J. Holland Rose, _The Life of Napoleon I_, vols. I and II (1902)                              | IA `in.ernet.dli.2015.47323`, `cu31924022599835`                                        | Toulon, Italy 1796; 1814, Ligny                                            |
+| Paul Cottin, _Toulon et les Anglais en 1793_ (1898)                                           | IA `toulonetlesangla00cott`                                                             | Toulon                                                                     |
+| Marmont, _Mémoires_, vols. 1 and 6 (1857)                                                     | IA `mmoiresdumarchal01marm`, `mmoiresduma06marm`                                        | Italy 1796; La Rothière, the Six Days, Laon                                |
+| Bourrienne, _Memoirs_, vol. 1; al-Jabarti; Barrow's _Sidney Smith_ (as used in R4)            | IA `memoirsofnapole01bour`, `journaldabdurra00cardgoog`, `india.history.resource.40673` | Aboukir 1799                                                               |
+| Lieut.-Col. Spalding, _Suvoroff_ (1890)                                                       | IA `suvoroff00spaliala`                                                                 | Zurich 1799, the Russian side                                              |
+| Petre, _Napoleon and the Archduke Charles_ (1909); Marbot, vol. 1 (as used in R4–R5)          | IA `napoleon-the-archduke-charles`, `in.ernet.dli.2015.161194`                          | Eckmühl                                                                    |
+| John T. Jones, _Journals of Sieges … in Spain_, vol. I (3rd ed., 1846)                        | IA `journalsofsieges01jone`                                                             | Badajoz, Burgos                                                            |
+| W. F. P. Napier, _History of the War in the Peninsula_, vols. IV (1834) and V                 | IA `dli.ministry.02937`, `historyofwarinp05napi`                                        | Badajoz; Burgos                                                            |
+| John Kincaid, _Adventures in the Rifle Brigade_ (1929 reprint)                                | IA `in.ernet.dli.2015.157594`                                                           | Badajoz                                                                    |
+| Marbot, vol. 2; Ségur, vol. 2; Wilson's _Narrative_ (as used in R5–R6)                        | IA `in.ernet.dli.2015.160961`, `in.ernet.dli.2015.33060`, `narrativeofevent00wils`      | Berezina; Marbot also Hanau                                                |
+| Petre, _Napoleon's Last Campaign in Germany, 1813_ (as used in R6)                            | IA `napoleonslastcam00petr`                                                             | Hanau                                                                      |
+| Henry Houssaye, _Napoleon and the Campaign of 1814_, trans. McClintock (1914)                 | IA `napoleoncampaign00housuoft`                                                         | La Rothière, the Six Days, Laon                                            |
+| Müffling, _Passages from My Life_ (1853)                                                      | IA `passagesfrommyli00muffiala`                                                         | 1814 and Ligny, the Prussian side                                          |
+| Henry Houssaye, _1815: Waterloo_ (English trans., 1900)                                       | IA `1815waterloo00housuoft`                                                             | Ligny                                                                      |
+| William Siborne, _History of the War in France and Belgium in 1815_                           | IA `historyofwarinfr00sibouoft`                                                         | Ligny                                                                      |
+| John Codman Ropes, _The Campaign of Waterloo_ (1892)                                          | IA `campaignofwaterl00ropeuoft`                                                         | Ligny                                                                      |
+| T. A. Dodge, _Hannibal_ (1891)                                                                | IA `hannibalhistoryo01dodg`                                                             | Cannae                                                                     |
+| Appian, _The War against Hannibal_ 7.16–26, trans. Horace White                               | Livius, `sources/content/appian/appians-histories` (book 7)                             | Cannae                                                                     |
+| T. A. Dodge, _Alexander_ (1890)                                                               | IA `alexanderhistory00dodg`                                                             | Gaza, the Sogdian Rock                                                     |
+| J. B. Bury, _History of the Later Roman Empire_, vol. II (1923)                               | IA `historyoflaterr02buryuoft`                                                          | Dara                                                                       |
+| E. A. Freeman, _The Norman Conquest_, vol. III                                                | IA `historynormanco19freegoog`                                                          | Hastings                                                                   |
+| Wace, _Roman de Rou_, trans. Edgar Taylor (1837)                                              | IA `masterwacehischr00waceuoft`                                                         | Hastings                                                                   |
+| Jehan de Waurin, _Chronicles_, trans. Hardy, vol. II                                          | IA `collectionofchro02wavr`                                                             | Agincourt, a French knight in the battle                                   |
+| N. H. Nicolas, _History of the Battle of Agincourt_ (1833)                                    | IA `historyofbattleo00nico`                                                             | Agincourt                                                                  |
+| Chedomil Mijatovich, _Constantine, the Last Emperor of the Greeks_ (1892)                     | IA `constantinelaste00mijauoft`                                                         | Constantinople                                                             |
+| Archenholz, _The History of the Seven Years War in Germany_ (1843)                            | IA `historysevenyea00cattgoog`                                                          | Leuthen                                                                    |
+| _Shinchō kōki_, book 8                                                                        | ja.wikisource `信長公記/我自刊我書`                                                     | Nagashino, the Oda chronicle                                               |
+| Frank Brinkley, _A History of the Japanese People_ (1915)                                     | IA `historyofjapanes00brin`                                                             | Nagashino, Sekigahara                                                      |
+| Yu Seong-ryong, _Jingbirok_, book 1                                                           | zh.wikisource `懲毖錄/卷一`                                                             | Hansan Island, the Korean court                                            |
+| Elliot and Dowson, _History of India as Told by Its Own Historians_, vols. V, VII, VIII       | IA `in.ernet.dli.2015.21211`, `in.ernet.dli.2015.501804`, `in.ernet.dli.2015.22817`     | Panipat (Ahmad Yādgār); Pratapgad (Khāfī Khān); Karnal (Ānand Rām Mukhlis) |
+| William Erskine, _History of India under Baber and Humayun_, vol. I (1854)                    | IA `in.ernet.dli.2015.62925`                                                            | Panipat                                                                    |
+| S. Krishnaswami Aiyangar, _Sources of Vijayanagar History_ (1919)                             | IA `cu31924024120150`                                                                   | Talikota, the Vijayanagara side                                            |
+| Kincaid and Parasnis, _A History of the Maratha People_, vol. I (1918)                        | IA `india.history.resource.92235`                                                       | Pratapgad                                                                  |
+| Mirza Mahdi Khan, _Histoire de Nader Chah_, trans. William Jones (1770)                       | IA `bim_eighteenth-century_histoire-de-nader-chah-_mahdi-khan-astarabadi_1770`          | Karnal, Nader's court historian                                            |
+| H. G. Keene, _The Fall of the Moghul Empire_ (1876)                                           | IA `fallmoghulempir00keengoog`                                                          | Panipat 1761                                                               |
+| Lord Roberts, _Forty-One Years in India_ (1898)                                               | IA `fortyoneyearsin00robegoog`                                                          | Delhi 1857                                                                 |
+| W. H. Prescott, _History of the Conquest of Mexico_, vol. III                                 | IA `conquestofmexico03pres`                                                             | Tenochtitlan                                                               |
+| _Personal Memoirs of U. S. Grant_                                                             | IA `complete-personal-memoirs-of-u.-s.-grant`                                           | Mexico City 1847                                                           |
+| M. F. Paz Soldán, _Historia del Perú independiente, 1822–1827_, vol. II (1919)                | IA `historiadelper02pazs`                                                               | Ayacucho                                                                   |
+| Winwood Reade, _The Story of the Ashantee Campaign_ (1874)                                    | IA `storyofashanteec00read`                                                             | Amoaful                                                                    |
+| Guèbrè Sellassié, _Chronique du règne de Ménélik II_ (1930)                                   | IA `chronique-du-regne-de-menelik-ii-roi-des-rois-dethiopie`                            | Adwa, the Ethiopian court                                                  |
+| Alexander von Kluck, _The March on Paris and the Battle of the Marne_ (1920)                  | IA `marchonparisbatt00klucuoft`                                                         | The Marne, the German side                                                 |
+| J. E. Edmonds, _Military Operations: France and Belgium, 1914_, vol. I (1922)                 | IA `militaryoperatio01edmouoft`                                                         | The Marne                                                                  |
+| Jellicoe, _The Grand Fleet, 1914–1916_ (1919)                                                 | IA `grandfleet19141900jell`                                                             | Jutland                                                                    |
+| Georg von Hase, _Kiel and Jutland_ (1921)                                                     | IA `kieljutland00haseuoft`                                                              | Jutland, from the Derfflinger                                              |
+| Julian Corbett, _Naval Operations_, vol. III (1923)                                           | IA `in.ernet.dli.2015.523439`                                                           | Jutland                                                                    |
+| Ludendorff, _My War Memories_, vol. II (as used in R3)                                        | IA `mywarmemories19102lude`                                                             | Passchendaele, the Meuse-Argonne                                           |
+| American Battle Monuments Commission, _American Armies and Battlefields in Europe_ (1938)     | IA `americanarmiesba00wash`                                                             | The Meuse-Argonne                                                          |
+| Liddell Hart, _The Other Side of the Hill_; Rokossovsky, _A Soldier's Duty_ (as used in R10)  | IA `in.ernet.dli.2015.186745`, `a-soldiers-duty-rokossovsky`                            | Barbarossa                                                                 |
+| L. F. Ellis, _Victory in the West_, vol. II (1968)                                            | IA `victory-west-vol-2`                                                                 | Market Garden                                                              |
+| John C. Warren, _Airborne Operations in World War II, European Theater_ (USAF Study 97, 1956) | IA `AirborneOperationsInWorldWarIIEuropeanTheater`                                      | Market Garden                                                              |
+| _The Brereton Diaries_ (1946)                                                                 | IA `TheBreretonDiaries`                                                                 | Market Garden, the airborne army's commander                               |
+| Japanese Monograph No. 132 (28th Army in 1945)                                                | HyperWar `Japan/Monos/pdfs/JM-132/JM-132.pdf` (plain http)                              | Rangoon 1945, the Japanese side                                            |
+
+Several studies can also be deepened by reading more of sources they already cite: Kirby's vols. II and IV and Madan for the three Burma studies, the _Tarikh es-Soudan_ and Castries for Tondibi, Brackenbury and Claridge for Amoaful, Baratieri for Adwa, and Procopius for Dara.
+
+Not found or not usable:
+
+- **Austrian accounts of 1796 and of Leuthen.** None was found in a readable text. Clausewitz's critique, in a French translation set in roman type, stands in for 1796 as an outside judgment, not an Austrian one.
+- **The _Tarikh el-fettach_.** The Archive copy is the Arabic text only, without Houdas and Delafosse's French translation, so Tondibi gains no Songhay chronicle beyond al-Sadi.
+- **Berkeley's _Campaign of Adowa_.** It is on the Archive only in lending copies.
+- **A Japanese account of Sekigahara.** Rai Sanyō's _Nihon gaishi_ on Wikisource has only books 1, 2 and 22 transcribed, and book 22 covers the Osaka campaigns, not Sekigahara. No other chronicle of the battle was found there.
+- **Japanese accounts of the first Arakan campaign and Meiktila.** JM-148 and JM-59 have no PDFs on HyperWar. The Indian official histories are lending-only on the Archive, as the Slim volume found.
+- **Gutenberg and LacusCurtius.** Neither answered scripted requests during the scan, so their copies of the _Anglo-Saxon Chronicle_, Gibbon and Plutarch's _Fabius_ were not checked. Grant's memoirs are proposed from the Archive's copy instead. LacusCurtius, read in the browser, has no _Hannibalic War_ of Appian; Livius's copy was read there instead.
+- **Never attempted, as before:** _1914-1918-online_, the CGSC library and Britannica.
+
+## Proposed batches
+
+Ten batches of three to six studies, by period, in the same cycle as the first round: start, commit, push. Each batch adds the sources named, cited sentence by sentence. It lengthens the short sections from those sources, and adds or sharpens a contrasting view where the new source gives one. The batches are lettered U, since G and R are taken.
+
+| Batch | Studies                                                                      | Main additions                                                                                                                |
+| ----- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| U1    | Toulon, Montenotte, Lodi, Castiglione, Arcole                                | Clausewitz's _1796_, Marmont vol. 1, Rose vol. I; Cottin for Toulon                                                           |
+| U2    | Aboukir 1799, Zurich 1799, Eckmühl, Badajoz 1812, Burgos 1812, Berezina      | Bourrienne, al-Jabarti and Sidney Smith; Spalding; Petre 1809 and Marbot; Jones and Napier, Kincaid; Ségur, Wilson and Marbot |
+| U3    | Hanau, La Rothière, the Six Days, Laon, Ligny                                | Petre 1813 and Marbot; Houssaye's _1814_, Müffling and Marmont vol. 6; Houssaye's _1815_, Siborne, Ropes, Rose vol. II        |
+| U4    | Cannae, Gaza, the Sogdian Rock                                               | Dodge's _Hannibal_ and _Alexander_; Appian                                                                                    |
+| U5    | Dara, Hastings, Agincourt, Constantinople, Leuthen                           | Bury; Freeman and Wace; Waurin and Nicolas; Mijatovich; Archenholz                                                            |
+| U6    | Nagashino, Hansan Island, Sekigahara                                         | _Shinchō kōki_, Brinkley; the _Jingbirok_                                                                                     |
+| U7    | Panipat, Talikota, Pratapgad, Karnal, Panipat 1761, Delhi 1857               | Elliot and Dowson V, VII, VIII; Erskine; Krishnaswami Aiyangar; Kincaid and Parasnis; Mahdi Khan; Keene; Roberts              |
+| U8    | Tenochtitlan, Tondibi, Mexico City 1847, Ayacucho, Amoaful, Adwa             | Prescott; Grant; Paz Soldán; Reade; the Menelik chronicle; the Tondibi sources read further                                   |
+| U9    | The Marne 1914, Jutland, Passchendaele, the Meuse-Argonne                    | Kluck, Edmonds 1914 I; Jellicoe, Hase, Corbett III; Ludendorff II; the ABMC history                                           |
+| U10   | Barbarossa, Market Garden, the first Arakan, Meiktila–Mandalay, Rangoon 1945 | Liddell Hart, Rokossovsky; Ellis II, Warren, Brereton; JM-132; Kirby and Madan read further                                   |
+
+The scores of the 48, from the scan's measures (sources cited, of them books or numbered texts, words, sections under 45 words, score):
+
+| Batch | Study (cited / books / words / short sections / score)                                                                                  |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| U1    | Toulon 5/2/787/5/4; Montenotte 6/2/677/7/4; Lodi 6/2/532/10/4; Castiglione 6/2/576/10/4; Arcole 6/2/561/9/4                             |
+| U2    | Aboukir 7/1/758/4/5; Zurich 5/3/860/5/4; Eckmühl 4/2/979/2/4; Badajoz 4/3/958/1/4; Burgos 4/3/964/2/4; Berezina 5/2/762/6/4             |
+| U3    | Hanau 7/1/803/4/5; La Rothière 6/2/885/5/4; Six Days 4/2/1,015/3/4; Laon 6/3/921/6/4; Ligny 6/1/971/2/4                                 |
+| U4    | Cannae 3/3/1,152/0/5; Gaza 6/4/774/7/5; Sogdian Rock 7/2/812/5/4                                                                        |
+| U5    | Dara 3/2/1,236/1/4; Hastings 5/1/1,249/0/4; Agincourt 4/1/1,210/2/4; Constantinople 4/1/1,418/1/5; Leuthen 4/1/1,280/0/5                |
+| U6    | Nagashino 4/2/1,128/4/5; Hansan Island 3/2/1,469/2/4; Sekigahara 4/1/1,398/0/4                                                          |
+| U7    | Panipat 3/2/1,364/0/4; Talikota 4/4/931/1/4; Pratapgad 3/3/1,125/2/5; Karnal 3/2/1,421/1/4; Panipat 1761 4/4/944/2/4; Delhi 4/4/886/2/4 |
+| U8    | Tenochtitlan 4/4/857/3/5; Tondibi 4/4/959/2/4; Mexico City 4/4/777/3/5; Ayacucho 4/4/817/0/5; Amoaful 4/4/966/0/4; Adwa 4/1/1,363/2/5   |
+| U9    | Marne 4/1/1,230/2/4; Jutland 3/2/1,167/1/5; Passchendaele 4/2/1,101/3/4; Meuse-Argonne 3/3/1,126/0/5                                    |
+| U10   | Barbarossa 5/2/986/3/4; Market Garden 5/1/906/3/5; First Arakan 4/4/900/3/5; Meiktila–Mandalay 5/5/821/5/5; Rangoon 4/4/737/4/5         |
+
+Aboukir, Hanau and the Sogdian Rock already cite six or seven sources, but most of them are short web pages. Their scores come from the short sections and the single book or two.
+
+## Decisions to take
+
+1. **The target for a deepened study.** Recommended: the first round's target, unchanged. That is at least five cited sources, at least two of them books or numbered texts, about 1,000 words or more, and no section under 45 words where the sources allow. A study whose sources are exhausted stays shorter rather than padded.
+2. **Contrasting scholarship.** Recommended: as before, each batch adds a source from the other side where an open one exists, and the debates section names the disagreement. Where none exists, the batch says so. The gaps already found are listed above.
+3. **Order.** Recommended: U1 first, since four of its studies are the shortest on the site, then U4 and U9, where a study cites only three sources. Then U7, U8, U5 and U6, the studies outside the collections. Then U10, and last the other Napoleonic batches, U2 and U3.
+4. **Scope.** Recommended: the 48 studies scoring 4 or 5. The 33 that score 3 are left out: most run to about 1,000 words or more, and none cites fewer than four sources. They can be taken up after U10, or left for the historian review.

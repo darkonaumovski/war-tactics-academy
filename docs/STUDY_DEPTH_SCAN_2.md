@@ -312,3 +312,58 @@ Panipat, Talikota, Pratapgad, Karnal, Panipat 1761 and Delhi 1857. Each gains a 
   - Hodson's shooting of the princes;
   - the losses.
 - **Not used.** As before, no account by a soldier who fought for the king at Delhi was read. The Mahdi Khan scan has no page data, so its pages were read from the images.
+
+## U8, done
+
+Tenochtitlan, Tondibi, Mexico City 1847, Ayacucho, Amoaful and Adwa. Each gains a fifth cited source, and the six studies grow from 5,739 to 8,591 words, with no section under 45 words. Adwa gains its second book, and with it the Ethiopian side the study said it lacked.
+
+| Study            | Cited / books, before | Cited / books, after | Words, before → after |
+| ---------------- | --------------------- | -------------------- | --------------------- |
+| Tenochtitlan     | 4 / 4                 | 5 / 5                | 857 → 1,224           |
+| Tondibi          | 4 / 4                 | 5 / 5                | 959 → 1,338           |
+| Mexico City 1847 | 4 / 4                 | 5 / 5                | 777 → 1,293           |
+| Ayacucho         | 4 / 4                 | 5 / 5                | 817 → 1,271           |
+| Amoaful          | 4 / 4                 | 5 / 5                | 966 → 1,425           |
+| Adwa             | 4 / 1                 | 5 / 2                | 1,363 → 2,040         |
+
+- **Tenochtitlan.** Prescott's _Conquest of Mexico_ (Kirk's edition, vol. 3, 1883, pp. 193–214) adds:
+  - the seventy-five days of Cortés's count;
+  - the exodus along the causeways;
+  - the range of the death tolls, from 120,000 to 240,000, and the gold;
+  - the dismissal of the allies;
+  - Prescott's own judgments, attributed as his.
+- **Tondibi.** Barth's _Travels and Discoveries_ (vol. 4, 1858, pp. 614–625) summarises the Timbuktu chronicle, which he took for Ahmed Baba's. It gives:
+  - a further date (18 Jumada II);
+  - a Spanish note of 1648 that makes Judar a native of Almería;
+  - the lone Portuguese cannon;
+  - the Arma garrisons.
+
+  Al-Sadi (pp. 217–219) and Castries (pp. 450–451) were read further for the qaids, the night raids on the march and the order of battle.
+
+- **Mexico City 1847.** Grant's _Personal Memoirs_ (vol. 1, 1885, pp. 140–169) gives a lieutenant's view:
+  - San Antonio and Contreras;
+  - the howitzer in the San Cosme belfry;
+  - his verdicts on Molino del Rey, Chapultepec and the war itself.
+- **Ayacucho.** Paz Soldán's _Historia del Perú independiente_ (vol. 2, Madrid, 1919, pp. 88–106) adds:
+  - the order to fight;
+  - Canterac's dispositions;
+  - a third set of losses;
+  - the council on Condorcanqui;
+  - the terms of the capitulation;
+  - the murder of Sucre's courier;
+  - Paz Soldán's view of Bolívar's proclamations.
+- **Amoaful.** Winwood Reade's _Story of the Ashantee Campaign_ (1874, pp. 300–324), by the correspondent of _The Times_ who marched with the front column, adds:
+  - the road cut with an oiled saw;
+  - the 42nd's losses;
+  - a third time for the taking of the village (11.45);
+  - his case against the parallel columns.
+- **Adwa.** The chronicle of Menelik's reign by Gebre Selassie, in Coppet's annotated French translation (vol. 2, 1931, pp. 434–450), gives:
+  - the court's account of the dry Mereb;
+  - Mangasha's warning against attacking forts;
+  - the dawn alarm;
+  - Taytu's part;
+  - the three combats.
+
+  Coppet's notes bring in Berkeley's and Wylde's figures, which replace the study's three statements that figures are not used.
+
+- **Not used.** No Mexica, Songhay, Asante or royalist soldier's own account was found. Some of the chronicle's page numbers are lost in the microfilm's text, so those pages are cited as ranges.

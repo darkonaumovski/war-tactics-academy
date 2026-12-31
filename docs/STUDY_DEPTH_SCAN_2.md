@@ -240,3 +240,35 @@ Books here count both page-cited books and texts cited by their sections.
   - Dodge (pp. 499–507) gives the winter at Nautaca, the ground, the thirty thousand Bactrian and Sogdian youths taken as soldiers and hostages, and his reading of the marriage as policy.
   - Strabo (11.11.4) preserves a tradition in which both rocks fell through betrayal and Roxane was married on the rock of Sisimithres. It is set against Arrian's climbers.
 - **Not used.** No open translation of Curtius's full account of either siege was found: the Archive copy checked is a school edition of the Latin text. Josephus's story of Jerusalem is cited only as Dodge repeats it.
+
+## U9, done
+
+The Marne 1914, Jutland, Passchendaele and the Meuse-Argonne. These were long already. What they lacked was a second book and the other side, so the new sentences go into the existing sections. The four studies grow from 4,624 to 6,724 words, and no section is under 45 words.
+
+| Study         | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------- | --------------------- | -------------------- | --------------------- |
+| Marne 1914    | 4 / 1                 | 6 / 3                | 1,230 → 1,911         |
+| Jutland       | 3 / 2                 | 6 / 5                | 1,167 → 1,743         |
+| Passchendaele | 4 / 2                 | 5 / 3                | 1,101 → 1,502         |
+| Meuse-Argonne | 3 / 3                 | 5 / 5                | 1,126 → 1,568         |
+
+- **The Marne.**
+  - Kluck's _March on Paris_ (1920, with notes by the British official historians, pp. 84–166) gives the German First Army's view. It covers its poor communications with the Supreme Command and the gap that opened on 9 September. It also prints the war diary's minute of Hentsch's visit and Kluck's retrospect.
+  - Edmonds's official history for 1914, vol. I (pp. 264–304), gives the German orders and Moltke's words to Helfferich. It also gives the divisions on each side and Hentsch's own statement.
+  - **Debates:** whether the British advance decided Bülow's retreat, and whether Kluck could have won against Maunoury.
+- **Jutland.**
+  - Jellicoe's _The Grand Fleet_ (1919, pp. 346–411) gives his reasons for the deployment, for the turn away from the torpedoes and against a night action, and his answer to the German claim of victory.
+  - Hase's _Kiel and Jutland_ (1921), by the first gunnery officer of the _Derfflinger_, gives the gunnery log of the _Queen Mary_'s destruction, the battlecruisers' charge and the identification of the _Invincible_.
+  - Corbett's _Naval Operations_, vol. III (1923), gives the call sign left at Wilhelmshaven, which made the Admiralty place Scheer still in the Jade. It also gives the night intercepts that Jellicoe could not trust.
+- **Passchendaele.**
+  - Ludendorff's memoirs, vol. 2 (pp. 476–495), give the German Supreme Command's view:
+    - the "bid for final victory" and for the submarine bases;
+    - the artillery as the strength of the attack of 20 September;
+    - the change to an advanced zone after 4 October;
+    - the cost of the October battles.
+  - They are set against Haig's despatch.
+- **The Meuse-Argonne.**
+  - The American Battle Monuments Commission's history of 1938 (pp. 167–192) gives the railway objective, the concentration of 600,000 men by night, the attack of 1 November and the result.
+  - Ludendorff (pp. 719, 743–744) gives the German view that the American attacks broke down with heavy losses.
+  - The study now sets the two against each other, along with the two counts of guns taken (847 and 874).
+- **Not used.** Pershing's _My Experiences in the World War_ (1931) is on the Archive only in lending copies.

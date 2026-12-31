@@ -272,3 +272,43 @@ The Marne 1914, Jutland, Passchendaele and the Meuse-Argonne. These were long al
   - Ludendorff (pp. 719, 743–744) gives the German view that the American attacks broke down with heavy losses.
   - The study now sets the two against each other, along with the two counts of guns taken (847 and 874).
 - **Not used.** Pershing's _My Experiences in the World War_ (1931) is on the Archive only in lending copies.
+
+## U7, done
+
+Panipat, Talikota, Pratapgad, Karnal, Panipat 1761 and Delhi 1857. Each gains a voice from a side the study had not yet heard, and the six studies grow from 6,671 to 9,423 words, with no section under 45 words.
+
+| Study        | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------ | --------------------- | -------------------- | --------------------- |
+| Panipat      | 3 / 2                 | 5 / 4                | 1,364 → 1,926         |
+| Talikota     | 4 / 4                 | 5 / 5                | 931 → 1,276           |
+| Pratapgad    | 3 / 3                 | 5 / 5                | 1,125 → 1,622         |
+| Karnal       | 3 / 2                 | 5 / 4                | 1,421 → 1,977         |
+| Panipat 1761 | 4 / 4                 | 5 / 5                | 944 → 1,363           |
+| Delhi 1857   | 4 / 4                 | 5 / 5                | 886 → 1,259           |
+
+- **Panipat.**
+  - Ahmad Yadgar's _Tarikh-i Salatin-i Afaghana_ (Elliot and Dowson, vol. 5, pp. 21–30) gives the Afghan side: Ibrahim's murders of his nobles, his last charge and Babur's honouring of his body. The editors' notes compare the other Afghan histories on numbers, date and the tale that Ibrahim drowned.
+  - Erskine (vol. 1, 1854, pp. 434–440) adds the Afghan memory of Ibrahim as a martyr, the diamond and the sharing of the spoil.
+- **Talikota.** Krishnaswami Aiyangar's _Sources of Vijayanagar History_ (1919) gives the dynasty's own record:
+  - the brothers' rise (p. 16);
+  - Tirumala's lost eye (pp. 18, 221–222);
+  - the court poem that credits Tirumala with victories after the defeat (p. 216).
+
+  It is set against Firishta.
+
+- **Pratapgad.**
+  - Khafi Khan's _Muntakhabu-l Lubab_ (Elliot and Dowson, vol. 7, pp. 257–260) gives the Mughal version in which Shivaji struck first, and grudging praise of his conduct.
+  - Kincaid and Parasnis (vol. 1, 1918, pp. 159–164) retell the meeting from the bakhars and the ballad, and argue against Khafi Khan and Grant Duff in an appendix.
+- **Karnal.**
+  - Mirza Mahdi Khan's history in Jones's French translation of 1770, cited by page in its second part (pp. 65–72), gives Nader's court's account. Its count of thirty thousand Mughal dead is set against Fraser's 17,000.
+  - Anand Ram Mukhlis's _Tazkira_ (Elliot and Dowson, vol. 8, pp. 78–90) gives a Mughal official's view: the month lost at Shalamar, Khan Dauran's warning, the captive army and the sack of Delhi.
+- **Panipat 1761.** Keene's _Fall of the Moghul Empire_ (1876, pp. 57–61) adds:
+  - the war of religion on both sides;
+  - the Jats' desertion and Holkar's understanding with Najib;
+  - a further date (6 January) and a further count of the Maratha host.
+- **Delhi 1857.** Roberts's _Forty-One Years in India_ (pp. 117–140) gives a staff officer's account:
+  - Nicholson's intention to have Wilson superseded;
+  - Wilson's wish to withdraw on the evening of the assault;
+  - Hodson's shooting of the princes;
+  - the losses.
+- **Not used.** As before, no account by a soldier who fought for the king at Delhi was read. The Mahdi Khan scan has no page data, so its pages were read from the images.

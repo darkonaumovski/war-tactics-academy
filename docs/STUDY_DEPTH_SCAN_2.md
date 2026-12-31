@@ -161,3 +161,56 @@ Aboukir, Hanau and the Sogdian Rock already cite six or seven sources, but most 
 2. **Contrasting scholarship.** Recommended: as before, each batch adds a source from the other side where an open one exists, and the debates section names the disagreement. Where none exists, the batch says so. The gaps already found are listed above.
 3. **Order.** Recommended: U1 first, since four of its studies are the shortest on the site, then U4 and U9, where a study cites only three sources. Then U7, U8, U5 and U6, the studies outside the collections. Then U10, and last the other Napoleonic batches, U2 and U3.
 4. **Scope.** Recommended: the 48 studies scoring 4 or 5. The 33 that score 3 are left out: most run to about 1,000 words or more, and none cites fewer than four sources. They can be taken up after U10, or left for the historian review.
+
+## Decisions taken
+
+The four decisions were taken as recommended when batch U1 was started on 31 December 2026:
+
+- the first round's target, unchanged;
+- a source from the other side in each batch where an open one exists;
+- the order U1, U4, U9, U7, U8, U5, U6, U10, U2, U3;
+- the 48 studies scoring 4 or 5.
+
+## U1, done
+
+Toulon, Montenotte, Lodi, Castiglione and Arcole. Every section now runs to 45 words or more, and the five studies grow from 3,133 to 6,309 words.
+
+| Study       | Cited / books, before | Cited / books, after | Words, before → after |
+| ----------- | --------------------- | -------------------- | --------------------- |
+| Toulon      | 5 / 2                 | 8 / 5                | 787 → 1,467           |
+| Montenotte  | 6 / 2                 | 9 / 5                | 677 → 1,248           |
+| Lodi        | 6 / 2                 | 9 / 5                | 532 → 1,220           |
+| Castiglione | 6 / 2                 | 9 / 5                | 576 → 1,203           |
+| Arcole      | 6 / 2                 | 8 / 4                | 561 → 1,171           |
+
+- **Marmont's memoirs, vol. 1.** Marmont served at Toulon as a young artillery officer and through 1796 as Bonaparte's aide-de-camp, so his memoirs are an eyewitness source for all five studies:
+  - Toulon (pp. 33–45): the defences, Carteaux's battery, the assault on the redoubt and the killings that followed.
+  - Montenotte (pp. 153–165): the allied armies acting without concert, Cossaria, and the attack at Dego he led.
+  - Lodi (pp. 165–176): the ruse of the Valenza bridge, his charge outside the town and the cavalry ford.
+  - Castiglione (pp. 199–213): the Austrian columns, the sacrifice of the siege train, and the horse artillery he commanded on 5 August.
+  - Arcole already cited him.
+- **Rose's _Life of Napoleon I_, vol. I (1902).** Rose draws on the Austrian accounts and on Colonel Graham's reports from Beaulieu's and Wurmser's headquarters, which gives the studies the Austrian side at second hand:
+  - Toulon (pp. 44–56): the commissioners' letter of 13 September, written before Bonaparte arrived, and the case against a British plan to keep the port.
+  - Montenotte (pp. 79–89): the strengths, Beaulieu's move on Voltri and the story of the oath at Monte Legino.
+  - Lodi (pp. 93–95): the strength at the bridge and the official report on the cavalry.
+  - Castiglione (pp. 108–118): Augereau's claims and Graham's critique of Wurmser.
+  - Arcole (pp. 121–128): the Austrian official losses.
+- **The other side.** No Austrian or Piedmontese account of 1796 was readable. Clausewitz's critique, in the French translation of 1899 (pp. 41–229), stands in as a Prussian judgment of both commanders:
+  - Montenotte: the dispersion of Beaulieu's army.
+  - Lodi: the moral power of victory.
+  - Castiglione: the strategic result, which he gives to the Austrians.
+  - Arcole: the first day's dispositions, which he calls faulty.
+
+  His French translator's notes, which reply to him from Bonaparte's correspondence, are cited as the translator's.
+
+- **Cottin's _Toulon et les Anglais en 1793_ (1898)**, from French and Spanish records, gives Toulon the French side (pp. 207–409):
+  - the artillery Bonaparte built up;
+  - the near failure of the assault and the council of war;
+  - the ships burnt and carried off;
+  - the massacres, and his verdict on British conduct, set against Rose's.
+- **Debates.**
+  - Toulon: Marmont's claim that nothing was done except by Bonaparte's orders is set against Rose and Cottin. The studies now give three counts of the assault and two of the losses.
+  - Lodi: whether the cavalry crossed during the assault.
+  - Montenotte: who held the Monte Legino redoubt.
+  - Castiglione: Augereau's part, and whether Bonaparte's anger at Valette was real.
+  - Arcole: Clausewitz against his translator.

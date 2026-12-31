@@ -214,3 +214,29 @@ Toulon, Montenotte, Lodi, Castiglione and Arcole. Every section now runs to 45 w
   - Montenotte: who held the Monte Legino redoubt.
   - Castiglione: Augereau's part, and whether Bonaparte's anger at Valette was real.
   - Arcole: Clausewitz against his translator.
+
+## U4, done
+
+Cannae, Gaza and the Sogdian Rock. Every section now runs to 45 words or more, and the three studies grow from 2,738 to 4,483 words.
+
+| Study        | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------ | --------------------- | -------------------- | --------------------- |
+| Cannae       | 3 / 3                 | 6 / 6                | 1,152 → 2,039         |
+| Gaza         | 6 / 4                 | 8 / 6                | 774 → 1,232           |
+| Sogdian Rock | 7 / 2                 | 9 / 4                | 812 → 1,212           |
+
+Books here count both page-cited books and texts cited by their sections.
+
+- **Cannae.**
+  - Dodge's _Hannibal_, vol. 2 (1891, pp. 344–384) gives his argument from a visit to the field that both armies fought on the north bank, against the theory of a great southern bend of the Aufidus. It also gives Varro's errors, the losses, the cavalry, and his defence of Hannibal's not marching on Rome.
+  - Appian (7.16–27, White's translation on Livius) is a different ancient tradition: an ambush in ravines, five hundred false Celtiberian deserters, a noon wind, and Varro on the Roman right.
+  - Plutarch's _Fabius_ (14–17, on LacusCurtius) adds Varro's character, the jest to Gisco, the dismounted cavalry and Paullus's end. It also says that most of Italy and Capua went over to Hannibal.
+  - **Debates:** Appian's stratagems against Polybius, and Maharbal in Livy against Barca in Plutarch as the man who reproached Hannibal.
+- **Gaza.**
+  - Dodge's _Alexander_ (1890, pp. 342–347) gives the site, Batis's purpose and the four assaults. He also gives the coinage, which shows how the cities east of the Taurus were treated.
+  - Strabo (16.2.30) says Alexander razed the city and left it uninhabited, against Arrian's resettlement. That is the new debate.
+  - Dodge also questions Arrian's mound "all around" the city.
+- **Sogdian Rock.**
+  - Dodge (pp. 499–507) gives the winter at Nautaca, the ground, the thirty thousand Bactrian and Sogdian youths taken as soldiers and hostages, and his reading of the marriage as policy.
+  - Strabo (11.11.4) preserves a tradition in which both rocks fell through betrayal and Roxane was married on the rock of Sisimithres. It is set against Arrian's climbers.
+- **Not used.** No open translation of Curtius's full account of either siege was found: the Archive copy checked is a school edition of the Latin text. Josephus's story of Jerusalem is cited only as Dodge repeats it.

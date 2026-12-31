@@ -2436,6 +2436,24 @@
         "url": "https://www.livius.org/sources/content/livy?level=5.2",
         "publisher": "Livius.org",
         "kind": "primary"
+      },
+      {
+        "title": "Appian, The War against Hannibal 4–6 (sections 7.16–27, trans. Horace White)",
+        "url": "https://www.livius.org/sources/content/appian/appian-war-against-hannibal/appian-war-against-hannibal-4/",
+        "publisher": "Livius.org (Jona Lendering)",
+        "kind": "primary"
+      },
+      {
+        "title": "Plutarch, Life of Fabius Maximus (Loeb translation)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Fabius_Maximus%2A.html",
+        "publisher": "LacusCurtius, University of Chicago",
+        "kind": "primary"
+      },
+      {
+        "title": "Theodore Ayrault Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans down to the Battle of Pydna, vol. 2 (Boston: Houghton Mifflin, 1891)",
+        "url": "https://archive.org/details/hannibalhistoryo02dodg",
+        "publisher": "Internet Archive",
+        "kind": "scholarship"
       }
     ],
     "sections": [
@@ -2532,6 +2550,24 @@
                 "locator": "3.107"
               }
             ]
+          },
+          {
+            "text": "Plutarch describes Varro as a man of obscure birth who flattered the people and shouted in the assemblies that he would conquer the enemy the day he saw them, and he makes Fabius warn Paullus that he must save Rome from Terentius as much as from Hannibal.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "14.1–3"
+              }
+            ]
+          },
+          {
+            "text": "Appian adds that the people sent the consuls off begging them to end the war by battle rather than exhaust the city by delay, conscription, taxes and hunger.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.17"
+              }
+            ]
           }
         ]
       },
@@ -2567,6 +2603,15 @@
               {
                 "source": 1,
                 "locator": "22.44"
+              }
+            ]
+          },
+          {
+            "text": "Dodge argues that Hannibal had to move for subsistence, since the country round Geronium was eaten out and the Senate had ordered the farmers to bring their grain into the fortified towns, and that he was in a position where a single bad failure meant destruction.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 348–349"
               }
             ]
           }
@@ -2621,6 +2666,15 @@
               {
                 "source": 1,
                 "locator": "22.46"
+              }
+            ]
+          },
+          {
+            "text": "Dodge, who walked the field, argues from the sun, the south-east wind and the topography that both armies crossed to the north bank, and he rejects the theory of Swinburne, Niebuhr and others that the battle was fought inside a great southern bend of the Aufidus, a bend he found to be less than half a mile across.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 360–364"
               }
             ]
           }
@@ -2690,6 +2744,32 @@
                 "locator": "22.46"
               }
             ]
+          },
+          {
+            "text": "Appian gives the consuls 70,000 foot and 6,000 horse, Plutarch 88,000 men in all, and Dodge, from the strength of the enlarged legions, 80,000 infantry and 7,200 cavalry against Hannibal’s 40,000 and 10,000.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.17"
+              },
+              {
+                "source": 5,
+                "locator": "14.2"
+              },
+              {
+                "source": 6,
+                "locator": "p. 352"
+              }
+            ]
+          },
+          {
+            "text": "Dodge thought the real difference lay in command: divided authority in the Roman camp, against a single will on the Punic side.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 353"
+              }
+            ]
           }
         ]
       },
@@ -2738,6 +2818,24 @@
               {
                 "source": 0,
                 "locator": "3.113"
+              }
+            ]
+          },
+          {
+            "text": "Appian tells a different story of the deployment: Hannibal placed cavalry and light troops in ambush in a wooded hill cut by ravines, chose ground with the noon wind at his back, and sent five hundred Celtiberians with daggers hidden under their tunics to pretend to desert.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.20"
+              }
+            ]
+          },
+          {
+            "text": "In his order of battle Aemilius held the Roman centre, Servilius the left and Varro the right.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.19"
               }
             ]
           }
@@ -2807,6 +2905,28 @@
                 "locator": "22.48"
               }
             ]
+          },
+          {
+            "text": "Plutarch and Appian both make the wind part of the battle: it raised a cloud of dust from the sandy plain and drove it into the faces of the Romans, who turned away and fell into confusion.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "16.1"
+              },
+              {
+                "source": 4,
+                "locator": "7.22"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch adds that when Paullus was thrown from his wounded horse and his attendants dismounted to defend him, the Roman horsemen took it for a general order and all dismounted, and Hannibal said that he would rather have them so than delivered to him in fetters.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "16.4"
+              }
+            ]
           }
         ]
       },
@@ -2861,6 +2981,24 @@
                 "locator": "3.116"
               }
             ]
+          },
+          {
+            "text": "Dodge lists Varro’s errors: he robbed the legion of its mobility by deepening its ranks and crowding in more men, imposed an unfamiliar formation on new troops, left the legions to subordinates, and failed to steady his cavalry with foot.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 379"
+              }
+            ]
+          },
+          {
+            "text": "Plutarch tells how Hannibal, watching the Romans form from a low ridge, answered his officer Gisco’s alarm at their numbers with a jest that set his escort laughing, and so put heart into his men.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "15.2–3"
+              }
+            ]
           }
         ]
       },
@@ -2896,6 +3034,24 @@
               {
                 "source": 0,
                 "locator": "3.117"
+              }
+            ]
+          },
+          {
+            "text": "Dodge calls the handling of the Spanish and Gallic centre, advanced in a salient, drawn back step by step into a re-entering angle and held there with the light troops, a masterpiece of battle tactics, and compares Hasdrubal’s ride round the Roman rear with Coenus’s at the Hydaspes.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 378–379"
+              }
+            ]
+          },
+          {
+            "text": "Appian instead credits the false deserters, who drew their daggers and attacked the Roman rear, together with the ambush and the dust.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.22–23"
               }
             ]
           }
@@ -2942,6 +3098,28 @@
               {
                 "source": 0,
                 "locator": "3.117"
+              }
+            ]
+          },
+          {
+            "text": "Appian and Plutarch both give fifty thousand Roman dead; Plutarch adds four thousand taken alive and ten thousand captured in the two camps.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.25"
+              },
+              {
+                "source": 5,
+                "locator": "16.8"
+              }
+            ]
+          },
+          {
+            "text": "Dodge reckons that certainly over forty thousand foot and four thousand horse fell, and puts Hannibal’s loss at barely six thousand, two-thirds of them Celts.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "pp. 377–378"
               }
             ]
           }
@@ -3002,6 +3180,33 @@
                 "locator": "22.51"
               }
             ]
+          },
+          {
+            "text": "Plutarch writes that before the battle Hannibal held no city, market or port in Italy, and that afterwards most of its peoples came over to him and Capua, the greatest city after Rome, attached itself firmly to his cause.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "17.2–3"
+              }
+            ]
+          },
+          {
+            "text": "In Rome, he adds, the caution once called cowardice in Fabius now seemed divine foresight, and the city placed its last hopes in him.",
+            "refs": [
+              {
+                "source": 5,
+                "locator": "17.3–4"
+              }
+            ]
+          },
+          {
+            "text": "Appian records that the Senate sent Quintus Fabius Pictor to consult the oracle at Delphi, freed eight thousand slaves and sent Marcellus with ten thousand foot and two thousand horse to watch Hannibal from Teanum.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.27"
+              }
+            ]
           }
         ]
       },
@@ -3037,6 +3242,15 @@
               {
                 "source": 0,
                 "locator": "3.115"
+              }
+            ]
+          },
+          {
+            "text": "Dodge finds the lesson in the cavalry: Hannibal owed his marching, his foraging and his victories more to his use of that arm than to anything else, and it took Rome several years to build a horse that could match it.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 378"
               }
             ]
           }
@@ -3093,6 +3307,62 @@
                 "locator": "22.61"
               }
             ]
+          },
+          {
+            "text": "Appian’s account of an ambush in ravines, false deserters and a wind that rose about noon finds no place in Polybius, whose battle is won by the crescent and the cavalry, and Appian puts Varro on the Roman right where Polybius has him on the left.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.19–23"
+              },
+              {
+                "source": 4,
+                "locator": "7.26"
+              },
+              {
+                "source": 0,
+                "locator": "3.114"
+              }
+            ]
+          },
+          {
+            "text": "The famous reproach that Hannibal knew how to win a victory but not how to use it is Maharbal’s in Livy and Barca’s in Plutarch.",
+            "refs": [
+              {
+                "source": 1,
+                "locator": "22.51"
+              },
+              {
+                "source": 5,
+                "locator": "17.1"
+              }
+            ]
+          },
+          {
+            "text": "Dodge defends Hannibal’s decision not to march on Rome: the city was twelve days away with over forty thousand defenders behind strong walls, and he had fewer than forty thousand men and no siege train.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 381"
+              },
+              {
+                "source": 6,
+                "locator": "p. 384"
+              }
+            ]
+          },
+          {
+            "text": "He also warns that Livy, Hannibal’s arch-enemy, is often inexact about him, yet must be relied on once Polybius survives only in fragments after 216 BCE.",
+            "refs": [
+              {
+                "source": 6,
+                "locator": "p. 348"
+              },
+              {
+                "source": 6,
+                "locator": "p. 380"
+              }
+            ]
           }
         ]
       },
@@ -3124,6 +3394,23 @@
               {
                 "source": 3,
                 "locator": "22.1–16"
+              }
+            ]
+          },
+          {
+            "text": "Appian’s account, in White’s translation on Livius, and Plutarch’s Life of Fabius, in the Loeb translation on LacusCurtius, give two further ancient traditions, and Dodge’s Hannibal reconstructs the field and the tactics from Polybius, Livy and his own visit to the site.",
+            "refs": [
+              {
+                "source": 4,
+                "locator": "7.16–27"
+              },
+              {
+                "source": 5,
+                "locator": "14–17"
+              },
+              {
+                "source": 6,
+                "locator": "pp. 344–384"
               }
             ]
           }

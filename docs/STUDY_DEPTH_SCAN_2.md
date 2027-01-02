@@ -573,4 +573,11 @@ Hanau, La Rothière, the Six Days, Laon and Ligny. Each now cites at least seven
 
   The attributed losses replace the study's statement that figures are not repeated.
 
-- **Round complete.** With U3 all ten batches of the second study depth round are done. Every study in the round now scores 0 on the measure except Arcole, which has stood at 1,171 words since U1, just under the 1,200-word mark.
+- **Round complete.** With U3 all ten batches of the second study depth round are done. Every study in the round now scores 0 on the measure.
+
+## Arcole top-up, done
+
+Arcole had stood at 1,171 words since U1, just under the 1,200-word mark. Five sentences from the two books it already cites bring it to 1,326 words, and it now scores 0:
+
+- Marmont’s first volume (pp. 236–241): Augereau’s flag, Bonaparte’s fall into the ditch and Muiron’s death, the order to give up Arcole on the first night, and the bridge at Albaredo.
+- Rose’s first volume (pp. 125–127): Muiron, and Bonaparte dating his fortune from Arcole.

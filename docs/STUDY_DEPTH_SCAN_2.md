@@ -458,3 +458,47 @@ Nagashino, Hansan Island and Sekigahara. Each now cites at least five sources an
   - a third set of strengths and losses;
   - his warning against the Tokugawa historians' portrait of Ishida.
 - **Not used.** A Japanese chronicle of Sekigahara and a Korean account beyond the court's were still not found.
+
+## U10, done
+
+Barbarossa, Market Garden, the first Arakan, Meiktila–Mandalay and Rangoon 1945. Each now cites at least five sources, and the five studies grow from 4,350 to 7,108 words, with no section under 45 words.
+
+| Study             | Cited / books, before | Cited / books, after | Words, before → after |
+| ----------------- | --------------------- | -------------------- | --------------------- |
+| Barbarossa        | 5 / 2                 | 7 / 4                | 986 → 1,683           |
+| Market Garden     | 5 / 1                 | 8 / 4                | 906 → 1,630           |
+| First Arakan      | 4 / 4                 | 5 / 5                | 900 → 1,334           |
+| Meiktila–Mandalay | 5 / 5                 | 6 / 6                | 821 → 1,256           |
+| Rangoon 1945      | 4 / 4                 | 5 / 5                | 737 → 1,205           |
+
+- **Barbarossa.** Liddell Hart's _The Other Side of the Hill_ (pp. 174–187, 229–231) gives the German generals' evidence:
+  - the postponement, laid to the Yugoslav coup;
+  - the Dnieper decision;
+  - Keitel's 155 divisions against 121;
+  - the roads, the maps and the wheels.
+
+  Rokossovsky's _A Soldier's Duty_ (pp. 9–24) gives a Soviet corps commander's first three weeks: the sealed envelope opened on his own responsibility, a corps with a third of its tanks, the piecemeal counter-attack at Dubno and his stand on the Lutsk–Rovno road.
+
+- **Market Garden.** Three new sources:
+  - Ellis's _Victory in the West_, vol. II (pp. 29–58) gives the aim, the lifts, the water obstacles, his criticism of the landing zones and the divisional command, and the losses on both sides.
+  - Warren's USAF Study 97 (pp. 88–155) gives the planning and the troop carriers' verdict on zones, ground troops, air support and resupply.
+  - Brereton's diary (pp. 339–364) gives the airborne army commander's own account and Browning's reasons for the failure.
+- **First Arakan.** Auchinleck's despatch for June to November 1943 (London Gazette 38274, pp. 2651–2657) gives the aftermath: the army's shock and the monsoon line. Kirby's vol. II was read further (pp. 254–262, 356–359) for:
+  - the road to Cox's Bazar;
+  - Irwin's delay in December;
+  - Lloyd's plan;
+  - his verdict on Wavell.
+- **Meiktila–Mandalay.** Japanese Monograph No. 132 (pp. 53–61) gives:
+  - the Burma Area Army's expectation of the decisive battle on the Irrawaddy;
+  - the 28th Army's plan for the Yenangyaung flank;
+  - the loss of all but about forty aircraft.
+
+  Kirby's vol. IV was read further (pp. 270–273, 311–313) for the capture of the town, the Japanese conference that took the thrust for a raid, and losses on both sides. These replace the study's statement that loss figures are not used.
+
+- **Rangoon 1945.** Monograph No. 132 gives the plan for the Rangoon Defence Unit, and Kirby (pp. 376–379, 397–400) gives:
+  - the 28th Army's withdrawal;
+  - the state of the city;
+  - Slim's and Messervy's flight;
+  - the losses of the pursuit;
+  - his judgement of what Dracula saved.
+- **Not used.** The HyperWar copy of Monograph No. 132 ends at its page 90, before its chapter on the fall of Rangoon. The Indian official history of the reconquest of Burma is lending-only, so the first Arakan still has no Japanese account of its own.

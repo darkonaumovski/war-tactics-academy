@@ -420,3 +420,41 @@ Dara, Hastings, Agincourt, Constantinople and Leuthen. Each now cites at least f
   His figures replace the study's statement that strengths are not used.
 
 - **Not used.** No Persian, Saxon-English, Ottoman or Austrian account of its own battle was read. The Archenholz scan's text garbles some figures, so the figures used were read from the page images.
+
+## U6, done
+
+Nagashino, Hansan Island and Sekigahara. Each now cites at least five sources and two books or primary texts, and the three studies grow from 3,995 to 5,678 words, with no section under 45 words.
+
+| Study         | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------- | --------------------- | -------------------- | --------------------- |
+| Nagashino     | 4 / 2                 | 6 / 4                | 1,128 → 1,742         |
+| Hansan Island | 3 / 2                 | 5 / 4                | 1,469 → 2,053         |
+| Sekigahara    | 4 / 1                 | 5 / 2                | 1,398 → 1,883         |
+
+- **Nagashino.** The _Shinchō kōki_, the Oda chronicle, read in Japanese in the Wagajikan wagasho edition on Wikisource (book 8, sections 3 and 4), gives:
+  - the march;
+  - the hollow at Shitara;
+  - the raid on Tobinosu;
+  - the five Takeda attacks;
+  - its own figures, about 30,000 against 15,000 with a thousand guns at the fence, which replace the study's statement that figures are not used.
+
+  Brinkley's _History of the Japanese People_ (1915, pp. 487–489) adds Torii Suneemon, the tradition of Sakuma's pretended desertion, Rai Sanyō on dismounted horsemen and the end of the Takeda at Tenmokuzan. The study no longer says that the _Shinchō kōki_ was not read.
+
+- **Hansan Island.** The _Jingbirok_ itself (book 1, in Classical Chinese on Wikisource) adds:
+  - Won Gyun's flight and appeals;
+  - Yi's first refusal;
+  - their quarrel at the strait;
+  - Konishi's letter on the plan to advance by land and sea;
+  - the promotions.
+
+  Murdoch (vol. 2, pp. 333–337) adds Hideyoshi's plan to reinforce Konishi by sea, Hulbert's figures and his "Salamis of Korea", and Hayashi's doubt that the turtle ship was iron-plated.
+
+- **Sekigahara.** Brinkley (pp. 557–562) adds:
+  - Ishida's asylum with Ieyasu;
+  - the confederates' plan;
+  - the Oyama council;
+  - Torii Mototada at Fushimi;
+  - the recessed crescent of the western line;
+  - a third set of strengths and losses;
+  - his warning against the Tokugawa historians' portrait of Ishida.
+- **Not used.** A Japanese chronicle of Sekigahara and a Korean account beyond the court's were still not found.

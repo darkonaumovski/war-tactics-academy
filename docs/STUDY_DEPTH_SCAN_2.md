@@ -367,3 +367,56 @@ Tenochtitlan, Tondibi, Mexico City 1847, Ayacucho, Amoaful and Adwa. Each gains 
   Coppet's notes bring in Berkeley's and Wylde's figures, which replace the study's three statements that figures are not used.
 
 - **Not used.** No Mexica, Songhay, Asante or royalist soldier's own account was found. Some of the chronicle's page numbers are lost in the microfilm's text, so those pages are cited as ranges.
+
+## U5, done
+
+Dara, Hastings, Agincourt, Constantinople and Leuthen. Each now cites at least five sources and two books, and the five studies grow from 6,393 to 8,846 words, with no section under 45 words.
+
+| Study          | Cited / books, before | Cited / books, after | Words, before → after |
+| -------------- | --------------------- | -------------------- | --------------------- |
+| Dara           | 3 / 2                 | 5 / 4                | 1,236 → 1,628         |
+| Hastings       | 5 / 1                 | 7 / 3                | 1,249 → 1,753         |
+| Agincourt      | 4 / 1                 | 6 / 3                | 1,210 → 1,876         |
+| Constantinople | 4 / 1                 | 5 / 2                | 1,418 → 1,919         |
+| Leuthen        | 4 / 1                 | 5 / 2                | 1,280 → 1,670         |
+
+- **Dara.** Bury (vol. 2, pp. 79–88) and Lord Mahon's _Life of Belisarius_ (1829, pp. 26–49) add:
+  - the adoption quarrel and the breach of the frontier treaty;
+  - Procopius's figures, now given with the writers who accept them;
+  - Bury's reading of a battle won by cavalry;
+  - Callinicum and the terms of the Endless Peace;
+  - Mahon's defence of Procopius's fairness.
+- **Hastings.** Freeman (vol. 3, 1869, pp. 440–507) and Wace in Taylor's translation (1837, pp. 89–199) add:
+  - Harold's plan and his position;
+  - the men of Kent and London, and Taillefer;
+  - the archers' high shooting and Harold's wound;
+  - Freeman's view that the feigned flight was improvised;
+  - the sources of Freeman's palisade.
+
+  Page references from both were added to thirteen of the study's older sentences that they support, so that more than half its sentences now carry page citations.
+
+- **Agincourt.** Jehan de Waurin, who fought on the French side (Hardy's translation, vol. 2, pp. 202–218), and Nicolas's _History of the Battle of Agincourt_ (3rd edn, 1833) add:
+  - the parley and its terms;
+  - the narrow, broken ground;
+  - the eighteen who swore to strike Henry's crown;
+  - why the mounted attack failed;
+  - Waurin's denial of the hidden archers;
+  - Nicolas's reckoning of the losses of both sides.
+- **Constantinople.** Mijatovich's _Constantine, the Last Emperor of the Greeks_ (1892, pp. 131–233) adds:
+  - the Serbian contingent and the late relief fleet;
+  - the neglected walls;
+  - the Ottoman guns and a lower estimate of the army (70,000);
+  - the times of the last assault;
+  - the Kerkoporta;
+  - the finding of Constantine's body and Mehmed's entry into St Sophia.
+- **Leuthen.** Archenholz (Catty's translation, 1843, pp. 129–141) adds:
+  - the Austrian council that left the Breslau camp;
+  - the bakery at Neumarkt;
+  - Daun's "they are marching away";
+  - Lucchesi and Nádasdy;
+  - losses on both sides, checked against the page images;
+  - Beck's answer to the king.
+
+  His figures replace the study's statement that strengths are not used.
+
+- **Not used.** No Persian, Saxon-English, Ottoman or Austrian account of its own battle was read. The Archenholz scan's text garbles some figures, so the figures used were read from the page images.

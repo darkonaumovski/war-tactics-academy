@@ -547,3 +547,30 @@ Aboukir 1799, Zurich 1799, Eckmühl, Badajoz 1812, Burgos 1812 and the Berezina.
   - Ségur's second volume (pp. 262–284) gives the pontoniers, the Russian withdrawal from Studianka and the fighting of the 28th.
   - Wilson (pp. 319–336) gives Berthier's orders, Chichagov's strength and Kutuzov's order, Partouneaux's division and the burning of the bridges.
 - **Imprints checked.** The Internet Archive's record for Napier's fifth volume gives John Murray, 1828. The title page reads Thomas and William Boone, 1836, and the source record follows the title page.
+
+## U3, done
+
+Hanau, La Rothière, the Six Days, Laon and Ligny. Each now cites at least seven sources, including at least three books. The five studies grow from 4,595 to 8,768 words, with no section under 45 words.
+
+| Study        | Cited / books, before | Cited / books, after | Words, before → after |
+| ------------ | --------------------- | -------------------- | --------------------- |
+| Hanau        | 7 / 1                 | 9 / 3                | 803 → 1,601           |
+| La Rothière  | 6 / 2                 | 9 / 5                | 885 → 1,695           |
+| The Six Days | 4 / 2                 | 7 / 5                | 1,015 → 1,818         |
+| Laon         | 6 / 3                 | 9 / 6                | 921 → 1,837           |
+| Ligny        | 6 / 1                 | 10 / 5               | 971 → 1,817           |
+
+- **Hanau.** Petre's _Napoleon's Last Campaign in Germany_ (pp. 387–393) gives Wrede's march, the ground, Drouot's track through the forest, the fight of the 31st and the losses. Marbot's second volume (pp. 421–432) gives a cavalry colonel's view of the defile, Drouot's gunners and Chernyshev's Cossacks. Petre's and Marbot's strengths replace the study's two statements that figures are not repeated.
+- **La Rothière, the Six Days and Laon.** The same three sources serve all three studies:
+  - Houssaye's _1814_ in McClintock's translation gives the allied invasion and the battle's effect (pp. 49–57), and Craonne, Laon and Athies in detail (pp. 142–190).
+  - Müffling's _Passages from My Life_ (pp. 104–173) gives Blücher's headquarters: Brienne, Toll at La Rothière, Sacken's march to La Ferté, the long square at Vauchamps, Wintzingerode at Craonne and Gneisenau's recall of the pursuit after Athies.
+  - Marmont's sixth volume (pp. 31–61, 205–215) gives the French left at Morvilliers, Rosnay, Champaubert, Vauchamps, the night attack on Étoges, Soissons and Athies from his side. It is in French.
+- **Ligny.** Four new sources:
+  - Houssaye's _1815_ (pp. 85–107) gives the brook, the village fighting and the losses.
+  - Siborne's third edition (pp. 110–150) gives the Prussian dispositions, Blücher's fall and the retreat.
+  - Ropes (pp. 143–165) argues that Blücher chose to fight without any promise from Wellington, and gives Napoleon's defence of his plan.
+  - Rose's second volume (pp. 428–435) gives the morning's delay, the storm and the losses.
+
+  The attributed losses replace the study's statement that figures are not repeated.
+
+- **Round complete.** With U3 all ten batches of the second study depth round are done. Every study in the round now scores 0 on the measure except Arcole, which has stood at 1,171 words since U1, just under the 1,200-word mark.
